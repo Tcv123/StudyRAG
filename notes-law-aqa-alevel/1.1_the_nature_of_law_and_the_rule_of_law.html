@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.1 — The Nature of Law and the Rule of Law</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 The Nature of Law and the Rule of Law</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; All papers (spec section 3.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic asks what law is, how it differs from other rules, where English law comes from and what the <strong>rule of law</strong> means.</p>
+
+<h2>1. Law and other rules</h2>
+
+<p>People follow many rules: the rules of a game, good manners, religious teaching. What makes a rule <strong>law</strong>?</p>
+
+<table>
+    <tr><th></th><th>Legal rules</th><th>Other norms and rules</th></tr>
+    <tr><td><strong>Made by</strong></td><td>Parliament, the courts and bodies with legal power</td><td>Groups, families, religions, custom</td></tr>
+    <tr><td><strong>Apply to</strong></td><td>Everyone in the state</td><td>Members of the group</td></tr>
+    <tr><td><strong>Enforced by</strong></td><td>Courts, with sanctions or remedies</td><td>Disapproval, or exclusion from the group</td></tr>
+    <tr><td><strong>Example</strong></td><td>Theft Act 1968</td><td>Queueing</td></tr>
+</table>
+
+<p>Some rules are both. Killing is against the law, morality and most religions.</p>
+
+<h3>What do legal theorists say?</h3>
+
+<ul>
+    <li><strong>Legal positivists</strong> say that a law is valid if it was made in the correct way. <strong>John Austin</strong> saw law as the command of a sovereign, backed by a sanction. <strong>H.L.A. Hart</strong> improved on this. He described <strong>primary rules</strong> (duties) and <strong>secondary rules</strong> (how rules are recognised, changed and applied).</li>
+    <li><strong>Natural lawyers</strong>, such as <strong>Aquinas</strong>, say that true law must fit a higher moral code.</li>
+    <li><strong>Lon Fuller</strong> argued that a system which ignores basic standards, such as clarity and publication, is not really law.</li>
+</ul>
+
+<h2>2. Civil and criminal law</h2>
+
+<table>
+    <tr><th></th><th>Criminal law</th><th>Civil law</th></tr>
+    <tr><td><strong>Purpose</strong></td><td>Punish and deter wrongs against society</td><td>Settle disputes and compensate</td></tr>
+    <tr><td><strong>Who starts the case</strong></td><td>The state, usually the CPS</td><td>The <strong>claimant</strong></td></tr>
+    <tr><td><strong>Standard of proof</strong></td><td><strong>Beyond reasonable doubt</strong></td><td><strong>Balance of probabilities</strong></td></tr>
+    <tr><td><strong>Decision</strong></td><td>Guilty or not guilty</td><td>Liable or not liable</td></tr>
+    <tr><td><strong>Result</strong></td><td>Sentence, such as prison or a fine</td><td>Remedy, such as <strong>damages</strong> or an injunction</td></tr>
+    <tr><td><strong>Courts</strong></td><td>Magistrates' Court, Crown Court</td><td>County Court, High Court</td></tr>
+    <tr><td><strong>Examples</strong></td><td>Murder, theft</td><td>Contract, tort, human rights claims</td></tr>
+</table>
+
+<p>The burden of proof is on the prosecution. In <strong>Woolmington v DPP (1935)</strong>, this was called the "golden thread" of English criminal law.</p>
+
+<p>One event can lead to both. A driver who hits a cyclist may be <strong>prosecuted</strong> for dangerous driving and <strong>sued</strong> in negligence. Because the civil standard is lower, a person who is acquitted can still be held liable.</p>
+
+<h2>3. Sources of law</h2>
+
+<ol>
+    <li><strong>Acts of Parliament (statutes):</strong> the highest source, because Parliament is supreme.</li>
+    <li><strong>Delegated legislation:</strong> made by others, such as ministers, under powers in an Act.</li>
+    <li><strong>Common law:</strong> made by judges and followed through precedent. Murder is still a common law offence.</li>
+    <li><strong>Custom:</strong> long-standing practice. Strict tests apply, so it is rarely a source of new law.</li>
+    <li><strong>Assimilated law:</strong> EU rules that were kept in UK law after Brexit.</li>
+</ol>
+
+<h2>4. The rule of law</h2>
+
+<div class="definition">
+    The <strong>rule of law</strong> means that everyone, including the government, is subject to the law and is treated equally by it.
+</div>
+
+<h3>Dicey (1885)</h3>
+
+<ol>
+    <li><strong>No sanction without a breach of law.</strong> The state can't punish people because it wants to.</li>
+    <li><strong>Equality before the law.</strong> Rank and wealth make no difference.</li>
+    <li><strong>Rights come from the decisions of ordinary courts</strong>, and not from a written constitution.</li>
+</ol>
+
+<h3>Lord Bingham (2010)</h3>
+
+<p>Lord Bingham gave a fuller, "thicker" account. Law should be accessible and clear. Decisions should be based on law and not on discretion. It should protect <strong>human rights</strong>, and people should have access to courts and a fair trial. The state should also obey international law.</p>
+
+<h3>Joseph Raz</h3>
+
+<p>Raz took a "thinner" view. Laws should be clear, stable, public and not retrospective. Whether a law is morally good is a separate question.</p>
+
+<h3>Cases to know</h3>
+
+<table>
+    <tr><th>Case</th><th>What it shows</th></tr>
+    <tr><td><strong>Entick v Carrington (1765)</strong></td><td>Officials need legal authority. The search of a writer's home was unlawful.</td></tr>
+    <tr><td><strong>R (UNISON) v Lord Chancellor (2017)</strong></td><td>Tribunal fees that stopped people from bringing claims were unlawful.</td></tr>
+    <tr><td><strong>R (Miller) v Prime Minister (2019)</strong></td><td>Advice to close Parliament for five weeks was unlawful.</td></tr>
+    <tr><td><strong>R v R (1991)</strong></td><td>Judges removed the marital exemption for rape, which was just but raised questions about certainty.</td></tr>
+</table>
+
+<h3>Threats to the rule of law</h3>
+
+<ul>
+    <li>Cuts to <strong>legal aid</strong> under LASPO 2012, so some people can't enforce their rights</li>
+    <li>Long <strong>delays</strong> in the courts</li>
+    <li>Wide <strong>discretion</strong> or vague offences</li>
+    <li><strong>Retrospective</strong> laws, such as the War Damage Act 1965</li>
+    <li>The <strong>Post Office Horizon</strong> scandal, where hundreds of innocent people were convicted. Parliament passed an Act in 2024 to quash the convictions.</li>
+</ul>
+
+<h2>5. Evaluating the topic</h2>
+
+<p><em>Is the rule of law respected in the UK?</em></p>
+
+<p><strong>Yes:</strong> courts regularly rule against ministers, and governments accept the result. Judges are independent, and trials are held in public.</p>
+
+<p><strong>No:</strong> rights mean less if people can't afford to use them. Parliament can also reverse a court's decision.</p>
+
+<p><strong>A balanced conclusion:</strong> the UK follows the rule of law in principle, but access to justice is its weakest point.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 5-mark "explain" question about the rule of law.</p>
+
+<div class="answer">
+    <p>The rule of law means that everyone, including those in power, is subject to the law. Dicey explained it in three parts: no one can be punished without a breach of the law, everyone is equal before it, and rights are protected by the ordinary courts. In R (UNISON) v Lord Chancellor (2017), the Supreme Court held that high tribunal fees were unlawful because they stopped people from enforcing their rights. This shows that even the government must act within the law.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Using "guilty" in a civil case. The defendant is <strong>liable</strong>.</li>
+    <li>Saying that civil courts "prosecute" people. They hear <strong>claims</strong>.</li>
+    <li>Mixing up the <strong>burden</strong> of proof (who must prove it) and the <strong>standard</strong> (how strongly).</li>
+    <li>Writing about the rule of law with no cases or examples.</li>
+    <li>Saying that courts in the UK can strike down an Act of Parliament. They can't.</li>
+</ul>
+
+<div class="exam-tip">Learn two or three cases on the rule of law well. They are also useful in answers on judges, access to justice and human rights.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four differences between civil and criminal law?</li>
+    <li>Can you state Dicey's three points and add one from Lord Bingham?</li>
+    <li>Can you name three cases that show the rule of law at work?</li>
+    <li>Can you explain how positivists and natural lawyers disagree?</li>
+    <li>Can you give two threats to the rule of law?</li>
+</ul>
+
+</div>
+</body>
+</html>

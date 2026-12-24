@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3.7 — Attempts</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3.7 Attempts</h1>
+<p class="spec-ref">Eduqas A-level Law (A150) &mdash; Components 2 and 3 Section C (spec section 2.3.7)</p>
+
+<h2>What this topic covers</h2>
+
+<p>A person can be guilty of a crime although they <strong>failed</strong> to complete it. You need to know when preparation becomes an <strong>attempt</strong>, what D must intend, and what happens when the full crime was <strong>impossible</strong>.</p>
+
+<div class="definition">
+    <strong>Section 1(1) of the Criminal Attempts Act 1981:</strong> a person is guilty of an attempt if, with <strong>intent</strong> to commit an offence, they do an act that is <strong>more than merely preparatory</strong> to it.
+</div>
+
+<p>An attempt is an <strong>inchoate</strong> (incomplete) offence. The maximum sentence is usually the same as for the full offence. For attempted murder, it is life, but the sentence is not mandatory.</p>
+
+<h2>1. Actus reus: more than merely preparatory</h2>
+
+<p>Think of a line. On one side, D is <strong>getting ready</strong>. On the other, D has <strong>started</strong> to commit the crime.</p>
+
+<h3>Not enough: only preparation</h3>
+
+<table>
+    <tr><th>Case</th><th>Facts</th><th>Why not?</th></tr>
+    <tr><td><strong>R v Gullefer (1990)</strong></td><td>D jumped on a dog track so that the race would be cancelled and he would get his stake back</td><td>He hadn't yet tried to get the money. He had not "embarked on the crime proper".</td></tr>
+    <tr><td><strong>R v Campbell (1991)</strong></td><td>D was arrested near a post office with a fake gun and a note</td><td>He had not gone inside</td></tr>
+    <tr><td><strong>R v Geddes (1996)</strong></td><td>D was found in a school toilet block with a knife, rope and tape</td><td>He had not made contact with any child</td></tr>
+</table>
+
+<h3>Enough: an attempt</h3>
+
+<table>
+    <tr><th>Case</th><th>Facts</th><th>Why?</th></tr>
+    <tr><td><strong>R v Boyle and Boyle (1987)</strong></td><td>Two men by a door with a broken lock</td><td>They were trying to enter</td></tr>
+    <tr><td><strong>R v Jones (1990)</strong></td><td>D got into V's car and pointed a gun</td><td>He was past preparation, though the safety catch may have been on</td></tr>
+    <tr><td><strong>R v Tosti (1997)</strong></td><td>Two men examined the padlock on a barn, with cutting equipment hidden nearby</td><td>They were trying the door</td></tr>
+    <tr><td><strong>AG's Reference (No 1 of 1992)</strong></td><td>D had dragged a woman behind a wall and lowered his trousers</td><td>He need not have tried the <strong>final</strong> act of rape</td></tr>
+</table>
+
+<h3>Questions to ask</h3>
+
+<ol>
+    <li>Has D moved from <strong>planning</strong> to <strong>doing</strong>?</li>
+    <li>Has D "<strong>actually tried</strong>" to commit the offence, or "<strong>only got ready</strong>"? (Geddes)</li>
+    <li>Was D at the <strong>scene</strong>, close to the victim or property?</li>
+</ol>
+
+<p>The judge decides whether there is enough evidence. The <strong>jury</strong> decides whether the act crossed the line.</p>
+
+<p>An <strong>omission</strong> is not enough, because the Act says "does an act".</p>
+
+<h2>2. Mens rea: intention</h2>
+
+<p>D must <strong>intend</strong> to commit the full offence.</p>
+
+<h3>Attempted murder</h3>
+
+<p>Only an <strong>intention to kill</strong> is enough (<strong>R v Whybrow, 1951</strong>). This is higher than for murder itself, where intent to cause GBH is enough.</p>
+
+<h3>Recklessness</h3>
+
+<p>For most purposes, recklessness isn't enough (<strong>R v Millard and Vernon, 1987</strong>). <strong>R v Khan (1990)</strong> allowed recklessness as to consent in attempted rape. In <strong>R v Pace and Rogers (2014)</strong>, the court said that D must intend <strong>every element</strong> of the offence, so a <strong>suspicion</strong> that goods were stolen was not enough. The two cases are hard to fit together.</p>
+
+<h3>Conditional intention</h3>
+
+<p>A person who looks in a bag to see whether there is <strong>anything</strong> worth stealing can be guilty of attempted theft.</p>
+
+<h2>3. Attempting the impossible</h2>
+
+<p>Under <strong>section 1(2)</strong>, a person can be guilty "even though the facts are such that the commission of the offence is impossible". D is judged on the facts <strong>as D believed them to be</strong>.</p>
+
+<table>
+    <tr><th>Example</th><th>Result</th></tr>
+    <tr><td>D puts a hand into an <strong>empty</strong> pocket</td><td>Attempted theft</td></tr>
+    <tr><td>D stabs a person who is <strong>already dead</strong></td><td>Attempted murder, if D meant to kill</td></tr>
+    <tr><td>D carries powder that D thinks is a drug</td><td>Attempted drug offence: <strong>R v Shivpuri (1986)</strong></td></tr>
+</table>
+
+<p>In <strong>Anderton v Ryan (1985)</strong>, the House of Lords had decided the opposite. A year later, it used the <strong>Practice Statement</strong> to overrule its own decision in Shivpuri.</p>
+
+<p>There is no attempt if the act that D has in mind is <strong>not a crime</strong> at all. Someone who thinks that adultery is illegal in England can't be guilty of attempting it.</p>
+
+<h2>4. Which offences can't be attempted?</h2>
+
+<ul>
+    <li><strong>Summary only</strong> offences</li>
+    <li><strong>Conspiracy</strong> and most forms of helping</li>
+    <li><strong>Involuntary manslaughter</strong>, because D doesn't intend to kill</li>
+</ul>
+
+<h2>5. Changing your mind</h2>
+
+<p>Once D has gone beyond preparation, <strong>withdrawal</strong> is not a defence. It may lower the sentence.</p>
+
+<h2>6. Evaluation</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>The police can act <strong>before harm</strong> is done</td><td>The line is <strong>unclear</strong>, and similar cases have different results</td></tr>
+    <tr><td>D's <strong>blame</strong> is the same as if the crime had worked</td><td>Dangerous people may be acquitted (<strong>Geddes</strong>)</td></tr>
+    <tr><td>Ordinary words for a <strong>jury</strong></td><td>Impossible attempts may come close to <strong>punishing thoughts</strong></td></tr>
+    <tr><td>People who only <strong>plan</strong> are protected</td><td>The mens rea cases do not fit together well</td></tr>
+</table>
+
+<p>In 2007, the <strong>Law Commission</strong> suggested splitting the law into attempt and a new offence of <strong>criminal preparation</strong>. In 2009, it decided not to go on with this.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 25-mark "advise" question.</p>
+
+<p><em>Abby plans to rob a shop. She has a mask, a toy gun and a note. A guard grabs her in the doorway as she puts on the mask. Is she guilty of attempted robbery?</em></p>
+
+<div class="answer">
+    <p>Abby clearly intends to steal by putting someone in fear, so she has the mens rea. The issue is whether she has gone beyond preparation. In Campbell, a man with a fake gun and a note was not guilty because he had not entered the post office. Abby is also outside, and this helps her. But she has gone further. She is in the doorway and has put on the mask, so it can be argued that she has "embarked on the crime proper" in the words of Gullefer. The jury would decide. On balance, she may be guilty, because the robbery was only seconds away, but Campbell makes this uncertain.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that intent to cause <strong>GBH</strong> is enough for attempted murder.</li>
+    <li>Saying that impossibility is a defence.</li>
+    <li>Saying that D must do the <strong>last act</strong>.</li>
+    <li>Listing cases without comparing them with the <strong>facts</strong> of the question.</li>
+    <li>Charging an attempt when the <strong>full</strong> offence was completed.</li>
+</ul>
+
+<div class="exam-tip">In a problem question, compare the facts with one case on <strong>each side</strong> of the line. "This is closer to Jones than to Geddes because..." is exactly what examiners look for.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you state section 1(1) of the 1981 Act?</li>
+    <li>Can you give two cases for preparation and two for attempt?</li>
+    <li>Can you explain the mens rea for attempted murder?</li>
+    <li>Can you explain Shivpuri?</li>
+    <li>Can you give two criticisms of the law?</li>
+</ul>
+
+</div>
+</body>
+</html>

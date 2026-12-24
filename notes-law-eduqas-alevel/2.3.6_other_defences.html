@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3.6 — Other Defences</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3.6 Other Defences</h1>
+<p class="spec-ref">Eduqas A-level Law (A150) &mdash; Components 2 and 3 Section C (spec section 2.3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need the general defences of <strong>self-defence</strong>, <strong>duress</strong>, <strong>necessity</strong>, <strong>consent</strong> and <strong>mistake</strong>.</p>
+
+<p>They lead to a <strong>full acquittal</strong>. Duress is not available for murder or attempted murder.</p>
+
+<h2>1. Self-defence</h2>
+
+<p>The law is a mixture of common law, <strong>section 3 of the Criminal Law Act 1967</strong> (prevention of crime) and <strong>section 76 of the Criminal Justice and Immigration Act 2008</strong>.</p>
+
+<p>There are two questions.</p>
+
+<h3>1. Was force necessary?</h3>
+
+<p>This depends on the facts <strong>as D honestly believed them to be</strong> (<strong>R v Gladstone Williams, 1984</strong>). A mistake is allowed, even if it was unreasonable, as long as it was genuine.</p>
+
+<table>
+    <tr><th>Point</th><th>Case</th></tr>
+    <tr><td>D may <strong>strike first</strong></td><td><strong>Beckford v R (1988)</strong></td></tr>
+    <tr><td>There is <strong>no duty to retreat</strong>, but it is a factor</td><td><strong>R v Bird (1985)</strong></td></tr>
+    <tr><td>A <strong>drunken</strong> mistake can't be used</td><td><strong>R v O'Grady (1987)</strong>, <strong>R v Hatton (2005)</strong></td></tr>
+    <tr><td>If the danger has <strong>passed</strong>, force is not needed</td><td><strong>R v Clegg (1995)</strong></td></tr>
+</table>
+
+<h3>2. Was the force reasonable?</h3>
+
+<p>This is an <strong>objective</strong> test, on the facts as D believed them to be.</p>
+
+<ul>
+    <li>A person in the heat of the moment "can't weigh to a nicety" the exact force needed (<strong>Palmer v R, 1971</strong>, and section 76(7)).</li>
+    <li>D's <strong>mental condition</strong> isn't normally relevant to how much force was reasonable. In <strong>R v Martin (2002)</strong>, a farmer shot a burglar who was running away. His personality disorder did not help his plea of self-defence, but diminished responsibility reduced the crime to manslaughter.</li>
+</ul>
+
+<h3>Householder cases</h3>
+
+<p><strong>Section 76(5A)</strong> applies when D is in a <strong>dwelling</strong> and believes that V is a <strong>trespasser</strong>.</p>
+
+<table>
+    <tr><th>Ordinary case</th><th>Householder case</th></tr>
+    <tr><td>Force that is <strong>disproportionate</strong> is not reasonable</td><td>Force that is <strong>grossly disproportionate</strong> is not reasonable</td></tr>
+</table>
+
+<p><strong>R v Ray (2017):</strong> if the force was not grossly disproportionate, the jury must still ask whether it was <strong>reasonable</strong>.</p>
+
+<h3>All or nothing</h3>
+
+<p>If D used too much force, the defence <strong>fails completely</strong>. For murder, this means a life sentence. In <strong>R v Clegg</strong>, a soldier fired at a car after it had passed. His conviction for murder was upheld at that stage (he was cleared at a later retrial, on new evidence).</p>
+
+<h2>2. Duress by threats</h2>
+
+<p>D is told: "Do this crime, or you'll be killed or badly hurt."</p>
+
+<h3>The threat</h3>
+
+<table>
+    <tr><th>Rule</th><th>Case</th></tr>
+    <tr><td>Must be <strong>death or serious injury</strong></td><td><strong>R v Valderrama-Vega (1985)</strong>. It need not be the only reason.</td></tr>
+    <tr><td>Against D, D's <strong>family</strong> or someone D feels responsible for</td><td><strong>R v Hasan (2005)</strong></td></tr>
+    <tr><td>Must be carried out <strong>immediately or almost immediately</strong></td><td><strong>Hasan</strong></td></tr>
+    <tr><td>D must have no <strong>safe way to escape</strong></td><td><strong>R v Hudson and Taylor (1971)</strong> was generous. Hasan is stricter.</td></tr>
+    <tr><td>Must be linked to the <strong>crime</strong></td><td><strong>R v Cole (1994)</strong></td></tr>
+</table>
+
+<h3>The Graham test</h3>
+
+<p>From <strong>R v Graham (1982)</strong>:</p>
+
+<ol>
+    <li>Did D act because D <strong>reasonably believed</strong> that there was a threat of death or serious injury?</li>
+    <li>Would a <strong>sober person of reasonable firmness</strong>, sharing D's characteristics, have done the same?</li>
+</ol>
+
+<p>Relevant characteristics include age, sex, pregnancy, serious disability and recognised mental illness (<strong>R v Bowen, 1996</strong>). Being timid or having a low IQ does not count.</p>
+
+<h3>When is duress not available?</h3>
+
+<ul>
+    <li><strong>Murder:</strong> <strong>R v Howe (1987)</strong></li>
+    <li><strong>Attempted murder:</strong> <strong>R v Gotts (1992)</strong></li>
+    <li>D <strong>joined criminals</strong> and should have foreseen the risk of threats (<strong>Hasan</strong>). Compare <strong>R v Shepherd (1987)</strong>, where a gang of shoplifters was not known to be violent.</li>
+</ul>
+
+<h2>3. Duress of circumstances</h2>
+
+<p>The threat comes from the <strong>situation</strong>.</p>
+
+<ul>
+    <li><strong>R v Willer (1986):</strong> D drove on a pavement to escape from a gang.</li>
+    <li><strong>R v Conway (1989):</strong> D drove dangerously, because he thought that his passenger was about to be attacked.</li>
+</ul>
+
+<p>The Graham test and the same limits apply. <strong>R v Pommell (1995)</strong> said that it can apply to nearly all crimes, but not murder or attempted murder.</p>
+
+<h2>4. Necessity</h2>
+
+<p>Necessity means choosing the <strong>lesser of two evils</strong>. Courts have been unwilling to accept it.</p>
+
+<ul>
+    <li><strong>R v Dudley and Stephens (1884):</strong> two shipwrecked sailors killed and ate a cabin boy. It was no defence to murder.</li>
+    <li><strong>Re A (Conjoined Twins) (2000):</strong> Brooke LJ accepted necessity as a reason for surgery that would kill one twin and save the other. The facts were very special.</li>
+    <li>Duress of circumstances now covers most cases that might once have been called necessity.</li>
+</ul>
+
+<h2>5. Consent</h2>
+
+<table>
+    <tr><th>Harm</th><th>Is consent a defence?</th></tr>
+    <tr><td><strong>Assault or battery</strong></td><td>Yes</td></tr>
+    <tr><td><strong>ABH or worse</strong></td><td>No, unless the activity is an accepted exception</td></tr>
+    <tr><td><strong>Death</strong></td><td>Never</td></tr>
+</table>
+
+<p><strong>AG's Reference (No 6 of 1980)</strong> listed exceptions in the public interest, such as properly run <strong>sport</strong>, <strong>surgery</strong> and dangerous exhibitions.</p>
+
+<table>
+    <tr><th>Case</th><th>Result</th></tr>
+    <tr><td><strong>R v Brown (1993)</strong></td><td>No defence for sado-masochistic injuries</td></tr>
+    <tr><td><strong>R v Wilson (1996)</strong></td><td>Defence for a husband who branded his wife. It was like a tattoo.</td></tr>
+    <tr><td><strong>R v Jones (1986)</strong></td><td>Rough play between youths: a genuine belief in consent was enough</td></tr>
+    <tr><td><strong>R v Barnes (2004)</strong></td><td>Sport: only conduct that is grave enough is criminal</td></tr>
+    <tr><td><strong>R v BM (2018)</strong></td><td>No defence for body modification, such as splitting a tongue</td></tr>
+</table>
+
+<p>Consent must be <strong>real</strong>. In <strong>R v Tabassum (2000)</strong>, women were deceived about the nature of a medical examination. In <strong>R v Dica (2004)</strong>, consent to sex was not consent to the risk of HIV.</p>
+
+<h2>6. Mistake</h2>
+
+<p>A <strong>mistake of fact</strong> can mean that D has no mens rea. D takes the wrong coat, believing that it is his own, so he is not dishonest. The mistake need only be <strong>honest</strong> (<strong>B v DPP, 2000</strong>). A <strong>mistake of law</strong> is not a defence.</p>
+
+<h2>7. Evaluation</h2>
+
+<table>
+    <tr><th>Defence</th><th>Fair?</th><th>Unfair?</th></tr>
+    <tr><td><strong>Self-defence</strong></td><td>Honest mistakes are allowed</td><td>All or nothing. Mental conditions are ignored.</td></tr>
+    <tr><td><strong>Householder rule</strong></td><td>Protects frightened people</td><td>"Grossly disproportionate" is vague</td></tr>
+    <tr><td><strong>Duress</strong></td><td>Recognises human weakness</td><td>Not for murder, even for a child who is threatened by a parent (<strong>R v Wilson, 2007</strong>)</td></tr>
+</table>
+
+<p>In 2006, the <strong>Law Commission</strong> suggested that duress should be available for murder. This has not been done. Its present review of homicide will look at defences at a later stage.</p>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 25-mark "advise" question.</p>
+
+<p><em>Cara finds a burglar in her kitchen at night. She thinks that his torch is a gun and hits him three times with a pan. The third blow lands when he is on the floor.</em></p>
+
+<div class="answer">
+    <p>Cara honestly believed that Dan had a gun, so force was necessary on the facts as she saw them (Gladstone Williams). She was in her home, and he was a trespasser, so this is a householder case under section 76(5A). Force is not reasonable if it was grossly disproportionate, and Ray says that the jury must still ask whether it was reasonable. Two blows with a pan against an armed burglar would be. The third is harder, because Dan was on the floor and the danger may have been over, as in Clegg. But Palmer reminds juries that people can't judge exactly in the heat of the moment, so the defence may still succeed.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that the belief in self-defence must be <strong>reasonable</strong>. It must be <strong>honest</strong>.</li>
+    <li>Applying the householder rule to a <strong>garden or street</strong>.</li>
+    <li>Using duress for <strong>murder</strong>.</li>
+    <li>Forgetting the <strong>Hasan</strong> rule on joining criminals.</li>
+    <li>Saying that self-defence reduces murder to manslaughter.</li>
+</ul>
+
+<div class="exam-tip">For duress, use a checklist: threat, target, immediacy, escape, link to the crime, Graham test, association, type of offence.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you state the two questions for self-defence?</li>
+    <li>Can you explain the householder rule and Ray?</li>
+    <li>Can you explain the Graham test?</li>
+    <li>Can you list three situations in which duress fails?</li>
+    <li>Can you give two reasons for and against duress as a defence to murder?</li>
+</ul>
+
+</div>
+</body>
+</html>

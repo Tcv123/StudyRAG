@@ -62,6 +62,7 @@ const SPECS = [
   aqa('English Literature',  'AQA B', 'alevel', [['Paper 1 — Literary Genres', '7717/1A', '7717/1B'], ['Paper 2 — Texts and Genres', '7717/2A', '7717/2B']]),
   aqa('Politics',            'AQA', 'alevel', [['Paper 1 — Government and Politics of the UK', '7152/1'], ['Paper 2 — Government and Politics of the USA & Comparative', '7152/2'], ['Paper 3 — Political Ideas', '7152/3']]),
   aqa('Sociology',           'AQA', 'alevel', [['Paper 1 — Education with Theory and Methods', '7192/1'], ['Paper 2 — Topics in Sociology', '7192/2'], ['Paper 3 — Crime and Deviance with Theory and Methods', '7192/3']]),
+  aqa('Law',                 'AQA', 'alevel', [['Paper 1 — Legal System and Criminal Law', '7162/1'], ['Paper 2 — Legal System and Law of Tort', '7162/2'], ['Paper 3 — Legal System and Contract or Human Rights', '7162/3A', '7162/3B']]),
   aqa('History',             'AQA', 'alevel', [['Component 1 — Breadth Study', '7042/1A', '7042/1B', '7042/1C', '7042/1D', '7042/1E', '7042/1F', '7042/1G', '7042/1H', '7042/1J', '7042/1K', '7042/1L'],
                                                ['Component 2 — Depth Study', '7042/2A', '7042/2B', '7042/2C', '7042/2D', '7042/2E', '7042/2F', '7042/2G', '7042/2H', '7042/2J', '7042/2K', '7042/2L', '7042/2M', '7042/2N', '7042/2O', '7042/2P', '7042/2Q', '7042/2R', '7042/2S', '7042/2T']]),
   aqa('Psychology',          'AQA', 'alevel', [['Paper 1 — Introductory Topics in Psychology', '7182/1'], ['Paper 2 — Psychology in Context', '7182/2'], ['Paper 3 — Issues and Options in Psychology', '7182/3']]),
@@ -98,6 +99,7 @@ const SPECS = [
   /* ── OCR A-level ── */
   ocr('Psychology',          'OCR', 'alevel', [['Component 1 — Research Methods', 'H567/01'], ['Component 2 — Psychological Themes through Core Studies', 'H567/02'], ['Component 3 — Applied Psychology', 'H567/03']]),
   ocr('Sociology',           'OCR', 'alevel', [['Component 1 — Socialisation, Culture and Identity', 'H580/01'], ['Component 2 — Researching and Understanding Social Inequalities', 'H580/02'], ['Component 3 — Debates in Contemporary Society', 'H580/03']]),
+  ocr('Law',                 'OCR', 'alevel', [['Component 1 — The Legal System and Criminal Law', 'H418/01'], ['Component 2 — Law Making and the Law of Tort', 'H418/02'], ['Component 3 or 4 — The Nature of Law, with Human Rights or Contract', 'H418/03', 'H418/04']]),
   /* OCR prints A-level History's units as one range per sitting. */
   ocr('History',             'OCR', 'alevel', [['Unit 1 — British Period Study and Enquiry', 'Y101-Y113'], ['Unit 2 — Non-British Period Study', 'Y201-Y224'], ['Unit 3 — Thematic Study and Historical Interpretations', 'Y301-Y321']]),
   ocr('Biology',             'OCR A', 'alevel', [['Paper 1 — Biological Processes', 'H420/01'], ['Paper 2 — Biological Diversity', 'H420/02'], ['Paper 3 — Unified Biology', 'H420/03']]),
@@ -158,6 +160,7 @@ const SPECS = [
    * are B's themes and the 2026 config used B's component names. */
   eduqas('Psychology',       'Eduqas', 'alevel', [['Component 1 — Psychology: Past to Present', 'A290U10-1'], ['Component 2 — Psychology: Investigating Behaviour', 'A290U20-1'], ['Component 3 — Psychology: Implications in the Real World', 'A290U30-1']]),
   eduqas('Sociology',        'Eduqas', 'alevel', [['Component 1 — Socialisation and Culture', 'A200U10-1'], ['Component 2 — Methods of Sociological Enquiry', 'A200U20-1'], ['Component 3 — Power and Stratification', 'A200U30-1']]),
+  eduqas('Law',              'Eduqas', 'alevel', [['Component 1 — The Nature of Law and the Legal System', 'A150U10-1'], ['Component 2 — Substantive Law in Practice', 'A150U20-1'], ['Component 3 — Perspectives on Substantive Law', 'A150U30-1']]),
   eduqas('Geography',        'Eduqas', 'alevel', [['Component 1 — Changing Landscapes & Changing Places', 'A110U10-1'], ['Component 2 — Global Systems & Global Governance', 'A110U20-1'], ['Component 3 — Contemporary Themes', 'A110U30-1']]),
   eduqas('Biology',          'Eduqas', 'alevel', [['Component 1 — Energy for Life', 'A400U10-1'], ['Component 2 — Continuity of Life', 'A400U20-1'], ['Component 3 — Requirements for Life', 'A400U30-1']]),
   eduqas('Chemistry',        'Eduqas', 'alevel', [['Component 1 — Physical and Inorganic Chemistry', 'A410U10-1'], ['Component 2 — Organic Chemistry and Analysis', 'A410U20-1'], ['Component 3 — Chemistry in Practice', 'A410U30-1']]),

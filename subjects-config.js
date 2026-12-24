@@ -22,6 +22,7 @@
     { name: 'History',             emoji: '📜' },
     { name: 'Psychology',          emoji: '🧠' },
     { name: 'Sociology',           emoji: '👥' },
+    { name: 'Law',                 emoji: '⚖️' },
     { name: 'Religious Studies',   emoji: '🕊️' },
     { name: 'French',              emoji: '🇫🇷' },
     { name: 'German',              emoji: '🇩🇪' },
@@ -52,6 +53,8 @@
     // Add a board here only when its content is built.
     'Psychology':          ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
+    // A-level only: AQA is 7162, OCR is H418, Eduqas is A150.
+    'Law':                 ['AQA', 'OCR', 'Eduqas'],
     // AQA is 7138 and OCR is H436 (first exams 2028). AQA 2027 (7132) and OCR 2027
     // (H431) are the old courses, last sat in summer 2027: remove them after that.
     // GCSE: AQA is 8132, Edexcel is 1BS0, OCR is J204, Eduqas is C510.

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.4 — Non-fatal Offences</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Non-fatal Offences</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 1 (spec section 3.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need five <strong>non-fatal offences</strong>, from the least to the most serious: <strong>assault</strong>, <strong>battery</strong>, <strong>section 47</strong>, <strong>section 20</strong> and <strong>section 18</strong>. For each, learn the actus reus, the mens rea, the cases and the maximum sentence.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The ladder of non-fatal offences" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="law_nfo" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3730a3"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Assault</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Fear of</text><text x="67.6" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">force</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="208.79999999999998" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Battery</text><text x="208.79999999999998" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Unlawful</text><text x="208.79999999999998" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">force</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_nfo)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Section 47</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Actual bodily</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">harm</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_nfo)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Section 20</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Wound or GBH,</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">reckless</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_nfo)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Section 18</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Wound or GBH,</text><text x="632.4" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">intent</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_nfo)"/>
+</svg></div>
+
+<h2>1. The five offences at a glance</h2>
+
+<table>
+    <tr><th>Offence</th><th>Actus reus</th><th>Mens rea</th><th>Maximum</th></tr>
+    <tr><td><strong>Assault</strong></td><td>Causing V to fear <strong>immediate</strong> unlawful force</td><td>Intent or recklessness as to that fear</td><td>6 months</td></tr>
+    <tr><td><strong>Battery</strong></td><td>Applying <strong>unlawful force</strong></td><td>Intent or recklessness as to force</td><td>6 months</td></tr>
+    <tr><td><strong>Section 47</strong></td><td>Assault or battery that causes <strong>ABH</strong></td><td>Mens rea of assault or battery <strong>only</strong></td><td>5 years</td></tr>
+    <tr><td><strong>Section 20</strong></td><td><strong>Wound</strong> or <strong>GBH</strong></td><td>Intent or recklessness as to <strong>some harm</strong></td><td>5 years</td></tr>
+    <tr><td><strong>Section 18</strong></td><td><strong>Wound</strong> or <strong>GBH</strong></td><td><strong>Intent</strong> to cause GBH, or to resist arrest</td><td>Life</td></tr>
+</table>
+
+<p>The first two are common law offences, charged under <strong>section 39 of the Criminal Justice Act 1988</strong>. The other three are in the <strong>Offences Against the Person Act 1861</strong>. Recklessness is always <strong>subjective</strong>: D must see the risk.</p>
+
+<h2>2. Assault</h2>
+
+<p>V must <strong>expect</strong> force. There is no need for a touch.</p>
+
+<table>
+    <tr><th>Point</th><th>Case</th></tr>
+    <tr><td>Words alone can be enough</td><td><strong>R v Constanza (1997)</strong>: letters</td></tr>
+    <tr><td><strong>Silence</strong> can be enough</td><td><strong>R v Ireland (1997)</strong>: phone calls</td></tr>
+    <tr><td>Words can <strong>cancel</strong> a threat</td><td><strong>Tuberville v Savage (1669)</strong></td></tr>
+    <tr><td>"Immediate" is read widely</td><td><strong>Smith v Chief Superintendent of Woking (1983)</strong>: a man looking through a window at night</td></tr>
+</table>
+
+<p>If V is asleep or doesn't notice the threat, there is no assault.</p>
+
+<h2>3. Battery</h2>
+
+<ul>
+    <li>The <strong>slightest touch</strong> can be enough. No injury is needed.</li>
+    <li>People accept <strong>normal contact</strong> in daily life, such as in a crowd. In <strong>Collins v Wilcock (1984)</strong>, an officer who held a woman's arm without arresting her went too far.</li>
+    <li>Touching <strong>clothes</strong> counts (<strong>R v Thomas, 1985</strong>).</li>
+    <li>Force can be <strong>indirect</strong>. In <strong>DPP v K (1990)</strong>, a boy put acid in a hand dryer. In <strong>Haystead v DPP (2000)</strong>, a man hit a woman, who dropped a baby.</li>
+    <li>A battery can be a <strong>continuing act</strong> (<strong>Fagan v MPC, 1969</strong>).</li>
+</ul>
+
+<h2>4. Section 47: actual bodily harm</h2>
+
+<div class="definition">
+    <strong>Actual bodily harm (ABH)</strong> is harm that is more than trivial.
+</div>
+
+<ol>
+    <li>There must be an <strong>assault or battery</strong>.</li>
+    <li>It must <strong>cause</strong> the harm.</li>
+</ol>
+
+<p>ABH includes:</p>
+
+<ul>
+    <li>bruises, small fractures and broken teeth</li>
+    <li>loss of consciousness (<strong>T v DPP, 2003</strong>)</li>
+    <li>a <strong>psychiatric illness</strong>, but not only fear or distress (<strong>R v Chan-Fook, 1994</strong>)</li>
+    <li>cutting off a large amount of <strong>hair</strong> (<strong>DPP v Smith, 2006</strong>).</li>
+</ul>
+
+<p><strong>Mens rea:</strong> D needs only the mens rea of the assault or battery. In <strong>R v Savage (1991)</strong>, D meant to throw beer over V. The glass broke and cut V. It did not matter that D had not foreseen an injury.</p>
+
+<h2>5. Section 20: wounding or inflicting GBH</h2>
+
+<div class="definition">
+    A <strong>wound</strong> breaks <strong>both layers</strong> of the skin (<strong>C v Eisenhower, 1983</strong>).
+</div>
+
+<div class="definition">
+    <strong>Grievous bodily harm (GBH)</strong> means <strong>really serious</strong> harm (<strong>DPP v Smith, 1961</strong>).
+</div>
+
+<table>
+    <tr><th>Point</th><th>Case</th></tr>
+    <tr><td>V's <strong>age and health</strong> matter</td><td><strong>R v Bollom (2004)</strong></td></tr>
+    <tr><td>Serious <strong>psychiatric</strong> injury can be GBH</td><td><strong>R v Burstow (1997)</strong></td></tr>
+    <tr><td>Passing on a serious <strong>disease</strong> can be GBH</td><td><strong>R v Dica (2004)</strong></td></tr>
+    <tr><td>"Inflict" means much the same as "cause"</td><td><strong>Burstow</strong></td></tr>
+</table>
+
+<p><strong>Mens rea:</strong> the word is "maliciously". D must intend or be reckless as to <strong>some harm</strong>. D need not foresee <strong>serious</strong> harm (<strong>R v Mowatt, 1968</strong>).</p>
+
+<h2>6. Section 18: with intent</h2>
+
+<p>The harm is the same as for section 20. The difference is the <strong>mens rea</strong>. D must have a <strong>specific intent</strong>:</p>
+
+<ul>
+    <li>to cause <strong>GBH</strong>, or</li>
+    <li>to <strong>resist or prevent arrest</strong> (with at least recklessness as to some harm).</li>
+</ul>
+
+<p>Signs of intent include planning, choosing a weapon, repeated blows and threats.</p>
+
+<h2>7. How to choose the right offence</h2>
+
+<ol>
+    <li>What is the <strong>injury</strong>? None, ABH, wound or GBH?</li>
+    <li>What did D <strong>intend or foresee</strong>?</li>
+</ol>
+
+<table>
+    <tr><th>Injury</th><th>D intended GBH</th><th>D foresaw some harm</th><th>D foresaw only force</th></tr>
+    <tr><td><strong>GBH or wound</strong></td><td>Section 18</td><td>Section 20</td><td>Section 47</td></tr>
+    <tr><td><strong>ABH</strong></td><td>Attempted section 18</td><td>Section 47</td><td>Section 47</td></tr>
+    <tr><td><strong>None</strong></td><td>Attempted section 18</td><td>Battery</td><td>Battery</td></tr>
+</table>
+
+<h2>8. Should the law be reformed?</h2>
+
+<table>
+    <tr><th>Problem</th><th>Example</th></tr>
+    <tr><td><strong>Old language</strong></td><td>"Grievous", "maliciously", "inflict"</td></tr>
+    <tr><td><strong>Illogical sentences</strong></td><td>Sections 47 and 20 have the same maximum, although the harm differs</td></tr>
+    <tr><td><strong>Mens rea doesn't match the harm</strong></td><td>In section 47, D need not foresee any harm</td></tr>
+    <tr><td><strong>Wounds</strong></td><td>A small cut can be a wound under section 18 or 20</td></tr>
+    <tr><td><strong>"Assault"</strong> has two meanings</td><td>Fear of force, or a general word for both offences</td></tr>
+</table>
+
+<p>The <strong>Law Commission</strong> (1993 and 2015) and the <strong>Home Office</strong> (1998) suggested new offences. These would be graded by the injury and by what D intended or foresaw. Parliament hasn't passed them. It has made some separate offences, such as <strong>strangulation</strong> in the Domestic Abuse Act 2021.</p>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Cal throws a bottle to scare Dee. He sees that it might bruise her. It cuts her face, and she needs 20 stitches.</em></p>
+
+<div class="answer">
+    <p>Dee's cut has broken both layers of her skin, so it is a wound under Eisenhower. It may also be GBH if it leaves a serious scar. For section 18, the prosecution would have to prove that Cal intended to cause really serious harm, but he meant only to scare her. Section 20 is a better fit. Mowatt says that D must foresee some harm, not serious harm, and Cal saw that she might be bruised. He is therefore likely to be guilty of wounding under section 20. If that failed, section 47 could be used, because he was at least reckless as to unlawful force.</p>
+</div>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Saying that assault needs a <strong>touch</strong>. That is battery.</li>
+    <li>Saying that section 20 needs foresight of <strong>serious</strong> harm.</li>
+    <li>Calling a bruise or internal bleeding a <strong>wound</strong>.</li>
+    <li>Mixing up the two cases called DPP v Smith: <strong>1961</strong> on GBH, <strong>2006</strong> on hair.</li>
+    <li>Starting with the defences and not the offence.</li>
+</ul>
+
+<div class="exam-tip">Start with the most serious offence that the <strong>injury</strong> could support, then go down the ladder until the mens rea fits.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define all five offences with their mens rea?</li>
+    <li>Can you explain ABH, a wound and GBH, with cases?</li>
+    <li>Can you explain why Savage matters?</li>
+    <li>Can you say how section 18 differs from section 20?</li>
+    <li>Can you give four criticisms of the 1861 Act?</li>
+</ul>
+
+</div>
+</body>
+</html>

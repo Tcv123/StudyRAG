@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 4.5 — Defences and Remedies in Tort</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.5 Defences and Remedies in Tort</h1>
+<p class="spec-ref">OCR A-level Law (H418) &mdash; H418/02 Section B</p>
+
+<h2>What this topic covers</h2>
+
+<p>When C has proved a tort, two questions remain. Does D have a <strong>defence</strong>? If not, what <strong>remedy</strong> will C get? The main defences are <strong>contributory negligence</strong> and <strong>volenti</strong>. The main remedies are <strong>damages</strong> and <strong>injunctions</strong>.</p>
+
+<h2>1. Contributory negligence</h2>
+
+<div class="definition">
+    <strong>Contributory negligence</strong> means that C did not take reasonable care for their <strong>own</strong> safety, and this contributed to the damage.
+</div>
+
+<p>It is a <strong>partial</strong> defence under the <strong>Law Reform (Contributory Negligence) Act 1945</strong>. The judge reduces damages by a percentage that is <strong>just and equitable</strong>.</p>
+
+<table>
+    <tr><th>Case</th><th>Facts</th><th>Result</th></tr>
+    <tr><td><strong>Froom v Butcher (1976)</strong></td><td>No seat belt</td><td>Usually 25 per cent if it would have <strong>prevented</strong> the injury, 15 per cent if it would have made it <strong>less severe</strong>, nothing if it made <strong>no difference</strong></td></tr>
+    <tr><td><strong>Sayers v Harlow UDC (1958)</strong></td><td>Climbed out of a locked toilet</td><td>25 per cent</td></tr>
+    <tr><td><strong>Jones v Livox Quarries (1952)</strong></td><td>Rode on the back of a vehicle</td><td>20 per cent</td></tr>
+    <tr><td><strong>O'Connell v Jackson (1972)</strong></td><td>No helmet on a moped</td><td>15 per cent</td></tr>
+    <tr><td><strong>Jackson v Murray (2015)</strong></td><td>A girl of 13 ran out in front of a van</td><td>50 per cent</td></tr>
+</table>
+
+<p><strong>Children</strong> are judged by what is reasonable for their age. In <strong>Yachuk v Oliver Blais (1949)</strong>, a boy of nine who was burned by petrol was not at fault.</p>
+
+<p>There must be a <strong>link</strong> between C's carelessness and the injury. A cyclist's missing helmet does not matter if the only injury is a broken leg.</p>
+
+<h2>2. Volenti non fit injuria</h2>
+
+<div class="definition">
+    <strong>Volenti</strong> means that no wrong is done to a person who <strong>consents</strong> to the risk. It is a <strong>complete</strong> defence.
+</div>
+
+<p>D must prove that C:</p>
+
+<ol>
+    <li><strong>knew</strong> the exact nature and extent of the risk, and</li>
+    <li><strong>freely</strong> accepted it.</li>
+</ol>
+
+<table>
+    <tr><th>Situation</th><th>Case</th><th>Result</th></tr>
+    <tr><td><strong>Work</strong></td><td><strong>Smith v Baker (1891)</strong></td><td>Failed. Knowing isn't the same as agreeing.</td></tr>
+    <tr><td><strong>Work, breaking clear rules</strong></td><td><strong>ICI v Shatwell (1965)</strong></td><td>Succeeded</td></tr>
+    <tr><td><strong>Rescuers</strong></td><td><strong>Haynes v Harwood (1935)</strong>, <strong>Baker v Hopkins (1959)</strong></td><td>Failed. They act from duty.</td></tr>
+    <tr><td><strong>Sport</strong></td><td><strong>Smoldon v Whitworth (1997)</strong></td><td>Failed. A player accepts normal risks, but not a referee's breach of duty.</td></tr>
+    <tr><td><strong>Lift from a drunk driver</strong></td><td><strong>Road Traffic Act 1988, section 149</strong></td><td>Not available. Contributory negligence may apply.</td></tr>
+</table>
+
+<p>A business can't avoid liability for <strong>death or injury</strong> caused by negligence by asking C to sign a form.</p>
+
+<h2>3. Which defence?</h2>
+
+<table>
+    <tr><th></th><th>Contributory negligence</th><th>Volenti</th></tr>
+    <tr><td><strong>Effect</strong></td><td>Reduces damages</td><td>Defeats the claim</td></tr>
+    <tr><td><strong>Focus</strong></td><td>Was C <strong>careless</strong>?</td><td>Did C <strong>agree</strong>?</td></tr>
+    <tr><td><strong>How common?</strong></td><td>Very</td><td>Rare</td></tr>
+</table>
+
+<h2>4. Damages</h2>
+
+<p>The aim is to put C in the position they <strong>would have been in if the tort had not happened</strong>, as far as money can do it.</p>
+
+<h3>Special and general damages</h3>
+
+<table>
+    <tr><th>Special damages</th><th>General damages</th></tr>
+    <tr><td>Exact losses <strong>up to trial</strong></td><td>Can't be worked out exactly</td></tr>
+    <tr><td>Lost earnings so far</td><td><strong>Pain and suffering</strong></td></tr>
+    <tr><td>Medical bills, travel</td><td><strong>Loss of amenity</strong>, such as no longer being able to play a sport</td></tr>
+    <tr><td>Damaged clothes or car</td><td><strong>Future</strong> loss of earnings and cost of care</td></tr>
+</table>
+
+<p>Judges use the <strong>Judicial College Guidelines</strong> for injuries.</p>
+
+<h3>Future losses</h3>
+
+<p><strong>Multiplicand</strong> x <strong>multiplier</strong></p>
+
+<ul>
+    <li><strong>Multiplicand:</strong> C's yearly loss after tax.</li>
+    <li><strong>Multiplier:</strong> based on the number of years, but lower because C gets the money early.</li>
+</ul>
+
+<div class="answer">
+    <p>Worked example. C loses £20,000 a year, and the multiplier is 15. The award for future earnings is £20,000 x 15 = £300,000.</p>
+</div>
+
+<h3>How is it paid?</h3>
+
+<ul>
+    <li><strong>Lump sum:</strong> one payment. It is simple and final, but the future may turn out differently.</li>
+    <li><strong>Periodical payments:</strong> regular payments, often for life. A court can order these under the <strong>Courts Act 2003</strong>.</li>
+    <li><strong>Interim payments:</strong> some money before the final decision.</li>
+    <li><strong>Provisional damages:</strong> C can come back if a known risk becomes real.</li>
+</ul>
+
+<h3>Mitigation</h3>
+
+<p>C must take <strong>reasonable steps</strong> to keep losses down, for example by accepting sensible treatment. D has to prove that C failed to do so.</p>
+
+<h3>Other types</h3>
+
+<ul>
+    <li><strong>Nominal:</strong> a small sum when a right was broken but there was no loss.</li>
+    <li><strong>Exemplary:</strong> to punish D. This is rare (<strong>Rookes v Barnard, 1964</strong>).</li>
+</ul>
+
+<h2>5. Injunctions</h2>
+
+<div class="definition">
+    An <strong>injunction</strong> is a court order. A <strong>prohibitory</strong> injunction tells D to stop. A <strong>mandatory</strong> injunction tells D to do something.
+</div>
+
+<p>They are most useful for <strong>nuisance</strong> and <strong>trespass</strong>, where harm continues. They are <strong>discretionary</strong>. The court can refuse one and give damages (<strong>Miller v Jackson, 1977</strong>; <strong>Coventry v Lawrence, 2014</strong>). An injunction can be <strong>partial</strong>, as in <strong>Kennaway v Thompson (1981)</strong>. Breaking one is <strong>contempt of court</strong>.</p>
+
+<h2>6. Evaluation</h2>
+
+<table>
+    <tr><th>Point</th><th>Comment</th></tr>
+    <tr><td><strong>Contributory negligence</strong> is flexible</td><td>But it can greatly reduce the money of a badly injured person</td></tr>
+    <tr><td><strong>Volenti</strong> respects free choice</td><td>But it is all or nothing, so courts avoid it</td></tr>
+    <tr><td><strong>Lump sums</strong> are final</td><td>But they are a guess about the future</td></tr>
+    <tr><td><strong>Pain</strong> is hard to value</td><td>Guidelines give consistency</td></tr>
+    <tr><td>The <strong>bereavement</strong> award is fixed by statute</td><td>Many people think that it is too low and reaches too few relatives</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 20-mark "advise" question.</p>
+
+<p><em>Jay cycles at night without lights and is hit by Kim, who is speeding. He loses £12,000 in wages, refuses physiotherapy, and can't play football again.</em></p>
+
+<div class="answer">
+    <p>Kim is liable, but Jay's damages will be reduced under the 1945 Act. Riding without lights was careless, and it helped to cause the crash, because Kim could not see him. The judge will choose a just percentage. Jay can claim £12,000 as special damages. General damages will cover his pain and suffering, and loss of amenity because he can no longer play football. However, he refused treatment that his doctor had advised. If Kim proves that this was unreasonable, he will not recover for the harm that physiotherapy would have prevented. Volenti would fail, because Jay did not agree to the risk of a speeding driver.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that contributory negligence <strong>defeats</strong> a claim.</li>
+    <li>Reducing damages where C's carelessness had <strong>nothing to do</strong> with the injury.</li>
+    <li>Saying that signing a form is always <strong>volenti</strong>.</li>
+    <li>Mixing up <strong>special</strong> and <strong>general</strong> damages.</li>
+    <li>Forgetting <strong>mitigation</strong>.</li>
+</ul>
+
+<div class="exam-tip">Always link the facts to a <strong>head of damage</strong>. "She can no longer play the piano" means loss of amenity. "He missed six weeks of work" means special damages.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain contributory negligence, with three cases?</li>
+    <li>Can you give two cases where volenti failed and one where it worked?</li>
+    <li>Can you define special and general damages?</li>
+    <li>Can you work out future loss from a multiplicand and a multiplier?</li>
+    <li>Can you explain three types of injunction?</li>
+</ul>
+
+</div>
+</body>
+</html>

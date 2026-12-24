@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.4 — Judicial Precedent</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Judicial Precedent</h1>
+<p class="spec-ref">OCR A-level Law (H418) &mdash; H418/02 Section A</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how precedent works, the hierarchy of the courts, how judges can avoid a precedent, whether judges make law, and the advantages and disadvantages of the system.</p>
+
+<h2>1. The basic idea</h2>
+
+<div class="definition">
+    <strong>Judicial precedent</strong> means that courts follow the legal reasoning in earlier decisions.
+</div>
+
+<p>It is based on <strong>stare decisis</strong>, "stand by what has been decided". For it to work, you need three things:</p>
+
+<ol>
+    <li>a <strong>hierarchy</strong> of courts</li>
+    <li>accurate <strong>law reports</strong></li>
+    <li>a way to find the <strong>ratio decidendi</strong>.</li>
+</ol>
+
+<table>
+    <tr><th>Part of a judgment</th><th>Meaning</th><th>Is it binding?</th></tr>
+    <tr><td><strong>Ratio decidendi</strong></td><td>The legal reason for the decision</td><td>Yes, on lower courts</td></tr>
+    <tr><td><strong>Obiter dicta</strong></td><td>Other comments, "things said by the way"</td><td>No, but it can be persuasive</td></tr>
+</table>
+
+<h3>An example of obiter</h3>
+
+<p>In <strong>R v Howe (1987)</strong>, the House of Lords decided that duress is not a defence to murder. That was the ratio. The judges also said that it should not be a defence to <strong>attempted</strong> murder. That was obiter, because nobody in the case was charged with it. In <strong>R v Gotts (1992)</strong>, the Court of Appeal followed the comment.</p>
+
+<h2>2. Types of precedent</h2>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Original</strong></td><td>A new point of law</td><td><strong>Hunter v Canary Wharf (1997)</strong> on blocked television signals</td></tr>
+    <tr><td><strong>Binding</strong></td><td>From a higher court, on similar facts</td><td>A Supreme Court ratio in the High Court</td></tr>
+    <tr><td><strong>Persuasive</strong></td><td>May be followed</td><td>Privy Council, obiter, dissents, courts abroad</td></tr>
+</table>
+
+<h2>3. The hierarchy</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The court hierarchy for precedent" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="law_courts" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3730a3"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Supreme Court</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Binds all</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">courts below</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Court of Appeal</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Binds itself, with</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">exceptions</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_courts)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">High Court</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Binds lower</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">courts</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_courts)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Lower courts</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Bind</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">nobody</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_courts)"/>
+</svg></div>
+
+<table>
+    <tr><th>Court</th><th>Bound by</th><th>Binds</th></tr>
+    <tr><td><strong>Supreme Court</strong></td><td>Not by itself</td><td>All courts below</td></tr>
+    <tr><td><strong>Court of Appeal</strong></td><td>The Supreme Court and usually itself</td><td>The High Court and below</td></tr>
+    <tr><td><strong>High Court</strong></td><td>The Supreme Court and Court of Appeal</td><td>Lower courts</td></tr>
+    <tr><td><strong>Crown Court, County Court, magistrates</strong></td><td>All higher courts</td><td>Nobody</td></tr>
+</table>
+
+<p>The <strong>Privy Council</strong> is only persuasive. But in <strong>Willers v Joyce (No 2) (2016)</strong>, it was said that the Privy Council can direct that its decision represents the law of England and Wales.</p>
+
+<p>Under section 2 of the <strong>Human Rights Act 1998</strong>, courts must <strong>take into account</strong> decisions of the European Court of Human Rights.</p>
+
+<h2>4. The Supreme Court and the Practice Statement</h2>
+
+<p>In <strong>London Street Tramways v LCC (1898)</strong>, the House of Lords said that it was bound by its own decisions. The <strong>Practice Statement 1966</strong> changed this. The House could depart from an earlier decision "when it appears right to do so". <strong>Austin v Southwark LBC (2010)</strong> confirmed that it applies to the Supreme Court.</p>
+
+<table>
+    <tr><th>Case</th><th>What changed</th></tr>
+    <tr><td><strong>BRB v Herrington (1972)</strong></td><td>Child trespassers were owed a duty, departing from Addie v Dumbreck (1929)</td></tr>
+    <tr><td><strong>R v Shivpuri (1986)</strong></td><td>Attempting the impossible, overruling Anderton v Ryan after only a year</td></tr>
+    <tr><td><strong>Knauer v MoJ (2016)</strong></td><td>How damages for future loss after a death are worked out</td></tr>
+</table>
+
+<p>It is used <strong>sparingly</strong>, because people rely on settled law, above all in contracts, property and crime.</p>
+
+<h2>5. The Court of Appeal</h2>
+
+<p>It must follow its own decisions, but <strong>Young v Bristol Aeroplane Co (1944)</strong> gives three exceptions:</p>
+
+<ol>
+    <li>There are <strong>two conflicting</strong> Court of Appeal decisions.</li>
+    <li>A later <strong>Supreme Court</strong> decision overrules it.</li>
+    <li>The decision was made <strong>per incuriam</strong> (in error, for example because an Act was missed).</li>
+</ol>
+
+<p>The <strong>Criminal Division</strong> has a little more freedom, because liberty is at stake (<strong>R v Taylor, 1950</strong>).</p>
+
+<p><strong>Lord Denning</strong> argued that the Court of Appeal should be free to depart from its own decisions. The House of Lords rejected this in <strong>Davis v Johnson (1979)</strong>.</p>
+
+<h2>6. Ways to avoid a precedent</h2>
+
+<table>
+    <tr><th>Method</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Distinguishing</strong></td><td>The material facts are different</td><td><strong>Merritt v Merritt (1970)</strong> was distinguished from <strong>Balfour v Balfour (1919)</strong> because the couple had separated</td></tr>
+    <tr><td><strong>Overruling</strong></td><td>A court in a later case says that an earlier decision was wrong</td><td><strong>R v Shivpuri</strong> overruled <strong>Anderton v Ryan</strong></td></tr>
+    <tr><td><strong>Reversing</strong></td><td>A higher court changes the result of the <strong>same</strong> case on appeal</td><td>The Court of Appeal decides for the other side</td></tr>
+</table>
+
+<h2>7. Do judges make law?</h2>
+
+<table>
+    <tr><th>Yes</th><th>No, or only within limits</th></tr>
+    <tr><td><strong>Donoghue v Stevenson (1932)</strong> created the neighbour principle</td><td>The old <strong>declaratory theory</strong> says that judges only find the law</td></tr>
+    <tr><td><strong>R v R (1991)</strong> ended a husband's immunity for rape</td><td><strong>C v DPP (1996)</strong>: judges should be slow to act where Parliament has chosen not to</td></tr>
+    <tr><td><strong>R v Jogee (2016)</strong> corrected the law on joint enterprise</td><td>Parliament can <strong>overrule</strong> any decision</td></tr>
+</table>
+
+<h2>8. Advantages and disadvantages</h2>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Certainty:</strong> lawyers can advise clients</td><td><strong>Rigidity:</strong> bad decisions may last</td></tr>
+    <tr><td><strong>Consistency:</strong> like cases are treated alike</td><td><strong>Complexity:</strong> many long judgments, and the ratio may be unclear</td></tr>
+    <tr><td><strong>Precision:</strong> rules are built up from real facts</td><td><strong>Slow growth:</strong> change depends on a case reaching a higher court</td></tr>
+    <tr><td><strong>Flexibility:</strong> distinguishing and the Practice Statement</td><td><strong>Retrospective:</strong> changes apply to past events</td></tr>
+    <tr><td><strong>Saves time:</strong> many cases settle</td><td><strong>Thin distinctions</strong> can confuse the law</td></tr>
+</table>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 12-mark "discuss" question.</p>
+
+<p><em>Discuss the view that judges make law.</em></p>
+
+<div class="answer">
+    <p>R v R shows that judges can change the law in a real sense. For centuries, a husband could not be guilty of raping his wife. The House of Lords ended this rule without any new Act. It is hard to say that the judges were only "finding" the law, because the old rule had been accepted for so long. But their power has limits. In C v DPP, the House of Lords refused to abolish a presumption about children, because Parliament had looked at the subject and left it alone. Judges therefore make law, but usually in small steps, and Parliament can always have the last word.</p>
+</div>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>overruling</strong> (a different case) with <strong>reversing</strong> (the same case).</li>
+    <li>Saying that the Practice Statement applies to the <strong>Court of Appeal</strong>. It doesn't.</li>
+    <li>Saying that obiter is never followed.</li>
+    <li>Saying that Crown Court decisions are binding.</li>
+    <li>Listing cases without saying what each one shows about <strong>precedent</strong>.</li>
+</ul>
+
+<div class="exam-tip">Try to use cases from the areas of law that you study. <strong>Ivey v Genting</strong> and <strong>Barton and Booth</strong> are excellent examples of obiter being followed.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain ratio and obiter, with an example?</li>
+    <li>Can you draw the hierarchy and say who binds whom?</li>
+    <li>Can you explain the Practice Statement and two uses of it?</li>
+    <li>Can you list the Young v Bristol Aeroplane exceptions?</li>
+    <li>Can you argue both sides on whether judges make law?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.4 — Expression and Assembly</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.4 Expression and Assembly</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 3B (spec section 3.5)</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Article 10</strong> protects <strong>freedom of expression</strong>. <strong>Article 11</strong> protects <strong>freedom of peaceful assembly and association</strong>. Both are <strong>qualified</strong> rights, and they often apply together, as in a protest.</p>
+
+<h2>1. Article 10: expression</h2>
+
+<div class="definition">
+    Everyone may <strong>hold</strong> opinions, and <strong>receive</strong> and <strong>share</strong> information and ideas without interference by the state.
+</div>
+
+<p>Expression includes words, art, symbols and actions.</p>
+
+<p><strong>Handyside v UK (1976):</strong> free speech covers not only welcome ideas but also those that <strong>offend, shock or disturb</strong>.</p>
+
+<table>
+    <tr><th>Type of speech</th><th>Protection</th></tr>
+    <tr><td><strong>Political</strong></td><td>Strongest (<strong>Lingens v Austria, 1986</strong>)</td></tr>
+    <tr><td><strong>Artistic</strong></td><td>States have more freedom to set limits (<strong>Müller v Switzerland, 1988</strong>)</td></tr>
+    <tr><td><strong>Commercial</strong></td><td>Weaker</td></tr>
+    <tr><td>Speech that aims to <strong>destroy</strong> the rights of others</td><td>None (Article 17, <strong>Norwood v UK, 2004</strong>)</td></tr>
+</table>
+
+<h3>Limits under Article 10(2)</h3>
+
+<p>A limit must be <strong>prescribed by law</strong>, have a <strong>legitimate aim</strong> and be <strong>necessary in a democratic society</strong>. The aims include national security, preventing crime, the <strong>reputation</strong> or rights of others, and fair trials.</p>
+
+<ul>
+    <li><strong>Sunday Times v UK (1979):</strong> a ban on articles about the drug thalidomide was not necessary.</li>
+    <li><strong>Animal Defenders v UK (2013):</strong> a ban on political adverts on TV was justified, because it stops rich groups from having too much influence.</li>
+    <li><strong>Redmond-Bate v DPP (1999):</strong> the police should not have arrested peaceful preachers because others were angry.</li>
+</ul>
+
+<h2>2. Defamation</h2>
+
+<p>Defamation protects <strong>reputation</strong>. <strong>Libel</strong> is in a lasting form, such as writing. <strong>Slander</strong> is in a passing form, such as speech.</p>
+
+<p>A claimant must show that:</p>
+
+<ol>
+    <li>the statement would <strong>lower</strong> them in the eyes of right-thinking people (<strong>Sim v Stretch, 1936</strong>),</li>
+    <li>it was about <strong>them</strong>,</li>
+    <li>it was <strong>published</strong> to another person, and</li>
+    <li>it caused, or is likely to cause, <strong>serious harm</strong> to their reputation (<strong>section 1, Defamation Act 2013</strong>; <strong>Lachaux, 2019</strong>).</li>
+</ol>
+
+<table>
+    <tr><th>Defence</th><th>Section</th></tr>
+    <tr><td><strong>Truth</strong></td><td>2</td></tr>
+    <tr><td><strong>Honest opinion</strong></td><td>3</td></tr>
+    <tr><td><strong>Public interest</strong>: the writer reasonably believed that publishing was in the public interest</td><td>4 (<strong>Serafin v Malkiewicz, 2020</strong>)</td></tr>
+    <tr><td><strong>Privilege</strong>: for example, words in Parliament or in court</td><td></td></tr>
+</table>
+
+<h2>3. Article 11: assembly and association</h2>
+
+<ul>
+    <li><strong>Assembly</strong> must be <strong>peaceful</strong>. It can be a march or a meeting.</li>
+    <li><strong>Association</strong> means joining with others, as in a trade union. It includes a right <strong>not</strong> to join (<strong>Young, James and Webster v UK, 1981</strong>).</li>
+    <li>The state has a <strong>positive duty</strong> to protect peaceful protesters from others (<strong>Plattform Ärzte v Austria, 1988</strong>).</li>
+</ul>
+
+<h3>Can a protest block a road?</h3>
+
+<table>
+    <tr><th>Case</th><th>Decision</th></tr>
+    <tr><td><strong>DPP v Jones (1999)</strong></td><td>A peaceful assembly can be a reasonable use of the road</td></tr>
+    <tr><td><strong>DPP v Ziegler (2021)</strong></td><td>Even a <strong>deliberate</strong> block may be protected, depending on proportionality</td></tr>
+    <tr><td><strong>DPP v Cuciurean (2022)</strong></td><td>A court need not ask this question again for every offence. For some, Parliament has already struck the balance.</td></tr>
+</table>
+
+<p>Useful factors are the <strong>length</strong> and <strong>place</strong> of the protest, how much <strong>disruption</strong> it caused, whether it was aimed at its <strong>target</strong>, and whether the <strong>police</strong> were told.</p>
+
+<h2>4. Police powers over protest</h2>
+
+<h3>Public Order Act 1986</h3>
+
+<table>
+    <tr><th>Section</th><th>Power</th></tr>
+    <tr><td><strong>11</strong></td><td>Organisers must give <strong>six clear days'</strong> notice of a march</td></tr>
+    <tr><td><strong>12</strong></td><td>Conditions on a <strong>march</strong></td></tr>
+    <tr><td><strong>13</strong></td><td>A <strong>ban</strong> on marches, as a last resort</td></tr>
+    <tr><td><strong>14</strong></td><td>Conditions on an <strong>assembly</strong> of two or more people</td></tr>
+    <tr><td><strong>14A</strong></td><td>A ban on trespassory assemblies of 20 or more people</td></tr>
+</table>
+
+<p>Conditions need a reasonable belief that there may be <strong>serious</strong> public disorder, damage or disruption, or that the aim is to <strong>intimidate</strong>.</p>
+
+<h3>Newer Acts</h3>
+
+<ul>
+    <li><strong>Police, Crime, Sentencing and Courts Act 2022:</strong> conditions about <strong>noise</strong>, and an offence of public nuisance.</li>
+    <li><strong>Public Order Act 2023:</strong> offences such as <strong>locking on</strong> and tunnelling, and orders against individuals.</li>
+    <li><strong>Crime and Policing Act 2026:</strong> police must consider the <strong>combined effect</strong> of repeated protests. There are also offences of hiding your identity in an area chosen by the police, carrying flares at a protest and climbing certain memorials.</li>
+</ul>
+
+<p>In <strong>National Council for Civil Liberties v Home Secretary (2025)</strong>, the Court of Appeal agreed that a minister could not use regulations to define "serious disruption" as anything "more than minor".</p>
+
+<h3>Breach of the peace</h3>
+
+<p>The police can act to stop violence, but only if it is <strong>about to happen</strong> (<strong>R (Laporte) v CC Gloucestershire, 2006</strong>). They should act against the people who <strong>cause</strong> the violence (<strong>Beatty v Gillbanks, 1882</strong>).</p>
+
+<h3>Offences by speakers</h3>
+
+<table>
+    <tr><th>Section of the 1986 Act</th><th>Offence</th></tr>
+    <tr><td><strong>4</strong></td><td>Threatening words that make a person fear violence</td></tr>
+    <tr><td><strong>4A</strong></td><td>Words <strong>meant</strong> to cause harassment, alarm or distress</td></tr>
+    <tr><td><strong>5</strong></td><td>Threatening or abusive words that are <strong>likely</strong> to cause it. "Insulting" was removed in 2014.</td></tr>
+    <tr><td><strong>18</strong></td><td>Stirring up <strong>racial hatred</strong></td></tr>
+</table>
+
+<h2>5. Evaluation</h2>
+
+<table>
+    <tr><th>Rights are well protected</th><th>Rights are at risk</th></tr>
+    <tr><td><strong>Handyside</strong> protects unpopular views</td><td>New offences may stop people from protesting at all</td></tr>
+    <tr><td><strong>Ziegler</strong> made courts weigh the right to protest</td><td><strong>Cuciurean</strong> limited Ziegler</td></tr>
+    <tr><td><strong>Serious harm</strong> test stops small libel claims</td><td>Libel cases still cost a great deal</td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Thirty climate protesters sit on a city road for 90 minutes. They leave a lane free for ambulances. They are arrested for obstructing the highway.</em></p>
+
+<div class="answer">
+    <p>The protest was peaceful, so Articles 10 and 11 apply. The offence under section 137 of the Highways Act 1980 needs an obstruction "without lawful excuse". In Ziegler, the Supreme Court held that a deliberate block can have a lawful excuse if a conviction would not be proportionate. Here, the protest lasted for only 90 minutes, a lane was left free and the police were told. These points help the protesters. On the other hand, the road was busy, one hour's notice was short, and other road users had nothing to do with the cause. A court could decide either way, but the short time and the free lane give the group a good argument.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that speech can be banned because it <strong>offends</strong> someone.</li>
+    <li>Saying that a march needs <strong>permission</strong>. It needs <strong>notice</strong>.</li>
+    <li>Treating Ziegler as a rule that protesters are <strong>always</strong> protected.</li>
+    <li>Forgetting <strong>serious harm</strong> in defamation.</li>
+</ul>
+
+<div class="exam-tip">In protest questions, start with the right (Articles 10 and 11), then the police power, and then ask whether its use was <strong>proportionate</strong>.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Handyside decided?</li>
+    <li>Can you list sections 11 to 14 of the 1986 Act?</li>
+    <li>Can you compare Ziegler and Cuciurean?</li>
+    <li>Can you set out the elements of defamation and its defences?</li>
+    <li>Can you explain when police can act on a breach of the peace?</li>
+</ul>
+
+</div>
+</body>
+</html>

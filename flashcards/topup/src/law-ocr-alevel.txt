@@ -1,0 +1,1155 @@
+deck: Law|OCR|alevel
+# OCR A-level Law (H418).
+# Made by scripts/build-course.js from scripts/courses/law-ocr-alevel/.
+
+## 1.1
+Which two courts first hear most civil cases? ~~ The County Court and the High Court.
+What is the usual limit for a small claim? ~~ £10,000.
+Which track is normally used for a claim worth £15,000? ~~ The fast track.
+Which track is usually used for a claim worth £60,000 that is not complex? ~~ The intermediate track.
+Which track is used for complex claims worth over £100,000? ~~ The multi-track.
+What are the three divisions of the High Court? ~~ King's Bench, Chancery and Family.
+Which division of the High Court hears most contract and tort claims? ~~ The King's Bench Division.
+Which division of the High Court deals with matters such as trusts and company insolvency? ~~ The Chancery Division.
+What does "ADR" stand for? ~~ Alternative dispute resolution.
+What is "negotiation"? ~~ The parties talk to each other to reach an agreement.
+What is "mediation"? ~~ A neutral person helps the parties to reach their own agreement.
+What is "conciliation"? ~~ A neutral person helps and may suggest a solution.
+What is "arbitration"? ~~ A neutral person makes a decision that is binding.
+Which Act governs arbitration? ~~ The Arbitration Act 1996.
+Which body offers conciliation in disputes at work? ~~ ACAS.
+What does a tribunal usually deal with? ~~ Specialist disputes, such as those on employment or benefits.
+What is the standard of proof in a civil case? ~~ On the balance of probabilities.
+What must parties do before they start a claim? ~~ Follow a pre-action protocol and exchange information.
+Which court hears final appeals in civil cases? ~~ The Supreme Court.
+Who usually hears a small claims case? ~~ A District Judge.
+What did Churchill v Merthyr Tydfil CBC (2023) decide? ~~ Courts can order parties to take part in ADR if it is fair to do so.
+What did the Woolf reforms of 1999 introduce? ~~ The Civil Procedure Rules, tracks and active case management by judges.
+What is the "overriding objective" of the Civil Procedure Rules? ~~ To deal with cases justly and at proportionate cost.
+What is "fixed recoverable costs"? ~~ A set amount that the winner can recover from the loser for legal costs.
+What is an advantage of the small claims track? ~~ People can take part without a lawyer.
+What is a disadvantage of using the civil courts? ~~ Cost, delay and stress can put people off.
+What is an advantage of arbitration for businesses? ~~ It is private, and they can choose an expert.
+What is a "Scott v Avery" clause? ~~ A term in a contract that says that disputes will go to arbitration.
+How are tribunals organised since the Tribunals, Courts and Enforcement Act 2007? ~~ A First-tier Tribunal and an Upper Tribunal.
+Which tribunal is outside the unified structure of the 2007 Act? ~~ The Employment Tribunal.
+
+## 1.2
+What did the Criminal Procedure Rules overriding objective require? ~~ That criminal cases are dealt with justly, including being fair to both sides and to victims.
+How long must a jury usually try for a unanimous verdict? ~~ At least 2 hours and 10 minutes before a majority verdict can be accepted.
+What is a conditional discharge? ~~ No punishment is given unless D commits another offence within a set time.
+What is a "summary offence"? ~~ A less serious offence that is tried in the magistrates' court.
+What is an "indictable only" offence? ~~ A serious offence that must be tried in the Crown Court.
+What is a "triable either way" offence? ~~ One that can be tried in the magistrates' court or the Crown Court.
+How many people sit on a jury in the Crown Court? ~~ 12.
+How are jurors chosen? ~~ At random from the electoral register.
+What is the age range for jury service? ~~ 18 to 75.
+How many lay magistrates usually sit together to hear a trial? ~~ Two or three.
+Who advises lay magistrates on the law? ~~ A legal adviser.
+What is a "District Judge (Magistrates' Courts)"? ~~ A legally qualified judge who sits alone in a magistrates' court.
+What is the job of the jury? ~~ To decide on the facts and the verdict.
+What is a "majority verdict"? ~~ A verdict on which at least ten jurors agree.
+What is a "custodial sentence"? ~~ Time in prison or in youth detention.
+What is an "aggravating factor"? ~~ One that makes the offence more serious.
+What is a "mitigating factor"? ~~ One that may lower the sentence.
+What does a "community order" involve? ~~ Requirements such as unpaid work or a curfew.
+What would the Courts and Tribunals Bill, which was still before Parliament in late 2026, do to either way offences? ~~ End the defendant's right to choose a Crown Court trial.
+What is the longest prison sentence that magistrates can give for one either way offence, since November 2024? ~~ 12 months.
+What happens at a "plea before venue" hearing? ~~ D says how they will plead, before the court decides where the trial will be.
+What is an appeal "by way of case stated"? ~~ An appeal on a point of law from the magistrates to the High Court.
+What did Bushell's Case (1670) establish? ~~ Jurors can't be punished for the verdict that they give.
+Which event may lead to a judge-only trial in the Crown Court under the Criminal Justice Act 2003? ~~ A real danger of jury tampering.
+What did research by Professor Cheryl Thomas in 2010 find? ~~ Little evidence that juries as a whole treat defendants unfairly because of race.
+What change to short prison sentences came into force in March 2026 under the Sentencing Act 2026? ~~ Sentences of 12 months or less should usually be suspended.
+How much is a sentence usually reduced for a guilty plea at the first opportunity? ~~ By one third.
+What must courts do with sentencing guidelines? ~~ Follow them, unless it would be against the interests of justice.
+Which aim of sentencing is shown by an order to attend a drug treatment programme? ~~ Rehabilitation.
+Which aim of sentencing is best shown by a very long sentence for a dangerous offender? ~~ Protection of the public.
+
+## 1.3
+What do solicitors mainly do? ~~ Advise clients, write documents and prepare cases.
+What do barristers mainly do? ~~ Speak for clients in court and give expert opinions.
+What are the independent offices called in which many barristers work? ~~ Chambers.
+What is a senior barrister given for excellence called? ~~ King's Counsel.
+Which body regulates solicitors? ~~ The Solicitors Regulation Authority.
+Which body regulates barristers? ~~ The Bar Standards Board.
+Which body represents solicitors? ~~ The Law Society.
+Which body represents barristers? ~~ The Bar Council.
+What is a legal executive? ~~ A lawyer who usually specialises in one area of the law.
+Which body do legal executives belong to? ~~ CILEX.
+What is the "cab rank rule"? ~~ A barrister must normally take a case in their field if they are free.
+What does "judicial independence" mean? ~~ Judges decide cases free from pressure by others.
+Who sits in the Supreme Court? ~~ Justices of the Supreme Court.
+Which judges sit mainly in the Crown Court and the County Court? ~~ Circuit Judges.
+What is a "Recorder"? ~~ A part-time judge.
+Who is the head of the judiciary in England and Wales? ~~ The Lord Chief Justice.
+Which body selects most judges? ~~ The Judicial Appointments Commission.
+Which Act created the Supreme Court and the Judicial Appointments Commission? ~~ The Constitutional Reform Act 2005.
+What is the role of a judge in a civil trial? ~~ To decide on both the facts and the law.
+What does "security of tenure" mean for a judge? ~~ They can't be removed just because the government dislikes a decision.
+How can a new solicitor qualify today? ~~ Through the SQE exams and two years of qualifying work experience.
+What is "pupillage"? ~~ A year of practical training for a barrister.
+What must a person join before being called to the Bar? ~~ An Inn of Court.
+What is needed for a solicitor to appear in the higher courts? ~~ A certificate of advocacy.
+What is "direct access" to barristers? ~~ A client can instruct a barrister without using a solicitor first.
+What did the Legal Services Act 2007 allow? ~~ Alternative Business Structures, with owners who are not lawyers.
+Which body deals with a client's complaint about poor service by a lawyer? ~~ The Legal Ombudsman.
+What did Hall v Simons (2000) decide? ~~ Advocates can be sued for negligence in how they present a case in court.
+How can a judge of the High Court or above be removed? ~~ By the monarch after a vote in both Houses of Parliament.
+Which rule protects judges from being sued for what they do in court? ~~ Judicial immunity.
+
+## 1.4
+What does "access to justice" mean? ~~ People can get legal advice and use the courts when they need to.
+What is "legal aid"? ~~ Help from the state with the cost of legal advice or representation.
+Which body runs legal aid in England and Wales? ~~ The Legal Aid Agency.
+Which Act cut the range of civil legal aid? ~~ The Legal Aid, Sentencing and Punishment of Offenders Act 2012.
+What is a "means test"? ~~ A check on a person's income and savings.
+What is a "merits test" in civil legal aid? ~~ A check on whether the case is strong enough to deserve funding.
+What is the "interests of justice" test used for? ~~ Deciding whether a defendant needs a lawyer in a criminal case.
+What can a suspect at a police station get free of charge? ~~ Legal advice from a solicitor.
+What is a "conditional fee agreement" often called? ~~ No win, no fee.
+What does a "success fee" mean? ~~ An extra amount paid to the lawyer if the case is won.
+What does Citizens Advice do? ~~ Gives free advice on matters such as debt, housing and work.
+What is a "law centre"? ~~ A local charity that gives free legal help to people who need it.
+What does "pro bono" work mean? ~~ Work that lawyers do for free.
+What is a "litigant in person"? ~~ A person who goes to court without a lawyer.
+Which type of case usually still gets legal aid for representation if the person passes the means test? ~~ A serious criminal charge in the Crown Court.
+Which type of civil case is still within legal aid? ~~ A parent's case when a child may be taken into care.
+What is the "duty solicitor"? ~~ A solicitor who is available to help people at police stations or courts.
+Which group can give free legal help to its own members? ~~ Trade unions.
+What did LASPO 2012 do to the rule on which civil cases get legal aid? ~~ It listed the few types of case that are covered, so all others are left out.
+Which type of case was mostly removed from legal aid by LASPO 2012? ~~ Private family disputes without evidence of domestic abuse.
+What is "Exceptional Case Funding"? ~~ Legal aid outside the normal list where human rights would be breached without it.
+Who has to pay the success fee in most conditional fee cases since April 2013? ~~ The winning client, from the damages.
+What is a "damages-based agreement"? ~~ The lawyer is paid a percentage of the damages if the case is won.
+What does "after the event" insurance cover? ~~ The risk of having to pay the other side's costs if the case is lost.
+What is a risk of "no win, no fee" for access to justice? ~~ Lawyers may refuse cases that they think are not likely to win.
+Which article of the European Convention supports legal aid in criminal cases? ~~ Article 6.
+What did Steel and Morris v UK (2005) decide about the "McLibel" case? ~~ Refusing legal aid to two people sued by a huge company was a breach of Article 6.
+What are "advice deserts"? ~~ Areas with few or no legal aid providers.
+Which is an effect of more people going to court without lawyers? ~~ Hearings may take longer, and judges must give more help.
+What is a "McKenzie friend"? ~~ A person who sits with a litigant in person to give support and advice.
+
+## 2.1
+What happened in R v Miller (1983)? ~~ D fell asleep with a cigarette, woke to a fire and did nothing. Creating a danger gave D a duty to act.
+What is the test for oblique intention in R v Woollin? ~~ Death or serious injury was a virtual certainty and D knew this. The jury may then find intention.
+What is a new intervening act? ~~ An event after D's act that is strong and independent enough to break the chain of causation.
+What does Fagan v MPC (1969) show? ~~ An act can continue, so mens rea that comes later can still coincide with the actus reus.
+What does "actus reus" mean? ~~ The guilty act.
+What does "mens rea" mean? ~~ The guilty mind.
+Who has the burden of proof in a criminal trial? ~~ The prosecution.
+What is the standard of proof in a criminal trial? ~~ Beyond reasonable doubt.
+What is an "omission"? ~~ A failure to act.
+What is the general rule on omissions? ~~ There is no liability for failing to act unless there is a duty.
+Which case is an example of a duty to act under a contract? ~~ R v Pittwood (1902).
+Which case shows a duty that comes from a relationship? ~~ R v Gibbins and Proctor (1918).
+What is the "but for" test used to decide? ~~ Factual causation.
+Which case shows that D is not the factual cause if the result would have happened anyway? ~~ R v White (1910).
+What is the "thin skull rule"? ~~ D must take the victim as they find them.
+Which case is about the thin skull rule and a victim who refused a blood transfusion? ~~ R v Blaue (1975).
+What is "direct intention"? ~~ The result is D's aim or purpose.
+Which case gives the test for oblique (indirect) intention? ~~ R v Woollin (1998).
+What is "subjective recklessness"? ~~ D knows that there is a risk and goes ahead without good reason.
+Which case is linked with subjective recklessness? ~~ R v Cunningham (1957).
+What is "transferred malice"? ~~ D means to harm one person but harms another.
+Which case is an example of transferred malice? ~~ R v Latimer (1886).
+What is a "strict liability" offence? ~~ One that needs no mens rea for at least one part of the actus reus.
+Which is a typical strict liability offence? ~~ Selling food that is unfit for people to eat.
+Which case set out the presumption that mens rea is needed unless Parliament shows otherwise? ~~ Sweet v Parsley (1970).
+Which factor from Gammon v AG of Hong Kong (1985) supports strict liability? ~~ The offence deals with an issue of public safety.
+What did R v Hughes (2013) say about causing death by driving while uninsured? ~~ There must be some fault in the driving that contributed to the death.
+In R v Pagett (1983), D used a girl as a shield and fired at police, who fired back and killed her. What was decided? ~~ D caused the death, as the police response was a natural result of D's act.
+In R v Kimsey (1996), what did the court say about the cause of death? ~~ It must be more than slight or trifling.
+In Thabo Meli v R (1954), the victim was hit, thought to be dead and rolled over a cliff, where he died. What principle was used? ~~ The events were one series of acts, so mens rea at one stage was enough.
+
+## 2.2
+What is the actus reus of murder? ~~ Unlawful killing of a person under the King's peace.
+What is the mens rea of murder called? ~~ Malice aforethought.
+What does the mens rea of murder require? ~~ Intention to kill or to cause grievous bodily harm.
+Which case confirms that intention to cause serious harm is enough for murder? ~~ R v Vickers (1957).
+What sentence must be given for murder? ~~ Life imprisonment.
+What is "voluntary manslaughter"? ~~ A killing with the mens rea of murder but with a partial defence.
+Which two partial defences to murder are most often studied? ~~ Loss of control and diminished responsibility.
+Which Act contains the defence of loss of control? ~~ The Coroners and Justice Act 2009.
+Which old defence did loss of control replace? ~~ Provocation.
+What are the three parts of loss of control? ~~ Loss of self-control, a qualifying trigger and the normal person test.
+What are the two "qualifying triggers"? ~~ Fear of serious violence, and things done or said that cause a justified sense of being seriously wronged.
+Which Act contains the modern definition of diminished responsibility? ~~ Homicide Act 1957, section 2, as changed in 2009.
+What must diminished responsibility arise from? ~~ A recognised medical condition.
+What is the effect of a successful partial defence? ~~ Murder is reduced to manslaughter.
+Who has the burden of proving diminished responsibility? ~~ The defence, on the balance of probabilities.
+What must the prosecution do once there is enough evidence of loss of control? ~~ Disprove it beyond reasonable doubt.
+When is a person legally dead? ~~ When the brain stem has stopped working.
+What does "under the King's peace" exclude? ~~ Killing an enemy in the course of war.
+What does "loss of self-control" mean, following R v Jewell (2014)? ~~ Loss of the ability to act with considered judgement or normal reasoning.
+Which defendant can't use loss of control? ~~ One who acted in a "considered desire for revenge".
+What does the "normal person" test ask? ~~ Whether a person of D's age and sex with normal tolerance might have reacted in the same or a similar way.
+Which three abilities are relevant to diminished responsibility? ~~ To understand one's conduct, to form a rational judgement and to exercise self-control.
+What did R v Golds (2016) decide on the word "substantially"? ~~ It is an ordinary word, and if explained, it means "important or weighty".
+Which condition was accepted in R v Ahluwalia (1992) as a basis for diminished responsibility? ~~ Battered woman's syndrome.
+What must the medical condition do in a diminished responsibility case? ~~ Provide an explanation for D's acts, as a significant cause.
+Why did many people think that the old defence of provocation was unfair to abused women? ~~ It needed a sudden loss of control, but fear and despair can build up slowly.
+What was decided in R v Hatter (2013) about the end of a relationship? ~~ It will not normally be a trigger that is of an extremely grave character.
+In R v Clinton (2012), what did the Court of Appeal say about sexual infidelity? ~~ It can't be a trigger alone, but it may be considered as part of the context.
+In R v Dawes (2013), what did the court say about a defendant who starts the trouble? ~~ The trigger fails only if D incited V's reaction as an excuse to use violence.
+In R v Wood (2008), what might allow alcohol to support diminished responsibility? ~~ Alcohol dependency syndrome that affects D's mental state.
+
+## 2.3
+What happened in R v Adomako (1994)? ~~ An anaesthetist did not notice that a patient's oxygen tube was loose. The case set the test for gross negligence manslaughter.
+What does R v Church (1965) decide? ~~ An act is dangerous if a sober and reasonable person would see a risk of some harm.
+What does DPP v Newbury and Jones (1976) decide? ~~ D needs only the mens rea of the unlawful act and need not know that it is dangerous.
+What does R v Kennedy (No 2) (2007) decide? ~~ A user's free and informed choice to inject a drug breaks the chain of causation from the supplier.
+What does R v Evans (2009) decide? ~~ A person who helps to create a danger to life has a duty to take reasonable steps to help.
+What does R v Rose (2017) decide? ~~ The risk of death must be serious and obvious from what D knew at the time.
+What does R v Broughton (2020) decide? ~~ It must be proved that D's breach caused the death, so help must have been able to save V.
+What does R v Mitchell (1983) decide? ~~ The unlawful act need not touch the person who dies.
+What is "involuntary manslaughter"? ~~ An unlawful killing without the intention needed for murder.
+What are the two main types of involuntary manslaughter? ~~ Unlawful act and gross negligence.
+What is unlawful act manslaughter also called? ~~ Constructive manslaughter.
+What is the first thing that must be proved for unlawful act manslaughter? ~~ D did an unlawful act, which must be a crime.
+What does "dangerous" mean in unlawful act manslaughter? ~~ A sober and reasonable person would see a risk of some harm.
+Which case set the test for a "dangerous" act? ~~ R v Church (1965).
+Which case says that an omission is not enough for unlawful act manslaughter? ~~ R v Lowe (1973).
+What mens rea does unlawful act manslaughter need? ~~ Only the mens rea of the unlawful act.
+Which case is the leading authority on gross negligence manslaughter? ~~ R v Adomako (1994).
+What was the job of the defendant in R v Adomako? ~~ Anaesthetist.
+What must exist between D and V for gross negligence manslaughter? ~~ A duty of care.
+What must the risk be in gross negligence manslaughter? ~~ A serious and obvious risk of death.
+Who decides whether negligence was "gross"? ~~ The jury.
+What is the maximum sentence for manslaughter? ~~ Life imprisonment.
+Which type of manslaughter can be committed by an omission? ~~ Gross negligence manslaughter.
+What does "duty of care" in gross negligence manslaughter follow? ~~ The ordinary principles of negligence in tort.
+What did DPP v Newbury and Jones (1976) decide? ~~ D need not know that the act was dangerous.
+Why is "ordinary" negligence not enough for manslaughter? ~~ The conduct must be so bad that it deserves criminal punishment.
+Which body can be charged under the Corporate Manslaughter and Corporate Homicide Act 2007? ~~ A company whose management causes a death through a gross breach of duty.
+In R v Dawson (1985), robbers with a fake gun frightened a man with a weak heart, who died. Why were the convictions quashed? ~~ A reasonable person would not have known of his weak heart, so no physical harm was foreseeable.
+In R v Watson (1989), burglars entered the home of an 87-year-old man, who later died of a heart attack. Why was the burglary dangerous? ~~ His age and weakness became clear to them during the burglary.
+In R v Singh (1999), who was found to owe a duty? ~~ A landlord's agent whose tenants died from a faulty gas fire.
+
+## 2.4
+What happened in R v Ireland (1997)? ~~ Silent phone calls caused psychiatric illness. Silence can be an assault if V fears immediate force.
+What does Tuberville v Savage (1669) show? ~~ Words can cancel a threat, so there is no assault.
+What does R v Savage (1991) decide? ~~ Section 47 needs only the mens rea of assault or battery. D need not foresee injury.
+What does R v Mowatt (1968) decide? ~~ For section 20, D must foresee some harm, but not serious harm.
+What does C v Eisenhower (1983) decide? ~~ A wound must break both layers of the skin. Internal bleeding is not enough.
+What does R v Burstow (1997) decide? ~~ Serious psychiatric injury can be GBH, and "inflict" means much the same as "cause".
+What does R v Bollom (2004) decide? ~~ The victim's age and health are relevant when deciding whether harm is really serious.
+What does R v Dica (2004) decide? ~~ Recklessly passing on a serious disease can be inflicting GBH under section 20.
+What is a common law "assault"? ~~ Causing V to fear immediate unlawful force.
+What is a "battery"? ~~ Applying unlawful force to another person.
+Which Act contains offences of actual and grievous bodily harm? ~~ The Offences Against the Person Act 1861.
+Which section covers assault occasioning actual bodily harm? ~~ Section 47.
+Which section covers wounding or inflicting GBH without intent to cause serious harm? ~~ Section 20.
+Which section covers wounding or causing GBH with intent? ~~ Section 18.
+Which section of the Criminal Justice Act 1988 deals with charging assault and battery? ~~ Section 39.
+What does "GBH" stand for? ~~ Grievous bodily harm.
+What does "ABH" stand for? ~~ Actual bodily harm.
+What does "grievous" mean, according to DPP v Smith (1961)? ~~ Really serious.
+What is a "wound"? ~~ A cut that breaks both layers of the skin.
+Which case says that a burst blood vessel in the eye isn't a wound? ~~ C v Eisenhower (1983).
+What is the maximum sentence for section 18? ~~ Life imprisonment.
+What is the maximum sentence for section 20? ~~ Five years.
+What is the maximum sentence for section 47? ~~ Five years.
+What is the maximum prison sentence for common assault or battery? ~~ Six months.
+Which case confirmed that silent phone calls can be an assault? ~~ R v Ireland (1997).
+What mens rea is needed for battery? ~~ Intention or recklessness as to unlawful force.
+What mens rea is needed for section 20, according to R v Mowatt (1968)? ~~ Intention or recklessness as to some harm.
+What mens rea is needed for section 18? ~~ Specific intent to cause GBH or to resist arrest.
+What does "inflict" in section 20 mean after R v Burstow? ~~ It means much the same as "cause".
+In R v Thomas (1985), what was said about touching the bottom of a skirt? ~~ Touching the clothes that a person wears is like touching the person.
+
+## 2.5
+What are the five elements of theft? ~~ Dishonesty, appropriation, property, belonging to another, and intention to permanently deprive.
+What does R v Gomez (1993) decide? ~~ There can be an appropriation even if the owner consents.
+What does Oxford v Moss (1979) decide? ~~ Confidential information is not property, so it can't be stolen.
+What does R v Velumyl (1989) decide? ~~ Taking money and meaning to repay it is still an intention to deprive permanently, because the same notes won't be returned.
+What does R v Robinson (1977) decide? ~~ If there is no theft, there is no robbery.
+What does R v Hale (1978) decide? ~~ Appropriation can continue, so force used to keep the goods can make a theft into robbery.
+What does R v Clouden (1987) decide? ~~ Force on property that V is holding can be force on the person.
+Which section of the Theft Act 1968 covers burglary? ~~ Section 9.
+What must D enter to be guilty of burglary? ~~ A building or part of a building.
+What is the maximum sentence for burglary of a dwelling? ~~ 14 years.
+Which Act contains the main law on theft? ~~ The Theft Act 1968.
+What is the definition of theft? ~~ Dishonestly appropriating property belonging to another with the intention of permanently depriving the other of it.
+Which section of the Theft Act 1968 defines theft? ~~ Section 1.
+What does "appropriation" mean? ~~ Any assumption of the rights of an owner.
+Which case said that assuming any one of the owner's rights is enough? ~~ R v Morris (1983).
+Which case said that appropriation can take place even when the owner consents? ~~ R v Gomez (1993).
+Which case decided that the information in an exam paper is not property? ~~ Oxford v Moss (1979).
+Which case shows that a person can steal their own property? ~~ R v Turner (No 2) (1971).
+Which Supreme Court case changed the test for dishonesty? ~~ Ivey v Genting Casinos (2017).
+Which case confirmed that the Ivey test applies in criminal cases? ~~ R v Barton and Booth (2020).
+What standard is used to judge dishonesty today? ~~ That of ordinary decent people.
+What is "robbery"? ~~ Theft with the use or threat of force.
+Which section of the Theft Act 1968 covers robbery? ~~ Section 8.
+What is the maximum sentence for theft? ~~ Seven years.
+What is the maximum sentence for robbery? ~~ Life imprisonment.
+When must the force be used for robbery? ~~ Immediately before or at the time of stealing.
+What is the difference between section 9(1)(a) and section 9(1)(b)? ~~ In (a), D has the intent when entering, but in (b), D commits or attempts theft or GBH after entry.
+Which wild plants can be stolen under section 4(3)? ~~ Those picked for sale or reward.
+Which belief means that D is not dishonest under section 2(1)? ~~ D believed that they had a legal right to the property.
+What was the second part of the old Ghosh test, which Ivey removed? ~~ Whether D realised that ordinary people would see the conduct as dishonest.
+
+## 2.6
+What does DPP v Majewski (1977) decide? ~~ Voluntary intoxication is no defence to a basic intent crime, because getting drunk is reckless.
+What does R v Quick (1973) decide? ~~ Low blood sugar caused by insulin is an external cause, so the defence is automatism.
+What does R v Hennessy (1989) decide? ~~ High blood sugar caused by diabetes is an internal cause, so the defence is insanity.
+What does R v Kingston (1994) decide? ~~ A person whose drink was spiked is still guilty if they formed the mens rea.
+What does R v Windle (1952) decide? ~~ "Wrong" in the M'Naghten Rules means legally wrong.
+What does AG's Reference (No 2 of 1992) decide? ~~ Automatism needs a total destruction of voluntary control.
+What does R v Sullivan (1984) decide? ~~ Epilepsy is a disease of the mind, although the effect is short.
+What does R v Hardie (1985) decide? ~~ Taking a drug that normally calms people is not necessarily reckless, so it may be a defence to a basic intent crime.
+What does R v Burgess (1991) decide? ~~ Sleepwalking has an internal cause, so the defence is insanity.
+What does R v Clarke (1972) decide? ~~ Being absent-minded is not a defect of reason.
+Which rules define the defence of insanity? ~~ The M'Naghten Rules.
+What must D prove for insanity? ~~ A defect of reason, from a disease of the mind, so that D didn't know the nature of the act or that it was wrong.
+Who must prove insanity? ~~ The defence, on the balance of probabilities.
+What is the special verdict for insanity? ~~ Not guilty by reason of insanity.
+What is "automatism"? ~~ An involuntary act caused by an external factor, with no control by the mind.
+What is the result of a successful defence of automatism? ~~ A full acquittal.
+Which case gave the example of a driver attacked by a swarm of bees? ~~ Hill v Baxter (1958).
+What is voluntary intoxication? ~~ D chooses to take drink or drugs.
+Which case is the leading authority on voluntary intoxication and basic intent? ~~ DPP v Majewski (1977).
+What is involuntary intoxication? ~~ D did not know that they were taking an intoxicating substance.
+What is "Dutch courage"? ~~ Getting drunk in order to commit a crime.
+What does "disease of the mind" mean? ~~ A legal term for an internal cause that affects reason, memory or understanding.
+Which condition was treated as insanity in R v Sullivan (1984)? ~~ Epilepsy.
+What did R v Johnson (2007) confirm about "wrong" in the M'Naghten Rules? ~~ It means legally wrong.
+What does Attorney-General's Reference (No 2 of 1992) say about automatism? ~~ There must be a total destruction of voluntary control.
+How does Majewski explain liability for basic intent crimes? ~~ Getting drunk is a reckless course of conduct, which supplies the mens rea.
+What are the possible orders after a special verdict, apart from murder cases? ~~ Hospital order, supervision order or absolute discharge.
+Why may D prefer to plead guilty and not to use insanity? ~~ The label of insanity carries a stigma.
+What is the key difference between insanity and automatism? ~~ Whether the cause was internal or external.
+What must there be before a judge leaves automatism to a jury? ~~ A proper evidential basis, usually with medical evidence.
+
+## 2.7
+What does R v Gladstone Williams (1984) decide? ~~ D is judged on the facts as D honestly believed them to be, even if the belief was a mistake.
+What does R v Howe (1987) decide? ~~ Duress is not a defence to murder.
+What does R v Gotts (1992) decide? ~~ Duress is not a defence to attempted murder.
+What does R v Clegg (1995) decide? ~~ Self-defence fails if the danger has passed, and there is no partial defence for excessive force.
+What does R v Ray (2017) decide? ~~ In a householder case, force that is not grossly disproportionate must still be reasonable.
+What does R v Cole (1994) decide? ~~ For duress by threats, the threat must be linked to the crime that was committed.
+What does R v Conway (1989) decide? ~~ Duress of circumstances can be a defence to a driving offence if D acted to avoid death or serious injury.
+What does R v Bowen (1996) decide? ~~ Age, sex, pregnancy, serious disability and recognised illness can be considered in duress, but not low IQ or timidity.
+What does the defence of necessity involve? ~~ Choosing the lesser of two evils.
+Which Act now explains the law on self-defence? ~~ The Criminal Justice and Immigration Act 2008.
+Which section of that Act deals with reasonable force? ~~ Section 76.
+What is the first question for self-defence? ~~ Was force necessary in the circumstances as D believed them to be?.
+What is the second question for self-defence? ~~ Was the degree of force reasonable?.
+What is the result if self-defence succeeds? ~~ D is not guilty.
+Who has to prove or disprove self-defence? ~~ The prosecution must disprove it beyond reasonable doubt.
+What is "duress by threats"? ~~ D commits a crime because someone threatens death or serious injury.
+What is "duress of circumstances"? ~~ The threat comes from the situation and not from a person's demand.
+What kind of threat is needed for duress? ~~ Death or serious injury.
+Which case decided that duress is no defence to murder? ~~ R v Howe (1987).
+Which case extended this rule to attempted murder? ~~ R v Gotts (1992).
+Which case is the leading modern authority on the limits of duress? ~~ R v Hasan (2005).
+Which case set the two-part test for duress? ~~ R v Graham (1982).
+Which case involved a farmer who shot a burglar who was running away? ~~ R v Martin (2002).
+What is a "householder case"? ~~ One where D uses force against an intruder in D's home.
+What two questions come from R v Graham (1982)? ~~ Did D act because of a reasonable fear of death or serious injury, and would a sober person of reasonable firmness have done the same?.
+In R v Dudley and Stephens (1884), what did the court decide about necessity? ~~ It was no defence to the murder of the cabin boy.
+In R v Beckford (1988), what was said about a person who is about to be attacked? ~~ They may strike first and need not wait for the first blow.
+In R v Palmer (1971), what did the court say about force in the heat of the moment? ~~ A person can't weigh to a nicety the exact measure of force.
+In R v Ray (2017), what did the Court of Appeal say about householder cases? ~~ Force that isn't grossly disproportionate must still be reasonable in the circumstances.
+In R v Martin (2002), why could his mental condition not help his plea of self-defence? ~~ It was not relevant to whether the force was objectively reasonable.
+
+## 2.8
+What does section 1(1) of the Criminal Attempts Act 1981 say? ~~ With intent to commit an offence, D does an act that is more than merely preparatory to it.
+What happened in R v Gullefer (1990)? ~~ D jumped on a dog track to get his bet back. This was only preparation for theft.
+What happened in R v Geddes (1996)? ~~ D was in a school toilet block with a knife and rope, but had not made contact with a child. Not an attempt.
+What happened in R v Campbell (1991)? ~~ D was stopped outside a post office with a fake gun and a note. Not an attempt.
+What happened in R v Jones (1990)? ~~ D got into V's car and pointed a gun at him. This was attempted murder.
+What does R v Whybrow (1951) decide? ~~ Attempted murder needs an intention to kill. Intent to cause GBH is not enough.
+What does R v Shivpuri (1986) decide? ~~ A person can be guilty of attempting the impossible, judged on the facts as they believed them to be.
+What does R v Pace and Rogers (2014) decide? ~~ D must intend every element of the offence. Suspicion is not enough.
+What is the last act test? ~~ An old common law test: an attempt began when D did the last act needed. It is no longer the law.
+What did AG's Reference (No 1 of 1992) decide? ~~ D need not have tried the final act of the offence.
+Which Act governs attempts? ~~ The Criminal Attempts Act 1981.
+What is an attempt? ~~ An act that is more than merely preparatory to the commission of an offence, done with intent to commit it.
+What is the actus reus of an attempt? ~~ An act that is more than merely preparatory.
+What is the mens rea of an attempt? ~~ Intention to commit the full offence.
+What is an "inchoate" offence? ~~ One that is not complete.
+Which case confirmed that attempting the impossible can be a crime? ~~ R v Shivpuri (1986).
+What mens rea is needed for attempted murder? ~~ Intention to kill.
+Which case says that only an intention to kill is enough for attempted murder? ~~ R v Whybrow (1951).
+What is the usual maximum sentence for an attempt? ~~ The same as for the full offence.
+Who decides whether the act was more than merely preparatory? ~~ The jury, if the judge finds enough evidence.
+Why does the law punish attempts? ~~ To stop people before harm is done.
+What test did R v Gullefer suggest for when an attempt begins? ~~ When D has "embarked on the crime proper".
+What is a "conditional intention"? ~~ D means to steal if there is anything worth taking.
+Why was Anderton v Ryan (1985) soon overruled? ~~ It had read the Act in a way that defeated Parliament's purpose.
+What did section 1 of the 1981 Act do to the old common law tests? ~~ It replaced them with "more than merely preparatory".
+What could D be charged with if D plans a crime with a friend but takes no further steps? ~~ Conspiracy.
+In R v Gullefer (1990), what was the defendant trying to do? ~~ Get his bet back by stopping a dog race.
+In R v Geddes (1996), where was the defendant found? ~~ In a school toilet block with a knife and rope.
+In R v Jones (1990), what had the defendant done? ~~ Got into V's car and pointed a gun at him.
+In R v Geddes, why was the conviction quashed? ~~ He had not yet made contact with any child, so he had only got ready.
+
+## 3.1
+What are the three parts of the UK Parliament? ~~ House of Commons, House of Lords and the monarch.
+Who are the members of the House of Commons? ~~ Elected Members of Parliament.
+What is a "Bill"? ~~ A proposed law that has not yet been passed.
+What is a "Green Paper"? ~~ A document that asks for views on ideas for new law.
+What is a "White Paper"? ~~ A document with firm proposals for new law.
+What happens at the "first reading" of a Bill? ~~ The title is read out, and there is no debate.
+What happens at the "second reading" of a Bill? ~~ The main debate on its principles, followed by a vote.
+What happens at the "committee stage"? ~~ The Bill is examined clause by clause.
+What is the "Royal Assent"? ~~ The monarch's formal agreement that makes a Bill an Act.
+Which type of Bill is introduced by a government minister and affects the public? ~~ A Public Bill.
+What is a "Private Members' Bill"? ~~ A Bill introduced by an MP or peer who is not a minister.
+What is a "Private Bill"? ~~ One that affects particular people, places or organisations.
+What does "parliamentary supremacy" mean? ~~ Parliament can make or unmake any law, and no court can set it aside.
+Which Acts limit the power of the House of Lords to block a Bill? ~~ The Parliament Acts 1911 and 1949.
+What is a "pressure group"? ~~ An organisation that tries to influence the law or policy.
+What is a political party's "manifesto"? ~~ A statement of what it would do if it were elected.
+How can the media influence law making? ~~ By raising public awareness of an issue.
+Which House does a Bill usually start in? ~~ Either the Commons or the Lords.
+Which Act was passed using the Parliament Acts? ~~ The Hunting Act 2004.
+What did the House of Lords (Hereditary Peers) Act 2026 do? ~~ It ended the right of hereditary peers to sit in the Lords.
+Which law was introduced by an MP as a Private Members' Bill? ~~ The Abortion Act 1967.
+What is "ping-pong" in Parliament? ~~ A Bill goes back and forth until both Houses agree on its wording.
+Why might the House of Lords improve a Bill? ~~ Many of its members have expert knowledge and more time to examine detail.
+Which is the best example of public opinion leading to a change in the law? ~~ The Dangerous Dogs Act 1991, after attacks on children.
+Why is the Dangerous Dogs Act 1991 often criticised? ~~ It was passed quickly and was badly worded.
+What did R (Jackson) v Attorney-General (2005) decide? ~~ The Parliament Act 1949 and the Hunting Act 2004 were valid.
+Which stage lets all MPs in the House consider amendments made in committee? ~~ The report stage.
+How is a Public Bill Committee usually made up? ~~ In proportion to the parties' seats in the Commons.
+Which is an advantage of parliamentary law making? ~~ Laws are made by representatives chosen by the public.
+Which is a disadvantage of parliamentary law making? ~~ The process can be slow, and time is limited.
+
+## 3.2
+What is "delegated legislation"? ~~ Law made by a person or body to whom Parliament has given power.
+What is the Act called that gives power to make delegated legislation? ~~ The enabling (or parent) Act.
+Who usually makes statutory instruments? ~~ Government ministers.
+Who usually makes by-laws? ~~ Local authorities and public bodies.
+Who makes Orders in Council? ~~ The King and the Privy Council.
+Which type of delegated legislation is most common? ~~ Statutory instruments.
+Which could be made as a by-law? ~~ A ban on drinking alcohol in a town's park.
+What does "ultra vires" mean? ~~ Beyond the powers that were given.
+Which court hears judicial review of delegated legislation? ~~ The King's Bench Division of the High Court.
+What is an "affirmative resolution"? ~~ The instrument needs the approval of Parliament to become law.
+What is a "negative resolution"? ~~ The instrument becomes law unless Parliament votes against it in a set time.
+What does the Joint Committee on Statutory Instruments do? ~~ It checks instruments for legal and technical problems.
+What is a "Henry VIII clause"? ~~ A power that lets a minister change an Act of Parliament.
+Why might local councils be the right bodies to make by-laws? ~~ They know the needs of their own area.
+Which Act gives a power to make Orders in Council in an emergency? ~~ The Civil Contingencies Act 2004.
+What is "substantive ultra vires"? ~~ The rule goes further than the enabling Act allows.
+What is "Wednesbury unreasonableness"? ~~ A decision so unreasonable that no reasonable authority could have made it.
+Why is the negative procedure thought to be a weak control? ~~ Few instruments are looked at closely or voted on.
+Why is the affirmative procedure thought to be a stronger control? ~~ Parliament must actively vote for the instrument.
+What can the House of Lords Secondary Legislation Scrutiny Committee do? ~~ Draw attention to instruments that are politically important or flawed.
+What does the parent Act itself control? ~~ Who can make the law, on what subject and by what procedure.
+How was delegated legislation used during the Covid-19 pandemic? ~~ Ministers made and changed lockdown rules quickly under existing Acts.
+What was a main criticism of Covid-19 regulations? ~~ Many came into force before Parliament had looked at them.
+Which body can sue to challenge a by-law that affects it? ~~ A person or group with sufficient interest in the matter.
+What can the High Court do if it finds that delegated legislation is ultra vires? ~~ Declare it void.
+Why is delegated legislation useful for technical subjects? ~~ Ministers can use experts who understand the detail.
+What is "sub-delegation"? ~~ Power given to a minister is passed on to civil servants.
+Why is delegated legislation easier to change than an Act? ~~ It does not have to go through all of the stages of a Bill.
+In R v Home Secretary, ex parte Fire Brigades Union (1995), what did the court decide? ~~ The minister had gone beyond their powers by changing a scheme set out in an Act.
+In R (Public Law Project) v Lord Chancellor (2016), why was a planned residence test for legal aid unlawful? ~~ It went beyond the power that the Act gave to the minister.
+
+## 3.3
+What does Powell v Kempton Park (1899) show? ~~ Ejusdem generis. "Other place" after a list of indoor places did not include an outdoor betting ring.
+What four questions come from Heydon's Case? ~~ The common law before the Act, the mischief, the remedy that Parliament chose and the reason for it.
+What is "statutory interpretation"? ~~ How judges decide on the meaning of words in an Act.
+What does the "literal rule" require? ~~ Words are given their plain, ordinary meaning.
+What does the "golden rule" allow a judge to do? ~~ Avoid an absurd result from the literal meaning.
+What does the "mischief rule" look at? ~~ The gap or problem that the Act was meant to fix.
+Which case set out the mischief rule? ~~ Heydon's Case (1584).
+What does the "purposive approach" ask? ~~ What Parliament was trying to achieve.
+Which case is a famous example of the literal rule? ~~ Whiteley v Chappell (1868).
+Which case is a famous example of the mischief rule? ~~ Smith v Hughes (1960).
+Which case is a famous example of the golden rule? ~~ Adler v George (1964).
+What is an "intrinsic aid"? ~~ Something inside the Act that helps with meaning.
+What is an "extrinsic aid"? ~~ Something outside the Act that helps with meaning.
+What is Hansard? ~~ The official report of what is said in Parliament.
+Which case allowed judges to look at Hansard in limited situations? ~~ Pepper v Hart (1993).
+What does "ejusdem generis" mean? ~~ General words take their meaning from the list they follow.
+What does "noscitur a sociis" mean? ~~ A word is known by the company it keeps.
+What does "expressio unius est exclusio alterius" mean? ~~ Mentioning one thing excludes others.
+Which presumption applies in criminal law when an Act is silent on fault? ~~ Mens rea is required.
+Which section of the Human Rights Act 1998 affects interpretation? ~~ Section 3.
+What limits did Pepper v Hart (1993) place on the use of Hansard? ~~ The words must be unclear, and a minister's statement must be clear on the point.
+What effect does section 3 of the Human Rights Act 1998 have? ~~ Acts must be read to fit Convention rights so far as is possible.
+What is an advantage of the literal rule? ~~ It respects the words that Parliament chose to use.
+What is a disadvantage of the literal rule? ~~ It can lead to absurd or unfair results.
+What is a criticism of the golden rule? ~~ There is no clear test of what counts as absurd.
+What is a criticism of the purposive approach? ~~ Judges may go beyond the words and in effect make law.
+What is the presumption against retrospective effect? ~~ An Act does not normally apply to events before it came into force.
+Why did UK judges start to use the purposive approach more after 1973? ~~ EU law was drafted broadly and needed to be read by its purpose.
+In Royal College of Nursing v DHSS (1981), what was the issue? ~~ Whether nurses could carry out part of an abortion procedure.
+In R (Quintavalle) v Secretary of State for Health (2003), why were embryos made by a new method covered by the Act? ~~ Parliament's purpose was to regulate all human embryos made outside the body.
+
+## 3.4
+What does "stare decisis" mean? ~~ Stand by what has been decided.
+What is the "ratio decidendi" of a case? ~~ The legal reason for the decision, which is binding.
+What is "obiter dicta"? ~~ Things said by the way that are not binding.
+What is a "binding precedent"? ~~ One that a court must follow.
+What is a "persuasive precedent"? ~~ One that a court may follow but does not have to.
+What is an "original precedent"? ~~ A decision on a point of law that has never been decided before.
+Which court is at the top of the hierarchy in England and Wales? ~~ The Supreme Court.
+Which court did the Supreme Court replace in 2009? ~~ The House of Lords.
+What does "overruling" mean? ~~ A court in a later case decides that an earlier decision was wrong.
+What does "reversing" mean? ~~ A higher court changes the decision in the same case on appeal.
+What does "distinguishing" mean? ~~ Finding that the facts are different enough not to follow a precedent.
+What did the Practice Statement 1966 allow the House of Lords to do? ~~ Depart from its own earlier decisions when it appears right to do so.
+Which case sets out the exceptions for the Court of Appeal (Civil Division)? ~~ Young v Bristol Aeroplane Co (1944).
+What are "law reports"? ~~ Published records of judgments that set out the reasons.
+What is a "dissenting judgment"? ~~ One given by a judge who disagrees with the majority.
+Which case created the modern law of negligence through the neighbour principle? ~~ Donoghue v Stevenson (1932).
+What is an advantage of precedent? ~~ It makes the law more certain.
+What is a disadvantage of precedent? ~~ It can be rigid, so bad decisions may last.
+Why did the Supreme Court not need a new Practice Statement after 2009? ~~ Austin v Southwark LBC (2010) confirmed that the 1966 statement still applied.
+Which case was the first major use of the Practice Statement on a criminal law point? ~~ R v Shivpuri (1986).
+Why did the House of Lords say that the Practice Statement should be used sparingly? ~~ People rely on settled law when they make plans and contracts.
+Which is one of the exceptions in Young v Bristol Aeroplane Co? ~~ There are two conflicting earlier Court of Appeal decisions.
+What does "per incuriam" mean? ~~ Made in error, for example because a relevant Act was missed.
+Why does the Court of Appeal (Criminal Division) have more freedom to depart from its own decisions? ~~ A person's liberty may be at stake.
+What does this show about obiter dicta? R v Gotts followed an obiter comment from R v Howe. ~~ It can be highly persuasive when it comes from a senior court.
+Which statement about the High Court is correct? ~~ It is bound by the Court of Appeal and the Supreme Court.
+What was the effect of R v R (1991) on earlier law? ~~ It removed a rule that had been stated for over 250 years.
+What does "disapproving" mean? ~~ A judge says that an earlier decision is wrong but does not overrule it.
+What makes an overruling by a court "retrospective"? ~~ The new rule is treated as if it had always been the law.
+Why are there said to be too many law reports? ~~ Finding the relevant precedent can take a lot of time.
+
+## 3.5
+Which Act set up the Law Commission? ~~ The Law Commissions Act 1965.
+What is the main job of the Law Commission? ~~ To keep the law under review and recommend reform.
+Who chairs the Law Commission? ~~ A senior judge.
+What does "codification" mean? ~~ Bringing all the law on a topic together in one Act.
+What does "consolidation" mean? ~~ Joining several existing Acts on a topic into one.
+What does "repeal" mean? ~~ To end an Act so that it is no longer law.
+How many Commissioners does the Law Commission have? ~~ Five.
+What is a "public inquiry"? ~~ An official investigation into a matter of public concern.
+When did the UK join what later became the European Union? ~~ 1973.
+When did the UK leave the European Union? ~~ 31 January 2020.
+Which court interprets EU law? ~~ The Court of Justice of the European Union.
+Which EU institution proposes new EU laws? ~~ The Commission.
+Which EU institution is directly elected by citizens? ~~ The European Parliament.
+What is an EU "regulation"? ~~ A law that applies directly in every member state.
+What is an EU "directive"? ~~ A law that sets an aim and leaves states to choose the method.
+Which are the "primary" sources of EU law? ~~ The treaties.
+What did the European Communities Act 1972 do? ~~ It made European law part of UK law.
+What does "supremacy of EU law" mean? ~~ EU law takes priority over conflicting national law.
+Which body does the European Court of Human Rights belong to? ~~ The Council of Europe.
+Which Act followed work by the Law Commission? ~~ The Coroners and Justice Act 2009.
+Which Act does the Law Commission count as a success in the law on contracts? ~~ The Contracts (Rights of Third Parties) Act 1999.
+What did the Law Commission Act 2009 do? ~~ It requires a yearly report to Parliament on proposals that have not been acted on.
+What happened to the Law Commission's Draft Criminal Code of 1989? ~~ It was never made law.
+Which is the best example of a successful sentencing reform by the Law Commission? ~~ The Sentencing Code in the Sentencing Act 2020.
+Why do some Law Commission reports not become law? ~~ Governments may not have the time or the political will.
+Which is an advantage of law reform by the Law Commission over reform by judges? ~~ It can research and consult on a whole area of the law.
+What was the Macpherson Report (1999) about? ~~ The police investigation into the murder of Stephen Lawrence.
+Which is a weakness of public inquiries? ~~ They can take years, and governments may ignore their findings.
+What did the Van Duyn v Home Office (1974) case show? ~~ A directive could have direct effect against the state.
+What did the Factortame cases show while the UK was a member? ~~ UK courts could disapply an Act that conflicted with EU law.
+
+## 4.1
+What does Donoghue v Stevenson (1932) decide? ~~ A manufacturer owes a duty of care to the final consumer. It created the neighbour principle.
+What does Nettleship v Weston (1971) decide? ~~ A learner driver must reach the standard of a reasonably competent driver.
+What does Bolton v Stone (1951) decide? ~~ There is no breach if the risk of harm is very small and reasonable care has been taken.
+What does Paris v Stepney BC (1951) decide? ~~ More care is needed if the possible harm to this claimant would be more serious.
+What does Montgomery v Lanarkshire (2015) decide? ~~ Doctors must warn of risks that a reasonable person in the patient's position would find significant.
+What does Barnett v Chelsea HMC (1969) decide? ~~ There is no liability if the harm would have happened anyway. This is the "but for" test.
+What does The Wagon Mound (No 1) (1961) decide? ~~ D is liable only for a type of damage that was reasonably foreseeable.
+What does Robinson v CC West Yorkshire (2018) decide? ~~ Use established duties and develop by analogy. The Caparo test is only for new types of case.
+What must a claimant prove in negligence? ~~ Duty of care, breach of duty and damage.
+Which case created the "neighbour principle"? ~~ Donoghue v Stevenson (1932).
+What was found in the bottle in Donoghue v Stevenson? ~~ A snail.
+Who is your "neighbour" in negligence? ~~ A person so closely affected by your act that you should have them in mind.
+Which case set out a three-part test for new duties? ~~ Caparo v Dickman (1990).
+What did Robinson v Chief Constable of West Yorkshire (2018) say about duty of care? ~~ Courts should look first at existing law and similar cases.
+What standard of care is expected in negligence? ~~ That of a reasonable person.
+What is the standard of care for a learner driver? ~~ That of a reasonably competent driver.
+Which case involved a learner driver? ~~ Nettleship v Weston (1971).
+How is a child's standard of care judged? ~~ By that of a reasonable child of the same age.
+Which test applies to doctors and other professionals? ~~ The Bolam test.
+What is the test for factual causation in negligence? ~~ The "but for" test.
+Which case is a famous example of the "but for" test in a hospital? ~~ Barnett v Chelsea and Kensington HMC (1969).
+What does "remoteness of damage" mean? ~~ Whether the type of damage was reasonably foreseeable.
+Which case set the test for remoteness? ~~ The Wagon Mound (No 1) (1961).
+Who has the burden of proof in negligence? ~~ The claimant.
+What is the standard of proof in negligence? ~~ The balance of probabilities.
+What does "res ipsa loquitur" mean? ~~ The thing speaks for itself.
+What is the usual remedy for negligence? ~~ Damages.
+What were the three parts of the Caparo test? ~~ Foreseeable harm, proximity, and whether a duty is fair, just and reasonable.
+What does the Bolam test ask? ~~ Whether a responsible body of people in that profession would have acted in the same way.
+What did Bolitho v City and Hackney HA (1997) add to Bolam? ~~ The professional opinion must stand up to logical analysis.
+
+## 4.2
+What does Wheat v Lacon (1966) decide? ~~ An occupier is anyone with sufficient control over premises, and there can be more than one.
+What does Phipps v Rochester (1955) decide? ~~ Occupiers can expect parents to look after very young children.
+What does Roles v Nathan (1963) decide? ~~ Skilled visitors should guard against the usual risks of their job.
+What does Haseldine v Daw (1941) decide? ~~ An occupier is not liable if they reasonably used a competent contractor for technical work.
+What does Tomlinson v Congleton BC (2003) decide? ~~ There is no liability when the danger comes from C's own choice to do something risky, not from the premises.
+What does Jolley v Sutton (2000) decide? ~~ If some harm to children was foreseeable, the exact way in which it happens need not be.
+What does Revill v Newbery (1996) decide? ~~ Even a burglar is owed a duty not to be injured by unreasonable force.
+What does Rae v Mars (1990) decide? ~~ An unusual danger needs a clear warning or a barrier.
+What does Bottomley v Todmorden (2003) decide? ~~ An occupier may be liable for a contractor's bad work if it did not check competence and insurance.
+Which Act protects lawful visitors? ~~ The Occupiers' Liability Act 1957.
+Which Act protects trespassers? ~~ The Occupiers' Liability Act 1984.
+Who is an "occupier"? ~~ A person with sufficient control over the premises.
+Which case defines an occupier as someone with control? ~~ Wheat v Lacon (1966).
+What are "premises" under the Acts? ~~ Land, buildings and any fixed or movable structure.
+What is an "invitee"? ~~ A person who has been invited to enter.
+What is a "licensee"? ~~ A person with express or implied permission to be there.
+Who may enter under a statutory right? ~~ A police officer with a warrant.
+What is the "common duty of care" under the 1957 Act? ~~ To take reasonable care to see that the visitor will be reasonably safe.
+Which types of damage can a visitor claim for under the 1957 Act? ~~ Personal injury and damage to property.
+Which type of damage can a trespasser claim for under the 1984 Act? ~~ Personal injury only.
+What is an "allurement"? ~~ Something dangerous that attracts children.
+What may an occupier use to meet the duty? ~~ A clear warning sign.
+What is a "trespasser"? ~~ A person who is on land without permission.
+Which defence means that C agreed to the risk? ~~ Volenti.
+Which defence reduces C's damages? ~~ Contributory negligence.
+Which people should guard against the usual risks of their own job? ~~ Skilled visitors such as electricians.
+When does an occupier owe a duty to a trespasser under section 1(3) of the 1984 Act? ~~ When they know of the danger, know that someone may come near it, and should offer some protection.
+What helps to decide whether a warning is enough for a visitor? ~~ Whether it makes the visitor reasonably safe in all the circumstances.
+Which is true of the standard of protection for trespassers? ~~ It is lower, as the occupier need take only such care as is reasonable to stop injury from the danger.
+In The Calgarth (1927), what did Scrutton LJ mean when he spoke of a person using the stairs but not sliding down the banisters? ~~ A visitor who goes beyond the permission becomes a trespasser.
+
+## 4.3
+What does Hunter v Canary Wharf (1997) decide? ~~ C needs a legal interest in the land. There is no right to a television signal or a view.
+What does Sturges v Bridgman (1879) show? ~~ The character of the area matters, and moving to a nuisance is no defence.
+What does Christie v Davey (1893) show? ~~ Malice can make noise unreasonable.
+What does Coventry v Lawrence (2014) decide? ~~ Planning permission doesn't make a nuisance lawful, and damages can more easily replace an injunction.
+What does Fearn v Tate Gallery (2023) decide? ~~ Extreme and constant viewing into homes can be a private nuisance.
+What does Transco v Stockport (2003) decide? ~~ Rylands v Fletcher needs an extraordinary, unusual use of land with a high risk of danger.
+What does Cambridge Water (1994) decide? ~~ Under Rylands v Fletcher, the type of damage must be foreseeable.
+What does Read v Lyons (1947) decide? ~~ There must be an escape from land under D's control.
+What does St Helens Smelting v Tipping (1865) decide? ~~ The character of the area doesn't matter if there is physical damage to property.
+What does Leakey v National Trust (1980) decide? ~~ An occupier can be liable for a natural hazard on the land if they know of it and do nothing reasonable.
+What does Miller v Jackson (1977) decide on coming to the nuisance? ~~ It is no defence that C moved to the area after the nuisance began.
+What does Robinson v Kilvert (1889) decide? ~~ There is no nuisance if C suffers only because of an unusually sensitive use.
+What is a "private nuisance"? ~~ An unlawful interference with a person's use or enjoyment of land.
+Who can sue in private nuisance? ~~ A person with a legal interest in the land.
+Which case confirmed that C needs an interest in the land? ~~ Hunter v Canary Wharf (1997).
+What must the interference be in private nuisance? ~~ Unreasonable.
+Who can be sued in private nuisance? ~~ The person who creates it, or the occupier who allows it.
+What is the usual remedy for a continuing nuisance? ~~ An injunction.
+What does "locality" mean in nuisance? ~~ The character of the area.
+What is the effect of malice in nuisance? ~~ It can make an interference unreasonable.
+Which case involved gunfire next to a fox farm? ~~ Hollywood Silver Fox Farm v Emmett (1936).
+What did the defendants have on their land in Rylands v Fletcher? ~~ A reservoir of water.
+What kind of liability is created by Rylands v Fletcher? ~~ A form of strict liability.
+What must D bring on to the land for Rylands v Fletcher? ~~ Something likely to do mischief if it escapes.
+What must happen to the thing in Rylands v Fletcher? ~~ It must escape from D's land.
+What must D's use of the land be for Rylands v Fletcher? ~~ Non-natural.
+Which defence to nuisance can arise after 20 years? ~~ Prescription.
+Which court order stops an activity? ~~ An injunction.
+What did Coventry v Lawrence say about remedies? ~~ Damages may be given in place of an injunction more freely.
+Which is a defence to Rylands v Fletcher? ~~ C consented to the thing being there.
+
+## 4.4
+What does Lister v Hesley Hall (2001) decide? ~~ An employer is liable for a tort that is closely connected with the job, even if it is a deliberate crime.
+What does Barclays Bank v Various Claimants (2020) decide? ~~ There is no vicarious liability for a person who is truly in business on their own account.
+What does Morrison v Various Claimants (2020) decide? ~~ An employer is not liable when the worker is following a personal vendetta.
+What does Limpus v London General (1862) decide? ~~ An employer can be liable for an authorised act done in a forbidden way.
+What does Hilton v Thomas Burton (1961) show? ~~ A worker on a frolic of their own is outside the course of employment.
+What does Christian Brothers (2012) decide? ~~ Vicarious liability can apply to relationships that are akin to employment.
+What does BXB (2023) decide? ~~ The two-stage test is confirmed: the relationship, and a close connection with the authorised role.
+What does Rose v Plenty (1976) decide? ~~ An employer can be liable for a forbidden act if it was done for the purpose of the business.
+What does Cox v Ministry of Justice (2016) decide? ~~ A prisoner who worked in a prison kitchen was in a relationship akin to employment.
+What is "vicarious liability"? ~~ One person is liable for a tort that another person committed.
+Who is most often vicariously liable? ~~ An employer for its employee.
+What must first be proved for vicarious liability? ~~ That the worker committed a tort.
+What is the second question a court asks? ~~ Is the relationship one of employment or similar to it?.
+What is the third question a court asks? ~~ Is the tort closely connected with the work?.
+Which test looks at whether a worker is part of the business? ~~ The integration test.
+Which test looks at how much the employer tells the worker what to do? ~~ The control test.
+Which case set out the "economic reality" or multiple test? ~~ Ready Mixed Concrete v Minister of Pensions (1968).
+What does "frolic of his own" mean? ~~ The worker did something unconnected with the job.
+Which case introduced the "close connection" test? ~~ Lister v Hesley Hall (2001).
+What was the job of the wrongdoer in Lister v Hesley Hall? ~~ Warden of a school boarding house.
+Which case involved a petrol station worker who attacked a customer? ~~ Mohamud v Morrison (2016).
+Who can a claimant sue when vicarious liability applies? ~~ The worker, the employer or both.
+What is a common reason given for vicarious liability? ~~ The employer usually has insurance and can pay.
+What is an "indemnity"? ~~ A right of the employer to recover the money from the worker.
+What did the Christian Brothers case (2012) decide? ~~ Vicarious liability can apply to a relationship that is akin to employment.
+What did Trustees of the Barry Congregation v BXB (2023) decide? ~~ A two-stage test applies, and the church was not liable for a rape by an elder in his home.
+What does Mersey Docks v Coggins (1947) say about a borrowed worker? ~~ The permanent employer is normally still liable, unless control has passed.
+Which Act lets an employer seek a contribution from the worker? ~~ The Civil Liability (Contribution) Act 1978.
+Why might a claimant choose to sue the employer and not the worker? ~~ The employer is more likely to be able to pay.
+In Lister, why was the abuse of boys closely connected with the warden's job? ~~ He had been given the task of caring for the boys.
+
+## 4.5
+What does Froom v Butcher (1976) decide? ~~ Not wearing a seat belt can be contributory negligence, often 25 per cent.
+What does Smith v Baker (1891) decide? ~~ Knowledge of a risk is not the same as consent to it.
+What does ICI v Shatwell (1965) decide? ~~ Volenti can apply when workers knowingly break clear safety rules.
+What does Haynes v Harwood (1935) decide? ~~ Volenti does not normally apply to rescuers.
+What does Sayers v Harlow (1958) decide? ~~ C's damages were cut by 25 per cent because she climbed out of a locked toilet in a careless way.
+What is "contributory negligence"? ~~ C's own carelessness helped to cause the harm, so damages are reduced.
+Which Act governs contributory negligence? ~~ The Law Reform (Contributory Negligence) Act 1945.
+What does "volenti non fit injuria" mean? ~~ No injury is done to one who consents.
+What is the effect of volenti? ~~ It is a complete defence.
+What are "damages"? ~~ Money paid to compensate C.
+What is the main aim of damages in tort? ~~ To put C in the position they would have been in without the tort.
+What are "special damages"? ~~ Losses that can be worked out exactly up to the trial.
+What are "general damages"? ~~ Losses that can't be worked out exactly, such as pain and future loss.
+What does "mitigation of loss" mean? ~~ C must take reasonable steps to keep the loss as small as possible.
+What is an "injunction"? ~~ A court order to do or to stop doing something.
+What is a "lump sum"? ~~ One single payment of damages.
+What are "nominal damages"? ~~ A very small sum where a right was broken but there was no loss.
+What percentage is often taken off if a seat belt would have prevented the injury? ~~ 25 per cent.
+Which case is the authority on seat belts? ~~ Froom v Butcher (1976).
+What is a "structured settlement" or periodical payment? ~~ Damages that are paid in regular amounts over time.
+What is an "interim payment"? ~~ Money paid before the final amount has been decided.
+Which type of injunction orders D to do something? ~~ Mandatory.
+What must D show for volenti? ~~ C knew the exact nature of the risk and freely accepted it.
+What does the "multiplicand" mean when future loss of earnings is worked out? ~~ C's yearly loss after deductions.
+What does the "multiplier" reflect? ~~ The number of years of loss, adjusted because the money is paid early.
+What is meant by "loss of amenity"? ~~ Loss of the ability to enjoy life in the way that C did before.
+Which guide helps judges to set damages for pain, suffering and loss of amenity? ~~ The Judicial College Guidelines.
+What are "provisional damages"? ~~ Damages that let C come back to court if a known risk of a serious condition comes true.
+Why might a court choose periodical payments and not a lump sum? ~~ C needs care for life, and nobody knows how long C will live.
+What is the effect of section 1 of the Compensation Act 2006? ~~ Courts may consider whether a claim would discourage a desirable activity.
+
+## 5.1
+What makes a legal rule different from a social rule? ~~ It is enforced by the courts of the state.
+What is the main aim of criminal law? ~~ To punish wrongs against society and deter others.
+What is the main aim of civil law? ~~ To settle disputes between individuals or organisations.
+Who usually starts a criminal case in England and Wales? ~~ The Crown Prosecution Service.
+What is the standard of proof in a criminal case? ~~ Beyond reasonable doubt.
+What is the standard of proof in a civil case? ~~ On the balance of probabilities.
+What is the person who starts a civil claim called? ~~ The claimant.
+What is "common law"? ~~ Law developed by judges through their decisions.
+What is a "statute"? ~~ An Act of Parliament.
+What is a "custom" as a source of law? ~~ A long-standing practice recognised as binding.
+What does the "rule of law" mean? ~~ Everyone, including the government, is subject to the law.
+Which writer is linked with the classic account of the rule of law in 1885? ~~ A.V. Dicey.
+What is a "norm" in society? ~~ A shared expectation about how people should behave.
+What is the usual remedy in civil law? ~~ Damages.
+What does the decision in a criminal case usually say about the defendant? ~~ Guilty or not guilty.
+What does the decision in a civil case usually say about the defendant? ~~ Liable or not liable.
+What is meant by "substantive law"? ~~ The rules that define rights, duties and offences.
+What is meant by "procedural law"? ~~ The rules about how the law is enforced in the courts.
+Which case shows that ministers must have legal authority for what they do? ~~ Entick v Carrington (1765).
+What did the Supreme Court decide in R (UNISON) v Lord Chancellor (2017)? ~~ Employment tribunal fees unlawfully blocked access to justice.
+What was decided in R (Miller) v Prime Minister (2019)? ~~ Advice to prorogue Parliament for five weeks was unlawful.
+How does Lord Bingham's account of the rule of law go further than Dicey's? ~~ It includes protection of fundamental human rights.
+Why is it important for law to be published and clear? ~~ People can only obey rules that they are able to find out.
+Which idea is linked with Joseph Raz's view of the rule of law? ~~ Laws should be clear, stable and not retrospective.
+Which statement about custom today is correct? ~~ It is rarely a source of new law, and strict tests apply.
+What is the legal positivists' view of law? ~~ Law is valid if made in the correct way, whatever its moral content.
+What did John Austin say that law is? ~~ A command from a sovereign, backed by a sanction.
+What did H.L.A. Hart add to Austin's view? ~~ Law is a system of primary and secondary rules.
+Why might a lack of legal aid harm the rule of law? ~~ People may not be able to enforce the rights they have.
+Which feature is found in both civil and criminal cases? ~~ A right for the losing side to seek an appeal.
+
+## 5.2
+What is "morality"? ~~ Beliefs about what is right and wrong behaviour.
+What does "legal positivism" say about law and morality? ~~ Law can be valid even if it is immoral.
+What does "natural law" say? ~~ True law must agree with a higher moral code.
+Which thinker is linked with natural law? ~~ St Thomas Aquinas.
+Which thinker is linked with legal positivism? ~~ H.L.A. Hart.
+What did John Stuart Mill's "harm principle" say? ~~ Power should only be used over someone to prevent harm to others.
+What did the Wolfenden Report (1957) recommend? ~~ Homosexual acts in private between consenting adults should not be a crime.
+What did Lord Devlin argue? ~~ Society has a right to protect its shared morality through law.
+Who took the opposite side to Lord Devlin in the famous debate? ~~ H.L.A. Hart.
+What does "pluralism" mean for morality? ~~ People in a society hold many different moral views.
+Which Act made abortion lawful in certain cases? ~~ The Abortion Act 1967.
+Which Act stopped suicide from being a crime? ~~ The Suicide Act 1961.
+What does "paternalism" mean? ~~ Limiting people's freedom for their own good.
+Which moral question was raised in Re A (Conjoined Twins) (2000)? ~~ Whether one twin could be killed to save the other.
+Which statement about legal rules is correct? ~~ They can be changed on a fixed date.
+How do moral rules usually change? ~~ Gradually, as attitudes in society shift.
+Which reform best shows law catching up with a change in morality? ~~ The Marriage (Same Sex Couples) Act 2013.
+Why are R v Brown and R v Wilson often compared? ~~ They seem to treat consent to similar harm in different ways.
+What test did Devlin suggest for when law should enforce morality? ~~ Whether an ordinary reasonable person would be disgusted by the act.
+What is a main weakness in Devlin's argument? ~~ It assumes that society shares one moral code.
+Which example best fits Mill's harm principle? ~~ Banning smoking in enclosed public places to protect others.
+What did the court decide in Gillick v West Norfolk AHA (1985)? ~~ A child under 16 with enough understanding can consent to treatment.
+Why does the law often avoid taking sides on moral questions? ~~ People in a diverse society disagree about them.
+What did Hart accept, although he disagreed with Devlin? ~~ Some overlap between law and morality is needed for society to survive.
+Which statement describes Fuller's "inner morality of law"? ~~ Law must meet standards such as being clear, public and possible to obey.
+Which area shows that morality affects the law of theft? ~~ Dishonesty is judged by the standards of ordinary decent people.
+Why might law that is far from public morality fail? ~~ People may ignore it, and juries may refuse to convict.
+In R v Brown (1993), what did the House of Lords decide? ~~ Consent was no defence to serious harm in a private sado-masochistic act.
+In R v R (1991), what did the House of Lords do? ~~ It held that a husband could be guilty of raping his wife.
+In R (Nicklinson) v Ministry of Justice (2014), what did most of the Supreme Court think about assisted suicide? ~~ The question was better left to Parliament.
+
+## 5.3
+What is "justice" often said to mean? ~~ Fairness in how people are treated.
+What is "distributive justice" about? ~~ How benefits and burdens are shared in society.
+What is "corrective justice" about? ~~ Putting right a wrong between two parties.
+Which ancient writer distinguished distributive from corrective justice? ~~ Aristotle.
+What does "utilitarianism" aim for? ~~ The greatest happiness of the greatest number.
+Which thinker is linked with utilitarianism? ~~ Jeremy Bentham.
+Whose theory uses a "veil of ignorance"? ~~ John Rawls.
+What do people behind Rawls's "veil of ignorance" not know? ~~ What their own place in society will be.
+What does "procedural justice" mean? ~~ The process used to reach a decision is fair.
+What are the two main rules of "natural justice"? ~~ No one should be a judge in their own cause, and hear both sides.
+What is a "miscarriage of justice"? ~~ When an innocent person is convicted.
+Which body reviews possible miscarriages of justice? ~~ The Criminal Cases Review Commission.
+What did Karl Marx link justice to? ~~ Sharing according to need.
+What did Robert Nozick think about justice? ~~ People are entitled to what they fairly get, and the state should be small.
+What does "substantive justice" mean? ~~ The content of the law and its results are fair.
+What is "equity" in English law? ~~ A body of rules that developed to make the common law fairer.
+What does "formal justice" require? ~~ Treating like cases alike.
+What is one way in which juries are said to support justice? ~~ They bring the views of ordinary people into the trial.
+Which rule of natural justice did ex parte Pinochet (No 2) concern? ~~ No one should be a judge in their own cause.
+Which theory would most strongly support punishing one innocent person to prevent a riot? ~~ Utilitarianism, in its simplest form.
+What is the main weakness of utilitarianism as a theory of justice? ~~ It may sacrifice the rights of a minority.
+Which of Rawls's ideas allows some inequality? ~~ It must benefit the least well off in society.
+Which area of law is the best example of corrective justice? ~~ Damages in the law of tort.
+Which is the best example of distributive justice? ~~ A tax system that funds hospitals and schools.
+Why can the partial defence of diminished responsibility be seen as just? ~~ It recognises that D was less to blame because of a medical condition.
+Which Act was a response to concerns about how the police treated suspects? ~~ The Police and Criminal Evidence Act 1984.
+Why might a mandatory life sentence for murder be called unjust? ~~ It does not allow the basic sentence to reflect different levels of blame.
+How did equity help to achieve justice? ~~ It gave remedies where damages were not enough.
+What does the maxim "he who comes to equity must come with clean hands" mean? ~~ A claimant who has acted badly may be refused a remedy.
+Which statement about the common law and justice is correct? ~~ Precedent treats like cases alike but can keep an unfair rule alive.
+
+## 5.4
+What does "social control" mean? ~~ Ways in which society influences how people behave.
+What does "fault" mean in law? ~~ Blame for conduct that was wrong in some way.
+Which mental element shows the highest level of fault in criminal law? ~~ Intention.
+What is an offence of "strict liability"? ~~ One where mens rea need not be proved for part of the actus reus.
+What does "balancing competing interests" mean? ~~ Weighing the claims of different people or groups.
+Which theorist said that law is a form of "social engineering"? ~~ Roscoe Pound.
+What did Roscoe Pound mean by "social engineering"? ~~ Law balances interests to build a better society.
+How did Karl Marx see the law? ~~ As a tool that protects the ruling class.
+What is a "consensus" view of society? ~~ Most people share the same basic values.
+What is a "conflict" view of society? ~~ Groups compete, and law reflects who has power.
+Which two Convention rights often have to be balanced in cases about the press? ~~ Privacy and freedom of expression.
+What is a "pluralist" society? ~~ One with many groups that hold different values.
+What are "public interests" in Pound's theory? ~~ The interests of the state or society as a whole.
+Why does the law require fault for most serious crimes? ~~ It is unfair to punish people who are not to blame.
+What does a "mitigating factor" show in sentencing? ~~ The offender is less to blame than usual.
+What was balanced in R v Brown (1993)? ~~ Personal freedom against the protection of society.
+Why was the supermarket in Smedleys v Breed (1974) convicted although it had taken care? ~~ The offence was one of strict liability.
+Which argument supports strict liability offences? ~~ They encourage high standards in areas such as food safety.
+Which argument is against strict liability offences? ~~ People who have taken great care can be convicted.
+How does vicarious liability fit with the idea of fault? ~~ An employer can be liable without being at fault.
+What do partial defences such as loss of control show about fault? ~~ D is less to blame than a cold-blooded killer.
+Which criticism can be made of the mandatory life sentence for murder? ~~ It gives the same basic sentence to killers with very different blame.
+Which theorist would say that laws on theft mainly protect the owners of property? ~~ Karl Marx.
+How might a court protect the interests of a weaker party in contract? ~~ By applying the Consumer Rights Act 2015.
+Which case balanced the rights of protesters against those of road users? ~~ DPP v Ziegler (2021).
+Why did the court refuse an injunction but give damages in Miller v Jackson (1977)? ~~ The public interest in the sport outweighed that of the owner.
+Which is a drawback of a no-fault scheme? ~~ It may give people less reason to take care.
+In negligence, how is fault shown? ~~ By falling below the standard of a reasonable person.
+In Miller v Jackson (1977), which interests were balanced? ~~ A homeowner's comfort and a village's enjoyment of cricket.
+In Campbell v MGN (2004), which interest won? ~~ Privacy over details and photographs of treatment.
+
+## 6.1
+What does Ghaidan v Godin-Mendoza (2004) show? ~~ Under section 3, words can be read widely to fit Convention rights: "spouse" included a same-sex partner.
+What does the Belmarsh case (2004) show? ~~ Courts can declare that an Act does not fit the Convention, but Parliament must change it.
+What does section 6 of the Human Rights Act do? ~~ It makes it unlawful for a public authority to act against Convention rights.
+What are the three tests for limits on a qualified right? ~~ Prescribed by law, a legitimate aim, and necessary in a democratic society.
+What does Hirst v UK (2005) decide? ~~ A blanket ban on votes for prisoners breached the Convention.
+What does Handyside v UK (1976) say about free speech? ~~ It covers ideas that offend, shock or disturb, though states have a margin of appreciation.
+What are "human rights"? ~~ Basic rights that belong to every person.
+Which body drew up the European Convention on Human Rights? ~~ The Council of Europe.
+What does "ECHR" stand for? ~~ European Convention on Human Rights.
+When was the European Convention signed? ~~ 1950.
+Which Act brought Convention rights into UK law? ~~ The Human Rights Act 1998.
+When did the Human Rights Act come fully into force? ~~ October 2000.
+Where does the European Court of Human Rights sit? ~~ Strasbourg.
+Which article protects the right to life? ~~ Article 2.
+Which article protects the right to liberty and security? ~~ Article 5.
+Which article protects private and family life? ~~ Article 8.
+Which article protects freedom of expression? ~~ Article 10.
+Which article protects freedom of assembly? ~~ Article 11.
+What is an "absolute" right? ~~ One that can never be limited.
+What is a "qualified" right? ~~ One that can be limited for certain reasons if it is proportionate.
+What does section 6 of the Human Rights Act say? ~~ Public authorities must act in line with Convention rights.
+What is a "declaration of incompatibility"? ~~ A statement by a court that an Act does not fit with Convention rights.
+Who can still change or repeal the Human Rights Act? ~~ Parliament.
+Which English document of 1215 limited the power of the king? ~~ Magna Carta.
+What does section 2 of the Human Rights Act tell courts to do with Strasbourg decisions? ~~ Take them into account.
+What does section 3 of the Human Rights Act tell courts to do? ~~ Read laws, so far as possible, in a way that fits Convention rights.
+What happens to an Act after a declaration of incompatibility under section 4? ~~ It stays in force until Parliament changes it.
+Who can bring a claim under section 7 of the Human Rights Act? ~~ A victim of the breach.
+What is the normal time limit for a claim under section 7? ~~ One year.
+What does section 8 of the Human Rights Act allow courts to give? ~~ A remedy that is just and appropriate, which may include damages.
+
+## 6.2
+What does Murray v UK (1996) decide? ~~ A court can draw conclusions from silence, but silence can't be the only basis for a conviction.
+What does Salduz v Turkey (2008) decide? ~~ A suspect should normally have access to a lawyer from the first police interview.
+What does section 78 of PACE allow? ~~ A judge can leave out evidence that would make the trial unfair.
+What does Austin v UK (2012) decide? ~~ A cordon used as the least intrusive way to prevent serious violence was not a deprivation of liberty.
+What does P v Cheshire West (2014) decide? ~~ A person under continuous supervision and control who isn't free to leave is deprived of liberty.
+What does Gillan and Quinton v UK (2010) decide? ~~ A wide power to search without suspicion broke Article 8, as it had too few safeguards.
+What does section 24 of PACE need? ~~ Reasonable grounds to suspect an offence, and reasonable grounds to believe that arrest is necessary.
+What does section 28 of PACE say? ~~ An arrest is unlawful unless the person is told that they are under arrest and why, as soon as is practicable.
+What are the time limits for detention without charge? ~~ 24 hours, then 36 with a senior officer, up to 96 with a court. For terrorism, up to 14 days.
+What does Brogan v UK (1988) decide? ~~ More than four days without seeing a judge was a breach of Article 5(3).
+What does Article 6 protect? ~~ The right to a fair trial.
+What does the "presumption of innocence" mean? ~~ A person is innocent until they are proved guilty.
+What does Article 6(3) give to a person charged with a crime? ~~ Time and facilities to prepare a defence.
+Which section of PACE lets a judge leave out evidence that would make a trial unfair? ~~ Section 78.
+Which article protects liberty and security of the person? ~~ Article 5.
+What kind of right is Article 5? ~~ A limited right, with a list of exceptions.
+What must a person be told when they are arrested? ~~ That they are under arrest, and why.
+Which Act contains most police powers of stop and search, arrest and detention? ~~ The Police and Criminal Evidence Act 1984.
+What is the short name for that Act? ~~ PACE.
+What does a police officer normally need before a stop and search under section 1? ~~ Reasonable suspicion.
+Which section of PACE gives the police the power to arrest without a warrant? ~~ Section 24.
+Which section of PACE gives a right to legal advice at a police station? ~~ Section 58.
+What is the longest time for holding a person without charge for a serious non-terrorism offence? ~~ 96 hours.
+How long can a terrorism suspect be held without charge? ~~ Up to 14 days.
+Which officer looks after a detained person's rights at a police station? ~~ The custody officer.
+What can a person do if they are detained unlawfully? ~~ Ask a court to order their release.
+What is "habeas corpus"? ~~ An old remedy to test whether detention is lawful.
+Which test does Article 6 use for whether a court is impartial? ~~ Whether a fair-minded observer would see a real possibility of bias.
+What was decided in P v Cheshire West (2014)? ~~ A person who is under continuous control and not free to leave is deprived of liberty.
+Why did stop and search without suspicion fail in Gillan and Quinton v UK (2010)? ~~ The power was too wide, and there were not enough safeguards.
+
+## 6.3
+What does Campbell v MGN (2004) decide? ~~ Private information is protected from misuse. The court balances Article 8 with Article 10.
+What does S and Marper v UK (2008) decide? ~~ Keeping the DNA of people who weren't convicted, without limits, broke Article 8.
+What does Malone v UK (1984) decide? ~~ Phone tapping must have a clear basis in law.
+What does Halford v UK (1997) decide? ~~ Private life and correspondence can include phone calls at work.
+What does R (Bridges) v South Wales Police (2020) decide? ~~ Facial recognition was unlawful because the rules left too much choice to officers.
+What does Von Hannover v Germany (2004) decide? ~~ Photos of daily life that add nothing to a public debate can breach Article 8.
+What does Big Brother Watch v UK (2021) decide? ~~ Bulk interception needs strong safeguards from start to finish.
+What does ZXC v Bloomberg (2022) decide? ~~ A suspect normally has a reasonable expectation of privacy before charge.
+Which article protects private and family life, home and correspondence? ~~ Article 8.
+What kind of right is Article 8? ~~ A qualified right.
+Which four things does Article 8(1) name? ~~ Private life, family life, home and correspondence.
+What does "correspondence" cover today? ~~ Letters, phone calls, emails and messages.
+What does "necessary in a democratic society" mean? ~~ There is a real need, and the limit is proportionate.
+Which Act controls most state surveillance and interception? ~~ The Investigatory Powers Act 2016.
+Who must approve a warrant to intercept messages under this "double lock"? ~~ A minister and a judge.
+Which Act protects people from repeated conduct that causes alarm or distress? ~~ The Protection from Harassment Act 1997.
+How many incidents are needed for a "course of conduct" in harassment of one person? ~~ At least two.
+Which case was about a model who was photographed leaving a drug support meeting? ~~ Campbell v MGN (2004).
+Which case was about the police keeping the DNA of people who had not been convicted? ~~ S and Marper v UK (2008).
+Which case was about a law that made gay relationships between men a crime? ~~ Dudgeon v UK (1981).
+What does "family life" include? ~~ Close personal ties that exist in fact.
+What does a "positive obligation" under Article 8 mean? ~~ The state must take steps to protect the right.
+What is "misuse of private information"? ~~ A tort that protects private facts from being made public.
+What is the first question in a claim for misuse of private information? ~~ Was there a reasonable expectation of privacy?.
+Which right is most often balanced against Article 8 in press cases? ~~ Article 10.
+What does the law of confidentiality protect? ~~ Secrets that are shared in trust.
+What did the Supreme Court decide in For Women Scotland (2025)? ~~ In the Equality Act 2010, "sex" means biological sex.
+What did ZXC v Bloomberg (2022) decide? ~~ A person under criminal investigation normally expects privacy before they are charged.
+What must a claimant show for breach of confidence under Coco v Clark (1969)? ~~ Confidential information, a duty of confidence and use without permission.
+Which defence can justify telling a confidential secret? ~~ The public interest, as when it shows serious wrongdoing.
+
+## 6.4
+What does DPP v Ziegler (2021) decide? ~~ Deliberately blocking a road can be protected by Articles 10 and 11, depending on proportionality.
+What does DPP v Jones (1999) decide? ~~ A peaceful assembly on a highway can be a reasonable use of it.
+What does R (Laporte) v CC Gloucestershire (2006) decide? ~~ Police can act to prevent a breach of the peace only if it is about to happen.
+What does Redmond-Bate v DPP (1999) decide? ~~ Free speech includes the irritating and the unwelcome, as long as it doesn't provoke violence.
+What does section 11 of the Public Order Act 1986 require? ~~ Six clear days' notice of a protest march.
+What does Lachaux v Independent Print (2019) decide? ~~ Serious harm to reputation must be shown from the actual facts and effect.
+What are the main defences to defamation? ~~ Truth, honest opinion, publication in the public interest, and privilege.
+What does Young, James and Webster v UK (1981) decide? ~~ Article 11 includes a right not to join a trade union.
+What does Article 10 protect? ~~ Freedom of expression.
+What does Article 11 protect? ~~ Freedom of peaceful assembly and association.
+What kind of rights are Articles 10 and 11? ~~ Qualified rights.
+What is "freedom of association"? ~~ The right to join with others in groups such as trade unions.
+Which type of assembly does Article 11 protect? ~~ A peaceful one.
+Which Act gives the police most of their powers over marches and protests? ~~ The Public Order Act 1986.
+How much notice must normally be given of a protest march under section 11 of that Act? ~~ Six clear days.
+Which section lets police put conditions on a march? ~~ Section 12.
+Which section lets police put conditions on a public assembly? ~~ Section 14.
+How many people are needed for a "public assembly" under that Act? ~~ Two or more.
+Which Act made it an offence to lock on during a protest? ~~ The Public Order Act 2023.
+What is "defamation"? ~~ A false statement that harms a person's reputation.
+What is "libel"? ~~ Defamation in a lasting form, such as writing.
+What is "slander"? ~~ Defamation in a passing form, such as speech.
+Which Act reformed the law of defamation? ~~ The Defamation Act 2013.
+What is "hate speech"? ~~ Speech that stirs up hatred of people because of who they are.
+What is a "breach of the peace"? ~~ When harm is done or likely to be done to a person, or to property in their presence.
+What does the "chilling effect" mean? ~~ People keep silent as they fear being punished.
+What did Handyside v UK (1976) say about free speech? ~~ It covers ideas that offend, shock or disturb.
+Which kind of speech is given the strongest protection? ~~ Political speech.
+How did DPP v Cuciurean (2022) limit Ziegler? ~~ A court need not ask about proportionality for every offence, as with aggravated trespass.
+When can police put conditions on a march under section 12? ~~ When they reasonably believe that it may cause serious disorder, damage, disruption or intimidation.
+
+## 6.5
+What are the three grounds of review in the GCHQ case (1985)? ~~ Illegality, irrationality and procedural impropriety.
+What does Associated Provincial Picture Houses v Wednesbury (1948) decide? ~~ A court can set aside a decision that is so unreasonable that no reasonable body could have made it.
+What does R (Daly) v Home Secretary (2001) decide? ~~ In human rights cases, courts ask whether the limit was proportionate.
+What does R (Miller) v Prime Minister (2019) decide? ~~ The courts can review a decision to suspend Parliament, and that one was unlawful.
+What are the main conditions for a claim in Strasbourg? ~~ A victim, a claim against a state, UK remedies used up, and no more than four months.
+What does Smith and Grady v UK (1999) show? ~~ Unreasonableness review was too weak to protect Convention rights.
+What does a quashing order do? ~~ It sets aside an unlawful decision by a public body.
+What happened to the Bill of Rights Bill 2022? ~~ It would have replaced the Human Rights Act, but it was dropped in June 2023.
+Where can a person first bring a claim about a breach of Convention rights? ~~ In a UK court.
+What is "judicial review"? ~~ A court checks if a public body has acted lawfully.
+Which court hears most judicial review claims in England and Wales? ~~ The Administrative Court in the High Court.
+What is the normal time limit for judicial review? ~~ Promptly, and within three months.
+What is "standing" in judicial review? ~~ A sufficient interest in the matter.
+Which case set out the modern grounds of judicial review? ~~ The GCHQ case (1985).
+What does "illegality" mean as a ground of review? ~~ The body went beyond its powers or got the law wrong.
+What does "procedural impropriety" mean? ~~ The body did not follow a fair procedure.
+What does a "quashing order" do? ~~ It sets a decision aside.
+What does a "mandatory order" do? ~~ It tells a public body to do its duty.
+What must a person do before going to the Strasbourg court? ~~ Use up the remedies in the UK courts.
+What is the time limit for going to Strasbourg? ~~ Four months from the final UK decision.
+What is the name for the payment that the Strasbourg court can order? ~~ Just satisfaction.
+Which body checks that states obey Strasbourg judgments? ~~ The Committee of Ministers.
+How many judges sit in the Grand Chamber? ~~ 17.
+Which body in Great Britain promotes equality and human rights? ~~ The Equality and Human Rights Commission.
+What was the Bill of Rights Bill of 2022 meant to do? ~~ Replace the Human Rights Act.
+What happened to the Bill of Rights Bill? ~~ It was dropped in June 2023.
+Which countries left, or had to leave, the European Convention system? ~~ Greece for a time, and Russia in 2022.
+What does Wednesbury unreasonableness mean? ~~ A decision so unreasonable that no reasonable body could have made it.
+How did R (Daly) v Home Secretary (2001) change judicial review in rights cases? ~~ It asked whether the limit was proportionate, which is a stricter test.
+What happened in Smith and Grady v UK (1999)? ~~ Unreasonableness review had set too high a bar to protect the rights of gay service people.
+
+## 7.1
+What does Hyde v Wrench (1840) decide? ~~ A counter-offer ends the original offer.
+What does Adams v Lindsell (1818) decide? ~~ Acceptance by post takes effect when the letter is posted.
+What does Entores v Miles Far East (1955) decide? ~~ Acceptance by an instant method takes effect when and where it is received.
+What does Felthouse v Bindley (1862) decide? ~~ Silence is not acceptance.
+What does Byrne v Van Tienhoven (1880) decide? ~~ Withdrawal of an offer takes effect only when it is received.
+What does Dickinson v Dodds (1876) decide? ~~ An offer can be withdrawn through a reliable third party.
+What does Holwell Securities v Hughes (1974) decide? ~~ The postal rule does not apply if the offer asks for actual notice.
+What does Fisher v Bell (1961) decide? ~~ Goods in a shop window are an invitation to treat, not an offer.
+What does Household Fire v Grant (1879) decide? ~~ The postal rule applies even if the letter is lost.
+What is an "offer"? ~~ A clear statement of terms on which a person is ready to be bound.
+What is an "invitation to treat"? ~~ An invitation to others to make an offer or to negotiate.
+What is "acceptance"? ~~ Full agreement to all the terms of an offer.
+What are the main elements of a valid contract? ~~ Agreement, consideration and intention to create legal relations.
+Which is usually an invitation to treat? ~~ Goods on a shelf in a shop.
+Which case decided that goods on display in a self-service shop are an invitation to treat? ~~ Pharmaceutical Society v Boots (1953).
+Which case decided that an advert could be a unilateral offer? ~~ Carlill v Carbolic Smoke Ball Co (1893).
+What is a "unilateral" offer? ~~ An offer to pay for an act, which anyone can accept by doing it.
+What is a "bilateral" contract? ~~ One in which both sides make promises.
+What is a "counter-offer"? ~~ A reply that changes the terms and ends the original offer.
+Which case shows that a counter-offer destroys the original offer? ~~ Hyde v Wrench (1840).
+What does the "postal rule" say? ~~ Acceptance takes effect when the letter is posted.
+Which case is the origin of the postal rule? ~~ Adams v Lindsell (1818).
+Which case is the authority on silence? ~~ Felthouse v Bindley (1862).
+What happens to an offer after a reasonable time has passed? ~~ It lapses and can no longer be accepted.
+What is the "offeree"? ~~ The person to whom an offer is made.
+What did Brinkibon v Stahag Stahl (1983) say about messages sent out of office hours? ~~ There is no universal rule, as it depends on intention and business practice.
+In an auction, who makes the offer? ~~ The bidder.
+In Carlill, why did Mrs Carlill not need to tell the company that she had accepted? ~~ The company had given up the need for notice, as it asked for an act.
+In Hyde v Wrench, W offered a farm for £1,000. H offered £950, which was refused. H then agreed to pay £1,000. Was there a contract? ~~ No, as H's offer of £950 had ended the first offer.
+In Thornton v Shoe Lane Parking (1971), when was the contract with the car park machine made? ~~ When the customer drove in and took the ticket.
+
+## 7.2
+What does Chappell v Nestlé (1960) decide? ~~ Consideration need not be adequate. Even wrappers that were thrown away were enough.
+What does Re McArdle (1951) decide? ~~ Work done before the promise is past consideration and doesn't support a contract.
+What does Stilk v Myrick (1809) decide? ~~ Doing only what you are already bound to do is not good consideration.
+What does Williams v Roffey (1990) decide? ~~ A practical benefit can be consideration for a promise to pay more, if there is no duress.
+What does Foakes v Beer (1884) decide? ~~ Paying part of a debt does not clear the whole debt.
+What does High Trees (1947) establish? ~~ Promissory estoppel: a person may be stopped from going back on a promise that another relied on.
+What does Balfour v Balfour (1919) decide? ~~ Agreements between spouses are presumed not to be legally binding.
+What does Tweddle v Atkinson (1861) decide? ~~ A person who is not a party to a contract can't sue on it.
+What does MWB v Rock (2018) decide? ~~ A term that changes must be in writing is normally effective.
+What is "consideration" in contract law? ~~ Something of value that each side gives or promises to the other.
+Which phrase best sums up consideration? ~~ The price for which the promise is bought.
+What does "executed consideration" mean? ~~ An act that has already been done in return for a promise.
+What does "executory consideration" mean? ~~ A promise to do something in the future.
+What does "consideration must be sufficient but need not be adequate" mean? ~~ It must have some value, but need not be a fair price.
+Which case involved chocolate wrappers? ~~ Chappell v Nestlé (1960).
+What is "past consideration"? ~~ Something done before the promise was made.
+Which case is a leading example of past consideration? ~~ Re McArdle (1951).
+What does "intention to create legal relations" mean? ~~ Both sides mean the agreement to be legally binding.
+What is presumed about agreements in business? ~~ That they are intended to be legally binding.
+What is presumed about agreements between family members? ~~ That they are not intended to be legally binding.
+What is "privity of contract"? ~~ Only the parties to a contract can sue or be sued on it.
+Which Act lets some third parties enforce a contract? ~~ The Contracts (Rights of Third Parties) Act 1999.
+Which case shows that a third party could not sue at common law? ~~ Tweddle v Atkinson (1861).
+Who normally has capacity to make a contract? ~~ An adult who understands what they are doing.
+What does "consideration must move from the promisee" mean? ~~ A person who wants to enforce a promise must have given something for it.
+What is the rule in Pinnel's Case (1602)? ~~ Paying part of a debt on the due date does not clear the whole debt.
+Which House of Lords case confirmed the rule in Pinnel's Case? ~~ Foakes v Beer (1884).
+What can clear a debt under the exception in Pinnel's Case? ~~ Paying a smaller sum earlier, at the creditor's request.
+What does promissory estoppel do? ~~ It stops a person from going back on a promise that another has relied on.
+Which case is the basis of modern promissory estoppel? ~~ Central London Property v High Trees (1947).
+
+## 7.3
+What does Hong Kong Fir (1962) decide? ~~ For innominate terms, a contract can be ended only if the breach takes away substantially the whole benefit.
+What does Poussard v Spiers (1876) decide? ~~ Missing the opening nights was a breach of condition.
+What does Bettini v Gye (1876) decide? ~~ Missing some rehearsals was only a breach of warranty.
+What does M&S v BNP Paribas (2015) decide? ~~ A term is implied only if it is necessary to make the contract work or is so obvious that it goes without saying.
+What does L'Estrange v Graucob (1934) decide? ~~ A person is bound by what they sign, even if they have not read it.
+What does Olley v Marlborough Court (1949) decide? ~~ Notice of a clause must be given before or when the contract is made.
+What does section 65 of the Consumer Rights Act 2015 say? ~~ A trader can't exclude liability for death or injury caused by negligence.
+What does George Mitchell v Finney Lock Seeds (1983) show? ~~ A clause between businesses can be unreasonable if the party relying on it could easily have insured.
+What is a "term" of a contract? ~~ A promise that forms part of the contract.
+What is an "express term"? ~~ One that the parties have stated in words or in writing.
+What is an "implied term"? ~~ One that is not stated but is still part of the contract.
+What is a "condition"? ~~ A very important term that goes to the root of the contract.
+What is a "warranty"? ~~ A minor term, for which only damages can be claimed if broken.
+What is an "innominate term"? ~~ One whose effect depends on how serious the breach is.
+Which case is the authority on innominate terms? ~~ Hong Kong Fir v Kawasaki (1962).
+Which Act implies terms into contracts between a trader and a consumer? ~~ The Consumer Rights Act 2015.
+How long does a consumer have for the short-term right to reject faulty goods? ~~ 30 days.
+What is an "exclusion clause"? ~~ A term that tries to remove liability for a breach.
+What is a "limitation clause"? ~~ A term that limits liability to a certain amount.
+Which Act controls exclusion clauses between businesses? ~~ The Unfair Contract Terms Act 1977.
+What must a court decide first about an exclusion clause? ~~ Whether it was incorporated into the contract.
+Which is one way in which a clause can be incorporated? ~~ By signature.
+What does "contra proferentem" mean? ~~ Unclear words are read against the person who relies on them.
+What is the "officious bystander" test? ~~ A term is so obvious that both parties would say "of course" to it.
+What does Schedule 2 to the 1977 Act list as relevant to reasonableness? ~~ The strength of each side's bargaining position.
+Which consumer rights can't be excluded under section 31 of the Consumer Rights Act 2015? ~~ The rights that goods are of satisfactory quality, fit and as described.
+What remedies come after the short-term right to reject under the 2015 Act? ~~ Repair or replacement, then a price reduction or the final right to reject.
+In Marks and Spencer v BNP Paribas (2015), what did the Supreme Court say about implied terms? ~~ They must be necessary or obvious, not just reasonable.
+In Thornton v Shoe Lane Parking, what did Lord Denning say about very unusual clauses? ~~ They need to be pointed out in a very clear way.
+In Spurling v Bradshaw (1956), how was an exclusion clause incorporated? ~~ Through a regular course of dealing.
+
+## 7.4
+What does Bisset v Wilkinson (1927) decide? ~~ An honest opinion is not a statement of fact.
+What does Edgington v Fitzmaurice (1885) decide? ~~ A false statement of present intention is a false statement of fact. It need not be the only reason for the contract.
+What does With v O'Flanagan (1936) decide? ~~ A true statement that becomes false before the contract must be corrected.
+What does Redgrave v Hurd (1881) decide? ~~ A person can still claim even if they could have checked the facts.
+What does Derry v Peek (1889) decide? ~~ Fraud means a false statement made knowingly, without belief in its truth, or recklessly.
+What does section 2(1) of the Misrepresentation Act 1967 do? ~~ It gives damages unless the maker proves reasonable grounds for believing the statement.
+What are the four bars to rescission? ~~ Affirmation, lapse of time, third party rights, and when the parties can't be put back as they were.
+What does Atlas Express v Kafco (1989) decide? ~~ A threat to break a contract, when there is no practical choice, can be economic duress.
+What is a "misrepresentation"? ~~ A false statement of fact that leads someone to make a contract.
+What does "void" mean? ~~ The contract never had any legal effect.
+What does "voidable" mean? ~~ The contract is valid until the innocent party sets it aside.
+Which type of misrepresentation is made dishonestly? ~~ Fraudulent.
+Which case defines fraudulent misrepresentation? ~~ Derry v Peek (1889).
+Which Act covers negligent misrepresentation? ~~ The Misrepresentation Act 1967.
+What does "rescission" mean? ~~ Putting the parties back in the position they were in before the contract.
+Which type of contract needs full disclosure of important facts? ~~ A contract of insurance.
+What does "inducement" mean here? ~~ The statement was a reason for making the contract.
+Which case held that a half-truth can be a misrepresentation? ~~ Dimmock v Hallett (1866).
+Which case is about a doctor who sold his practice after his patients had left? ~~ With v O'Flanagan (1936).
+What is "economic duress"? ~~ Improper commercial pressure that leaves no practical choice.
+What is the effect of economic duress on a contract? ~~ It is voidable.
+What does "lawful act duress" involve? ~~ A threat to do something that is legal.
+Which remedy is mainly available for an innocent misrepresentation? ~~ Rescission.
+Who must prove that a misrepresentation was fraudulent? ~~ The person who says that it was.
+What is a "bar" to rescission? ~~ Something that stops a contract from being set aside.
+How does Derry v Peek define fraud? ~~ A false statement made knowingly, without belief in it or recklessly.
+What was decided in Howard Marine v Ogden (1978)? ~~ The owners had not proved that they had reasonable grounds for their statement.
+What was decided in Royscot Trust v Rogerson (1991)? ~~ Damages under section 2(1) are worked out as they are for fraud.
+What did North Ocean Shipping v Hyundai (The Atlantic Baron) (1979) show about duress? ~~ A right to set aside can be lost by waiting too long.
+In With v O'Flanagan, why did the seller have a duty to speak? ~~ A true statement had become false before the contract was made.
+
+## 7.5
+What does Cutter v Powell (1795) decide? ~~ Where one sum is due for complete performance, part performance earns nothing.
+What does Hoenig v Isaacs (1952) decide? ~~ If performance is substantial, the price is due, less the cost of putting faults right.
+What does Taylor v Caldwell (1863) decide? ~~ A contract is frustrated if the thing it depends on is destroyed without fault.
+What does Krell v Henry (1903) decide? ~~ A contract is frustrated if its whole common purpose is gone.
+What does Davis v Fareham (1956) decide? ~~ A contract isn't frustrated just because it has become harder or more expensive.
+What does Hochster v De La Tour (1853) decide? ~~ After an anticipatory breach, the innocent party can sue at once.
+What does Hadley v Baxendale (1854) decide? ~~ Damages cover losses that arise naturally or that both parties had in mind when they made the contract.
+What does Cavendish v Makdessi (2015) decide? ~~ A clause is a penalty if it is out of all proportion to a legitimate interest in performance.
+What does "discharge" of a contract mean? ~~ The contract comes to an end.
+What is the basic rule on performance? ~~ It must be complete and exact.
+Which case is the leading example of the strict rule on performance? ~~ Cutter v Powell (1795).
+What is a "divisible" contract? ~~ One that has separate parts, each with its own payment.
+What is "frustration"? ~~ An event that nobody caused makes performance impossible or very different.
+Which Act deals with money after frustration? ~~ The Law Reform (Frustrated Contracts) Act 1943.
+What is an "anticipatory breach"? ~~ A party says or shows before the time for performance that they will not perform.
+Which case is the leading example of anticipatory breach? ~~ Hochster v De La Tour (1853).
+What is the main remedy for a breach of contract? ~~ Damages.
+What is the aim of damages in contract? ~~ To put the claimant in the position they would be in if it had been performed.
+Which case sets the test for remoteness in contract? ~~ Hadley v Baxendale (1854).
+What does "mitigation of loss" mean? ~~ The claimant must take reasonable steps to keep the loss small.
+What are "liquidated damages"? ~~ A sum that was agreed in the contract to be paid on breach.
+What is "specific performance"? ~~ An order to carry out the contract.
+What is an "injunction"? ~~ An order to do something or to stop doing it.
+What type of remedy is specific performance? ~~ An equitable remedy, given only if the court thinks it is right.
+When must a claimant with a contract claim normally start it? ~~ Within six years of the breach.
+What are the two parts of the test in Hadley v Baxendale? ~~ Losses that arise naturally, and losses that both sides had in mind.
+When can damages for disappointment be claimed? ~~ When a main aim of the contract is pleasure or peace of mind.
+Which case gave damages for a bad holiday? ~~ Jarvis v Swans Tours (1973).
+What is the test for a penalty clause in Cavendish v Makdessi (2015)? ~~ Whether the sum is out of all proportion to a legitimate interest.
+Why did the court refuse an order to keep a shop open in Co-operative Insurance v Argyll (1998)? ~~ It would need constant supervision and could force a business to run at a loss.

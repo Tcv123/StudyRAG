@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1 — Negligence: Injury and Damage</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Negligence: Injury and Damage</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 2 (spec section 3.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Negligence</strong> is the most important tort. You need to know how C proves a <strong>duty of care</strong>, a <strong>breach</strong> of it, and <strong>damage</strong> that was caused by the breach and was not too remote.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Proving negligence" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="law_negligence" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3730a3"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Duty</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Did D owe a</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">duty of care?</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Breach</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Below the</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">reasonable person?</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_negligence)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Damage</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Caused by D and</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">not too remote?</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_negligence)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Defences</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Any that</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">reduce liability?</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_negligence)"/>
+</svg></div>
+
+<div class="definition">
+    A <strong>tort</strong> is a civil wrong. The <strong>claimant (C)</strong> must prove the case on the <strong>balance of probabilities</strong>.
+</div>
+
+<h2>1. Duty of care</h2>
+
+<h3>The neighbour principle</h3>
+
+<p>In <strong>Donoghue v Stevenson (1932)</strong>, a woman became ill after she drank ginger beer with a dead snail in the bottle. She had no contract with the maker. Lord Atkin said that you must take reasonable care to avoid acts or omissions that would be likely to injure your <strong>neighbour</strong>, someone closely and directly affected by what you do.</p>
+
+<h3>Which test today?</h3>
+
+<p><strong>Robinson v Chief Constable of West Yorkshire (2018)</strong> explained the modern approach:</p>
+
+<ol>
+    <li><strong>Is there already an established duty?</strong> Examples: road users, doctor and patient, employer and employee, manufacturer and consumer.</li>
+    <li><strong>If not, is there a similar case?</strong> Courts develop the law step by step.</li>
+    <li><strong>Only for truly new situations</strong> should the court ask what is <strong>fair, just and reasonable</strong>.</li>
+</ol>
+
+<p>The older <strong>Caparo v Dickman (1990)</strong> test had three parts: foreseeable harm, <strong>proximity</strong>, and fair, just and reasonable. It isn't needed in every case.</p>
+
+<h3>Public bodies and omissions</h3>
+
+<table>
+    <tr><th>Case</th><th>Result</th></tr>
+    <tr><td><strong>Hill v CC West Yorkshire (1988)</strong></td><td>No duty for failing to catch a murderer</td></tr>
+    <tr><td><strong>Michael v CC South Wales (2015)</strong></td><td>No duty for a slow response to a 999 call</td></tr>
+    <tr><td><strong>Robinson (2018)</strong></td><td>The police <strong>were</strong> liable for an injury that they caused during an arrest</td></tr>
+</table>
+
+<p>The difference is between <strong>causing</strong> harm and <strong>failing to prevent</strong> it.</p>
+
+<h2>2. Breach of duty</h2>
+
+<p>D must reach the standard of the <strong>reasonable person</strong> (<strong>Blyth v Birmingham Waterworks, 1856</strong>). This is <strong>objective</strong>.</p>
+
+<h3>Who is D?</h3>
+
+<table>
+    <tr><th>D</th><th>Standard</th><th>Case</th></tr>
+    <tr><td><strong>Learner</strong></td><td>A competent driver</td><td><strong>Nettleship v Weston (1971)</strong></td></tr>
+    <tr><td><strong>Child</strong></td><td>A reasonable child of that age</td><td><strong>Mullin v Richards (1998)</strong></td></tr>
+    <tr><td><strong>Professional</strong></td><td>A responsible body of people in that profession</td><td><strong>Bolam v Friern HMC (1957)</strong></td></tr>
+    <tr><td><strong>Junior doctor</strong></td><td>The same as a competent doctor in that post</td><td><strong>Wilsher v Essex AHA (1988)</strong></td></tr>
+</table>
+
+<p><strong>Bolitho (1997)</strong> added that the professional opinion must be <strong>logical</strong>. <strong>Montgomery v Lanarkshire Health Board (2015)</strong> changed the law on <strong>advice</strong>. A doctor must tell patients of any risk that a reasonable person in the patient's position would find significant.</p>
+
+<h3>How risky was it?</h3>
+
+<table>
+    <tr><th>Factor</th><th>Case</th></tr>
+    <tr><td><strong>Size of the risk</strong></td><td><strong>Bolton v Stone (1951)</strong>: a cricket ball rarely left the ground, so no breach</td></tr>
+    <tr><td><strong>Seriousness of possible harm</strong></td><td><strong>Paris v Stepney BC (1951)</strong>: a worker with one good eye</td></tr>
+    <tr><td><strong>Cost of precautions</strong></td><td><strong>Latimer v AEC (1953)</strong>: no need to close the factory</td></tr>
+    <tr><td><strong>Benefit of taking the risk</strong></td><td><strong>Watt v Hertfordshire CC (1954)</strong>: saving a life</td></tr>
+    <tr><td><strong>What was known at the time</strong></td><td><strong>Roe v Minister of Health (1954)</strong>: invisible cracks</td></tr>
+</table>
+
+<h3>Res ipsa loquitur</h3>
+
+<p>"The thing speaks for itself." C can use this if D was in <strong>control</strong>, the event would not normally happen without <strong>negligence</strong>, and there is no other explanation (<strong>Scott v London and St Katherine Docks, 1865</strong>).</p>
+
+<h2>3. Damage</h2>
+
+<h3>Factual causation</h3>
+
+<p><strong>But for</strong> the breach, would C have suffered the harm? In <strong>Barnett v Chelsea and Kensington HMC (1969)</strong>, a doctor sent a poisoned man home. He would have died anyway, so the hospital was not liable.</p>
+
+<p>In some cases with several possible causes, courts relax the rule. In <strong>Fairchild v Glenhaven (2002)</strong>, it was enough that each employer had <strong>materially increased the risk</strong> of an asbestos disease.</p>
+
+<h3>Intervening acts</h3>
+
+<p>A new act by C, a third party or nature can break the chain if it was not foreseeable or was unreasonable (<strong>McKew v Holland, 1969</strong>).</p>
+
+<h3>Remoteness</h3>
+
+<p>D is liable only for a <strong>type</strong> of damage that was <strong>reasonably foreseeable</strong> (<strong>The Wagon Mound (No 1), 1961</strong>).</p>
+
+<ul>
+    <li>The exact <strong>way</strong> it happened need not be foreseeable (<strong>Hughes v Lord Advocate, 1963</strong>).</li>
+    <li>The <strong>extent</strong> need not be foreseeable. This is the <strong>thin skull rule</strong> (<strong>Smith v Leech Brain, 1962</strong>).</li>
+</ul>
+
+<h2>4. Evaluation</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Flexible, and can cover new situations</td><td><strong>Fault</strong> can be hard and costly to prove</td></tr>
+    <tr><td>Gives <strong>corrective justice</strong></td><td>Two people with the same injury may get everything or nothing</td></tr>
+    <tr><td>Encourages <strong>care</strong></td><td>Cases are slow</td></tr>
+    <tr><td>Insurance <strong>spreads the loss</strong></td><td><strong>Policy</strong> limits can leave victims without a claim</td></tr>
+</table>
+
+<p>Some people prefer a <strong>no-fault</strong> scheme, as in New Zealand. The state pays all accident victims without asking who was to blame. This is quicker, but payments are lower, and there may be less reason to be careful.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Anya passed her test last week. She checks her phone while driving in heavy rain and hits Ben, who has unusually weak bones and breaks both legs.</em></p>
+
+<div class="answer">
+    <p>Drivers owe an established duty to other road users, so there is no need for the Caparo test (Robinson). Anya must reach the standard of a reasonably competent driver, and it doesn't matter that she is new (Nettleship). Looking at a phone in heavy rain falls far below this, because the risk is high and the possible harm is serious. But for this, Ben would not have been hit. Injury to a pedestrian is a foreseeable type of harm, so it is not too remote. His weak bones made the injury worse, but Anya must take him as she finds him (Smith v Leech Brain). She is liable for all of it.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Using <strong>Caparo</strong> for every duty question.</li>
+    <li>Mixing up <strong>causation in fact</strong> and <strong>remoteness</strong>.</li>
+    <li>Saying that a learner is judged as a learner.</li>
+    <li>Applying Bolam to a failure to <strong>warn</strong> of risks. Use <strong>Montgomery</strong>.</li>
+    <li>Forgetting to reach a conclusion on <strong>liability</strong>.</li>
+</ul>
+
+<div class="exam-tip">Spend your words where the facts point. If the parties are driver and pedestrian, one line on duty is enough. Save the detail for breach.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the approach to duty after Robinson?</li>
+    <li>Can you give the standard for learners, children and professionals?</li>
+    <li>Can you list five risk factors with cases?</li>
+    <li>Can you explain the "but for" test and remoteness?</li>
+    <li>Can you give two points for and against a no-fault scheme?</li>
+</ul>
+
+</div>
+</body>
+</html>

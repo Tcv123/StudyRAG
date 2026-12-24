@@ -493,6 +493,24 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Business Dynamics', date: '2027-05-12', time: 'PM', duration: '2h' },
     { paper: 'Component 2 — Business Considerations', date: '2027-05-21', time: 'PM', duration: '1h 30m' },
   ],
+  // AQA 7162, from the final summer 2027 timetable.
+  'Law_AQA|alevel': [
+    { paper: 'Paper 1 — Legal System and Criminal Law', date: '2027-05-20', time: 'PM', duration: '2h' },
+    { paper: 'Paper 2 — Legal System and Law of Tort', date: '2027-05-27', time: 'AM', duration: '2h' },
+    { paper: 'Paper 3 — Legal System and Contract or Human Rights', date: '2027-06-10', time: 'PM', duration: '2h' },
+  ],
+  // OCR H418, from the final summer 2027 timetable.
+  'Law_OCR|alevel': [
+    { paper: 'Component 1 — The Legal System and Criminal Law', date: '2027-05-20', time: 'PM', duration: '2h' },
+    { paper: 'Component 2 — Law Making and the Law of Tort', date: '2027-05-27', time: 'AM', duration: '2h' },
+    { paper: 'Component 3 or 4 — The Nature of Law, with Human Rights or Contract', date: '2027-06-10', time: 'PM', duration: '2h' },
+  ],
+  // Eduqas A150, from the final summer 2027 timetable.
+  'Law_Eduqas|alevel': [
+    { paper: 'Component 1 — The Nature of Law and the Legal System', date: '2027-05-20', time: 'PM', duration: '1h 30m' },
+    { paper: 'Component 2 — Substantive Law in Practice', date: '2027-05-27', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 3 — Perspectives on Substantive Law', date: '2027-06-10', time: 'PM', duration: '2h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

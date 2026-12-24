@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2.2 — Criminal Process and Lay People</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2.2 Criminal Process and Lay People</h1>
+<p class="spec-ref">Eduqas A-level Law (A150) &mdash; Component 1 Section B (spec section 1.2.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how criminal cases are classified and tried, the appeal routes, <strong>sentencing</strong>, and the role of <strong>lay people</strong>: magistrates and juries.</p>
+
+<h2>1. The decision to prosecute</h2>
+
+<p>The police investigate. The <strong>Crown Prosecution Service (CPS)</strong>, led by the Director of Public Prosecutions, decides on the charge in most serious cases. Prosecutors use the <strong>Full Code Test</strong>:</p>
+
+<ol>
+    <li><strong>Evidential stage:</strong> is there a realistic prospect of conviction?</li>
+    <li><strong>Public interest stage:</strong> is a prosecution needed? The seriousness of the offence, the harm to the victim and the age of the suspect all matter.</li>
+</ol>
+
+<h2>2. Bail</h2>
+
+<p>Under the <strong>Bail Act 1976</strong> there is a general right to bail. It can be refused if there are substantial grounds to believe that the person would:</p>
+
+<ul>
+    <li>fail to come to court</li>
+    <li>commit another offence</li>
+    <li>interfere with witnesses.</li>
+</ul>
+
+<p>The court may set <strong>conditions</strong>, such as a curfew, a tag or living at a certain address. Only the Crown Court can grant bail to a person charged with murder.</p>
+
+<h2>3. Types of offence</h2>
+
+<table>
+    <tr><th>Type</th><th>Where tried</th><th>Examples</th></tr>
+    <tr><td><strong>Summary</strong></td><td>Magistrates' court</td><td>Common assault, most driving offences</td></tr>
+    <tr><td><strong>Triable either way</strong></td><td>Magistrates' court or Crown Court</td><td>Theft, assault causing actual bodily harm</td></tr>
+    <tr><td><strong>Indictable only</strong></td><td>Crown Court</td><td>Murder, manslaughter, rape, robbery</td></tr>
+</table>
+
+<p>Every case starts in the <strong>magistrates' court</strong>.</p>
+
+<h3>Either way offences</h3>
+
+<ol>
+    <li><strong>Plea before venue:</strong> D says how they will plead.</li>
+    <li><strong>Guilty:</strong> the magistrates sentence D or send D to the Crown Court for sentence.</li>
+    <li><strong>Not guilty:</strong> at the <strong>allocation</strong> hearing, the magistrates decide whether they have enough power to deal with the case. If they accept it, D can still choose a Crown Court trial.</li>
+</ol>
+
+<div class="definition">
+    <strong>Watch for a change.</strong> The Courts and Tribunals Bill was still before Parliament in late 2026. It would end D's right to choose and allow a judge to sit alone in complex fraud cases. Until it is passed, the rules above are the law.
+</div>
+
+<h2>4. Appeals</h2>
+
+<table>
+    <tr><th>From</th><th>To</th><th>Grounds</th></tr>
+    <tr><td><strong>Magistrates' court</strong></td><td>Crown Court</td><td>Conviction or sentence. A rehearing. Defence only.</td></tr>
+    <tr><td><strong>Magistrates' court</strong></td><td>High Court</td><td>Point of law, "case stated". Either side.</td></tr>
+    <tr><td><strong>Crown Court</strong></td><td>Court of Appeal</td><td>Conviction <strong>unsafe</strong>, or sentence too harsh. Needs leave.</td></tr>
+    <tr><td><strong>Court of Appeal</strong></td><td>Supreme Court</td><td>Point of law of general public importance</td></tr>
+</table>
+
+<p>The prosecution has limited rights, such as asking for an <strong>unduly lenient</strong> sentence to be reviewed.</p>
+
+<h2>5. Lay magistrates</h2>
+
+<ul>
+    <li>Volunteers aged <strong>18 to 74</strong>, unpaid except for expenses.</li>
+    <li>They live or work near the court and sit for at least <strong>13 days</strong> a year.</li>
+    <li>They need qualities such as good character, understanding, sound judgement and commitment.</li>
+    <li><strong>Two or three</strong> sit together, with a <strong>legal adviser</strong>.</li>
+    <li>They deal with more than 90 per cent of criminal cases.</li>
+    <li>Since November 2024, they can give up to <strong>12 months</strong> in prison for one either way offence.</li>
+</ul>
+
+<p>A <strong>District Judge (Magistrates' Courts)</strong> is a paid lawyer who sits alone.</p>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Local knowledge</td><td>Many are older, so not fully representative</td></tr>
+    <tr><td>Cheap</td><td>Sentences can differ between areas</td></tr>
+    <tr><td>Three opinions</td><td>May rely too much on the legal adviser</td></tr>
+    <tr><td>Few appeals</td><td>May be too ready to believe the police</td></tr>
+</table>
+
+<h2>6. Juries</h2>
+
+<p>The rules are in the <strong>Juries Act 1974</strong>, as amended by the <strong>Criminal Justice Act 2003</strong>.</p>
+
+<ul>
+    <li>12 people chosen <strong>at random</strong> from the electoral register.</li>
+    <li>Aged <strong>18 to 75</strong>, and resident in the UK for at least five years since the age of 13.</li>
+    <li><strong>Disqualified:</strong> people on bail, and those who have had certain sentences in the last ten years.</li>
+    <li>The judge decides on the <strong>law</strong>. The jury decides on the <strong>facts</strong>.</li>
+    <li>The verdict should be unanimous. After at least <strong>2 hours 10 minutes</strong>, the judge can accept <strong>11 to 1 or 10 to 2</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Public confidence</strong>, a tradition of centuries</td><td>May not <strong>understand</strong> complex evidence</td></tr>
+    <tr><td><strong>Jury equity:</strong> can acquit against the law, as in <strong>R v Ponting (1985)</strong></td><td><strong>Bias:</strong> <strong>Sander v UK (2000)</strong></td></tr>
+    <tr><td><strong>Independence:</strong> <strong>Bushell's Case (1670)</strong></td><td><strong>Media</strong> and internet</td></tr>
+    <tr><td><strong>Random</strong> cross-section</td><td><strong>No reasons</strong>, so errors are hard to find</td></tr>
+</table>
+
+<p>Research by <strong>Professor Cheryl Thomas (2010)</strong> found little evidence of unfair treatment by race across juries as a whole. But many jurors did not fully understand the judge's directions. Written directions now help.</p>
+
+<p>A judge can sit without a jury if there is a real danger of <strong>jury tampering</strong> (Criminal Justice Act 2003).</p>
+
+<h2>7. Sentencing</h2>
+
+<p>The <strong>Sentencing Code</strong> in the Sentencing Act 2020 sets out five aims for adults:</p>
+
+<ol>
+    <li><strong>Punishment</strong> (retribution)</li>
+    <li><strong>Reduction of crime</strong>, including by deterrence</li>
+    <li><strong>Reform and rehabilitation</strong></li>
+    <li><strong>Protection of the public</strong></li>
+    <li><strong>Reparation</strong> to those affected.</li>
+</ol>
+
+<table>
+    <tr><th>Sentence</th><th>Notes</th></tr>
+    <tr><td><strong>Custodial</strong></td><td>Life, fixed term or suspended</td></tr>
+    <tr><td><strong>Community order</strong></td><td>Unpaid work, curfew, treatment</td></tr>
+    <tr><td><strong>Fine</strong></td><td>The most common sentence</td></tr>
+    <tr><td><strong>Discharge</strong></td><td>Conditional or absolute, for minor cases</td></tr>
+</table>
+
+<h3>The Sentencing Act 2026</h3>
+
+<ul>
+    <li>Prison terms of <strong>12 months or less</strong> should usually be <strong>suspended</strong> (from March 2026).</li>
+    <li>Terms of up to <strong>three years</strong> can be suspended.</li>
+    <li>Many prisoners with standard sentences can be released after <strong>one third</strong> of the term if they behave well (from October 2026).</li>
+</ul>
+
+<h3>Factors</h3>
+
+<ul>
+    <li><strong>Aggravating:</strong> earlier convictions, a vulnerable victim, a weapon, hatred based on race or religion.</li>
+    <li><strong>Mitigating:</strong> remorse, no earlier convictions, mental illness.</li>
+    <li>An early <strong>guilty plea</strong> reduces the sentence by up to <strong>one third</strong>.</li>
+</ul>
+
+<p>Courts must follow <strong>guidelines</strong> unless this would be against the interests of justice.</p>
+
+<h3>Young offenders</h3>
+
+<p>The age of criminal responsibility is <strong>10</strong>. Most cases go to the <strong>youth court</strong>, which is less formal and closed to the public. The main aim is to <strong>prevent offending</strong>.</p>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 15-mark "analyse and evaluate" question.</p>
+
+<p><em>Discuss the advantages and disadvantages of trial by jury.</em></p>
+
+<div class="answer">
+    <p>A jury can protect people from an unfair law or prosecution. In R v Ponting, a civil servant had leaked papers to an MP. The judge made it clear that there was no legal defence, but the jury still acquitted. Supporters see this as a check on the power of the state. The same freedom can be criticised, because a jury that ignores the law may do so out of prejudice, and nobody would know, as it gives no reasons. On balance, the secrecy of the jury room is a price worth paying for independence, but clear written directions are needed to reduce the risk of mistakes.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that magistrates are lawyers or that juries pass sentence.</li>
+    <li>Mixing up the ages: jurors <strong>18 to 75</strong>, magistrates <strong>18 to 74</strong>.</li>
+    <li>Writing about juries in civil cases, where they are very rare.</li>
+    <li>Using the old limit of six months for magistrates.</li>
+    <li>Treating the Courts and Tribunals Bill as if it were already law. Check what has happened to it before your exam.</li>
+</ul>
+
+<div class="exam-tip">In questions on sentencing, name the <strong>aim</strong> that each sentence serves. "A drug treatment requirement serves rehabilitation" earns more than a list of sentences.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you classify five offences?</li>
+    <li>Can you explain the procedure for an either way offence?</li>
+    <li>Can you describe how magistrates and jurors are chosen?</li>
+    <li>Can you give three advantages and three disadvantages of each?</li>
+    <li>Can you explain five aims of sentencing and match a sentence to each?</li>
+</ul>
+
+</div>
+</body>
+</html>

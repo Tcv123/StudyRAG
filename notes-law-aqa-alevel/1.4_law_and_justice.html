@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.4 — Law and Justice</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Law and Justice</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 1 (spec section 3.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what is meant by <strong>justice</strong>, the main theories, and how far the law achieves it. Strong answers use examples from both the legal system and the areas of substantive law that you study.</p>
+
+<h2>1. What is justice?</h2>
+
+<div class="definition">
+    <strong>Justice</strong> is often said to mean fairness, but people disagree about what is fair.
+</div>
+
+<p>Three useful types:</p>
+
+<table>
+    <tr><th>Type</th><th>Question that it asks</th><th>Example</th></tr>
+    <tr><td><strong>Formal</strong></td><td>Are like cases treated alike?</td><td>Judicial precedent</td></tr>
+    <tr><td><strong>Procedural</strong></td><td>Is the process fair?</td><td>Independent judges, the right to be heard</td></tr>
+    <tr><td><strong>Substantive</strong></td><td>Is the law itself, and its result, fair?</td><td>Is a mandatory life sentence right for every murderer?</td></tr>
+</table>
+
+<p>A fair trial can still apply an unfair rule. That is why you need all three.</p>
+
+<h2>2. Theories of justice</h2>
+
+<table>
+    <tr><th>Theory</th><th>Main idea</th><th>How it applies to law</th><th>Criticism</th></tr>
+    <tr><td><strong>Aristotle</strong></td><td><strong>Distributive:</strong> share by merit. <strong>Corrective:</strong> restore the balance after a wrong.</td><td>Damages in tort correct a wrong</td><td>Who decides what people deserve?</td></tr>
+    <tr><td><strong>Utilitarianism</strong> (Bentham, Mill)</td><td>The greatest happiness of the greatest number</td><td>Punishment is justified if it deters</td><td>Can sacrifice a minority</td></tr>
+    <tr><td><strong>Marx</strong></td><td>"From each according to his ability, to each according to his needs"</td><td>Law protects those with property</td><td>Needs strong state control</td></tr>
+    <tr><td><strong>Rawls</strong></td><td><strong>Justice as fairness.</strong> Choose rules behind a <strong>veil of ignorance</strong></td><td>Legal aid, protection for the least well off</td><td>People might take more risks than he thinks</td></tr>
+    <tr><td><strong>Nozick</strong></td><td>People are entitled to what they fairly acquire</td><td>Protect property, keep the state small</td><td>Ignores unfair starting points</td></tr>
+</table>
+
+<h3>The veil of ignorance</h3>
+
+<p>Imagine choosing the rules for a society without knowing whether you will be rich or poor, healthy or ill. Rawls says that you would choose equal basic freedoms. You would allow inequality only if it helped the <strong>least well off</strong>.</p>
+
+<h2>3. Natural justice</h2>
+
+<div class="definition">
+    <strong>Natural justice</strong> is a set of rules about fair procedure.
+</div>
+
+<ol>
+    <li><strong>No one should be a judge in their own cause.</strong> In <strong>R v Bow Street Magistrate, ex parte Pinochet (No 2) (1999)</strong>, a decision of the House of Lords was set aside because one judge had links with a charity connected to Amnesty International, which was a party to the case.</li>
+    <li><strong>Hear both sides.</strong> Each party must know the case against them and have a chance to reply.</li>
+</ol>
+
+<p>Article 6 of the European Convention gives a right to a fair trial and covers much of the same ground.</p>
+
+<h2>4. Where the law helps justice</h2>
+
+<ul>
+    <li><strong>The presumption of innocence</strong> and a high standard of proof</li>
+    <li><strong>Legal aid</strong> in serious criminal cases</li>
+    <li><strong>Juries</strong>, who can refuse to convict under a harsh law (<strong>R v Ponting, 1985</strong>)</li>
+    <li><strong>Appeals</strong> and the <strong>Criminal Cases Review Commission (CCRC)</strong></li>
+    <li><strong>Equity</strong>, which gave remedies such as the injunction and specific performance when damages were not enough</li>
+    <li><strong>Partial defences</strong> to murder, which reflect lower blame</li>
+    <li><strong>Consumer law</strong>, which protects the weaker party</li>
+</ul>
+
+<h2>5. Where the law may fail</h2>
+
+<ul>
+    <li><strong>Miscarriages of justice.</strong> The Birmingham Six spent 16 years in prison. Andrew Malkinson spent 17 years there before he was cleared in 2023.</li>
+    <li>The <strong>Post Office Horizon</strong> cases, where courts trusted faulty computer evidence. Parliament had to pass an Act in 2024 to clear those convicted.</li>
+    <li><strong>Cost.</strong> Since LASPO 2012, legal aid has not been available for many civil cases.</li>
+    <li><strong>Delay.</strong> Victims and defendants may wait years for a Crown Court trial.</li>
+    <li><strong>Rigid rules</strong>, such as the mandatory life sentence for murder.</li>
+    <li><strong>Unequal results.</strong> The <strong>Lammy Review (2017)</strong> found that some ethnic groups were treated less well at certain stages.</li>
+</ul>
+
+<h2>6. Justice in substantive law</h2>
+
+<table>
+    <tr><th>Area</th><th>Just?</th><th>Unjust?</th></tr>
+    <tr><td><strong>Crime</strong></td><td>Loss of control and diminished responsibility</td><td>Strict liability can convict careful people</td></tr>
+    <tr><td><strong>Tort</strong></td><td>Corrective justice through damages</td><td>A person with no insurance or money may leave C with nothing</td></tr>
+    <tr><td><strong>Contract</strong></td><td>Economic duress and the Consumer Rights Act 2015</td><td>Freedom of contract can hide unequal power</td></tr>
+    <tr><td><strong>Human rights</strong></td><td>Protects unpopular minorities</td><td>Parliament can leave an incompatible law in place</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 15-mark "discuss" question on justice.</p>
+
+<p><em>Discuss the extent to which the law achieves justice.</em></p>
+
+<div class="answer">
+    <p>Rawls would judge a legal system by how it treats the least well off. By that test, the cuts to civil legal aid under LASPO 2012 are a serious failing, because a person with a strong claim but little money may be unable to bring it. Their formal right is the same as that of a rich person, but the result is not. On the other hand, a person charged with a serious crime will usually have a lawyer paid for by the state, whatever they can afford. The law therefore protects justice best where liberty is at risk, and less well in civil disputes.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Listing theories without <strong>using</strong> them to judge the law.</li>
+    <li>Mixing up <strong>procedural</strong> and <strong>substantive</strong> justice.</li>
+    <li>Saying that natural justice is the same as natural law. Natural justice is about fair procedure.</li>
+    <li>Using only criminal examples.</li>
+    <li>Finishing with "it depends" and no reason.</li>
+</ul>
+
+<div class="exam-tip">Choose two theories that disagree, such as Bentham and Rawls, and test the <strong>same</strong> law against both. This gives you an argument on each side.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain three theories of justice and a criticism of each?</li>
+    <li>Can you state the two rules of natural justice and give a case?</li>
+    <li>Can you give three ways in which the law helps justice, and three in which it fails?</li>
+    <li>Can you explain what a miscarriage of justice is and how it can be corrected?</li>
+    <li>Can you apply Rawls's veil of ignorance to legal aid?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.3 — The Right to Privacy</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.3 The Right to Privacy</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 3B (spec section 3.5)</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Article 8</strong> protects four things: <strong>private life</strong>, <strong>family life</strong>, <strong>home</strong> and <strong>correspondence</strong>. It is a <strong>qualified</strong> right, so the state can limit it if the limit is justified.</p>
+
+<h2>1. What does Article 8 protect?</h2>
+
+<table>
+    <tr><th>Interest</th><th>What it covers</th><th>Cases</th></tr>
+    <tr><td><strong>Private life</strong></td><td>Identity, body, sexuality, reputation, relationships and sometimes work</td><td><strong>Dudgeon v UK (1981)</strong>, <strong>Goodwin v UK (2002)</strong>, <strong>Niemietz v Germany (1992)</strong></td></tr>
+    <tr><td><strong>Family life</strong></td><td>Close personal ties that exist in <strong>fact</strong></td><td><strong>Marckx v Belgium (1979)</strong>, <strong>Schalk and Kopf v Austria (2010)</strong></td></tr>
+    <tr><td><strong>Home</strong></td><td>Peaceful use of the place in which you live</td><td><strong>Hatton v UK (2003)</strong>, <strong>López Ostra v Spain (1994)</strong></td></tr>
+    <tr><td><strong>Correspondence</strong></td><td>Letters, calls, emails, messages</td><td><strong>Halford v UK (1997)</strong></td></tr>
+</table>
+
+<h3>Two kinds of duty</h3>
+
+<ul>
+    <li><strong>Negative:</strong> the state must not interfere without a good reason.</li>
+    <li><strong>Positive:</strong> the state must take reasonable steps to <strong>protect</strong> the right, for example by having laws against abuse (<strong>X and Y v Netherlands, 1985</strong>).</li>
+</ul>
+
+<h3>Identity</h3>
+
+<p>In <strong>Goodwin v UK (2002)</strong>, Strasbourg held that the UK had to give legal recognition to transgender people. Parliament passed the <strong>Gender Recognition Act 2004</strong>. In <strong>For Women Scotland (2025)</strong>, the Supreme Court decided that "sex" in the <strong>Equality Act 2010</strong> means biological sex. Transgender people are still protected from discrimination by that Act.</p>
+
+<h2>2. When can Article 8 be limited?</h2>
+
+<table>
+    <tr><th>Question</th><th>Case</th></tr>
+    <tr><td><strong>In accordance with the law?</strong> The rules must be clear.</td><td><strong>Malone v UK (1984)</strong>: no clear rules on phone tapping</td></tr>
+    <tr><td><strong>Legitimate aim?</strong> National security, public safety, the economy, crime, health, morals, the rights of others</td><td></td></tr>
+    <tr><td><strong>Necessary in a democratic society?</strong> It must be proportionate.</td><td><strong>S and Marper v UK (2008)</strong>: a blanket policy on DNA went too far</td></tr>
+</table>
+
+<p>In <strong>Hatton</strong>, night flights at Heathrow were a fair balance between residents and the economy.</p>
+
+<h2>3. Surveillance by the state</h2>
+
+<p>The <strong>Investigatory Powers Act 2016</strong> controls interception. A warrant needs approval from a <strong>minister</strong> and a <strong>judicial commissioner</strong>. This is called the <strong>double lock</strong>. Complaints go to the <strong>Investigatory Powers Tribunal</strong>.</p>
+
+<table>
+    <tr><th>Case</th><th>Decision</th></tr>
+    <tr><td><strong>Big Brother Watch v UK (2021)</strong></td><td><strong>Bulk interception</strong> is allowed only with strong safeguards from start to finish</td></tr>
+    <tr><td><strong>R (Bridges) v South Wales Police (2020)</strong></td><td><strong>Facial recognition</strong> was unlawful, as officers had too much choice about who to look for and where</td></tr>
+    <tr><td><strong>Catt v UK (2019)</strong></td><td>Police could not keep records on a peaceful protester without good reason</td></tr>
+</table>
+
+<h2>4. Family life and immigration</h2>
+
+<p>A court asks if removing a person would be a <strong>disproportionate</strong> interference with family life (<strong>Huang v Home Secretary, 2007</strong>). It looks at the offence, the time spent in the country, family ties and the interests of any <strong>children</strong> (<strong>Boultif v Switzerland, 2001</strong>; <strong>ZH (Tanzania), 2011</strong>).</p>
+
+<p>Parliament has told courts how much weight to give to the public interest (<strong>Immigration Act 2014</strong>). The <strong>Immigration and Asylum Bill</strong>, which passed the Commons in November 2026, would go further. It would define family life more narrowly and give more weight to immigration control. Check whether it has become law before your exam.</p>
+
+<h2>5. Privacy and the media</h2>
+
+<p>Newspapers are <strong>private</strong> bodies, so a person can't sue them under the Human Rights Act. The courts used Article 8 to develop the tort of <strong>misuse of private information</strong>.</p>
+
+<div class="definition">
+    <strong>Campbell v MGN (2004):</strong> 1. Did the claimant have a <strong>reasonable expectation of privacy</strong>? 2. If so, does Article 8 or <strong>Article 10</strong> carry more weight?
+</div>
+
+<p>Naomi Campbell had said that she did not take drugs. The paper could correct this. But details of her treatment, with photos, went too far.</p>
+
+<table>
+    <tr><th>Case</th><th>Point</th></tr>
+    <tr><td><strong>Von Hannover v Germany (2004)</strong></td><td>Photos of daily life added nothing to a public debate</td></tr>
+    <tr><td><strong>PJS v News Group (2016)</strong></td><td>An injunction can still be useful, even if the story is known abroad</td></tr>
+    <tr><td><strong>ZXC v Bloomberg (2022)</strong></td><td>A suspect normally expects privacy <strong>before charge</strong></td></tr>
+</table>
+
+<h2>6. Confidentiality</h2>
+
+<p><strong>Coco v Clark (1969)</strong> has three parts: the information is <strong>confidential</strong>, it was shared in a situation that created a <strong>duty of confidence</strong>, and it was <strong>used without permission</strong>. There is a defence of <strong>public interest</strong>, for example to show serious wrongdoing (<strong>Lion Laboratories v Evans, 1985</strong>).</p>
+
+<h2>7. Harassment</h2>
+
+<p>The <strong>Protection from Harassment Act 1997</strong> bans a <strong>course of conduct</strong> (at least <strong>two</strong> incidents) that amounts to harassment and that the person knows, or <strong>ought to know</strong>, is harassment. It must be <strong>oppressive and unacceptable</strong>, and not just annoying (<strong>Majrowski, 2006</strong>). It is both a crime and a ground for a civil claim.</p>
+
+<h2>8. Evaluation</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Adapts to new threats, such as DNA databases and facial recognition</td><td>So wide that it is hard to predict</td></tr>
+    <tr><td>Protects groups whom the law had treated badly (<strong>Dudgeon</strong>)</td><td>Judges may be drawn into policy, as in immigration</td></tr>
+    <tr><td>Gives real remedies against the press</td><td>Costly. Damages can't make facts private again.</td></tr>
+</table>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>A newspaper prints photos of Dee, a TV cook, going into a cancer clinic. She has never spoken about her health.</em></p>
+
+<div class="answer">
+    <p>The newspaper is not a public authority, so Dee can't sue it under the Human Rights Act. She can claim for misuse of private information. First, information about health is clearly private, and a person entering a clinic has a reasonable expectation of privacy, even in a public street. This is close to Campbell v MGN. Second, the court must balance this with the newspaper's rights under Article 10. The story does not correct a false image or add to a public debate. As Von Hannover shows, curiosity about a famous person is not enough. Dee is likely to win damages and an injunction.</p>
+</div>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Suing a <strong>newspaper</strong> directly under the Human Rights Act.</li>
+    <li>Saying that nothing in a <strong>public place</strong> can be private.</li>
+    <li>Mixing up the <strong>public interest</strong> with what interests the public.</li>
+    <li>Stopping when you have shown an interference. You must still ask if it is <strong>justified</strong>.</li>
+</ul>
+
+<div class="exam-tip">Name the <strong>exact</strong> interest first: private life, family life, home or correspondence. A strong answer often finds more than one.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give a case for each of the four interests?</li>
+    <li>Can you apply Article 8(2) to police surveillance?</li>
+    <li>Can you explain the two stages in Campbell v MGN?</li>
+    <li>Can you explain the elements of confidentiality and harassment?</li>
+</ul>
+
+</div>
+</body>
+</html>

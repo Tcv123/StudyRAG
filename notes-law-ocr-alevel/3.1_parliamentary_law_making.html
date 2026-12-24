@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.1 — Parliamentary Law Making</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Parliamentary Law Making</h1>
+<p class="spec-ref">OCR A-level Law (H418) &mdash; H418/02 Section A</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how an Act of Parliament is made, what influences Parliament, what <strong>parliamentary supremacy</strong> means, and the strengths and weaknesses of the process.</p>
+
+<h2>1. What is Parliament?</h2>
+
+<table>
+    <tr><th>Part</th><th>Who</th><th>Role</th></tr>
+    <tr><td><strong>House of Commons</strong></td><td>650 elected MPs</td><td>Debates and votes on Bills. Has the final say.</td></tr>
+    <tr><td><strong>House of Lords</strong></td><td>Mostly life peers, with some bishops</td><td>Examines, amends and can delay Bills</td></tr>
+    <tr><td><strong>The monarch</strong></td><td>The King</td><td>Gives the Royal Assent, which is a formality</td></tr>
+</table>
+
+<p>The <strong>House of Lords (Hereditary Peers) Act 2026</strong> ended the right of hereditary peers to sit in the Lords.</p>
+
+<p>The <strong>government</strong> is not the same as Parliament. It is formed by the party that can command a majority in the Commons. It proposes most new laws.</p>
+
+<h2>2. Before a Bill</h2>
+
+<ul>
+    <li><strong>Green Paper:</strong> early ideas, with questions for the public and experts.</li>
+    <li><strong>White Paper:</strong> firm proposals.</li>
+    <li><strong>Draft Bill:</strong> sometimes published so that a committee can look at it early.</li>
+</ul>
+
+<h3>Types of Bill</h3>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Public Bill</strong></td><td>Affects everyone, usually from the government</td><td>Theft Act 1968</td></tr>
+    <tr><td><strong>Private Members' Bill</strong></td><td>From an MP or peer who is not a minister</td><td>Abortion Act 1967</td></tr>
+    <tr><td><strong>Private Bill</strong></td><td>Affects certain people, places or bodies</td><td>A Bill for one university</td></tr>
+    <tr><td><strong>Hybrid Bill</strong></td><td>A mixture of public and private</td><td>A Bill for a new railway line</td></tr>
+</table>
+
+<h2>3. The stages of a Bill</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How a Bill becomes an Act" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="law_bill" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3730a3"/></marker></defs>
+<rect x="10" y="10" width="91.66666666666667" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="55.833333333333336" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">First reading</text><text x="55.833333333333336" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Title is</text><text x="55.833333333333336" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">read out</text><rect x="127.66666666666667" y="10" width="91.66666666666667" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="173.5" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Second reading</text><text x="173.5" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Main debate</text><text x="173.5" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and vote</text><line x1="103.66666666666667" y1="55.5" x2="124.66666666666667" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_bill)"/><rect x="245.33333333333334" y="10" width="91.66666666666667" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="291.1666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Committee</text><text x="291.1666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Examined line</text><text x="291.1666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">by line</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_bill)"/><rect x="363" y="10" width="91.66666666666667" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="408.8333333333333" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Report and third</text><text x="408.8333333333333" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Amendments,</text><text x="408.8333333333333" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">final vote</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_bill)"/><rect x="480.6666666666667" y="10" width="91.66666666666667" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="526.5" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Other House</text><text x="526.5" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Same stages</text><text x="526.5" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">again</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_bill)"/><rect x="598.3333333333334" y="10" width="91.66666666666667" height="91" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="644.1666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Royal Assent</text><text x="644.1666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Bill becomes</text><text x="644.1666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">an Act</text><line x1="574.3333333333334" y1="55.5" x2="595.3333333333334" y2="55.5" stroke="#3730a3" stroke-width="2" marker-end="url(#law_bill)"/>
+</svg></div>
+
+<ol>
+    <li><strong>First reading:</strong> the title is read out. There is no debate.</li>
+    <li><strong>Second reading:</strong> the main debate on the principles, and a vote.</li>
+    <li><strong>Committee stage:</strong> a small group of MPs examines each clause and may change it.</li>
+    <li><strong>Report stage:</strong> the whole House looks at the amendments.</li>
+    <li><strong>Third reading:</strong> a short final debate and vote.</li>
+    <li><strong>The other House:</strong> the Bill goes through the same stages. If the Houses disagree, it may go back and forth ("ping-pong").</li>
+    <li><strong>Royal Assent:</strong> the Bill becomes an <strong>Act</strong>. It has not been refused since 1708.</li>
+</ol>
+
+<p>An Act may come into force at once, on a date in the Act, or when a minister makes an order.</p>
+
+<h3>The Parliament Acts 1911 and 1949</h3>
+
+<p>The Lords can delay most Bills for about a <strong>year</strong> and Money Bills for only <strong>one month</strong>. After that, the Commons can send the Bill for Royal Assent alone. This was done for the <strong>Hunting Act 2004</strong>, and it was upheld in <strong>R (Jackson) v Attorney-General (2005)</strong>.</p>
+
+<h2>4. Influences on Parliament</h2>
+
+<table>
+    <tr><th>Influence</th><th>How it works</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Political</strong></td><td>The manifesto of the winning party</td><td>Voters knew the plans</td><td>Laws may be changed back by the next government</td></tr>
+    <tr><td><strong>Public opinion</strong></td><td>Protests, petitions, letters to MPs</td><td>Law reflects what people want</td><td>May be based on emotion</td></tr>
+    <tr><td><strong>Media</strong></td><td>Campaigns and reports</td><td>Raises awareness</td><td>May be biased or cause panic</td></tr>
+    <tr><td><strong>Pressure groups</strong></td><td>Lobbying by groups such as the BMA or Greenpeace</td><td>Expert knowledge</td><td>Rich groups may have more influence</td></tr>
+    <tr><td><strong>Events</strong></td><td>A disaster or attack</td><td>Quick response</td><td>Rushed law, such as the <strong>Dangerous Dogs Act 1991</strong></td></tr>
+    <tr><td><strong>Law reform bodies</strong></td><td>Reports by the Law Commission</td><td>Careful and independent</td><td>Often not acted on</td></tr>
+</table>
+
+<h2>5. Parliamentary supremacy</h2>
+
+<div class="definition">
+    <strong>Parliamentary supremacy</strong> (or sovereignty) means that Parliament is the highest source of law.
+</div>
+
+<p>Dicey's three points:</p>
+
+<ol>
+    <li>Parliament can make law on <strong>any subject</strong>.</li>
+    <li>No Parliament can <strong>bind</strong> a later one.</li>
+    <li>No court can <strong>set aside</strong> an Act.</li>
+</ol>
+
+<h3>Limits</h3>
+
+<ul>
+    <li><strong>Human Rights Act 1998.</strong> Courts must read Acts to fit Convention rights where possible (section 3). If they can't, they may make a <strong>declaration of incompatibility</strong> (section 4), but the Act stays in force.</li>
+    <li><strong>Devolution.</strong> Scotland, Wales and Northern Ireland make their own laws on many subjects.</li>
+    <li><strong>EU law.</strong> From 1973, EU law took priority, as <strong>Factortame (1990)</strong> showed. This ended after Brexit.</li>
+    <li><strong>Politics.</strong> Parliament could in theory do anything, but voters would react.</li>
+</ul>
+
+<p>Parliament could remove each of these limits. So supremacy is still true in law, although practice is more complicated.</p>
+
+<h2>6. Advantages and disadvantages</h2>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>MPs are <strong>elected</strong> and accountable</td><td>The <strong>Lords</strong> is not elected</td></tr>
+    <tr><td>Detailed <strong>scrutiny</strong> in two Houses</td><td>A large <strong>majority</strong> can weaken scrutiny</td></tr>
+    <tr><td>Can reform a <strong>whole area</strong> of law</td><td><strong>Slow</strong>, with limited time</td></tr>
+    <tr><td><strong>Consultation</strong> allows for expert views</td><td>Acts can be <strong>long and complex</strong></td></tr>
+    <tr><td>Can <strong>delegate</strong> detail to others</td><td>Party <strong>whips</strong> press MPs to follow the party</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 12-mark "discuss" question.</p>
+
+<p><em>Discuss the advantages of the parliamentary law-making process.</em></p>
+
+<div class="answer">
+    <p>One strength is scrutiny. A Bill is debated in principle at second reading and then examined clause by clause in committee, and the other House repeats the process. This gives several chances to find mistakes, and members of the Lords often have expert knowledge of the subject. However, the benefit depends on the government's majority. If it is large, amendments from the opposition can be defeated easily. The Dangerous Dogs Act 1991 shows what may happen when a Bill is rushed: its wording was unclear and led to many appeals.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that the House of Lords can <strong>stop</strong> a Bill for ever. It can only delay it.</li>
+    <li>Mixing up a <strong>Private Bill</strong> and a <strong>Private Members' Bill</strong>.</li>
+    <li>Mixing up the first and second readings. The debate is at the <strong>second</strong>.</li>
+    <li>Saying that courts can cancel an Act under the Human Rights Act. They can't.</li>
+    <li>Listing influences without an example.</li>
+</ul>
+
+<div class="exam-tip">For an evaluation question, link each point to an <strong>example</strong>. "It can be rushed" is weak. "It can be rushed, as with the Dangerous Dogs Act 1991" is stronger.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the stages of a Bill in order and say what happens at each?</li>
+    <li>Can you explain the difference between Green and White Papers?</li>
+    <li>Can you give four influences on Parliament, with examples?</li>
+    <li>Can you state Dicey's three points and three limits?</li>
+    <li>Can you give three advantages and three disadvantages?</li>
+</ul>
+
+</div>
+</body>
+</html>

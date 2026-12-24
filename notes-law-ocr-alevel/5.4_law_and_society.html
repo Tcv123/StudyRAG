@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 5.4 — Law and Society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.4 Law and Society</h1>
+<p class="spec-ref">OCR A-level Law (H418) &mdash; H418/03 or H418/04 Section A</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to be able to discuss the role of law in society: how it controls behaviour, how it <strong>balances competing interests</strong>, and how important <strong>fault</strong> is in civil and criminal law. Use examples from every area of law that you study.</p>
+
+<h2>1. What does law do in society?</h2>
+
+<ul>
+    <li>It <strong>protects</strong> people from harm.</li>
+    <li>It gives a peaceful way to <strong>settle disputes</strong>.</li>
+    <li>It sets <strong>standards</strong> and shapes attitudes.</li>
+    <li>It gives people <strong>powers</strong>, such as making a contract or a will.</li>
+    <li>It controls the use of power by the <strong>state</strong>.</li>
+</ul>
+
+<h3>Social control</h3>
+
+<div class="definition">
+    <strong>Social control</strong> means the ways in which society influences how people behave.
+</div>
+
+<table>
+    <tr><th></th><th>Formal</th><th>Informal</th></tr>
+    <tr><td><strong>Who</strong></td><td>Police, courts, prisons</td><td>Family, friends, school, religion, media</td></tr>
+    <tr><td><strong>How</strong></td><td>Arrest, trial, sentence</td><td>Praise, disapproval, being left out</td></tr>
+    <tr><td><strong>Example</strong></td><td>A driving ban</td><td>Friends who refuse to get into the car of a drunk driver</td></tr>
+</table>
+
+<p>Law works best when both types point in the same direction. The change in attitudes to drink-driving came from tougher laws <strong>and</strong> public campaigns.</p>
+
+<h2>2. Theories of law and society</h2>
+
+<table>
+    <tr><th>View</th><th>Main idea</th><th>Example that fits</th><th>Weakness</th></tr>
+    <tr><td><strong>Durkheim</strong> (consensus)</td><td>Law reflects shared values, and punishment strengthens them</td><td>Laws against murder</td><td>Modern societies hold many different values</td></tr>
+    <tr><td><strong>Marx</strong> (conflict)</td><td>Law protects the ruling class and its property</td><td>Laws against theft and squatting</td><td>Does not explain laws that protect workers</td></tr>
+    <tr><td><strong>Pound</strong> (balancing)</td><td>Law is "social engineering" that weighs interests</td><td>Privacy against a free press</td><td>Does not say how much weight each interest should have</td></tr>
+    <tr><td><strong>Pluralism</strong></td><td>Many groups compete, and no one group always wins</td><td>Changes to Bills after lobbying</td><td>Some groups have far more money and influence</td></tr>
+</table>
+
+<h2>3. Balancing competing interests</h2>
+
+<p>Pound divided interests into <strong>individual</strong> (what one person wants), <strong>public</strong> (those of the state) and <strong>social</strong> (those of society as a whole). He said that interests should be compared on the same level. If one person's wish is set against the good of everyone, the individual will always lose.</p>
+
+<h3>Examples from the cases</h3>
+
+<table>
+    <tr><th>Case</th><th>Interests</th><th>Result</th></tr>
+    <tr><td><strong>Miller v Jackson (1977)</strong></td><td>Homeowner's enjoyment of land against village cricket</td><td>Nuisance, but damages and no injunction</td></tr>
+    <tr><td><strong>Coventry v Lawrence (2014)</strong></td><td>Homeowner's peace against a racing track and jobs</td><td>The public interest is relevant to the choice of remedy</td></tr>
+    <tr><td><strong>Campbell v MGN (2004)</strong></td><td>Privacy (Article 8) against press freedom (Article 10)</td><td>Privacy won over treatment details and photographs</td></tr>
+    <tr><td><strong>R v Brown (1993)</strong></td><td>Personal freedom against the protection of society</td><td>Consent was no defence to serious harm</td></tr>
+    <tr><td><strong>DPP v Ziegler (2021)</strong></td><td>Right to protest against use of the road</td><td>Blocking a road can sometimes be reasonable</td></tr>
+</table>
+
+<h3>Examples from statute</h3>
+
+<ul>
+    <li><strong>Consumer Rights Act 2015:</strong> fairness for consumers against freedom of contract.</li>
+    <li><strong>Health and Safety at Work etc. Act 1974:</strong> workers' safety against employers' costs.</li>
+    <li><strong>Public Order Act 2023:</strong> the public's daily life against the right to protest.</li>
+    <li><strong>Police and Criminal Evidence Act 1984:</strong> catching offenders against the rights of suspects.</li>
+</ul>
+
+<h2>4. Fault</h2>
+
+<div class="definition">
+    <strong>Fault</strong> means that a person is to blame because their conduct was wrong in some way.
+</div>
+
+<h3>Fault in criminal law</h3>
+
+<p><strong>Where fault matters</strong></p>
+
+<ul>
+    <li><strong>Mens rea</strong> is presumed to be needed (<strong>Sweet v Parsley, 1970</strong>; <strong>Gammon, 1985</strong>).</li>
+    <li>There are <strong>levels</strong> of fault: intention, then recklessness, then negligence. Section 18 needs intention and has a maximum of life. Section 20 needs only recklessness and has a maximum of five years.</li>
+    <li><strong>Defences</strong> apply when D is less to blame, or not to blame at all.</li>
+    <li><strong>Sentencing</strong> looks at culpability, with aggravating and mitigating factors.</li>
+</ul>
+
+<p><strong>Where fault matters less</strong></p>
+
+<ul>
+    <li><strong>Strict liability</strong> offences. In <strong>Smedleys v Breed (1974)</strong>, a firm was convicted because of a caterpillar in a tin of peas, although it had taken great care.</li>
+    <li><strong>Constructive liability.</strong> For section 47, D need not foresee any injury (<strong>R v Savage, 1991</strong>). For unlawful act manslaughter, D need not foresee death.</li>
+    <li><strong>Mandatory sentences.</strong> All murderers receive a life sentence, whether they planned to kill or meant only serious harm.</li>
+</ul>
+
+<h3>Fault in civil law</h3>
+
+<table>
+    <tr><th>Needs fault</th><th>No fault needed</th></tr>
+    <tr><td><strong>Negligence:</strong> below the standard of the reasonable person</td><td><strong>Vicarious liability:</strong> the employer may be blameless</td></tr>
+    <tr><td><strong>Occupiers' liability:</strong> failure to take reasonable care</td><td><strong>Rylands v Fletcher:</strong> liability for a dangerous escape</td></tr>
+    <tr><td><strong>Contributory negligence:</strong> the claimant's own fault</td><td>Most <strong>breaches of contract</strong></td></tr>
+</table>
+
+<p>In <strong>Nettleship v Weston (1971)</strong>, a learner driver was judged by the standard of a competent driver. She was at fault in law although she was doing her best. This shows that fault in tort is <strong>objective</strong>.</p>
+
+<h3>Should liability depend on fault?</h3>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>It is unfair to punish someone who is not to blame</td><td>Strict liability protects the public</td></tr>
+    <tr><td>It respects people's freedom to choose</td><td>It is quick and cheap to prove</td></tr>
+    <tr><td>Labels such as "criminal" should be deserved</td><td>Injured people need help, whoever is to blame</td></tr>
+    <tr><td>Fear of blame makes people careful</td><td>No-fault schemes, as in New Zealand, help more people</td></tr>
+</table>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 20-mark essay on fault.</p>
+
+<p><em>Discuss whether criminal liability should always depend on fault.</em></p>
+
+<div class="answer">
+    <p>A conviction carries shame and can take away a person's liberty, so there is a strong case for proof of blame. The courts accept this: in Sweet v Parsley, Lord Reid said that mens rea should be presumed. However, Parliament has created many offences without it. In Smedleys v Breed, a careful food company was convicted because of one caterpillar. This seems harsh, but shoppers can't look inside a tin, and the penalty was small. The best view may be that fault should always be needed when a person could go to prison, while strict liability can be accepted for minor offences that protect the public.</p>
+</div>
+
+<p>Notice the pattern: a <strong>claim</strong>, an <strong>authority</strong>, an <strong>evaluation</strong> and a link <strong>back to the question</strong>.</p>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Telling the story of a case without saying which <strong>interests</strong> were in conflict.</li>
+    <li>Naming a theorist but not using the theory to explain a law.</li>
+    <li>Writing about fault only in crime. Use tort and contract as well.</li>
+    <li>Saying that strict liability means that there is no actus reus. There is.</li>
+    <li>Giving a list of examples and no conclusion.</li>
+</ul>
+
+<div class="exam-tip">Prepare four or five examples that you can use for more than one theme. <strong>R v Brown</strong> fits law and society, law and morality, and consent as a defence.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Pound meant by social engineering?</li>
+    <li>Can you give three cases that balance competing interests?</li>
+    <li>Can you name the three levels of fault in criminal law?</li>
+    <li>Can you give two examples of liability without fault in civil law?</li>
+    <li>Can you argue for and against strict liability?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.5 — Enforcement and Evaluation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.5 Enforcement and Evaluation</h1>
+<p class="spec-ref">OCR A-level Law (H418) &mdash; H418/03 Section B</p>
+
+<h2>What this topic covers</h2>
+
+<p>A right is useful only if you can <strong>enforce</strong> it. This topic covers the routes in the UK, <strong>judicial review</strong>, the <strong>Strasbourg court</strong> and the arguments about <strong>reform</strong>.</p>
+
+<h2>1. Routes in the UK</h2>
+
+<table>
+    <tr><th>Route</th><th>Who can use it?</th><th>What can it do?</th></tr>
+    <tr><td><strong>Section 7, Human Rights Act</strong></td><td>A <strong>victim</strong>, normally within <strong>one year</strong></td><td>A just and appropriate remedy, such as damages</td></tr>
+    <tr><td><strong>As a defence</strong></td><td>Anyone in a case brought by the state</td><td>Protesters relied on Articles 10 and 11 in <strong>Ziegler (2021)</strong></td></tr>
+    <tr><td><strong>Judicial review</strong></td><td>Anyone with a <strong>sufficient interest</strong>, promptly and within <strong>three months</strong></td><td>Set a decision aside</td></tr>
+    <tr><td><strong>Ordinary torts</strong></td><td>A person who has suffered a wrong</td><td>Damages, for example for false imprisonment</td></tr>
+    <tr><td><strong>Complaints</strong></td><td>Anyone affected</td><td>An <strong>ombudsman</strong> or the <strong>IOPC</strong> investigates</td></tr>
+    <tr><td><strong>Inquests and public inquiries</strong></td><td></td><td>Find out what happened, as in the Hillsborough inquests</td></tr>
+</table>
+
+<p>The <strong>Equality and Human Rights Commission</strong> gives advice, holds inquiries and supports some cases.</p>
+
+<h2>2. Judicial review</h2>
+
+<div class="definition">
+    <strong>Judicial review</strong> is the process by which the <strong>High Court</strong> checks whether a <strong>public body</strong> has acted <strong>lawfully</strong>. It is about <strong>how</strong> a decision was made, not whether it was the best one.
+</div>
+
+<h3>Grounds</h3>
+
+<p>The <strong>GCHQ case (1985)</strong> set out three grounds.</p>
+
+<table>
+    <tr><th>Ground</th><th>Meaning</th><th>Case</th></tr>
+    <tr><td><strong>Illegality</strong></td><td>The body went beyond its powers, or used them for the wrong purpose</td><td><strong>Padfield (1968)</strong></td></tr>
+    <tr><td><strong>Irrationality</strong></td><td>So unreasonable that no reasonable body could have made the decision</td><td><strong>Wednesbury (1948)</strong></td></tr>
+    <tr><td><strong>Procedural impropriety</strong></td><td>Unfair procedure, such as no hearing or a biased decision maker</td><td><strong>Ridge v Baldwin (1964)</strong>, <strong>Porter v Magill (2001)</strong></td></tr>
+</table>
+
+<p>In human rights cases, courts also ask whether the decision was <strong>proportionate</strong> (<strong>R (Daly) v Home Secretary, 2001</strong>). This is stricter than Wednesbury. In <strong>Smith and Grady v UK (1999)</strong>, Strasbourg had said that Wednesbury review did not protect rights well enough.</p>
+
+<h3>Procedure</h3>
+
+<ol>
+    <li>The claim must be about a <strong>public</strong> body.</li>
+    <li>The claimant needs the court's <strong>permission</strong>.</li>
+    <li>The claimant must have <strong>standing</strong>, which means a <strong>sufficient interest</strong>. Campaign groups often have this.</li>
+    <li>The claim must be made <strong>promptly</strong> and within <strong>three months</strong>.</li>
+</ol>
+
+<h3>Remedies</h3>
+
+<ul>
+    <li><strong>Quashing order:</strong> sets the decision aside. Under the <strong>Judicial Review and Courts Act 2022</strong>, its effect can be delayed.</li>
+    <li><strong>Mandatory order:</strong> makes the body act.</li>
+    <li><strong>Prohibiting order:</strong> stops the body from acting.</li>
+    <li><strong>Declaration</strong>, <strong>injunction</strong>, and damages if there is a separate claim.</li>
+</ul>
+
+<p>The body can often make the <strong>same decision again</strong>, if it uses the right procedure.</p>
+
+<h3>Limits</h3>
+
+<ul>
+    <li><strong>Ouster clauses</strong> try to stop review. Courts read them very narrowly (<strong>Anisminic, 1969</strong>; <strong>Privacy International, 2019</strong>).</li>
+    <li>Courts show more respect for ministers on <strong>national security</strong> (<strong>Begum, 2021</strong>).</li>
+</ul>
+
+<h2>3. The European Court of Human Rights</h2>
+
+<p>A person can apply to Strasbourg if:</p>
+
+<ul>
+    <li>they are a <strong>victim</strong>,</li>
+    <li>the claim is against a <strong>state</strong>,</li>
+    <li>they have <strong>used up</strong> the remedies at home, and</li>
+    <li>they apply within <strong>four months</strong> of the final decision.</li>
+</ul>
+
+<table>
+    <tr><th>Stage</th><th>Role</th></tr>
+    <tr><td><strong>Single judge</strong></td><td>Rejects claims that clearly fail</td></tr>
+    <tr><td><strong>Committee</strong> of 3</td><td>Decides cases on settled points</td></tr>
+    <tr><td><strong>Chamber</strong> of 7</td><td>Decides most important cases</td></tr>
+    <tr><td><strong>Grand Chamber</strong> of 17</td><td>Decides the most serious questions</td></tr>
+</table>
+
+<p>The court can order <strong>just satisfaction</strong>, which is a sum of money. Its judgments <strong>bind the state</strong> (<strong>Article 46</strong>), and the <strong>Committee of Ministers</strong> checks that they are carried out. It <strong>can't cancel</strong> a UK law.</p>
+
+<h3>What if the state doesn't agree?</h3>
+
+<p>In <strong>Hirst v UK (2005)</strong>, a total ban on votes for prisoners was a breach. Parliament didn't want to change it. The matter ended in 2018, after small changes for some prisoners on licence.</p>
+
+<p>There can also be a <strong>dialogue</strong>. In <strong>Horncastle (2009)</strong>, the Supreme Court explained why it disagreed with Strasbourg on absent witnesses. In <strong>Al-Khawaja (2011)</strong>, Strasbourg changed its approach.</p>
+
+<h2>4. Should the law be reformed?</h2>
+
+<table>
+    <tr><th>Proposal</th><th>What happened</th></tr>
+    <tr><td><strong>Independent Human Rights Act Review (2021)</strong></td><td>Said that the Act works well and needs only small changes</td></tr>
+    <tr><td><strong>Bill of Rights Bill (2022)</strong></td><td>Would have replaced the Act and removed section 3. <strong>Dropped in June 2023.</strong></td></tr>
+    <tr><td><strong>Leaving the Convention</strong></td><td>Supported by some political parties. The government has said that the UK will <strong>stay</strong>.</td></tr>
+    <tr><td><strong>Changing how Article 8 is used</strong></td><td>The <strong>Immigration and Asylum Bill 2026</strong></td></tr>
+</table>
+
+<h3>For and against leaving the Convention</h3>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Parliament and UK judges would have the last word</td><td>People would lose an outside check on the state</td></tr>
+    <tr><td>Rights could reflect British traditions</td><td>Rights could be changed by any government with a majority</td></tr>
+    <tr><td>It would end disputes such as Hirst</td><td>The <strong>Good Friday Agreement</strong> and the trade deal with the EU rely on Convention rights</td></tr>
+</table>
+
+<div class="exam-tip">These debates move quickly. Give a date for any proposal and say whether it is a <strong>Bill</strong> or an <strong>Act</strong>.</div>
+
+<h2>5. Evaluation of enforcement</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Rights can be used in <strong>every</strong> UK court</td><td><strong>Cost</strong>, and less legal aid since 2012</td></tr>
+    <tr><td>Judicial review holds ministers to the law (<strong>Miller, 2019</strong>)</td><td>Short time limits</td></tr>
+    <tr><td>Strasbourg has led to real change (<strong>Goodwin</strong>, <strong>Marper</strong>, <strong>Gillan</strong>)</td><td>Cases can take <strong>years</strong></td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 20-mark "advise" question.</p>
+
+<p><em>A council closes a day centre. It had promised to talk to users first, but spoke to nobody. It is ten weeks since the decision. Lou uses the centre.</em></p>
+
+<div class="answer">
+    <p>The council is a public body, so its decision can be challenged by judicial review. Lou uses the centre, so he has a sufficient interest. His best ground is procedural impropriety. The council's promise gave users a legitimate expectation that they would be consulted. In Coughlan, a clear promise to a small group was held to be binding. Lou is within three months, but he must act promptly, so he should apply for permission at once. The court could quash the decision. The council might still close the centre later, after a proper consultation.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that judicial review decides whether a decision was <strong>right</strong>.</li>
+    <li>Mixing up <strong>standing</strong> in judicial review with being a <strong>victim</strong> under section 7.</li>
+    <li>Using the old <strong>six-month</strong> limit for Strasbourg. It is now four months.</li>
+    <li>Saying that Strasbourg can <strong>cancel</strong> a UK Act.</li>
+    <li>Saying that the UK left the Convention when it left the <strong>EU</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the three grounds in the GCHQ case?</li>
+    <li>Can you compare Wednesbury and proportionality?</li>
+    <li>Can you list the conditions for a claim in Strasbourg?</li>
+    <li>Can you give two arguments for and two against leaving the Convention?</li>
+</ul>
+
+</div>
+</body>
+</html>

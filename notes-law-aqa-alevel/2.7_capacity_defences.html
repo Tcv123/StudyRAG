@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.7 — Capacity Defences</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Capacity Defences</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 1 (spec section 3.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>These defences apply when D's <strong>mind</strong> was affected at the time of the offence. You need <strong>insanity</strong>, <strong>automatism</strong> and <strong>intoxication</strong>. The key skill is choosing the right one from the facts.</p>
+
+<table>
+    <tr><th></th><th>Insanity</th><th>Automatism</th><th>Intoxication</th></tr>
+    <tr><td><strong>Cause</strong></td><td>Internal</td><td>External</td><td>Drink or drugs</td></tr>
+    <tr><td><strong>Test</strong></td><td>M'Naghten Rules</td><td>Total loss of voluntary control</td><td>Did D have the mens rea?</td></tr>
+    <tr><td><strong>Burden</strong></td><td>On D, balance of probabilities</td><td>Prosecution must disprove</td><td>Prosecution must prove mens rea</td></tr>
+    <tr><td><strong>Result</strong></td><td>Special verdict</td><td>Full acquittal</td><td>Depends on the type of offence</td></tr>
+</table>
+
+<h2>1. Insanity</h2>
+
+<p>The <strong>M'Naghten Rules (1843)</strong> say that everyone is presumed sane. D must prove that, at the time of the act, D had:</p>
+
+<ol>
+    <li>a <strong>defect of reason</strong></li>
+    <li>from a <strong>disease of the mind</strong></li>
+    <li>so that D did not know the <strong>nature and quality</strong> of the act, <strong>or</strong> did not know that it was <strong>wrong</strong>.</li>
+</ol>
+
+<h3>Defect of reason</h3>
+
+<p>D must be <strong>unable</strong> to use their powers of reason. Being forgetful is not enough (<strong>R v Clarke, 1972</strong>).</p>
+
+<h3>Disease of the mind</h3>
+
+<p>This is a <strong>legal</strong> term, not a medical one. The cause must be <strong>internal</strong>.</p>
+
+<table>
+    <tr><th>Condition</th><th>Case</th></tr>
+    <tr><td>Hardening of the arteries</td><td><strong>R v Kemp (1957)</strong></td></tr>
+    <tr><td>Epilepsy</td><td><strong>R v Sullivan (1984)</strong></td></tr>
+    <tr><td>High blood sugar from diabetes</td><td><strong>R v Hennessy (1989)</strong></td></tr>
+    <tr><td>Sleepwalking</td><td><strong>R v Burgess (1991)</strong></td></tr>
+</table>
+
+<h3>Nature and quality, or wrong</h3>
+
+<ul>
+    <li>D did not know what they were <strong>physically</strong> doing, such as cutting a person's throat while thinking that it was a loaf of bread.</li>
+    <li>Or D did not know that it was <strong>legally</strong> wrong. In <strong>R v Windle (1952)</strong>, D said, "I suppose they will hang me for this", so he knew. <strong>R v Johnson (2007)</strong> confirmed the rule.</li>
+</ul>
+
+<h3>Result</h3>
+
+<p>The verdict is <strong>not guilty by reason of insanity</strong>. The judge can make a <strong>hospital order</strong>, a <strong>supervision order</strong> or an <strong>absolute discharge</strong>.</p>
+
+<h2>2. Automatism</h2>
+
+<div class="definition">
+    <strong>Automatism</strong> is an act done by the body without any control by the mind, caused by an <strong>external</strong> factor.
+</div>
+
+<ul>
+    <li><strong>Hill v Baxter (1958)</strong> gave examples: a swarm of bees or a blow to the head.</li>
+    <li><strong>R v Quick (1973):</strong> low blood sugar caused by <strong>insulin</strong>.</li>
+    <li><strong>R v T (1990):</strong> severe shock after a rape.</li>
+    <li>Control must be <strong>totally</strong> lost. In <strong>AG's Reference (No 2 of 1992)</strong>, a lorry driver in a trance-like state still had some control, so there was no defence.</li>
+</ul>
+
+<h3>Self-induced automatism</h3>
+
+<p>If D's own fault led to the state:</p>
+
+<table>
+    <tr><th>Offence</th><th>Result</th></tr>
+    <tr><td><strong>Specific intent</strong></td><td>May be a defence</td></tr>
+    <tr><td><strong>Basic intent, and D was reckless</strong> (for example, took illegal drugs)</td><td>No defence</td></tr>
+    <tr><td><strong>Basic intent, and D was not reckless</strong></td><td>Defence: <strong>R v Bailey (1983)</strong>, <strong>R v Hardie (1985)</strong></td></tr>
+</table>
+
+<h2>3. Quick and Hennessy: why does it matter?</h2>
+
+<table>
+    <tr><th></th><th>Quick</th><th>Hennessy</th></tr>
+    <tr><td><strong>What happened?</strong></td><td>Took insulin, did not eat</td><td>Did not take insulin</td></tr>
+    <tr><td><strong>Blood sugar</strong></td><td>Too low</td><td>Too high</td></tr>
+    <tr><td><strong>Cause</strong></td><td>The insulin: <strong>external</strong></td><td>The diabetes: <strong>internal</strong></td></tr>
+    <tr><td><strong>Defence</strong></td><td>Automatism</td><td>Insanity</td></tr>
+</table>
+
+<p>Two people with the same illness are treated in very different ways. This is one of the most common criticisms of the law.</p>
+
+<h2>4. Intoxication</h2>
+
+<h3>Voluntary</h3>
+
+<table>
+    <tr><th>Type of offence</th><th>Examples</th><th>Effect</th></tr>
+    <tr><td><strong>Specific intent</strong> (intention only)</td><td>Murder, section 18, theft, robbery</td><td>Not guilty <strong>if D did not form the intent</strong>. Often guilty of a lesser offence.</td></tr>
+    <tr><td><strong>Basic intent</strong> (recklessness is enough)</td><td>Manslaughter, section 20, section 47, assault, battery</td><td><strong>No defence</strong>. Getting drunk is itself reckless: <strong>DPP v Majewski (1977)</strong>.</td></tr>
+</table>
+
+<ul>
+    <li>A <strong>drunken intent</strong> is still an intent (<strong>R v Sheehan, 1975</strong>).</li>
+    <li><strong>R v Lipman (1970):</strong> D took LSD, thought that he was fighting snakes and killed his girlfriend. He was guilty of manslaughter, not murder.</li>
+    <li><strong>Dutch courage:</strong> if D drinks in order to commit the crime, D is guilty (<strong>AG for Northern Ireland v Gallagher, 1963</strong>).</li>
+</ul>
+
+<h3>Involuntary</h3>
+
+<p>This covers spiked drinks or medicine with an unexpected effect.</p>
+
+<ul>
+    <li>If D had <strong>no mens rea</strong>, D is <strong>not guilty</strong>, even for basic intent.</li>
+    <li>If D <strong>did</strong> form the mens rea, D is guilty: <strong>R v Kingston (1994)</strong>.</li>
+    <li>Not knowing how <strong>strong</strong> a drink is doesn't make it involuntary (<strong>R v Allen, 1988</strong>).</li>
+</ul>
+
+<h3>Drunken mistakes</h3>
+
+<p>D can't use self-defence if the mistake was caused by voluntary drinking (<strong>R v O'Grady, 1987</strong>, and section 76(5) of the <strong>Criminal Justice and Immigration Act 2008</strong>).</p>
+
+<h2>5. Evaluation</h2>
+
+<p><strong>Insanity</strong></p>
+
+<ul>
+    <li>The rules date from <strong>1843</strong> and don't match modern medicine.</li>
+    <li>People with epilepsy or diabetes are called "insane", which is unfair and puts them off using it.</li>
+    <li>D has the <strong>burden</strong> of proof.</li>
+    <li>In 2013, the <strong>Law Commission</strong> suggested a new verdict of "not criminally responsible by reason of a recognised medical condition".</li>
+</ul>
+
+<p><strong>Automatism</strong></p>
+
+<ul>
+    <li>The internal and external test gives odd results.</li>
+    <li>"Total" loss of control is strict.</li>
+</ul>
+
+<p><strong>Intoxication</strong></p>
+
+<ul>
+    <li>Majewski <strong>protects the public</strong>, because so much violence involves alcohol.</li>
+    <li>But it convicts people without true mens rea, and the recklessness comes <strong>before</strong> the act.</li>
+    <li>Some specific intent crimes, such as theft, have <strong>no lesser offence</strong>, so a drunk person may escape.</li>
+</ul>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Priya, who is diabetic, forgets her insulin. In a confused state, she pushes Rob down the stairs. Which defence applies?</em></p>
+
+<div class="answer">
+    <p>Priya was not in control, so either insanity or automatism is possible. The test is the cause. Her high blood sugar came from the diabetes itself, because she had not taken her insulin. This is the same as Hennessy, so the cause is internal and the defence is insanity. Quick is different, because there the insulin was an external cause. Priya must prove on the balance of probabilities that she had a defect of reason and did not know what she was doing. She remembers nothing, and medical evidence should support her. The verdict would be not guilty by reason of insanity, and the judge might order supervision.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that insanity is a <strong>medical</strong> test.</li>
+    <li>Mixing up <strong>Quick</strong> and <strong>Hennessy</strong>.</li>
+    <li>Saying that intoxication is never relevant to murder.</li>
+    <li>Listing section 20 as specific intent. It is <strong>basic</strong>.</li>
+    <li>Forgetting that a <strong>drunken intent is still an intent</strong>.</li>
+</ul>
+
+<div class="exam-tip">Ask three questions in order: What was the <strong>cause</strong>? Was it <strong>internal</strong>, <strong>external</strong> or drink and drugs? Is the offence <strong>specific</strong> or <strong>basic</strong> intent?</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you state the M'Naghten Rules?</li>
+    <li>Can you explain the difference between insanity and automatism?</li>
+    <li>Can you list three specific and three basic intent offences?</li>
+    <li>Can you explain Majewski, Kingston and Hardie?</li>
+    <li>Can you give three criticisms of these defences?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.3 — Law and Morality</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Law and Morality</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Papers 2 and 3 (spec section 3.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to be able to explain how law and morality differ and overlap, describe the main theories, and discuss whether the law <strong>should</strong> enforce moral values. Cases on every area of law can be used.</p>
+
+<h2>1. What is morality?</h2>
+
+<div class="definition">
+    <strong>Morality</strong> is a set of beliefs about what is right and wrong.
+</div>
+
+<p>Moral beliefs may come from religion, family, culture or personal reflection. Some are shared by almost everyone, such as the belief that murder is wrong. On others, such as abortion or assisted dying, people strongly disagree.</p>
+
+<table>
+    <tr><th></th><th>Legal rules</th><th>Moral rules</th></tr>
+    <tr><td><strong>Where they come from</strong></td><td>Parliament and the courts</td><td>Society, religion, family, conscience</td></tr>
+    <tr><td><strong>How they change</strong></td><td>On a fixed date or by a court decision</td><td>Slowly, as attitudes shift</td></tr>
+    <tr><td><strong>How they are enforced</strong></td><td>Courts, with sanctions</td><td>Guilt, disapproval, being left out</td></tr>
+    <tr><td><strong>Who must follow them</strong></td><td>Everyone</td><td>Those who share the belief</td></tr>
+    <tr><td><strong>How certain they are</strong></td><td>Written down</td><td>Often open to argument</td></tr>
+</table>
+
+<h2>2. How far do they overlap?</h2>
+
+<table>
+    <tr><th></th><th>Examples</th></tr>
+    <tr><td><strong>Illegal and immoral</strong></td><td>Murder, rape, theft</td></tr>
+    <tr><td><strong>Illegal but not usually immoral</strong></td><td>Parking on a double yellow line</td></tr>
+    <tr><td><strong>Immoral to many but legal</strong></td><td>Adultery, breaking a promise to a friend</td></tr>
+</table>
+
+<p>Law and morality also meet in less obvious places:</p>
+
+<ul>
+    <li><strong>Theft:</strong> dishonesty is judged by the standards of ordinary decent people (<strong>Ivey v Genting, 2017</strong>).</li>
+    <li><strong>Contract:</strong> the idea that promises should be kept.</li>
+    <li><strong>Tort:</strong> Lord Atkin's <strong>neighbour principle</strong> in <strong>Donoghue v Stevenson (1932)</strong> came from a moral idea. But there is no general legal duty to rescue a stranger, so the law asks less of us than morality does.</li>
+</ul>
+
+<h2>3. Theories</h2>
+
+<h3>Natural law</h3>
+
+<div class="definition">
+    <strong>Natural law</strong> theory says that true law must agree with a higher moral code.
+</div>
+
+<p><strong>Aquinas</strong> linked this code to God and reason. In his view, an unjust law is a corruption of law. <strong>Lon Fuller</strong> gave a modern version. He said that law has an "inner morality": rules must be clear, public, stable, possible to obey and not retrospective.</p>
+
+<h3>Legal positivism</h3>
+
+<div class="definition">
+    <strong>Legal positivism</strong> says that law is valid if it was made in the correct way, whether or not it is moral.
+</div>
+
+<p><strong>Bentham</strong>, <strong>Austin</strong> and <strong>Hart</strong> were positivists. They did not say that morality is unimportant. They said that what the law <strong>is</strong> and what it <strong>ought to be</strong> are separate questions. Hart argued that it is clearer to say, "This is law, but it is too evil to obey."</p>
+
+<h2>4. Should law enforce morality?</h2>
+
+<h3>Mill's harm principle (1859)</h3>
+
+<p>Power should be used over someone against their will only to <strong>prevent harm to others</strong>. Their own good is not a strong enough reason.</p>
+
+<h3>The Wolfenden Report (1957)</h3>
+
+<p>This report said that homosexual acts in private between consenting adults should no longer be a crime. It said that there is an area of private morality that is not the law's business.</p>
+
+<h3>The Hart-Devlin debate</h3>
+
+<table>
+    <tr><th>Lord Devlin</th><th>H.L.A. Hart</th></tr>
+    <tr><td>Shared morality holds society together</td><td>There is no proof that society falls apart when morals change</td></tr>
+    <tr><td>So the law may punish private immorality</td><td>Law should not enforce morals for their own sake</td></tr>
+    <tr><td>The test is what the ordinary reasonable person finds disgusting</td><td>Disgust is a poor guide and can be prejudice</td></tr>
+    <tr><td>Fits <strong>Shaw v DPP</strong> and <strong>R v Brown</strong></td><td>Fits the <strong>Sexual Offences Act 1967</strong></td></tr>
+</table>
+
+<p>Devlin's view is harder to defend in a <strong>pluralist</strong> society, where people hold many different values.</p>
+
+<h2>5. Cases to know</h2>
+
+<table>
+    <tr><th>Case</th><th>Facts and result</th><th>Use it to show</th></tr>
+    <tr><td><strong>Shaw v DPP (1962)</strong></td><td>Published a directory of prostitutes. Conspiracy to corrupt public morals.</td><td>Courts protecting morals</td></tr>
+    <tr><td><strong>Knuller v DPP (1973)</strong></td><td>Courts can't create new offences</td><td>Limits on judges</td></tr>
+    <tr><td><strong>R v Brown (1993)</strong></td><td>Consent was no defence to serious harm in private sado-masochism, by 3 to 2</td><td>Devlin's approach</td></tr>
+    <tr><td><strong>R v Wilson (1996)</strong></td><td>A husband who branded his wife with consent was not guilty</td><td>Inconsistency</td></tr>
+    <tr><td><strong>Gillick (1985)</strong></td><td>A child under 16 with enough understanding can consent to treatment</td><td>Changing views on young people</td></tr>
+    <tr><td><strong>R v R (1991)</strong></td><td>A husband can rape his wife</td><td>Law catching up</td></tr>
+    <tr><td><strong>Re A (Conjoined Twins) (2000)</strong></td><td>Surgery allowed that would kill one twin and save the other</td><td>Sanctity of life</td></tr>
+    <tr><td><strong>R (Nicklinson) v MoJ (2014)</strong></td><td>Assisted suicide was left to Parliament</td><td>Role of the courts</td></tr>
+</table>
+
+<h2>6. Law and changing morals</h2>
+
+<ul>
+    <li><strong>Abortion Act 1967:</strong> allowed abortion on certain grounds.</li>
+    <li><strong>Sexual Offences Act 1967:</strong> private homosexual acts between men over 21 were no longer a crime.</li>
+    <li><strong>Civil Partnership Act 2004</strong> and <strong>Marriage (Same Sex Couples) Act 2013</strong>.</li>
+</ul>
+
+<p>Sometimes law <strong>follows</strong> morality, as in R v R. Sometimes it <strong>leads</strong>, as with the end of the death penalty, which Parliament ended while many people still supported it.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 15-mark "discuss" question on enforcing morality.</p>
+
+<p><em>Discuss whether the law should enforce moral values.</em></p>
+
+<div class="answer">
+    <p>Lord Devlin argued that a shared morality holds society together, so the law may protect it. R v Brown seems to support him: the men had consented in private, yet they were convicted, and Lord Templeman spoke of protecting society from a cult of violence. Hart would reply that nobody had complained and no harm was done to others. R v Wilson makes the law look inconsistent, because a husband who branded his wife was not guilty. This suggests that judges may be enforcing their own moral views on which activities are acceptable. A safer rule is Mill's: law should act when there is real harm to people who have not chosen it.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Telling the facts of cases without saying which <strong>theory</strong> they support.</li>
+    <li>Saying that Hart believed that law and morality have nothing in common. He accepted some overlap.</li>
+    <li>Treating "moral" as if it means "religious".</li>
+    <li>Giving your own moral view and no legal argument.</li>
+    <li>Forgetting to reach a conclusion on the question that was asked.</li>
+</ul>
+
+<div class="exam-tip">Pair your cases. <strong>Brown</strong> with <strong>Wilson</strong>, and <strong>Shaw</strong> with <strong>Knuller</strong>, let you argue both sides in a few lines.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four differences between legal and moral rules?</li>
+    <li>Can you explain natural law and positivism?</li>
+    <li>Can you set out both sides of the Hart-Devlin debate?</li>
+    <li>Can you use five cases to show how law and morality meet?</li>
+    <li>Can you explain why pluralism is a problem for Devlin?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.3 — Involuntary Manslaughter</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Involuntary Manslaughter</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 1 (spec section 3.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Involuntary manslaughter</strong> is an unlawful killing by a person who did <strong>not</strong> have the intention needed for murder. You need two types: <strong>unlawful act manslaughter</strong> and <strong>gross negligence manslaughter</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The family of homicide offences" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="law_homicide" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3730a3"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Murder</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Intention to kill</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">or cause GBH</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Voluntary</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Murder with a</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">partial defence</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Unlawful act</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Dangerous crime</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">causes death</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Gross negligence</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Very serious breach</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">of a duty</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Voluntary manslaughter</th><th>Involuntary manslaughter</th></tr>
+    <tr><td><strong>Intent to kill or cause GBH?</strong></td><td>Yes, but a partial defence applies</td><td>No</td></tr>
+    <tr><td><strong>Types</strong></td><td>Loss of control, diminished responsibility</td><td>Unlawful act, gross negligence</td></tr>
+    <tr><td><strong>Sentence</strong></td><td>Up to life</td><td>Up to life</td></tr>
+</table>
+
+<h2>1. Unlawful act manslaughter</h2>
+
+<div class="definition">
+    <strong>Unlawful act manslaughter</strong> is committed when D does a criminal act that is dangerous and causes death.
+</div>
+
+<p>It is also called <strong>constructive manslaughter</strong>, because liability for the death is "built" on a smaller crime.</p>
+
+<h3>1. An unlawful act</h3>
+
+<ul>
+    <li>It must be a <strong>crime</strong>, not only a civil wrong (<strong>R v Franklin, 1883</strong>).</li>
+    <li><strong>Every element</strong> of the crime must be present. In <strong>R v Lamb (1967)</strong>, two friends played with a gun. Neither thought that it would fire. There was no assault, because the victim was not afraid.</li>
+    <li>It must be a positive <strong>act</strong>. An omission is not enough (<strong>R v Lowe, 1973</strong>).</li>
+    <li>It may be aimed at <strong>property</strong>. In <strong>R v Goodfellow (1986)</strong>, D set fire to his own council house.</li>
+</ul>
+
+<h3>2. The act is dangerous</h3>
+
+<p><strong>R v Church (1965):</strong> would a sober and reasonable person see that the act carries a risk of <strong>some harm</strong>? The harm need not be serious.</p>
+
+<table>
+    <tr><th>Case</th><th>Dangerous?</th><th>Why</th></tr>
+    <tr><td><strong>R v Larkin (1943)</strong></td><td>Yes</td><td>Waving a razor</td></tr>
+    <tr><td><strong>R v Dawson (1985)</strong></td><td>No</td><td>Robbers did not know of V's weak heart. Fear alone isn't enough.</td></tr>
+    <tr><td><strong>R v Watson (1989)</strong></td><td>Yes</td><td>The burglars could see that V was old and weak</td></tr>
+    <tr><td><strong>R v JM and SM (2012)</strong></td><td>Yes</td><td>Some harm from a fight was foreseeable. The exact way in which V died need not be.</td></tr>
+</table>
+
+<h3>3. The act caused the death</h3>
+
+<p>The usual rules on causation apply.</p>
+
+<ul>
+    <li><strong>R v Cato (1976):</strong> D injected V with heroin. D caused the death.</li>
+    <li><strong>R v Kennedy (No 2) (2007):</strong> D prepared the syringe, but V injected it. V's <strong>free and informed</strong> act broke the chain.</li>
+    <li><strong>R v Mitchell (1983):</strong> D pushed a man, who fell on an elderly woman. D caused her death, although D never touched her.</li>
+</ul>
+
+<h3>4. Mens rea</h3>
+
+<p>D needs only the mens rea of the <strong>unlawful act</strong>. D need not know that the act is dangerous (<strong>DPP v Newbury and Jones, 1976</strong>, where boys pushed a paving stone from a bridge on to a train).</p>
+
+<h2>2. Gross negligence manslaughter</h2>
+
+<p>The leading case is <strong>R v Adomako (1994)</strong>. An anaesthetist did not notice for several minutes that a patient's oxygen tube had come loose.</p>
+
+<h3>1. A duty of care</h3>
+
+<p>This follows the ordinary rules of negligence.</p>
+
+<table>
+    <tr><th>Case</th><th>Who owed the duty?</th></tr>
+    <tr><td><strong>Adomako</strong></td><td>Doctor to patient</td></tr>
+    <tr><td><strong>R v Singh (1999)</strong></td><td>Landlord's agent to tenants</td></tr>
+    <tr><td><strong>R v Wacker (2002)</strong></td><td>Lorry driver to 60 people hidden in the lorry, although all were breaking the law</td></tr>
+    <tr><td><strong>R v Evans (2009)</strong></td><td>A woman who had helped to create a danger by giving her sister heroin</td></tr>
+</table>
+
+<h3>2. Breach of the duty</h3>
+
+<p>By an act or an <strong>omission</strong>.</p>
+
+<h3>3. A serious and obvious risk of death</h3>
+
+<ul>
+    <li>It must be a risk of <strong>death</strong>, not only injury (<strong>Misra and Srivastava, 2004</strong>).</li>
+    <li>It must be obvious from what D <strong>knew at the time</strong> (<strong>R v Rose, 2017</strong>). An optometrist who missed a check could not be judged on what the check would have shown.</li>
+</ul>
+
+<h3>4. The breach caused the death</h3>
+
+<p>In <strong>R v Broughton (2020)</strong>, D did not get help for his girlfriend at a festival. His conviction was quashed, because it was not proved that medical help <strong>would have saved</strong> her.</p>
+
+<h3>5. The negligence was gross</h3>
+
+<p>The jury must decide whether the conduct was <strong>so bad that it should be a crime</strong>. Later cases use the words "truly exceptionally bad".</p>
+
+<h2>3. Which type should I use?</h2>
+
+<table>
+    <tr><th>Facts</th><th>Use</th></tr>
+    <tr><td>D committed a crime such as assault, arson or robbery</td><td><strong>Unlawful act</strong></td></tr>
+    <tr><td>D failed to act</td><td><strong>Gross negligence</strong></td></tr>
+    <tr><td>D had a job or role with responsibility</td><td><strong>Gross negligence</strong></td></tr>
+    <tr><td>D supplied drugs and V took them</td><td>Not unlawful act (<strong>Kennedy</strong>). Consider gross negligence (<strong>Evans</strong>).</td></tr>
+</table>
+
+<p>Sometimes both should be discussed.</p>
+
+<h2>4. Evaluation</h2>
+
+<table>
+    <tr><th>Unlawful act</th><th>Gross negligence</th></tr>
+    <tr><td>D may be convicted although only <strong>slight</strong> harm was foreseeable</td><td>The test is <strong>circular</strong>: it is a crime if the jury thinks that it is criminal</td></tr>
+    <tr><td>D need not <strong>foresee</strong> any harm</td><td><strong>Uncertain</strong> for doctors and other professionals</td></tr>
+    <tr><td>The result depends on <strong>chance</strong></td><td><strong>Rose</strong> and <strong>Broughton</strong> have made it clearer</td></tr>
+    <tr><td>But D chose to commit a crime</td><td>It protects the public from terrible carelessness</td></tr>
+</table>
+
+<p>The <strong>Law Commission</strong> asked for views in June 2026. Under its ideas, unlawful act manslaughter would need D to intend some injury or be aware of a serious risk of it. This is not law.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Gina pushes Hal hard in an argument. He falls, hits his head and dies. Is she guilty of manslaughter?</em></p>
+
+<div class="answer">
+    <p>Gina did not intend to kill Hal or to cause serious harm, so this is not murder. A hard push is a battery, and she did it on purpose, so there is an unlawful act with the necessary mens rea. The act was dangerous under Church, because any sober and reasonable person would see that a hard push might cause some harm. It does not matter that Gina did not expect him to die, as Newbury and Jones shows. But for the push, Hal would not have fallen, and nothing broke the chain. Gina is therefore likely to be guilty of unlawful act manslaughter.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Saying that the unlawful act must be likely to cause <strong>serious</strong> harm. <strong>Some</strong> harm is enough.</li>
+    <li>Using unlawful act manslaughter for an <strong>omission</strong>.</li>
+    <li>Saying that D must know of the danger.</li>
+    <li>For gross negligence, saying that a risk of <strong>injury</strong> is enough. It must be a risk of <strong>death</strong>.</li>
+    <li>Forgetting <strong>causation</strong> in drug cases.</li>
+</ul>
+
+<div class="exam-tip">Name the exact crime that is the unlawful act, such as battery or criminal damage, and show its elements. "D did something unlawful" isn't enough.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you list the four elements of unlawful act manslaughter, with cases?</li>
+    <li>Can you explain what "dangerous" means?</li>
+    <li>Can you list the five elements of gross negligence manslaughter?</li>
+    <li>Can you explain how the law deals with drug deaths?</li>
+    <li>Can you give two criticisms of each offence?</li>
+</ul>
+
+</div>
+</body>
+</html>

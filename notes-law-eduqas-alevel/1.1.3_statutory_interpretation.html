@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1.3 — Statutory Interpretation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1.3 Statutory Interpretation</h1>
+<p class="spec-ref">Eduqas A-level Law (A150) &mdash; Component 1 Section A (spec section 1.1.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the approaches that judges use to find the meaning of an Act, the aids and rules of language that help them, the effect of EU law and the <strong>Human Rights Act 1998</strong>, and the strengths and weaknesses of each approach.</p>
+
+<h2>1. Why is interpretation needed?</h2>
+
+<ul>
+    <li>A word may have <strong>more than one meaning</strong>.</li>
+    <li>Parliament may use a <strong>broad term</strong>. In <strong>Brock v DPP (1993)</strong>, the court had to decide what "type" meant in the Dangerous Dogs Act 1991.</li>
+    <li>There may be a <strong>drafting error</strong>.</li>
+    <li><strong>New technology</strong> may appear after the Act.</li>
+    <li><strong>Language</strong> changes over time.</li>
+</ul>
+
+<h2>2. The four approaches</h2>
+
+<h3>1. The literal rule</h3>
+
+<div class="definition">
+    The <strong>literal rule</strong> gives words their plain, ordinary meaning, even if the result is absurd.
+</div>
+
+<table>
+    <tr><th>Case</th><th>What happened</th></tr>
+    <tr><td><strong>Whiteley v Chappell (1868)</strong></td><td>It was an offence to pretend to be a person "entitled to vote". D used the name of a dead person. The dead can't vote, so D was not guilty.</td></tr>
+    <tr><td><strong>Fisher v Bell (1961)</strong></td><td>It was an offence to "offer" flick knives for sale. A display in a shop window is only an invitation to treat, so the shopkeeper was not guilty.</td></tr>
+    <tr><td><strong>Berriman v LNER (1946)</strong></td><td>Compensation was due for workers killed while "relaying or repairing" track. Oiling was maintenance, so the widow got nothing.</td></tr>
+</table>
+
+<h3>2. The golden rule</h3>
+
+<div class="definition">
+    The <strong>golden rule</strong> starts with the literal meaning but lets the court avoid an absurd or repugnant result.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Case</th></tr>
+    <tr><td><strong>Narrow</strong></td><td>Choose between two possible meanings</td><td><strong>R v Allen (1872)</strong>: "marry" meant to go through a ceremony of marriage</td></tr>
+    <tr><td><strong>Wide</strong></td><td>Change the only meaning to avoid a repugnant result</td><td><strong>Re Sigsworth (1935)</strong>: a son who murdered his mother could not inherit</td></tr>
+</table>
+
+<p>In <strong>Adler v George (1964)</strong>, "in the vicinity of" a prohibited place included being <strong>in</strong> it.</p>
+
+<h3>3. The mischief rule</h3>
+
+<p><strong>Heydon's Case (1584)</strong> set four questions:</p>
+
+<ol>
+    <li>What was the common law before the Act?</li>
+    <li>What was the gap, or "mischief"?</li>
+    <li>What remedy did Parliament choose?</li>
+    <li>What was the reason for the remedy?</li>
+</ol>
+
+<table>
+    <tr><th>Case</th><th>What happened</th></tr>
+    <tr><td><strong>Smith v Hughes (1960)</strong></td><td>Women called to men from balconies and windows. The Act aimed to stop people in the street from being bothered, so they were guilty.</td></tr>
+    <tr><td><strong>Royal College of Nursing v DHSS (1981)</strong></td><td>Nurses could carry out part of an abortion procedure, although the Act said "a registered medical practitioner". The House of Lords was split 3 to 2.</td></tr>
+</table>
+
+<h3>4. The purposive approach</h3>
+
+<div class="definition">
+    The <strong>purposive approach</strong> asks what Parliament was trying to achieve in the Act as a whole.
+</div>
+
+<p>In <strong>R (Quintavalle) v Secretary of State for Health (2003)</strong>, embryos made by a new method were covered, although they did not fit the exact words of the definition. Parliament had meant to regulate <strong>all</strong> human embryos made outside the body.</p>
+
+<p>Today, courts look at the words in their <strong>context</strong> and in the light of their <strong>purpose</strong>. They do not work through the rules in a fixed order.</p>
+
+<h2>3. Aids to interpretation</h2>
+
+<table>
+    <tr><th>Intrinsic (inside the Act)</th><th>Extrinsic (outside the Act)</th></tr>
+    <tr><td>Long and short titles</td><td>Dictionaries</td></tr>
+    <tr><td>Preamble or purpose section</td><td>Earlier Acts</td></tr>
+    <tr><td>Headings and schedules</td><td>Law Commission reports</td></tr>
+    <tr><td>Definition sections</td><td><strong>Hansard</strong>, explanatory notes, treaties</td></tr>
+</table>
+
+<p><strong>Pepper v Hart (1993)</strong> allows use of <strong>Hansard</strong> if:</p>
+
+<ul>
+    <li>the Act is <strong>ambiguous</strong>, obscure or leads to absurdity</li>
+    <li>the statement was made by a <strong>minister</strong> or the person who promoted the Bill</li>
+    <li>the statement is <strong>clear</strong>.</li>
+</ul>
+
+<h2>4. Rules of language</h2>
+
+<table>
+    <tr><th>Rule</th><th>Meaning</th><th>Case</th></tr>
+    <tr><td><strong>Ejusdem generis</strong></td><td>General words take their meaning from the list before them</td><td><strong>Powell v Kempton Park (1899)</strong></td></tr>
+    <tr><td><strong>Noscitur a sociis</strong></td><td>A word is known by the company it keeps</td><td><strong>Inland Revenue v Frere (1965)</strong></td></tr>
+    <tr><td><strong>Expressio unius est exclusio alterius</strong></td><td>Naming one thing excludes others</td><td><strong>Tempest v Kilner (1846)</strong></td></tr>
+</table>
+
+<h2>5. Presumptions</h2>
+
+<p>Unless the Act clearly says something else, courts presume that:</p>
+
+<ul>
+    <li>the <strong>common law</strong> has not been changed</li>
+    <li><strong>mens rea</strong> is needed for a crime (<strong>Sweet v Parsley, 1970</strong>)</li>
+    <li>the Act is <strong>not retrospective</strong></li>
+    <li>the Crown is not bound.</li>
+</ul>
+
+<h2>6. Human rights and EU law</h2>
+
+<p><strong>Section 3 of the Human Rights Act 1998</strong> says that Acts must be read to fit Convention rights "so far as it is possible to do so". In <strong>Ghaidan v Godin-Mendoza (2004)</strong>, words about living together as husband and wife were read to include a same-sex partner. If this isn't possible, a court may make a declaration of incompatibility under section 4.</p>
+
+<p>EU membership also encouraged the purposive approach. The UK has left the EU, but the approach is now part of normal practice.</p>
+
+<h2>7. Evaluation</h2>
+
+<table>
+    <tr><th>Approach</th><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Literal</strong></td><td>Respects Parliament. Certain. Limits judges' power.</td><td>Absurd or harsh results. Assumes perfect drafting.</td></tr>
+    <tr><td><strong>Golden</strong></td><td>Avoids the worst results</td><td>No clear test of "absurd"</td></tr>
+    <tr><td><strong>Mischief</strong></td><td>Closes gaps</td><td>May punish people whom the words don't clearly cover</td></tr>
+    <tr><td><strong>Purposive</strong></td><td>Flexible. Deals with new technology.</td><td>Purpose can be unclear. Judges may in effect make law.</td></tr>
+</table>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 15-mark "analyse and evaluate" question.</p>
+
+<p><em>Discuss whether the purposive approach is better than the literal rule.</em></p>
+
+<div class="answer">
+    <p>The purposive approach can keep an Act useful when the world changes. In Quintavalle, a literal reading would have left a new kind of embryo without any regulation, which Parliament can't have wanted. The literal rule can't deal with this, because it asks only what the words say. However, it has one clear strength. A person can read the Act and know where they stand. If judges look past the words to a purpose that is not stated, people may be caught by surprise, which is a serious concern in criminal law.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the <strong>golden</strong> and <strong>mischief</strong> rules.</li>
+    <li>Saying that judges must use the literal rule first.</li>
+    <li>Giving a case name and no explanation of the <strong>words</strong> that were in dispute.</li>
+    <li>Calling a dictionary an intrinsic aid. It is <strong>extrinsic</strong>.</li>
+    <li>Forgetting section 3 of the Human Rights Act.</li>
+</ul>
+
+<div class="exam-tip">Learn each case as three facts: the <strong>words</strong> in dispute, the <strong>approach</strong> and the <strong>result</strong>. Then test how a different approach would have changed the result.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain all four approaches, with a case for each?</li>
+    <li>Can you tell the narrow golden rule from the wide one?</li>
+    <li>Can you name three intrinsic and three extrinsic aids?</li>
+    <li>Can you explain the three rules of language?</li>
+    <li>Can you explain the effect of section 3 of the Human Rights Act?</li>
+</ul>
+
+</div>
+</body>
+</html>

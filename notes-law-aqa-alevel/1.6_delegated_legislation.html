@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.6 — Delegated Legislation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Delegated Legislation</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 2 (spec section 3.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the three types of delegated legislation, how Parliament and the courts control it, why it is needed, and its advantages and disadvantages.</p>
+
+<h2>1. What is delegated legislation?</h2>
+
+<div class="definition">
+    <strong>Delegated legislation</strong> is law made by a person or body other than Parliament, using power that Parliament has given them.
+</div>
+
+<p>The power comes from an <strong>enabling Act</strong> (or <strong>parent Act</strong>). It says:</p>
+
+<ul>
+    <li><strong>who</strong> may make the law</li>
+    <li>on <strong>what</strong> subject</li>
+    <li>by <strong>which</strong> procedure.</li>
+</ul>
+
+<p>For example, an Act may set the framework for a national minimum wage and let a minister change the rate each year. Parliament doesn't need to pass a new Act every time.</p>
+
+<h2>2. The three types</h2>
+
+<table>
+    <tr><th>Type</th><th>Made by</th><th>Used for</th><th>Example</th></tr>
+    <tr><td><strong>Statutory instruments (SIs)</strong></td><td>Government ministers</td><td>Detail and updates across the whole country. The most common type, with thousands each year.</td><td>Minimum wage rates</td></tr>
+    <tr><td><strong>Orders in Council</strong></td><td>The King and Privy Council</td><td>Emergencies, moving powers between departments, bringing Acts into force</td><td>Powers under the <strong>Civil Contingencies Act 2004</strong></td></tr>
+    <tr><td><strong>By-laws</strong></td><td>Local councils and public bodies, such as rail companies</td><td>Local matters</td><td>No alcohol in a town's park</td></tr>
+</table>
+
+<h2>3. Why is it needed?</h2>
+
+<ol>
+    <li><strong>Time.</strong> Parliament can't debate every small rule.</li>
+    <li><strong>Expert knowledge.</strong> Technical rules, such as those on building safety, need specialists.</li>
+    <li><strong>Local knowledge.</strong> A council understands its area.</li>
+    <li><strong>Speed.</strong> In the <strong>Covid-19</strong> pandemic, ministers made and changed rules within days.</li>
+    <li><strong>Flexibility.</strong> Rules can be updated without a new Act.</li>
+</ol>
+
+<h2>4. Control by Parliament</h2>
+
+<table>
+    <tr><th>Control</th><th>How it works</th><th>How strong is it?</th></tr>
+    <tr><td><strong>The enabling Act</strong></td><td>Sets the limits. Parliament can also take the power away.</td><td>Strong if the Act is precise, weak if it gives wide power</td></tr>
+    <tr><td><strong>Affirmative resolution</strong></td><td>Parliament must vote <strong>for</strong> the SI</td><td>Strong, but few SIs need it, and they can't usually be amended</td></tr>
+    <tr><td><strong>Negative resolution</strong></td><td>The SI becomes law <strong>unless</strong> Parliament rejects it within <strong>40 days</strong></td><td>Weak, because most are never debated</td></tr>
+    <tr><td><strong>Joint Committee on Statutory Instruments</strong></td><td>Checks legal and technical points and reports</td><td>Useful, but can't change anything</td></tr>
+    <tr><td><strong>Lords Secondary Legislation Scrutiny Committee</strong></td><td>Points out important or flawed SIs</td><td>Useful, but can only report</td></tr>
+    <tr><td><strong>Questions to ministers</strong></td><td>MPs can ask about an SI</td><td>Gives publicity</td></tr>
+</table>
+
+<p>By-laws usually have to be confirmed by a minister.</p>
+
+<h2>5. Control by the courts</h2>
+
+<p>A person with <strong>sufficient interest</strong> can ask for <strong>judicial review</strong> in the King's Bench Division of the High Court. The question is not whether the rule is a good idea. It is whether it is <strong>lawful</strong>.</p>
+
+<div class="definition">
+    <strong>Ultra vires</strong> means "beyond the powers". Delegated legislation that is ultra vires is void.
+</div>
+
+<table>
+    <tr><th>Ground</th><th>Meaning</th><th>Case</th></tr>
+    <tr><td><strong>Procedural ultra vires</strong></td><td>A required step was missed</td><td><strong>Aylesbury Mushroom (1972)</strong>: the Board did not consult the mushroom growers, so the order did not bind them</td></tr>
+    <tr><td><strong>Substantive ultra vires</strong></td><td>The rule goes further than the Act allows</td><td><strong>R v Home Secretary, ex parte Fire Brigades Union (1995)</strong>: the minister could not replace a compensation scheme set out in an Act</td></tr>
+    <tr><td></td><td></td><td><strong>R (Public Law Project) v Lord Chancellor (2016)</strong>: a residence test for legal aid went beyond the Act</td></tr>
+    <tr><td><strong>Unreasonableness</strong></td><td>No reasonable body could have made it</td><td><strong>Associated Provincial Picture Houses v Wednesbury Corporation (1948)</strong> set the test. <strong>Strickland v Hayes (1896)</strong>: a by-law on obscene songs was too wide</td></tr>
+</table>
+
+<p>Delegated legislation can also be challenged if it is incompatible with Convention rights under the <strong>Human Rights Act 1998</strong>.</p>
+
+<h2>6. Henry VIII clauses</h2>
+
+<p>Some Acts allow a minister to <strong>amend or repeal an Act</strong> by delegated legislation. These are called <strong>Henry VIII clauses</strong>. They are useful for small changes that follow from a new law. They are criticised because they let the government change what Parliament has decided. The <strong>Retained EU Law (Revocation and Reform) Act 2023</strong> gave ministers wide powers of this kind over old EU rules.</p>
+
+<h2>7. Advantages and disadvantages</h2>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Saves Parliament's <strong>time</strong></td><td>Partly <strong>undemocratic</strong>, as civil servants often write it</td></tr>
+    <tr><td>Uses <strong>experts</strong></td><td><strong>Sub-delegation</strong>: power is passed down the line</td></tr>
+    <tr><td>Uses <strong>local</strong> knowledge</td><td>So <strong>many</strong> rules that few people know them</td></tr>
+    <tr><td><strong>Fast</strong> in an emergency</td><td>Little <strong>debate</strong> or publicity</td></tr>
+    <tr><td>Easy to <strong>change</strong></td><td>Wide powers are <strong>hard to challenge</strong> in court</td></tr>
+    <tr><td>Parliament keeps <strong>final control</strong></td><td>Controls are often <strong>weak</strong> in practice</td></tr>
+</table>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 15-mark "discuss" question.</p>
+
+<p><em>Discuss whether the controls over delegated legislation are effective.</em></p>
+
+<div class="answer">
+    <p>The affirmative resolution procedure is an effective control in one sense, because an instrument can't become law until Parliament votes for it. However, only a minority of instruments need this. Most use the negative procedure, where silence is enough, and Parliament has no time to look at thousands of instruments a year. The courts can fill some of the gap. In the Public Law Project case, the Supreme Court held that a residence test for legal aid was ultra vires. But this depended on a group with the money and knowledge to bring a claim. A harmful rule that nobody challenges will stay in force.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the <strong>negative</strong> and <strong>affirmative</strong> procedures.</li>
+    <li>Saying that by-laws are made by Parliament.</li>
+    <li>Saying that judges can strike down an <strong>Act</strong> as ultra vires. They can do this only to <strong>delegated</strong> legislation.</li>
+    <li>Mixing up procedural ultra vires (how it was made) and substantive ultra vires (what it says).</li>
+    <li>Forgetting to use cases for control by the courts.</li>
+</ul>
+
+<div class="exam-tip">In an evaluation, judge each control with the words "effective because" and "limited because". It keeps you from only describing.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name the three types and say who makes each?</li>
+    <li>Can you explain what an enabling Act does?</li>
+    <li>Can you describe four controls by Parliament?</li>
+    <li>Can you explain three grounds for judicial review, with cases?</li>
+    <li>Can you give three advantages and three disadvantages?</li>
+</ul>
+
+</div>
+</body>
+</html>

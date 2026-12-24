@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.4 — Misrepresentation and Economic Duress</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.4 Misrepresentation and Economic Duress</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 3A (spec section 3.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>A contract can be set aside if one side was <strong>misled</strong> into it or <strong>forced</strong> into it by improper pressure. Factors like these are called <strong>vitiating factors</strong>. This topic covers <strong>misrepresentation</strong> and <strong>economic duress</strong>.</p>
+
+<div class="definition">
+    A <strong>voidable</strong> contract is valid until the innocent party sets it aside. A <strong>void</strong> contract never had any legal effect.
+</div>
+
+<p>Both misrepresentation and duress make a contract <strong>voidable</strong>.</p>
+
+<h2>1. Part 1: misrepresentation</h2>
+
+<div class="definition">
+    A <strong>misrepresentation</strong> is a <strong>false statement of fact</strong>, made by one party to the other, which <strong>induces</strong> the other to make the contract.
+</div>
+
+<h3>1. A false statement of fact</h3>
+
+<table>
+    <tr><th>Statement</th><th>Is it a fact?</th><th>Case</th></tr>
+    <tr><td>Honest <strong>opinion</strong></td><td>No</td><td><strong>Bisset v Wilkinson (1927)</strong>: land "could carry 2,000 sheep"</td></tr>
+    <tr><td>Opinion that the speaker <strong>knows</strong> has no basis</td><td>Yes</td><td><strong>Smith v Land and House Property (1884)</strong></td></tr>
+    <tr><td><strong>Intention</strong> that the speaker doesn't really have</td><td>Yes</td><td><strong>Edgington v Fitzmaurice (1885)</strong></td></tr>
+    <tr><td><strong>Conduct</strong></td><td>Yes</td><td><strong>Spice Girls v Aprilia (2002)</strong></td></tr>
+</table>
+
+<h3>2. Is silence enough?</h3>
+
+<p>Normally <strong>no</strong>. There is no general duty to speak. There are exceptions:</p>
+
+<ul>
+    <li><strong>Change of circumstances:</strong> a true statement becomes false. <strong>With v O'Flanagan (1936):</strong> a doctor said that his practice earned £2,000 a year. When it was sold months later, almost all the patients had left.</li>
+    <li><strong>Half-truths:</strong> <strong>Dimmock v Hallett (1866)</strong>. A seller said that farms were let to tenants, but not that they had given notice to leave.</li>
+    <li><strong>Contracts of utmost good faith</strong>, such as insurance.</li>
+</ul>
+
+<h3>3. It must induce the contract</h3>
+
+<ul>
+    <li>It doesn't need to be the <strong>only</strong> reason (<strong>Edgington</strong>).</li>
+    <li>The person must <strong>know</strong> of it (<strong>Horsfall v Thomas, 1862</strong>).</li>
+    <li>If they relied on their <strong>own checks</strong>, there is no inducement (<strong>Attwood v Small, 1838</strong>).</li>
+    <li>It doesn't matter that they <strong>could</strong> have checked (<strong>Redgrave v Hurd, 1881</strong>).</li>
+</ul>
+
+<h3>Types and remedies</h3>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Remedies</th></tr>
+    <tr><td><strong>Fraudulent</strong></td><td>Made knowingly, without belief in its truth, or recklessly (<strong>Derry v Peek, 1889</strong>)</td><td>Rescission, and damages for all direct loss (<strong>Smith New Court, 1996</strong>)</td></tr>
+    <tr><td><strong>Negligent</strong></td><td>Section 2(1) of the <strong>Misrepresentation Act 1967</strong>. The <strong>maker</strong> must prove reasonable grounds (<strong>Howard Marine v Ogden, 1978</strong>).</td><td>Rescission, and damages on the same basis as fraud (<strong>Royscot v Rogerson, 1991</strong>)</td></tr>
+    <tr><td><strong>Innocent</strong></td><td>The maker had reasonable grounds</td><td>Rescission, <strong>or</strong> damages instead under section 2(2)</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Rescission</strong> puts the parties back in the position that they were in <strong>before</strong> the contract.
+</div>
+
+<h3>When rescission is lost</h3>
+
+<ol>
+    <li><strong>Affirmation:</strong> carrying on after finding out (<strong>Long v Lloyd, 1958</strong>).</li>
+    <li><strong>Lapse of time:</strong> five years was too long in <strong>Leaf v International Galleries (1950)</strong>. For fraud, time runs from discovery.</li>
+    <li><strong>Third party rights:</strong> someone innocent has bought the item.</li>
+    <li>The parties <strong>can't be put back</strong> as they were.</li>
+</ol>
+
+<h2>2. Part 2: economic duress</h2>
+
+<div class="definition">
+    <strong>Economic duress</strong> is <strong>illegitimate</strong> commercial pressure that leaves the victim with <strong>no practical choice</strong> and causes them to make or change a contract.
+</div>
+
+<h3>What must be shown?</h3>
+
+<table>
+    <tr><th>Element</th><th>Explanation</th><th>Case</th></tr>
+    <tr><td><strong>Illegitimate pressure</strong></td><td>Usually a threat to <strong>break a contract</strong></td><td><strong>Atlas Express v Kafco (1989)</strong></td></tr>
+    <tr><td><strong>No practical choice</strong></td><td>There was no reasonable alternative</td><td><strong>Universe Tankships (1983)</strong></td></tr>
+    <tr><td><strong>Cause</strong></td><td>The pressure led to the agreement</td><td><strong>DSND Subsea v Petroleum Geo (2000)</strong></td></tr>
+</table>
+
+<p><strong>Pao On v Lau Yiu Long (1980)</strong> lists helpful questions. Did the victim <strong>protest</strong>? Was there another <strong>option</strong>? Did they have <strong>independent advice</strong>? Did they take <strong>steps</strong> to avoid the contract afterwards?</p>
+
+<p><strong>Atlas v Kafco:</strong> a carrier refused to deliver a small firm's goods to Woolworths unless it paid more. It was too late to find another carrier before Christmas. This was duress.</p>
+
+<h3>Can a threat to do something legal be duress?</h3>
+
+<p>Rarely.</p>
+
+<ul>
+    <li><strong>CTN Cash and Carry v Gallaher (1994):</strong> a threat to stop credit was lawful and made in good faith. No duress.</li>
+    <li><strong>Pakistan International Airline v Times Travel (2021):</strong> the Supreme Court accepted that <strong>lawful act duress</strong> exists, but only for conduct that is illegitimate in a very serious way. Hard bargaining is not enough.</li>
+</ul>
+
+<h3>Act quickly</h3>
+
+<p>In <strong>The Atlantic Baron (1979)</strong>, the victims waited eight months before complaining. They had affirmed the contract.</p>
+
+<h2>3. Evaluation</h2>
+
+<table>
+    <tr><th>Area</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Section 2(1)</strong></td><td>The maker must prove reasonable grounds</td><td>Treats the careless like the dishonest</td></tr>
+    <tr><td><strong>Silence</strong></td><td>Leaves people free to use what they know</td><td>Can be unfair to the weaker party</td></tr>
+    <tr><td><strong>Rescission</strong></td><td>A complete remedy</td><td>Easily lost</td></tr>
+    <tr><td><strong>Duress</strong></td><td>Protects small firms and balances Williams v Roffey</td><td>"Illegitimate" is not clearly defined</td></tr>
+</table>
+
+<p>Consumers also have separate rights against unfair trading practices, now in the <strong>Digital Markets, Competition and Consumers Act 2024</strong>.</p>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Yusuf truthfully tells Zoe in May that his gym has 600 members. 250 leave in June. He doesn't tell her, and she buys it in August.</em></p>
+
+<div class="answer">
+    <p>The number of members is a statement of fact. It was true in May, but it had become false before the contract was made. In With v O'Flanagan, a seller had a duty to correct a statement in this situation, so Yusuf's silence is a misrepresentation. Zoe could have checked the records, but Redgrave v Hurd shows that this does not stop her claim. If Yusuf knew that the figure was no longer true, this may be fraud under Derry v Peek. If she can't prove that, she can use section 2(1), and he must show that he had reasonable grounds to believe it. She can rescind if she acts quickly, and she can claim damages.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Calling every false statement a misrepresentation. Check <strong>fact</strong> and <strong>inducement</strong>.</li>
+    <li>Saying that the <strong>claimant</strong> must prove negligence under section 2(1).</li>
+    <li>Forgetting the <strong>bars</strong> to rescission.</li>
+    <li>Treating every <strong>hard bargain</strong> as duress.</li>
+    <li>Forgetting that a duress claim can be lost by <strong>delay</strong>.</li>
+</ul>
+
+<div class="exam-tip">In a problem question, go through the same steps every time: false, fact, induced, type, remedy, bars.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define misrepresentation?</li>
+    <li>Can you give three exceptions to the rule on silence?</li>
+    <li>Can you explain the three types and their remedies?</li>
+    <li>Can you list the four bars to rescission?</li>
+    <li>Can you explain when pressure becomes economic duress?</li>
+</ul>
+
+</div>
+</body>
+</html>

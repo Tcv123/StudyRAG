@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3 — Occupiers’ Liability</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #4338ca; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #3730a3; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #e0e7ff; }
+        h3 { font-size: 1.15rem; color: #312e81; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; color: #3730a3; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eef2ff; border-left: 4px solid #4338ca; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Occupiers’ Liability</h1>
+<p class="spec-ref">AQA A-level Law (7162) &mdash; Paper 2 (spec section 3.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know when the person who controls land or buildings is liable to people who are injured there. There are two Acts: the <strong>Occupiers' Liability Act 1957</strong> for <strong>lawful visitors</strong>, and the <strong>Occupiers' Liability Act 1984</strong> for <strong>trespassers</strong> and other non-visitors.</p>
+
+<table>
+    <tr><th></th><th>1957 Act</th><th>1984 Act</th></tr>
+    <tr><td><strong>Protects</strong></td><td>Lawful visitors</td><td>Trespassers and other non-visitors</td></tr>
+    <tr><td><strong>Is a duty automatic?</strong></td><td>Yes</td><td>No, only if section 1(3) is met</td></tr>
+    <tr><td><strong>Duty</strong></td><td>Reasonable care so that the visitor is reasonably <strong>safe</strong></td><td>Reasonable care so that they are not <strong>injured</strong> by the danger</td></tr>
+    <tr><td><strong>Damage</strong></td><td>Injury <strong>and</strong> property</td><td><strong>Injury only</strong></td></tr>
+</table>
+
+<h2>1. Who and what?</h2>
+
+<div class="definition">
+    An <strong>occupier</strong> is a person with <strong>sufficient control</strong> over the premises (<strong>Wheat v Lacon, 1966</strong>).
+</div>
+
+<ul>
+    <li>There can be more than one, such as an owner and a manager.</li>
+    <li>An occupier need not be there. In <strong>Harris v Birkenhead Corporation (1976)</strong>, a council was the occupier of an empty house.</li>
+</ul>
+
+<p><strong>Premises</strong> include land, buildings and any "fixed or moveable structure", such as a ladder, a lift or a vehicle.</p>
+
+<p><strong>Lawful visitors</strong> are people with:</p>
+
+<ul>
+    <li>an <strong>invitation</strong></li>
+    <li><strong>permission</strong>, express or implied</li>
+    <li>a <strong>contract</strong>, such as a ticket</li>
+    <li>a <strong>statutory right</strong>, such as a police officer with a warrant.</li>
+</ul>
+
+<p>A visitor who goes <strong>beyond</strong> the permission becomes a trespasser. As Scrutton LJ said in <strong>The Calgarth (1927)</strong>, being invited to use the stairs is not an invitation to slide down the banisters.</p>
+
+<h2>2. The 1957 Act: visitors</h2>
+
+<h3>The common duty of care</h3>
+
+<p><strong>Section 2(2):</strong> the occupier must take such care as is reasonable to see that the visitor will be <strong>reasonably safe</strong> in using the premises for the purpose of the visit. The premises don't have to be <strong>completely</strong> safe (<strong>Laverton v Kiapasha, 2002</strong>).</p>
+
+<h3>Children</h3>
+
+<p><strong>Section 2(3)(a):</strong> an occupier must expect children to be <strong>less careful</strong> than adults.</p>
+
+<table>
+    <tr><th>Case</th><th>Point</th></tr>
+    <tr><td><strong>Glasgow Corporation v Taylor (1922)</strong></td><td>Poisonous berries were an <strong>allurement</strong></td></tr>
+    <tr><td><strong>Phipps v Rochester (1955)</strong></td><td><strong>Parents</strong> should look after very young children</td></tr>
+    <tr><td><strong>Jolley v Sutton LBC (2000)</strong></td><td>Boys were hurt repairing an old boat. The <strong>type</strong> of harm was foreseeable, so the exact way didn't matter.</td></tr>
+</table>
+
+<h3>Skilled visitors</h3>
+
+<p><strong>Section 2(3)(b):</strong> a person doing their job should guard against its <strong>usual risks</strong>. In <strong>Roles v Nathan (1963)</strong>, chimney sweeps died from fumes although they had been warned.</p>
+
+<h3>Independent contractors</h3>
+
+<p><strong>Section 2(4)(b):</strong> if the danger was caused by a contractor's bad work, the occupier is not liable if:</p>
+
+<ol>
+    <li>it was <strong>reasonable</strong> to use a contractor (<strong>Haseldine v Daw, 1941</strong>: a lift)</li>
+    <li>the occupier took reasonable steps to check that they were <strong>competent</strong> (<strong>Bottomley v Todmorden Cricket Club, 2003</strong>)</li>
+    <li>the occupier took reasonable steps to check the <strong>work</strong> (<strong>Woodward v Mayor of Hastings, 1945</strong>: an icy step).</li>
+</ol>
+
+<h3>Warnings</h3>
+
+<p>A warning must be enough to make the visitor <strong>reasonably safe</strong>.</p>
+
+<ul>
+    <li>An <strong>unusual</strong> danger may need a barrier (<strong>Rae v Mars, 1990</strong>).</li>
+    <li>An <strong>obvious</strong> danger needs no warning (<strong>Staples v West Dorset DC, 1995</strong>).</li>
+</ul>
+
+<h3>Excluding liability</h3>
+
+<p>A <strong>business</strong> can't exclude liability for <strong>death or injury</strong> caused by negligence (Unfair Contract Terms Act 1977 and Consumer Rights Act 2015).</p>
+
+<h2>3. The 1984 Act: trespassers</h2>
+
+<h3>Is there a duty? Section 1(3)</h3>
+
+<p>All three are needed:</p>
+
+<ol>
+    <li>The occupier is <strong>aware</strong> of the danger, or has reasonable grounds to believe that it exists.</li>
+    <li>The occupier knows, or has reasonable grounds to believe, that someone is or may come <strong>near</strong> it.</li>
+    <li>The risk is one against which the occupier may <strong>reasonably</strong> be expected to offer some protection.</li>
+</ol>
+
+<p>In <strong>Donoghue v Folkestone Properties (2003)</strong>, nobody would have expected a man to dive into a harbour at midnight in winter.</p>
+
+<h3>What is the duty? Section 1(4)</h3>
+
+<p>To take <strong>reasonable care</strong> to see that the person is not <strong>injured</strong> by the danger. The age of the trespasser and the cost of precautions matter. A reasonable <strong>warning</strong> may be enough (section 1(5)).</p>
+
+<h3>Danger from the premises, not from the activity</h3>
+
+<table>
+    <tr><th>Case</th><th>Facts</th><th>Result</th></tr>
+    <tr><td><strong>Tomlinson v Congleton BC (2003)</strong></td><td>Dived into a shallow lake where swimming was banned</td><td>Not liable. The risk was obvious and came from his own choice.</td></tr>
+    <tr><td><strong>Keown v Coventry NHS Trust (2006)</strong></td><td>A boy of 11 climbed the outside of a fire escape</td><td>Not liable. The fire escape was not dangerous.</td></tr>
+    <tr><td><strong>Ratcliff v McConnell (1999)</strong></td><td>Dived into a closed college pool at night</td><td>Not liable. He <strong>accepted the risk</strong>.</td></tr>
+    <tr><td><strong>Revill v Newbery (1996)</strong></td><td>A man fired through a shed door at a burglar</td><td>Liable, but damages were cut by two thirds</td></tr>
+</table>
+
+<h2>4. Defences</h2>
+
+<ul>
+    <li><strong>Contributory negligence</strong> reduces damages.</li>
+    <li><strong>Volenti</strong> (consent to the risk) is a full defence.</li>
+</ul>
+
+<h2>5. Evaluation</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Clear structure in two Acts</td><td>The line between visitor and trespasser can be thin</td></tr>
+    <tr><td>Extra care for <strong>children</strong></td><td>A lost child may be only a "trespasser"</td></tr>
+    <tr><td><strong>Tomlinson</strong> protects freedom and common sense</td><td>Critics say that it is hard on young people</td></tr>
+    <tr><td>Businesses can't hide behind notices</td><td>The contractor rule may leave C with nobody who can pay</td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 10-mark "advise" question.</p>
+
+<p><em>Umar, aged 15, climbs a fence at night to skate on a factory roof. A sign warns that the roof is fragile. He falls through.</em></p>
+
+<div class="answer">
+    <p>Umar has no permission, so the 1984 Act applies. The owners know that the roof is fragile and that young people climb on to it, so the first two parts of section 1(3) are met. The question is whether it was reasonable to expect more protection. They had a two-metre fence and a clear sign, and a 15-year-old can understand "Danger. Fragile roof". As in Tomlinson and Keown, the risk came mostly from his own activity. Even if there was a duty, the warning would probably be enough under section 1(5). His claim is likely to fail, and he could never recover for his broken phone, because the Act covers only injury.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Using the wrong <strong>Act</strong>. Decide first whether C is a visitor or a trespasser.</li>
+    <li>Giving a trespasser damages for <strong>property</strong>.</li>
+    <li>Saying that a warning sign always protects the occupier.</li>
+    <li>Forgetting to check whether C <strong>became</strong> a trespasser.</li>
+    <li>Missing the section numbers. They act as authority.</li>
+</ul>
+
+<div class="exam-tip">In a scenario with several people, deal with them <strong>one at a time</strong>: status, Act, duty, breach, defence, conclusion.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define an occupier and premises?</li>
+    <li>Can you list four types of visitor?</li>
+    <li>Can you explain the special rules on children, skilled workers and contractors?</li>
+    <li>Can you state the three conditions in section 1(3) of the 1984 Act?</li>
+    <li>Can you explain the importance of Tomlinson?</li>
+</ul>
+
+</div>
+</body>
+</html>
