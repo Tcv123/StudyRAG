@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 6.4 — Regional Development</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.4 Regional Development</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 2: Environmental and Development Issues</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why some regions of a country are richer than others. You need to study a LIC or NIC and the UK. These notes use India.</p>
+
+<h2>1. Why do regions differ?</h2>
+
+<table>
+    <tr><th>Factor</th><th>How it helps a region</th></tr>
+    <tr><td><strong>Location</strong></td><td>A coast or border makes trade easier</td></tr>
+    <tr><td><strong>Resources</strong></td><td>Fertile soil, coal or oil bring work</td></tr>
+    <tr><td><strong>Transport</strong></td><td>Roads, ports and airports attract firms</td></tr>
+    <tr><td><strong>History</strong></td><td>Early industry or colonial ports got a head start</td></tr>
+    <tr><td><strong>Government</strong></td><td>Money for schools, roads and power</td></tr>
+</table>
+
+<h2>2. Core and periphery</h2>
+
+<div class="definition">
+    A <strong>core</strong> region has more wealth, jobs and services. A <strong>periphery</strong> region has fewer.
+</div>
+
+<table>
+    <tr><th>Measure</th><th>Maharashtra (core)</th><th>Bihar (periphery)</th></tr>
+    <tr><td><strong>Main work</strong></td><td>Finance, industry, films, IT</td><td>Farming</td></tr>
+    <tr><td><strong>Largest city</strong></td><td>Mumbai</td><td>Patna</td></tr>
+    <tr><td><strong>Income per person</strong></td><td>Several times higher</td><td>Among the lowest in India</td></tr>
+    <tr><td><strong>Migration</strong></td><td>People move in</td><td>People move out</td></tr>
+</table>
+
+<p>Investment goes to the core because it has ports, skilled workers and good roads. More jobs then bring more investment. The periphery loses its young workers, so the gap grows.</p>
+
+<h2>3. India: two states compared</h2>
+
+<table>
+    <tr><th></th><th>Maharashtra</th><th>Bihar</th></tr>
+    <tr><td><strong>Where?</strong></td><td>West coast. Contains Mumbai.</td><td>North-east, with no coast</td></tr>
+    <tr><td><strong>Main work</strong></td><td>Finance, film, car making, services</td><td>Small farms</td></tr>
+    <tr><td><strong>Income per person</strong></td><td>Several times that of Bihar</td><td>The lowest of the large states</td></tr>
+    <tr><td><strong>Cities</strong></td><td>Nearly half of people live in towns and cities</td><td>About one in ten</td></tr>
+    <tr><td><strong>Migration</strong></td><td>People move in</td><td>People leave to find work</td></tr>
+</table>
+
+<h3>Why does the gap stay wide?</h3>
+
+<p>Firms choose Maharashtra because it has a port, power and skilled workers. Young people leave Bihar, so it loses skills. Bihar also has bad floods in most years.</p>
+
+<h3>What is being done?</h3>
+
+<ul>
+    <li>New roads and power lines reach more villages in Bihar.</li>
+    <li>A national scheme promises rural families a number of days of paid work each year.</li>
+    <li>Special economic zones offer lower taxes to firms.</li>
+</ul>
+
+<h2>4. Multiplier effects</h2>
+
+<div class="definition">
+    A <strong>multiplier effect</strong> happens when one change leads to more and more changes.
+</div>
+
+<p><strong>Positive:</strong> a factory opens. Workers spend money in shops. Shops take on more staff. The council gets more tax and improves roads. More firms arrive.</p>
+
+<p><strong>Negative:</strong> a factory closes. People lose their income. Shops shut. Young people leave. The area looks run-down, so new firms stay away.</p>
+
+<h2>5. The North–South Divide</h2>
+<ul>
+  <li>The UK has an economic divide between the more prosperous <strong>South East</strong> (especially London) and parts of the <strong>North, Midlands, Wales and Northern Ireland</strong>, which were hit harder by deindustrialisation.</li>
+  <li>Differences include wages, house prices, life expectancy, educational results and unemployment. London's output per head is around 1.7 times the UK average.</li>
+</ul>
+<h3>Strategies to resolve regional differences</h3>
+<ul>
+  <li><strong>Northern Powerhouse</strong> (from 2014) — investment in transport, science and innovation in northern cities.</li>
+  <li><strong>Devolution</strong> — powers and budgets given to elected mayors (e.g. Greater Manchester, West Midlands) and to Scotland, Wales and Northern Ireland.</li>
+  <li><strong>Enterprise zones and freeports</strong> — tax breaks and simpler planning to attract businesses to struggling areas.</li>
+  <li><strong>Levelling up funds</strong> — money for town centres, transport and regeneration in poorer areas; moving some government jobs out of London (e.g. Treasury campus in Darlington).</li>
+</ul>
+
+<h2>6. Case study: North East England</h2>
+
+<h3>Decline</h3>
+
+<p>The North East includes Newcastle, Sunderland, Middlesbrough and Durham. It grew rich from coal, iron, steel and ships in the 1800s.</p>
+
+<ul>
+    <li>Coal mines closed in the second half of the 1900s. The last deep mine in the region shut in 2005.</li>
+    <li>The last shipyard in Sunderland closed in 1988.</li>
+    <li>The steelworks at Redcar closed in 2015. About 2,000 people lost their jobs there.</li>
+</ul>
+
+<h3>What happened next</h3>
+
+<table>
+    <tr><th>Type</th><th>Consequence</th></tr>
+    <tr><td><strong>Economic</strong></td><td>High unemployment. Shops and suppliers lost trade.</td></tr>
+    <tr><td><strong>Social</strong></td><td>Some young people moved away. Health is worse than in the south.</td></tr>
+    <tr><td><strong>Environmental</strong></td><td>Old industrial land was polluted. Air and rivers are now cleaner than they were.</td></tr>
+</table>
+
+<h3>New growth</h3>
+
+<ul>
+    <li><strong>Nissan</strong> opened its car factory near Sunderland in the 1980s. It employs about 6,000 people.</li>
+    <li><strong>Offshore wind</strong> firms use ports on the Tees and Tyne.</li>
+    <li><strong>Services</strong> such as universities, call centres and tourism employ more people than industry does.</li>
+</ul>
+
+<p>The region has changed, but average pay is still among the lowest in England.</p>
+
+<h2>7. High Speed 2 (HS2)</h2>
+
+<p>HS2 is a new railway from London to Birmingham. It was meant to reach Manchester and Leeds too.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Faster trips and more room on old lines for local and freight trains</td><td>The cost has risen by tens of billions of pounds</td></tr>
+    <tr><td>Jobs during building and near new stations</td><td>The Leeds leg was cut in 2021 and the Manchester leg in 2023</td></tr>
+    <tr><td>Firms may move to Birmingham</td><td>Woodland and homes were lost along the route</td></tr>
+    <tr><td></td><td>It may draw more people and money to London</td></tr>
+</table>
+
+<p>Because the northern parts were cancelled, many people say that it will now do little to close the north–south divide.</p>
+
+<div class="exam-tip">Use the word "multiplier" and give each step. Do not just say that "the area gets better".</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why is Maharashtra richer than Bihar?</li>
+    <li>What is a negative multiplier effect?</li>
+    <li>Give two pieces of evidence for the UK's north–south divide.</li>
+    <li>Do you think HS2 will help the north? Give a reason.</li>
+</ul>
+
+</div>
+</body>
+</html>

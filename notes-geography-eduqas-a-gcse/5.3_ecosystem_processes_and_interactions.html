@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 5.3 — Ecosystem Processes and Interactions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.3 Ecosystem Processes and Interactions</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 2: Environmental and Development Issues</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know where the main biomes are and why. You need to compare the tropical rainforest with one other biome. These notes use the savanna. You also need a small ecosystem in the UK.</p>
+
+<h2>1. Parts of an ecosystem</h2>
+
+<div class="definition">
+    An <strong>ecosystem</strong> is a community of living things and the environment that they live in.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Examples</th></tr>
+    <tr><td><strong>Abiotic (not living)</strong></td><td>Weather, climate, soil, rock and water</td></tr>
+    <tr><td><strong>Biotic (living)</strong></td><td>Plants, animals, fungi, bacteria and people</td></tr>
+</table>
+
+<h3>How the parts depend on each other</h3>
+
+<ul>
+    <li><strong>Climate</strong> decides which plants can grow.</li>
+    <li><strong>Plants</strong> give animals food and shelter. Their roots hold the soil together.</li>
+    <li><strong>Animals</strong> spread seeds. Their waste and dead bodies feed the soil.</li>
+    <li><strong>People</strong> use and change all of the other parts.</li>
+</ul>
+
+<p>If one part changes, the others change too. This is called <strong>interdependence</strong>. For example, if trees are cut down, rain washes the soil away and fewer plants can grow back.</p>
+
+<h2>2. Biomes and Global Climate Zones</h2>
+<p>A <strong>biome</strong> is a very large scale ecosystem, defined by its climate and the plant and animal communities that climate supports. Biomes are not scattered at random: their distribution is controlled almost entirely by the <strong>global circulation of the atmosphere</strong>, which fixes where air rises (low pressure, wet) and where it sinks (high pressure, dry). Because that circulation is arranged in belts either side of the equator, the world's biomes also form broad latitudinal belts.</p>
+
+<div class="definition">
+<strong>Biome:</strong> A global scale ecosystem in which the climate, soils, vegetation and animal life are closely interdependent — for example tropical rainforest, hot semi-arid grassland (savanna), tundra or temperate deciduous forest.
+</div>
+
+<h3>How Global Circulation Fixes Biome Distribution</h3>
+<table>
+  <tr><th>Latitude</th><th>Air movement</th><th>Pressure and rainfall</th><th>Resulting biome</th></tr>
+  <tr><td>0° (equator)</td><td>Rising air at the ITCZ</td><td>Low pressure; rain all year, over 2,000 mm</td><td>Tropical rainforest</td></tr>
+  <tr><td>5–20° N and S</td><td>ITCZ migrates north and south with the overhead sun</td><td>Alternating low and high pressure; a wet season and a long dry season</td><td>Hot semi-arid grassland (savanna)</td></tr>
+  <tr><td>20–30° N and S</td><td>Descending limb of the Hadley cell</td><td>Permanent high pressure; under 250 mm</td><td>Hot desert</td></tr>
+  <tr><td>40–60° N</td><td>Rising air where polar and tropical air meet</td><td>Low pressure; rain spread through the year</td><td>Temperate deciduous forest</td></tr>
+  <tr><td>60–70° N</td><td>Cold, dry, sinking air</td><td>High pressure; low precipitation, mostly snow</td><td>Tundra</td></tr>
+</table>
+
+<p>You need to know <strong>two contrasting biomes in detail</strong>. These notes use hot semi-arid grassland (the savanna) and tropical rainforest, which sit next to each other on the globe but function very differently — a contrast that makes comparison questions far easier to answer.</p>
+
+<div class="exam-tip">
+<strong>Describing Distribution:</strong> When asked to describe where a biome is found, always name the latitude band, name two or three specific regions or countries, and link the pattern to pressure. "Savanna is found roughly between 5° and 20° north and south of the equator — across the Sahel, East Africa, northern Australia and the Brazilian cerrado — where the ITCZ brings rain for part of the year and high pressure dominates for the rest." That single sentence scores far more than "it is found in hot places".
+</div>
+
+<h2>3. Tropical Rainforest — Location and Climate</h2>
+<p>Tropical rainforests are found between the <strong>Tropic of Cancer (23.5°N) and Tropic of Capricorn (23.5°S)</strong>, with the densest concentration within 5° either side of the equator. Their location is driven by the <strong>Inter-Tropical Convergence Zone (ITCZ)</strong> — a belt of low pressure where trade winds meet, causing warm, moist air to rise, cool, and produce intense rainfall.</p>
+
+<h3>Climate Characteristics</h3>
+<table>
+  <tr><th>Variable</th><th>Value</th><th>Detail</th></tr>
+  <tr><td>Mean annual temperature</td><td>~27°C</td><td>Very low seasonal variation (1–2°C). Hot all year due to direct overhead sun.</td></tr>
+  <tr><td>Annual rainfall</td><td>&gt;2,000 mm/year</td><td>Rainfall distributed throughout the year; convectional rainfall common in afternoons.</td></tr>
+  <tr><td>Humidity</td><td>Very high (80–90%)</td><td>Constant evapotranspiration from dense vegetation keeps air saturated.</td></tr>
+  <tr><td>Seasonality</td><td>None / very slight</td><td>No true dry season at the equator; ITCZ movement creates slight wetter/drier periods.</td></tr>
+</table>
+
+<h3>Major Tropical Rainforest Areas</h3>
+<table>
+  <tr><th>Region</th><th>Location</th><th>Extent</th></tr>
+  <tr><td>Amazon Basin</td><td>South America (mainly Brazil)</td><td>~5.5 million km² — largest in the world</td></tr>
+  <tr><td>Congo Basin</td><td>Central Africa (DRC, Congo, Cameroon)</td><td>~1.7 million km² — second largest</td></tr>
+  <tr><td>Borneo / SE Asian forests</td><td>Indonesia, Malaysia, Papua New Guinea</td><td>Highly threatened; orangutan habitat</td></tr>
+</table>
+
+<h2>4. Structure of the Rainforest</h2>
+<p>The rainforest has a <strong>stratified structure</strong> — four distinct vertical layers, each with different light levels, temperature, and wildlife. This layering creates dozens of different microhabitats supporting extraordinary biodiversity.</p>
+
+
+<svg viewBox="0 0 781 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;border:1px solid #cbd5e1;border-radius:8px;margin:15px 0;background:#f0f9f0;">
+  
+  <rect x="0" y="0" width="700" height="420" fill="#e0f2fe"/>
+  
+  <circle cx="650" cy="40" r="28" fill="#fbbf24" opacity="0.9"/>
+  
+  <rect x="0" y="370" width="700" height="50" fill="#92400e" opacity="0.5"/>
+
+  
+  <rect x="60" y="30" width="18" height="340" fill="#4d7c0f"/>
+  <ellipse cx="69" cy="40" rx="40" ry="30" fill="#65a30d"/>
+  <rect x="300" y="50" width="18" height="320" fill="#4d7c0f"/>
+  <ellipse cx="309" cy="58" rx="45" ry="32" fill="#65a30d"/>
+  <rect x="580" y="20" width="18" height="350" fill="#4d7c0f"/>
+  <ellipse cx="589" cy="30" rx="38" ry="28" fill="#65a30d"/>
+
+  
+  <ellipse cx="130" cy="130" rx="60" ry="35" fill="#16a34a" opacity="0.9"/>
+  <ellipse cx="230" cy="120" rx="55" ry="32" fill="#15803d" opacity="0.9"/>
+  <ellipse cx="380" cy="135" rx="65" ry="35" fill="#16a34a" opacity="0.85"/>
+  <ellipse cx="490" cy="125" rx="60" ry="33" fill="#15803d" opacity="0.9"/>
+  <rect x="120" y="160" width="14" height="210" fill="#78350f" opacity="0.6"/>
+  <rect x="225" y="150" width="14" height="220" fill="#78350f" opacity="0.6"/>
+  <rect x="375" y="165" width="14" height="205" fill="#78350f" opacity="0.6"/>
+  <rect x="485" y="155" width="14" height="215" fill="#78350f" opacity="0.6"/>
+
+  
+  <ellipse cx="170" cy="240" rx="40" ry="22" fill="#166534" opacity="0.8"/>
+  <ellipse cx="440" cy="250" rx="38" ry="20" fill="#166534" opacity="0.75"/>
+  <ellipse cx="550" cy="235" rx="36" ry="20" fill="#14532d" opacity="0.8"/>
+  <rect x="163" y="258" width="12" height="112" fill="#78350f" opacity="0.5"/>
+  <rect x="433" y="268" width="12" height="102" fill="#78350f" opacity="0.5"/>
+
+  
+  <ellipse cx="100" cy="345" rx="28" ry="15" fill="#064e3b" opacity="0.7"/>
+  <ellipse cx="200" cy="350" rx="25" ry="13" fill="#064e3b" opacity="0.7"/>
+  <ellipse cx="350" cy="345" rx="30" ry="14" fill="#064e3b" opacity="0.7"/>
+  <ellipse cx="500" cy="348" rx="27" ry="14" fill="#064e3b" opacity="0.7"/>
+  <ellipse cx="630" cy="345" rx="26" ry="13" fill="#064e3b" opacity="0.7"/>
+
+  
+  <line x1="620" y1="35" x2="680" y2="35" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="4"/>
+  <text x="685" y="40" font-size="11" fill="#1a1a2e" font-weight="bold">Emergent</text>
+  <text x="685" y="53" font-size="10" fill="#4b5563">50m+ | Full sun</text>
+
+  <line x1="620" y1="130" x2="680" y2="130" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="4"/>
+  <text x="685" y="135" font-size="11" fill="#1a1a2e" font-weight="bold">Canopy</text>
+  <text x="685" y="148" font-size="10" fill="#4b5563">30–40m | 80% sun</text>
+
+  <line x1="620" y1="245" x2="680" y2="245" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="4"/>
+  <text x="685" y="250" font-size="11" fill="#1a1a2e" font-weight="bold">Understorey</text>
+  <text x="685" y="263" font-size="10" fill="#4b5563">5–15m | Low light</text>
+
+  <line x1="620" y1="340" x2="680" y2="340" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="4"/>
+  <text x="685" y="345" font-size="11" fill="#1a1a2e" font-weight="bold">Shrub/Ground</text>
+  <text x="685" y="358" font-size="10" fill="#4b5563">&lt;5m | Very dark</text>
+
+  <text x="350" y="410" font-size="11" fill="#6b7280" text-anchor="middle">Tropical Rainforest — Vertical Layer Structure</text>
+</svg>
+
+<table>
+  <tr><th>Layer</th><th>Height</th><th>Light Level</th><th>Plants</th><th>Animals</th></tr>
+  <tr><td><strong>Emergent</strong></td><td>50m+</td><td>Full sunlight</td><td>Kapok, Brazil nut tree — isolated giant trees with umbrella-shaped crowns</td><td>Harpy eagles, macaws, butterflies</td></tr>
+  <tr><td><strong>Canopy</strong></td><td>30–40m</td><td>~80% of light</td><td>Dense, interlocking branches forming a continuous roof; where 80% of photosynthesis occurs</td><td>Monkeys, toucans, tree frogs, sloths</td></tr>
+  <tr><td><strong>Understorey</strong></td><td>5–15m</td><td>Very low (~2–5%)</td><td>Adapted to shade; large leaves to maximise light absorption; young canopy trees</td><td>Jaguars, snakes, insects</td></tr>
+  <tr><td><strong>Shrub/Ground</strong></td><td>&lt;5m</td><td>Less than 1%</td><td>Sparse; mosses, ferns, fungi, seedlings that wait for a gap in canopy</td><td>Tapirs, ants, decomposers, gorillas (Congo)</td></tr>
+</table>
+
+<div class="exam-tip">
+When describing rainforest structure, always link the layer to its light level and explain how plants in that layer are adapted to survive with that amount of light. This shows geographical understanding rather than just recall.
+</div>
+
+<h2>5. Nutrient Cycling</h2>
+<p>The tropical rainforest has a <strong>rapid nutrient cycle</strong>, driven by the hot, wet climate. Despite the lush vegetation, the soils are actually <strong>thin and nutrient-poor (latosols/oxisols)</strong> — almost all nutrients are locked up in living biomass (plants and animals).</p>
+
+<h3>How the Nutrient Cycle Works</h3>
+<p>Dead leaves and plant matter (litter) fall to the forest floor. The warm, moist conditions mean <strong>decomposers (fungi and bacteria) break down this litter extremely quickly</strong> — sometimes within weeks. Nutrients are released into the thin topsoil and immediately taken up by the shallow root systems of trees. The cycle is therefore almost closed — nutrients flow rapidly from litter to decomposers to soil to plants and back again.</p>
+
+
+<svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;border:1px solid #cbd5e1;border-radius:8px;margin:15px 0;background:#fafafa;">
+  
+  <rect x="220" y="20" width="160" height="55" rx="8" fill="#16a34a" opacity="0.85"/>
+  <text x="300" y="47" font-size="13" fill="white" font-weight="bold" text-anchor="middle">BIOMASS</text>
+  <text x="300" y="63" font-size="11" fill="#dcfce7" text-anchor="middle">(living plants &amp; animals)</text>
+
+  
+  <rect x="30" y="200" width="150" height="55" rx="8" fill="#92400e" opacity="0.8"/>
+  <text x="105" y="227" font-size="13" fill="white" font-weight="bold" text-anchor="middle">LITTER</text>
+  <text x="105" y="243" font-size="11" fill="#fef3c7" text-anchor="middle">(dead leaves, matter)</text>
+
+  
+  <rect x="220" y="200" width="160" height="55" rx="8" fill="#ca8a04" opacity="0.85"/>
+  <text x="300" y="227" font-size="13" fill="white" font-weight="bold" text-anchor="middle">SOIL</text>
+  <text x="300" y="243" font-size="11" fill="#fef9c3" text-anchor="middle">(thin, nutrient-poor)</text>
+
+  
+  <rect x="410" y="200" width="150" height="55" rx="8" fill="#7c3aed" opacity="0.8"/>
+  <text x="485" y="227" font-size="13" fill="white" font-weight="bold" text-anchor="middle">DECOMPOSERS</text>
+  <text x="485" y="243" font-size="11" fill="#ede9fe" text-anchor="middle">(fungi, bacteria)</text>
+
+  
+  <rect x="420" y="20" width="130" height="50" rx="8" fill="#3b82f6" opacity="0.75"/>
+  <text x="485" y="43" font-size="12" fill="white" font-weight="bold" text-anchor="middle">RAINFALL</text>
+  <text x="485" y="58" font-size="10" fill="#dbeafe" text-anchor="middle">adds minerals, leaches</text>
+
+  
+  
+  <line x1="220" y1="72" x2="130" y2="200" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="138" y="145" font-size="10" fill="#374151" transform="rotate(-45,138,145)">leaf fall / death</text>
+
+  
+  <line x1="180" y1="228" x2="408" y2="228" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="270" y="221" font-size="10" fill="#374151" transform="translate(0 -8)">rapid decomposition</text>
+
+  
+  <line x1="485" y1="255" x2="382" y2="255" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="410" y="270" font-size="10" fill="#374151">minerals released</text>
+
+  
+  <line x1="300" y1="200" x2="300" y2="77" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="308" y="145" font-size="10" fill="#374151">rapid uptake</text>
+
+  
+  <line x1="485" y1="70" x2="380" y2="200" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5" marker-end="url(#arrowBlue)"/>
+
+  
+  <text x="40" y="300" font-size="11" fill="#dc2626" font-weight="bold">Key: nutrients stored in biomass, NOT soil</text>
+  <text x="40" y="316" font-size="11" fill="#6b7280">Leaching by heavy rain removes minerals from soil quickly</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1a1a2e"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#3b82f6"/>
+    </marker>
+  </defs>
+</svg>
+
+<h3>Why Leaching is Such a Threat</h3>
+<p>The intense rainfall (2,000+ mm/year) constantly percolates through the soil, dissolving and washing nutrients downward in a process called <strong>leaching</strong>. This is why the nutrient cycle must be so fast — any nutrients that are not taken up almost immediately by roots or fungi are lost to deeper layers and the water table. In intact forest, the canopy intercepts much of the rainfall and roots recapture leached nutrients before they are permanently lost. When the forest is cleared, this safety net disappears entirely.</p>
+
+<div class="definition">
+<strong>Buttress Roots:</strong> Large, plank-like roots that extend from the base of tall trees. They spread the enormous weight of the tree over a wider area (since soils are shallow and unable to support deep taproots) and also allow the tree to access nutrients near the surface, where decomposition deposits them.
+</div>
+
+<div class="definition">
+<strong>Laterisation:</strong> The process by which, following deforestation, the hot sun bakes the exposed, nutrient-depleted soil into a hard, iron-rich crust (laterite). This crust is almost impermeable to water and impossible to cultivate. It can form within a few years of forest clearance and is essentially irreversible on human timescales.
+</div>
+
+<div class="exam-tip">
+A key misunderstanding is that rainforest soils are fertile. They are NOT — they are thin and poor. If the forest is cleared, heavy rain leaches away remaining nutrients quickly (laterisation), leaving hard, brick-like soil useless for farming. This is why slash-and-burn farmers must move on after only 2–3 years — the soils are exhausted almost immediately.
+</div>
+
+<div class="exam-tip">
+<strong>Nutrient Cycle Comparisons:</strong> If asked to compare the rainforest nutrient cycle to a temperate deciduous forest, the key differences are: (1) speed — decomposition is far faster in the tropics due to heat and moisture; (2) storage — almost all nutrients are in biomass in the rainforest, whereas temperate soils hold more nutrients; (3) leaching risk — far greater in the rainforest due to higher rainfall intensity.
+</div>
+
+<h2>6. The Water Cycle in the Rainforest</h2>
+<p>The tropical rainforest plays an extraordinary role in the local and global water cycle. The forest does not simply receive rainfall — it actively <strong>generates its own rainfall</strong> through evapotranspiration, creating a self-sustaining feedback loop between vegetation and climate.</p>
+
+<h3>Key Processes</h3>
+
+<div class="definition">
+<strong>Interception:</strong> The process by which rainfall is caught by the leaves, branches, and bark of vegetation before it reaches the ground. In a tropical rainforest, the dense multi-layer canopy can intercept 20–40% of all precipitation. This water either evaporates back into the atmosphere directly (interception loss) or drips slowly to the ground as throughfall, greatly reducing the erosive impact of heavy rain on the soil surface.
+</div>
+
+<div class="definition">
+<strong>Evapotranspiration (EVT):</strong> The combined process of evaporation (water evaporating from soil and leaf surfaces) and transpiration (water released through the stomata of leaves as a by-product of photosynthesis). In the Amazon, trees release approximately 20 billion tonnes of water vapour into the atmosphere every single day — more than the Amazon River discharges into the Atlantic Ocean. This moisture rises, cools, condenses, and falls again as rainfall — a process sometimes called the "flying rivers" or "forest-rainfall feedback."
+</div>
+
+
+<svg viewBox="0 0 660 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:660px;border:1px solid #cbd5e1;border-radius:8px;margin:15px 0;background:#e0f2fe;">
+  
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <marker id="wArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="gArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="660" height="380" fill="url(#skyGrad)"/>
+
+  
+  <rect x="0" y="310" width="660" height="70" fill="#92400e" opacity="0.35"/>
+
+  
+  <ellipse cx="120" cy="210" rx="65" ry="38" fill="#15803d" opacity="0.85"/>
+  <ellipse cx="230" cy="195" rx="70" ry="42" fill="#16a34a" opacity="0.85"/>
+  <ellipse cx="350" cy="205" rx="72" ry="40" fill="#15803d" opacity="0.85"/>
+  <ellipse cx="470" cy="198" rx="68" ry="40" fill="#16a34a" opacity="0.85"/>
+  <ellipse cx="580" cy="210" rx="60" ry="36" fill="#14532d" opacity="0.85"/>
+  <rect x="105" y="245" width="14" height="65" fill="#78350f" opacity="0.5"/>
+  <rect x="220" y="235" width="14" height="75" fill="#78350f" opacity="0.5"/>
+  <rect x="340" y="243" width="14" height="67" fill="#78350f" opacity="0.5"/>
+  <rect x="460" y="237" width="14" height="73" fill="#78350f" opacity="0.5"/>
+  <rect x="570" y="246" width="14" height="64" fill="#78350f" opacity="0.5"/>
+
+  
+  <ellipse cx="310" cy="60" rx="80" ry="35" fill="white" opacity="0.92"/>
+  <ellipse cx="260" cy="72" rx="50" ry="28" fill="white" opacity="0.9"/>
+  <ellipse cx="360" cy="70" rx="55" ry="27" fill="white" opacity="0.9"/>
+
+  
+  <line x1="240" y1="100" x2="175" y2="195" stroke="#1d4ed8" stroke-width="2" marker-end="url(#wArrow)"/>
+  <line x1="300" y1="97" x2="300" y2="195" stroke="#1d4ed8" stroke-width="2" marker-end="url(#wArrow)"/>
+  <line x1="365" y1="100" x2="415" y2="192" stroke="#1d4ed8" stroke-width="2" marker-end="url(#wArrow)"/>
+  <text x="310" y="118" font-size="11" fill="#1d4ed8" font-weight="bold" text-anchor="middle">Convectional rainfall</text>
+
+  
+  <line x1="135" y1="200" x2="230" y2="58" stroke="#15803d" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#gArrow)"/>
+  <line x1="355" y1="198" x2="295" y2="58" stroke="#15803d" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#gArrow)"/>
+  <line x1="478" y1="196" x2="370" y2="62" stroke="#15803d" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#gArrow)"/>
+  <text x="80" y="145" font-size="10" fill="#15803d" font-weight="bold" transform="rotate(-55,80,145)">Evapotranspiration</text>
+
+  
+  <text x="455" y="178" font-size="10" fill="#1e3a5f" font-weight="bold">Interception</text>
+  <text x="455" y="190" font-size="10" fill="#1e3a5f">(20–40% of rain)</text>
+
+  
+  <text x="10" y="285" font-size="10" fill="#374151">Throughfall</text>
+  <line x1="60" y1="278" x2="100" y2="300" stroke="#374151" stroke-width="1" stroke-dasharray="3"/>
+
+  
+  <text x="430" y="330" font-size="10" fill="#374151">Surface runoff</text>
+  <line x1="490" y1="325" x2="560" y2="320" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#wArrow)"/>
+
+  
+  <text x="200" y="355" font-size="10" fill="#6b7280">Infiltration / groundwater recharge</text>
+
+  
+  <text x="330" y="372" font-size="11" fill="#1e3a5f" font-weight="bold" text-anchor="middle">The Rainforest Water Cycle</text>
+</svg>
+
+<h3>The Forest-Rainfall Feedback Loop</h3>
+<p>One of the most important — and alarming — aspects of the rainforest water cycle is the <strong>forest-rainfall feedback</strong>. The Amazon generates roughly half of its own rainfall internally through evapotranspiration. Moisture evaporated in the eastern Amazon is carried westward by the trade winds, condenses, falls as rain further west, evaporates again, and is carried still further — creating a "flying river" of moisture that travels thousands of kilometres inland. This means:</p>
+<ul>
+  <li>The rainforest is not simply responding to climate — it is <strong>creating the climate it needs to survive</strong>.</li>
+  <li>Deforestation at a regional scale interrupts this cycle. Less forest means less evapotranspiration, meaning less moisture in the atmosphere, meaning less rainfall — meaning even more forest dies in a <strong>positive feedback (vicious cycle)</strong>.</li>
+  <li>Research by Antonio Nobre (INPA) suggests that the Amazon generates "flying rivers" carrying up to 20 billion tonnes of water per day westward — more than the Amazon River itself. Cities like São Paulo receive much of their water from this invisible aerial river.</li>
+</ul>
+
+<h2>7. Hot Semi-Arid Grassland (Savanna)</h2>
+<p>Hot semi-arid grassland — usually called <strong>savanna</strong> — is the compulsory biome for this specification. It is a transition biome, sitting between the rainforest at the equator and the hot deserts at around 25°. That in-between position is the key to everything about it: it receives enough rain to support grass but not enough to support closed forest, and the rain arrives in one concentrated season rather than all year.</p>
+
+<h3>Location and Distribution</h3>
+<ul>
+  <li><strong>Africa:</strong> The largest continuous area — the Sahel belt south of the Sahara, and the East African savannas of Kenya and Tanzania (the Serengeti and Maasai Mara).</li>
+  <li><strong>South America:</strong> The Brazilian <em>cerrado</em> and the Venezuelan <em>llanos</em>.</li>
+  <li><strong>Australia:</strong> The tropical north, across the Northern Territory and Queensland.</li>
+  <li><strong>Asia:</strong> Parts of central India and Myanmar.</li>
+</ul>
+
+<h3>Climate Characteristics</h3>
+<table>
+  <tr><th>Variable</th><th>Typical value</th><th>Detail</th></tr>
+  <tr><td>Mean annual temperature</td><td>25–30°C</td><td>Hot all year; the hottest months come just before the rains break, when there is no cloud cover.</td></tr>
+  <tr><td>Annual rainfall</td><td>Roughly 500–1,500 mm</td><td>Concentrated into a single wet season; the Serengeti receives around 900–1,000&nbsp;mm across much of the park, falling below 800&nbsp;mm in the drier south-east.</td></tr>
+  <tr><td>Dry season length</td><td>Typically 5–7 months</td><td>Can be as short as 2 months at the wetter margin and as long as 11 months at the desert margin.</td></tr>
+  <tr><td>Rainfall reliability</td><td>Low and falling</td><td>Totals vary sharply from year to year — the defining hazard of the biome and the reason it is vulnerable to desertification.</td></tr>
+</table>
+
+<p>The wet season arrives when the <strong>ITCZ migrates</strong> towards the savanna as the overhead sun moves north (June–August in the northern hemisphere) or south (December–February in the southern hemisphere). For the rest of the year the descending, warming, drying air of the <strong>subtropical high pressure belt</strong> sits over the region, and almost no rain falls.</p>
+
+<h3>Soils</h3>
+<p>Savanna soils are typically reddish-brown <strong>ferruginous (iron-rich) soils</strong>. They differ from rainforest soils in two important ways:</p>
+<ul>
+  <li><strong>More nutrients are held in the soil itself.</strong> Rainfall is not heavy enough all year to leach nutrients deep out of reach, so a thin but real nutrient store builds up in the topsoil.</li>
+  <li><strong>They form a hard crust.</strong> In the dry season the surface bakes and can develop a <em>laterite</em> hardpan. When the first heavy rains arrive the water cannot infiltrate, so it runs off, and gullies form. This is why the start of the wet season — not the dry season — is when savanna soil erosion is worst.</li>
+</ul>
+
+<h3>Vegetation</h3>
+<p>Savanna vegetation is a <strong>continuous grass layer with scattered, widely spaced trees</strong>. Everything about it is a response to the long dry season and to fire.</p>
+<table>
+  <tr><th>Adaptation</th><th>Example</th><th>How it helps survival</th></tr>
+  <tr><td>Deep tap roots</td><td>Acacia — roots reaching well beyond the depth of the grasses</td><td>Reaches groundwater that the grasses cannot, so the tree survives months without rain</td></tr>
+  <tr><td>Water storage in the trunk</td><td>Baobab</td><td>The swollen trunk stores water drawn up during the wet season and drawn on in the dry</td></tr>
+  <tr><td>Deciduous in the dry season</td><td>Most savanna trees</td><td>Dropping leaves cuts transpiration to almost nothing when water is scarce</td></tr>
+  <tr><td>Small, waxy or thorn-like leaves</td><td>Acacia</td><td>Reduces the surface area losing water; thorns also deter browsing by giraffe and antelope</td></tr>
+  <tr><td>Umbrella-shaped crown</td><td>Acacia</td><td>Shades the ground directly beneath the tree, cutting evaporation from the soil around the roots</td></tr>
+  <tr><td>Fire-resistant thick bark</td><td>Many savanna trees</td><td>Dry season fires are a normal part of the ecosystem; thick bark protects the living tissue underneath</td></tr>
+  <tr><td>Grasses grow from the base</td><td>Red oat grass, elephant grass</td><td>The growing point sits at or below ground level, so grazing and fire remove the leaf but not the plant, and regrowth is rapid after rain</td></tr>
+</table>
+
+<h3>Animals</h3>
+<p>Savanna animals are adapted to seasonal, unreliable food and water and to open ground with few hiding places.</p>
+<ul>
+  <li><strong>Migration:</strong> Around 1.3 million wildebeest, along with zebra and gazelle, move in an annual circuit between the Serengeti and the Maasai Mara, following the rains and the fresh grass. Migration is the single most important adaptation in the biome — the animals move to the resource rather than waiting for it.</li>
+  <li><strong>Grazing succession:</strong> Zebra eat the tough upper stems first, wildebeest then take the middle leaf, and gazelle crop the short new shoots beneath. Three species use the same grass without competing — a clear example of interdependence.</li>
+  <li><strong>Water conservation:</strong> The oryx and the gerenuk can obtain most of their water from their food and tolerate a rise in body temperature rather than sweating it away.</li>
+  <li><strong>Speed and camouflage:</strong> With no cover, prey animals rely on speed and herd vigilance; predators such as the cheetah and lion rely on short bursts of speed and on dappled or tawny coats matching dry grass.</li>
+  <li><strong>Termites:</strong> Termite mounds are the biome's engine room — termites break down dry, tough grass litter that few other organisms can digest, returning nutrients to the soil, and their mounds create drainage channels and raised, nutrient-rich patches that trees colonise.</li>
+</ul>
+
+<h3>People</h3>
+<p>Humans are part of the savanna ecosystem, not separate from it. Traditional pastoralists such as the <strong>Maasai</strong> of Kenya and Tanzania and the <strong>Fulani</strong> of the Sahel move cattle, goats and sheep between seasonal grazing areas and water points — a mobile system that matches the mobility of the wild herds and lets grazed land recover. Where movement is restricted by fences, national park boundaries or land sales, the same number of animals is concentrated on less land, grazing pressure rises and the vegetation cover thins. That is the starting point for the damage covered in 3.2 and for desertification in 3.4.</p>
+
+<div class="case-study">
+<strong>Case Study — The Serengeti–Mara Ecosystem, Tanzania and Kenya</strong><br>
+<strong>Climate:</strong> Roughly 900–1,000 mm of rain a year across much of the Serengeti, dropping below 800 mm in the drier south-east and rising to around 1,400 mm in the north. Rain comes in two pulses — short rains from October to December and long rains from March to May — separated by a pronounced dry season from June to September.<br>
+<strong>Soils:</strong> In the south-east, volcanic ash from the Ngorongoro highlands has produced shallow, calcium-rich soils that support short, highly nutritious grass. This is why the wildebeest calve there.<br>
+<strong>Vegetation:</strong> Short-grass plains in the south-east grade into taller grassland and then into Acacia–Commiphora woodland in the north and west.<br>
+<strong>Interdependence in action:</strong> The grass feeds the migrating herds; the herds' dung and urine return nitrogen to the soil; their grazing keeps the grass short enough to stop woody scrub taking over; the herds feed lion, hyena and crocodile; and dry season fires, set by lightning and by people, clear dead material and release nutrients. Remove any one link and the plains change character.
+</div>
+
+<div class="exam-tip">
+<strong>Interdependence:</strong> You need to know the <em>interdependence</em> of climate, soils, vegetation, animals and humans. The strongest answers run a chain: seasonal rainfall → grasses that grow from the base → grazing herds that can crop them without killing them → dung returning nutrients → soil fertility maintained → grasses grow again. Then break the chain and say what happens. Listing the five components separately scores in the bottom band.
+</div>
+
+<h2>8. Rainforest and savanna compared</h2>
+
+<table>
+    <tr><th></th><th>Tropical rainforest</th><th>Savanna</th></tr>
+    <tr><td><strong>Rain</strong></td><td>Over 2,000 mm, all year</td><td>About 500 to 1,000 mm, in one wet season</td></tr>
+    <tr><td><strong>Plants</strong></td><td>Tall trees in layers</td><td>Grass with scattered trees</td></tr>
+    <tr><td><strong>Largest nutrient store</strong></td><td>Living plants</td><td>Soil</td></tr>
+    <tr><td><strong>Speed of decay</strong></td><td>Very fast, as it is hot and wet</td><td>Slow in the dry season</td></tr>
+    <tr><td><strong>Water cycle</strong></td><td>Trees recycle much of the rain</td><td>Much water is lost by evaporation</td></tr>
+    <tr><td><strong>Role of fire</strong></td><td>Small</td><td>Clears dead grass and lets new grass grow</td></tr>
+</table>
+
+<h2>9. Energy Flows and Food Webs</h2>
+<p>Nutrient cycling moves matter round and round an ecosystem. <strong>Energy does not cycle</strong> — it enters as sunlight, passes along a one-way chain, and is lost as heat. Understanding that difference is the point of this part of the specification.</p>
+
+<div class="definition">
+<strong>Producer:</strong> A green plant that converts sunlight into chemical energy by photosynthesis. Producers form the base of every food web.<br>
+<strong>Consumer:</strong> An animal that obtains energy by eating other organisms — primary consumers eat plants, secondary consumers eat primary consumers, tertiary consumers eat secondary consumers.<br>
+<strong>Decomposer:</strong> A bacterium, fungus or detritivore that breaks down dead material and returns nutrients to the soil.
+</div>
+
+<h3>Trophic Levels</h3>
+<p>Each step in a food chain is a <strong>trophic level</strong>. Only about <strong>10% of the energy</strong> at one level is passed on to the next — the rest is used in respiration, movement and body heat, or is lost in waste. This is why food chains rarely have more than four or five links, and why there are always far fewer top predators than producers.</p>
+
+<table>
+  <tr><th>Trophic level</th><th>Tropical rainforest</th><th>Hot semi-arid grassland</th></tr>
+  <tr><td>Producers</td><td>Canopy trees, lianas, epiphytes, forest-floor ferns</td><td>Red oat grass, elephant grass, acacia, baobab</td></tr>
+  <tr><td>Primary consumers</td><td>Leaf-cutter ants, sloths, howler monkeys, tapir</td><td>Wildebeest, zebra, gazelle, elephant, termites</td></tr>
+  <tr><td>Secondary consumers</td><td>Poison dart frogs, tree snakes, army ants</td><td>Jackal, serval, secretary bird</td></tr>
+  <tr><td>Tertiary consumers</td><td>Jaguar, harpy eagle, anaconda</td><td>Lion, cheetah, spotted hyena</td></tr>
+  <tr><td>Decomposers</td><td>Fungi, bacteria, termites — working within days in the constant warmth and damp</td><td>Termites and dung beetles in the wet season; decomposition almost stops in the dry season</td></tr>
+</table>
+
+<h3>Why the Two Biomes Differ</h3>
+<ul>
+  <li><strong>Rainforest — energy concentrated at the base.</strong> Constant warmth, light and water mean net primary productivity is the highest of any land biome. Most of the biomass sits in the standing trees, and most consumers are small-bodied specialists living in the canopy.</li>
+  <li><strong>Savanna — energy concentrated in large herbivores.</strong> Productivity is lower and strongly seasonal, but grass is far easier to eat than wood, so an unusually large share of the plant growth is converted into herbivore biomass. This is why the savanna, not the rainforest, carries the world's great herds.</li>
+  <li><strong>Decomposition speed.</strong> In the rainforest, leaf litter is broken down in weeks and nutrients are taken straight back up by shallow roots. In the savanna, dead grass lies dry and unrotted for months, which is why fire, rather than decomposition, is often what recycles it.</li>
+</ul>
+
+<h3>Biodiversity and Food Web Stability</h3>
+<p>A food web with many species at each level is more <strong>resilient</strong>: if one prey species declines, predators can switch to another, and the web holds. A simplified web — for example one created when farming replaces natural vegetation with a single crop — has no such alternatives, so the loss of one species can collapse several others.</p>
+
+<div class="exam-tip">
+<strong>Drawing and Reading Food Webs:</strong> Arrows in a food web always point in the direction that <em>energy flows</em>, i.e. from the organism being eaten to the organism eating it. A common and costly error is to draw them the other way. If asked to predict the effect of removing a species, trace every arrow that touches it and describe both the level above (loses a food source) and the level below (population rises).
+</div>
+
+<h2>10. Ecosystem services</h2>
+
+<div class="definition">
+    <strong>Ecosystem services</strong> are the useful things that nature does for people.
+</div>
+
+<ul>
+    <li><strong>Supplies:</strong> food, wood, water and medicines.</li>
+    <li><strong>Control:</strong> forests store carbon, slow floods and hold soil in place.</li>
+    <li><strong>Support:</strong> soil forms and nutrients are recycled.</li>
+    <li><strong>Culture:</strong> people enjoy nature and may see places as sacred.</li>
+</ul>
+
+<h2>11. A Small-Scale Ecosystem in the UK — Kenfig Dunes, South Wales</h2>
+<p>The specification requires one <strong>small-scale UK ecosystem</strong> studied in detail: its characteristics, the benefits it brings local communities, the challenges of managing it, and how different stakeholders value it. Kenfig National Nature Reserve, on the South Wales coast between Porthcawl and Port Talbot, is used here.</p>
+
+<h3>Characteristics</h3>
+<ul>
+  <li><strong>Size and setting:</strong> Around 1,300 acres (roughly 520 hectares) of sand dunes, dune grassland, dune slacks and an open freshwater pool, Kenfig Pool, behind a wide beach. It is one of the largest surviving dune systems in the UK and is a National Nature Reserve.</li>
+  <li><strong>A succession, not a single habitat:</strong> Moving inland from the beach, conditions change and so does the vegetation — from bare, mobile sand at the strandline, through marram-grass-covered yellow dunes, to stabilised, humus-rich "grey" dunes and damp hollows called <strong>slacks</strong> where the water table reaches the surface. Each stage supports different species.</li>
+  <li><strong>Abiotic controls:</strong> Salt spray, a shortage of fresh water, high daytime surface temperatures on bare sand, sand blasting by onshore winds, and very low soil nutrient levels near the sea. Marram grass copes by rolling its leaves, growing waxy surfaces, and sending roots several metres down to reach moisture; it also grows upwards through accumulating sand, which is what builds a dune in the first place.</li>
+  <li><strong>Biotic interest:</strong> The slacks support a nationally significant population of the very rare <strong>fen orchid</strong> — a plant that needs open, damp, low-nutrient ground and disappears once taller vegetation shades it out. Numbers at Kenfig have recovered from around 200 plants to more than 4,000 following targeted management.</li>
+</ul>
+
+<div class="definition">
+<strong>Dune slack:</strong> A damp hollow between dune ridges where the ground surface is close to, or seasonally below, the water table. Slacks are the most species-rich part of a dune system and the habitat on which Kenfig's rarest plants depend.
+</div>
+
+<h3>Benefits for Local Communities</h3>
+<ul>
+  <li><strong>Coastal protection:</strong> The dune ridge absorbs wave energy and storm surge, protecting land, roads and property behind it — a natural sea defence maintained at no cost.</li>
+  <li><strong>Recreation and wellbeing:</strong> Free public access for walking, birdwatching, running and beach use, within easy reach of Bridgend, Porthcawl and Port Talbot.</li>
+  <li><strong>Education and research:</strong> Heavily used by schools and universities for fieldwork on succession.</li>
+  <li><strong>Local economy:</strong> Visitors support nearby cafés, shops and accommodation in Porthcawl.</li>
+  <li><strong>Regulating services:</strong> The dune grassland and slack soils store carbon and filter groundwater.</li>
+</ul>
+
+<h3>The Management Challenge</h3>
+<p>The central problem at Kenfig is counter-intuitive: the dune system is becoming <strong>too stable</strong>. Historically, wind kept patches of sand bare and mobile, constantly resetting the succession and creating the open, low-nutrient conditions that rare species need. Over recent decades the proportion of bare sand has fallen sharply, and scrub and coarse grasses have spread. The causes are cumulative:</p>
+<ul>
+  <li>The loss of traditional grazing by rabbits (after myxomatosis) and by livestock, so vegetation is no longer cropped short.</li>
+  <li>Nitrogen deposition from vehicle and industrial emissions, which fertilises naturally poor sand and favours vigorous coarse plants over specialists.</li>
+  <li>The spread of invasive and aggressive species, including sea buckthorn and dewberry.</li>
+  <li>Trampling and informal path creation by visitors, which is damaging in the wrong place but, oddly, helpful where it keeps sand open.</li>
+</ul>
+
+<div class="case-study">
+<strong>Case Study — Managing Kenfig National Nature Reserve</strong><br>
+Kenfig is owned by the <strong>Kenfig Corporation Trust</strong> and managed with <strong>Natural Resources Wales (NRW)</strong> under a five-year management agreement. Work carried out through NRW's <strong>Sands of LIFE</strong> dune restoration project includes:<br>
+• <strong>Scrub clearance and turf stripping</strong> to remove built-up vegetation and nutrient-rich topsoil, re-exposing bare sand and damp slack surfaces for species such as the fen orchid.<br>
+• <strong>Re-introducing grazing.</strong> A new 5 km livestock fence was agreed to allow an additional 200 hectares of dune grassland to be grazed sustainably, using animals to do the job rabbits once did.<br>
+• <strong>Visitor management</strong> — boardwalks, marked paths and a visitor centre that concentrate footfall away from the most sensitive slacks.<br>
+<strong>Outcome:</strong> The fen orchid population has risen from around 200 plants to over 4,000, which is the clearest single measure that intervention has worked.
+</div>
+
+<h3>Stakeholders and Conflicting Values</h3>
+<table>
+  <tr><th>Stakeholder</th><th>How they value the ecosystem</th><th>Where conflict arises</th></tr>
+  <tr><td>Natural Resources Wales</td><td>As a protected habitat for rare species; success is measured in orchid counts and bare sand area</td><td>Clearing scrub and stripping turf looks destructive to visitors who expect conservation to mean "leave it alone"</td></tr>
+  <tr><td>Kenfig Corporation Trust / local residents</td><td>As common land with long-standing local rights and an important part of local identity</td><td>Fencing for grazing restricts free movement across land people have always walked</td></tr>
+  <tr><td>Visitors and dog walkers</td><td>As open space for recreation</td><td>Off-path walking and dogs disturb ground-nesting birds and trample slack vegetation; grazing livestock and loose dogs do not mix</td></tr>
+  <tr><td>Ecologists and schools</td><td>As a scientific and teaching resource</td><td>Repeated fieldwork on the same transects itself causes trampling</td></tr>
+  <tr><td>Nearby businesses</td><td>As a visitor attraction supporting trade</td><td>Want more access and facilities; managers want visitor numbers concentrated and controlled</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Small-Scale Ecosystem Questions:</strong> You need to know a named, local, small ecosystem, not a biome. Learn three or four specific facts you can quote — location, size, one rare species, one management action, one measurable outcome — and one clear stakeholder conflict. A question on "the challenges of managing a small-scale ecosystem" is really asking you to explain why one group's idea of a successful outcome is another group's idea of damage.
+</div>
+
+<div class="exam-tip">In a nutrient cycle diagram, larger circles mean larger stores and thicker arrows mean larger flows. Say <strong>why</strong> each one is large or small.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name one biotic and one abiotic part of an ecosystem.</li>
+    <li>Where are most nutrients stored in a rainforest?</li>
+    <li>How does the savanna differ from the rainforest?</li>
+    <li>How do visitors affect Kenfig dunes?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -34877,6 +34877,18 @@ window.SUBJECTS = [
   {
     name: 'Geography', icon: '🌍',
     boards: [
+      // ── Eduqas GCSE Geography A C111. The 2023 question papers for Components 2 and 3 are not public. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas A (WJEC)', specCode: 'C111', level: 'gcse',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/geography-gcse-a/',
+        papers: [
+          {"id": "geog-eda-c111-2025-c1", "year": "June 2025", "paperName": "Component 1 — Changing Physical and Human Landscapes", "paperCode": "C111U10-1", "totalMarks": 88, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C111U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C111U10-1-ms.pdf"},
+          {"id": "geog-eda-c111-2025-c2", "year": "June 2025", "paperName": "Component 2 — Environmental and Development Issues", "paperCode": "C111U20-1", "totalMarks": 88, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C111U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C111U20-1-ms.pdf"},
+          {"id": "geog-eda-c111-2025-c3", "year": "June 2025", "paperName": "Component 3 — Applied Fieldwork Enquiry", "paperCode": "C111U30-1", "totalMarks": 76, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C111U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C111U30-1-ms.pdf"},
+          {"id": "geog-eda-c111-2024-c1", "year": "June 2024", "paperName": "Component 1 — Changing Physical and Human Landscapes", "paperCode": "C111U10-1", "totalMarks": 88, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C111U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C111U10-1-ms.pdf"},
+          {"id": "geog-eda-c111-2024-c2", "year": "June 2024", "paperName": "Component 2 — Environmental and Development Issues", "paperCode": "C111U20-1", "totalMarks": 88, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C111U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C111U20-1-ms.pdf"},
+          {"id": "geog-eda-c111-2024-c3", "year": "June 2024", "paperName": "Component 3 — Applied Fieldwork Enquiry", "paperCode": "C111U30-1", "totalMarks": 76, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C111U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C111U30-1-C112U30-1-ms.pdf"},
+          {"id": "geog-eda-c111-2023-c1", "year": "June 2023", "paperName": "Component 1 — Changing Physical and Human Landscapes", "paperCode": "C111U10-1", "totalMarks": 88, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-c111u10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-c111u10-1-ms.pdf"},
+        ] },
       // ── OCR GCSE Geography A J383. Each paper also has a resource booklet, on the same OCR page. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
       { board: 'OCR A', specCode: 'J383', level: 'gcse',
         officialPageUrl: 'https://www.ocr.org.uk/qualifications/gcse/geography-a-geographical-themes-j383-from-2016/assessment/',

@@ -1,0 +1,14 @@
+g What is a tariff? || A tax on imported goods || A gift of money to a poor country || A limit on the number of tourists || A loan from the World Bank
+g What is a quota? || A limit on the amount of goods imported || A tax on goods that are made at home || A list of prices in a foreign shop || A promise to buy fair trade goods
+g What is enclave tourism? || Visitors stay inside a resort and rarely leave it || Visitors stay in the homes of local families || Visitors travel only by foot or by bicycle || Visitors work on farms in return for meals
+a How can a subsidy for farmers in an HIC harm farmers in an LIC? || It makes HIC crops cheaper, so LIC farmers sell less || It makes HIC crops dearer, so LIC farmers sell more || It stops all farmers from growing food for export || It gives LIC farmers more money than they can spend
+a Why is it risky for a place to depend on tourism? || Visitors may stop coming after a crisis || Visitors never spend money on local food || Tourism pays the same amount in all months || Tourism always creates more jobs than it needs
+r Which is the best judgement on tourism in India? || It earns money and gives work, but gains are uneven and it uses scarce water || It earns nothing and gives no work, because all visitors stay with friends || It has only good effects, because every rupee goes to the poorest people || It has only bad effects, because tourists are not allowed to spend money
+wa 4 Explain two effects of tourism on one LIC or NIC. || Names a country, such as India; hotels, guides and drivers gain jobs and income; money can pay for airports and roads; but hotels use a lot of water; and some of the profit goes to foreign companies
+wa 4 Explain how tariffs, quotas or subsidies can hold back development. || Tariffs make exports from poorer countries dearer; so fewer are sold; quotas limit how much can be sold; subsidies let richer farmers sell at low prices; so farmers in LICs lose income
+c What is a tariff? ~~ A tax on imports. It makes foreign goods cost more.
+c What is a quota? ~~ A limit on how much of a product can be imported.
+c What is a trade bloc? ~~ A group of countries that trade freely with each other, such as the EU.
+c What is enclave tourism? ~~ Tourists stay in a resort and spend little outside it, so local people gain little.
+c How does tourism help Ethiopia? ~~ Visitors to places such as the rock churches of Lalibela bring money and jobs.
+c How does tourism affect India? ~~ It gives millions of people work, but it uses water and some profits go abroad.

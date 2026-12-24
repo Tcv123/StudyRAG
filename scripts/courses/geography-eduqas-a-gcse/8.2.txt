@@ -1,0 +1,15 @@
+g What is ecotourism? || Travel that protects nature and helps local people || Travel that takes visitors to as many cities as possible || Travel by large cruise ship to busy beach resorts || Travel to places where nature has been destroyed
+g What is a wetland? || Land that is covered or soaked by water || Land that has had no rain for a year || Land that is high above the clouds || Land that has been covered in concrete
+g What is habitat restoration? || Helping a damaged area to recover || Building new homes for people || Moving all animals to a zoo || Closing a park to scientists
+g Which UK wetland is being restored near Ely? || Wicken Fen || Dartmoor || The Cairngorms || The New Forest
+a How does blocking old drains help to restore a wetland? || Water stays in the ground, so marsh plants return || Water leaves faster, so farmers can plough sooner || Water turns to salt, so reeds and birds disappear || Water warms up, so that tropical fish can live there
+a Why are wetlands useful to people? || They store flood water and carbon || They make rivers rise much faster || They give dry land for new airports || They stop all rain from falling nearby
+a How can a hotel on a tropical coast save water? || Reuse waste water on gardens || Fill its swimming pools each day || Wash all of its towels every hour || Water the golf course at midday
+r Which holiday fits the idea of responsible travel best? || Staying in a lodge owned by local people and hiring local guides || Staying in a foreign resort where all of the food is flown in || Taking a cruise that stops for one hour at each crowded port || Driving off the road to get as close to wild animals as possible
+wg 2 State two features of ecotourism. || Small groups; protects wildlife; money goes to local people; visitors learn about the place (any two)
+wa 4 Explain how a damaged wetland can be restored. || Names a place, such as Wicken Fen; drains are blocked and water levels raised; so reeds and other marsh plants grow back; cattle and ponies graze to keep the land open; birds and insects return
+wa 4 Explain how tourism on a tropical coast can be made more sustainable. || Visitor numbers and dive sites are limited; so coral is not broken; hotels treat waste water; so the sea stays clean; local people are given jobs and own some businesses, so they want to protect the reef
+c What is ecotourism? ~~ Small-scale tourism that protects nature, teaches visitors and helps local people.
+c How is Wicken Fen being restored? ~~ Farmland is made wet again, and grazing animals keep it open for wildlife.
+c Why are wetlands valuable? ~~ They store water and carbon, clean rivers and are home to many species.
+c What is ethical tourism? ~~ Travel that treats local people fairly and respects their culture and rights.

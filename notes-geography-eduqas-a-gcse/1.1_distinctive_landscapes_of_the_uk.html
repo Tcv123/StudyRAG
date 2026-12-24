@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 1.1 — Distinctive Landscapes of the UK</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Distinctive Landscapes of the UK</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what makes a landscape distinctive. You also need to study one distinctive landscape in the UK, the harm that visitors can do, and how the area is managed. These notes use Eryri (Snowdonia) in north Wales.</p>
+
+<h2>1. What makes a landscape distinctive?</h2>
+
+<div class="definition">
+    A <strong>distinctive landscape</strong> has features that make it different from other places. They can be physical, such as mountains, or human, such as stone walls.
+</div>
+
+<table>
+    <tr><th>Feature</th><th>What to look for</th><th>Example</th></tr>
+    <tr><td><strong>Geology</strong></td><td>Rock type, cliffs, caves, soil</td><td>Limestone pavement at Malham</td></tr>
+    <tr><td><strong>Relief</strong></td><td>Height, slope, shape of valleys</td><td>Steep glacial valleys in Eryri</td></tr>
+    <tr><td><strong>Vegetation and wildlife</strong></td><td>Moor, woodland, marsh</td><td>Heather on the North York Moors</td></tr>
+    <tr><td><strong>Land use</strong></td><td>Farming, forestry, settlement</td><td>Drained farmland in the Fens</td></tr>
+    <tr><td><strong>Culture</strong></td><td>Language, buildings, art, stories</td><td>Welsh language and slate villages in Eryri</td></tr>
+</table>
+
+<h2>2. The UK's Physical Landscapes</h2>
+  <p>You need to know how <strong>geology, past tectonic and glacial processes, and human activity</strong> have shaped the UK's upland and lowland landscapes.</p>
+  <table>
+    <thead><tr><th>Landscape</th><th>Where</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Upland areas</strong></td><td>Mainly the north and west: Scottish Highlands (Ben Nevis 1,345 m), Southern Uplands, Lake District, Pennines, Snowdonia, Brecon Beacons, Dartmoor</td><td>Hard, resistant igneous and metamorphic rocks (granite, slate) and older sedimentary rocks; shaped by glaciers during past ice ages</td></tr>
+      <tr><td><strong>Lowland areas</strong></td><td>Mainly the south and east: East Anglia, the Fens, Midlands plains, Thames Basin, Somerset Levels</td><td>Softer, younger sedimentary rocks (chalk, clay, sandstone) that erode more easily; covered in glacial deposits in places</td></tr>
+      <tr><td><strong>Major rivers</strong></td><td>Severn (longest, 354 km), Thames, Trent, Tees, Tyne, Clyde, Spey, Wye</td><td>Rivers rise in the uplands where rainfall is high and flow to the sea, often across lowland floodplains</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip">A useful rule is the <em>Tees–Exe line</em>: a line drawn from the mouth of the River Tees (north-east) to the mouth of the River Exe (south-west) roughly separates the upland, harder-rock north and west from the lowland, softer-rock south and east.</div>
+
+<h2>3. Geology and the UK's Physical Landscapes</h2>
+  <table>
+    <thead><tr><th>Rock type</th><th>How it forms</th><th>UK examples</th><th>Landscape</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Igneous</strong></td><td>Cooling of molten magma or lava — hard and resistant</td><td>Granite (Dartmoor, Cairngorms), basalt (Giant's Causeway)</td><td>Rugged uplands, tors, steep cliffs</td></tr>
+      <tr><td><strong>Sedimentary</strong></td><td>Layers of sediment compressed over millions of years</td><td>Chalk (South Downs, White Cliffs of Dover), clay (London Basin), limestone (Pennines), sandstone</td><td>Lowlands and rolling hills; chalk forms escarpments and white cliffs; clay forms flat vales</td></tr>
+      <tr><td><strong>Metamorphic</strong></td><td>Existing rocks changed by heat and pressure — very hard</td><td>Slate (Snowdonia), schist (Scottish Highlands)</td><td>Rugged mountains in the north and west</td></tr>
+    </tbody>
+  </table>
+  <h3>How the UK's landscapes formed</h3>
+  <ul>
+    <li><strong>Tectonic history:</strong> past plate collisions and volcanic activity (hundreds of millions of years ago) formed the hard rocks of Scotland, Wales and the Lake District.</li>
+    <li><strong>Glaciation:</strong> ice sheets during the last glacial period (ending about 11,700 years ago) eroded the uplands into corries and glacial troughs and deposited till over lowland areas.</li>
+    <li><strong>Physical processes today:</strong> weathering, mass movement, river erosion and coastal processes continue to shape landscapes.</li>
+    <li><strong>Human activity:</strong> farming (field patterns, hedgerows), forestry (conifer plantations), settlement and quarrying have shaped what UK landscapes look like.</li>
+  </ul>
+
+<h2>4. Upland and lowland</h2>
+
+<table>
+    <tr><th>Feature</th><th>Upland</th><th>Lowland</th></tr>
+    <tr><td><strong>Where</strong></td><td>Mostly north and west</td><td>Mostly south and east</td></tr>
+    <tr><td><strong>Rock</strong></td><td>Igneous and metamorphic, hard</td><td>Sedimentary, usually softer</td></tr>
+    <tr><td><strong>Relief</strong></td><td>High and steep</td><td>Low, flat or gently rolling</td></tr>
+    <tr><td><strong>Example</strong></td><td>Cairngorms, Snowdonia (Eryri)</td><td>London Basin, the Fens</td></tr>
+</table>
+
+<h2>5. Case study: Eryri (Snowdonia)</h2>
+
+<h3>What makes it distinctive?</h3>
+
+<ul>
+    <li><strong>Yr Wyddfa</strong> (Snowdon) is the highest mountain in Wales, at 1,085 m.</li>
+    <li>Hard volcanic rock and slate make steep, rugged peaks.</li>
+    <li>Ice carved corries, ridges and U-shaped valleys.</li>
+    <li>Sheep farming keeps the hills open. Old slate quarries are now a World Heritage Site.</li>
+    <li>More than half of the people who live there speak Welsh.</li>
+</ul>
+
+<h3>Why is it a honeypot?</h3>
+
+<div class="definition">
+    A <strong>honeypot site</strong> is a place that attracts very large numbers of visitors.
+</div>
+
+<p>About 4 million people visit the National Park each year. More than half a million of them climb Yr Wyddfa. There are good paths, a mountain railway, and roads from cities such as Liverpool and Manchester.</p>
+
+<h3>What damage do visitors do?</h3>
+
+<table>
+    <tr><th>Problem</th><th>Effect</th></tr>
+    <tr><td><strong>Footpath erosion</strong></td><td>Feet kill plants. Rain then washes away bare soil and makes gullies.</td></tr>
+    <tr><td><strong>Traffic</strong></td><td>Cars block narrow roads, and some park on verges.</td></tr>
+    <tr><td><strong>Litter</strong></td><td>It harms wildlife and spoils the view.</td></tr>
+    <tr><td><strong>House prices</strong></td><td>Second homes and holiday lets push up prices for local people.</td></tr>
+</table>
+
+<p>Tourism also brings good things. It gives work in hotels, shops and outdoor centres.</p>
+
+<h2>6. Carrying capacity</h2>
+
+<div class="definition">
+    <strong>Carrying capacity</strong> is the number of visitors that a place can take before it is harmed.
+</div>
+
+<p>It is not one fixed number. A strong stone path can take more people than a wet, peaty one. A site can also feel too crowded before it is damaged.</p>
+
+<h2>7. How are visitors managed?</h2>
+
+<table>
+    <tr><th>Strategy</th><th>How it works</th><th>Limits</th></tr>
+    <tr><td><strong>Path repair</strong></td><td>Stone slabs and drains protect the soil. Some stone is flown in by helicopter.</td><td>It is slow and costly. Some people think it looks unnatural.</td></tr>
+    <tr><td><strong>Replanting</strong></td><td>Fences keep people off while grass grows back.</td><td>Walkers may make a new path beside it.</td></tr>
+    <tr><td><strong>Buses</strong></td><td>The Sherpa'r Wyddfa bus links car parks and paths.</td><td>Many visitors still prefer to drive.</td></tr>
+    <tr><td><strong>Booked parking</strong></td><td>Spaces at Pen-y-Pass must be booked in busy months.</td><td>Some drivers park elsewhere.</td></tr>
+    <tr><td><strong>Wardens and signs</strong></td><td>They give advice on safety, litter and dogs.</td><td>Not everyone listens.</td></tr>
+</table>
+
+<div class="exam-tip">Name the site and the exact method. "Stone slabs on the paths up Yr Wyddfa" is better than "they fix the paths".</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Give three things that can make a landscape distinctive.</li>
+    <li>What is carrying capacity?</li>
+    <li>How do walkers cause footpath erosion?</li>
+    <li>Which method of managing visitors do you think works best? Give a reason.</li>
+</ul>
+
+</div>
+</body>
+</html>

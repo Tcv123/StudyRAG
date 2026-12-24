@@ -1,0 +1,20 @@
+g What is a lahar? || A fast flow of ash and water || A slow river of thick lava || A wave caused by strong winds || A crack that opens in a road
+g What is a pyroclastic flow? || A fast cloud of hot gas, ash and rock || A slow stream of cold mud and stones || A wave of sea water from an earthquake || A thin sheet of lava on the ocean floor
+g What does hazard mapping show? || Which areas are most at risk || Which roads are the busiest || Where new shops will open || When an earthquake will happen
+g What is a vulnerable community? || One that is likely to be badly harmed by a hazard || One that has never been affected by any hazard || One that lives far from all types of hazard || One that has enough money to recover quickly
+g Which scale is used for the magnitude of an earthquake? || The moment magnitude scale || The Beaufort scale || The Celsius scale || The pH scale
+g What is a tsunami? || A series of large sea waves || A storm with strong winds || A flood caused by a river || A slide of snow and ice
+g What do scientists use to record ground movement? || A seismometer || A barometer || A rain gauge || An anemometer
+a How can a tall building be made safer in an earthquake? || Rubber blocks below it absorb some of the shaking || Heavy tiles on the roof hold the building still || Walls of loose brick can move freely in all ways || Large glass windows let the shock waves pass out
+r Which best explains why the number of deaths does not depend only on magnitude? || Buildings, time of day, wealth and planning also matter || Magnitude is the same for every earthquake in the world || Strong earthquakes happen only where no people live || Deaths are counted in a different way in every country
+wg 2 State two ways to monitor a volcano. || Measure small earthquakes; measure gas; measure changes in the shape of the ground; use satellites or thermal cameras (any two)
+wg 2 State two effects of an earthquake on health. || Injuries or deaths; disease from dirty water; damaged hospitals; stress (any two)
+wg 2 State two volcanic hazards. || Lava flows; ash clouds; pyroclastic flows; lahars; gas (any two)
+wa 4 Explain how hazard mapping and emergency planning can save lives. || Maps show where lava, lahars or shaking are most likely; so homes and hospitals can be built elsewhere; drills teach people what to do; stores of food, water and medicine help in the first days
+c What is a lahar? ~~ A fast flow of volcanic ash mixed with water. It can bury towns in a valley.
+c What is a pyroclastic flow? ~~ A very hot, fast cloud of gas, ash and rock. People cannot outrun it.
+c Give three things that make people vulnerable to hazards. ~~ Poverty, weak buildings and living close to the hazard.
+c Give four ways to reduce tectonic risk. ~~ Monitoring, hazard maps, stronger buildings and emergency plans.
+g What is a secondary effect of an earthquake? || A fire from broken gas pipes || A building shaken to the ground || A crack opened in a road || A person hit by a falling wall
+g Which volcanic hazard can stop aircraft from flying? || Ash clouds || Lava flows || Lahars || Hot springs
+g What is retrofitting? || Making old buildings stronger || Building homes on new land || Moving people out of a city || Measuring the size of a crack

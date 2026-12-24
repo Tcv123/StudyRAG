@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 2.3 — Global Cities: Mumbai and London</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Global Cities: Mumbai and London</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know where global cities are and how they are growing. You also need two examples: one in a LIC or NIC and one in an HIC. These notes use Mumbai in India and London.</p>
+
+<h2>1. What is a global city?</h2>
+
+<div class="definition">
+    A <strong>global city</strong> has strong links to the rest of the world. Decisions that are made there affect people in many countries.
+</div>
+
+<p>Links can be through money, trade, transport, migration, media or culture. Not every huge city is a global city, and some global cities are quite small.</p>
+
+<h2>2. Global Urbanisation Trends</h2>
+
+<div class="definition">
+<strong>Urbanisation:</strong> The process by which an <strong>increasing proportion</strong> of a country's population comes to live in urban areas (towns and cities). It is measured as the percentage of total population living in urban areas — NOT the total number of people in cities.
+</div>
+
+<h3>Key Global Statistics</h3>
+<table>
+  <tr><th>Year</th><th>% Urban Population (global)</th><th>Urban Population (approx.)</th></tr>
+  <tr><td>1950</td><td>30%</td><td>750 million</td></tr>
+  <tr><td>2007</td><td>50%</td><td>3.3 billion (first time majority urban)</td></tr>
+  <tr><td>2018</td><td>55%</td><td>4.2 billion</td></tr>
+  <tr><td>2050 (projected)</td><td>68%</td><td>~6.7 billion</td></tr>
+</table>
+
+<p>Urbanisation rates vary dramatically by development level:</p>
+<table>
+  <tr><th>Region</th><th>% Urban (2020)</th><th>Trend</th></tr>
+  <tr><td>North America</td><td>82%</td><td>Slow growth; some counter-urbanisation</td></tr>
+  <tr><td>Europe</td><td>75%</td><td>Slow growth; some re-urbanisation (gentrification)</td></tr>
+  <tr><td>Latin America &amp; Caribbean</td><td>81%</td><td>Largely already urbanised; growth slowing</td></tr>
+  <tr><td>Asia</td><td>51%</td><td>Rapid urbanisation ongoing — China, India, SE Asia</td></tr>
+  <tr><td>Africa</td><td>43%</td><td>Fastest urbanisation globally — doubling expected by 2050</td></tr>
+</table>
+
+<div class="definition">
+<strong>Two key terms:</strong> A <strong>Newly Industrialised Country (NIC)</strong> is a middle income country whose economy is growing faster than other developing countries, characterised by rapid growth of manufacturing, rapid urban growth, strong trading relationships and the presence of foreign-owned MNCs. Examples are Brazil, Turkey, Malaysia, Mexico, China, South Africa, Thailand, Indonesia, the Philippines, Vietnam and India. A <strong>Low Income Country (LIC)</strong> is defined by the World Bank on GNI per capita. Examples are Afghanistan, Bangladesh, Burkina Faso, Cambodia, Ethiopia, Gambia, Haiti, Kenya, Lesotho, Malawi, Mali, Nepal, Niger, Rwanda, Tanzania and Uganda.
+</div>
+
+<h3>Megacities</h3>
+<div class="definition">
+<strong>Megacity:</strong> A city with a population exceeding <strong>10 million people</strong>. In 1990 there were 10 megacities; by the mid-2020s there were over 30 (the UN counted 33 in 2025). Most growth in megacities now occurs in LICs and NICs.
+</div>
+
+<table>
+  <tr><th>City</th><th>Country</th><th>Population (urban agglomeration)</th><th>Classification</th></tr>
+  <tr><td>Tokyo</td><td>Japan</td><td>~37.4 million</td><td>HIC — long ranked the world's largest city (a 2025 UN report using a new city definition ranked Jakarta and Dhaka larger)</td></tr>
+  <tr><td>Delhi</td><td>India</td><td>~32.9 million</td><td>NIC — one of the fastest growing megacities</td></tr>
+  <tr><td>Shanghai</td><td>China</td><td>~29 million</td><td>NIC</td></tr>
+  <tr><td>São Paulo</td><td>Brazil</td><td>~22.4 million</td><td>NIC</td></tr>
+  <tr><td>Mumbai</td><td>India</td><td>~21 million</td><td>NIC</td></tr>
+  <tr><td>Lagos</td><td>Nigeria</td><td>~15 million</td><td>Lower-middle income — one of Africa's largest cities</td></tr>
+  <tr><td>London</td><td>UK</td><td>~9.5 million</td><td>HIC</td></tr>
+</table>
+
+<div class="exam-tip">
+The distinction between urbanisation and urban growth is a classic exam trap. Urbanisation = increasing <em>proportion</em> living in cities. Urban growth = increasing <em>number</em>. A city can grow in absolute population without urbanisation occurring if the rural population grows at the same rate. State both clearly in high-mark answers.
+</div>
+
+<h3>How has the pattern changed?</h3>
+
+<p>In 1950 most of the largest cities were in Europe and North America. Today most are in Asia. The fastest growth is now in Africa and South Asia. Growth in most HIC cities is slow.</p>
+
+<h2>3. Causes of Urbanisation</h2>
+
+<p>Urbanisation results from two processes: <strong>rural-urban migration</strong> (people moving from countryside to city) and <strong>natural increase</strong> (birth rate exceeding death rate within cities).</p>
+
+
+<svg viewBox="0 0 660 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:660px;border:1px solid #cbd5e1;border-radius:8px;margin:15px 0;background:#f8fafc;">
+  
+  <rect x="10" y="20" width="240" height="240" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="130" y="45" font-size="13" font-weight="bold" fill="#15803d" text-anchor="middle">RURAL AREA</text>
+  <text x="130" y="62" font-size="11" fill="#166534" text-anchor="middle">PUSH factors (reasons to leave)</text>
+  <text x="25" y="85" font-size="11" fill="#374151">- Poverty and low wages</text>
+  <text x="25" y="102" font-size="11" fill="#374151">- Lack of jobs / only seasonal work</text>
+  <text x="25" y="119" font-size="11" fill="#374151">- Poor education / healthcare</text>
+  <text x="25" y="136" font-size="11" fill="#374151">- Drought / crop failure</text>
+  <text x="25" y="153" font-size="11" fill="#374151">- Land ownership inequality</text>
+  <text x="25" y="170" font-size="11" fill="#374151">- Conflict / civil war</text>
+  <text x="25" y="187" font-size="11" fill="#374151">- Mechanisation (fewer farm jobs)</text>
+  <text x="25" y="204" font-size="11" fill="#374151">- Isolation / boredom</text>
+  <text x="25" y="221" font-size="11" fill="#374151">- Natural disasters</text>
+
+  
+  <rect x="410" y="20" width="240" height="240" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="530" y="45" font-size="13" font-weight="bold" fill="#1d4ed8" text-anchor="middle">URBAN AREA</text>
+  <text x="530" y="62" font-size="11" fill="#1e40af" text-anchor="middle">PULL factors (reasons to go)</text>
+  <text x="425" y="85" font-size="11" fill="#374151">- More/better paid jobs</text>
+  <text x="425" y="102" font-size="11" fill="#374151">- Better education (universities)</text>
+  <text x="425" y="119" font-size="11" fill="#374151">- Better healthcare / hospitals</text>
+  <text x="425" y="136" font-size="11" fill="#374151">- Entertainment and culture</text>
+  <text x="425" y="153" font-size="11" fill="#374151">- Improved infrastructure</text>
+  <text x="425" y="170" font-size="11" fill="#374151">- Family / social networks</text>
+  <text x="425" y="187" font-size="11" fill="#374151">- Perceived higher quality of life</text>
+  <text x="425" y="204" font-size="11" fill="#374151">- Shops / services / technology</text>
+
+  
+  <line x1="260" y1="140" x2="400" y2="140" stroke="#1a1a2e" stroke-width="3" marker-end="url(#bigArr)"/>
+  <text x="330" y="130" font-size="11" fill="#374151" text-anchor="middle" font-weight="bold">Migration</text>
+  <defs>
+    <marker id="bigArr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L0,8 L10,4 z" fill="#1a1a2e"/></marker>
+  </defs>
+</svg>
+
+<h3>Push-Pull Factors in Depth — With Statistics</h3>
+<p>Push-pull theory (Ravenstein, 1885) explains migration as driven by negative conditions at origin and positive conditions at destination. In reality, migration decisions are complex and shaped by personal networks, distance, cost, and government policies.</p>
+
+<table>
+  <tr><th>Push Factor</th><th>Supporting Evidence</th></tr>
+  <tr><td>Agricultural mechanisation reducing farm jobs</td><td>In India, agricultural employment fell from 60% of the workforce in 2000 to ~42% by 2020 (World Bank), as millions left farming for urban jobs.</td></tr>
+  <tr><td>Land inequality / landlessness</td><td>In Brazil in the 1970s–1990s, the top 1% of landowners held over 44% of agricultural land, pushing landless rural workers towards cities like São Paulo.</td></tr>
+  <tr><td>Climate shocks and drought</td><td>The 2009–2011 drought in the Sahel affected 10 million people; climate change could create 216 million internal climate migrants globally by 2050, 86 million of them in sub-Saharan Africa (World Bank, 2021).</td></tr>
+  <tr><td>Low rural wages</td><td>In Nigeria, rural farm incomes are typically far below urban earnings; the national minimum wage (₦30,000/month from 2019, raised to ₦70,000 in 2024) mainly applies to formal urban jobs, and even informal urban work often pays more than rural agriculture.</td></tr>
+  <tr><td>Conflict and instability</td><td>Syria's civil war (from 2011) displaced 6 million internally; many fled to Damascus, Aleppo, and eventually abroad. Northeast Nigeria's Boko Haram insurgency has displaced over 2 million people, mostly to towns and cities within the north-east such as Maiduguri.</td></tr>
+</table>
+
+<table>
+  <tr><th>Pull Factor</th><th>Supporting Evidence</th></tr>
+  <tr><td>Higher urban wages</td><td>The urban wage premium in developing countries is typically 15–30% above rural wages for equivalent work, and up to 200% for skilled urban jobs (ILO data).</td></tr>
+  <tr><td>Better education access</td><td>In Nigeria, urban areas have ~3x more secondary schools per capita than rural areas; university access is almost exclusively urban.</td></tr>
+  <tr><td>Healthcare</td><td>Under-5 mortality in rural Nigeria is much higher than in urban areas (NDHS, 2018) — a powerful pull for young families.</td></tr>
+  <tr><td>Social networks / family chain migration</td><td>Migrants follow established networks — a family member or friend who has already migrated reduces the cost, risk, and uncertainty of moving. This explains why migration streams often link specific rural regions to specific cities.</td></tr>
+  <tr><td>Perceived opportunity</td><td>Even the informal economy in Lagos or Mumbai offers more diverse income opportunities than subsistence farming — hawking, domestic work, construction, and petty trade all provide income that is irregular but potentially higher than rural work.</td></tr>
+</table>
+
+<div class="exam-tip">
+When asked about push-pull factors, avoid listing them without context. Examiners at higher grades reward analysis: explain <em>why</em> a factor is significant (e.g. "Mechanisation is particularly powerful because it permanently removes jobs, leaving no reason to stay — unlike drought, which is temporary"). Use the word "because" repeatedly to force explanation rather than description.
+</div>
+
+<h3>Natural Increase in Cities</h3>
+<p>In LICs and NICs, cities also grow through <strong>natural increase</strong> — a higher birth rate than death rate within the urban population. Migrants are often young adults (reproductive age), which raises the urban birth rate. Improved healthcare in cities reduces child mortality compared to rural areas. In Lagos, for example, the natural increase rate is approximately 3% per year — meaning even without migration, the city would double in population within 23 years.</p>
+
+<h3>HIC vs LIC/NIC Urbanisation</h3>
+<table>
+  <tr><th>Feature</th><th>HICs (e.g. UK, USA)</th><th>LICs/NICs (e.g. India, Nigeria)</th></tr>
+  <tr><td>Stage of urbanisation</td><td>Already highly urbanised (75–85%); growth slowing or reversing</td><td>Rapidly urbanising; some cities growing at 3–5% per year</td></tr>
+  <tr><td>Main driver</td><td>Economic restructuring; suburbanisation/counter-urbanisation now prevalent</td><td>Rural-urban migration + high natural increase</td></tr>
+  <tr><td>Key challenge</td><td>Urban decay, deprivation, housing affordability, congestion</td><td>Insufficient housing, services, infrastructure for rapid population growth</td></tr>
+  <tr><td>Squatter settlements?</td><td>Rare / managed</td><td>Very common — ~1 billion people globally live in informal settlements</td></tr>
+  <tr><td>Historical timing</td><td>Urbanisation occurred gradually over 150+ years (Industrial Revolution from 1760s) allowing infrastructure to develop in parallel</td><td>Rapid urbanisation compressed into decades — infrastructure cannot keep up</td></tr>
+  <tr><td>Government capacity</td><td>Strong planning systems, building regulations, welfare provision</td><td>Often insufficient revenue, corruption, weak enforcement of planning law</td></tr>
+</table>
+
+<h2>4. Site, situation and connections</h2>
+
+<ul>
+    <li><strong>Site:</strong> Mumbai stands on a narrow strip of land with sea on three sides. It was once seven islands that were joined together. It has a deep natural harbour.</li>
+    <li><strong>Situation:</strong> it is on the west coast of India, in the state of Maharashtra. It faces the Arabian Sea.</li>
+    <li><strong>National links:</strong> two main railway networks end in Mumbai. It is India's centre for finance.</li>
+    <li><strong>Global links:</strong> its port and airport join it to the Middle East, Europe and the rest of Asia. Many foreign companies have their Indian offices there.</li>
+</ul>
+
+<h2>5. Why Mumbai keeps growing</h2>
+
+<ul>
+    <li><strong>Natural increase:</strong> many people in the city are young adults, so many babies are born.</li>
+    <li><strong>Migration:</strong> about 1,000 people a day were once said to arrive. Many come from villages in Maharashtra, Bihar and Uttar Pradesh.</li>
+    <li><strong>Investment:</strong> banks, film companies and IT firms bring jobs.</li>
+</ul>
+
+<h3>Effects of growth</h3>
+
+<table>
+    <tr><th>Good</th><th>Bad</th></tr>
+    <tr><td>Workers for industry and services</td><td>Not enough homes, so slums spread</td></tr>
+    <tr><td>More tax for the city</td><td>Trains so full that people hang from the doors</td></tr>
+    <tr><td>A mix of cultures and skills</td><td>Water comes for only a few hours a day in many areas</td></tr>
+    <tr><td>Money sent home to villages</td><td>Waste and sewage enter rivers and the sea</td></tr>
+</table>
+
+<h2>6. Case Study: Mumbai, India (newly industrialised country) — Squatter Settlements and Improvement</h2>
+
+<div class="case-study">
+<strong>Case Study: Mumbai (newly industrialised country) — Urbanisation, Slums, and Improvement</strong>
+
+<p><strong>Location and status:</strong> Mumbai (formerly Bombay) is India's financial capital, located on the west coast. It is India's largest city with ~12.5 million people in Greater Mumbai (2011 census) and over 20 million in the wider metropolitan region. It is one of the world's most densely populated cities. Around 40–50% of Mumbai's population lives in informal settlements occupying under 10% of the city's land area.</p>
+
+<p><strong>Why it grew so rapidly:</strong> Mumbai was the centre of British colonial trade (textiles, finance); post-independence it became India's financial and entertainment (Bollywood) hub. Millions migrated from rural Maharashtra, Uttar Pradesh, and Bihar seeking work and better wages.</p>
+
+<p><strong>Dharavi — Key Data:</strong> Located in central Mumbai, Dharavi covers approximately 2.1 km² and is home to an estimated 600,000–1 million people — making it one of Asia's most densely populated areas and one of its largest informal settlements.
+<ul>
+  <li><strong>Population density:</strong> Up to 300,000 people per km² — approximately 10 times the density of Manhattan, New York</li>
+  <li><strong>Sanitation crisis:</strong> 1 toilet per ~1,440 residents (compared to UN standard of 1 per 50)</li>
+  <li><strong>Living space:</strong> Most homes are 10–15 m² housing 5–10 people</li>
+  <li><strong>Average income:</strong> Approximately $500 per year — well below Mumbai's average of ~$3,000</li>
+  <li><strong>Child health:</strong> Infant mortality in Dharavi is approximately 68 per 1,000 live births vs. 36 per 1,000 for Mumbai as a whole</li>
+  <li><strong>Education:</strong> An estimated 25% of children in Dharavi do not attend school regularly; many work in family businesses</li>
+</ul>
+</p>
+
+<p><strong>Dharavi's informal economy:</strong> Despite its challenges, Dharavi is a productive economic zone with an estimated annual turnover of <strong>$600–700 million USD</strong>. It contains ~15,000 single-room factories and 5,000 businesses including:
+<ul>
+  <li><strong>Recycling:</strong> Processes up to 80% of Mumbai's plastic waste; workers (called "kabariwalas") sort and sell recyclables</li>
+  <li><strong>Leather goods:</strong> Many bags and accessories sold globally are produced in Dharavi workshops</li>
+  <li><strong>Pottery (Kumbharwada):</strong> Traditional pottery quarter has operated for over 100 years</li>
+  <li><strong>Food production and garment manufacturing</strong></li>
+</ul>
+This demonstrates that informal settlements are not simply places of poverty — they are functional communities with complex economies.
+</p>
+
+<p><strong>Dharavi Redevelopment Project:</strong> A proposed redevelopment (approved in principle 2022, led by the Adani Group) aims to rehouse all residents in modern apartment blocks on the same site, while building additional flats for sale on the open market to fund the project. Critics argue: community businesses and social networks will be destroyed; many residents will not qualify for free housing due to technicalities; high-rise living may not suit residents' occupational needs (potters, leather workers need ground-floor space). Supporters say it will deliver piped water, sewage, electricity, and schools to all residents.</p>
+</div>
+
+<h3>Squatter Settlement Improvement Schemes</h3>
+<p>Three main approaches are used by governments and NGOs to improve informal settlements:</p>
+
+<table>
+  <tr><th>Approach</th><th>How it works</th><th>Advantages</th><th>Disadvantages</th></tr>
+  <tr><td><strong>Self-Help Schemes (SHS)</strong></td><td>Government provides materials (bricks, cement, roofing), legal land tenure, loans, and technical advice; residents build/improve homes themselves</td><td>Cheaper per family than government-built housing; community ownership and investment; preserves social networks; houses tailored to residents' needs</td><td>Quality depends on residents' skills; can be slow; corruption in allocation; may exclude the poorest who cannot contribute labour</td></tr>
+  <tr><td><strong>Site and Service Schemes</strong></td><td>Government provides serviced plots (road access, basic water supply, sewerage connection) and residents build their own home on the plot</td><td>More affordable than completed housing; residents invest in and maintain their own property; builds permanent community; used widely in East Africa and South Asia</td><td>Residents still bear building costs; initial site may lack full services; risk of subletting or resale to higher-income groups ("elite capture")</td></tr>
+  <tr><td><strong>Slum Clearance / Forced Relocation</strong></td><td>Government demolishes informal settlement and rehouses residents in purpose-built blocks elsewhere in the city</td><td>Can deliver high-quality permanent housing quickly; clears land for infrastructure development; improves area statistics</td><td>Destroys community and economic networks; new housing often far from residents' workplaces; high-rise flats unsuitable for families with outdoor businesses; residents may return to new slums; social trauma; often used to clear land for commercial development rather than residents' benefit</td></tr>
+</table>
+
+<div class="case-study">
+<strong>Mumbai — Slum Rehabilitation Authority (SRA) Data:</strong>
+<ul>
+  <li>Established 1995; has rehoused an estimated 600,000+ slum dwellers in permanent buildings under the Slum Rehabilitation Scheme</li>
+  <li>The scheme provides free flats (raised to 300 sq ft / ~28 m² in 2016) to qualifying slum dwellers; developers are rewarded with additional "sale component" apartments for the market</li>
+  <li>Despite this, Mumbai still has thousands of slum pockets, home to an estimated 5–6 million people</li>
+  <li><strong>Criticism:</strong> Many residents are excluded for not meeting the "cutoff date" criteria (originally residents had to have lived there before 1 January 1995, later extended to 2000); the small flats are considered too small for families; buildings have had maintenance problems and lift failures</li>
+</ul>
+</div>
+
+<div class="exam-tip">
+<strong>Squatter Settlement Questions:</strong> Exam questions often ask you to "evaluate" improvement schemes. Always discuss at least two approaches and weigh pros vs. cons. The key evaluative point is that self-help and site-and-service schemes respect community agency, while slum clearance often serves developer or government interests more than residents. Support with specific Dharavi or Mumbai SRA data for top marks.
+</div>
+
+<h2>7. Inequality</h2>
+
+<p>Mumbai has some of the most expensive flats in the world. Close by, whole families live in one room.</p>
+
+<ul>
+    <li>Rich people have good hospitals, private schools and piped water.</li>
+    <li>Many poor people work in the <strong>informal economy</strong>. They have no contract, no sick pay and no pension.</li>
+    <li>Slum homes are often next to railways or on land that floods in the monsoon.</li>
+</ul>
+
+<h2>8. Ways of life in Mumbai</h2>
+
+<ul>
+    <li><strong>Work:</strong> many people have jobs in the <strong>informal economy</strong>. They sell food, sort waste or make goods at home. They pay no tax, but have no sick pay or pension.</li>
+    <li><strong>Film:</strong> Mumbai is the home of Bollywood. Its films are watched across the world.</li>
+    <li><strong>Religion and festivals:</strong> Hindus, Muslims, Christians, Sikhs and others live there. Huge crowds join the festival of Ganesh Chaturthi.</li>
+    <li><strong>Travel:</strong> millions of people use crowded local trains each day.</li>
+</ul>
+
+<h2>9. Case Study: London — A Major UK City</h2>
+<div class="case-study">
+  <strong>London: location and importance</strong>
+  <ul style="margin-top:8px;">
+    <li>Located in south-east England on the <strong>River Thames</strong>, close to mainland Europe. Greater London has about <strong>9 million people</strong>.</li>
+    <li><strong>Within the UK:</strong> the capital and seat of government; generates around a <strong>quarter of UK GDP</strong>; the hub of the national road, rail and air networks.</li>
+    <li><strong>In the wider world:</strong> a <strong>world city</strong> and one of the two leading global financial centres (with New York); Heathrow is one of the world's busiest international airports; home to many company headquarters, universities and cultural institutions.</li>
+  </ul>
+</div>
+
+<h3>Impacts of national and international migration</h3>
+<table>
+  <thead><tr><th>Type</th><th>Pattern</th><th>Impact on London</th></tr></thead>
+  <tbody>
+    <tr><td><strong>International migration</strong></td><td>Over a third of Londoners were born outside the UK. Waves of migration from the Caribbean (Windrush generation, from 1948), South Asia, Africa, EU countries (especially after 2004) and more recently Hong Kong and Ukraine.</td><td>A young, diverse workforce; over 300 languages spoken; vibrant cultural districts (e.g. Brick Lane, Southall, Brixton); pressure on housing and school places in some boroughs; enriches food, music and festivals (Notting Hill Carnival).</td></tr>
+    <tr><td><strong>National migration</strong></td><td>Young adults (20s) move to London from the rest of the UK for university and jobs; many older people and families move out to the South East and beyond.</td><td>London has a younger average age than the UK; a "brain drain" from other regions to London; outward movement of families fuels commuter settlements around the city.</td></tr>
+  </tbody>
+</table>
+
+<h3>Opportunities</h3>
+<table>
+  <thead><tr><th>Type</th><th>Examples</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Social and economic — cultural mix</strong></td><td>Cultural diversity gives a wide range of food, festivals, music, theatre and faith communities.</td></tr>
+    <tr><td><strong>Recreation and entertainment</strong></td><td>West End theatres, museums (most of the national ones are free), the Olympic Park at Stratford, the Royal Parks.</td></tr>
+    <tr><td><strong>Employment</strong></td><td>Finance (the City and Canary Wharf), creative and tech industries (Shoreditch "Tech City"), tourism, government, health and education.</td></tr>
+    <tr><td><strong>Integrated transport</strong></td><td>The Underground, Overground, buses, DLR, trams and the <strong>Elizabeth line</strong> (opened 2022) link together with one ticketing system (Oyster/contactless), reducing car use. Over 70% of journeys into central London are by public transport.</td></tr>
+    <tr><td><strong>Environmental — urban greening</strong></td><td>About half of London's area is green or blue space. In 2019 it became the world's first <strong>National Park City</strong>. Queen Elizabeth Olympic Park turned contaminated industrial land into parkland and wetlands.</td></tr>
+  </tbody>
+</table>
+
+<h3>Challenges</h3>
+<table>
+  <thead><tr><th>Type</th><th>Examples</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Urban deprivation and inequality</strong></td><td>Some of the richest and poorest areas in the UK sit close together. Life expectancy can differ by around 15–20 years between wealthy areas (e.g. Kensington) and deprived areas (e.g. parts of Tower Hamlets and Newham).</td></tr>
+    <tr><td><strong>Housing</strong></td><td>Average house prices are over £500,000 — around 12 times average earnings. Overcrowding, long social housing waiting lists and high rents push key workers out.</td></tr>
+    <tr><td><strong>Education and health</strong></td><td>Wide gaps in exam results and health outcomes between boroughs, although London's state schools have improved significantly since the 2000s.</td></tr>
+    <tr><td><strong>Employment</strong></td><td>Despite high average incomes, some inner boroughs have higher unemployment, and many people work in low-paid, insecure jobs.</td></tr>
+    <tr><td><strong>Environmental — dereliction and brownfield sites</strong></td><td>Former docks and industrial areas in East London were left derelict after deindustrialisation. Brownfield sites are being redeveloped (Docklands, Stratford, King's Cross).</td></tr>
+    <tr><td><strong>Greenfield sites and urban sprawl</strong></td><td>The <strong>green belt</strong> limits outward growth, but there is pressure to build on it. Sprawl affects the <strong>rural–urban fringe</strong> — loss of farmland, more traffic and the growth of <strong>commuter settlements</strong> such as Sevenoaks, Reading and Chelmsford, where house prices rise and village services may decline.</td></tr>
+    <tr><td><strong>Waste and pollution</strong></td><td>London produces millions of tonnes of household waste a year. Air pollution from traffic contributes to thousands of early deaths each year — the <strong>Ultra Low Emission Zone (ULEZ)</strong>, expanded to all of Greater London in 2023, charges the most polluting vehicles.</td></tr>
+  </tbody>
+</table>
+<div class="exam-tip">Exam questions on your UK city often ask you to "evaluate" the opportunities or challenges. Use the categories in the specification — social, economic and environmental — and make sure each point has a specific London fact (a place, a number or a scheme).</div>
+
+<h2>10. London's links</h2>
+
+<ul>
+    <li><strong>Region:</strong> hundreds of thousands of people travel in each day from towns such as Reading, Luton and Brighton.</li>
+    <li><strong>Country:</strong> it has the government, the main courts and the head offices of many UK firms. Most main railway lines end there.</li>
+    <li><strong>World:</strong> Heathrow is one of the world's busiest airports. Banks and media firms in London work with every continent.</li>
+</ul>
+
+<h2>11. Ways of life</h2>
+
+<ul>
+    <li><strong>Culture and ethnicity:</strong> over 300 languages are spoken. About four in ten Londoners were born outside the UK. Notting Hill Carnival is a celebration of Caribbean culture.</li>
+    <li><strong>Housing:</strong> there are terraces, tower blocks, new flats and very costly town houses. Many people rent.</li>
+    <li><strong>Leisure:</strong> people use parks, theatres, museums and sports grounds.</li>
+    <li><strong>Consumption:</strong> people shop at places from street markets, such as Brixton, to Oxford Street and Westfield.</li>
+</ul>
+
+<h2>12. Challenges today</h2>
+
+<table>
+    <tr><th>Challenge</th><th>Why it is a problem</th></tr>
+    <tr><td><strong>Housing</strong></td><td>Homes cost far more than most people can afford. Many families share crowded flats.</td></tr>
+    <tr><td><strong>Transport</strong></td><td>Roads are slow and trains are full at busy times. Traffic makes the air dirty.</td></tr>
+    <tr><td><strong>Waste</strong></td><td>Millions of tonnes are thrown away each year. Old landfill sites are full, so more is burned or recycled.</td></tr>
+</table>
+
+<h2>13. Comparing the two cities</h2>
+
+<table>
+    <tr><th></th><th>Mumbai</th><th>London</th></tr>
+    <tr><td><strong>Main cause of growth</strong></td><td>Migration from the countryside and more births than deaths</td><td>Migration from abroad and more births than deaths</td></tr>
+    <tr><td><strong>Main housing problem</strong></td><td>Many people live in informal settlements</td><td>High prices and rents</td></tr>
+    <tr><td><strong>Work</strong></td><td>Large informal economy, plus banks and film</td><td>Mostly services, such as finance</td></tr>
+    <tr><td><strong>Global links</strong></td><td>Port, airport, films, call centres</td><td>Airports, banks, media, tourism</td></tr>
+    <tr><td><strong>Poverty</strong></td><td>Many people lack clean water and toilets</td><td>Poor and rich areas lie side by side</td></tr>
+</table>
+
+<div class="exam-tip">Both cities have inequality. Use a fact from each to show how the problems differ.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What makes a city global?</li>
+    <li>Where are cities growing fastest?</li>
+    <li>Give two reasons why Mumbai has grown.</li>
+    <li>Compare one challenge in Mumbai with one in London.</li>
+</ul>
+
+</div>
+</body>
+</html>

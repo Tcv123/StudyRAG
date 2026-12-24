@@ -42,7 +42,7 @@
     'Computer Science':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
-    'Geography':           ['AQA', 'Edexcel A', 'Edexcel', 'Eduqas', 'OCR A', 'OCR'],
+    'Geography':           ['AQA', 'Edexcel A', 'Edexcel', 'Eduqas A', 'Eduqas', 'OCR A', 'OCR'],
     'Politics':            ['AQA', 'Edexcel'],
     'English Language':    ['AQA', 'Edexcel', 'Edexcel IGCSE', 'OCR', 'Eduqas'],
     // At A-level AQA has two English Literature courses: A (7712) and B (7717).
@@ -75,7 +75,7 @@
     'Biology': ['Edexcel IGCSE'],
     'Mathematics': ['Edexcel IGCSE', 'Eduqas'],
     'Computer Science': ['Eduqas'],
-    'Geography': ['Edexcel A', 'OCR A'],
+    'Geography': ['Edexcel A', 'Eduqas A', 'OCR A'],
     'English Language': ['Edexcel IGCSE'],
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
     'History': ['OCR A', 'OCR B', 'Eduqas'],
@@ -153,7 +153,7 @@
   // Geography "Edexcel" (1GB0) and "OCR" (J384) were built as B courses before
   // the A courses were added, and students' accounts hold the stored names.
   const gcseBoardLabels = {
-    'Geography': { 'Edexcel': 'Edexcel B', 'OCR': 'OCR B' },
+    'Geography': { 'Edexcel': 'Edexcel B', 'Eduqas': 'Eduqas B', 'OCR': 'OCR B' },
   };
   function boardLabel(subjectName, board, level) {
     if (window.levelSuffix(level || '') === 'alevel') return board;

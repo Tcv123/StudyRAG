@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 8.1 — Consumerism and Climate Change</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>8.1 Consumerism and Climate Change</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 2: Environmental and Development Issues</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is an <strong>option</strong> topic. You need to know how the things we buy affect the environment. You also need to know the effects of climate change on the UK and on one other place, and what people can do.</p>
+
+<h2>1. Ecological footprint</h2>
+
+<div class="definition">
+    An <strong>ecological footprint</strong> is the area of land and sea needed to supply what we use and take in our waste.
+</div>
+
+<p>Together, people use nature about <strong>1.7 times</strong> faster than the Earth can renew it. If everyone lived like people in the UK, we would need more than two Earths. If everyone lived like people in India, we would need less than one.</p>
+
+<h2>2. How does what we buy harm ecosystems?</h2>
+
+<table>
+    <tr><th>Product</th><th>What happens</th><th>Effect</th></tr>
+    <tr><td><strong>Palm oil</strong></td><td>It is in many foods and soaps. Most comes from Indonesia and Malaysia.</td><td>Rainforest is cleared. Orang-utans lose their home.</td></tr>
+    <tr><td><strong>Biofuel</strong></td><td>Crops such as maize are grown for fuel</td><td>Less land for food or forest</td></tr>
+    <tr><td><strong>Beef and soya</strong></td><td>Large farms spread into the Amazon</td><td>Trees are lost and carbon is released</td></tr>
+    <tr><td><strong>Fast fashion</strong></td><td>Clothes are worn only a few times</td><td>Cotton uses a lot of water. Dyes pollute rivers.</td></tr>
+</table>
+
+<h3>Agribusiness and food miles</h3>
+
+<div class="definition">
+    <strong>Agribusiness</strong> is farming on a very large scale, run by big companies.
+</div>
+
+<p>It produces cheap food. But it uses a lot of chemicals, water and fuel.</p>
+
+<div class="definition">
+    <strong>Food miles</strong> are the distance from where food is grown to where it is eaten.
+</div>
+
+<p>Food flown by plane has a high carbon cost. But distance is not the whole story. Tomatoes grown in a heated greenhouse in the UK can have a larger footprint than tomatoes brought by lorry from sunny Spain.</p>
+
+<h3>E-waste</h3>
+
+<p>The world threw away about <strong>62 million tonnes</strong> of electrical goods in 2022. Less than a quarter was properly recycled. Some is sent to poorer countries. Workers burn cables to get copper. The smoke and metals, such as lead, harm people and soil. Recycling also brings income, so a ban could cost people their jobs.</p>
+
+<h2>3. UK-Specific Impacts of Climate Change</h2>
+  <p>The UK is warming at a rate consistent with global trends. The UK Climate Change Risk Assessment (CCRA3, 2022) identifies urgent risks for the UK across multiple sectors.</p>
+
+  <h3>Flooding</h3>
+  <ul>
+    <li>The UK's wettest years on record include 2000 and 2012, and very wet years have become more frequent. Atmospheric rivers and more intense low-pressure systems are linked to climate change.</li>
+    <li><strong>Winter 2019–20 flooding</strong> — Storm Dennis and Storm Ciara brought record rainfall to Yorkshire, Derbyshire, and Wales; the Calder Valley (West Yorkshire) flooded again and rivers such as the Wye reached record levels. Thousands of homes flooded, with damage running to hundreds of millions of pounds.</li>
+    <li>The Environment Agency (2024) estimated about 6.3 million properties in England are in areas at risk of flooding from rivers, the sea or surface water, potentially rising to around 8 million by 2050.</li>
+    <li>Surface water flooding (sewers overwhelmed by intense rainfall) is a growing problem in urban areas — Storm Babet (2023) caused major river and surface water flooding in eastern Scotland (e.g. Brechin).</li>
+  </ul>
+
+  <h3>Heatwaves</h3>
+  <ul>
+    <li><strong>July 2022 heatwave</strong> — temperatures reached <strong>40.3°C at Coningsby, Lincolnshire</strong> — the first time 40°C was ever recorded in the UK. The previous record was 38.7°C (2019). The Met Office had never before issued a Red Heat Warning. Around 3,000 heat-associated deaths were estimated across the summer 2022 heatwaves in England.</li>
+    <li>UK infrastructure was ill-prepared: road surfaces buckled, railway lines warped (requiring speed restrictions), Luton Airport runway damaged. Schools were not equipped with adequate ventilation or shading.</li>
+    <li>Climate attribution studies suggest the July 2022 temperatures were made at least <strong>10 times more likely</strong> by human-caused climate change.</li>
+    <li>The Met Office projects that summers as hot as 2018 could be typical by the 2050s.</li>
+  </ul>
+
+  <h3>Agricultural Change</h3>
+  <ul>
+    <li><strong>Potential benefits (short term):</strong> Warmer temperatures extend the growing season by approximately 4–6 weeks for some crops. New crops becoming viable in southern England — maize, sunflowers, and certain wine grape varieties now grown commercially. The UK wine industry has expanded dramatically: over 900 vineyards, producing award-winning sparkling wines in Kent and Sussex.</li>
+    <li><strong>Risks:</strong> Increased summer drought threatens rain-fed agriculture, particularly in eastern England (already the driest region, receiving less rainfall than Jerusalem). Soil moisture deficits have increased since the 1970s. New pests and diseases moving northward (e.g. bluetongue virus, spread by midges — first reached the UK in 2007; the BTV-3 strain arrived in 2023). Apple orchards in Kent threatened by late spring frosts (warming winters mean trees lose frost-hardiness; late cold snaps then kill blossom).</li>
+    <li>Oilseed rape (canola) yields have declined as cabbage stem flea beetle infestations have worsened — partly linked to warmer winters that allow beetle populations to survive at higher densities.</li>
+  </ul>
+
+  <h3>Coastal Change</h3>
+  <ul>
+    <li>UK sea levels have risen by approximately <strong>10–20cm</strong> since 1900. Thames Estuary rising at 3.5mm/year (including land subsidence).</li>
+    <li>East Yorkshire's Holderness coast loses an average of <strong>2 metres per year</strong> to erosion — the fastest-eroding coastline in Europe. Villages including Skipsea and Atwick are at severe risk within decades. The village of Mappleton spent £2 million on rock groynes in 1991 to protect itself, but accelerated erosion of neighbouring unprotected coast resulted.</li>
+    <li>Managed retreat is increasingly recognised as necessary for low-value agricultural land along vulnerable coasts.</li>
+  </ul>
+
+  <h3>Biodiversity in the UK</h3>
+  <ul>
+    <li>Many UK species have shifted their ranges northward since the 1970s, tracking warming temperatures.</li>
+    <li>New species arriving: little egrets, ring-necked parakeets, and bee-eaters now breeding in the UK. Edible dormice spreading.</li>
+    <li>Species declining: mountain hares, capercaillie, dotterel, and other cold-adapted upland species losing habitat as snowfall decreases in Scottish Highlands. Puffin colonies threatened by sand eel decline (sand eels moving northward as waters warm, reducing food availability for puffins).</li>
+  </ul>
+
+<h2>4. Effects on a contrasting place: the Arctic</h2>
+
+<p>The Arctic has warmed about four times faster than the world average since 1979.</p>
+
+<table>
+    <tr><th>Effect</th><th>On people</th><th>On nature</th></tr>
+    <tr><td><strong>Less sea ice</strong></td><td>Hunting on thin ice is dangerous. New shipping routes open.</td><td>Polar bears and seals lose their hunting and resting places</td></tr>
+    <tr><td><strong>Thawing ground</strong></td><td>Roads, pipes and homes sink and crack</td><td>Methane escapes, so the world gets warmer</td></tr>
+    <tr><td><strong>Coastal erosion</strong></td><td>The people of Newtok in Alaska have had to move to a new village</td><td>Soil and birds' nesting places are lost</td></tr>
+</table>
+
+<h2>5. Individual Actions</h2>
+  <p>While global policy is essential, individual behaviour contributes to the problem and can be part of the solution. However, the relative impact of individual vs. systemic change is debated.</p>
+
+  <table>
+    <thead>
+      <tr><th>Individual Action</th><th>Carbon saving potential</th><th>Note</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Avoid one transatlantic flight (return)</td><td>~1.5–3 tonnes CO₂e</td><td>Aviation = ~2.5% of global CO₂ but ~3.5% including contrails/other effects; flying remains one of the highest-carbon individual activities</td></tr>
+      <tr><td>Switch to plant-based diet</td><td>~0.5–1.5 tonnes CO₂e/year</td><td>Beef is ~27kg CO₂e per kg; chicken is ~6.9kg CO₂e per kg; cutting beef significantly reduces footprint</td></tr>
+      <tr><td>Switch to electric vehicle</td><td>~1–2 tonnes CO₂e/year</td><td>Depends heavily on electricity grid carbon intensity; in UK grid (increasingly renewable), EVs now clearly lower-carbon over full lifecycle</td></tr>
+      <tr><td>Install home heat pump</td><td>~2–3 tonnes CO₂e/year</td><td>vs gas boiler; requires home insulation to be effective; upfront cost ~£10,000–15,000 (UK government grant available)</td></tr>
+      <tr><td>Reduce home energy use (insulation, LEDs)</td><td>~0.3–0.5 tonnes CO₂e/year</td><td>Plus significant financial savings; good home insulation can cut heating bills by 40–60%</td></tr>
+      <tr><td>Buy less (especially electronics, fast fashion)</td><td>Varies significantly</td><td>Production emissions often hidden in supply chains; fashion industry emits ~4% of global GHGs</td></tr>
+    </tbody>
+  </table>
+
+  <div class="definition">
+    <strong>Carbon footprint</strong> — the total amount of greenhouse gases generated by an individual's activities, expressed as CO₂ equivalent (CO₂e). UK average: ~10 tonnes CO₂e/year. Global sustainable level: ~2 tonnes CO₂e/year. USA average: ~14 tonnes CO₂e/year. Bangladesh average: ~0.5 tonnes CO₂e/year.
+  </div>
+
+  <p>Some critics argue that focusing on individual carbon footprints (a concept popularised by BP's 2004 advertising campaign) shifts responsibility from corporations and governments to individuals. Systemic change (policy, infrastructure, corporate regulation) is needed alongside individual action to achieve emissions reductions at the scale and speed required.</p>
+
+<h2>6. Mitigation Strategies</h2>
+  <div class="definition">
+    <strong>Mitigation</strong> — actions that reduce the amount of GHGs being emitted, or that increase carbon absorption (carbon sinks). Aims to slow or prevent climate change from worsening. Tackles the <em>cause</em> of climate change.
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Strategy</th><th>How it works</th><th>Example</th><th>Evaluation</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Renewable energy</td><td>Replaces fossil fuels with solar, wind, tidal, HEP — all low/zero carbon</td><td>Germany's Energiewende ("energy transition") — over half of electricity from renewables (2023); UK has Europe's largest offshore wind capacity; Costa Rica generates ~98% of its electricity from renewables in most years</td><td>+ Rapidly falling costs (solar down 89% since 2010); + no emissions during operation; − intermittent (wind/solar need backup or storage); − land use conflicts</td></tr>
+      <tr><td>Energy efficiency</td><td>Reduces energy demand through better insulation, LED lighting, efficient appliances, electric vehicles</td><td>EU energy efficiency directive; UK smart meter rollout; Norway: around 90% of new car sales were electric in 2024 — enabled by hydropower grid; Japan's Top Runner programme</td><td>+ Reduces demand (not just supply-side fix); + saves money long-term; − upfront costs high for consumers; − behaviour change needed</td></tr>
+      <tr><td>Carbon capture and storage (CCS)</td><td>Captures CO₂ from power station exhausts and stores underground (depleted oil/gas fields, saline aquifers)</td><td>Sleipner project (Norway) — stores 1 million tonnes CO₂/year under North Sea since 1996; Drax power station (UK) trialling bio-energy CCS (BECCS)</td><td>+ Can decarbonise fossil fuel use and industry; − expensive (~$50–100/tonne CO₂); − not yet at scale globally; − permanence of storage uncertain</td></tr>
+      <tr><td>Reforestation and afforestation</td><td>Planting trees and protecting forests to absorb CO₂; REDD+ scheme pays LICs to preserve forests</td><td>Great Green Wall (Africa) — 8,000km belt across Sahel; China's afforestation (66,000 km²/year); UK planting 30,000 hectares/year target</td><td>+ Natural and relatively cheap; + biodiversity co-benefits; − takes decades to mature; − forests can burn (releasing stored carbon); − land competition with food production</td></tr>
+      <tr><td>Nuclear power</td><td>Generates electricity with very low lifecycle carbon emissions (~12g CO₂/kWh vs. coal ~820g)</td><td>France: 70% of electricity from nuclear — one of Europe's lowest per capita electricity carbon footprints; UK building Hinkley Point C (Somerset)</td><td>+ Reliable baseload; + very low operational carbon; − nuclear waste storage (10,000+ years); − very high cost and long construction time; − public opposition after Fukushima (2011)</td></tr>
+      <tr><td>Carbon pricing</td><td>Carbon tax or cap-and-trade system makes emitting CO₂ more expensive, incentivising reduction</td><td>EU ETS (Emissions Trading System) — companies must buy permits to emit; UK ETS (since 2021); British Columbia Carbon Tax (Canada, 2008–2025, when the consumer tax was scrapped)</td><td>+ Economic incentive to reduce; + revenue can fund green investment; − political opposition; − carbon leakage (production moves to countries without pricing)</td></tr>
+    </tbody>
+  </table>
+
+<h2>7. International Responses and Agreements</h2>
+
+  <h3>Kyoto Protocol (1997)</h3>
+  <p>Adopted at COP3 in Kyoto, Japan. Entered into force in 2005 after Russia's ratification provided the required threshold.</p>
+  <ul>
+    <li><strong>Key provisions:</strong> The first legally binding international climate treaty. Set specific emission reduction targets for developed (Annex I) countries: an average of <strong>5.2% below 1990 levels</strong> by the commitment period 2008–2012. Created three "flexible mechanisms" — Emissions Trading, the Clean Development Mechanism (CDM), and Joint Implementation — to allow countries to meet targets cost-effectively.</li>
+    <li><strong>Strengths:</strong> First legally binding treaty; created an international framework; carbon markets (including the EU ETS) developed out of Kyoto mechanisms; some countries (EU) did meet targets.</li>
+    <li><strong>Weaknesses:</strong> USA signed but never ratified (Senate refused). Did not include developing nations (China, India, Brazil) — who argued their historical emissions were low and they had a right to develop. Canada withdrew in 2011. By the second commitment period (2012–2020), only 37 countries participated. Global emissions continued to rise throughout the Kyoto period. The Protocol is now widely viewed as having failed to address the scale of the problem.</li>
+  </ul>
+
+  <h3>Paris Agreement (2015)</h3>
+  <p>COP21, Paris, France. Adopted by <strong>196 parties</strong> — the most universally agreed international climate deal. Entered into force 4 November 2016.</p>
+  <ul>
+    <li><strong>Temperature target:</strong> Limit global warming to <strong>well below 2°C above pre-industrial levels</strong>, and pursue efforts to limit it to <strong>1.5°C</strong>. The 1.5°C target was a major diplomatic victory for small island states.</li>
+    <li><strong>Nationally Determined Contributions (NDCs):</strong> Each country sets its own emissions reduction pledges. NDCs must be submitted every five years and are expected to become progressively more ambitious ("ratchet mechanism"). NDCs are not legally binding — only the obligation to submit them is binding.</li>
+    <li><strong>Climate finance:</strong> Developed nations reaffirmed the commitment to mobilise $100 billion per year by 2020 to help LICs adapt and reduce emissions. At COP29 (Baku, 2024) a new goal of at least $300 billion a year by 2035 was agreed.</li>
+    <li><strong>Loss and Damage:</strong> Recognised the need to address climate impacts that exceed adaptation capacity, but the mechanism was limited.</li>
+    <li><strong>Strengths:</strong> Near-universal participation (195 signatories); regular review mechanism; 1.5°C ambition is meaningful; includes LICs in the framework; transparent reporting requirements.</li>
+    <li><strong>Weaknesses:</strong> NDCs are not legally binding; current collective pledges put the world on track for approximately <strong>2.5–3°C</strong> of warming, far exceeding the 1.5°C target (UNEP Emissions Gap Report 2023); climate finance target of $100bn often fell short; USA withdrew under President Trump (2017–2021), rejoined under Biden, and began withdrawing again in 2025; developing nations argue the burden is unfair given historical emissions.</li>
+  </ul>
+
+  <h3>COP26 — Glasgow (2021)</h3>
+  <ul>
+    <li><strong>Glasgow Climate Pact:</strong> Called for phasing down (not out) "unabated" coal power and phasing out "inefficient" fossil fuel subsidies — historic first mention of fossil fuels in a COP decision but language was weakened by India/China at the last moment.</li>
+    <li><strong>Deforestation pledge:</strong> Over 130 countries, covering 90% of world's forests, pledged to halt and reverse deforestation by 2030, backed by $19 billion in public and private funding.</li>
+    <li><strong>Global Methane Pledge:</strong> Over 100 countries pledged to reduce methane emissions 30% below 2020 levels by 2030 — significant given methane's high short-term warming potential.</li>
+    <li><strong>Finance:</strong> $130 trillion in private finance pledged via the Glasgow Financial Alliance for Net Zero (GFANZ) — though the quality and accountability of these pledges was widely questioned.</li>
+    <li><strong>NDC ratchet:</strong> Countries with insufficient NDCs asked to submit stronger plans by end of 2022 — compliance was mixed.</li>
+    <li><strong>Weaknesses:</strong> "Unabated coal" loophole allows continued use with CCS. Deforestation pledge not legally binding (a similar pledge in 2014 from New York had little effect). $100bn climate finance target was again not met. Loss and Damage fund not established (agreed at COP27, operationalised at COP28).</li>
+  </ul>
+
+  <h3>COP28 — Dubai (2023)</h3>
+  <ul>
+    <li>First agreement to explicitly mention "transitioning away from fossil fuels" — a historic first, though "phase-out" language was rejected by oil-producing states.</li>
+    <li><strong>Loss and Damage Fund</strong> formally established and operationalised — $700 million pledged in initial contributions (compared to estimated need of $400 billion per year).</li>
+    <li>Tripling of renewable energy capacity globally by 2030 agreed.</li>
+    <li>Hosted by the UAE (a major oil producer), with Sultan Al Jaber — the CEO of Abu Dhabi National Oil Company — as COP28 president, attracting significant controversy over conflict of interest.</li>
+  </ul>
+
+<h2>8. Why do people disagree?</h2>
+
+<table>
+    <tr><th>View</th><th>Values</th></tr>
+    <tr><td><strong>"Rich countries should act first."</strong></td><td>Fairness. They have put out most of the carbon in the past.</td></tr>
+    <tr><td><strong>"Everyone must act now."</strong></td><td>The future. NICs now put out a large share.</td></tr>
+    <tr><td><strong>"New technology will solve it."</strong></td><td>Growth and choice</td></tr>
+    <tr><td><strong>"We must buy less."</strong></td><td>Protecting nature</td></tr>
+</table>
+
+<div class="exam-tip">Link the shopper to the place. "People in the UK buy biscuits with palm oil, so forest is cleared in Indonesia."</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is an ecological footprint?</li>
+    <li>How can e-waste harm people?</li>
+    <li>Give two effects of climate change on the Arctic.</li>
+    <li>Is action by individuals or by governments more important? Give a reason.</li>
+</ul>
+
+</div>
+</body>
+</html>

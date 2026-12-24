@@ -1,0 +1,9 @@
+g What is a honeypot site? || A place that attracts very many visitors || A farm that produces honey for tourists || A place where no visitors are allowed || A car park on the edge of a large city
+g What is carrying capacity? || The number of visitors a place can take without harm || The weight that a footbridge can hold without breaking || The number of cars that can fit into one car park || The amount of soil that a river carries in a flood
+g Which of these is the highest mountain in Wales? || Yr Wyddfa (Snowdon) || Pen y Fan || Ben Nevis || Scafell Pike
+a Why are stone slabs laid on busy mountain paths? || Feet no longer wear away the soil and plants || Walkers slip more often and so go home sooner || Rain can soak into the slabs and feed the plants || Sheep use the slabs in place of the open hillside
+a How does a park-and-ride bus help a National Park? || Fewer cars use narrow roads and car parks || More cars can reach the top of the mountain || More visitors stay at home during the summer || Fewer people have to pay to enter the park
+r A path is closed for a year so that plants can grow back. What is a likely problem? || Walkers may wear a new path beside the old one || Plants may never grow where people have walked || Rain may stop falling on that side of the hill || Farmers may have to move their fields to the town
+wa 4 Explain how one honeypot site in the UK is managed. || Names a site, such as Yr Wyddfa in Eryri; paths are rebuilt with local stone, so there is less erosion; a bus service and parking that is booked in advance reduce traffic; signs and wardens tell visitors how to behave
+c What is a honeypot site? ~~ A place that attracts so many visitors that it can be damaged, such as Yr Wyddfa.
+c What is carrying capacity? ~~ The number of visitors that a place can take before it is harmed.

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 1.2 — River Landforms and Processes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 River Landforms and Processes</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how river processes make landforms, and why some landforms change faster than others. These notes use examples from the River Tees in north-east England.</p>
+
+<h2>1. River Processes</h2>
+
+  <h3>Erosion</h3>
+
+  <div class="definition">
+    <strong>Hydraulic Action:</strong> The force of flowing water pushing into cracks and joints in the river bed and banks. The pressure compresses air, weakens rock, and can dislodge large blocks. Most effective during floods.
+  </div>
+  <div class="definition">
+    <strong>Abrasion (Corrasion):</strong> The load carried by the river (pebbles, sand) acts like sandpaper, scraping and grinding the bed and banks. Responsible for vertical and lateral erosion; creates smooth, polished channels.
+  </div>
+  <div class="definition">
+    <strong>Attrition:</strong> Particles of load collide with each other, becoming progressively smaller, rounder, and smoother as they travel downstream. Explains why large angular boulders near the source become small, round pebbles near the mouth.
+  </div>
+  <div class="definition">
+    <strong>Corrosion (Solution):</strong> Slightly acidic river water chemically dissolves soluble minerals (e.g., calcium carbonate in limestone). The dissolved material is carried in solution. Example: limestone karst landscapes.
+  </div>
+
+  <p>Rivers also erode in different directions: <strong>vertical erosion</strong> (downward, deepening the channel — dominant in upper course) and <strong>lateral erosion</strong> (sideways, widening the channel — dominant in middle and lower course).</p>
+
+  <h3>Transportation</h3>
+
+  <table>
+    <thead>
+      <tr><th>Process</th><th>Sediment type</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Traction</strong></td><td>Boulders, cobbles</td><td>Largest material rolled along the river bed by the current</td></tr>
+      <tr><td><strong>Saltation</strong></td><td>Pebbles, coarse sand</td><td>Bounced along the bed in a series of hops</td></tr>
+      <tr><td><strong>Suspension</strong></td><td>Fine silt, clay</td><td>Carried within the water column; gives rivers brown colour after heavy rain</td></tr>
+      <tr><td><strong>Solution</strong></td><td>Dissolved minerals</td><td>Carried invisibly in the water; always in transport regardless of velocity</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Deposition</h3>
+  <p>Deposition occurs when a river loses <strong>energy</strong> (velocity decreases) and can no longer carry its load. This happens when: gradient decreases (entering a flood plain), discharge falls (drought, abstraction), the river meets the sea (loses velocity), or on the inside of meander bends (reduced velocity). The largest/heaviest material is deposited first.</p>
+
+<h2>2. The Long Profile and Changes Downstream</h2>
+
+  <p>The <strong>long profile</strong> of a river is a cross-section from source to mouth, showing how gradient changes. Near the source, the gradient is steep; by the lower course, it has almost flattened out, forming a smooth concave curve called the <strong>graded profile</strong>.</p>
+
+  <div class="diagram-wrap">
+    
+    <svg width="660" height="250" viewBox="0 0 660 250" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;font-family:inherit;">
+      <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#374151"/></marker>
+      </defs>
+      
+      <line x1="50" y1="20" x2="50" y2="210" stroke="#374151" stroke-width="1.5"/>
+      <line x1="50" y1="210" x2="640" y2="210" stroke="#374151" stroke-width="1.5"/>
+      <text x="25" y="120" text-anchor="middle" font-size="11" fill="#374151" transform="rotate(-90 25 120)">Altitude (height)</text>
+      <text x="345" y="230" text-anchor="middle" font-size="11" fill="#374151">Distance from source</text>
+      
+      <path d="M55,25 Q80,30 120,55 Q180,95 260,140 Q360,175 480,195 Q570,205 630,208" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+      
+      <text x="100" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">UPPER COURSE</text>
+      <line x1="100" y1="53" x2="100" y2="65" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2,2"/>
+      <text x="340" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">MIDDLE COURSE</text>
+      <line x1="340" y1="158" x2="340" y2="168" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2,2"/>
+      <text x="565" y="192" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">LOWER COURSE</text>
+      
+      <line x1="130" y1="48" x2="130" y2="65" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="135" y="62" font-size="9" fill="#1d4ed8">Waterfall</text>
+      
+      <circle cx="55" cy="25" r="4" fill="#1d4ed8"/>
+      <text x="58" y="22" font-size="10" fill="#1e3a5f">Source</text>
+      
+      <circle cx="630" cy="208" r="4" fill="#0ea5e9"/>
+      <text x="600" y="222" font-size="10" fill="#1e3a5f">Mouth</text>
+      
+      <text x="85" y="175" font-size="9" fill="#374151">Steep gradient</text>
+      <text x="85" y="186" font-size="9" fill="#374151">V-shaped valley</text>
+      <text x="85" y="197" font-size="9" fill="#374151">Large angular load</text>
+      <text x="305" y="185" font-size="9" fill="#374151">Moderate gradient</text>
+      <text x="305" y="196" font-size="9" fill="#374151">Meanders develop</text>
+      <text x="490" y="200" font-size="9" fill="#374151">Gentle gradient</text>
+      <text x="490" y="212" font-size="9" fill="#374151">Wide floodplain</text>
+    </svg>
+    <p class="diagram-caption">Fig 2.2 — River long profile (concave shape) showing upper, middle, and lower course characteristics</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Variable</th><th>Upper Course</th><th>Middle Course</th><th>Lower Course</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Gradient</td><td>Steep</td><td>Moderate</td><td>Gentle/flat</td></tr>
+      <tr><td>Velocity</td><td>Low (high friction)</td><td>Increasing</td><td>Fastest overall</td></tr>
+      <tr><td>Discharge</td><td>Lowest</td><td>Increasing (tributaries)</td><td>Highest</td></tr>
+      <tr><td>Channel width</td><td>Narrow</td><td>Wider</td><td>Widest</td></tr>
+      <tr><td>Channel depth</td><td>Shallow</td><td>Deeper</td><td>Deepest</td></tr>
+      <tr><td>Load size</td><td>Large, angular boulders</td><td>Pebbles, gravels</td><td>Fine sand, silt</td></tr>
+      <tr><td>Dominant erosion</td><td>Vertical (deepening)</td><td>Lateral (widening)</td><td>Lateral (very wide)</td></tr>
+      <tr><td>Valley shape</td><td>V-shaped, narrow</td><td>Wider, flatter floor</td><td>Broad, flat floodplain</td></tr>
+    </tbody>
+  </table>
+
+<h2>3. Upper Course Landforms</h2>
+
+  <h3>V-Shaped Valleys and Interlocking Spurs</h3>
+  <p>In the upper course, the river mainly erodes <strong>vertically</strong>, cutting downward into the bedrock. The valley sides are steep because:</p>
+  <ul>
+    <li>Rainwater washes material off steep valley sides (mass movement and surface wash)</li>
+    <li>The valley floor is narrow — little lateral erosion</li>
+    <li>Weathering (freeze-thaw) loosens material on the valley sides which falls into the river</li>
+  </ul>
+  <p>The resulting valley has a classic <strong>V-shape</strong>. The river winds around resistant spurs of rock, which jut into the valley from alternate sides — these are called <strong>interlocking spurs</strong>.</p>
+
+  <div class="diagram-wrap">
+    
+    <svg width="500" height="200" viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;font-family:inherit;">
+      
+      <polygon points="50,20 250,170 450,20" fill="none" stroke="#374151" stroke-width="2"/>
+      
+      <polygon points="50,20 250,170 450,20 500,20 500,0 0,0" fill="#d1d5db" opacity="0.6"/>
+      
+      <ellipse cx="250" cy="167" rx="20" ry="6" fill="#bfdbfe"/>
+      <text x="250" y="170" text-anchor="middle" font-size="10" fill="#1d4ed8">River</text>
+      
+      <text x="100" y="90" text-anchor="middle" font-size="11" fill="#374151">Steep</text>
+      <text x="100" y="103" text-anchor="middle" font-size="11" fill="#374151">valley</text>
+      <text x="100" y="116" text-anchor="middle" font-size="11" fill="#374151">sides</text>
+      <text x="400" y="90" text-anchor="middle" font-size="11" fill="#374151">Steep</text>
+      <text x="400" y="103" text-anchor="middle" font-size="11" fill="#374151">valley</text>
+      <text x="400" y="116" text-anchor="middle" font-size="11" fill="#374151">sides</text>
+      
+      <line x1="130" y1="60" x2="195" y2="115" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#rarrow)"/>
+      <defs><marker id="rarrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#dc2626"/></marker></defs>
+      <text x="115" y="55" font-size="9" fill="#dc2626">Weathered</text>
+      <text x="115" y="65" font-size="9" fill="#dc2626">material</text>
+      
+      <line x1="250" y1="110" x2="250" y2="155" stroke="#1d4ed8" stroke-width="2" marker-end="url(#barrow2)"/>
+      <defs><marker id="barrow2" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#1d4ed8"/></marker></defs>
+      <text x="257" y="135" font-size="9" fill="#1d4ed8">Vertical</text>
+      <text x="257" y="145" font-size="9" fill="#1d4ed8">erosion</text>
+    </svg>
+    <p class="diagram-caption">Fig 2.3 — V-shaped valley cross-section: vertical erosion by river + weathering of valley sides</p>
+  </div>
+
+  <h3>Waterfalls and Gorges</h3>
+  <p>Waterfalls form where a river crosses a band of <strong>resistant rock</strong> overlying softer rock. The sequence of formation:</p>
+  <ol>
+    <li>The river flows over the hard rock cap; beneath, softer rock erodes faster by hydraulic action and abrasion</li>
+    <li>A <strong>plunge pool</strong> forms at the base where the falling water churns the rock</li>
+    <li>The hard cap rock is undercut and becomes unsupported; eventually it collapses</li>
+    <li>The waterfall retreats upstream, leaving a steep-sided <strong>gorge</strong> in its wake</li>
+  </ol>
+
+  <div class="diagram-wrap">
+    
+    <svg width="560" height="220" viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;font-family:inherit;">
+      <defs>
+        <marker id="bluearrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#1d4ed8"/></marker>
+      </defs>
+      
+      <rect x="20" y="30" width="240" height="28" fill="#6b7280" rx="3"/>
+      <text x="140" y="48" text-anchor="middle" font-size="10" fill="white" font-weight="600">Hard cap rock (resistant)</text>
+      
+      <rect x="20" y="58" width="240" height="55" fill="#d1d5db" rx="0"/>
+      <text x="140" y="90" text-anchor="middle" font-size="10" fill="#374151">Soft rock (erodes faster)</text>
+      
+      <rect x="20" y="30" width="25" height="160" fill="#9ca3af" opacity="0.7"/>
+      
+      <rect x="45" y="40" width="175" height="10" fill="#bfdbfe"/>
+      
+      <rect x="260" y="58" width="12" height="100" fill="#93c5fd" opacity="0.8"/>
+      
+      <ellipse cx="285" cy="165" rx="40" ry="15" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+      <text x="285" y="183" text-anchor="middle" font-size="9" fill="#1d4ed8">Plunge pool</text>
+      
+      <path d="M260,100 Q245,112 260,130" fill="#bfdbfe" opacity="0.5" stroke="#1d4ed8" stroke-width="1"/>
+      <text x="225" y="115" font-size="9" fill="#1d4ed8">Undercut</text>
+      
+      <line x1="260" y1="58" x2="260" y2="68" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <text x="200" y="62" font-size="9" fill="#dc2626">Collapse</text>
+      
+      <line x1="255" y1="45" x2="210" y2="45" stroke="#7c3aed" stroke-width="2" marker-end="url(#parrow2)"/>
+      <defs><marker id="parrow2" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#7c3aed"/></marker></defs>
+      <text x="225" y="40" font-size="9" fill="#7c3aed">Retreat upstream</text>
+      
+      <text x="430" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">Gorge (after retreat)</text>
+      <polygon points="340,30 430,200 520,30" fill="none" stroke="#374151" stroke-width="2"/>
+      <polygon points="340,30 430,200 520,30 560,30 560,0 300,0" fill="#9ca3af" opacity="0.5"/>
+      <rect x="418" y="194" width="24" height="8" fill="#bfdbfe" rx="2"/>
+      <text x="430" y="215" text-anchor="middle" font-size="10" fill="#1d4ed8">River in gorge</text>
+    </svg>
+    <p class="diagram-caption">Fig 2.4 — Waterfall formation and retreat, leaving a gorge. Example: High Force, River Tees, County Durham</p>
+  </div>
+
+  <p><strong>Example:</strong> High Force, River Tees — often described as England's largest waterfall by volume. Hard Whin Sill dolerite overlies softer Carboniferous limestone; the waterfall has retreated ~700 m to form a gorge.</p>
+
+<h2>4. Small features you should know</h2>
+
+<table>
+    <tr><th>Feature</th><th>What it is</th><th>How it forms</th></tr>
+    <tr><td><strong>Plunge pool</strong></td><td>A deep pool below a waterfall</td><td>Falling water and swirling rocks wear away the bed</td></tr>
+    <tr><td><strong>Pothole</strong></td><td>A round hole in the river bed</td><td>Stones trapped in a hollow are spun round by the current</td></tr>
+    <tr><td><strong>River cliff</strong></td><td>A steep bank on the outside of a meander</td><td>Fast water undercuts the bank</td></tr>
+    <tr><td><strong>Slip-off slope</strong></td><td>A gentle bank on the inside of a meander</td><td>Slow water drops sand and gravel</td></tr>
+</table>
+
+<h2>5. Middle Course Landforms</h2>
+
+  <h3>Meanders</h3>
+  <p>As the river enters the middle course, the valley widens and the river begins to swing in wide bends called <strong>meanders</strong>. They develop because of differences in velocity across the channel:</p>
+  <ul>
+    <li>On the <strong>outer bend</strong> — faster flow (greater centrifugal force), erosion by abrasion and hydraulic action creates a steep <strong>river cliff</strong> (cut bank)</li>
+    <li>On the <strong>inner bend</strong> — slower flow, deposition builds up a <strong>slip-off slope</strong> (point bar) of sand and gravel</li>
+    <li>A secondary <strong>helical (corkscrew) flow</strong> called <strong>helicoidal flow</strong> moves water and sediment from the outer bank to the inner bend, enhancing the asymmetric shape</li>
+  </ul>
+
+  <div class="diagram-wrap">
+    
+    <svg width="660" height="280" viewBox="0 0 660 280" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;font-family:inherit;">
+      <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#1d4ed8"/></marker>
+      </defs>
+      
+      <text x="200" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">PLAN VIEW</text>
+      
+      <path d="M20,80 Q80,40 160,80 Q240,120 320,80 Q400,40 480,80 Q560,120 640,80" stroke="#1d4ed8" stroke-width="22" fill="none" stroke-linecap="round" opacity="0.25"/>
+      <path d="M20,80 Q80,40 160,80 Q240,120 320,80 Q400,40 480,80 Q560,120 640,80" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+      
+      <text x="85" y="38" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="700">EROSION</text>
+      <text x="85" y="48" text-anchor="middle" font-size="9" fill="#dc2626">(outer bend)</text>
+      <text x="335" y="38" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="700">EROSION</text>
+      <text x="490" y="38" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="700">EROSION</text>
+      
+      <text x="170" y="115" text-anchor="middle" font-size="9" fill="#15803d" font-weight="700">DEPOSITION</text>
+      <text x="170" y="125" text-anchor="middle" font-size="9" fill="#15803d">(inner bend)</text>
+      <text x="400" y="115" text-anchor="middle" font-size="9" fill="#15803d" font-weight="700">DEPOSITION</text>
+      <text x="570" y="115" text-anchor="middle" font-size="9" fill="#15803d" font-weight="700">DEPOSITION</text>
+      
+      <line x1="75" y1="50" x2="90" y2="60" stroke="#dc2626" stroke-width="2"/>
+      <line x1="310" y1="50" x2="325" y2="60" stroke="#dc2626" stroke-width="2"/>
+      
+      <line x1="0" y1="145" x2="660" y2="145" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+      
+      <text x="200" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">CROSS-SECTION (at one meander bend)</text>
+      
+      
+      <path d="M80,270 Q130,255 220,245 Q310,235 380,245 Q430,252 470,260 Q490,263 490,270" stroke="#92400e" stroke-width="2" fill="none"/>
+      
+      <path d="M80,270 Q200,240 380,250 Q440,256 490,270 L490,278 L80,278 Z" fill="#bfdbfe" opacity="0.6"/>
+      
+      <line x1="80" y1="228" x2="80" y2="278" stroke="#dc2626" stroke-width="3"/>
+      <text x="55" y="225" font-size="9" fill="#dc2626">River cliff</text>
+      <text x="55" y="235" font-size="9" fill="#dc2626">(outer bank)</text>
+      
+      <path d="M490,270 Q520,265 550,260 Q580,256 620,255" stroke="#15803d" stroke-width="2"/>
+      <text x="540" y="250" font-size="9" fill="#15803d">Slip-off slope</text>
+      <text x="540" y="260" font-size="9" fill="#15803d">(inner bank)</text>
+      
+      <line x1="100" y1="260" x2="200" y2="250" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+      <text x="105" y="255" font-size="8" fill="#1d4ed8">Fast</text>
+      
+      <text x="480" y="258" font-size="8" fill="#15803d">Slow</text>
+    </svg>
+    <p class="diagram-caption">Fig 2.5 — Meander plan view (top) and cross-section (bottom) showing river cliff on outer bank and slip-off slope on inner bank</p>
+  </div>
+
+<h2>6. Lower Course Landforms</h2>
+
+  <h3>Ox-bow Lakes</h3>
+  <p>Ox-bow lakes form from meanders through a 4-stage process:</p>
+  <ol>
+    <li>The meander bends become increasingly tight (tortuous) as erosion continues on outer bends</li>
+    <li>During a flood, the river cuts through the narrow neck of land between two adjacent meander bends (the shortest route)</li>
+    <li>The river straightens, depositing sediment (alluvium) at both ends of the old meander loop</li>
+    <li>The abandoned meander bend is cut off, forming a horseshoe-shaped <strong>ox-bow lake</strong></li>
+    <li>Over time, the ox-bow dries up, leaving a curved <strong>meander scar</strong></li>
+  </ol>
+
+  <div class="diagram-wrap">
+    
+    <svg width="660" height="160" viewBox="0 0 660 160" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;font-family:inherit;">
+      
+      <text x="82" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a5f">Stage 1</text>
+      <path d="M10,80 Q40,30 82,40 Q124,50 124,80 Q124,110 82,120 Q40,130 10,80" stroke="#1d4ed8" stroke-width="12" fill="none" opacity="0.2" stroke-linecap="round"/>
+      <path d="M10,80 Q40,30 82,40 Q124,50 124,80 Q124,110 82,120 Q40,130 10,80" stroke="#1d4ed8" stroke-width="2.5" fill="none"/>
+      <text x="82" y="82" text-anchor="middle" font-size="8" fill="#374151">Narrow neck</text>
+
+      
+      <text x="245" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a5f">Stage 2</text>
+      <path d="M170,80 Q200,30 245,40 Q290,50 290,80 Q290,110 245,120 Q200,130 170,80" stroke="#1d4ed8" stroke-width="2.5" fill="none" stroke-dasharray="4,2"/>
+      <line x1="218" y1="58" x2="272" y2="58" stroke="#1d4ed8" stroke-width="4"/>
+      <text x="245" y="52" text-anchor="middle" font-size="8" fill="#dc2626">Cuts through!</text>
+
+      
+      <text x="415" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a5f">Stage 3</text>
+      <line x1="340" y1="58" x2="490" y2="58" stroke="#1d4ed8" stroke-width="4"/>
+      <path d="M370,58 Q370,90 415,115 Q460,130 460,58" stroke="#94a3b8" stroke-width="1.5" fill="#bfdbfe" opacity="0.6"/>
+      <text x="415" y="95" text-anchor="middle" font-size="8" fill="#1d4ed8">Cut off loop</text>
+
+      
+      <text x="580" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a5f">Stage 4</text>
+      <line x1="520" y1="58" x2="640" y2="58" stroke="#1d4ed8" stroke-width="4"/>
+      <path d="M540,58 Q540,90 580,115 Q620,130 620,58" stroke="#94a3b8" stroke-width="1.5" fill="#bfdbfe" opacity="0.8"/>
+      <text x="580" y="95" text-anchor="middle" font-size="8" fill="#1d4ed8">Ox-bow lake</text>
+      <text x="580" y="107" text-anchor="middle" font-size="8" fill="#6b7280">(dries to scar)</text>
+    </svg>
+    <p class="diagram-caption">Fig 2.6 — Four-stage formation of an ox-bow lake from a meander</p>
+  </div>
+
+  <h3>Flood Plains</h3>
+  <p>A <strong>flood plain</strong> is the flat, low-lying area either side of the river channel, formed by repeated flooding and lateral erosion. During floods, the river overtops its banks and velocity drops immediately — sediment (alluvium) is deposited across the flood plain, gradually building it up. Flood plains are the most fertile agricultural land due to mineral-rich alluvium.</p>
+
+  <h3>Levées</h3>
+  <p>Natural embankments alongside river channels. During floods, coarsest sediment is deposited immediately adjacent to the channel (as velocity falls sharply at the bank). Over many flood events, these deposits build up to form <strong>levées</strong>. They may raise the channel above the level of the surrounding flood plain. When levées breach (break), flooding can be catastrophic (e.g., Yellow River, China; Mississippi, USA).</p>
+
+<h2>7. Example of a UK River Valley — The River Tees</h2>
+  <p>You need to study a named UK river landscape and to identify its major landforms of erosion and deposition. The <strong>River Tees</strong> rises at Cross Fell in the Pennines (about 893 m) and flows around 137 km east to the North Sea at Middlesbrough.</p>
+  <table>
+    <thead><tr><th>Course</th><th>Landforms</th><th>Detail</th></tr></thead>
+    <tbody>
+      <tr><td>Upper course</td><td>V-shaped valley, interlocking spurs, waterfalls and gorge</td><td><strong>High Force</strong> (21 m) — the river falls over hard Whin Sill dolerite lying above softer limestone and shale. Undercutting and collapse have made the waterfall retreat upstream, leaving a gorge about 700 m long.</td></tr>
+      <tr><td>Middle course</td><td>Meanders, river cliffs, slip-off slopes</td><td>Near Barnard Castle and Yarm, the valley widens and the river meanders across a flat floor.</td></tr>
+      <tr><td>Lower course</td><td>Large meanders, ox-bow lakes, floodplain, levees, estuary</td><td>Large meanders near Stockton-on-Tees; ox-bow lakes form as necks are cut through; the Tees estuary at Teesmouth has mudflats and salt marsh, an important wildlife habitat.</td></tr>
+    </tbody>
+  </table>
+
+<h2>8. Why do rates of change vary?</h2>
+
+<p>Some landforms change in hours. Others take thousands of years.</p>
+
+<table>
+    <tr><th>Factor</th><th>How it changes the rate</th></tr>
+    <tr><td><strong>Geology</strong></td><td>Soft clay banks wear away quickly. Hard rock, such as the whinstone at High Force, resists.</td></tr>
+    <tr><td><strong>Climate</strong></td><td>More rain means more water and more energy. Frost breaks rock on valley sides.</td></tr>
+    <tr><td><strong>Extreme storms</strong></td><td>One flood can move huge boulders or cut through the neck of a meander.</td></tr>
+    <tr><td><strong>Human activity</strong></td><td>Dams hold back water and sediment. Concrete banks stop a river from moving sideways.</td></tr>
+</table>
+
+<h3>Linking the factors</h3>
+
+<p>Most erosion happens in a few days of high flow each year. A storm does most where the rock is soft. Where a dam controls the flow, as at Cow Green on the upper Tees, large floods happen less often.</p>
+
+<div class="exam-tip">If a question asks you to assess the factors, say which matters most in your example and why.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name four types of river erosion.</li>
+    <li>How does a waterfall retreat?</li>
+    <li>What is the difference between a river cliff and a slip-off slope?</li>
+    <li>Give one reason why two meanders may move at different speeds.</li>
+</ul>
+
+</div>
+</body>
+</html>

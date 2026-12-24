@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 4.1 — Vulnerable Coastlines</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Vulnerable Coastlines</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is an <strong>option</strong> topic. You need to know why some coastal communities are at risk from erosion and flooding, and how climate change adds to the risk. Your school will choose this theme or the one on tectonic hazards.</p>
+
+<div class="definition">
+    <strong>Vulnerability</strong> means how likely people are to be harmed by a hazard, and how hard it is for them to recover.
+</div>
+
+<h2>1. Physical factors</h2>
+
+<table>
+    <tr><th>Factor</th><th>Why it adds to the risk</th></tr>
+    <tr><td><strong>Soft rock</strong></td><td>Sand and clay cliffs slump, above all after heavy rain</td></tr>
+    <tr><td><strong>Low land</strong></td><td>Sea water can spread a long way inland</td></tr>
+    <tr><td><strong>Long fetch</strong></td><td>Wind blows over a long distance and makes powerful waves</td></tr>
+    <tr><td><strong>Narrow beach</strong></td><td>Waves reach the cliff with more energy</td></tr>
+    <tr><td><strong>Shape of the sea</strong></td><td>The southern North Sea is narrow and shallow, so surges pile up</td></tr>
+    <tr><td><strong>Sinking land</strong></td><td>South-east England is slowly sinking. Deltas sink too.</td></tr>
+</table>
+
+<h2>2. Storm surges</h2>
+
+<div class="definition">
+    A <strong>storm surge</strong> is a rise in sea level during a storm.
+</div>
+
+<ol>
+    <li>A deep area of low pressure moves over the sea. The air presses down less, so the water rises. A fall of 1 millibar raises the sea by about 1 cm.</li>
+    <li>Strong winds push water towards the coast.</li>
+    <li>The water piles up where the sea is narrow or shallow.</li>
+    <li>If this happens at <strong>high tide</strong>, water can pour over walls and flood the land.</li>
+</ol>
+
+<h2>3. Human factors</h2>
+
+<ul>
+    <li><strong>Wealth:</strong> poor families often live in weak homes and have no insurance.</li>
+    <li><strong>Population:</strong> more people on the coast means that more are at risk.</li>
+    <li><strong>Warnings:</strong> forecasts and phone alerts give people time to leave.</li>
+    <li><strong>Age and health:</strong> older or ill people find it harder to escape.</li>
+    <li><strong>Work:</strong> fishing and farming families may lose their homes and their income together.</li>
+    <li><strong>Building work:</strong> groynes and harbours can cut off sand from the next village.</li>
+</ul>
+
+<h2>4. The North Sea coast of England</h2>
+
+<table>
+    <tr><th></th><th>Surge of 1953</th><th>Surge of 2013</th></tr>
+    <tr><td><strong>Warning</strong></td><td>Almost none. It came at night.</td><td>Forecast days ahead</td></tr>
+    <tr><td><strong>Deaths</strong></td><td>307 in England</td><td>2 in the UK</td></tr>
+    <tr><td><strong>Homes flooded</strong></td><td>About 24,000</td><td>About 2,800</td></tr>
+    <tr><td><strong>Why?</strong></td><td>Weak walls and no warning system</td><td>Stronger walls, the Thames Barrier and alerts</td></tr>
+</table>
+
+<p>The water in 2013 was as high as in 1953 in many places. This shows how much <strong>defences and warnings</strong> matter.</p>
+
+<h3>Happisburgh, Norfolk</h3>
+
+<p>The cliffs are soft sand and clay. Wooden defences built after 1953 fell apart. More than 30 homes have been lost since the 1990s. People could not insure their homes against erosion, and prices fell. Some families felt that they had been left with nothing.</p>
+
+<h2>5. Bangladesh</h2>
+
+<p>Bangladesh is a lower-income country on a huge, low delta.</p>
+
+<ul>
+    <li>Much of the coast is only a few metres above the sea.</li>
+    <li>Tens of millions of people live near it. Many farm or fish.</li>
+    <li>Strong cyclones move up the Bay of Bengal. The bay gets narrower, so surges get higher.</li>
+    <li>The cyclone of 1970 killed at least 300,000 people.</li>
+    <li>Today there are thousands of shelters and a volunteer warning system. Cyclone Mocha in 2023 was very strong, but few people died.</li>
+</ul>
+
+<h2>6. How do places at different levels of development compare?</h2>
+
+<table>
+    <tr><th></th><th>HIC, such as the UK</th><th>LIC or NIC, such as Bangladesh</th></tr>
+    <tr><td><strong>Main loss</strong></td><td>Money and property</td><td>Lives, homes, food and income</td></tr>
+    <tr><td><strong>Defence</strong></td><td>Walls, barriers, insurance</td><td>Shelters, earth banks, mangroves</td></tr>
+    <tr><td><strong>Recovery</strong></td><td>Often months</td><td>Often years</td></tr>
+</table>
+
+<h2>7. Climate Change and Coastal Communities</h2>
+  <p>You need to know the potential impacts of climate change on coastal communities in <strong>at least two countries at different levels of development</strong>, and the management challenges that arise from sea level rise and more frequent storms. The physical processes are the same everywhere; what differs is the capacity to respond.</p>
+
+  <h3>The Physical Changes</h3>
+  <ul>
+    <li><strong>Rising mean sea level</strong> from thermal expansion of warming ocean water and from melting land ice, which raises the baseline on which every tide and surge sits.</li>
+    <li><strong>More frequent and more intense storms</strong>, raising both wave energy and storm surge heights.</li>
+    <li><strong>Coastal squeeze</strong> — where a fixed defence meets a rising sea, the intertidal zone in front of it is progressively drowned, so beaches and salt marshes that once absorbed wave energy disappear and the defence takes the full force.</li>
+    <li><strong>Saltwater intrusion</strong> into groundwater and soils, which damages farmland and drinking water supplies well inland of any visible flooding.</li>
+  </ul>
+
+  <div class="case-study">
+    <strong>Higher Income Country — The United Kingdom</strong>
+    <p><strong>Exposure:</strong> Large populations and high-value infrastructure sit on low-lying coasts and estuaries — the Thames estuary, the Humber, the Somerset Levels, the Fylde coast, parts of the North Wales coast.</p>
+    <p><strong>Impacts:</strong> More frequent overtopping of existing defences; accelerating cliff retreat on soft coasts such as Holderness; loss of salt marsh to coastal squeeze; properties in "no active intervention" areas becoming uninsurable and unsellable.</p>
+    <p><strong>Capacity to respond:</strong> High. The UK has the money, engineering capacity and institutions — Environment Agency, Natural Resources Wales, SMPs — to plan decades ahead. The Thames Barrier protects central London, and Medmerry shows that managed realignment can be delivered where the case is accepted.</p>
+    <p><strong>The management challenge:</strong> Not technical but political and financial. Cost–benefit rules mean some communities will not be defended, and there is no settled mechanism for compensating them. Fairbourne in Gwynedd is the clearest illustration. The challenge is deciding <em>who is not protected</em> and what is owed to them.</p>
+  </div>
+
+  <div class="case-study">
+    <strong>Lower Income Country — Bangladesh</strong>
+    <p><strong>Exposure:</strong> Bangladesh sits on the Ganges–Brahmaputra–Meghna delta, much of it only a few metres above sea level, with a very densely populated coastal belt and an economy heavily dependent on agriculture and fishing. It lies at the head of the Bay of Bengal, whose funnel shape amplifies cyclone storm surges.</p>
+    <p><strong>Impacts:</strong> Rising seas combined with more intense cyclones are shortening the return period of extreme storm-tide events, so what was a rare event becomes a regular one. Saltwater intrusion is the slower and in some ways more damaging change: more than 20 million people in the south-west face health risks from excessive salt in food and water, and the Bangladesh Water Development Board reported an 8–12% rise in salinity in parts of Satkhira and Khulna between 2024 and 2025, shrinking the area of usable arable land. The result is loss of rice yields, switching to shrimp farming which itself raises salinity, and migration towards Dhaka.</p>
+    <p><strong>Capacity to respond:</strong> Limited financially, but Bangladesh has developed one of the most effective disaster preparedness systems in the world for its income level: around 123 coastal polders (embanked areas), a well-drilled cyclone early warning and evacuation network with community volunteers, and more than 2,400 multi-purpose cyclone shelters, with government assessments calling for several thousand more. Deaths from cyclones have fallen by orders of magnitude since the 1970s as a direct result.</p>
+    <p><strong>The management challenge:</strong> Protecting lives has largely worked; protecting <em>livelihoods</em> has not. Evacuation saves people from a storm but does nothing about salinised soil or a lost harvest, and the country has little capacity to fund permanent defences along the whole delta. Bangladesh also contributes a negligible share of global emissions, which is why it is central to international arguments over climate finance and loss and damage.</p>
+  </div>
+
+  <div class="exam-tip">
+    <strong>Comparing Two Countries:</strong> Do not simply say the LIC suffers more. The sharper comparison is that the UK can afford almost any defence it chooses but struggles to decide who goes undefended, while Bangladesh has solved the warning and evacuation problem brilliantly on a small budget but cannot afford to protect the land itself. Level of development changes <em>which</em> part of the problem is hard, not just how hard it is.
+  </div>
+
+<h2>8. Climate change and vulnerability</h2>
+
+<ul>
+    <li><strong>Sea level is rising.</strong> Water expands as it warms, and ice on land melts.</li>
+    <li>A surge starts from a higher level, so smaller storms can cause floods.</li>
+    <li>Storms can bring more rain. Wet cliffs then slump more often.</li>
+    <li><strong>Salt</strong> gets into soil and wells. Crops fail, and people have less safe water.</li>
+    <li><strong>Small Island States</strong>, such as the Maldives and Tuvalu, are most at risk. Most of their land is only a metre or two above the sea.</li>
+</ul>
+
+<div class="exam-tip">Use both kinds of factor. "The land is low" is physical. "People cannot afford strong homes" is human. The best answers link the two.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What two things cause a storm surge?</li>
+    <li>Why were there fewer deaths in 2013 than in 1953?</li>
+    <li>Give three reasons why coastal Bangladesh is vulnerable.</li>
+    <li>How does climate change raise the risk?</li>
+</ul>
+
+</div>
+</body>
+</html>

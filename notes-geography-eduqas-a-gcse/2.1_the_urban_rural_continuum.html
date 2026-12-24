@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 2.1 — The Urban–Rural Continuum</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 The Urban–Rural Continuum</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how places change from city centre to remote countryside. You also need to know why people move out of cities, how this affects villages, and how rural communities can be sustainable.</p>
+
+<h2>1. The urban–rural continuum</h2>
+
+<div class="definition">
+    The <strong>urban–rural continuum</strong> is the gradual change from large cities to remote countryside. There is no single line where the city stops.
+</div>
+
+<table>
+    <tr><th>Place</th><th>Typical features</th></tr>
+    <tr><td><strong>City centre</strong></td><td>Tall buildings, offices, shops, very few gardens</td></tr>
+    <tr><td><strong>Suburbs</strong></td><td>Houses with gardens, schools, local shops</td></tr>
+    <tr><td><strong>Rural–urban fringe</strong></td><td>Fields next to retail parks, golf courses and new homes</td></tr>
+    <tr><td><strong>Accessible countryside</strong></td><td>Villages close to a city. Many people commute.</td></tr>
+    <tr><td><strong>Remote countryside</strong></td><td>Few people, long distances to services, farming and tourism</td></tr>
+</table>
+
+<h2>2. Sphere of influence</h2>
+
+<div class="definition">
+    The <strong>sphere of influence</strong> of a place is the area from which people travel to use it.
+</div>
+
+<ul>
+    <li>A village shop serves a few streets. People buy bread and milk there often.</li>
+    <li>A market town serves villages for about 10 to 20 km around.</li>
+    <li>A city such as Cardiff serves a whole region. People travel far for its hospitals, stadium, university and large shops.</li>
+</ul>
+
+<p>Rural and urban places <strong>depend on each other</strong>. Towns need food, water and workers from the countryside. Rural people need jobs, hospitals and colleges in towns.</p>
+
+<h2>3. Counterurbanisation and the Impact of COVID-19</h2>
+
+<div class="definition">
+<strong>Counterurbanisation:</strong> The movement of people <strong>away from large urban areas</strong> to smaller towns, villages, or rural areas. The opposite of urbanisation. In the UK, counterurbanisation has occurred since the 1970s, driven by improved transport, rising urban house prices, remote working technology, and a desire for a different quality of life.
+</div>
+
+<h3>Causes of Counterurbanisation</h3>
+<table>
+  <tr><th>Cause</th><th>Detail</th></tr>
+  <tr><td>Rising urban house prices</td><td>Families are priced out of cities (especially London) and move to commuter towns or more affordable regions. London's average house price (£500,000+) drives out young families who can buy a larger home for £200,000 in Lincolnshire or South Wales.</td></tr>
+  <tr><td>Improved transport links</td><td>High-speed rail (e.g. services from London to Bristol in about 1h30; Leeds about 2h15) and motorway networks make living further from the workplace viable. Commuting from York, Peterborough, or Swindon to London is feasible.</td></tr>
+  <tr><td>Remote and hybrid working</td><td>Pre-COVID, remote working was unusual. Post-COVID (especially post-2020), millions of knowledge workers can work from home part or all of the week — removing the need to live close to a city centre office.</td></tr>
+  <tr><td>Quality of life motivations</td><td>Desire for larger homes, gardens, access to countryside, lower crime rates, better schools, quieter environments — especially among families with children</td></tr>
+  <tr><td>Retirement migration</td><td>Retirees move away from cities towards coastal areas (Devon, Dorset, Norfolk, Cornwall) or rural areas — this has been a long-term trend; some villages in rural England have &gt;30% of population aged 65+</td></tr>
+</table>
+
+<h3>COVID-19 and Counterurbanisation — The "Race for Space"</h3>
+<p>The COVID-19 pandemic (2020–2021) significantly accelerated counterurbanisation trends. Estate agents coined the term <strong>"race for space"</strong> to describe the surge in demand for rural and small-town properties. Key data:</p>
+<ul>
+  <li><strong>House price growth:</strong> During 2020–2022, rural and coastal property prices grew faster than urban prices for the first time in decades. Cornwall and Wales saw <strong>house price growth well above the national average</strong> in 2020–22.</li>
+  <li><strong>City exodus:</strong> An early 2021 estimate suggested London's population had fallen by ~700,000, although later ONS and Census 2021 data showed the fall was much smaller. Many moved to Kent, Essex, Hertfordshire, and the Home Counties.</li>
+  <li><strong>Rural broadband demand:</strong> The pandemic exposed inadequate rural internet infrastructure; demand for full-fibre broadband in rural areas surged as home-working became standard. Government committed £5bn to Project Gigabit (2021) to improve rural connectivity.</li>
+  <li><strong>Second home crisis:</strong> In Cornwall, Devon, and the Welsh countryside, the influx of urban buyers (both permanent movers and second-home buyers) caused house prices to rise beyond the reach of local workers — teachers, nurses, agricultural workers — who earn local wages. In some Cornish villages, second homes now constitute &gt;50% of properties. Wales allowed councils to charge council tax premiums of up to 300% on second homes (from 2023) to deter this.</li>
+  <li><strong>Partial reversal:</strong> By 2023–24, as offices reopened and hybrid working settled into 2–3 days/week, some counterurbanisation reversed. Many who had moved to the countryside found rural isolation challenging or that commuting costs became prohibitive as fuel and rail fares rose. City rental prices rose sharply as demand returned.</li>
+</ul>
+
+<h3>Effects of Counterurbanisation on Rural Areas</h3>
+<table>
+  <tr><th>Effect</th><th>Detail</th></tr>
+  <tr><td>Rising house prices</td><td>Incoming urban buyers (with higher incomes and equity from city homes) outbid local people; younger local residents cannot afford to buy in the area they grew up</td></tr>
+  <tr><td>Village services</td><td>New affluent residents support some services (gastropubs, artisan food shops) but may not use local schools, post offices, or buses — leading to selective closure of "everyday" services</td></tr>
+  <tr><td>Cultural change</td><td>The character of rural communities changes — traditional farming communities give way to commuter and retiree populations; traditional skills and occupations decline</td></tr>
+  <tr><td>Traffic and environmental pressure</td><td>More car commuters on rural roads; pressure on National Parks and Areas of Outstanding Natural Beauty; erosion of footpaths; damage to habitats</td></tr>
+  <tr><td>Some positive effects</td><td>Demographic boost to declining rural areas; new spending in local economies; renovation of derelict properties; new business activity</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Counterurbanisation:</strong> Link causes to COVID-19 evidence if the question allows it. The key fact is that the pandemic showed remote working could happen at scale, accelerating a pre-existing trend. However, the long-term picture is complex — rural areas gain population but lose housing affordability; cities lose population in the short term but rents and prices recover as demand returns. Always evaluate: counterurbanisation has both winners (urban movers seeking space) and losers (rural locals priced out of housing).
+</div>
+
+<h2>4. Rural Change in the UK</h2>
+<p>You need to know urban <em>and rural</em> processes, and the rural half is the part candidates most often neglect. Rural Britain is not static: it is changing in two opposite directions at once, depending on how far a place sits from a city.</p>
+
+<h3>Accessible Rural Areas — Commuter Settlements</h3>
+<p>Villages within commuting distance of a city are growing. Counter-urbanisation, improved roads and — since 2020 — widespread home working have turned many of them into <strong>commuter settlements</strong> (sometimes called dormitory villages, because a large share of residents sleep there but work elsewhere).</p>
+<table>
+  <tr><th>Change</th><th>Positive effects</th><th>Negative effects</th></tr>
+  <tr><td>In-migration of higher-income households</td><td>Spending supports pubs, cafés and some village shops; local schools stay open; village halls and societies gain volunteers and funds</td><td>House prices rise beyond the reach of people who grew up in the village, so young local families move away</td></tr>
+  <tr><td>New housing estates on the village edge</td><td>Adds housing supply and council tax revenue</td><td>Changes the character of the settlement; loss of farmland and green space; opposition from existing residents</td></tr>
+  <tr><td>Commuting by car</td><td>Allows people to live rurally and work in the city</td><td>Congestion on rural roads; pressure for parking; higher carbon emissions; little demand for bus services because most households drive</td></tr>
+  <tr><td>Daytime emptiness</td><td>Quiet, low crime</td><td>Daytime trade is weak, so shops and services still struggle; a weaker sense of community where many residents have no local ties</td></tr>
+</table>
+
+<h3>Remote Rural Areas — Depopulation and Service Decline</h3>
+<p>Further from cities the pattern reverses. Mid-Wales, the Scottish Highlands, parts of Northumberland and the South West interior face <strong>depopulation</strong> and an ageing population structure.</p>
+<ul>
+  <li><strong>Young adults leave</strong> for higher education and for jobs, because rural employment is concentrated in agriculture, tourism and seasonal work, which are low-paid and often part-year.</li>
+  <li><strong>The remaining population ages</strong>, so the birth rate falls and demand for health and social care rises — in exactly the places where those services are hardest to deliver.</li>
+  <li><strong>Services close as the threshold population is lost.</strong> A shop, school, bus route or surgery needs a minimum number of customers to survive. Below it, the service goes, which pushes more people to leave — a downward spiral.</li>
+  <li><strong>Second homes and holiday lets</strong> take housing out of year-round use in scenic areas, raising prices and hollowing out villages outside the season. Wales has introduced council tax premiums on second homes in response, and some councils operate local-occupancy planning conditions.</li>
+  <li><strong>Digital exclusion.</strong> Where broadband and mobile coverage are poor, rural residents cannot substitute online services for the ones that have closed — and home working, the one force pulling people back into rural areas, does not work.</li>
+</ul>
+
+<div class="case-study">
+<strong>The Retreat of Rural Services</strong><br>
+<strong>Banks:</strong> Which? counted 6,857 UK bank branch closures between 2015 and July 2026, including 433 during 2025 alone. Rural towns lose a branch that served a wide catchment, and the nearest replacement may be 20 miles away. <strong>Banking hubs</strong> — shared counters staffed by several banks in rotation — are being opened as a partial replacement, but they have not kept pace with closures.<br>
+<strong>Post offices:</strong> Around 14% of post office branches are the last remaining shop in their village, so a post office closure often removes the last retail service as well as the last place to draw cash.<br>
+<strong>Buses:</strong> Rural bus services have been cut repeatedly as subsidies have fallen and car ownership has risen, leaving those without a car — often the old and the young — with very limited mobility.<br>
+<strong>Why this matters geographically:</strong> Service loss is not evenly spread. It falls hardest on the people least able to travel, which turns a transport problem into a health, education and income problem.
+</div>
+
+<h3>Creating Sustainable Rural Communities</h3>
+<ul>
+  <li><strong>Affordable and local-occupancy housing</strong> so that people who grew up in a village can afford to stay in it.</li>
+  <li><strong>Community-owned services</strong> — village shops, pubs and renewable energy schemes run as co-operatives when commercial operators withdraw.</li>
+  <li><strong>Demand-responsive transport</strong> — minibuses booked in advance rather than fixed timetabled routes, which suits scattered rural demand far better.</li>
+  <li><strong>Full-fibre broadband and mobile coverage</strong>, which is the single change most likely to make home working and online services viable in remote areas.</li>
+  <li><strong>Diversifying the rural economy</strong> beyond agriculture — farm shops, tourism, small-scale manufacturing and remote-working professionals.</li>
+</ul>
+
+<div class="exam-tip">
+<strong>Two Rural Britains:</strong> If a question asks how rural areas of the UK are changing, do not give one answer. Distinguish accessible rural areas, which are growing, gaining wealthier residents and losing affordability, from remote rural areas, which are losing population, services and young people. The contrast — and the fact that distance from a city explains it — is the geography the question is looking for.
+</div>
+
+<h2>5. Why are rural services closing?</h2>
+
+<table>
+    <tr><th>Service</th><th>Why it is closing</th></tr>
+    <tr><td><strong>Post offices</strong></td><td>More letters and forms are now sent online. The UK had about 25,000 post offices in the 1960s. It now has fewer than half of that number.</td></tr>
+    <tr><td><strong>Banks</strong></td><td>People pay by card and phone. More than 6,000 branches have closed across the UK since 2015.</td></tr>
+    <tr><td><strong>Shops and pubs</strong></td><td>People drive to supermarkets or order online.</td></tr>
+    <tr><td><strong>Buses</strong></td><td>Few passengers use them, so they lose money.</td></tr>
+</table>
+
+<h3>Who loses most?</h3>
+
+<p>Older people, young people, disabled people and people without a car find it hardest to reach services. This is part of <strong>rural deprivation</strong>. It can be hidden, because a poor family may live beside wealthy newcomers.</p>
+
+<h2>6. Making rural communities sustainable</h2>
+
+<table>
+    <tr><th>Idea</th><th>How it helps</th><th>Limits</th></tr>
+    <tr><td><strong>Community shops</strong></td><td>Local people own and run them. There are more than 400 in the UK.</td><td>They need many volunteers.</td></tr>
+    <tr><td><strong>Fast broadband</strong></td><td>People can work, learn and see a doctor online.</td><td>Remote homes are costly to connect.</td></tr>
+    <tr><td><strong>Affordable homes</strong></td><td>Young families can stay, so schools stay open.</td><td>Some residents object to new building.</td></tr>
+    <tr><td><strong>Buses on request</strong></td><td>People book a small bus by phone. Wales has a service called <strong>fflecsi</strong>.</td><td>It needs public money.</td></tr>
+    <tr><td><strong>New rural jobs</strong></td><td>Farms open cafés, campsites and food businesses.</td><td>Tourism jobs may last only for a season.</td></tr>
+</table>
+
+<div class="exam-tip">Link each idea to a group of people. Say who gains and who does not.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the urban–rural continuum?</li>
+    <li>Give two reasons for counter-urbanisation.</li>
+    <li>Why have many rural banks closed?</li>
+    <li>How can a village keep its young people?</li>
+</ul>
+
+</div>
+</body>
+</html>

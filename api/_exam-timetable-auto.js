@@ -152,7 +152,7 @@ const SPECS = [
                                                ['World History', 'J411/31-39']]),
 
   /* ── Eduqas ──
-   * GCSE Geography is spec B (C112) — the notes in notes-geography-eduqas-gcse
+   * GCSE Geography 'Eduqas' is spec B (C112); 'Eduqas A' is C111. The notes in notes-geography-eduqas-gcse
    * are B's themes and the 2026 config used B's component names. */
   eduqas('Psychology',       'Eduqas', 'alevel', [['Component 1 — Psychology: Past to Present', 'A290U10-1'], ['Component 2 — Psychology: Investigating Behaviour', 'A290U20-1'], ['Component 3 — Psychology: Implications in the Real World', 'A290U30-1']]),
   eduqas('Sociology',        'Eduqas', 'alevel', [['Component 1 — Socialisation and Culture', 'A200U10-1'], ['Component 2 — Methods of Sociological Enquiry', 'A200U20-1'], ['Component 3 — Power and Stratification', 'A200U30-1']]),
@@ -160,6 +160,7 @@ const SPECS = [
   eduqas('Business Studies', 'Eduqas', 'alevel', [['Component 1 — Business Opportunities and Functions', 'A510U10-1'], ['Component 2 — Business Analysis and Strategy', 'A510U20-1'], ['Component 3 — Business in a Changing World', 'A510U30-1']]),
   eduqas('Mathematics',      'Eduqas', 'gcse',   [['Component 1 — Non-calculator', 'C300U10-1', 'C300UA0-1'], ['Component 2 — Calculator allowed', 'C300U20-1', 'C300UB0-1']]),
   eduqas('Computer Science', 'Eduqas', 'gcse',   [['Component 1 — Understanding Computer Science', 'C500U10-1'], ['Component 2 — Computer Programming (on screen)', 'C500U20-1']]),
+  eduqas('Geography',        'Eduqas A', 'gcse', [['Component 1 — Changing Physical and Human Landscapes', 'C111U10-1'], ['Component 2 — Environmental and Development Issues', 'C111U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C111U30-1']]),
   eduqas('Geography',        'Eduqas', 'gcse',   [['Component 1 — Investigating Geographical Issues', 'C112U10-1'], ['Component 2 — Problem Solving Geography', 'C112U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C112U30-1']]),
   eduqas('English Literature', 'Eduqas', 'alevel', [['Component 1 — Poetry', 'A720U10-1'], ['Component 2 — Drama', 'A720U20-1'], ['Component 3 — Unseen Texts', 'A720U30-1']]),
   eduqas('English Language', 'Eduqas', 'alevel', [['Component 1', 'A700U10-1'], ['Component 2', 'A700U20-1'], ['Component 3', 'A700U30-1']]),

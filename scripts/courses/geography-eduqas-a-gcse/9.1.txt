@@ -1,0 +1,5 @@
+c What is a transect? ~~ A line along which you collect data to see how something changes with distance.
+c What is a perception study? ~~ An enquiry into what people think or feel about a place, using interviews or surveys.
+c How can you study change over time? ~~ Compare old and new maps, photographs or data for the same place.
+c What is a geographical flow? ~~ Movement of people, goods, water or traffic between places.
+wa 4 Explain how you could use a transect to study an area. || Choose a line, such as from the town centre to the edge of town; pick sites at equal distances; record the same things at each one, such as land use or footfall; draw a graph to show change with distance

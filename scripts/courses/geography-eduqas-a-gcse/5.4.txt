@@ -1,0 +1,6 @@
+g What is a wildlife corridor? || A strip of habitat that joins two larger areas || A road that is built for visitors to a park || A cage used to move animals to a zoo || A gap that is cut through a forest for power lines
+g What is monoculture? || Growing one crop over a large area || Growing many crops on a small farm || Keeping one animal as a pet || Leaving land empty for a year
+a How do wildlife corridors help species? || Animals can move to find food and mates || Animals are kept apart so they do not fight || Visitors can drive closer to the animals || Farmers can hunt the animals more easily
+a How might a tidal barrage affect an estuary? || Mud flats used by wading birds could be lost || Rivers would no longer carry any fresh water || More sand dunes would form in the middle of it || Fish could swim upstream more easily than before
+c What is zoning in a National Park? ~~ Splitting it into areas with different rules, such as a core with no farming and an edge where people can live and work.
+c What is a wildlife corridor? ~~ A strip of habitat that links larger areas, so that animals can move between them safely.

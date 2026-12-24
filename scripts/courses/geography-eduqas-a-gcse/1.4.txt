@@ -1,0 +1,23 @@
+g What is interception? || Leaves and branches catching rain || Water moving through solid rock || Rivers joining one another || Water turning into vapour
+g What is groundwater? || Water stored in rock below the surface || Water that lies in puddles on a road || Water that falls from the clouds as rain || Water that flows along a river channel
+g What is discharge? || The volume of water flowing in a river each second || The length of a river from its source to its mouth || The amount of rain that falls in a year || The height of the land beside a river
+g In which units is river discharge measured? || Cumecs || Kilograms || Degrees || Decibels
+g What is a river regime? || How flow changes through the year || How deep a river is at its mouth || How rivers are shared by law || How many fish live in a river
+g What is land-use zoning? || Deciding what can be built in each area || Planting the same crop in every field || Measuring how high each hill is || Moving a river into a new channel
+a Why does clay soil lead to fast run-off? || Water cannot soak through it easily || Water passes through it very quickly || It holds no water, even after heavy rain || It is found only at the top of mountains
+a How does a town increase flood risk? || Roads and drains carry rain quickly to the river || Gardens and parks hold rain back from the river || Tall buildings stop the rain from landing || Traffic warms the river, so its water rises
+a How do trees slow the flow of water to a river? || Leaves catch rain and roots help it to soak in || Leaves make more rain and roots push it out || Trunks block the river so that it cannot flow || Bark dissolves in rain and makes it heavier
+a What does a short lag time tell you? || Rain reaches the river quickly, so flood risk is high || Rain reaches the river slowly, so flood risk is low || Rain has not fallen in the basin for a long time || Rain has fallen only in the sea near the river
+a Why might farmers upstream be paid to let their land flood? || It holds water back from towns further down || It gives crops the salt that they need to grow || It keeps visitors away from the river banks || It makes the river flow faster to the sea
+a Why can building walls in one town cause anger in the next? || Water is passed on, so it may flood there instead || Water is held back, so that town has none to drink || The walls block the road between the two towns || The walls are paid for only by the second town
+a Why do some people want homes on flood plains? || The land is flat, close to towns and easy to build on || The land is steep, far from towns and good for views || The land is free, and floods can never reach it || The land is full of coal that can heat the homes
+r A river's flow is steady all year. What is the most likely reason? || Its basin is porous rock that lets water out slowly || Its basin is covered by roads, roofs and car parks || Its basin has steep slopes and thin, wet soil || Its basin has no rocks that can store any water
+wg 2 State two stores of water in a drainage basin. || Plants (interception); soil; groundwater; lakes; the river channel (any two)
+wg 2 State what is meant by throughflow. || Water moving sideways through the soil; towards a river
+wg 2 State two human causes of river flooding. || Building on land; cutting down trees; draining fields; blocking channels (any two)
+wg 2 State the difference between infiltration and overland flow. || Infiltration is water soaking into the soil; overland flow is water running over the surface
+wa 4 Explain how geology and vegetation affect the shape of a storm hydrograph. || Rock that lets no water through causes fast overland flow; so lag time is short and the peak is high; trees intercept rain; so water arrives later and the peak is lower
+wa 4 Explain two causes of flooding in one located area of the UK. || Names an area, such as the Somerset Levels in 2013–14; storm after storm soaked the ground; high tides stopped the rivers from emptying; silt in the channels meant that they held less water
+wa 4 Explain why people disagree about building homes on flood plains. || Towns need more homes, and flat land is cheap to build on; builders make a profit; but roofs and roads increase run-off; so new and old homes may flood, and insurance costs more
+c What is a river regime? ~~ The way that a river's flow changes through the year. In the UK it is usually highest in winter.
+c How does zoning reduce flood damage? ~~ Homes are kept away from the river. Land close to it is used for parks, fields or car parks.

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 3.1 — Tectonic Processes and Landforms</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Tectonic Processes and Landforms</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is an <strong>option</strong> topic. You need to know why plates move, and which large and small landforms are made where they meet. Your school will choose this theme or the one on coastal hazards.</p>
+
+<h2>1. Structure of the Earth</h2>
+  <p>The Earth is made up of four concentric layers, each with different properties:</p>
+
+  
+  <svg viewBox="0 0 500 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;">
+    
+    <circle cx="200" cy="170" r="50" fill="#ef4444"/>
+    
+    <circle cx="200" cy="170" r="90" fill="#f97316"/>
+    
+    <circle cx="200" cy="170" r="140" fill="#fbbf24"/>
+    
+    <circle cx="200" cy="170" r="155" fill="#a3a3a3" opacity="0.9"/>
+    
+    <rect x="200" y="15" width="160" height="310" fill="#f8fafc"/>
+    
+    
+    <line x1="200" y1="170" x2="370" y2="100" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="375" y="98" font-size="11" font-family="sans-serif" fill="#1a1a2e" font-weight="600">Inner Core</text>
+    <text x="375" y="112" font-size="10" font-family="sans-serif" fill="#64748b">Solid iron/nickel</text>
+    <text x="375" y="124" font-size="10" font-family="sans-serif" fill="#64748b">~5,100–6,370 km depth</text>
+    <text x="375" y="136" font-size="10" font-family="sans-serif" fill="#64748b">~5,500°C</text>
+    
+    <line x1="235" y1="120" x2="370" y2="155" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="375" y="153" font-size="11" font-family="sans-serif" fill="#1a1a2e" font-weight="600">Outer Core</text>
+    <text x="375" y="167" font-size="10" font-family="sans-serif" fill="#64748b">Liquid iron/nickel</text>
+    <text x="375" y="179" font-size="10" font-family="sans-serif" fill="#64748b">~2,900–5,100 km depth</text>
+    
+    <line x1="200" y1="35" x2="370" y2="210" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="375" y="208" font-size="11" font-family="sans-serif" fill="#1a1a2e" font-weight="600">Mantle</text>
+    <text x="375" y="222" font-size="10" font-family="sans-serif" fill="#64748b">Semi-molten rock (magma)</text>
+    <text x="375" y="234" font-size="10" font-family="sans-serif" fill="#64748b">~10–2,900 km depth</text>
+    <text x="375" y="246" font-size="10" font-family="sans-serif" fill="#64748b">Convection currents</text>
+    
+    <line x1="200" y1="20" x2="370" y2="265" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="375" y="263" font-size="11" font-family="sans-serif" fill="#1a1a2e" font-weight="600">Crust</text>
+    <text x="375" y="277" font-size="10" font-family="sans-serif" fill="#64748b">Continental: 30–70 km</text>
+    <text x="375" y="289" font-size="10" font-family="sans-serif" fill="#64748b">Oceanic: 5–10 km</text>
+    
+    <text x="100" y="315" font-size="11" font-family="sans-serif" fill="#64748b" text-anchor="middle">Cross-section of the Earth (not to scale)</text>
+  </svg>
+
+  <table>
+    <thead>
+      <tr><th>Layer</th><th>Thickness</th><th>State</th><th>Composition</th><th>Temperature</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Crust (Continental)</td><td>30–70 km</td><td>Solid</td><td>Granite (silica-rich)</td><td>~300–500°C at base</td></tr>
+      <tr><td>Crust (Oceanic)</td><td>5–10 km</td><td>Solid</td><td>Basalt (denser)</td><td>~200–400°C at base</td></tr>
+      <tr><td>Mantle</td><td>~2,890 km</td><td>Semi-molten (asthenosphere)</td><td>Peridotite (silicate rock)</td><td>1,000–3,700°C</td></tr>
+      <tr><td>Outer Core</td><td>~2,200 km</td><td>Liquid</td><td>Iron and nickel</td><td>~4,000–5,000°C</td></tr>
+      <tr><td>Inner Core</td><td>~1,270 km radius</td><td>Solid (high pressure)</td><td>Iron and nickel</td><td>~5,100–5,500°C</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Convection currents</strong> in the mantle are the driving force behind plate movement. Hot magma rises, spreads laterally, cools, then sinks again — dragging tectonic plates with it. This process is called <strong>seafloor spreading</strong> at mid-ocean ridges.</p>
+
+<h2>2. Plate Tectonics</h2>
+  <h3>Theory of Continental Drift (Wegener, 1912)</h3>
+  <p>Alfred Wegener proposed that today's continents were once joined as a supercontinent called <strong>Pangaea</strong>. Evidence:</p>
+  <ul>
+    <li><strong>Jigsaw fit</strong> — coastlines of S. America and Africa fit together remarkably closely.</li>
+    <li><strong>Fossil evidence</strong> — identical fossils of Glossopteris (a fern) and Mesosaurus (a freshwater reptile) found on opposite sides of the Atlantic — impossible if they had always been separated by ocean.</li>
+    <li><strong>Rock matching</strong> — identical rock sequences found in Brazil and West Africa.</li>
+    <li><strong>Mid-ocean ridges</strong> (later evidence, 1950s–60s) — new oceanic crust forms at mid-ocean ridges as plates pull apart.</li>
+    <li><strong>Paleomagnetism</strong> (later evidence, 1960s) — alternating bands of magnetic polarity on the seafloor either side of mid-ocean ridges prove seafloor is spreading symmetrically.</li>
+  </ul>
+  <div class="definition">
+    <strong>Tectonic plates</strong> — rigid segments of Earth's crust and upper mantle (lithosphere) that float on the semi-molten asthenosphere. Major plates: Eurasian, North American, South American, African, Indo-Australian, Pacific (largest), Antarctic. Several smaller plates: Juan de Fuca, Caribbean, Philippine, etc.
+  </div>
+
+<h3>What moves the plates?</h3>
+
+<ul>
+    <li><strong>Convection:</strong> hot rock in the mantle rises, spreads and sinks as it cools.</li>
+    <li><strong>Slab pull:</strong> a heavy, sinking plate pulls the rest of the plate behind it. Many scientists think this is the main force.</li>
+    <li><strong>Ridge push:</strong> new rock at a ridge is high, so it slides away on both sides.</li>
+</ul>
+
+<h2>3. Constructive (Divergent) Plate Boundaries</h2>
+
+  
+  <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f0f9ff;">
+    
+    <rect x="0" y="120" width="600" height="80" fill="#fbbf24" rx="0"/>
+    
+    <rect x="0" y="60" width="250" height="65" fill="#94a3b8"/>
+    
+    <rect x="350" y="60" width="250" height="65" fill="#94a3b8"/>
+    
+    <polygon points="250,60 350,60 330,125 270,125" fill="#dc2626" opacity="0.7"/>
+    
+    <line x1="300" y1="200" x2="300" y2="125" stroke="#ef4444" stroke-width="4" stroke-dasharray="6,3"/>
+    <polygon points="294,125 306,125 300,110" fill="#ef4444"/>
+    
+    <line x1="240" y1="90" x2="60" y2="90" stroke="#2563eb" stroke-width="2.5" marker-end="url(#blueArr)"/>
+    <line x1="360" y1="90" x2="540" y2="90" stroke="#2563eb" stroke-width="2.5" marker-end="url(#blueArr2)"/>
+    <defs>
+      <marker id="blueArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2563eb"/></marker>
+      <marker id="blueArr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2563eb"/></marker>
+    </defs>
+    
+    <rect x="265" y="110" width="70" height="15" fill="#475569" rx="3" opacity="0.85"/>
+    
+    <text x="120" y="55" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">Plate A</text>
+    <text x="480" y="55" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">Plate B</text>
+    <text x="300" y="78" font-size="10" font-family="sans-serif" fill="#dc2626" text-anchor="middle" font-weight="600">Rift Valley</text>
+    <text x="300" y="122" font-size="9" font-family="sans-serif" fill="#fff" text-anchor="middle">New crust forming</text>
+    <text x="300" y="165" font-size="10" font-family="sans-serif" fill="#92400e" text-anchor="middle" font-weight="600">Mantle (Magma rising)</text>
+    <text x="120" y="93" font-size="10" font-family="sans-serif" fill="#1e40af">Moving apart</text>
+    <text x="410" y="93" font-size="10" font-family="sans-serif" fill="#1e40af">Moving apart</text>
+    <text x="300" y="192" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Constructive / Divergent Boundary</text>
+  </svg>
+
+  <ul>
+    <li>Plates move apart; magma rises through the gap and solidifies, forming <strong>new oceanic crust</strong>.</li>
+    <li>Process creates: <strong>mid-ocean ridges</strong> (underwater mountain chains), <strong>rift valleys</strong>, and <strong>shield volcanoes</strong>.</li>
+    <li><strong>Mid-Atlantic Ridge</strong> — Iceland sits on this ridge. Iceland experiences frequent volcanic eruptions (Eyjafjallajokull 2010; Reykjanes Peninsula eruptions from 2021, including near Grindavík in 2023–25) due to its position on the constructive boundary.</li>
+    <li><strong>East African Rift Valley</strong> — continental divergence creating a rift valley (Lakes Tanganyika, Malawi, Turkana).</li>
+    <li><strong>Volcanoes:</strong> Shield volcanoes — wide, gently sloping, basaltic (low-viscosity) lava, less explosive. Example: Iceland's shield volcanoes (e.g. Skjaldbreiður); Mauna Loa, Hawaii, is a hot-spot shield volcano.</li>
+    <li><strong>Earthquakes:</strong> Generally shallow focus and low magnitude — less destructive.</li>
+  </ul>
+
+<h2>4. Destructive (Convergent) Plate Boundaries</h2>
+
+  
+  <svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f0f9ff;">
+    
+    <rect x="0" y="0" width="640" height="230" fill="#dbeafe"/>
+    
+    <rect x="0" y="150" width="640" height="80" fill="#fbbf24"/>
+    
+    <polygon points="280,30 640,30 640,150 280,150" fill="#94a3b8"/>
+    
+    <polygon points="0,80 300,80 440,180 0,180" fill="#64748b"/>
+    
+    <rect x="0" y="0" width="300" height="80" fill="#bfdbfe" opacity="0.7"/>
+    
+    <text x="290" y="98" font-size="10" font-family="sans-serif" fill="#1e3a5f" font-weight="700" text-anchor="middle">TRENCH</text>
+    
+    <line x1="200" y1="130" x2="370" y2="170" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,3" marker-end="url(#redArr)"/>
+    <defs>
+      <marker id="redArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/></marker>
+    </defs>
+    
+    <line x1="400" y1="170" x2="400" y2="75" stroke="#ef4444" stroke-width="3" stroke-dasharray="4,3"/>
+    
+    <polygon points="370,75 400,20 430,75" fill="#6b7280"/>
+    <polygon points="388,40 400,20 412,40" fill="#ef4444" opacity="0.8"/>
+    
+    <text x="520" y="48" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">Fold Mountains</text>
+    <text x="400" y="18" font-size="10" font-family="sans-serif" fill="#dc2626" text-anchor="middle" font-weight="700">Composite Volcano</text>
+    
+    <text x="120" y="72" font-size="11" font-family="sans-serif" fill="#1e3a5f" font-weight="600">Oceanic Plate</text>
+    <text x="120" y="85" font-size="10" font-family="sans-serif" fill="#475569">(denser — subducts)</text>
+    <text x="540" y="95" font-size="11" font-family="sans-serif" fill="#1e3a5f" font-weight="600" text-anchor="middle">Continental</text>
+    <text x="540" y="107" font-size="11" font-family="sans-serif" fill="#1e3a5f" font-weight="600" text-anchor="middle">Plate</text>
+    
+    <text x="240" y="170" font-size="10" font-family="sans-serif" fill="#dc2626" font-weight="600">Subduction zone</text>
+    <text x="400" y="165" font-size="9" font-family="sans-serif" fill="#92400e" text-anchor="middle">Magma rises</text>
+    
+    <text x="300" y="215" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Destructive / Convergent Boundary (Ocean–Continent)</text>
+  </svg>
+
+  <h3>Ocean-Continent (Subduction)</h3>
+  <ul>
+    <li>Denser oceanic crust subducts beneath lighter continental crust into the mantle — forms a <strong>subduction zone</strong> and <strong>deep-sea trench</strong>.</li>
+    <li>Oceanic crust melts in the Benioff zone; magma is forced upward through the continental crust, forming <strong>composite (stratovolcanoes)</strong>: steep, explosive, andesitic lava (high viscosity). Examples: Andes (Chile, Peru), Cascade Range (Mt St Helens, USA — erupted 1980), Mt Pinatubo (Philippines — erupted 1991).</li>
+    <li>Earthquakes: deep focus (Benioff zone), high magnitude — very destructive.</li>
+  </ul>
+
+  <h3>Ocean-Ocean Convergence</h3>
+  <ul>
+    <li>One oceanic plate subducts under the other. Forms: deep-sea trenches (Mariana Trench — deepest point on Earth, 11,034m) and <strong>island arcs</strong> — chains of volcanic islands (Japan, Caribbean islands).</li>
+  </ul>
+
+  <h3>Continent-Continent Convergence</h3>
+  <ul>
+    <li>Neither plate subducts (both are too buoyant). Instead, crust crumples and folds upward to form <strong>fold mountain ranges</strong>. No volcanoes. Powerful earthquakes.</li>
+    <li>Example: <strong>Himalayas</strong> — Indo-Australian plate colliding with Eurasian plate. Still rising ~5mm/year. Nepal Earthquake 2015 a result of this collision zone.</li>
+    <li>Alps — African plate colliding with Eurasian.</li>
+  </ul>
+
+<h2>5. Conservative (Transform) Plate Boundaries</h2>
+
+  
+  <svg viewBox="0 0 580 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:580px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f0f9ff;">
+    
+    
+    <rect x="20" y="30" width="240" height="120" fill="#94a3b8" rx="4"/>
+    
+    <rect x="320" y="30" width="240" height="120" fill="#64748b" rx="4"/>
+    
+    <line x1="280" y1="0" x2="280" y2="180" stroke="#dc2626" stroke-width="3" stroke-dasharray="6,3"/>
+    
+    <line x1="140" y1="55" x2="140" y2="125" stroke="#2563eb" stroke-width="2.5" marker-end="url(#downArr)"/>
+    <line x1="440" y1="125" x2="440" y2="55" stroke="#2563eb" stroke-width="2.5" marker-end="url(#upArr)"/>
+    <defs>
+      <marker id="downArr" markerWidth="8" markerHeight="8" refX="3" refY="6" orient="auto"><path d="M3,0 L6,6 L0,6 Z" fill="#2563eb"/></marker>
+      <marker id="upArr" markerWidth="8" markerHeight="8" refX="3" refY="0" orient="auto"><path d="M3,6 L6,0 L0,0 Z" fill="#2563eb"/></marker>
+    </defs>
+    
+    <text x="140" y="25" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">N. American Plate</text>
+    <text x="440" y="25" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">Pacific Plate</text>
+    <text x="282" y="15" font-size="10" font-family="sans-serif" fill="#dc2626" font-weight="700">San Andreas Fault</text>
+    <text x="165" y="95" font-size="10" font-family="sans-serif" fill="#1e40af">Moving SE</text>
+    <text x="415" y="95" font-size="10" font-family="sans-serif" fill="#1e40af">Moving NW</text>
+    <text x="290" y="167" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Conservative / Transform Boundary — plates slide past each other</text>
+    
+    <text x="70" y="155" font-size="10" font-family="sans-serif" fill="#16a34a">No crust created or destroyed</text>
+    <text x="70" y="168" font-size="10" font-family="sans-serif" fill="#dc2626" transform="translate(0 8)">Powerful earthquakes — NO volcanoes</text>
+  </svg>
+
+  <ul>
+    <li>Plates slide past each other horizontally — no crust created or destroyed.</li>
+    <li><strong>No volcanic activity</strong> (no subduction, no magma generation).</li>
+    <li>Friction builds between plates — when released, produces <strong>very powerful earthquakes</strong> (shallow focus, extremely destructive near populated areas).</li>
+    <li><strong>San Andreas Fault, California</strong> — North American plate vs Pacific plate (Pacific moving NW at ~5cm/year). San Francisco earthquake 1906 (estimated 7.9 magnitude). Los Angeles earthquake 1994 — Northridge, 6.7 magnitude, 57 deaths, $20bn damage.</li>
+    <li>The Dead Sea Transform fault (Jordan/Israel/Palestine) is another example.</li>
+  </ul>
+
+<h2>6. Large landforms</h2>
+
+<table>
+    <tr><th>Landform</th><th>How it forms</th><th>Example</th></tr>
+    <tr><td><strong>Mid-ocean ridge</strong></td><td>Plates move apart and lava fills the gap</td><td>Mid-Atlantic Ridge</td></tr>
+    <tr><td><strong>Rift valley</strong></td><td>Crust stretches. Land drops down between long cracks (faults).</td><td>Great Rift Valley, East Africa</td></tr>
+    <tr><td><strong>Ocean trench</strong></td><td>One plate bends down below another</td><td>Mariana Trench, nearly 11 km deep</td></tr>
+    <tr><td><strong>Fold mountains</strong></td><td>Rock is squeezed and pushed up</td><td>Himalayas</td></tr>
+</table>
+
+<h2>7. Hotspots</h2>
+
+<div class="definition">
+    A <strong>hotspot</strong> is a place where a plume of hot rock rises from deep in the mantle. It can be far from a plate margin.
+</div>
+
+<h3>How Hawaii formed</h3>
+
+<ol>
+    <li>A plume of hot rock rises below the Pacific Plate.</li>
+    <li>Magma breaks through and builds a volcano on the sea floor.</li>
+    <li>After many eruptions, the volcano rises above the sea as an island.</li>
+    <li>The plate slowly moves north-west and carries the island away from the plume.</li>
+    <li>A new volcano forms over the hotspot. This makes a chain of islands, with the oldest furthest away.</li>
+</ol>
+
+<h2>8. Types of volcano</h2>
+
+<table>
+    <tr><th></th><th>Shield volcano</th><th>Stratovolcano</th></tr>
+    <tr><td><strong>Shape</strong></td><td>Wide, with gentle slopes</td><td>Tall, with steep slopes</td></tr>
+    <tr><td><strong>Lava</strong></td><td>Runny, so it flows a long way</td><td>Sticky, so it cools near the vent</td></tr>
+    <tr><td><strong>Made of</strong></td><td>Layers of lava</td><td>Layers of lava and ash</td></tr>
+    <tr><td><strong>Eruptions</strong></td><td>Often, but usually gentle</td><td>Less often, but can be violent</td></tr>
+    <tr><td><strong>Found at</strong></td><td>Hotspots and constructive margins</td><td>Destructive margins</td></tr>
+    <tr><td><strong>Example</strong></td><td>Mauna Loa, Hawaii</td><td>Mount Fuji, Japan</td></tr>
+</table>
+
+<h2>9. Small features of volcanic areas</h2>
+
+<ul>
+    <li><strong>Caldera:</strong> a huge hollow. It forms when a volcano empties its magma chamber and the top falls in.</li>
+    <li><strong>Cinder cone:</strong> a small, steep hill of loose ash and lava pieces.</li>
+    <li><strong>Lava tube:</strong> a tunnel. The outside of a lava flow cools and hardens, then the hot lava inside drains away.</li>
+    <li><strong>Geyser:</strong> a spring that shoots out hot water and steam. Hot rock heats water underground until pressure forces it out. Iceland and Yellowstone have geysers.</li>
+</ul>
+
+<div class="exam-tip">Link each landform to its margin or hotspot. "Fuji is a stratovolcano because the plate below it sinks and melts the mantle" explains more than a description.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is slab pull?</li>
+    <li>Which landforms are found at a destructive margin?</li>
+    <li>How did the islands of Hawaii form?</li>
+    <li>Give two differences between a shield volcano and a stratovolcano.</li>
+</ul>
+
+</div>
+</body>
+</html>

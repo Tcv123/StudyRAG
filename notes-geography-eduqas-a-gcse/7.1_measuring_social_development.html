@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 7.1 — Measuring Social Development</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.1 Measuring Social Development</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 2: Environmental and Development Issues</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is an <strong>option</strong> topic. You need to know how we measure social development with gender and health data. You also need to read population pyramids, and explain changes in birth rates and life expectancy.</p>
+
+<div class="definition">
+    <strong>Social development</strong> is an improvement in people's health, education, rights and quality of life.
+</div>
+
+<h2>1. Measures of health</h2>
+
+<table>
+    <tr><th>Measure</th><th>What it means</th><th>What it can hide</th></tr>
+    <tr><td><strong>Life expectancy</strong></td><td>The average age to which people can expect to live</td><td>Gaps between rich and poor areas</td></tr>
+    <tr><td><strong>Infant mortality rate</strong></td><td>Deaths before the age of one, per 1,000 live births</td><td>Some births in remote places are not recorded</td></tr>
+    <tr><td><strong>Maternal mortality</strong></td><td>Women who die because of pregnancy or birth</td><td>Causes differ from place to place</td></tr>
+    <tr><td><strong>People per doctor</strong></td><td>How easy it may be to get help</td><td>Most doctors may be in cities</td></tr>
+</table>
+
+<h2>2. Measures of gender equality</h2>
+
+<ul>
+    <li><strong>Schooling:</strong> do as many girls as boys finish secondary school?</li>
+    <li><strong>Pay and work:</strong> do women earn the same as men for similar work?</li>
+    <li><strong>Power:</strong> what share of seats in parliament do women hold? In Rwanda it is more than 60%.</li>
+    <li><strong>Safety and rights:</strong> can women own land, choose when to marry and plan their families?</li>
+</ul>
+
+<h3>Why does gender matter?</h3>
+
+<p>If girls cannot learn or work, a country loses half of its talent. Educated mothers are more likely to have healthy children. A country can be rich and still score badly for gender equality.</p>
+
+<h2>3. The social development continuum</h2>
+
+<p>Countries lie at many points on a scale. Their place can change. <strong>Sri Lanka</strong> has a much lower income than most HICs, but its people live to about 77. Some countries with more money do worse, because it is not shared fairly.</p>
+
+<h3>How is the gap changing?</h3>
+
+<table>
+    <tr><th></th><th>Sub-Saharan Africa</th><th>South Asia</th><th>High-income countries</th></tr>
+    <tr><td><strong>Life expectancy, 2000</strong></td><td>About 50</td><td>About 63</td><td>About 78</td></tr>
+    <tr><td><strong>Life expectancy, now</strong></td><td>About 61</td><td>About 71</td><td>About 80</td></tr>
+</table>
+
+<p>These figures are rounded. The gap with richer countries has <strong>narrowed</strong>, but it is still wide.</p>
+
+<h2>4. Birth rate and death rate</h2>
+
+<div class="definition">
+    <strong>Birth rate</strong> is the number of live births per 1,000 people per year. <strong>Death rate</strong> is the number of deaths per 1,000 people per year.
+</div>
+
+<p><strong>Natural increase = birth rate − death rate.</strong></p>
+
+<h3>Worked example</h3>
+
+<p>A country has a birth rate of 35 and a death rate of 8.</p>
+
+<ol>
+    <li>35 − 8 = 27 per 1,000.</li>
+    <li>As a percentage: 27 ÷ 1,000 × 100 = <strong>2.7%</strong> a year.</li>
+</ol>
+
+<h3>Why are birth rates high in some places?</h3>
+
+<ul>
+    <li>Children help on farms and bring in money.</li>
+    <li>Parents may have no pension and need children to care for them.</li>
+    <li>Some babies die, so parents have more.</li>
+    <li>Girls may leave school and marry early.</li>
+    <li>Family planning may be hard to get.</li>
+</ul>
+
+<h3>Why do birth rates fall?</h3>
+
+<ul>
+    <li>Girls stay at school for longer and marry later.</li>
+    <li>More women have paid jobs.</li>
+    <li>Fewer babies die.</li>
+    <li>Families move to cities, where children cost more.</li>
+</ul>
+
+<p>Birth rates have fallen fast in South Asia. In <strong>Bangladesh</strong> women had almost 7 children each in 1970. The average is now about 2. Birth rates in sub-Saharan Africa are falling too, but more slowly. The average there is still more than 4 children.</p>
+
+<h3>Why do death rates fall?</h3>
+
+<p>Vaccines, clean water, toilets, better food and more clinics all save lives. A country with many old people can have a <strong>higher</strong> death rate than a young country. So death rate alone is a poor guide to health.</p>
+
+<h2>5. Population pyramids</h2>
+
+<p>A pyramid shows the number or share of males and females in each age group.</p>
+
+<table>
+    <tr><th>Shape</th><th>What it shows</th></tr>
+    <tr><td><strong>Wide base</strong></td><td>High birth rate</td></tr>
+    <tr><td><strong>Base narrower than the bars above</strong></td><td>The birth rate has begun to fall</td></tr>
+    <tr><td><strong>Sides slope in fast</strong></td><td>Many people die young</td></tr>
+    <tr><td><strong>Tall, with a wide top</strong></td><td>People live a long time</td></tr>
+    <tr><td><strong>Bulge at ages 20 to 40</strong></td><td>Workers may have moved in</td></tr>
+</table>
+
+<h3>Two pyramids compared</h3>
+
+<table>
+    <tr><th></th><th>Malawi</th><th>UK</th></tr>
+    <tr><td><strong>Base</strong></td><td>Very wide</td><td>Narrow</td></tr>
+    <tr><td><strong>People under 15</strong></td><td>About 4 in 10</td><td>Less than 2 in 10</td></tr>
+    <tr><td><strong>People over 65</strong></td><td>About 3 in 100</td><td>About 19 in 100</td></tr>
+    <tr><td><strong>Main need</strong></td><td>Schools and care for mothers and babies</td><td>Pensions and care for older people</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>dependency ratio</strong> compares people who are too young or too old to work with people of working age.
+</div>
+
+<div class="exam-tip">Describe the shape first. Then say what it tells you. "The base is wide, so the birth rate is high."</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name two measures of health and two of gender equality.</li>
+    <li>Why are birth rates high in some LICs?</li>
+    <li>What does a wide base show on a population pyramid?</li>
+    <li>Is the social development gap closing? Give evidence.</li>
+</ul>
+
+</div>
+</body>
+</html>

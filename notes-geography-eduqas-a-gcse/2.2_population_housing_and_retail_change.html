@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 2.2 — Population, Housing and Retail Change</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Population, Housing and Retail Change</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 1: Changing Physical and Human Landscapes</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how the UK's population is changing and how this affects the need for homes. You also need to compare building on brownfield and greenfield land, and explain how shopping has changed.</p>
+
+<h2>1. The UK's Population in the 21st Century</h2>
+<ul>
+  <li><strong>Population:</strong> about 69 million in 2023, up from 59 million in 2001. Growth has come from natural increase and, mainly, net international migration.</li>
+  <li><strong>Ageing population:</strong> over 18% of people are aged 65 or over, and the number aged 85+ is rising fastest. Causes: falling birth rates (fertility about 1.4–1.5 children per woman) and longer life expectancy.</li>
+  <li><strong>Impacts of ageing:</strong> more pressure on the NHS, social care and pensions; fewer workers paying taxes per retired person; but older people also contribute through volunteering, childcare and spending (the "grey pound").</li>
+  <li>The UK population pyramid has a narrowing base and a widening top — typical of stage 4/5 of the Demographic Transition Model.</li>
+</ul>
+
+<h2>2. An ageing population</h2>
+
+<h3>Causes</h3>
+
+<ul>
+    <li>Better health care, vaccines and safer jobs help people to live longer.</li>
+    <li>Women have fewer children, and have them later in life.</li>
+    <li>The large groups born after the war and in the 1960s are now growing old.</li>
+</ul>
+
+<h3>Effects and responses</h3>
+
+<table>
+    <tr><th>Effect</th><th>Response</th></tr>
+    <tr><td>Pensions cost the state more</td><td>The state pension age has risen to 66 and is rising to 67</td></tr>
+    <tr><td>More need for doctors and carers</td><td>More health visits at home, and carers from abroad</td></tr>
+    <tr><td>Fewer workers for each retired person</td><td>People are encouraged to work for longer</td></tr>
+    <tr><td>Older people have time and money</td><td>Shops, travel firms and charities gain</td></tr>
+</table>
+
+<p>The effect is strongest in places such as the south coast of England, where many people go to retire.</p>
+
+<h2>3. How does population change affect housing?</h2>
+
+<ul>
+    <li><strong>People live longer.</strong> Many older people live alone in large homes. More flats and care homes are needed.</li>
+    <li><strong>More people live alone.</strong> The same number of people then needs more homes.</li>
+    <li><strong>Migration</strong> adds to the need for homes in cities where there are jobs.</li>
+    <li><strong>Young adults</strong> may have to rent or live with parents, because prices have risen faster than pay.</li>
+</ul>
+
+<h2>4. The UK Housing Crisis</h2>
+
+<div class="definition">
+<strong>Housing Crisis:</strong> The UK's chronic shortfall between the number of new homes needed and the number being built. The previous government's target was <strong>300,000 new homes per year</strong> in England, and the Labour government elected in 2024 pledged 1.5 million homes over five years. Net additions to the housing stock have rarely exceeded about 250,000/year in recent decades. As of 2024, there is an estimated backlog of <strong>4.3 million homes</strong> below what is needed to meet demand.
+</div>
+
+<h3>Scale of the Housing Shortage</h3>
+<ul>
+  <li>UK housebuilding peaked at ~350,000 homes/year in 1968 (when councils built huge numbers of social homes)</li>
+  <li>Since the 1980s "Right to Buy" policy (which allowed council tenants to buy their homes at a discount) removed 2 million council homes from social housing stock — only ~5% were replaced</li>
+  <li>England's social housing waiting list: approximately <strong>1.2 million households</strong> on waiting lists (2023)</li>
+  <li>Private renters now number ~4.6 million households — the sector has doubled since 2000</li>
+  <li>Average UK house price (2024): ~£285,000 — roughly <strong>8× average earnings</strong> (ONS, England), compared to about 4× in 1997. First-time buyers in London face prices of ~£500,000</li>
+  <li>Child homelessness: over 150,000 children living in temporary accommodation in England (2024)</li>
+</ul>
+
+<h3>Causes of the Housing Crisis</h3>
+<table>
+  <tr><th>Cause</th><th>Detail</th></tr>
+  <tr><td>Planning restrictions and the Green Belt</td><td>Green Belt around major UK cities covers 1.6 million hectares (13% of England's land area). Development in the Green Belt is highly restricted, preventing housing on the most convenient land around cities. Critics argue Green Belt restrictions protect the gardens of existing wealthy homeowners at the expense of younger people unable to afford homes. Labour's 2024 planning reforms introduced the concept of the "grey belt" — lower-quality Green Belt land available for development.</td></tr>
+  <tr><td>NIMBYism</td><td>"Not In My Back Yard" — local residents and local councillors routinely oppose new housing developments in their area, even where national need is obvious. Homeowners benefit from rising house prices and often oppose anything that might slow price growth. The UK planning system gives significant power to local objectors. Studies suggest councils in high-demand areas refuse a disproportionate share of applications.</td></tr>
+  <tr><td>Demographics and household formation</td><td>UK population has grown (from 56 million in 1981 to over 68 million in 2023 — partly through migration). More significantly, average household size has shrunk: from 2.9 people/household in 1971 to 2.4 in 2021 — more single-person and small households create more demand for homes even without population growth. Rising divorce rates, later marriage, and longer lifespans all contribute.</td></tr>
+  <tr><td>Right to Buy and loss of social housing</td><td>Margaret Thatcher's 1980 Right to Buy scheme allowed ~2 million council houses to be sold. Only a fraction were replaced, causing the social housing stock to collapse from ~6.5 million units (1979) to ~4 million (2023). Successive governments failed to fund replacement social homes — many sold homes are now in the private rented sector, rented back to councils at far higher costs.</td></tr>
+  <tr><td>Land banking by developers</td><td>Large housebuilders buy land with planning permission but do not build immediately — they "bank" land and release it slowly to maintain high house prices and profit margins. Local Government Association analyses have found planning permissions for hundreds of thousands of homes that had not been built.</td></tr>
+  <tr><td>Help to Buy criticism</td><td>The government's Help to Buy scheme (2013–2023) gave buyers an equity loan for new-build homes. Critics argue it inflated new-build house prices by effectively subsidising developers — house builders' profits reached record highs while prices rose. A National Audit Office report (2019) estimated the scheme would lend around £29 billion and found many beneficiaries were people who could have bought anyway, and it did little for those on the lowest incomes who most need affordable housing.</td></tr>
+  <tr><td>Construction industry capacity</td><td>Shortage of skilled construction workers (bricklayers, carpenters, plumbers) — partly caused by Brexit restricting EU labour. Training pipelines are insufficient. Materials costs rose sharply post-COVID and post-Ukraine war (timber +40%, steel +50% in 2021–22).</td></tr>
+</table>
+
+<h3>Proposed Solutions to the Housing Crisis</h3>
+<table>
+  <tr><th>Solution</th><th>Detail</th><th>Evaluation</th></tr>
+  <tr><td>Green Belt reform / "grey belt"</td><td>Release lower-quality Green Belt land (scrubland, car parks, poorly used land near transport) for housing. Labour's 2024 NPPF reforms introduced the grey belt concept and mandatory housing targets for councils.</td><td>Genuinely increases supply near existing infrastructure. Controversial — any weakening of Green Belt protection faces fierce local opposition. Risk of sprawl if not accompanied by proper transport investment.</td></tr>
+  <tr><td>Increase social/council house building</td><td>The government builds (or funds housing associations to build) genuinely affordable social housing — with rents set at roughly 50–80% of market rates — rather than relying solely on the private market.</td><td>High upfront public spending required. Would address the deepest unmet need but requires political will to fund at scale. The 1945–1970 model shows government can build large volumes if it commits to it.</td></tr>
+  <tr><td>Abolish Right to Buy (or restrict discounts)</td><td>Ending or significantly restricting Right to Buy would stop further erosion of social housing stock. Wales abolished it in 2019; Scotland phased it out in 2016; England sharply cut the discounts in 2024.</td><td>Politically unpopular in England. But Wales and Scotland provide a model suggesting it can be done without political catastrophe.</td></tr>
+  <tr><td>Planning reform and streamlining</td><td>Speed up the planning approval process; reduce the power of local objectors to block developments that meet national need; introduce zoning systems (as used in the USA and most of Europe) rather than case-by-case planning decisions.</td><td>Could significantly increase the pace of development. Risk that communities lose meaningful ability to shape their local environment.</td></tr>
+  <tr><td>Urban densification and brownfield development</td><td>Build more homes on brownfield sites within existing cities; allow greater height (apartments above shops, taller residential buildings); more mixed-use development.</td><td>More sustainable than greenfield development; reduces commuting; but brownfield remediation costs are high and there is not enough brownfield to meet all the demand.</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Housing Crisis:</strong> The housing crisis is caused by a combination of supply-side failures (not enough homes being built) and demand-side pressures (population growth, household fragmentation, investment buying). In an evaluate question, always distinguish between causes and solutions, and note who bears the cost of each solution. Green Belt reform helps future buyers but is opposed by existing owners; more social housing helps the poorest but requires public spending. The best answers recognise these trade-offs.
+</div>
+
+<h2>5. Egan's wheel</h2>
+
+<div class="definition">
+    <strong>Egan's wheel</strong> shows the parts that a sustainable community needs. A good community has all of them.
+</div>
+
+<table>
+    <tr><th>Part</th><th>Question to ask</th></tr>
+    <tr><td><strong>Housing and built environment</strong></td><td>Are homes good quality and the right size?</td></tr>
+    <tr><td><strong>Transport and connections</strong></td><td>Can people get around without a car?</td></tr>
+    <tr><td><strong>Services</strong></td><td>Are there schools, doctors and shops nearby?</td></tr>
+    <tr><td><strong>Economy</strong></td><td>Are there jobs?</td></tr>
+    <tr><td><strong>Environment</strong></td><td>Are there parks? Is energy use low?</td></tr>
+    <tr><td><strong>Social and cultural</strong></td><td>Is it friendly and safe? Are there places to meet?</td></tr>
+    <tr><td><strong>Governance</strong></td><td>Do local people have a say?</td></tr>
+    <tr><td><strong>Equity</strong></td><td>Is it fair for everyone, now and in the future?</td></tr>
+</table>
+
+<h2>6. Greenfield vs Brownfield Development</h2>
+
+<table>
+  <tr><th>Feature</th><th>Greenfield</th><th>Brownfield</th></tr>
+  <tr><td>Definition</td><td>Previously undeveloped land — often agricultural, green belt, or natural habitat on the urban fringe</td><td>Previously developed urban land — former industrial sites, derelict buildings, disused railways/docks</td></tr>
+  <tr><td>Cost</td><td>Lower land acquisition cost; lower remediation cost; cheaper to build on (no contamination)</td><td>Higher land cost (in cities); expensive contamination clean-up; demolition of existing structures</td></tr>
+  <tr><td>Location</td><td>Outskirts of towns/cities or in rural areas — away from services; car-dependent</td><td>Within existing urban areas — close to jobs, services, public transport; sustainable location</td></tr>
+  <tr><td>Infrastructure</td><td>New infrastructure must be built from scratch (roads, drains, utilities, schools)</td><td>Existing urban infrastructure available; public transport already serves area</td></tr>
+  <tr><td>Environmental impact</td><td>Destroys natural/agricultural habitat; increases urban sprawl; contributes to biodiversity loss; increases flood risk (impermeable surfaces replacing soil)</td><td>Regenerates derelict land; reduces urban sprawl; can improve urban environment; contamination must be carefully managed</td></tr>
+  <tr><td>Government policy</td><td>UK government officially prioritises brownfield first; Green Belt protections make many greenfield sites legally difficult to develop</td><td>National Planning Policy Framework: brownfield land preferred; a 2017 target for 90% of suitable brownfield sites to have planning permission by 2020</td></tr>
+  <tr><td>Housing crisis argument</td><td>Some argue Green Belt restrictions must be relaxed to meet UK housing shortfall (300,000+ homes/year needed); "grey belt" concept introduced 2024</td><td>Not enough brownfield land to meet demand; brownfield sites often too expensive or contaminated; urban densification the alternative</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Greenfield vs Brownfield:</strong> This is often an evaluate/weigh-up question. The strongest answers acknowledge that <em>both have a role</em>, make a clear decision on which to prioritise (with justification), and recognise that the housing crisis may require re-examining strict green belt protections while ensuring that any greenfield development is sustainable and well-connected to transport. Remember: not all Green Belt is high quality — "grey belt" is the Labour government's (2024) attempt to allow development on lower-value Green Belt without damaging the best countryside.
+</div>
+
+<h2>7. Brownfield example: Cardiff Bay</h2>
+
+<p>Cardiff once sent coal all over the world. When the trade ended, its docks were left empty and polluted. Work to regenerate them began in 1987.</p>
+
+<table>
+    <tr><th>Change</th><th>Result</th></tr>
+    <tr><td><strong>Barrage finished in 1999</strong></td><td>It made a freshwater lake of about 200 hectares</td></tr>
+    <tr><td><strong>New buildings</strong></td><td>Homes, offices, restaurants, the Wales Millennium Centre and the Senedd (Welsh Parliament)</td></tr>
+    <tr><td><strong>Jobs</strong></td><td>Thousands of new jobs, many in services</td></tr>
+    <tr><td><strong>Wildlife</strong></td><td>Mud flats used by wading birds were lost. New wetlands were made near Newport to make up for this.</td></tr>
+    <tr><td><strong>Local people</strong></td><td>Some people in Butetown felt that new flats were too expensive for them</td></tr>
+</table>
+
+<h2>8. Greenfield example: Plasdŵr</h2>
+
+<p>Plasdŵr is on farmland in north-west Cardiff. Up to 7,000 homes are planned, with schools, shops, parks and cycle paths. Supporters say that Cardiff needs family homes. Opponents worry about lost fields and extra traffic.</p>
+
+<h2>9. Retail Change in the UK</h2>
+<p>Where people shop has changed more in thirty years than in the previous three hundred. You need to know the concepts of <strong>range</strong>, <strong>threshold population</strong> and <strong>catchment area</strong>, and the causes and effects of the shift out of the CBD and onto the internet.</p>
+
+<div class="definition">
+<strong>Range:</strong> The maximum distance people are willing to travel to obtain a good or service. Low-order goods such as milk have a small range; high-order goods such as a sofa or a wedding outfit have a large one.<br>
+<strong>Threshold population:</strong> The minimum number of people needed to support a shop or service so that it remains profitable. A newsagent needs a few hundred; a department store needs hundreds of thousands.<br>
+<strong>Catchment area:</strong> The area from which a shop, service or centre draws its customers — in effect, the area within its range.
+</div>
+
+<h3>The Decline of CBD Shopping</h3>
+<ul>
+  <li><strong>Cost:</strong> Business rates and rents are highest in the CBD, so a shop must take more per square metre there than anywhere else.</li>
+  <li><strong>Access:</strong> Parking is limited and expensive, and congestion makes car journeys slow — a serious disadvantage for bulky purchases.</li>
+  <li><strong>Competition:</strong> Out-of-town retail parks and internet retailers undercut CBD stores on both cost and convenience.</li>
+  <li><strong>Consequences:</strong> Vacant units, the loss of anchor department stores, charity shops and takeaways replacing comparison retail, and a downward spiral as falling footfall drives further closures. Responses include pedestrianisation, "experience" retail and leisure, markets and events, and converting redundant upper floors and department stores to housing.</li>
+</ul>
+
+<h3>The Rise of Out-of-Town Retail</h3>
+<table>
+  <tr><th>Why they grew</th><th>Effects</th></tr>
+  <tr><td>Cheap land on the urban fringe allows large single-storey stores and free parking</td><td>Convenient for car-owning households doing a large weekly shop; poor for those without a car, which is a form of inequality</td></tr>
+  <tr><td>Access from ring roads and motorway junctions gives a very large catchment area</td><td>Draws trade away from the CBD and from smaller nearby towns</td></tr>
+  <tr><td>Space for warehousing on site cuts distribution costs</td><td>Increases car journeys and emissions; consumes greenfield land on the edge of the city</td></tr>
+</table>
+
+<h3>Technology and Online Shopping</h3>
+<p>Internet retailing removes the need for a shop's catchment area to be geographical at all: a warehouse in the Midlands can serve the whole country. Online sales accounted for roughly <strong>27–28% of all retail sales in Great Britain by 2026</strong> (ONS), having risen from under 20% before 2020 and spiked far higher during pandemic closures.</p>
+<table>
+  <tr><th>Impact</th><th>Detail</th></tr>
+  <tr><td>Social</td><td>Convenience and wider choice, particularly for people who are housebound or live remotely; but the loss of the high street removes a place where people meet, which matters most for the isolated</td></tr>
+  <tr><td>Economic</td><td>Retail jobs shift from shops to warehouses and delivery driving, often on less secure terms and in different places — usually near motorway junctions rather than in town centres. Business rates income falls for local councils</td></tr>
+  <tr><td>Environmental</td><td>Fewer shopping trips by car, but far more van journeys, heavy packaging use and a high rate of returns; large distribution sheds consume land near motorway corridors</td></tr>
+</table>
+
+<h2>10. Online shopping or the high street?</h2>
+
+<p>In 2006 about 3p in every £1 spent in shops was spent online. It rose above 35p for a short time in the 2021 lockdown. It is now a little over 25p.</p>
+
+<table>
+    <tr><th>Internet shopping</th><th>Out-of-town centre</th><th>High street</th></tr>
+    <tr><td>Open all day, and goods come to your door</td><td>Free parking and large shops</td><td>Easy to reach by bus or on foot</td></tr>
+    <tr><td>More delivery vans, and jobs move to warehouses</td><td>Hard to use without a car</td><td>Empty units where shops have closed</td></tr>
+</table>
+
+<h3>A changing high street: Stockton-on-Tees</h3>
+
+<p>Stockton in north-east England had many empty shops. The council bought and knocked down the Castlegate shopping centre. It is making a riverside park in its place. The old Globe Theatre was restored and reopened in 2021. The plan is to have fewer shops, but more events and visitors.</p>
+
+<div class="exam-tip">Use Egan's wheel to judge any new housing plan. Say which parts it meets and which it misses.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why does the UK need more homes?</li>
+    <li>Name five parts of Egan's wheel.</li>
+    <li>Give one benefit and one cost of the Cardiff Bay scheme.</li>
+    <li>How has online shopping changed high streets?</li>
+</ul>
+
+</div>
+</body>
+</html>

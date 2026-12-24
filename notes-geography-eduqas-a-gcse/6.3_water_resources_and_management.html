@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A 6.3 — Water Resources and Management</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.3 Water Resources and Management</h1>
+<p class="spec-ref">Eduqas A GCSE Geography (C111) &mdash; Component 2: Environmental and Development Issues</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why demand for water is rising, how countries try to supply it, and why this can cause conflict. You also need one place where too much water is taken.</p>
+
+<h2>1. Global Water Distribution</h2>
+
+  
+  <svg viewBox="-38 0 638 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;">
+    <text x="300" y="20" font-size="12" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">Where is Earth's Water? (Proportional representation)</text>
+    
+    <rect x="40" y="35" width="450" height="30" fill="#3b82f6" rx="4"/>
+    <rect x="40" y="35" width="11" height="30" fill="#86efac" rx="4"/>
+    <text x="30" y="55" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="end">All water</text>
+    <text x="500" y="55" font-size="10" font-family="sans-serif" fill="#1e3a5f">96.5% oceans</text>
+
+    
+    <rect x="40" y="80" width="450" height="30" fill="#bfdbfe" rx="4"/>
+    <rect x="40" y="80" width="310" height="30" fill="#93c5fd" rx="4"/>
+    <rect x="40" y="80" width="137" height="30" fill="#60a5fa" rx="4"/>
+    <text x="30" y="100" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="end">Freshwater</text>
+    <text x="70" y="100" font-size="9" font-family="sans-serif" fill="#1e3a5f">69% ice</text>
+    <text x="195" y="100" font-size="9" font-family="sans-serif" fill="#1e3a5f">30% groundwater</text>
+    <text x="395" y="100" font-size="9" font-family="sans-serif" fill="#1e3a5f">1% surface</text>
+
+    
+    <rect x="40" y="125" width="450" height="30" fill="#dbeafe" rx="4"/>
+    <rect x="40" y="125" width="315" height="30" fill="#a5f3fc" rx="4"/>
+    <rect x="40" y="125" width="90" height="30" fill="#67e8f9" rx="4"/>
+    <text x="30" y="145" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="end">Surface water</text>
+    <text x="60" y="145" font-size="9" font-family="sans-serif" fill="#1e3a5f">87% lakes</text>
+    <text x="200" y="145" font-size="9" font-family="sans-serif" fill="#1e3a5f">11% swamps</text>
+    <text x="380" y="145" font-size="9" font-family="sans-serif" fill="#1e3a5f">2% rivers</text>
+
+    <text x="300" y="185" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">Only ~0.3% of all Earth's water is accessible freshwater in rivers, lakes, and groundwater</text>
+  </svg>
+
+  <p>Only <strong>2.5% of all Earth's water is freshwater</strong>, and of that, 69% is locked in ice caps and glaciers. Only around 0.3% of all water on Earth is accessible freshwater in rivers, lakes, and shallow groundwater — yet this tiny fraction must support all terrestrial life and human needs.</p>
+
+  <h3>Global Distribution of Water Access</h3>
+  <ul>
+    <li><strong>Water-rich regions:</strong> tropical areas (Amazon basin, Congo basin — high rainfall year-round), temperate humid regions (NW Europe, E. North America, parts of East Asia).</li>
+    <li><strong>Water-scarce regions:</strong> Middle East and North Africa (MENA) — most water-scarce region globally; sub-Saharan Africa (economic scarcity); parts of Central/South Asia; W. USA and N. Mexico; Australia's interior.</li>
+    <li>Access is affected not just by physical availability but also by infrastructure, governance, and wealth (economic water scarcity).</li>
+  </ul>
+
+<h2>2. Water Demand</h2>
+  <p>Global freshwater demand has increased <strong>sixfold</strong> over the past 100 years and continues to grow due to several drivers:</p>
+
+  <table>
+    <thead>
+      <tr><th>Driver</th><th>Detail</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Population growth</td><td>World population reached 8 billion in 2022; UN projects 9.7 billion by 2050. More people directly means more water needed for drinking, cooking, sanitation, and food production.</td></tr>
+      <tr><td>Economic development</td><td>Industrialisation requires large amounts of water for manufacturing, cooling, and processing. Growing economies in Asia (India, China) rapidly increasing industrial water demand.</td></tr>
+      <tr><td>Rising living standards</td><td>Richer populations use more water: flush toilets, showers, washing machines, swimming pools, garden irrigation. Average domestic use: UK ~150 litres/day; Sub-Saharan Africa ~20 litres/day.</td></tr>
+      <tr><td>Changing diet</td><td>Meat production is extremely water-intensive: beef requires ~15,000 litres per kg (vs ~1,600 litres for wheat). As diets in NICs shift towards more meat, agricultural water demand surges. China's meat consumption has doubled in 20 years.</td></tr>
+      <tr><td>Climate change</td><td>Higher temperatures increase evaporation, increasing agricultural irrigation needs. Changing precipitation patterns create more frequent droughts in already stressed regions.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Water Use by Sector</h3>
+  <ul>
+    <li><strong>Agriculture:</strong> ~70% of global freshwater withdrawals — mainly for irrigation. Responsible for 90% of consumptive water use (water that is not returned to the source).</li>
+    <li><strong>Industry:</strong> ~20% — cooling for power plants, manufacturing processes, mining.</li>
+    <li><strong>Domestic:</strong> ~10% — drinking, cooking, sanitation, hygiene.</li>
+  </ul>
+
+  <h3>Water Footprints</h3>
+  <div class="definition">
+    <strong>Water footprint:</strong> The total volume of fresh water used to produce the goods and services consumed by a person, a business or a country. It counts the water embedded in what is consumed, not just the water that comes out of the tap.
+  </div>
+  <p>The concept matters because most of the water a person in a high income country uses is invisible to them. Direct domestic use in the UK is around 150 litres a day; once the water embedded in food, clothing and manufactured goods is included, the true figure is many times larger. Two consequences follow, and both are part of the social, economic and environmental reasons why demand varies over time and place:</p>
+  <ul>
+    <li><strong>Virtual water trade.</strong> Importing a water-intensive product means importing the water used to grow or make it. A country with a dry climate can meet its food needs by importing grain rather than irrigating at home &mdash; which in effect transfers water use to the exporting country.</li>
+    <li><strong>Consumption in one place can cause scarcity in another.</strong> Demand for out-of-season fruit, cut flowers, cotton or almonds in wealthy markets draws on irrigation water in drier exporting regions, where local users then compete for what is left. This is why water scarcity is a problem of consumption patterns as well as of rainfall.</li>
+  </ul>
+  <div class="exam-tip">
+    You need to know <em>water footprints</em> and <em>water security</em>. Use the footprint idea whenever a question asks why demand is rising faster than population &mdash; the answer is that rising incomes change diets and consumption, and both carry far more embedded water than the extra drinking water a larger population needs.
+  </div>
+
+<h2>3. What is water security?</h2>
+
+<div class="definition">
+    A place has <strong>water security</strong> when everyone has enough safe water at a price that they can afford.
+</div>
+
+<p>Demand is rising because there are more people, more farms that need irrigation and more industry. People also use more water as they get richer.</p>
+
+<h2>4. Water Stress and Scarcity</h2>
+
+  <div class="definition">
+    <strong>Water stress</strong> — occurs when annual water withdrawals exceed 40% of the available renewable freshwater supply. Affects over 2 billion people globally.
+  </div>
+  <div class="definition">
+    <strong>Water scarcity</strong> — an absolute lack of supply. Two types:
+    <ul style="margin:8px 0 0 16px;">
+      <li><strong>Physical water scarcity</strong> — genuinely insufficient rainfall or water sources. Middle East, N. Africa, parts of sub-Saharan Africa and Central Asia.</li>
+      <li><strong>Economic water scarcity</strong> — water is physically available but infrastructure and investment are absent to access it. Sub-Saharan Africa — water is present but wells, pipes, and treatment plants are not.</li>
+    </ul>
+  </div>
+
+  <div class="case-study">
+    <strong>Case Study: Day Zero — Cape Town, South Africa (2018)</strong>
+    <p style="margin-top:8px;">Cape Town nearly became the first major city in the world to run out of municipal water supply. Following three years of below-average rainfall (2015–2017), reservoir levels fell below 30% of capacity by January 2018. "Day Zero" — the day dam levels would reach 13.5%, taps would be turned off and residents would have to queue at communal distribution points — was projected for April 2018.</p>
+    <ul>
+      <li><strong>Emergency measures:</strong> Household water restricted to 87 litres per person per day, then tightened to 50 litres in February 2018 (WHO suggests 50–100 litres for basic needs). Agricultural water allocations cut. Hotels and restaurants imposed strict limits.</li>
+      <li><strong>Outcome:</strong> Day Zero was avoided — a combination of emergency restrictions, public compliance (90%+), minor rainfall improvement, and accelerated desalination and groundwater extraction. But only narrowly.</li>
+      <li><strong>Lessons:</strong> Urban water systems are vulnerable to climate variability; demand management (not just supply) is critical; groundwater over-extraction accelerated; desalination is expensive but a necessary insurance. Cape Town has since invested in diversifying water sources.</li>
+    </ul>
+  </div>
+
+<h2>5. Impacts of Water Insecurity</h2>
+
+  <table>
+    <thead>
+      <tr><th>Impact</th><th>Detail</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Waterborne disease</td><td>Cholera, typhoid, dysentery, and diarrhoea spread through contaminated water. WHO: about 440,000 children under 5 die from diarrhoeal diseases each year — much of it linked to unsafe water and sanitation. About 2 billion people lack access to safely managed drinking water.</td></tr>
+      <tr><td>Food insecurity</td><td>Agriculture is entirely dependent on water; water shortages → crop failures → famine. Sahel region (sub-Saharan Africa): recurring droughts causing chronic food insecurity for tens of millions of people.</td></tr>
+      <tr><td>Conflict</td><td>Competition for scarce water resources fuels tensions. Israel/Palestine: Israelis (including settlers) use several times more water per capita than Palestinians in the West Bank; control of West Bank aquifers a major dispute. Water wars predicted as a defining feature of 21st-century geopolitics.</td></tr>
+      <tr><td>Economic underdevelopment</td><td>Without reliable water, industries cannot function, agriculture stagnates, and health costs drain resources. Women in LICs spend 200 million hours collectively per day collecting water — time unavailable for education or work.</td></tr>
+      <tr><td>Forced migration</td><td>Water scarcity drives people from their homes — "climate refugees." Sahel droughts contributing to migration to North Africa and Europe. Pacific island communities (Kiribati, Tuvalu) threatened by saltwater intrusion into freshwater supplies.</td></tr>
+      <tr><td>Gender inequality</td><td>In many LICs, women and girls are responsible for water collection — walking 2–6 hours/day. Girls miss school; women cannot participate in economic activity. Providing clean water to villages often dramatically improves girls' school attendance.</td></tr>
+    </tbody>
+  </table>
+
+<h2>6. Large Dam Case Study: Three Gorges Dam, China</h2>
+
+  
+  <svg viewBox="0 0 660 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:660px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#dbeafe;">
+    
+    <rect x="0" y="130" width="660" height="70" fill="#3b82f6" opacity="0.5"/>
+    
+    <polygon points="0,60 280,60 280,130 0,130" fill="#60a5fa" opacity="0.6"/>
+    
+    <rect x="280" y="50" width="60" height="150" fill="#6b7280" rx="2"/>
+    
+    <rect x="285" y="140" width="50" height="20" fill="#374151"/>
+    <circle cx="295" cy="150" r="5" fill="#fbbf24"/>
+    <circle cx="310" cy="150" r="5" fill="#fbbf24"/>
+    <circle cx="325" cy="150" r="5" fill="#fbbf24"/>
+    
+    <rect x="340" y="140" width="320" height="30" fill="#3b82f6" opacity="0.5"/>
+    
+    <path d="M340,155 Q380,145 420,155 Q450,160 480,150" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+    
+    <text x="140" y="50" font-size="12" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">RESERVOIR</text>
+    <text x="140" y="64" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle">(raised to 175m above sea level)</text>
+    <text x="310" y="42" font-size="11" font-family="sans-serif" fill="#fff" text-anchor="middle" font-weight="700">DAM</text>
+    <text x="310" y="30" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle">2,335m wide | 185m tall</text>
+    <text x="500" y="132" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">Yangtze River</text>
+    <text x="500" y="145" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">downstream (lower level)</text>
+    
+    <text x="310" y="175" font-size="10" font-family="sans-serif" fill="#fbbf24" text-anchor="middle" font-weight="600">HEP Turbines</text>
+    
+    <text x="330" y="195" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Three Gorges Dam, Yangtze River, Hubei Province, China — completed 2012</text>
+  </svg>
+
+  <div class="case-study">
+    <strong>Case Study: Three Gorges Dam, China</strong>
+    <p style="margin-top:10px;"><strong>Location:</strong> Yangtze River, Hubei Province, central China. Completed: 2012 (dam wall complete 2006; full capacity 2012). <strong>Size:</strong> 2,335m long, 185m tall — world's largest hydroelectric dam by power output. Cost: ~$37 billion.</p>
+
+    <h3 style="margin-top:12px;">Benefits</h3>
+    <ul>
+      <li><strong>Hydroelectric power:</strong> 22,500 megawatts (MW) capacity — generates around 100 TWh a year — roughly 1% of China's total electricity. Equivalent to replacing ~50 million tonnes of coal per year. Reduces air pollution and CO₂ emissions.</li>
+      <li><strong>Flood control:</strong> Before the dam, major floods devastated the Yangtze floodplain periodically (1954 flood killed 33,000; 1998 flood killed 4,000). The reservoir can store flood water, protecting ~15 million people and 1.5 million hectares of farmland downstream.</li>
+      <li><strong>Navigation:</strong> Raised water levels have allowed larger cargo ships to navigate 2,400km further inland to Chongqing (a municipality of over 30 million people). Shipping freight on the Yangtze increased fivefold since completion.</li>
+      <li><strong>Water supply:</strong> The reservoir stores water for dry-season use, supplying municipalities and agriculture downstream.</li>
+      <li><strong>Economic development:</strong> cheap electricity powered industrial development in western China; reduced coal dependency.</li>
+    </ul>
+
+    <h3 style="margin-top:12px;">Costs and Controversies</h3>
+    <ul>
+      <li><strong>Displacement:</strong> 1.24 million people were forcibly relocated from the reservoir area (flooding 13 cities, 140 towns, 1,350 villages). Many were moved without adequate compensation or support. "Forced migrants" often relocated to marginal land; poverty increased for many families.</li>
+      <li><strong>Cultural heritage loss:</strong> Over 1,000 archaeological and historical sites submerged, including ancient temples, cliff carvings, and palaces. Many were inadequately documented before flooding.</li>
+      <li><strong>Ecosystem impacts:</strong> Chinese Sturgeon (critically endangered, ancient species) populations collapsed — spawning grounds flooded, migration blocked. Baiji river dolphin — declared functionally extinct 2006, partly due to dam effects. The Yangtze is now considered one of the world's most threatened river ecosystems.</li>
+      <li><strong>Sediment trapping:</strong> The dam traps sediment that would naturally enrich the Yangtze delta. Downstream erosion and wetland degradation have resulted. Effectiveness of flood control is also reducing as sediment fills the reservoir.</li>
+      <li><strong>Landslide risk:</strong> The reservoir's fluctuating water levels have destabilised slopes, triggering numerous landslides along the reservoir shoreline since filling, and hundreds of potential landslide sites have been identified.</li>
+      <li><strong>Induced seismicity:</strong> The weight of water in the reservoir has been linked to increased minor earthquake frequency in the region.</li>
+    </ul>
+
+    <p><strong>Overall evaluation:</strong> The Three Gorges Dam is an engineering achievement that has brought real flood control and energy benefits to China. However, the human, ecological, and cultural costs are immense and poorly compensated. It stands as a cautionary example for large dam projects globally.</p>
+  </div>
+
+  <div class="exam-tip">
+    When evaluating the Three Gorges Dam, structure around economic, social, and environmental impacts — both positive and negative. Examiners want a balanced argument. A strong conclusion might be: "While the dam provides significant energy and flood control benefits for China's economy and population, the displacement of 1.24 million people and devastating ecological impacts on the Yangtze ecosystem raise serious questions about whether the project represented sustainable development."
+  </div>
+
+<h2>7. Other Water Management Strategies</h2>
+
+  <h3>Water Transfers</h3>
+  <div class="definition">
+    <strong>Water transfer</strong> — moving water from a water-surplus area to a water-deficit area via canals, pipelines, or tunnels.
+  </div>
+  <p><strong>China's South-North Water Transfer Project</strong> — the world's largest water transfer scheme. Three planned routes move water from the Yangtze River basin (water surplus) northward to the Yellow River basin and Beijing/Tianjin (severe water deficit). Central Route (complete, 2014): 1,432km canal, carries 9.5 billion m³/year to Beijing. Total eventual capacity: 44.8 billion m³/year. Cost: ~$62 billion. Criticisms: further disrupts Yangtze ecosystem; displacement of 350,000+ people for the Central Route alone; may not solve underlying over-abstraction in the north.</p>
+
+  <h3>Desalination</h3>
+  <p>Desalination removes salt from seawater or brackish water to produce drinking water. Two main methods: reverse osmosis (forcing seawater through membranes) and thermal distillation (evaporating and condensing water).</p>
+  <ul>
+    <li><strong>Where used:</strong> Saudi Arabia (world's largest capacity — ~21% of global desalination), UAE, Israel, Spain, USA (California), Australia.</li>
+    <li><strong>Advantages:</strong> provides water in arid areas with no alternative freshwater sources; technology is improving and costs falling.</li>
+    <li><strong>Disadvantages:</strong> extremely energy-intensive — Saudi Arabia uses oil to power desalination, contributing significantly to emissions. Cost: ~$1/m³ vs $0.05/m³ for groundwater extraction. Brine disposal — the concentrated salt residue is pumped back into the sea, harming marine ecosystems around discharge points.</li>
+  </ul>
+
+  <h3>Groundwater Extraction</h3>
+  <p>Aquifers — underground layers of porous rock containing water — are an important freshwater source but can be over-exploited.</p>
+  <p><strong>Ogallala Aquifer (USA)</strong> — one of the world's largest aquifers, underlying 8 states (Kansas, Nebraska, Texas, etc.), supporting the "breadbasket" of the USA. Being pumped out 8–10x faster than natural recharge rate. Water levels have fallen by over 30 m in parts of Kansas and Texas since large-scale pumping began. If exhausted, ~$20bn/year in agriculture would be unviable. A "slow-motion crisis" with no easy solution.</p>
+
+  <h3>Rainwater Harvesting</h3>
+  <p>Low-tech, low-cost collection of rainwater for later use. Appropriate technology suitable for LICs.</p>
+  <ul>
+    <li><strong>India's johads</strong> — traditional earthen check dams and ponds that capture monsoon rainfall. In Rajasthan, NGO Tarun Bharat Sangh has built or restored thousands of johads in around 1,000 villages, bringing rivers back to life that had been dry for decades. Proven, low-cost, community-maintained.</li>
+    <li><strong>Rooftop collection</strong> — gutters and pipes channel roof water to storage tanks. Common in rural areas of India, Tanzania, Nepal. WaterAid installs these widely. Low maintenance, no electricity needed.</li>
+  </ul>
+
+  <h3>Greywater Recycling</h3>
+  <p>Reusing household water from baths, showers, and washing machines for toilet flushing and garden irrigation — reducing demand for treated drinking water by 30–50% in domestic settings. Common in water-stressed areas of Australia, Israel, and parts of Europe.</p>
+
+<h2>8. Irrigation</h2>
+
+<p>About 70% of the fresh water that people use goes on farming. Flooding a field with water is cheap, but much of it evaporates. <strong>Drip irrigation</strong> sends drops to each plant through small pipes. It uses far less water, but the pipes cost more.</p>
+
+<h2>9. Taking too much: Punjab, north-west India</h2>
+
+<div class="definition">
+    <strong>Over-abstraction</strong> means taking water from the ground faster than rain can replace it.
+</div>
+
+<ul>
+    <li>From the 1960s farmers in <strong>Punjab</strong> grew more wheat and rice. Rice needs a lot of water.</li>
+    <li>There are now more than a million wells. Power for the pumps is free or cheap.</li>
+    <li>In much of the state the water table falls by about half a metre or more each year.</li>
+</ul>
+
+<table>
+    <tr><th>Effect</th><th>Who is affected</th></tr>
+    <tr><td>Wells must be dug deeper</td><td>Poor farmers cannot pay for this and fall into debt</td></tr>
+    <tr><td>Water becomes salty or polluted</td><td>Families who drink from wells</td></tr>
+    <tr><td>Less water in future</td><td>Everyone, as Punjab grows much of India's wheat</td></tr>
+</table>
+
+<p><strong>Solutions:</strong> plant crops that need less water, such as maize. Charge for power. Store monsoon rain so that it soaks into the ground. Farmers need help to change, because the government buys their rice at a fixed price.</p>
+
+<h2>10. A river that crosses borders: the Nile</h2>
+
+<p>The Nile flows through 11 countries. Egypt gets more than 90% of its fresh water from it.</p>
+
+<p>Ethiopia has built the <strong>Grand Ethiopian Renaissance Dam</strong> on the Blue Nile. It opened fully in 2025.</p>
+
+<table>
+    <tr><th>Country</th><th>View</th></tr>
+    <tr><td><strong>Ethiopia</strong></td><td>The dam gives power to millions of people and can be used to sell electricity</td></tr>
+    <tr><td><strong>Sudan</strong></td><td>It could reduce floods, but it worries about safety</td></tr>
+    <tr><td><strong>Egypt</strong></td><td>It fears that less water will reach its farms in dry years</td></tr>
+</table>
+
+<p>They have talked for years, but have not signed a full agreement about how to share water in a drought.</p>
+
+<h2>11. Sustainable Water Management</h2>
+
+  <div class="definition">
+    <strong>Integrated Water Resource Management (IWRM)</strong> — a planning approach that coordinates the development and management of water, land, and related resources across all sectors (agriculture, industry, domestic) and scales (local to national), aiming for efficiency, equity, and environmental sustainability.
+  </div>
+
+  <div class="case-study">
+    <strong>Case Study: Singapore — "Four National Taps" Strategy</strong>
+    <p style="margin-top:8px;">Singapore has very limited natural freshwater sources and has historically depended heavily on rainfall and water imported from Malaysia. Facing extreme vulnerability, Singapore developed a world-leading water security strategy:</p>
+    <ol style="margin-top:8px;">
+      <li><strong>Imported water</strong> (from Malaysia — water agreements ending 2061; Singapore is preparing for full independence).</li>
+      <li><strong>Local catchment water</strong> — two-thirds of Singapore's land area drains into 17 reservoirs.</li>
+      <li><strong>NEWater</strong> — highly purified reclaimed water from wastewater, treated to drinking water standard (and beyond — used in semiconductor manufacturing). Meets 40% of current needs; planned to meet 55% by 2060.</li>
+      <li><strong>Desalinated water</strong> — 5 desalination plants, planned to meet 30% of needs by 2060.</li>
+    </ol>
+    <p>Singapore now recycles 40% of its water and is widely seen as one of the most water-secure cities in a water-scarce setting — a model for water-scarce megacities globally.</p>
+  </div>
+
+  <div class="case-study">
+    <strong>Case Study: Israel — World Leader in Water Efficiency</strong>
+    <p style="margin-top:8px;">Israel receives an average of only 500mm rainfall per year (but ranges from 800mm in the north to 30mm in the Negev desert). Yet it is self-sufficient in food production and has a thriving agricultural export industry.</p>
+    <ul>
+      <li><strong>Drip irrigation</strong> — invented in Israel in the 1960s (Netafim company). Delivers water directly to plant roots, reducing agricultural water use by 30–60% compared to traditional irrigation. Now used on a small but growing share of the world's irrigated land.</li>
+      <li><strong>Treated wastewater reuse</strong> — 85% of Israel's wastewater is treated and reused for agriculture — highest rate in the world. (Spain is 2nd at ~17%.) Virtually all irrigation in the Negev uses recycled water.</li>
+      <li><strong>Desalination</strong> — 5 large plants supply ~80% of Israel's drinking water. Sorek plant (largest reverse osmosis plant when built, 2013) produces water at just $0.54/m³.</li>
+      <li><strong>National water grid</strong> — National Water Carrier (1964) transfers water 130km from the Sea of Galilee to the drier south.</li>
+    </ul>
+  </div>
+
+  <h3>Appropriate Technology: WaterAid</h3>
+  <p>WaterAid is a UK-based NGO providing safe water and sanitation to communities in LICs using appropriate, affordable technology:</p>
+  <ul>
+    <li><strong>Hand pumps</strong> — manually operated borehole pumps (e.g. India Mark II). Durable, repairable by local communities with basic training. Costs ~$25 to provide one person with clean water access for life.</li>
+    <li><strong>Biosand filters</strong> — sand and gravel filter housed in concrete or plastic container. Removes 98%+ of bacteria, parasites, and turbidity from water. Easy to construct and maintain locally.</li>
+    <li><strong>Pit latrines and CLTS</strong> — Community-Led Total Sanitation reduces open defecation, which is a primary source of water contamination.</li>
+  </ul>
+
+<div class="exam-tip">Match the scheme to the place. A huge dam may help a city. A hand pump may help a remote village more.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is a water footprint?</li>
+    <li>Why is the water table falling in Punjab?</li>
+    <li>Why does Egypt worry about Ethiopia's dam?</li>
+    <li>What is appropriate technology?</li>
+</ul>
+
+</div>
+</body>
+</html>

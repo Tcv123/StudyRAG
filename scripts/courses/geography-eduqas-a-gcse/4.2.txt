@@ -1,0 +1,38 @@
+g Which SMP policy means keeping the coastline where it is? || Hold the line || Managed retreat || Do nothing || Advance the line
+g What does soft engineering do? || Works with nature || Uses only concrete || Blocks every wave || Moves towns inland
+g What is a gabion? || A wire cage filled with rocks || A wooden fence on a sand dune || A curved concrete sea wall || A pipe that adds sand to a beach
+g What is planted to hold sand dunes together? || Marram grass || Oak trees || Wheat || Heather
+g Which barrier protects London from storm surges? || The Thames Barrier || The Tees Barrage || The Severn Bridge || The Cardiff Barrage
+g Which organisation forecasts severe weather in the UK? || The Met Office || The Post Office || Ofcom || The Bank of England
+g What is cost–benefit analysis? || Comparing what a scheme costs with what it saves || Counting how many people have visited a beach || Measuring how fast a cliff is wearing away || Asking tourists how much they spend each day
+g What does managed retreat create in low areas? || Salt marsh || Coral reef || Desert || Peat bog
+g What is the policy of no active intervention also called? || Do nothing || Hold the line || Advance the line || Build higher
+g What does beach nourishment add to a beach? || Sand or shingle || Fresh water || Concrete blocks || Seaweed
+g Which country has built a new raised island called Hulhumalé? || The Maldives || Iceland || Japan || Jamaica
+a Why was the sea wall at Abbotts Hall Farm in Essex broken on purpose? || To let salt marsh form and absorb the waves || To make the fields larger for growing wheat || To give ships a shorter route to the harbour || To move the village closer to the open sea
+a Why is a salt marsh a good natural defence? || Its plants slow waves and trap mud || Its water freezes and blocks the tide || Its salt makes the waves much heavier || Its sand is too hot for waves to cross
+a Why do SMPs cover long stretches of coast? || Work in one place affects others along the shore || The law says that every beach must look the same || It is cheaper to print one long map than many || Waves move only along coasts that have a plan
+a How does a flood warning help coastal people? || They can move belongings upstairs and leave in time || They can stop the tide from rising along the shore || They can build a sea wall during the following hour || They can claim money before the flood has happened
+a Why might a poor island nation struggle to defend its coast? || Sea walls cost far more than it can afford || Sea walls work only in countries with cold seas || It has no waves that are strong enough to matter || It has too much sand to need any kind of defence
+r The benefit of a scheme is £3 million and its cost is £6 million. What would a cost–benefit analysis suggest? || The scheme costs more than it saves, so it may not be built || The scheme saves more than it costs, so it should be built || The scheme will pay for itself exactly, so it should start || The scheme cannot be judged, because money is not involved
+r Why might "do nothing" be fair for a country but unfair for a village? || Money goes where it helps most people, but villagers lose homes || Money goes to the village first, but the country loses its homes || Everyone in the country gains a new house, except for the villagers || Everyone in the village is paid well, while the country gets nothing
+r Which plan is most sustainable for low farmland as sea level rises? || Let part of it become marsh and build a lower wall further inland || Build the present wall higher every year whatever the cost may be || Leave the wall to break and give people no help or any warning || Add new homes behind the wall so that more people are protected
+r Raising islands saves a capital city but not outer islands. What issue does this raise? || Some people must leave homes and ways of life behind || All people can stay, because every island is made safe || No one is affected, because outer islands have no value || The capital will sink, because it holds too much sand
+wg 2 State two types of hard engineering used on coasts. || Sea walls; groynes; rock armour; gabions (any two)
+wg 2 State two benefits of salt marsh. || It absorbs wave energy; stores carbon; gives birds and young fish a home; costs little to look after (any two)
+wg 2 State what is meant by managed retreat. || Letting the sea flood an area of low land; in a planned way, often by moving or breaking a sea wall
+wa 4 Explain how "hold the line" and "managed retreat" are different. || Hold the line keeps the coast where it is; it uses walls or added sand to protect homes and roads; managed retreat lets the sea in as far as a new line; it makes salt marsh and is used where land has a low value
+wa 4 Explain how governments are responding to rising sea level in one Small Island State. || Names a state, such as the Maldives; a sea wall protects the capital, Malé; the higher island of Hulhumalé was built from sand; some small islands are being left; leaders ask other countries to cut emissions
+wa 4 Explain why some parts of a coast are protected and others are not. || Defences are costly; places with many homes, roads or a power station are worth more than the scheme costs; farmland is worth less; so it may be left to erode or flood
+c What are the four SMP choices? ~~ Hold the line, advance the line, managed retreat (realignment) and do nothing.
+c What is a Shoreline Management Plan? ~~ A plan for a long stretch of coast. It says how each part will be managed for the next 100 years.
+c What is cost–benefit analysis? ~~ Comparing the cost of a scheme with the value of what it protects.
+c Give an example of managed retreat in Essex. ~~ Abbotts Hall Farm, where the sea wall was broken in 2002 to make salt marsh.
+c Give an example of managed retreat in Sussex. ~~ Medmerry, where new marsh protects homes near Selsey.
+c How does the UK warn people about coastal floods? ~~ The Met Office and Environment Agency use forecasts, maps and phone alerts.
+c How are the Maldives adapting? ~~ With a sea wall round Malé and a higher new island called Hulhumalé.
+c Why is it hard for people to leave a Small Island State? ~~ They may lose their homes, culture and country, and other countries may not accept them.
+c What is the Thames Barrier? ~~ A set of gates across the river that close to protect London from storm surges.
+c Give one good and one bad point of a sea wall. ~~ It gives strong protection, but it is costly and can make the beach wash away.
+a Why does a beach protect the land behind it? || Waves lose energy as they run up the sand || Waves gain energy as they run up the sand || Sand soaks up salt, so waves become smaller || Sand reflects sunlight, so the tide stays low
+a Why might a council choose rock armour rather than a sea wall? || It is often cheaper and quicker to put in place || It lasts for ever and never needs to be moved || It lets people walk more easily on to the beach || It is made only from sand found on the beach
