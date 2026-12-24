@@ -44796,6 +44796,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y201.1": {
+  "name": "The Rise of Islam c.550–750: The Middle East, c.550–620",
+  "green": [
+   {
+    "q": "Which two empires were the great powers of the Middle East in about 550?",
+    "options": [
+     "Byzantine and Sasanian",
+     "Roman and Ottoman",
+     "Frankish and Persian",
+     "Egyptian and Greek"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the capital of the Byzantine Empire?",
+    "options": [
+     "Ctesiphon",
+     "Damascus",
+     "Alexandria",
+     "Constantinople"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the capital of the Sasanian Empire?",
+    "options": [
+     "Jerusalem",
+     "Antioch",
+     "Ctesiphon",
+     "Medina"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the official religion of the Sasanian Empire?",
+    "options": [
+     "Christianity",
+     "Zoroastrianism",
+     "Judaism",
+     "Buddhism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Byzantine emperor ruled from 527 to 565?",
+    "options": [
+     "Justinian",
+     "Heraclius",
+     "Constantine",
+     "Maurice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What disease spread around the Mediterranean from 541?",
+    "options": [
+     "Cholera",
+     "Smallpox from America",
+     "Typhus",
+     "Plague"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Sasanian king conquered Syria, Palestine and Egypt after 603?",
+    "options": [
+     "Darius III",
+     "Yazdegerd III",
+     "Khusrau II",
+     "Shapur I"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Byzantine emperor defeated the Persians in 627 to 628?",
+    "options": [
+     "Justinian",
+     "Heraclius",
+     "Phocas",
+     "Leo III"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city did the Persians take in 614?",
+    "options": [
+     "Jerusalem",
+     "Constantinople",
+     "Mecca",
+     "Rome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the nomadic herders of Arabia called?",
+    "options": [
+     "Mawali",
+     "Vikings",
+     "Berbers",
+     "Bedouin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main animal of long-distance trade in Arabia?",
+    "options": [
+     "The ox",
+     "The elephant",
+     "The camel",
+     "The llama"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which tribe controlled Mecca?",
+    "options": [
+     "Aws",
+     "Quraysh",
+     "Khazraj",
+     "Ghassan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the shrine at Mecca called?",
+    "options": [
+     "The Kaaba",
+     "The Dome of the Rock",
+     "The Parthenon",
+     "The Hagia Sophia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a haram?",
+    "options": [
+     "A market where only horses could be sold",
+     "A tax paid by every farmer in the desert",
+     "A council made up of the Byzantine governors",
+     "A sacred area where fighting was forbidden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In about which year was the Prophet Muhammad born?",
+    "options": [
+     "500",
+     "622",
+     "570",
+     "650"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Into which clan of the Quraysh was he born?",
+    "options": [
+     "Umayya",
+     "Hashim",
+     "Makhzum",
+     "Taym"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom did he marry in about 595?",
+    "options": [
+     "Khadija",
+     "Aisha",
+     "Fatima",
+     "Hind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Khadija do?",
+    "options": [
+     "She governed Medina",
+     "She was a Persian princess",
+     "She led an army",
+     "She ran a trading business"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which uncle protected the Prophet Muhammad in Mecca?",
+    "options": [
+     "Abu Sufyan",
+     "Abu Lahab",
+     "Abu Talib",
+     "Abu Musa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year do Muslims believe that the first revelation came?",
+    "options": [
+     "570",
+     "610",
+     "632",
+     "661"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the structure of society in Arabia?",
+    "options": [
+     "It was based on tribes and clans, which gave their members protection",
+     "It was based on cities, which were ruled by governors sent from Persia",
+     "It was based on one kingdom, which had a single code of written law",
+     "It was based on churches, which owned most of the pasture and the wells"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did membership of a tribe matter so much?",
+    "options": [
+     "Without a tribe, no man was allowed to visit any of the markets by law",
+     "Each tribe had its own king, who paid his men a wage for their service",
+     "Each tribe had its own language, and could not understand its neighbours",
+     "Without a state or police, only a man's kin would avenge or defend him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the blood feud?",
+    "options": [
+     "A battle fought each year between two empires",
+     "A payment made to the keepers of the Kaaba",
+     "A duty to avenge a killing on the killer's kin",
+     "A form of sacrifice offered to the desert gods"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the religion of most Arabs before Islam?",
+    "options": [
+     "Belief in one god only, with churches in every one of the camps",
+     "Belief in many gods and spirits, with shrines and sacred stones",
+     "Belief in the Persian king as a god, with temples of fire in Mecca",
+     "Belief in no gods at all, with laws made by a council of traders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which other faiths were present in Arabia?",
+    "options": [
+     "Judaism in some oases and Yemen, and Christianity in the north and south",
+     "Buddhism in the towns of the west, and Hinduism along the eastern coast",
+     "Zoroastrianism in Mecca, and the worship of the emperor in the oases",
+     "Islam in the far north, and the religion of ancient Egypt in the south"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Mecca important?",
+    "options": [
+     "It was the richest farming land in the whole of Arabia",
+     "It was a port with a great harbour on the Persian Gulf",
+     "It was the capital of a Byzantine province with an army",
+     "It was a place of pilgrimage and a centre of trade"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did pilgrimage help trade at Mecca?",
+    "options": [
+     "Pilgrims had to give all of their goods to the keepers of the shrine",
+     "Pilgrims came from Rome and paid for their visit with loads of silk",
+     "Sacred months of peace let people meet, worship and exchange goods",
+     "Sacred laws made every trader sell his goods for the same low price"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do historians disagree about Meccan trade?",
+    "options": [
+     "Older writers said there was no trade, but others have found Meccan coins in every part of China",
+     "Older writers described a rich spice trade, but others say that it was mostly local goods such as leather",
+     "All of the trading records were kept in Mecca, but they were written in a script that no one can read",
+     "All of the merchants were Persian, but they have been described as Arabs in the Byzantine records"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What effect did wealth have on Meccan society?",
+    "options": [
+     "Gaps grew between rich clans and weaker people, and old duties were strained",
+     "Everyone became equally rich, and slaves and orphans were no longer found",
+     "Traders left the town, and Mecca had become a village by the year 600",
+     "The clans gave up trade, and all of them turned to farming and fishing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the two empires use Arab allies?",
+    "options": [
+     "The Quraysh served Persia and the Aws served Byzantium as tax collectors",
+     "The Ghassanids served as bishops and the Lakhmids served as Persian priests",
+     "The empires had no Arab allies, because they had built a wall across the desert",
+     "The Ghassanids served Byzantium and the Lakhmids served Persia as border forces"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to these client kingdoms by about 602?",
+    "options": [
+     "Both had joined together and had conquered Syria and Iraq",
+     "Both had become Muslim and had moved their people to Medina",
+     "Both had been weakened or removed by the empires that they served",
+     "Both had been destroyed by an army that was sent from Mecca"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did plague affect the empires?",
+    "options": [
+     "It affected only the desert, and so gave the empires more pasture",
+     "It killed many people, and cut tax income and the number of soldiers",
+     "It came from Arabia, and led the empires to close all of the roads",
+     "It ended before 550, and so had no effect upon any later wars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the war of 602 to 628 so damaging?",
+    "options": [
+     "It exhausted both empires, ruined provinces and left them short of money and men",
+     "It joined both empires together, and so left the Arabs with no one to trade with",
+     "It was fought only at sea, and so destroyed all of the ports in the Red Sea",
+     "It was fought in Arabia, and so destroyed the towns of Mecca and of Medina"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did religious division weaken Byzantium?",
+    "options": [
+     "Many Christians in Greece had become Zoroastrian and had joined Persia",
+     "Most of the soldiers were Jewish and had refused to fight on holy days",
+     "Most of the bishops were Arabs and had wished to be ruled from Mecca",
+     "Many Christians in Syria and Egypt rejected the emperor's official teaching"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What military strengths did Arabs have?",
+    "options": [
+     "Heavy armour, elephants and siege towers",
+     "Large fleets, cannon and trained engineers",
+     "Mobility, endurance and knowledge of the desert",
+     "Stone castles, longbows and paid garrisons"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What experience of war had many Arabs gained?",
+    "options": [
+     "Sieges, and service in the armies of the Frankish kings",
+     "Raiding, and service with or against the two empires",
+     "Naval battles, and service as pilots on the Indian Ocean",
+     "None, since war was forbidden in every part of Arabia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the message of the Prophet Muhammad in Mecca?",
+    "options": [
+     "There is one God, people will be judged, and the rich must care for the poor",
+     "There are many gods, people should trade freely, and the clans must stay as they are",
+     "There is no life after death, and people should obey the Persian king in all things",
+     "There will be a war with Byzantium, and only soldiers will be saved by taking part"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did leaders of the Quraysh oppose him?",
+    "options": [
+     "His teaching supported the Persians, and they had an alliance with Byzantium",
+     "He had refused to trade, and had closed all of the markets in the town",
+     "He had led an army against them, and had already taken control of the Kaaba",
+     "His teaching challenged their gods, their ancestors and the standing of the shrine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were among the first believers?",
+    "options": [
+     "Abu Sufyan, Heraclius and most of the leaders of the Quraysh",
+     "The Christian bishops of Syria and the priests of the Persians",
+     "Khadija, Ali, Abu Bakr and a number of young or poorer people",
+     "The Jews of Medina and the kings of the Ghassanids and Lakhmids"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the year 619 a turning point?",
+    "options": [
+     "Mecca was captured, and he became the ruler of the whole town",
+     "Khadija and Abu Talib died, and he lost his clan's protection",
+     "The Persians invaded, and he was taken as a prisoner to Iraq",
+     "The first revelation came, and he began to preach in public"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did the weakness of the empires prepare the way for Islam?",
+    "options": [
+     "It made later conquest possible, but does not explain the religion or the unity it created",
+     "It explains everything, since Islam had been founded by Byzantine and by Persian exiles",
+     "It had no effect, since both of the empires had been stronger in 630 than in the year 550",
+     "It delayed the growth of Islam, since weak empires had sent many more soldiers to Arabia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Mecca a great centre of international trade?",
+    "options": [
+     "It was the largest port in the world, and its ships had sailed to India and China every year",
+     "It had no trade of any kind, and its people had lived only by growing wheat and olive trees",
+     "It was a Persian trading post, and the Quraysh had been officials who were paid by the king",
+     "It was an important local market and shrine, but the evidence for a great luxury trade is weak"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the main problem with the sources for Arabia before Islam?",
+    "options": [
+     "Most were written at the time by Persians, and they had wished to praise the Arab tribes",
+     "There are too many of them, and they all agree about each of the events in every detail",
+     "Most were written down by Muslims a century or more later, and outside accounts are few",
+     "They are all in Latin, and they were written by monks who had been born in Mecca itself"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was tribalism in shaping the early history of Islam?",
+    "options": [
+     "It was of no importance, because all of the tribes had been abolished before 610",
+     "It gave protection and fighting strength, but its rivalries also had to be overcome",
+     "It was wholly harmful, because no tribe had ever supported the Prophet Muhammad",
+     "It was wholly helpful, because the tribes had never fought against one another"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did monotheism find listeners in Arabia?",
+    "options": [
+     "Jews and Christians had made the idea known, and old beliefs answered few moral questions",
+     "The Byzantines had forced it on every tribe, and had executed those who would not accept it",
+     "Arabs had already believed in one God, and had never worshipped at the shrines of any others",
+     "The Persians had taught it to the Quraysh, and had built several of their temples in Mecca"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the greater long-term weakness of the empires: plague or war?",
+    "options": [
+     "Plague alone, since the two empires had been at peace with one another since the year 500",
+     "War alone, since the plague had not reached any land that belonged to either of the empires",
+     "Neither, since both of the empires had recovered completely by the beginning of the 630s",
+     "Each made the other worse, since plague reduced the resources needed for a very long war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was society in Arabia in crisis by about 600?",
+    "options": [
+     "It had collapsed, since all of the tribes had died in the plague and the wars of the two empires",
+     "It was completely stable, since nothing had changed in the towns or the desert for centuries",
+     "There were tensions over wealth and protection, but the idea of a general crisis can be overstated",
+     "It was in crisis only in Yemen, since the rest of the country had been under Byzantine rule"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the Meccan period be judged?",
+    "options": [
+     "As a complete success, since the whole of Mecca had accepted Islam before the year 615",
+     "As small in numbers but vital, since it formed the message and a loyal core of believers",
+     "As a failure, since no one had listened and the message had been given up in the year 619",
+     "As of little interest, since the first believers had all lived in Medina since the year 610"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did geography affect the history of Arabia?",
+    "options": [
+     "Desert made conquest from outside hard, while trade routes linked the people to the wider world",
+     "Desert cut off the people completely, and so no idea or trader had ever come from outside",
+     "Rich soil made the people peaceful, and so there had been no need for either raiding or trade",
+     "Great rivers joined the tribes together, and so the country had always been under one king"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the Middle East in 620 is best supported?",
+    "options": [
+     "Its great powers were at their strongest, and everyone had expected them to conquer Arabia",
+     "Its great powers had already fallen, and Arab armies had ruled over Syria for twenty years",
+     "Its great powers were allies, and they had agreed to share the land of Arabia between them",
+     "Its great powers were tired and divided, but no one could have expected Arabia to replace them"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y201.2": {
+  "name": "The Rise of Islam c.550–750: The establishment of Islam, c.620–32",
+  "green": [
+   {
+    "q": "What was the hijra?",
+    "options": [
+     "The battle at which the Meccans were defeated for the first time",
+     "The move of the Prophet Muhammad and his followers from Mecca to Medina",
+     "The yearly journey made by traders from Mecca to the land of Syria",
+     "The meeting at which the first caliph was chosen by his companions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did the hijra take place?",
+    "options": [
+     "622",
+     "610",
+     "630",
+     "632"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Medina called before the hijra?",
+    "options": [
+     "Ta'if",
+     "Petra",
+     "Khaybar",
+     "Yathrib"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What marks the first year of the Muslim calendar?",
+    "options": [
+     "The first revelation",
+     "The capture of Mecca",
+     "The hijra",
+     "The birth of the Prophet Muhammad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two Arab tribes in Medina were at odds with each other?",
+    "options": [
+     "Quraysh and Thaqif",
+     "Aws and Khazraj",
+     "Hashim and Umayya",
+     "Ghassan and Lakhm"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the Meccan believers who moved to Medina called?",
+    "options": [
+     "Muhajirun (emigrants)",
+     "Ansar (helpers)",
+     "Mawali (clients)",
+     "Dhimmis (protected people)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the believers of Medina called?",
+    "options": [
+     "Muhajirun (emigrants)",
+     "Kharijites (seceders)",
+     "Quraysh (traders)",
+     "Ansar (helpers)"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the word for the community of believers?",
+    "options": [
+     "Jizya",
+     "Diwan",
+     "Umma",
+     "Fitna"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was the battle of Badr?",
+    "options": [
+     "622",
+     "624",
+     "627",
+     "630"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who won the battle of Badr?",
+    "options": [
+     "The Muslims",
+     "The Meccans",
+     "The Byzantines",
+     "The Persians"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle of 625 were the Muslims defeated?",
+    "options": [
+     "Badr",
+     "Hunayn",
+     "Yarmuk",
+     "Uhud"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was dug to defend Medina in 627?",
+    "options": [
+     "A tunnel",
+     "A canal",
+     "A trench",
+     "A well"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was signed with the Meccans in 628?",
+    "options": [
+     "The Constitution of Medina",
+     "The Treaty of Hudaybiyya",
+     "The Pact of Umar",
+     "The Treaty of Yathrib"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Mecca surrender to the Muslims?",
+    "options": [
+     "630",
+     "622",
+     "625",
+     "636"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was done at the Kaaba when Mecca was taken?",
+    "options": [
+     "The building was pulled down",
+     "A palace was built inside it",
+     "The pilgrimage was ended",
+     "The idols were removed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which leader of the Quraysh accepted Islam in 630?",
+    "options": [
+     "Abu Talib",
+     "Abu Bakr",
+     "Abu Sufyan",
+     "Abu Lahab"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Farewell Pilgrimage?",
+    "options": [
+     "The journey of the first Muslims from Mecca to Ethiopia",
+     "The last pilgrimage of the Prophet Muhammad, in 632",
+     "The march of an army towards the Byzantine border in 630",
+     "The return of the emigrants from Medina to Mecca in 624"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did the Prophet Muhammad die in 632?",
+    "options": [
+     "Medina",
+     "Mecca",
+     "Jerusalem",
+     "Damascus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the holy book of Islam?",
+    "options": [
+     "The Torah",
+     "The Avesta",
+     "The Hadith",
+     "The Qur'an"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of the Five Pillars is the giving of a share of wealth?",
+    "options": [
+     "Salat",
+     "Sawm",
+     "Zakat",
+     "Hajj"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Prophet Muhammad leave Mecca?",
+    "options": [
+     "He had been offered the crown of Yemen by its Persian king",
+     "He had lost protection, and there was a plot against his life",
+     "He had been defeated in battle, and the town had been burned",
+     "He had wished to live nearer to the border of the empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the people of Medina invite him?",
+    "options": [
+     "They wanted a fair judge who could end their feuds",
+     "They wanted a general who could attack the Persians",
+     "They wanted a trader who could open a market for silk",
+     "They wanted a priest who could look after the Kaaba"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the hijra so important?",
+    "options": [
+     "Islam gained control of the Kaaba and of the trade with Syria at once",
+     "Islam lost its leader, and the believers had to choose someone else",
+     "Islam became the religion of all of the tribes of Arabia within a month",
+     "Islam gained a base where faith and government could grow together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Constitution of Medina?",
+    "options": [
+     "A code of laws that ended the tribes and gave all the land to the poor",
+     "A treaty that made Medina a province of the empire ruled from Constantinople",
+     "An agreement that joined the groups of the town in one community for defence",
+     "A list of soldiers that showed how much each man would be paid for his service"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Constitution treat the Jewish tribes named in it?",
+    "options": [
+     "They had to accept Islam or leave the town within one year of the signing",
+     "They kept their own religion and shared in the defence of Medina",
+     "They were given control of the town and of all of its weapons",
+     "They were not mentioned, because they had left before the hijra"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the role given to the Prophet Muhammad in it?",
+    "options": [
+     "Disputes were to be brought to God and to him",
+     "Taxes were to be paid to his family for ever",
+     "He was to be king and to be followed by a son",
+     "He was to lead prayers but to have no other power"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Constitution change ideas of loyalty?",
+    "options": [
+     "Clans were abolished, and each person had to take the name of a new tribe",
+     "Loyalty to the Persian king was set above loyalty to any Arab leader",
+     "Men could choose a new clan each year, and had no duty to help the old one",
+     "A community based on faith was set above the tribe, though clans went on"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Muslims raid Meccan caravans?",
+    "options": [
+     "The emigrants had been asked to do so by the Quraysh, who shared the profit",
+     "They needed ships, and the caravans carried timber from the coast to the hills",
+     "The emigrants had lost their goods, and Mecca's trade was its weak point",
+     "They wished to close the road to Medina, and to stop all pilgrims from travelling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Badr important?",
+    "options": [
+     "A large force beat a smaller one, and this led the Meccans to give up the town",
+     "A small force beat a larger one, and this was seen as a sign of God's help",
+     "It was the first battle at which the Byzantines had fought beside the Muslims",
+     "It was the last battle of the war, and the Quraysh accepted Islam the next day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the defeat at Uhud show?",
+    "options": [
+     "That discipline was needed, since archers had left their posts",
+     "That the Meccans had a new weapon, since they had used cannon",
+     "That Medina could not be defended, since it was captured and burned",
+     "That the Muslims had no leaders, since all of them had stayed at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the siege of 627 fail?",
+    "options": [
+     "The river flooded, and the Meccans lost all of their boats and their siege engines",
+     "The Byzantines came to help Medina, and the Meccans were defeated in a battle",
+     "The Muslims had left the town, and the Meccans found that there was no one there",
+     "The trench stopped the cavalry, and the allies of the Meccans quarrelled and left"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to three of the Jewish tribes of Medina?",
+    "options": [
+     "All three became Muslim and were given command of the army that took Mecca",
+     "All three moved to Mecca and were given control of the trade with the Persians",
+     "Two were expelled and one was destroyed after being accused of helping the enemy",
+     "Two became kings in Yemen and one stayed in Medina as the keepers of the wells"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Treaty of Hudaybiyya valuable?",
+    "options": [
+     "It gave the Muslims control of Mecca, together with all of its trade",
+     "It gave peace and recognition, which let Islam spread among the tribes",
+     "It gave the Meccans control of Medina, together with its date palms",
+     "It gave the Persians a reason to accept Islam as their own religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was Mecca taken in 630?",
+    "options": [
+     "With a large army, little fighting and a general pardon",
+     "With a small raid, a long siege and the death of all its people",
+     "With Persian help, a night attack and the burning of the Kaaba",
+     "With a payment of gold, a marriage and the exile of the Quraysh"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many tribes accept Islam in 630 to 631?",
+    "options": [
+     "Byzantine priests had ordered them to do so and had paid for their journey",
+     "A famine had made them leave their lands, and Medina had offered them farms",
+     "Persian armies had forced them to do so and had taken their children as hostages",
+     "Success, security and shared belief made alliance with Medina attractive"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Islam offer that tribal life did not?",
+    "options": [
+     "A written map of the desert, new wells and freedom from any laws",
+     "A promise of wealth for all, an end to trade and a life without work",
+     "A moral code, equality among believers and hope of life after death",
+     "A king chosen by birth, a class of priests and a nobility of landowners"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did economic factors help the rise of Islam?",
+    "options": [
+     "Taxes on Europe, gold mines and banks supported the army and its ships",
+     "Caravan raids, spoils and zakat supported the community and its poor",
+     "Silk farms, slave labour and tolls supported the priests of the Kaaba",
+     "Loans from Persia, rents and fines supported the kings of the Ghassanids"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was a share of the spoils used?",
+    "options": [
+     "One fifth was kept for the community, for the poor and for the Prophet's needs",
+     "One half was sent to the emperor, and the rest was given to the Quraysh traders",
+     "All of it was destroyed, because believers were not allowed to own any goods",
+     "All of it was sold, and the money was used to build a wall around Mecca"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What message was given at the Farewell Pilgrimage?",
+    "options": [
+     "That Persia should be invaded, and that Ali should become its first governor",
+     "That Medina should be left, and that all believers should live in Mecca",
+     "That the tribes should be separated, and that each should have its own leader",
+     "That all believers were brothers, and that old blood feuds were at an end"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What had not been clearly settled when the Prophet Muhammad died?",
+    "options": [
+     "Whether there was one God, and how believers should pray to Him",
+     "Whether Mecca was a holy place, and who had first built the Kaaba",
+     "Who should lead the community, and how a leader should be chosen",
+     "Whether the poor should be helped, and how much should be given"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What best explains the success of Islam by 632?",
+    "options": [
+     "A large army had been sent by the Persians to force the tribes to obey the rulers of Medina",
+     "A powerful message was joined with leadership, alliances and growing political strength",
+     "The Quraysh had supported it since 610 and had used their wealth to buy the other tribes",
+     "The tribes of Arabia had already been united since 550 and had only needed a new name"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the Constitution of Medina a constitution in the modern sense?",
+    "options": [
+     "It was more an agreement among groups, but it created a new kind of political community",
+     "It was, since it had set up an elected parliament, law courts and a president with a fixed term",
+     "It was not, since it had dealt only with the price of dates and with the use of the town's wells",
+     "It was, since it had been copied from the written constitution of the city of Constantinople"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the hijra compared with the capture of Mecca?",
+    "options": [
+     "The hijra was a defeat, while the capture of Mecca had been the true beginning of the religion",
+     "The hijra changed nothing, since the believers had returned to Mecca within a few months",
+     "The capture of Mecca changed nothing, since the town had already been empty for ten years",
+     "The hijra made a state possible, while the capture of Mecca showed that it had triumphed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was the spread of Islam before 632 due to war?",
+    "options": [
+     "It was due to war alone, since no person had ever become a Muslim without a battle",
+     "War played no part, since the Muslims had not fought anyone until the death of Muhammad",
+     "Victories built prestige, but treaties, preaching and alliances brought in more people",
+     "It was due to the wars of others, since the Muslims had been protected by Heraclius"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the unity of Arabia secure in 632?",
+    "options": [
+     "It was complete, since every tribe had been paying taxes to Medina since the year 622",
+     "It rested largely on loyalty to the Prophet Muhammad, and soon had to be fought for",
+     "It had never existed, since only the people of Medina had accepted Islam before 650",
+     "It was secure, since the Byzantines had promised to defend it against any rebel tribes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main importance of the Medinan period?",
+    "options": [
+     "Religion, law, defence and economic life were brought together under one leader",
+     "Religion was separated from government, and the tribes were ruled by a Persian prince",
+     "The Qur'an was replaced by tribal law, and the leaders returned to the old gods",
+     "Trade was ended, and the believers gave up any contact with other towns or tribes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should historians use the early Muslim biographies of the Prophet Muhammad?",
+    "options": [
+     "They are useless, since they had been written by enemies who had never read any page of the Qur'an",
+     "They are complete and contemporary, since they were written each day by officials in the town of Medina",
+     "They are all in Greek, since the first writers had been Byzantine monks who lived near Constantinople",
+     "They are essential, but were written down generations later and need to be compared with other evidence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Hudaybiyya criticised by some believers but later seen as a victory?",
+    "options": [
+     "Its terms were harsh, but the Meccans had agreed to leave Arabia",
+     "It gave up the Qur'an, but the Meccans had promised to restore it",
+     "Its terms looked weak, but peace allowed far more people to join",
+     "It ended the hijra, but the believers were glad to go back to Mecca"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the treatment of Mecca in 630 help Islam?",
+    "options": [
+     "Harshness removed all of the Quraysh, so that none of them had any later influence",
+     "Mercy turned powerful enemies into supporters with skills that the new state needed",
+     "Neutrality allowed the idols to remain, so that no one in the town was offended",
+     "Delay allowed the Meccans to escape, so that the town could be given to the Persians"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on the years 622 to 632 is best supported?",
+    "options": [
+     "In ten years a persecuted group had become the leading power in Arabia",
+     "In ten years a powerful empire had become a small and divided community",
+     "In ten years nothing had changed, except for the name of one desert town",
+     "In ten years the tribes had been destroyed, and Arabia had lost its trade"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y201.3": {
+  "name": "The Rise of Islam c.550–750: The Rightly Guided Caliphs, 632–61",
+  "green": [
+   {
+    "q": "Who was the first caliph?",
+    "options": [
+     "Umar",
+     "Uthman",
+     "Abu Bakr",
+     "Ali"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the word caliph mean?",
+    "options": [
+     "King of kings",
+     "Successor or deputy",
+     "High priest",
+     "Judge of the desert"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was the first caliph chosen?",
+    "options": [
+     "At a meeting in Medina",
+     "At the Kaaba in Mecca",
+     "At a camp near Damascus",
+     "At the court of Heraclius"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the Ridda Wars?",
+    "options": [
+     "Wars against the Franks in southern France",
+     "Wars between Ali and the Governor of Syria",
+     "Wars against the Berbers in North Africa",
+     "Wars against tribes that broke away after 632"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the best-known general of the Ridda Wars?",
+    "options": [
+     "Tariq ibn Ziyad",
+     "Amr ibn al-As",
+     "Khalid ibn al-Walid",
+     "Abu Sufyan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which false prophet was defeated at the battle of Yamama?",
+    "options": [
+     "Mukhtar",
+     "Musaylima",
+     "Mani",
+     "Mazdak"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which battle of 636 gave the Muslims Syria?",
+    "options": [
+     "Yarmuk",
+     "Qadisiyya",
+     "Badr",
+     "Siffin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which battle opened Iraq to the Muslims?",
+    "options": [
+     "Yarmuk",
+     "Uhud",
+     "The Camel",
+     "Qadisiyya"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which battle of 642 broke the last great Persian army?",
+    "options": [
+     "Yamama",
+     "Ajnadayn",
+     "Nihavand",
+     "Karbala"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which caliph entered Jerusalem in about 637?",
+    "options": [
+     "Uthman",
+     "Umar",
+     "Ali",
+     "Mu'awiya"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who conquered Egypt from 639?",
+    "options": [
+     "Amr ibn al-As",
+     "Khalid ibn al-Walid",
+     "Musa ibn Nusayr",
+     "Ali"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the jizya?",
+    "options": [
+     "A tax paid on trade with India",
+     "A share of spoils for soldiers",
+     "A gift made at the pilgrimage",
+     "A tax paid by non-Muslims"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the diwan of Umar?",
+    "options": [
+     "A council that chose the next caliph",
+     "A camp built for soldiers in Egypt",
+     "A register of those entitled to a payment",
+     "A book containing the poems of the tribes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which garrison towns were founded in Iraq?",
+    "options": [
+     "Damascus and Homs",
+     "Basra and Kufa",
+     "Fustat and Kairouan",
+     "Baghdad and Samarra"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Umar die in 644?",
+    "options": [
+     "He was stabbed by a Persian slave",
+     "He was killed in the battle of Yarmuk",
+     "He died of plague in Syria",
+     "He was killed by rebels from Egypt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was the third caliph chosen?",
+    "options": [
+     "By a vote of the whole army",
+     "By the will of Abu Bakr",
+     "By a battle near Basra",
+     "By a council of six companions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "To which clan did Uthman belong?",
+    "options": [
+     "Hashim",
+     "Taym",
+     "Umayya",
+     "Adi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Uthman do about the Qur'an?",
+    "options": [
+     "He had it translated into Greek and Persian",
+     "He had a standard text copied and sent out",
+     "He forbade anyone but priests to read it",
+     "He had it carved on the walls of Mecca"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which battle of 656 did Ali defeat Aisha, Talha and Zubayr?",
+    "options": [
+     "The battle of the Camel",
+     "The battle of Siffin",
+     "The battle of Karbala",
+     "The battle of Nahrawan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who killed Ali in 661?",
+    "options": [
+     "A Byzantine soldier",
+     "A Persian slave",
+     "A Syrian general",
+     "A Kharijite"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was there disagreement in 632?",
+    "options": [
+     "There were two sons of the Prophet, and both of them had wished to rule Mecca",
+     "The Byzantines had put forward a leader, and the Persians had put forward another",
+     "There was no agreed way to choose a leader, and different groups had claims",
+     "The Qur'an had named three leaders, and they had disagreed about their duties"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Abu Bakr acceptable to most Muslims?",
+    "options": [
+     "He was the richest man in Arabia and had bought the loyalty of the tribes",
+     "He was an early believer, a close companion and respected by the Quraysh",
+     "He was the youngest of the companions and would rule for the longest time",
+     "He was a famous general and had already conquered both Syria and Egypt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did some believe that Ali should have led?",
+    "options": [
+     "He was the cousin and son-in-law of the Prophet, and an early believer",
+     "He was the oldest of the companions, and had already governed Medina",
+     "He was the head of the Quraysh, and had commanded them at Badr",
+     "He was the son of Abu Bakr, and had been named in his father's will"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did tribes rebel in 632?",
+    "options": [
+     "They had been attacked by the Quraysh, and they had asked the Persians for help against the caliph's army",
+     "They had never heard of Islam, and they had wished to remain a part of the Byzantine Empire",
+     "They had wanted Ali as their leader, and they had refused to accept any other member of the Quraysh",
+     "They thought that their agreement had been with Muhammad personally, and disliked paying zakat to Medina"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the Ridda Wars important?",
+    "options": [
+     "They destroyed Mecca and moved the capital of the state to Syria",
+     "They ended the power of the Quraysh and made the tribes independent",
+     "They united Arabia under Medina and created an experienced army",
+     "They brought the Persians into Arabia and led to the loss of Yemen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the conquests begin so soon after the Ridda Wars?",
+    "options": [
+     "They were planned by the Byzantines, who had hired the tribes to attack Persia",
+     "They turned the energy of the tribes outwards and offered both reward and purpose",
+     "They were needed because Arabia had been struck by floods and there was no land",
+     "They were started by Ali, who had wished to escape from the caliph's control"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the early conquests so successful?",
+    "options": [
+     "Fast, motivated armies met empires worn out by war and with discontented provinces",
+     "Huge armies with heavy siege guns met peaceful peoples who had no soldiers or walls",
+     "Hired Greek fleets landed on every coast, and the cities had no time to close their gates",
+     "The two empires joined the Muslims, and helped them to take control of one another's land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What part did leadership play in the conquests?",
+    "options": [
+     "There was no leadership, and each tribe had gone wherever it wished to settle",
+     "The caliphs led every battle in person, and all of them had been killed in Persia",
+     "Byzantine generals had changed sides, and led the armies as far as the Indus",
+     "Generals such as Khalid moved boldly, and caliphs directed campaigns from Medina"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many towns surrender without a long fight?",
+    "options": [
+     "They were promised that they would never pay any tax to any ruler again",
+     "They had been left empty, because the people had moved to Constantinople",
+     "They were offered safety of life, property and worship in return for tribute",
+     "They had already become Muslim, and had asked the caliph for a governor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened when Jerusalem surrendered?",
+    "options": [
+     "Umar pulled down its churches and sent all Christians to Arabia",
+     "Umar gave its Christians a guarantee of their churches and safety",
+     "Umar gave it to Heraclius in return for the whole of Egypt",
+     "Umar made it the capital and moved the companions there from Medina"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the garrison towns for?",
+    "options": [
+     "They kept Arab soldiers together and separate from the conquered people",
+     "They housed the Byzantine prisoners until a ransom was paid for them",
+     "They were markets where the Persians had to sell their land to Arabs",
+     "They were schools where new Muslims were taught to read the Greek language"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was conquered land treated under Umar?",
+    "options": [
+     "It was mostly divided among the soldiers, who lived on it as farmers",
+     "It was mostly turned into desert, so that no enemy army could use it",
+     "It was mostly given to the Church, which had to pay rent to Medina",
+     "It was mostly left with those who farmed it, who paid tax to the state"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were Jews and Christians treated?",
+    "options": [
+     "As slaves who could be sold and had to work on the lands of the caliph",
+     "As full equals who served in the army and could be chosen as the caliph",
+     "As protected people who could worship but paid a tax and had a lower status",
+     "As enemies who had to leave the empire within a year of being conquered"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is Umar often seen as the founder of the Islamic state?",
+    "options": [
+     "He was the first person to accept Islam and wrote down the whole of the Qur'an",
+     "He created a system of payments, governors, courts and garrison towns",
+     "He was the first caliph to be followed by his son and to live in a palace",
+     "He ended the wars and gave Syria, Egypt and Iraq back to their old rulers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the early successes of Uthman?",
+    "options": [
+     "Expansion went on into Iran, Armenia and North Africa, and a fleet was built",
+     "Peace was made with Persia, and the garrison towns were closed one after another",
+     "The tribes were joined together, and all of the soldiers were given farms in Medina",
+     "The whole of Spain was conquered, and the Franks agreed to pay a yearly tribute"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did complaints grow against Uthman?",
+    "options": [
+     "He refused to appoint any governors, and the provinces were left without any law",
+     "He had given up the Qur'an, and had allowed the return of the idols to Mecca",
+     "He was a foreigner, and he had moved the government to a city outside Arabia",
+     "He gave high posts to his own clan, and money from the provinces was disputed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was his murder in 656 so serious?",
+    "options": [
+     "The Byzantines had killed the caliph, and they then took Syria",
+     "Ali had killed him, and he admitted it in front of the people",
+     "Muslims had killed their own caliph, and it opened a civil war",
+     "It ended the caliphate, and there was no leader until about 680"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Mu'awiya oppose Ali?",
+    "options": [
+     "He demanded the throne for Aisha, his sister, and controlled Egypt",
+     "He demanded justice for Uthman, his kinsman, and controlled Syria",
+     "He had been promised the caliphate by Umar, and controlled Medina",
+     "He was a Christian, and wished to give Syria back to Heraclius"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened at Siffin in 657?",
+    "options": [
+     "After long fighting, both sides agreed to arbitration",
+     "After one day, Ali was captured and put to death",
+     "After a truce, both leaders gave up their claims",
+     "After a siege, the city was destroyed by an earthquake"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were the Kharijites?",
+    "options": [
+     "Former supporters of Uthman who had governed Egypt and Syria",
+     "Persian nobles who had accepted Islam in order to keep their land",
+     "Bedouin who had refused to accept any religion except their own",
+     "Former supporters of Ali who rejected arbitration and left him"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did the Byzantine and Sasanian empires lose so much so quickly?",
+    "options": [
+     "The empires had disbanded their armies in 630, and there was no one left to defend any of the towns",
+     "Arab armies were many times larger, and had better armour, siege guns and a fleet on every coast",
+     "Exhaustion and discontent opened the door, but Arab unity, mobility and belief took them through it",
+     "The people of the empires had all become Muslim before the first of the armies left Arabia in 633"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was Abu Bakr's short rule?",
+    "options": [
+     "It achieved nothing, since the tribes had stayed independent until the reign of Uthman",
+     "It decided that the community would survive as one state, and began the move outwards",
+     "It ended the caliphate, since he had refused to name anyone who could follow him",
+     "It was important only for religion, since he had taken no part in any war or in government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Umar the most successful of the first four caliphs?",
+    "options": [
+     "He combined vast expansion with workable government, although some problems were left to his successors",
+     "He was the least successful, since all of the conquests had been lost again by the time that he was killed",
+     "He was successful only in Arabia, since the armies in Syria and in Iraq had refused to obey his orders",
+     "He was no more than a general, since he had taken no interest in taxes, governors or the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was Uthman to blame for the crisis of 656?",
+    "options": [
+     "He was wholly to blame, since the state had been without any problems before he became caliph",
+     "He was not to blame, since the rebels had been Byzantine agents who had come from Egypt",
+     "He was to blame only for the fleet, since its cost had left the garrison towns without food",
+     "His favouring of kin made matters worse, but he also faced strains caused by rapid expansion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Ali fail to unite the Muslims?",
+    "options": [
+     "He refused to be caliph, left government to Aisha and moved to a small village in the desert",
+     "He had no claim of any kind, was unknown to the companions and had never fought in a battle",
+     "He inherited a civil war, relied on divided supporters and faced a well-organised rival in Syria",
+     "He gave up Iraq, joined with Mu'awiya and took part in the attack on the city of Medina"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was arbitration a mistake for Ali?",
+    "options": [
+     "It was a success, since Mu'awiya had accepted the result and had gone back to live in Medina",
+     "It split his own side and gave Mu'awiya standing, though refusing it might have lost him the army",
+     "It made no difference, since Ali had already been killed before the two men had begun to talk",
+     "It was forced on him by the Byzantines, who had wished to stop the war for reasons of trade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the treatment of non-Muslims be judged?",
+    "options": [
+     "It gave more safety than many earlier rulers had, but on terms of clear inequality",
+     "It was one of complete equality, since all of the subjects had the same rights and taxes",
+     "It was one of constant persecution, since no church or synagogue had been left standing",
+     "It was one of neglect, since the caliphs had not known that there were any in the empire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the most lasting result of the First Fitna?",
+    "options": [
+     "The return of the Persian Empire, which had ruled over Iraq again until the year 750",
+     "The end of expansion, since no Muslim army had ever fought outside Arabia again",
+     "The loss of the Qur'an, since all of the copies had been destroyed at the battle of Siffin",
+     "The division over leadership from which Sunni, Shi'a and Kharijite traditions grew"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was religion or reward the stronger motive for the conquests?",
+    "options": [
+     "Reward alone, since the soldiers had not been Muslim and had known nothing of the new religion",
+     "Religion alone, since the soldiers had been forbidden to take any goods, land or payment",
+     "They cannot easily be separated, since faith, unity, security and spoils pointed the same way",
+     "Neither, since the soldiers had been slaves who had been forced to fight by the Persians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on the years 632 to 661 is best supported?",
+    "options": [
+     "Steady decline was hidden by the wealth of Medina and by the friendship of the two great empires",
+     "Astonishing expansion was matched by growing strain over who should lead and who should benefit",
+     "Peaceful growth was ended by a Persian invasion and by the loss of Syria, Iraq and Egypt",
+     "Religious unity was complete, and the only disputes had been about the price of land in Kufa"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y201.4": {
+  "name": "The Rise of Islam c.550–750: The Umayyad Empire, 661–750",
+  "green": [
+   {
+    "q": "Who founded the Umayyad dynasty?",
+    "options": [
+     "Abd al-Malik",
+     "Yazid",
+     "Al-Walid",
+     "Mu'awiya"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the capital of the Umayyad Empire?",
+    "options": [
+     "Baghdad",
+     "Medina",
+     "Damascus",
+     "Cairo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom did Mu'awiya name as his heir?",
+    "options": [
+     "His brother Uthman",
+     "His son Yazid",
+     "Ali's son Hasan",
+     "The general Amr"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was killed at Karbala in 680?",
+    "options": [
+     "Husayn, grandson of the Prophet Muhammad",
+     "Hasan, the elder brother of Husayn",
+     "Yazid, the second of the Umayyad caliphs",
+     "Ali, the fourth of the Rightly Guided Caliphs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who claimed to be caliph in Mecca from 683?",
+    "options": [
+     "Ibn Ziyad",
+     "Al-Hajjaj",
+     "Mukhtar",
+     "Ibn al-Zubayr"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which caliph ruled from 685 to 705?",
+    "options": [
+     "Mu'awiya",
+     "Umar II",
+     "Abd al-Malik",
+     "Hisham"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which building did he complete in Jerusalem in about 691?",
+    "options": [
+     "The Great Mosque of Kairouan",
+     "The Dome of the Rock",
+     "The Hagia Sophia",
+     "The Church of the Holy Sepulchre"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which language became that of government under him?",
+    "options": [
+     "Arabic",
+     "Greek",
+     "Persian",
+     "Latin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was his harsh governor in Iraq?",
+    "options": [
+     "Tariq",
+     "Khalid",
+     "Abu Muslim",
+     "Al-Hajjaj"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did a Muslim army cross to Spain?",
+    "options": [
+     "661",
+     "732",
+     "711",
+     "750"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led that army?",
+    "options": [
+     "Musa ibn Nusayr",
+     "Tariq ibn Ziyad",
+     "Uqba ibn Nafi",
+     "Abd al-Rahman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Muslim Spain called?",
+    "options": [
+     "Al-Andalus",
+     "Ifriqiya",
+     "Khurasan",
+     "Sindh"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which young general conquered Sindh in 711 to 712?",
+    "options": [
+     "Qutayba ibn Muslim",
+     "Tariq ibn Ziyad",
+     "Maslama",
+     "Muhammad ibn al-Qasim"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which city did the Umayyads fail to capture in 717 to 718?",
+    "options": [
+     "Carthage",
+     "Toledo",
+     "Constantinople",
+     "Alexandria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of 732 did the Franks stop a Muslim army?",
+    "options": [
+     "Roncevaux",
+     "Tours (Poitiers)",
+     "Guadalete",
+     "Talas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were non-Arab converts to Islam called?",
+    "options": [
+     "Mawali",
+     "Ansar",
+     "Dhimmis",
+     "Muhajirun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which caliph (717 to 720) tried to treat converts more fairly?",
+    "options": [
+     "Yazid I",
+     "Marwan II",
+     "Al-Walid I",
+     "Umar II"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which family overthrew the Umayyads?",
+    "options": [
+     "The Fatimids",
+     "The Ghassanids",
+     "The Abbasids",
+     "The Zubayrids"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle of 750 ended Umayyad rule?",
+    "options": [
+     "Siffin",
+     "The Zab",
+     "Karbala",
+     "Yarmuk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did the revolution begin?",
+    "options": [
+     "Khurasan",
+     "Egypt",
+     "Spain",
+     "Yemen"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Mu'awiya strengthen his rule after 661?",
+    "options": [
+     "He relied on Persian nobles, forced conversion and a new holy city",
+     "He relied on the people of Medina, free elections and an end to taxes",
+     "He relied on Byzantine soldiers, heavy fines and the exile of all tribes",
+     "He relied on loyal Syrian troops, able governors and patient bargaining"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did he move the centre of power to Syria?",
+    "options": [
+     "It was the birthplace of Islam, with the Kaaba and the graves of the companions",
+     "It was the poorest of the provinces, with few people who could rebel against him",
+     "It was his own base, with a disciplined army and a tradition of administration",
+     "It was the only land that he still held, because Iraq and Egypt had been lost"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the naming of Yazid controversial?",
+    "options": [
+     "It gave the caliphate to a child who was only two years old",
+     "It made the caliphate pass from father to son like a kingship",
+     "It broke a law of the Qur'an that said a caliph must come from Medina",
+     "It ended the caliphate and gave its powers to a council of six"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Husayn challenge Yazid?",
+    "options": [
+     "He would not accept him as rightful caliph, and people in Kufa promised support",
+     "He had been defeated by him in Spain, and wanted to have his province returned",
+     "He had been named as heir by Mu'awiya, and had been crowned already in Damascus",
+     "He wished to become a governor, and people in Syria had promised to pay him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Karbala so important?",
+    "options": [
+     "The victory of Husayn gave Iraq its freedom and brought an end to the Umayyad dynasty",
+     "It destroyed the whole of the Syrian army and allowed the Byzantines to take Damascus",
+     "It was the first battle between Arabs and Persians and led to the conquest of Khurasan",
+     "The death of the Prophet's grandson became a lasting centre of Shi'a memory and protest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Second Fitna?",
+    "options": [
+     "A war of 711 to 718 between the Muslims and the Visigoths",
+     "A tax revolt of 740 by the Berbers of North Africa and Spain",
+     "A civil war of 680 to 692 over who should rule the Muslims",
+     "A dispute of 632 about who should follow Muhammad as leader"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Abd al-Malik win the civil war?",
+    "options": [
+     "He gave Iraq to his rival, moved to Egypt and waited for him to die",
+     "He secured Syria, retook Iraq and sent al-Hajjaj to capture Mecca",
+     "He made peace with the Shi'a, who had then captured Mecca on his behalf",
+     "He hired a Byzantine fleet, which had blocked the harbours of Arabia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Abd al-Malik unify the empire?",
+    "options": [
+     "He introduced Arabic in government and a new coinage with religious texts",
+     "He introduced Greek in government and coins with the head of the emperor",
+     "He introduced a single tribe, and gave all of its members the title of prince",
+     "He introduced one tax only, and gave up any attempt to control the provinces"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the coinage reform important?",
+    "options": [
+     "It replaced silver and gold with paper, which was easier to carry",
+     "It gave each province its own design, which had pleased the governors",
+     "It ended all trade with Byzantium, which had refused to accept coins",
+     "It replaced Byzantine and Persian models with a clear Islamic identity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Dome of the Rock express?",
+    "options": [
+     "The defeat of the Umayyads in a city that had never been Muslim",
+     "The friendship between the caliph and the Emperor of Byzantium",
+     "The confidence of Islam in a city holy to Jews and Christians",
+     "The end of the pilgrimage to Mecca and of the use of the Kaaba"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the conquest of North Africa slow?",
+    "options": [
+     "There were no roads, and the desert could not be crossed by any army",
+     "Berber resistance was strong, and the Byzantines still held coastal towns",
+     "The caliphs had forbidden it, and only a few volunteers had taken part",
+     "The Vandals had a large fleet, and they had destroyed the Muslim ships"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Visigothic Spain fall so quickly?",
+    "options": [
+     "Its nobles were divided over the throne, and King Roderic was defeated and killed",
+     "Its people had already become Muslim, and had asked for a governor from Damascus",
+     "Its army was away in Italy, and the towns had been left with no walls or soldiers",
+     "Its king had sold the country, and had moved his court to the south of France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What helped the expansion into Sindh?",
+    "options": [
+     "A marriage between the caliph and an Indian queen, and a gift of war elephants",
+     "A revolt by Buddhists, who had invited the Franks and Berbers to invade by sea",
+     "A famine in Iraq, which had made a million people move to the valley of the Indus",
+     "A well-supplied army sent by al-Hajjaj, and terms offered to towns that gave in"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were Christians treated under the Umayyads?",
+    "options": [
+     "All were expelled from Syria, and their churches were pulled down before 700",
+     "All became Muslim within ten years, and so the jizya was no longer collected",
+     "Many kept their churches and served as officials, though pressure grew over time",
+     "Most ruled their own provinces, and paid nothing to the caliph in Damascus"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did converts resent Umayyad rule?",
+    "options": [
+     "They were forbidden to pray and had to live outside the towns",
+     "They were often still taxed and treated as inferior to Arabs",
+     "They were made to serve as caliphs and to pay for the army",
+     "They were given higher pay than Arabs and were envied for it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What problem did conversion cause for the treasury?",
+    "options": [
+     "Fewer people paid the taxes charged to non-Muslims",
+     "More people had to be paid a pension by the emperor",
+     "The price of land fell because no one wished to farm it",
+     "The governors refused to collect any tax from Christians"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What tribal rivalry damaged the Umayyads?",
+    "options": [
+     "Aws (eastern) against Khazraj (western) Arabs",
+     "Quraysh (Meccan) against Thaqif (Ta'if) Arabs",
+     "Hashim (Shi'a) against Umayya (Sunni) Berbers",
+     "Qays (northern) against Yaman (southern) Arabs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Third Fitna?",
+    "options": [
+     "Civil war after 656, when Ali fought against Aisha and Mu'awiya",
+     "A war after 717, when the Byzantines retook Syria and Palestine",
+     "Civil war after 744, when Umayyad princes fought over the throne",
+     "A war after 680, when Husayn fought against the army of Yazid"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Abbasids win support?",
+    "options": [
+     "They promised rule by the Persians and a return to the religion of Zoroaster",
+     "They promised rule by a member of the Prophet's family and an end to injustice",
+     "They promised lower pay for soldiers and the closing of the garrison towns",
+     "They promised to give Spain and Africa to those who would fight for them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to one Umayyad prince after 750?",
+    "options": [
+     "Abd al-Rahman escaped and set up his own state in Spain",
+     "Marwan escaped and became Emperor of Byzantium in 751",
+     "Hisham escaped and led the Berbers in a war in Persia",
+     "Umar escaped and was made the first Abbasid governor"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How successful was Mu'awiya as caliph?",
+    "options": [
+     "He failed, since the civil war had gone on until his death and Syria had been lost",
+     "He was a complete success, since no one had ever objected to the rule of Yazid",
+     "He cannot be judged, since he had handed over all of his power to Hasan in 661",
+     "He restored peace and expansion, but hereditary succession stored up conflict"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Abd al-Malik the true founder of the Umayyad state?",
+    "options": [
+     "He was not, since he had lost the civil war and had ended his life as an exile in Constantinople",
+     "He was, since no Umayyad had ever ruled before him and Damascus had been a Byzantine city until 685",
+     "He rebuilt it after civil war and gave it an Arab and Islamic character, though on Mu'awiya's foundations",
+     "He was not, since he had taken no interest in government and had lived in the desert as a hermit"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did expansion slow down after about 718?",
+    "options": [
+     "The caliphs had decided that war was wrong and had disbanded the army",
+     "Distance, stronger enemies, cost and internal quarrels all set limits",
+     "All of the known world had been conquered, and no enemies remained",
+     "The plague had killed every soldier, and none could be found to replace them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main reason for the fall of the Umayyads?",
+    "options": [
+     "Discontent among many groups met a divided ruling family and a well-organised rival",
+     "A single defeat by the Franks had destroyed the only army that the Umayyads had",
+     "The Byzantines had captured Damascus and had put a new dynasty in the place of the old",
+     "The caliphs had given up Islam, and the people of Syria had risen against them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were the Umayyads kings more than caliphs?",
+    "options": [
+     "They were, since each of them had refused the title of caliph and had been crowned by a bishop",
+     "They were not, since each of them had been elected by a vote of the people of Mecca and Medina",
+     "They were neither, since the power had been held by Persian ministers since the year 661",
+     "Their critics said so, but they also promoted Islam through building, language and coinage"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was the battle of Tours in 732?",
+    "options": [
+     "It decided the future of the world, since the caliph himself had been captured with the whole of his army",
+     "It had no effect at all, since the battle had been invented by writers in the nineteenth century",
+     "It ended one raid and helped the Franks' prestige, but distance and revolt did more to limit expansion",
+     "It opened France to the Muslims, who had then ruled in Paris until the time of Charlemagne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should Umayyad treatment of the mawali be judged?",
+    "options": [
+     "It was fair, since converts had been given the best posts and had paid no taxes since 661",
+     "It betrayed the idea of equality among believers, and gave opponents a powerful cause",
+     "It was unimportant, since there had been hardly any converts outside Arabia before 750",
+     "It was popular, since the converts had asked to be kept apart from the Arab soldiers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the revolts of the period have in common?",
+    "options": [
+     "They claimed religious right while expressing anger about power, tax and status",
+     "They were all led by Christians who wished for the return of Byzantine rule",
+     "They were all started by Berbers who wished to be ruled by the Franks",
+     "They had no causes in common, and none of them had mentioned religion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How strong was the Umayyad Empire at its height in about 715?",
+    "options": [
+     "It covered Syria alone, but was held together by a very large and loyal population",
+     "It stretched from France to China, and was ruled directly by one man without governors",
+     "It covered the whole of Europe, but had lost Arabia, Egypt and Iraq to the Persians",
+     "It stretched from Spain to the Indus, but was held together by a small ruling group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the Umayyads is best supported?",
+    "options": [
+     "They lost what others had conquered, but had answered every question about who had the right to rule",
+     "They built nothing that lasted, and Islam disappeared from most of their lands after the year 750",
+     "They turned conquests into an empire, but never fully answered the question of who had the right to rule",
+     "They governed by consent alone, and were removed only because they had become tired of power"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y203.1": {
   "name": "The Crusades: The First Crusade",
   "green": [

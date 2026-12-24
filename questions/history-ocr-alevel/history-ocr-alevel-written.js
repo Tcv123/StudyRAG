@@ -6868,6 +6868,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y201.1": {
+  "green": [
+   {
+    "q": "Outline two features of tribal society in Arabia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Clan\n• Protection\n• Feud\n• Honour\n• Raiding",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why Mecca was important.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kaaba\n• Pilgrims\n• Trade\n• Quraysh\n• Sacred months",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the weakness of the Byzantine and Sasanian Empires.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War\n• Plague\n• Religion\n• Tax\n• Allies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three religious beliefs found in the Middle East before Islam.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Many gods\n• Judaism\n• Christianity\n• Zoroastrianism\n• Hanifs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the war of 602 to 628 weakened both empires.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Length\n• Cost\n• Provinces\n• Coups\n• Clients",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Quraysh were powerful in Mecca.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kaaba\n• Trade\n• Alliances\n• Neutrality\n• Wealth",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Prophet Muhammad met opposition in Mecca.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gods\n• Ancestors\n• Income\n• Status\n• Change",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Arabs were effective fighters.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mobility\n• Camels\n• Raiding\n• Desert\n• Service",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"War was the main reason for the decline of the Byzantine and Sasanian Empires in the years 550 to 628.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 602 to 628, cost, loss of provinces\n• Against: plague, religion, tax, politics\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater impact on the Arab world in the years c.550 to 620?\n(i) (i) the commercial importance of Mecca\n(ii) (ii) the decline of the Byzantine and Sasanian Empires\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) pilgrimage, wealth, tension, contacts\n• (ii) clients lost, war, service, later opportunity\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y201.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why the hijra took place in 622.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Persecution\n• Boycott\n• Protection\n• Invitation\n• Plot",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Constitution of Medina.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Umma\n• Defence\n• Disputes\n• Jews\n• Clans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the appeal of Islam.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• One God\n• Justice\n• Equality\n• Judgement\n• Success",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the growth of Islam between 622 and 632.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hijra\n• Badr\n• Uhud\n• Trench\n• Hudaybiyya\n• Mecca\n• Farewell",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Constitution of Medina was significant.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unity\n• Faith\n• Defence\n• Judge\n• Tolerance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mecca surrendered in 630.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Isolation\n• Tribes\n• Treaty\n• Army\n• Mercy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why economic factors helped the rise of Islam.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Caravans\n• Spoils\n• Zakat\n• Oases\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Muslims survived the attacks of the Meccans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Badr\n• Trench\n• Morale\n• Allies\n• Leadership",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The leadership of the Prophet Muhammad was the main reason for the growth of Islam in the years 622 to 632.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: judge, diplomacy, war, mercy\n• Against: message, economy, Meccan weakness\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more important in the establishment of Islam?\n(i) (i) the hijra of 622\n(ii) (ii) the capture of Mecca in 630\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) base, umma, state\n• (ii) shrine, Quraysh, tribes\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y201.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why Abu Bakr was chosen as caliph.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Companion\n• Early believer\n• Prayers\n• Quraysh\n• Umar",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Umar's government of conquered lands.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Garrisons\n• Governors\n• Diwan\n• Tax\n• Protection",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two complaints made against Uthman.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kin\n• Money\n• Governors\n• Land\n• Qur'an",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three battles fought between 632 and 661.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Yamama\n• Yarmuk\n• Qadisiyya\n• Nihavand\n• Camel\n• Siffin\n• Nahrawan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ridda Wars broke out.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Death\n• Zakat\n• Prophets\n• Tribes\n• Medina",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Persian Empire fell to the Arabs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Coups\n• Qadisiyya\n• Iraq\n• Nihavand",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Uthman was murdered in 656.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nepotism\n• Provinces\n• Egypt\n• Money\n• Response",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ali faced so much opposition.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Uthman\n• Aisha\n• Mu'awiya\n• Iraq\n• Kharijites",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The weakness of the Byzantine and Sasanian Empires was the main reason for the success of the Arab conquests in the years 633 to 656.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: war, plague, discontent\n• Against: unity, faith, generals, terms\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to create the Islamic Empire?\n(i) (i) the rule of Abu Bakr\n(ii) (ii) the rule of Umar\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Ridda, unity, first campaigns\n• (ii) Syria, Iraq, Egypt, government\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y201.4": {
+  "green": [
+   {
+    "q": "Outline two reforms of Abd al-Malik.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arabic\n• Coins\n• Post\n• Governors\n• Building",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for discontent with Umayyad rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mawali\n• Tax\n• Shi'a\n• Tribes\n• Luxury",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two areas conquered by the Umayyads.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• North Africa\n• Spain\n• Sindh\n• Transoxiana\n• Cyprus raids",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three caliphs and rivals of the Umayyad period.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mu'awiya\n• Yazid\n• Husayn\n• Ibn al-Zubayr\n• Abd al-Malik\n• Umar II\n• Marwan II",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a Second Fitna.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Yazid\n• Husayn\n• Ibn al-Zubayr\n• Tribes\n• Iraq",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Damascus was made the centre of the empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Base\n• Army\n• Officials\n• Trade\n• Byzantium",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Umayyads were able to conquer Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Roderic\n• Division\n• Berbers\n• Tariq\n• Terms",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the mawali opposed the Umayyads.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax\n• Status\n• Pay\n• Equality\n• Khurasan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The decline of the Umayyad Empire was caused mainly by divisions within the ruling family.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 744, Marwan\n• Against: mawali, Shi'a, tribes, Abbasids\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following ruled the Umayyad Empire more effectively?\n(i) (i) Mu'awiya\n(ii) (ii) Abd al-Malik\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) peace, Syria, governors, Yazid\n• (ii) civil war won, Arabic, coins, al-Hajjaj\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y203.1": {
   "green": [
    {
