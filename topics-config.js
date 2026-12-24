@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 268 topics are examined.
+      /* One unit from each of three groups, so 18 of these 275 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4666,6 +4666,7 @@
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
+            { value: 'Y311', label: 'Y311 The Origins and Growth of the British Empire', prefix: 'Y311.' },
             { value: 'Y312', label: 'Y312 Popular Culture and the Witchcraze of the 16th and 17th Centuries', prefix: 'Y312.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
             { value: 'Y314', label: 'Y314 The Challenge of German Nationalism 1789–1919', prefix: 'Y314.' },
@@ -4878,6 +4879,13 @@
         { id: 'Y307.5', name: 'Tudor Foreign Policy: Henry VIII’s Foreign Policy, 1509–20', sub: 'Flodden, Tournai, London, Cloth of Gold' },
         { id: 'Y307.6', name: 'Tudor Foreign Policy: The Loss of Calais, 1557–59', sub: 'Philip, Guise, the garrison, the treaty' },
         { id: 'Y307.7', name: 'Tudor Foreign Policy: The Armada, 1588', sub: 'Cadiz, Calais, Gravelines, Tilbury' },
+        { id: 'Y311.1', name: 'The Origins and Growth of the British Empire 1558–1783: Drivers of imperial expansion, 1558–1783', sub: 'Trade, religion, rivalry, the crown and Parliament' },
+        { id: 'Y311.2', name: 'The Origins and Growth of the British Empire 1558–1783: The nature of colonial rule, 1558–1783', sub: 'Companies, slavery, assemblies and trade laws' },
+        { id: 'Y311.3', name: 'The Origins and Growth of the British Empire 1558–1783: The impact of empire on Britain and its colonies, 1558–1783', sub: 'Trade, society, politics, settlers and native peoples' },
+        { id: 'Y311.4', name: 'The Origins and Growth of the British Empire 1558–1783: The British Empire and European relations, 1558–1783', sub: 'Spain, Portugal, the Dutch and France' },
+        { id: 'Y311.5', name: 'The Origins and Growth of the British Empire 1558–1783: Elizabethan privateers, 1558–1603', sub: 'Hawkins, Drake, Raleigh and war with Spain' },
+        { id: 'Y311.6', name: 'The Origins and Growth of the British Empire 1558–1783: Britain and its American colonies, 1660–1713', sub: 'Navigation Acts, rebellions and the Dominion' },
+        { id: 'Y311.7', name: 'The Origins and Growth of the British Empire 1558–1783: Clive and the East India Company: India, c.1730–1773', sub: 'Dupleix, Plassey, Buxar and the Regulating Act' },
         { id: 'Y312.1', name: 'Popular Culture and the Witchcraze: Popular culture', sub: 'Ritual, misrule, magic, reform and the withdrawal of the elite' },
         { id: 'Y312.2', name: 'Popular Culture and the Witchcraze: The growth and decline of persecution', sub: 'From the bull of 1484 to the Enlightenment' },
         { id: 'Y312.3', name: 'Popular Culture and the Witchcraze: The persecuted', sub: 'Region, gender, age, status and religion' },
