@@ -1,0 +1,38 @@
+g What is the coordination number of each ion in sodium chloride? || 6 || 4 || 8 || 12
+g What is the coordination number of each ion in caesium chloride? || 8 || 6 || 4 || 12
+g What holds the molecules together in solid iodine? || Van der Waals forces || Covalent bonds || Hydrogen bonds || Ionic bonds
+g What is the bond angle between carbon atoms in a layer of graphite? || 120° || 109.5° || 90° || 180°
+g How many covalent bonds does each carbon atom form in diamond? || 4 || 3 || 2 || 6
+g What holds the layers of graphite to each other? || Weak van der Waals forces || Strong covalent bonds || Hydrogen bonds between layers || Attraction between ions
+g What makes ice float on water? || Hydrogen bonds hold the molecules in an open lattice || Water molecules lose mass when they freeze || Covalent bonds get shorter when water freezes || Air is always trapped between the molecules
+g What carries the charge when a metal conducts electricity? || Delocalised electrons || Positive metal ions || Negative metal ions || Protons in the lattice
+a Why do sodium chloride and caesium chloride have different structures? || The Cs⁺ ion is larger, so more Cl⁻ ions fit around it || The Cs⁺ ion has a larger charge than the Na⁺ ion || Caesium chloride is covalent and not ionic || The Cl⁻ ions are larger in caesium chloride
+a Why does graphite work as a lubricant? || Its layers can slide over each other || Its covalent bonds break easily || Its atoms are free to move about || Its layers are joined by ionic bonds
+a Why does solid iodine not conduct electricity? || It has no delocalised electrons or free ions || Its ions are held in fixed positions || Its electrons move only within the layers || Its molecules are polar and repel charge
+a Why does magnesium melt at a higher temperature than sodium? || It has more delocalised electrons and a 2+ ion || It has fewer delocalised electrons and a larger ion || It has stronger van der Waals forces between atoms || It has covalent bonds as well as metallic bonds
+a Why can a metal be bent without breaking? || Layers of ions slide, and the electrons still hold them || The covalent bonds stretch and then form again || Ions of opposite charge line up again as they move || The atoms are far apart, so there is empty space
+a Which solid is made of small molecules in a lattice? || Iodine || Diamond || Sodium chloride || Graphite
+a How many hydrogen bonds does each water molecule form in ice? || 4 || 2 || 1 || 6
+a What breaks when solid iodine turns to vapour? || Forces between the molecules || Bonds between the iodine atoms || Attraction between ions || Hydrogen bonds in the lattice
+a Why does an ionic crystal shatter when it is hit? || Ions of the same charge move next to each other and repel || The delocalised electrons escape from the lattice || The covalent bonds between the ions are weak || The molecules slide apart along weak layers
+a What is the arrangement of the Cl⁻ ions around a Cs⁺ ion in caesium chloride? || At the corners of a cube || At the corners of an octahedron || At the corners of a tetrahedron || In a flat square
+a A solid melts at 2800 °C and conducts only when molten. What structure does it have? || Giant ionic || Giant covalent || Metallic || Simple molecular
+r A solid sublimes at 184 °C and never conducts electricity. Which is it most likely to be? || Iodine || Graphite || Caesium chloride || Silicon dioxide
+r Why does graphite conduct much better along its layers than from one layer to the next? || Delocalised electrons move freely only within each layer || Covalent bonds within each layer break to free the ions || Positive ions are free to move only along the layers || Hydrogen bonds block the current from layer to layer
+r Aluminium, sodium and magnesium are placed in order of melting temperature. Which order is right, lowest first? || Na, Mg, Al || Al, Mg, Na || Mg, Na, Al || Na, Al, Mg
+r The density of water is highest at 4 °C. What explains why ice at 0 °C is less dense? || Each molecule has only four neighbours in the lattice || Each molecule is surrounded by twelve close neighbours || The O–H covalent bonds become longer in the solid || The molecules lose their hydrogen bonds on freezing
+r Which pair both have a giant structure that conducts when solid? || Copper and graphite || Diamond and graphite || Sodium chloride and copper || Iodine and caesium chloride
+wg 2 State the coordination numbers in sodium chloride and in caesium chloride. || NaCl 6 : 6 (1); CsCl 8 : 8 (1)
+wa 4 Explain why graphite conducts electricity and is soft, but diamond does neither. || In graphite each carbon forms 3 bonds, leaving one delocalised electron per atom (1); which can move along the layers (1); Weak forces between layers let them slide (1); In diamond all 4 outer electrons are in covalent bonds in a rigid 3D lattice (1)
+wa 3 Iodine crystals turn to vapour on gentle warming, but iodine atoms do not separate until a much higher temperature. Explain why. || Iodine is made of I₂ molecules (1); Only weak van der Waals forces between molecules break on warming (1); The I–I covalent bond within each molecule is much stronger (1)
+wa 4 Compare the structures of sodium chloride and caesium chloride, and explain the difference. || Both are giant lattices of oppositely charged ions (1); NaCl is 6 : 6, octahedral (1); CsCl is 8 : 8, cubic (1); Cs⁺ is larger than Na⁺, so more Cl⁻ ions fit round it (1)
+p 6 Compare The table shows data for three solids.¦¦| Solid | Melting temperature / °C | Conducts as solid | Conducts when molten |¦|---|---|---|---|¦| X | 801 | no | yes |¦| Y | 1085 | yes | yes |¦| Z | 114 | no | no |¦¦Compare the structure and bonding of the three solids, using the data. || X is giant ionic (1); Ions fixed in the solid but free to move when molten (1); Y is metallic (1); Delocalised electrons carry charge in solid and liquid (1); Z is simple molecular, with no charged particles free to move (1); Weak forces between molecules, so it melts at a low temperature, unlike X and Y with strong forces throughout (1)
+c What is the electron sea model of a metal? ~~ A lattice of positive ions held together by their attraction to a sea of delocalised electrons.
+c Describe the structure of iodine crystals. ~~ I₂ molecules in a regular lattice, held by weak van der Waals forces.
+c Describe the structure of diamond. ~~ A giant lattice. Each carbon has 4 strong covalent bonds in a tetrahedral shape.
+c Describe the structure of graphite. ~~ Layers of hexagons. Each carbon has 3 covalent bonds, and one electron is delocalised along the layer.
+c Describe the structure of sodium chloride. ~~ A giant ionic lattice. Each ion is surrounded by 6 of the other ion (octahedral).
+c Describe the structure of caesium chloride. ~~ A giant ionic lattice. Each ion is surrounded by 8 of the other ion, at the corners of a cube.
+c Describe the structure of ice. ~~ An open lattice. Each water molecule is held by 4 hydrogen bonds in a tetrahedral shape.
+c Why do ionic solids not conduct, but melts and solutions do? ~~ In the solid the ions cannot move. When melted or dissolved, they are free to move and carry charge.
+c What affects the strength of a metallic bond? ~~ The charge on the ion, the number of delocalised electrons and the size of the ion.

@@ -1,0 +1,45 @@
+g What is the formula of the ammonium ion? || NH₄⁺ || NH₃⁺ || NH₄⁻ || NH₂⁻
+g What is the formula of the hydrogencarbonate ion? || HCO₃⁻ || CO₃²⁻ || HCO₃²⁻ || H₂CO₃⁻
+g What is the formula of the nitrate ion? || NO₃⁻ || NO₂⁻ || NO₃²⁻ || N³⁻
+g What is a spectator ion? || An ion that is the same on both sides of the equation || An ion that is oxidised during the reaction || An ion that forms the solid precipitate || An ion that is made only in the products
+g What is the oxidation number of hydrogen in sodium hydride, NaH? || −1 || +1 || 0 || −2
+g What is the oxidation number of oxygen in hydrogen peroxide, H₂O₂? || −1 || −2 || +1 || 0
+g What must balance in an ionic equation, as well as the atoms? || The total charge || The total volume || The number of ions || The state symbols
+a What is the formula of aluminium sulfate? || Al₂(SO₄)₃ || Al₃(SO₄)₂ || AlSO₄ || Al(SO₄)₃
+a What is the formula of iron(III) hydroxide? || Fe(OH)₃ || Fe₃OH || Fe(OH)₂ || Fe₂(OH)₃
+a What is the oxidation number of nitrogen in NO₃⁻? || +5 || +3 || +6 || −3
+a What is the oxidation number of phosphorus in PO₄³⁻? || +5 || +3 || +8 || −3
+a What is the ionic equation when dilute hydrochloric acid neutralises aqueous sodium hydroxide? || H⁺ + OH⁻ → H₂O || Na⁺ + Cl⁻ → NaCl || HCl + OH⁻ → H₂O + Cl⁻ || H⁺ + NaOH → Na⁺ + H₂O
+a Butane burns completely: C₄H₁₀ + xO₂ → 4CO₂ + 5H₂O. What is x? || 6½ || 9 || 13 || 4½
+a What is the ionic equation when a carbonate reacts with an acid? || CO₃²⁻ + 2H⁺ → CO₂ + H₂O || CO₃²⁻ + H⁺ → CO₂ + OH⁻ || CO₃⁻ + H⁺ → CO₂ + ½H₂O || CO₃²⁻ + 2H⁺ → CO + H₂O₂
+a Which change is reduction? || Fe³⁺ to Fe²⁺ || Cl⁻ to Cl₂ || SO₂ to SO₄²⁻ || Mg to Mg²⁺
+a What is the ionic equation for silver nitrate solution reacting with sodium chloride solution? || Ag⁺ + Cl⁻ → AgCl || Na⁺ + NO₃⁻ → NaNO₃ || AgNO₃ + Cl⁻ → AgCl + NO₃ || Ag⁺ + NaCl → AgCl + Na
+r In which compound does chlorine have its highest oxidation number? || KClO₄ || KClO₃ || NaClO || HCl
+r Metal M forms a chloride MCl₃. What is the formula of the sulfate of M in the same oxidation state? || M₂(SO₄)₃ || M₃(SO₄)₂ || MSO₄ || M(SO₄)₃
+r What are the coefficients a, b, c, d in aNH₃ + bO₂ → cNO + dH₂O with the smallest whole numbers? || 4, 5, 4, 6 || 2, 3, 2, 3 || 4, 7, 4, 6 || 4, 3, 4, 6
+r Which reaction is NOT redox? || BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl || 2Mg + O₂ → 2MgO || Cl₂ + 2KBr → 2KCl + Br₂ || Zn + 2HCl → ZnCl₂ + H₂
+r Aluminium reacts with Cu²⁺(aq). Which ionic equation is balanced for atoms and charge? || 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu || Al + Cu²⁺ → Al³⁺ + Cu || 3Al + 2Cu²⁺ → 3Al³⁺ + 2Cu || Al + 3Cu²⁺ → Al³⁺ + 3Cu
+r What is the oxidation number of sulfur in the thiosulfate ion, S₂O₃²⁻, on average? || +2 || +4 || +6 || −2
+r What is the average oxidation number of iron in Fe₃O₄? || +8/3 || +4/3 || +3 || +2
+r Ammonia reduces copper(II) oxide: 3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O. How does the oxidation number of nitrogen change? || From −3 to 0 || From +3 to 0 || From 0 to −3 || From −3 to +2
+wg 2 State what is meant by a spectator ion, and name the spectator ions when sodium hydroxide neutralises hydrochloric acid. || It takes no part in the reaction and is unchanged (1); Na⁺ and Cl⁻ (1)
+wa 3 Aqueous lead(II) nitrate reacts with aqueous potassium iodide to give a yellow precipitate. Write the full equation and the ionic equation, with state symbols in the ionic equation. || Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃ (1); Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s): species correct and balanced (1); Correct state symbols (1)
+wa 4 Use oxidation numbers to show which element is oxidised and which is reduced in: 2Mg + CO₂ → 2MgO + C. || Mg goes from 0 to +2 (1); so magnesium is oxidised (1); C goes from +4 to 0 (1); so carbon is reduced (1)
+wr 5 When solid ammonium dichromate(VI) is heated: (NH₄)₂Cr₂O₇ → N₂ + Cr₂O₃ + 4H₂O. Use oxidation numbers to explain why this is a redox reaction, although there is only one reactant. || N changes from −3 to 0 (1); so nitrogen, in NH₄⁺, is oxidised (1); Cr changes from +6 to +3 (1); so chromium, in Cr₂O₇²⁻, is reduced (1); H and O do not change, one ion in the compound oxidises or reduces the other (1)
+wr 5 Aqueous iron(III) ions react with iodide ions to give iron(II) ions and iodine. Write the two half-equations and the overall ionic equation, and explain what each reactant does. || 2I⁻ → I₂ + 2e⁻ (1); Fe³⁺ + e⁻ → Fe²⁺ (1); 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ (1); Fe³⁺ is the oxidising agent because it takes electrons (1); I⁻ is the reducing agent because it gives electrons (1)
+c What is the formula of the sulfate ion? ~~ SO₄²⁻
+c What is the formula of the phosphate ion? ~~ PO₄³⁻
+c Give the oxidation numbers of Group 1, Group 2 and fluorine in compounds. ~~ Group 1 is +1, Group 2 is +2, fluorine is always −1.
+c What does the Roman numeral in iron(III) chloride tell you? ~~ The oxidation number of iron is +3, so the formula is FeCl₃.
+c What are the steps for turning a full equation into an ionic equation? ~~ Split dissolved ionic compounds and strong acids into ions. Cancel ions that are the same on both sides. Check atoms and charge.
+c Which substances are never split up in an ionic equation? ~~ Solids, liquids, gases and covalent molecules.
+c How do you know from oxidation numbers that something is oxidised? ~~ Its oxidation number goes up.
+c How do you know from oxidation numbers that something is reduced? ~~ Its oxidation number goes down.
+c What do the oxidation numbers in an ion add up to? ~~ The charge on the ion.
+c What are the four state symbols? ~~ (s) solid, (l) liquid, (g) gas, (aq) dissolved in water.
+c What is the formula of calcium hydrogencarbonate? ~~ Ca(HCO₃)₂
+a What is the formula of magnesium nitride? || Mg₃N₂ || Mg₂N₃ || MgN || Mg(NO₃)₂
+wg 3 Write the formulae of ammonium carbonate, calcium nitrate and iron(II) sulfate. || (NH₄)₂CO₃ (1); Ca(NO₃)₂ (1); FeSO₄ (1)
+wa 3 Lead(II) nitrate breaks down when it is heated, giving lead(II) oxide, nitrogen dioxide and oxygen. Write a balanced equation and name the element that is reduced. || Correct formulae Pb(NO₃)₂, PbO, NO₂, O₂ (1); 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂ (1); Nitrogen, from +5 to +4 (1)
+p 6 Calculate A hydrated salt, MgSO₄·xH₂O, is heated to constant mass. 4.93 g of the hydrated salt leaves 2.41 g of anhydrous MgSO₄. (a) Find x. (b) Write the balanced equation for the change on heating. (c) Give the oxidation number of sulfur in the salt. (Mr: MgSO₄ = 120.4, H₂O = 18.0) || Mass of water lost = 4.93 − 2.41 = 2.52 g; Moles of MgSO₄ = 2.41 ÷ 120.4 = 0.0200 mol; Moles of water = 2.52 ÷ 18.0 = 0.140 mol; Ratio 0.140 ÷ 0.0200 = 7, so x = 7; MgSO₄·7H₂O → MgSO₄ + 7H₂O; Oxidation number of sulfur is +6
+p 6 Describe A student mixes barium chloride solution with sodium sulfate solution, and in a second experiment mixes magnesium with dilute hydrochloric acid. For each reaction, write the full equation and the ionic equation, both with state symbols, and use oxidation numbers to decide whether it is a redox reaction. || BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq); Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s); This is not redox because no oxidation number changes; Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g); Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g); This is redox because magnesium goes from 0 to +2 and hydrogen goes from +1 to 0

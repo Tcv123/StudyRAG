@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas OA3.2 — Amino Acids, Peptides and Proteins</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>OA3.2 Amino Acids, Peptides and Proteins</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 2: Organic Chemistry and Analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to know the structure and properties of α-amino acids, how they join to make peptides, the levels of protein structure, and what proteins do.</p>
+
+<h3>Structure of Amino Acids</h3>
+<p>Amino acids contain both an amine group (-NH<sub>2</sub>) and a carboxylic acid group (-COOH) on the same carbon (the &alpha;-carbon). General formula: H<sub>2</sub>N-CHR-COOH, where R is the variable side chain that determines the identity of each amino acid.</p>
+
+<div class="definition">
+  <strong>Zwitterion:</strong> A dipolar ion carrying both a positive and a negative charge, but overall electrically neutral. At the isoelectric point (the pH at which the net charge is zero), amino acids exist as zwitterions: <sup>+</sup>H<sub>3</sub>N-CHR-COO<sup>-</sup>. The -NH<sub>2</sub> group is protonated (acting as a base) and the -COOH group is deprotonated (acting as an acid).
+</div>
+
+<p><strong>Behaviour at different pH values:</strong></p>
+<ul>
+  <li><strong>Acidic solution (low pH):</strong> The amino acid is fully protonated &mdash; <sup>+</sup>H<sub>3</sub>N-CHR-COOH. It carries a net positive charge (cation). It migrates towards the cathode (negative electrode) in electrophoresis.</li>
+  <li><strong>Isoelectric point:</strong> The zwitterion form <sup>+</sup>H<sub>3</sub>N-CHR-COO<sup>-</sup>. No net charge; does not migrate in electrophoresis.</li>
+  <li><strong>Basic solution (high pH):</strong> The amino acid is fully deprotonated &mdash; H<sub>2</sub>N-CHR-COO<sup>-</sup>. It carries a net negative charge (anion). It migrates towards the anode (positive electrode).</li>
+</ul>
+
+<p>All amino acids (except glycine, where R = H) have a chiral centre at the &alpha;-carbon (bonded to four different groups: -NH<sub>2</sub>, -COOH, -H, and -R) and therefore exist as enantiomers. In nature, only L-amino acids are used to build proteins.</p>
+
+<p><strong>Zwitterions explain the high melting points</strong> of amino acids compared to similar-sized organic molecules: the ionic interactions between the -NH<sub>3</sub><sup>+</sup> and -COO<sup>-</sup> groups act like ionic bonds, requiring significant energy to break.</p>
+
+<h3>Why amino acids melt at high temperatures</h3>
+
+<p>Solid amino acids are made of <strong>zwitterions</strong>. Strong ionic attractions between them must be overcome. So glycine melts at over 200 °C, but propanoic acid, with a similar Mᵣ, is a liquid at room temperature. The charges also explain why amino acids dissolve well in water and poorly in non-polar solvents.</p>
+
+<h3>Amphoteric behaviour</h3>
+
+<ul>
+    <li><strong>With acid:</strong> H₂NCH₂COOH + H⁺ → H₃N⁺CH₂COOH</li>
+    <li><strong>With alkali:</strong> H₂NCH₂COOH + OH⁻ → H₂NCH₂COO⁻ + H₂O</li>
+</ul>
+
+<h3>Peptide Bonds and Proteins</h3>
+<p>Amino acids link by condensation reactions, forming <strong>peptide bonds (-CONH-)</strong> with the loss of water:</p>
+<div class="equation">
+  H<sub>2</sub>N-CHR-COOH + H<sub>2</sub>N-CHR'-COOH &rarr; H<sub>2</sub>N-CHR-CONH-CHR'-COOH + H<sub>2</sub>O
+</div>
+<p>Two amino acids form a dipeptide. Three form a tripeptide. Many amino acids form a polypeptide (protein). The sequence of amino acids is the primary structure of the protein.</p>
+
+<p><strong>Hydrolysis of proteins/peptides:</strong> The peptide bond can be broken by:</p>
+<ul>
+  <li><strong>Acid hydrolysis:</strong> Reflux with 6 mol dm<sup>-3</sup> HCl for 24 hours. This breaks all peptide bonds, producing individual amino acids (as cations in acidic solution).</li>
+  <li><strong>Enzymatic hydrolysis:</strong> Specific enzymes (proteases/peptidases) catalyse hydrolysis at body temperature. Each enzyme is specific to particular amino acid sequences.</li>
+</ul>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 300" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Amino Acid Structure and Peptide Bond Formation</text>
+  <text x="260" y="50" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">General Amino Acid Structure</text>
+  <circle cx="260" cy="90" r="14" fill="#e0f2fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="260" y="94" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">C*</text>
+  <line x1="246" y1="90" x2="210" y2="90" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="175" y="78" width="38" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="194" y="93" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">NH&#8322;</text>
+  <line x1="274" y1="90" x2="305" y2="90" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="305" y="78" width="48" height="22" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="329" y="93" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="bold">COOH</text>
+  <line x1="260" y1="104" x2="260" y2="125" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="260" cy="137" r="12" fill="#f0fdf4" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="260" y="141" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">R</text>
+  <line x1="260" y1="76" x2="260" y2="66" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="260" y="62" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">H</text>
+  <text x="300" y="62" font-family="system-ui" font-size="8" fill="#D97706">* = chiral centre (except glycine)</text>
+  <text x="260" y="175" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">Condensation: Peptide Bond Formation</text>
+  <text x="80" y="205" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Amino acid 1</text>
+  <text x="80" y="225" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">H&#8322;N-CHR-</text>
+  <rect x="120" y="213" width="35" height="18" rx="3" fill="#fef2f2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="138" y="226" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626" font-weight="bold">CO</text>
+  <rect x="155" y="213" width="28" height="18" rx="3" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="169" y="226" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8" font-weight="bold">OH</text>
+  <text x="198" y="226" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="bold">+</text>
+  <rect x="213" y="213" width="24" height="18" rx="3" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="225" y="226" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8" font-weight="bold">H</text>
+  <rect x="237" y="213" width="38" height="18" rx="3" fill="#fef2f2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="256" y="226" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626" font-weight="bold">NH</text>
+  <text x="320" y="225" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">-CHR'-COOH</text>
+  <text x="370" y="205" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Amino acid 2</text>
+  <line x1="260" y1="235" x2="260" y2="252" stroke="#D97706" stroke-width="1.8"/>
+  <polygon points="260,252 257,245 263,245" fill="#D97706"/>
+  <text x="200" y="270" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">H&#8322;N-CHR-</text>
+  <rect x="230" y="258" width="60" height="20" rx="4" fill="#D97706" fill-opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <text x="260" y="272" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706" font-weight="bold">CO-NH</text>
+  <text x="340" y="270" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">-CHR'-COOH</text>
+  <text x="430" y="270" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">+ H&#8322;O</text>
+  <text x="260" y="295" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706" font-weight="bold">&uarr; Peptide bond (-CONH-)</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  You must be able to: (1) draw the zwitterion form of a given amino acid, (2) show the form in acid and base, (3) draw the dipeptide formed from two amino acids (showing the peptide bond and the water lost), (4) identify the number of possible dipeptides from two different amino acids (there are two: AA1-AA2 and AA2-AA1, because the peptide bond can form in either direction).
+</div>
+
+<h3>Two amino acids, two dipeptides</h3>
+
+<p>Glycine and alanine can join in two ways:</p>
+
+<ul>
+    <li><strong>Gly–Ala:</strong> H₂NCH₂CONHCH(CH₃)COOH</li>
+    <li><strong>Ala–Gly:</strong> H₂NCH(CH₃)CONHCH₂COOH</li>
+</ul>
+
+<p>Three different amino acids can make <strong>six</strong> tripeptides, if each is used once.</p>
+
+<h3>Levels of Protein Structure</h3>
+
+<p>A protein is not a floppy string. The chain folds into one particular shape, and that shape is what does the job &mdash; catalysing a reaction, carrying oxygen, forming a fibre. Chemists describe the folding at three levels, and the useful question at each level is <em>which bond holds it together</em>.</p>
+
+<div class="definition">
+  <strong>Primary structure:</strong> The sequence of amino acid residues in the polypeptide chain, held together by covalent <strong>peptide bonds</strong>.<br><br>
+  <strong>Secondary structure:</strong> The regular local folding of the chain &mdash; the <strong>&alpha;-helix</strong> and the <strong>&beta;-pleated sheet</strong> &mdash; held by <strong>hydrogen bonds between the C=O of one peptide link and the N&minus;H of another</strong> along the backbone.<br><br>
+  <strong>Tertiary structure:</strong> The overall three-dimensional shape of the whole folded chain, held by interactions between the <strong>R groups</strong>: hydrogen bonds, ionic attractions, sulfur&ndash;sulfur (disulfide) bridges and instantaneous dipole&ndash;induced dipole bonds.
+</div>
+
+<p><strong>Primary structure</strong> is simply the order of the residues, conventionally written starting from the end that still carries a free &minus;NH<sub>2</sub> group. It is set by the base sequence of the gene, and because peptide bonds are covalent it survives everything short of hydrolysis. Everything that follows is a consequence of it: the same sequence, folding by the same rules, always arrives at the same shape.</p>
+
+<p><strong>Secondary structure</strong> comes from the peptide link itself. Every link contributes a C=O, polar with &delta;&minus; on the oxygen, and an N&minus;H, polar with &delta;+ on the hydrogen. Those two groups repeat all the way along the backbone, so the chain can hydrogen bond to itself:</p>
+
+<ul>
+  <li><strong>&alpha;-helix:</strong> the chain coils into a spiral, and each C=O hydrogen bonds to the N&minus;H four residues further along the <em>same</em> chain. The hydrogen bonds run roughly parallel to the axis of the coil, and the R groups point outwards away from it.</li>
+  <li><strong>&beta;-pleated sheet:</strong> sections of chain lie side by side, and each C=O hydrogen bonds to an N&minus;H on the neighbouring section. Here the hydrogen bonds run across between the strands, and the sheet is slightly corrugated &mdash; hence the name "pleated".</li>
+</ul>
+
+<p>Notice what the R groups are <em>not</em> doing at this level. Secondary structure is a backbone effect, and the hydrogen bonding is the same chemistry whichever amino acids happen to be present.</p>
+
+<p><strong>Tertiary structure</strong> is where the side chains take over. The helices and sheets fold back on one another and the chain is locked in place by four kinds of interaction between R groups:</p>
+
+<table>
+  <tr><th>Interaction</th><th>Between which R groups</th><th>Relative strength</th></tr>
+  <tr><td>Sulfur&ndash;sulfur (disulfide) bridge, &minus;S&minus;S&minus;</td><td>Two cysteine residues, whose &minus;CH<sub>2</sub>SH groups are oxidised together</td><td>Strongest &mdash; a covalent bond</td></tr>
+  <tr><td>Ionic attraction (a "salt bridge")</td><td>A protonated basic side chain (&minus;NH<sub>3</sub><sup>+</sup>, e.g. lysine) and a deprotonated acidic one (&minus;COO<sup>&minus;</sup>, e.g. glutamic acid)</td><td>Strong</td></tr>
+  <tr><td>Hydrogen bond</td><td>Polar side chains carrying &minus;OH, &minus;NH<sub>2</sub>, &minus;COOH or &minus;CONH<sub>2</sub></td><td>Moderate</td></tr>
+  <tr><td>Instantaneous dipole&ndash;induced dipole bond</td><td>Non-polar hydrocarbon side chains, such as those of valine and leucine</td><td>Weakest individually, but there are very many of them</td></tr>
+</table>
+
+<h2>1. What proteins do</h2>
+
+<ul>
+    <li><strong>Enzymes</strong> speed up reactions in cells. They are catalysts that work at body temperature.</li>
+    <li><strong>Structure:</strong> keratin in hair, collagen in skin and tendons, and muscle fibres.</li>
+    <li><strong>Hormones:</strong> insulin controls blood glucose.</li>
+    <li><strong>Transport:</strong> haemoglobin carries oxygen.</li>
+</ul>
+
+<h3>How enzymes work</h3>
+
+<p>An enzyme has an <strong>active site</strong> with a specific shape. It is set by the <strong>tertiary</strong> structure. Only a substrate that fits can react, so enzymes act on one substrate, and often on only one <strong>enantiomer</strong> of it.</p>
+
+<p>Heating or a change in pH breaks the forces that hold the tertiary structure. The active site changes shape, and the enzyme is <strong>denatured</strong>. The primary structure does not change, because peptide links are strong covalent bonds.</p>
+
+<h2>2. Finding out which amino acids are in a protein</h2>
+
+<ol>
+    <li>Heat under reflux with 6 mol dm⁻³ hydrochloric acid to <strong>hydrolyse</strong> the peptide links.</li>
+    <li>Put small spots of the mixture and of known amino acids on chromatography paper.</li>
+    <li>Run the solvent up the paper, then dry it.</li>
+    <li>Spray with <strong>ninhydrin</strong> and warm. Purple spots appear.</li>
+    <li>Work out <strong>Rf</strong> values and compare them with known values.</li>
+</ol>
+
+<div class="exam-tip">When you draw a peptide link, show <strong>every</strong> bond in –CO–NH–. The C=O must be next to the N–H.</div>
+
+</div>
+</body>
+</html>

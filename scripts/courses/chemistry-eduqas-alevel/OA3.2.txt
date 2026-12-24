@@ -1,0 +1,52 @@
+g What is a zwitterion? || An ion with a positive and a negative charge || An ion with two negative charges || A molecule with no charged groups || An ion that forms only in alkali
+g What bond joins two amino acids? || A peptide link || An ester link || A hydrogen bond || A disulfide bridge
+g What is lost when two amino acids join? || Water || Carbon dioxide || Ammonia || Hydrogen
+g Which bonds hold an α-helix in shape? || Hydrogen bonds || Peptide bonds || Ionic bonds || Disulfide bridges
+g What is the primary structure of a protein? || The order of its amino acids || Its folded 3D shape || Its coils and pleated sheets || The number of its chains
+g What is the simplest amino acid? || Glycine || Alanine || Valine || Serine
+g What do proteins form when they are heated with 6 mol dm⁻³ HCl? || Amino acids || Glucose units || Fatty acids || Polyesters
+a What form does an amino acid take in strongly acidic solution? || H₃N⁺–CHR–COOH || H₂N–CHR–COO⁻ || H₃N⁺–CHR–COO⁻ || H₂N–CHR–COOH
+a What form does an amino acid take in strongly alkaline solution? || H₂N–CHR–COO⁻ || H₃N⁺–CHR–COOH || H₃N⁺–CHR–COO⁻ || HO–CHR–COO⁻
+a Why do amino acids melt at high temperatures? || Zwitterions are held by strong ionic attractions || Their molecules have many covalent bonds || Their molecules are joined in long chains || Hydrogen bonds turn into covalent bonds
+a Why do amino acids dissolve well in water? || Their charged groups attract water molecules || Their carbon chains attract water molecules || They react with water to make proteins || They have weak forces between molecules
+a How many different dipeptides can form from one glycine and one alanine? || 2 || 1 || 4 || 3
+a Which amino acid is not optically active? || Glycine || Alanine || Serine || Valine
+a What holds a protein's tertiary structure together? || Forces and bonds between R groups || Hydrogen bonds between C=O and N–H only || Peptide links between amino acids only || Ester links between the side chains
+a Which test shows amino acid spots on a chromatogram? || Ninhydrin || Iodoform || Limewater || Bromine water
+r How many different tripeptides can be made with one each of three different amino acids? || 6 || 3 || 9 || 27
+r Alanine is dissolved in a solution with a pH equal to its isoelectric point. What happens in electrophoresis? || It does not move || It moves to the positive electrode || It moves to the negative electrode || It splits and moves both ways
+r Which part of an enzyme changes first when it is warmed too much? || Tertiary structure || Primary structure || Peptide links || Order of amino acids
+r A dipeptide has Mr 146 and is made from glycine (Mr 75) and one other amino acid. What is the Mr of the other? || 89 || 71 || 107 || 53
+r Why can an enzyme react with only one enantiomer of a compound? || Its active site is chiral and fits only one shape || Its active site rotates light in one direction || The other enantiomer has a different formula || The other enantiomer has a higher activation energy in water
+r What forms when aspartic acid, HOOCCH₂CH(NH₂)COOH, reacts with excess NaOH(aq)? || A 2− ion || A 1− ion || A 2+ ion || A zwitterion
+r Which protein structure depends on more than one polypeptide chain? || Quaternary || Primary || Secondary || Tertiary
+r A pentapeptide is fully hydrolysed. How many molecules of water react with each molecule? || 4 || 5 || 6 || 1
+wg 2 State what is meant by an α-amino acid. || It has an –NH₂ group and a –COOH group (1); on the same carbon atom (1)
+wg 2 Write the formula of glycine as a zwitterion, and in a solution of pH 1. || H₃N⁺CH₂COO⁻ (1); H₃N⁺CH₂COOH (1)
+wg 3 Name the three levels of protein structure shown by a single chain and what each one describes. || Primary: order of amino acids (1); Secondary: α-helix or β-pleated sheet (1); Tertiary: overall 3D fold (1)
+wa 4 Explain how the tertiary structure of an enzyme lets it work, and why heating stops it. || Forces between R groups fold the chain (1); giving an active site with a specific shape that fits the substrate (1); Heating breaks hydrogen bonds and other weak forces (1); so the active site changes shape and the substrate no longer fits (1)
+wa 4 Explain how a dipeptide forms from glycine and alanine, and why two products are possible. || –COOH of one reacts with –NH₂ of the other (1); Water is lost: a condensation reaction (1); A peptide link –CONH– forms (1); Either amino acid can use its –COOH, giving Gly–Ala or Ala–Gly (1)
+wa 3 Explain why alanine melts at about 300 °C but propanoic acid is a liquid at room temperature. || Solid alanine is made of zwitterions (1); with strong ionic attractions between them (1); Propanoic acid has only hydrogen bonds and weaker forces between molecules (1)
+wr 6 An unknown tripeptide is studied. Plan how to find which amino acids it contains, and explain why this does not give its full primary structure. || Heat under reflux with 6 mol dm⁻³ HCl to hydrolyse the peptide links (1); Neutralise and spot the mixture on chromatography paper next to known amino acids (1); Run in a solvent, dry, and spray with ninhydrin (1); Measure Rf values and compare with known values (1); This gives the amino acids present, not the order they are joined in (1); Three different amino acids can be joined in six orders, so partial hydrolysis or mass spectra are needed (1)
+c What is the general formula of an α-amino acid? ~~ H₂N–CHR–COOH, where R is the side chain.
+c Why are amino acids amphoteric? ~~ –NH₂ (or –COO⁻) accepts H⁺, and –COOH (or –NH₃⁺) gives H⁺.
+c What form does an amino acid take in the solid? ~~ A zwitterion, H₃N⁺–CHR–COO⁻.
+c What type of reaction makes a dipeptide? ~~ Condensation. Water is lost and a peptide link –CO–NH– forms.
+c What are the two dipeptides from glycine and alanine? ~~ Gly–Ala and Ala–Gly.
+c What is a polypeptide? ~~ A long chain of amino acids joined by peptide links.
+c What is the secondary structure of a protein? ~~ An α-helix or a β-pleated sheet, held by hydrogen bonds between C=O and N–H.
+c What is the tertiary structure of a protein? ~~ The overall 3D fold, held by hydrogen bonds, ionic attractions, disulfide bridges and van der Waals forces between R groups.
+c What breaks a protein into amino acids? ~~ Heating with strong acid (6 mol dm⁻³ HCl), or enzymes called proteases.
+c What is an enzyme's active site? ~~ A pocket with a specific shape where the substrate fits.
+c What does denatured mean? ~~ The tertiary structure has changed, so the protein no longer works.
+c Name four jobs of proteins. ~~ Enzymes, structure (hair, muscle), hormones (insulin) and transport (haemoglobin).
+c What does an amino acid do with dilute HCl? ~~ It forms a positive ion: –NH₂ gains H⁺ to become –NH₃⁺.
+c What does an amino acid do with NaOH? ~~ It forms a negative ion: –COOH loses H⁺ to become –COO⁻.
+c Which amino acids are chiral? ~~ All α-amino acids except glycine, where R is H.
+c Why do enzymes work best at one pH? ~~ pH changes the charges on R groups, which changes the shape of the active site.
+c How are colourless amino acids seen on a chromatogram? ~~ Spray with ninhydrin and warm. Purple spots appear.
+c How many peptide links are in a tripeptide? ~~ Two.
+a What two groups react when a peptide link forms? || –COOH and –NH₂ || –COOH and –OH || –NH₂ and –NH₂ || –CH₃ and –COOH
+a What happens to a protein when it is boiled with water for a short time? || It loses its shape but keeps its primary structure || It splits into its separate amino acids || It loses its peptide links but keeps its shape || It turns into a polyester
+r Glutamic acid has two –COOH groups and one –NH₂ group. Which way does it move in electrophoresis at pH 7? || To the positive electrode || To the negative electrode || It does not move || It moves both ways
+r Which tripeptide sequence can NOT come from a chain Gly–Ala–Ser–Val by breaking links? || Ala–Gly–Ser || Gly–Ala–Ser || Ala–Ser–Val || All three can form

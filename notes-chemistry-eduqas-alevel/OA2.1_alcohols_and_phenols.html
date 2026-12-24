@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas OA2.1 — Alcohols and Phenols</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>OA2.1 Alcohols and Phenols</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 2: Organic Chemistry and Analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to know how alcohols are made, their reactions with hydrogen halides, acid chlorides and carboxylic acids, and how phenols are different.</p>
+
+<h2>1. Making alcohols</h2>
+
+<table>
+    <tr><th>From</th><th>Reagent and conditions</th><th>Makes</th></tr>
+    <tr><td><strong>Halogenoalkane</strong></td><td>Aqueous NaOH, heat under reflux</td><td>An alcohol, by nucleophilic substitution</td></tr>
+    <tr><td><strong>Aldehyde</strong></td><td>NaBH₄ in water or ethanol</td><td>A <strong>primary</strong> alcohol</td></tr>
+    <tr><td><strong>Ketone</strong></td><td>NaBH₄ in water or ethanol</td><td>A <strong>secondary</strong> alcohol</td></tr>
+    <tr><td><strong>Carboxylic acid</strong></td><td>LiAlH₄ in dry ether</td><td>A <strong>primary</strong> alcohol</td></tr>
+    <tr><td><strong>Alkene</strong></td><td>Steam, H₃PO₄ catalyst, heat, pressure</td><td>An alcohol, by addition</td></tr>
+</table>
+
+<p>Tertiary alcohols cannot be made by reducing a carbonyl compound.</p>
+
+<h2>2. Reactions of alcohols</h2>
+
+<h3>With hydrogen halides</h3>
+
+<p>ROH + HX → RX + H₂O</p>
+
+<table>
+    <tr><th>To make</th><th>Use</th></tr>
+    <tr><td><strong>Chloroalkane</strong></td><td>HCl gas with a ZnCl₂ catalyst, or PCl₅, or SOCl₂</td></tr>
+    <tr><td><strong>Bromoalkane</strong></td><td>KBr and 50% sulfuric acid, which make HBr in the flask</td></tr>
+    <tr><td><strong>Iodoalkane</strong></td><td>Red phosphorus and iodine, which make PI₃ in the flask</td></tr>
+</table>
+
+<p>Concentrated sulfuric acid is not used with iodides, because it oxidises HI to iodine.</p>
+
+<h3>Making esters</h3>
+
+<table>
+    <tr><th></th><th>With a carboxylic acid</th><th>With ethanoyl chloride</th></tr>
+    <tr><td><strong>Conditions</strong></td><td>Heat with concentrated H₂SO₄</td><td>Room temperature, dry</td></tr>
+    <tr><td><strong>Other product</strong></td><td>Water</td><td>HCl, seen as steamy fumes</td></tr>
+    <tr><td><strong>Complete?</strong></td><td>No, it is reversible</td><td>Yes</td></tr>
+    <tr><td><strong>Equation</strong></td><td>CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O</td><td>CH₃COCl + C₂H₅OH → CH₃COOC₂H₅ + HCl</td></tr>
+</table>
+
+<h3>Method (e.g. 1-bromobutane from butan-1-ol)</h3>
+<ol>
+  <li><strong>Reflux:</strong> Heat butan-1-ol with sodium bromide and concentrated sulfuric acid (which form HBr in situ) in a round-bottomed flask with anti-bumping granules and a vertical condenser. Reflux lets the reaction go to completion without losing volatile reactants or product.</li>
+  <li><strong>Distillation:</strong> Rearrange for distillation and collect the crude liquid product.</li>
+  <li><strong>Separating funnel:</strong> Wash the distillate with water, then with sodium hydrogencarbonate solution (removes acid; vent often, CO₂ is released), then water again. Keep the organic layer — 1-bromobutane is denser than water so it is the <em>lower</em> layer.</li>
+  <li><strong>Dry:</strong> Add anhydrous drying agent and swirl until the liquid is clear, then decant or filter.</li>
+  <li><strong>Redistil:</strong> Collect the fraction boiling close to the data-book value (about 100&ndash;104 &#176;C for 1-bromobutane).</li>
+  <li>Weigh the product and calculate the percentage yield.</li>
+</ol>
+
+<h2>3. Phenols</h2>
+
+<div class="definition">
+    In a <strong>phenol</strong>, the –OH group is joined <strong>directly</strong> to a benzene ring.
+</div>
+
+<p>C₆H₅CH₂OH has its –OH on a side chain, so it is an alcohol and not a phenol.</p>
+
+<h3>Why Phenols Are Acidic</h3>
+
+<p>Alcohols are essentially neutral. Phenols are genuinely, if weakly, acidic: a solution of phenol in water has a pH of about 5 to 6 and turns universal indicator orange.</p>
+
+<div class="equation">
+  C<sub>6</sub>H<sub>5</sub>OH(aq) &rlhar; C<sub>6</sub>H<sub>5</sub>O<sup>&minus;</sup>(aq) + H<sup>+</sup>(aq)
+</div>
+
+<p>The explanation is the stability of the ion that is left behind. In the phenoxide ion, a lone pair on the oxygen overlaps with the delocalised &pi; system of the ring, so the negative charge is spread out over the oxygen <em>and</em> the ring rather than being concentrated on one atom. A spread-out charge is a more stable charge, so the equilibrium above lies further to the right than it would for an alcohol, where the alkoxide ion RO<sup>&minus;</sup> has nowhere to put the charge and is further destabilised by the electron-donating alkyl group.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 220" style="max-width: 580px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Acid Strength of the &minus;OH Group</text>
+  <text x="250" y="39" text-anchor="middle" font-family="system-ui" font-size="10" fill="#94a3b8">The more the negative charge on the anion is spread out, the stronger the acid</text>
+  <defs>
+    <linearGradient id="acidGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#16A34A"/>
+      <stop offset="50%" style="stop-color:#D97706"/>
+      <stop offset="100%" style="stop-color:#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="52" width="420" height="14" rx="7" fill="url(#acidGrad)"/>
+  <text x="45" y="80" font-family="system-ui" font-size="9" fill="#16A34A">weaker acid</text>
+  <text x="455" y="80" text-anchor="end" font-family="system-ui" font-size="9" fill="#DC2626">stronger acid</text>
+  
+  <rect x="30" y="92" width="132" height="112" rx="8" fill="#dcfce7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="96" y="110" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#166534">Alcohol</text>
+  <text x="96" y="127" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">R&mdash;OH</text>
+  <text x="96" y="146" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">charge stuck on O;</text>
+  <text x="96" y="159" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">alkyl group pushes</text>
+  <text x="96" y="172" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">electrons onto it</text>
+  <text x="96" y="192" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#166534">no reaction with</text>
+  <text x="96" y="202" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#166534">NaOH or Na&#8322;CO&#8323;</text>
+  
+  <rect x="184" y="92" width="132" height="112" rx="8" fill="#fff8e1" stroke="#D97706" stroke-width="1.5"/>
+  <text x="250" y="110" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#b45309">Phenol</text>
+  <text x="250" y="127" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">C&#8326;H&#8325;&mdash;OH</text>
+  <text x="250" y="146" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">charge delocalised</text>
+  <text x="250" y="159" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">into the ring</text>
+  <text x="250" y="180" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#b45309">reacts with NaOH</text>
+  <text x="250" y="192" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#b45309">but NOT with</text>
+  <text x="250" y="202" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#b45309">carbonates</text>
+  
+  <rect x="338" y="92" width="132" height="112" rx="8" fill="#fee2e2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="404" y="110" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#991b1b">Carboxylic acid</text>
+  <text x="404" y="127" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">R&mdash;COOH</text>
+  <text x="404" y="146" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">charge shared evenly</text>
+  <text x="404" y="159" text-anchor="middle" font-family="system-ui" font-size="9" fill="#475569">between two oxygens</text>
+  <text x="404" y="180" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#991b1b">reacts with NaOH</text>
+  <text x="404" y="192" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#991b1b">AND with carbonates</text>
+  <text x="404" y="202" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#991b1b">(fizzing, CO&#8322;)</text>
+</svg>
+</div>
+
+<h3>Comparing acids</h3>
+
+<table>
+    <tr><th></th><th>Ethanol</th><th>Phenol</th><th>Ethanoic acid</th></tr>
+    <tr><td><strong>With NaOH(aq)</strong></td><td>No reaction</td><td>Forms a salt</td><td>Forms a salt</td></tr>
+    <tr><td><strong>With NaHCO₃</strong></td><td>No reaction</td><td>No reaction</td><td>Fizzes</td></tr>
+    <tr><td><strong>With FeCl₃(aq)</strong></td><td>No change</td><td><strong>Purple</strong></td><td>No purple colour</td></tr>
+</table>
+
+<h3>With bromine</h3>
+
+<p>Phenol reacts with bromine water at room temperature with no catalyst. The orange colour goes, and a <strong>white precipitate</strong> of 2,4,6-tribromophenol forms:</p>
+
+<p>C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr</p>
+
+<p>A lone pair on the oxygen overlaps with the ring. This raises the electron density, so the ring can polarise Br₂ and reacts much faster than benzene.</p>
+
+<h3>With ethanoyl chloride</h3>
+
+<p>C₆H₅OH + CH₃COCl → CH₃COOC₆H₅ + HCl</p>
+
+<p>Phenol makes an ester with an acid chloride. It does not react well with a carboxylic acid.</p>
+
+<div class="exam-tip">To test for a phenol, use <strong>iron(III) chloride</strong>: a <strong>purple</strong> colour. Then use NaHCO₃ to rule out a carboxylic acid.</div>
+
+</div>
+</body>
+</html>

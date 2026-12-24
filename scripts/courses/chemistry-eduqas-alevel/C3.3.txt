@@ -1,0 +1,34 @@
+g What type of reagent is the hydroxide ion when it makes an alcohol from a halogenoalkane? || Nucleophile || Electrophile || Radical || Oxidising agent
+g What forms when 1-bromopropane is heated with KOH in ethanol? || Propene || Propan-1-ol || Propane || Propanoic acid
+g What forms when 1-bromopropane is heated under reflux with aqueous NaOH? || Propan-1-ol || Propene || Propanal || Propan-2-ol
+g What colour is the precipitate from silver nitrate and a bromide ion? || Cream || White || Yellow || Blue
+g Which bond is the weakest? || C–I || C–Br || C–Cl || C–F
+g What does heating under reflux do? || Returns vapour to the flask as liquid || Collects the product as it boils off || Separates two liquids that do not mix || Removes solid from a hot solution
+g What does CFC stand for? || Chlorofluorocarbon || Carbon fluorine chloride || Chloroformyl compound || Carbofluoric chloride
+g What do CFCs damage? || The ozone layer || The nitrogen in the air || The carbon dioxide in the sea || The iron in the soil
+g Which radical from CFCs breaks down ozone? || Cl• || F• || CH₃• || H•
+g Which compounds have replaced many CFCs? || HFCs || PCBs || HCNs || BFCs
+g Why is dilute nitric acid added before silver nitrate? || To remove hydroxide ions || To speed up the hydrolysis || To dissolve the silver halide || To oxidise the halide ions
+g What type of reaction turns a halogenoalkane into an alkene? || Elimination || Addition || Oxidation || Substitution
+wg 2 State the reagent and conditions that change 1-bromobutane into butan-1-ol. || Aqueous sodium hydroxide (1); Heat under reflux (1)
+wg 3 Describe how to show that a halogenoalkane contains chlorine. || Heat with aqueous NaOH (1); Acidify with dilute nitric acid, then add silver nitrate (1); White precipitate that dissolves in dilute ammonia (1)
+wg 2 State what is meant by hydrolysis of a halogenoalkane. || Reaction with water or hydroxide ions (1); that breaks the C–halogen bond and puts –OH in place of the halogen (1)
+wr 6 Aqueous hydroxide ions react with 1-chlorobutane, 1-bromobutane and 1-iodobutane at different rates. Predict the order of rates and explain it. Then plan a fair test to check it. || Iodo fastest, chloro slowest (1); C–I bond has the lowest bond enthalpy, so it breaks most easily (1); This matters more than the polarity of the bond (1); Equal moles of each in ethanol, same temperature in a water bath (1); Add the same volume of aqueous silver nitrate (1); Time until a precipitate appears (1)
+c What is the mechanism of OH⁻ with 1-bromobutane? ~~ Nucleophilic substitution. OH⁻ gives a lone pair to the δ+ carbon as the C–Br bond breaks and Br⁻ leaves.
+c What decides whether a halogenoalkane is substituted or eliminated? ~~ Water as solvent favours substitution (alcohol). Hot ethanol as solvent favours elimination (alkene).
+c What are the equations for chlorine radicals destroying ozone? ~~ Cl• + O₃ → ClO• + O₂, then ClO• + O → Cl• + O₂ (or ClO• + O₃ → Cl• + 2O₂)
+c Why can one chlorine radical destroy thousands of ozone molecules? ~~ It is made again in the last step, so it acts as a catalyst.
+c Why are CFCs stable near the ground but not high up? ~~ The C–Cl bond breaks only in strong UV light, which is found in the upper atmosphere.
+c Why do HFCs not harm ozone? ~~ They have no C–Cl bond. The C–F bond is too strong for UV light to break.
+c What were CFCs used for? ~~ Refrigerants, aerosols, solvents and making foam. They are not toxic or flammable.
+c What does the ozone layer do? ~~ It absorbs harmful UV light that can cause skin cancer.
+c What are the results of the silver nitrate test for C–Cl, C–Br and C–I compounds? ~~ White, cream and yellow precipitates.
+c Why does a halogenoalkane need warming with NaOH before testing for a halide? ~~ The halogen is held by a covalent bond. Hydrolysis frees it as a halide ion.
+a Which solvent helps elimination happen rather than substitution? || Ethanol || Water || Dilute acid || Ammonia solution
+a What is the first thing that happens to CF₂Cl₂ in the upper atmosphere? || UV light breaks a C–Cl bond || UV light breaks a C–F bond || It reacts with water vapour || It joins with an ozone molecule
+a A precipitate forms in 5 s with iodobutane, 60 s with bromobutane and 20 minutes with chlorobutane. What explains this? || The C–X bond gets stronger from I to Cl || The C–X bond gets weaker from I to Cl || The silver halide gets more soluble from I to Cl || The molecules get larger from I to Cl
+a A halogenoalkane is hydrolysed and tested. The precipitate dissolves in dilute ammonia. Which halogen was present? || Chlorine || Bromine || Iodine || Fluorine
+a What is the job of ethanol when halogenoalkanes react with aqueous silver nitrate? || It lets the two liquids mix || It acts as the nucleophile || It dissolves the precipitate || It is a catalyst for hydrolysis
+a Why is reflux used for the reaction of 1-bromobutane with NaOH(aq)? || The reaction is slow and the liquid would boil away || The product must be removed as soon as it is made || The reaction gives out a gas that must be collected || The mixture must be kept below room temperature
+r 13.7 g of 1-bromobutane (Mr 137) gives 5.55 g of butan-1-ol (Mr 74.0). What is the yield? || 75.0% || 40.5% || 54.0% || 81.1%
+r ClO• + O → Cl• + O₂ follows Cl• + O₃ → ClO• + O₂. What is the overall equation? || O₃ + O → 2O₂ || 2O₃ → 3O₂ || Cl₂ + O₃ → ClO + O₂ || O₃ → O₂ + O

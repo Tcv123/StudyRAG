@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas OA3.1 — Amines</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>OA3.1 Amines</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 2: Organic Chemistry and Analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to know how amines are made, why they are bases, and how phenylamine is used to make azo dyes.</p>
+
+<h3>Structure and Classification</h3>
+
+<div class="definition">
+  <strong>Amine:</strong> An organic compound derived from ammonia (NH<sub>3</sub>) by replacing one or more hydrogen atoms with alkyl or aryl groups. The nitrogen atom retains a lone pair of electrons, giving amines their characteristic basic and nucleophilic properties.
+</div>
+
+<ul>
+  <li><strong>Primary amine (RNH<sub>2</sub>):</strong> One H replaced (e.g. methylamine CH<sub>3</sub>NH<sub>2</sub>, phenylamine C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>)</li>
+  <li><strong>Secondary amine (R<sub>2</sub>NH):</strong> Two H replaced (e.g. dimethylamine (CH<sub>3</sub>)<sub>2</sub>NH)</li>
+  <li><strong>Tertiary amine (R<sub>3</sub>N):</strong> Three H replaced (e.g. trimethylamine (CH<sub>3</sub>)<sub>3</sub>N)</li>
+  <li><strong>Quaternary ammonium ion (R<sub>4</sub>N<sup>+</sup>):</strong> All four H replaced, permanently charged (e.g. tetramethylammonium (CH<sub>3</sub>)<sub>4</sub>N<sup>+</sup>)</li>
+</ul>
+
+<h2>1. Making amines</h2>
+
+<table>
+    <tr><th>Amine</th><th>From</th><th>Reagent and conditions</th></tr>
+    <tr><td><strong>Aliphatic</strong></td><td>Halogenoalkane</td><td>Excess ammonia in ethanol, heat in a sealed tube</td></tr>
+    <tr><td><strong>Aliphatic</strong></td><td>Nitrile</td><td>LiAlH₄ in dry ether</td></tr>
+    <tr><td><strong>Aromatic</strong></td><td>Nitrobenzene</td><td>Tin and concentrated HCl, heat, then add NaOH</td></tr>
+</table>
+
+<ul>
+    <li>C₂H₅Br + 2NH₃ → C₂H₅NH₂ + NH₄Br</li>
+    <li>C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O</li>
+</ul>
+
+<p><strong>Excess ammonia</strong> is used because the amine that forms is also a nucleophile. If there is too little ammonia, it reacts again and gives secondary and tertiary amines. NaOH is added after the tin reaction to free phenylamine from its salt.</p>
+
+<h3>Basicity of Amines</h3>
+<p>Amines act as Bronsted-Lowry bases because the lone pair on nitrogen can accept a proton (H<sup>+</sup>):</p>
+<div class="equation">
+  CH<sub>3</sub>NH<sub>2</sub>(aq) + H<sub>2</sub>O(l) &#8652; CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>(aq) + OH<sup>-</sup>(aq)
+</div>
+
+<p><strong>Basicity order: aliphatic amines > ammonia > phenylamine (aromatic amine)</strong></p>
+<ul>
+  <li><strong>Aliphatic amines</strong> are stronger bases than ammonia because alkyl groups have a positive inductive effect (+I), pushing electron density towards the nitrogen. This makes the lone pair more electron-dense and more available to accept H<sup>+</sup>. The resulting cation (RNH<sub>3</sub><sup>+</sup>) is also more stable due to the electron-donating alkyl groups.</li>
+  <li><strong>Phenylamine</strong> is a much weaker base than ammonia because the lone pair on nitrogen is partially delocalised into the benzene ring's &pi; system. This delocalisation reduces the electron density on nitrogen, making the lone pair much less available to accept H<sup>+</sup>.</li>
+</ul>
+
+<p>Amines react with acids to form salts: CH<sub>3</sub>NH<sub>2</sub> + HCl &rarr; CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>Cl<sup>-</sup> (methylammonium chloride)</p>
+
+<h2>2. Ethanoylation</h2>
+
+<p>Amines react with ethanoyl chloride at room temperature. The product is an N-substituted <strong>amide</strong>.</p>
+
+<p>CH₃COCl + C₂H₅NH₂ → CH₃CONHC₂H₅ + HCl</p>
+
+<h2>3. With nitrous acid</h2>
+
+<p>Nitrous acid, HNO₂, is unstable, so it is made in the flask from <strong>sodium nitrite and dilute hydrochloric acid</strong>.</p>
+
+<table>
+    <tr><th>Amine</th><th>With cold HNO₂</th></tr>
+    <tr><td><strong>Aliphatic, such as ethylamine</strong></td><td>Fizzes at once, giving <strong>nitrogen</strong> and an alcohol</td></tr>
+    <tr><td><strong>Aromatic, such as phenylamine</strong></td><td>Below 10 °C, gives <strong>benzenediazonium chloride</strong> in solution</td></tr>
+</table>
+
+<ul>
+    <li>C₂H₅NH₂ + HNO₂ → C₂H₅OH + N₂ + H₂O</li>
+    <li>C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂⁺Cl⁻ + 2H₂O</li>
+</ul>
+
+<p>The aromatic diazonium ion is more stable, because its charge is spread into the ring. If the solution warms up, it breaks down to <strong>phenol</strong> and nitrogen.</p>
+
+<h2>4. Azo dyes</h2>
+
+<p>A diazonium ion is a weak electrophile. It joins to a phenol or an aromatic amine. This is a <strong>coupling reaction</strong>.</p>
+
+<ol>
+    <li>Dissolve phenylamine in dilute hydrochloric acid and cool to about 5 °C.</li>
+    <li>Add cold sodium nitrite solution slowly. Keep below 10 °C.</li>
+    <li>Dissolve naphthalen-2-ol in sodium hydroxide solution and cool it.</li>
+    <li>Mix the two. A <strong>red-orange</strong> solid forms. Filter, wash and dry it.</li>
+</ol>
+
+<p>C₆H₅N₂⁺ + C₁₀H₇O⁻ → C₆H₅–N=N–C₁₀H₆OH</p>
+
+<p>This also works as a test for a primary <strong>aromatic</strong> amine.</p>
+
+<h3>Why are azo dyes coloured?</h3>
+
+<div class="definition">
+    A <strong>chromophore</strong> is the group in a molecule that causes its colour. In azo dyes it is <strong>–N=N–</strong>.
+</div>
+
+<p>The –N=N– group joins the delocalised electrons of the two rings into one large system. This brings the energy levels closer together, so the molecule absorbs <strong>visible</strong> light. The colour you see is the opposite of the colour absorbed. An orange dye absorbs <strong>blue</strong> light.</p>
+
+<table>
+    <tr><th>Absorbs</th><th>Looks</th></tr>
+    <tr><td><strong>Blue</strong></td><td>Orange</td></tr>
+    <tr><td><strong>Green</strong></td><td>Purple-red</td></tr>
+    <tr><td><strong>Red</strong></td><td>Blue-green</td></tr>
+</table>
+
+<p>Azo dyes are used for clothes and food colours, and as indicators. Methyl orange is an azo dye.</p>
+
+<div class="exam-tip">Give the temperature for making the diazonium salt every time: <strong>below 10 °C</strong>. Then explain it: above this it breaks down to phenol and nitrogen.</div>
+
+</div>
+</body>
+</html>

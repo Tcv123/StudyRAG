@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C1.5 — Solid Structures</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C1.5 Solid Structures</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know the structures of sodium chloride, caesium chloride, diamond, graphite, iodine, ice and metals, and how each structure explains the properties.</p>
+
+<h2>1. Giant ionic: sodium chloride and caesium chloride</h2>
+
+<p>An ionic crystal is a <strong>giant lattice</strong> of oppositely charged ions. Each ion is surrounded by ions of the opposite charge.</p>
+
+<div class="definition">
+    The <strong>coordination number</strong> is the number of nearest neighbours around an ion.
+</div>
+
+<table>
+    <tr><th></th><th>Sodium chloride</th><th>Caesium chloride</th></tr>
+    <tr><td><strong>Around each positive ion</strong></td><td>6 Cl⁻</td><td>8 Cl⁻</td></tr>
+    <tr><td><strong>Around each negative ion</strong></td><td>6 Na⁺</td><td>8 Cs⁺</td></tr>
+    <tr><td><strong>Coordination</strong></td><td>6 : 6</td><td>8 : 8</td></tr>
+    <tr><td><strong>Arrangement</strong></td><td>Octahedral</td><td>At the corners of a cube</td></tr>
+</table>
+
+<p><strong>Why are they different?</strong> The Cs⁺ ion is <strong>larger</strong> than Na⁺. More Cl⁻ ions can fit around it without touching each other.</p>
+
+<h3>Properties of ionic solids</h3>
+
+<ul>
+    <li><strong>High melting temperature:</strong> strong electrostatic attraction between ions acts throughout the lattice.</li>
+    <li><strong>Do not conduct as solids:</strong> the ions are fixed in place.</li>
+    <li><strong>Conduct when melted or dissolved:</strong> the ions are free to move.</li>
+    <li><strong>Brittle:</strong> if one layer moves, ions of the same charge come next to each other and repel, so the crystal splits.</li>
+    <li><strong>Often soluble in water:</strong> polar water molecules attract the ions.</li>
+</ul>
+
+<h2>2. Giant covalent: diamond and graphite</h2>
+
+<table>
+    <tr><th></th><th>Diamond</th><th>Graphite</th></tr>
+    <tr><td><strong>Bonds for each carbon</strong></td><td>4</td><td>3</td></tr>
+    <tr><td><strong>Bond angle</strong></td><td>109.5°</td><td>120°</td></tr>
+    <tr><td><strong>Shape</strong></td><td>Tetrahedral, in a 3D lattice</td><td>Layers of flat hexagons</td></tr>
+    <tr><td><strong>Other electrons</strong></td><td>None</td><td>One for each carbon, <strong>delocalised</strong> along the layer</td></tr>
+    <tr><td><strong>Between layers</strong></td><td>No layers</td><td>Weak van der Waals forces</td></tr>
+</table>
+
+<ul>
+    <li>Both have <strong>very high melting temperatures</strong>, because many strong covalent bonds must break.</li>
+    <li><strong>Diamond is hard</strong>, because its bonds act in every direction. It does not conduct, because all its outer electrons are in bonds.</li>
+    <li><strong>Graphite conducts</strong>, because its delocalised electrons can move along the layers.</li>
+    <li><strong>Graphite is soft</strong> and is used as a lubricant and in pencils, because its layers slide over each other.</li>
+</ul>
+
+<p>Neither dissolves in water, because water cannot break the covalent bonds.</p>
+
+<h2>3. Simple molecular: iodine and ice</h2>
+
+<p><strong>Iodine</strong> is made of I₂ molecules in a regular lattice. There is a strong covalent bond <strong>inside</strong> each molecule, but only weak van der Waals forces <strong>between</strong> molecules. So iodine turns to a purple vapour on gentle warming. It does not conduct, because it has no ions and no free electrons.</p>
+
+<p><strong>Ice</strong> is made of H₂O molecules. Each one is held by <strong>four hydrogen bonds</strong> in a tetrahedral arrangement. This gives an <strong>open</strong> lattice, with the molecules further apart than in liquid water. So ice is <strong>less dense</strong> than water, and it floats.</p>
+
+<div class="exam-tip">When iodine sublimes or ice melts, <strong>no covalent bonds break</strong>. Only the forces between the molecules are overcome. Saying "covalent bonds break" loses the marks.</div>
+
+<h3>Metallic Bonding</h3>
+
+<div class="definition">
+  <strong>Metallic bonding:</strong> The strong electrostatic attraction between a lattice of positive metal ions (cations) and a sea of delocalised electrons.
+</div>
+
+<p>Metal atoms lose their outer-shell electrons, which become delocalised (free to move throughout the metal structure). The resulting metal cations are arranged in a regular lattice. Properties:</p>
+<ul>
+  <li><strong>High melting points:</strong> Strong attraction between cations and the sea of electrons requires much energy to overcome. Metals with more delocalised electrons per atom (e.g. Mg gives up 2e<sup>-</sup> vs Na which gives 1e<sup>-</sup>) and smaller ionic radii have stronger metallic bonding and higher melting points.</li>
+  <li><strong>Good conductors of electricity and heat:</strong> Delocalised electrons carry charge (electrical conductivity) and transfer kinetic energy (thermal conductivity).</li>
+  <li><strong>Malleable and ductile:</strong> Layers of cations can slide over each other without breaking the metallic bonding, because the sea of electrons simply redistributes around the displaced ions.</li>
+</ul>
+
+<h3>Properties of Metals</h3>
+<table>
+  <tr><th>Property</th><th>Explanation</th></tr>
+  <tr><td>Good electrical conductivity</td><td>Delocalised electrons flow through the lattice when a potential difference is applied</td></tr>
+  <tr><td>Good thermal conductivity</td><td>Delocalised electrons transfer kinetic energy rapidly; lattice vibrations also contribute</td></tr>
+  <tr><td>Malleable and ductile</td><td>Layers of ions can slide past each other without breaking bonds &mdash; the electron sea adjusts and maintains bonding</td></tr>
+  <tr><td>High melting points (generally)</td><td>Strong electrostatic attraction between cations and delocalised electrons throughout the lattice</td></tr>
+  <tr><td>Shiny/lustrous</td><td>Delocalised electrons absorb and re-emit light at all visible wavelengths</td></tr>
+</table>
+
+<h3>Comparing metals</h3>
+
+<p>The strength of a metallic bond depends on the charge on the ion, the number of delocalised electrons, and the size of the ion.</p>
+
+<table>
+    <tr><th></th><th>Na</th><th>Mg</th><th>Al</th></tr>
+    <tr><td><strong>Ion</strong></td><td>Na⁺</td><td>Mg²⁺</td><td>Al³⁺</td></tr>
+    <tr><td><strong>Delocalised electrons per atom</strong></td><td>1</td><td>2</td><td>3</td></tr>
+    <tr><td><strong>Melting temperature / °C</strong></td><td>98</td><td>650</td><td>660</td></tr>
+</table>
+
+<h2>4. Other structures to compare</h2>
+
+<ul>
+    <li><strong>Silicon dioxide, SiO₂,</strong> is giant covalent, like diamond. Each silicon is joined to four oxygen atoms. It melts at over 1600 °C.</li>
+    <li><strong>Carbon dioxide, CO₂,</strong> is simple molecular. Solid CO₂ turns to gas at −78 °C, because only weak forces between molecules must be overcome.</li>
+    <li><strong>Graphene</strong> is one layer of graphite. It is very strong for its mass, and it conducts.</li>
+</ul>
+
+<p>The formulae of SiO₂ and CO₂ look alike, but the structures are completely different. That is why their properties are so different.</p>
+
+<h2>5. Working out a structure from data</h2>
+
+<table>
+    <tr><th>Structure</th><th>Melting temperature</th><th>Conducts as a solid?</th><th>Conducts as a liquid?</th></tr>
+    <tr><td><strong>Giant ionic</strong></td><td>High</td><td>No</td><td>Yes</td></tr>
+    <tr><td><strong>Giant covalent</strong></td><td>Very high</td><td>No (graphite does)</td><td>No</td></tr>
+    <tr><td><strong>Metallic</strong></td><td>Usually high</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Simple molecular</strong></td><td>Low</td><td>No</td><td>No</td></tr>
+</table>
+
+<div class="exam-tip">A full answer has three parts: name the <strong>structure</strong>, name the <strong>particles and the force</strong> between them, then link this to the <strong>energy</strong> needed or to the <strong>charged particles</strong> that can move.</div>
+
+<h3>Worked example</h3>
+
+<p>Solid X melts at 645 °C. It does not conduct as a solid, but it does when it is molten. It dissolves in water.</p>
+
+<ul>
+    <li>The high melting temperature shows a <strong>giant</strong> structure with strong forces.</li>
+    <li>It is not metallic, because the solid does not conduct.</li>
+    <li>It is not giant covalent, because the liquid conducts and it dissolves.</li>
+    <li>So X is <strong>giant ionic</strong>. Its ions are fixed in the solid and free to move in the liquid.</li>
+</ul>
+
+<h3>Common mistakes</h3>
+
+<ul>
+    <li>Saying that ionic solids have "molecules". They have <strong>ions</strong> in a lattice.</li>
+    <li>Saying that ions carry the charge in a metal. <strong>Electrons</strong> do.</li>
+    <li>Saying that van der Waals forces hold the carbon atoms together <strong>inside</strong> a layer of graphite. They act only <strong>between</strong> layers.</li>
+    <li>Forgetting that electrons cannot move in a molten ionic compound. The <strong>ions</strong> move.</li>
+</ul>
+
+</div>
+</body>
+</html>

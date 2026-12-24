@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI2.1 — Chemistry of the p-Block</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI2.1 Chemistry of the p-Block</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to know how Groups 3 and 4 change down the group, how some elements hold more or fewer than eight outer electrons, and the reactions of chlorine and the halides.</p>
+
+<h2>1. Amphoteric behaviour</h2>
+
+<div class="definition">
+    An <strong>amphoteric</strong> substance reacts with both acids and bases.
+</div>
+
+<p>Aluminium and lead are metals, but their oxides and hydroxides are amphoteric.</p>
+
+<table>
+    <tr><th>Reaction</th><th>Aluminium</th><th>Lead</th></tr>
+    <tr><td><strong>Hydroxide + acid</strong></td><td>Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O</td><td>Pb(OH)₂ + 2H⁺ → Pb²⁺ + 2H₂O</td></tr>
+    <tr><td><strong>Hydroxide + excess OH⁻</strong></td><td>Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻</td><td>Pb(OH)₂ + 2OH⁻ → [Pb(OH)₄]²⁻</td></tr>
+</table>
+
+<p>When NaOH(aq) is added a little at a time to Al³⁺(aq) or Pb²⁺(aq), a <strong>white precipitate</strong> forms. It <strong>dissolves in excess</strong> to give a colourless solution.</p>
+
+<h2>2. Fewer or more than eight electrons</h2>
+
+<h3>Electron deficient: Group 3</h3>
+
+<p>Boron and aluminium have three outer electrons. In BF₃, BCl₃ and AlCl₃ the central atom has only <strong>six</strong> outer electrons. It is <strong>electron deficient</strong>, so it accepts a lone pair and forms a <strong>coordinate bond</strong>.</p>
+
+<ul>
+    <li><strong>NH₃·BF₃:</strong> the lone pair on nitrogen goes to boron.</li>
+    <li><strong>Al₂Cl₆:</strong> two AlCl₃ molecules join. A chlorine on each one gives a lone pair to the aluminium of the other. This is a <strong>dimer</strong>.</li>
+    <li><strong>AlCl₄⁻:</strong> AlCl₃ accepts a lone pair from Cl⁻. This is why AlCl₃ is a catalyst in reactions of benzene.</li>
+</ul>
+
+<h3>Expanding the octet: Period 3 and below</h3>
+
+<p>Phosphorus forms PCl₃ and <strong>PCl₅</strong>. Sulfur forms <strong>SF₆</strong>. These atoms have <strong>d orbitals</strong> in their outer shell, so they can hold more than eight electrons.</p>
+
+<p>Nitrogen and oxygen are in Period 2. There are no 2d orbitals, so NCl₅ does not exist.</p>
+
+<h2>3. Boron nitride</h2>
+
+<p>One boron and one nitrogen atom have the same number of electrons as two carbon atoms. So BN has structures like those of carbon.</p>
+
+<table>
+    <tr><th></th><th>Hexagonal BN</th><th>Cubic BN</th></tr>
+    <tr><td><strong>Like</strong></td><td>Graphite</td><td>Diamond</td></tr>
+    <tr><td><strong>Structure</strong></td><td>Layers of hexagons with weak forces between them</td><td>Giant tetrahedral lattice</td></tr>
+    <tr><td><strong>Conducts?</strong></td><td><strong>No.</strong> Electrons stay close to N, because B–N is polar.</td><td>No</td></tr>
+    <tr><td><strong>Uses</strong></td><td>Lubricant at high temperatures</td><td>Cutting and grinding tools</td></tr>
+</table>
+
+<p>In hexagonal BN each boron sits above a nitrogen in the next layer. Nanotubes can also be made from BN.</p>
+
+<h2>4. Group 4: the inert pair effect</h2>
+
+<p>Group 4 atoms have the outer structure ns²np². They can show oxidation states of <strong>+4</strong> and <strong>+2</strong>.</p>
+
+<div class="definition">
+    The <strong>inert pair effect</strong> is the tendency of the outer s² electrons <strong>not</strong> to take part in bonding. It gets stronger down the group.
+</div>
+
+<ul>
+    <li><strong>Top of the group:</strong> +4 is more stable. CO₂ is more stable than CO.</li>
+    <li><strong>Bottom of the group:</strong> +2 is more stable. PbO is more stable than PbO₂.</li>
+</ul>
+
+<p>The effect is also seen in Group 3 (thallium +1) and Group 5 (bismuth +3).</p>
+
+<h3>What this means for reactions</h3>
+
+<p><strong>Carbon monoxide is a reducing agent</strong>, because carbon goes easily from +2 to +4:</p>
+
+<p>Fe₂O₃ + 3CO → 2Fe + 3CO₂</p>
+
+<p><strong>Lead(IV) oxide is an oxidising agent</strong>, because lead goes easily from +4 to +2:</p>
+
+<p>PbO₂ + 4HCl(conc) → PbCl₂ + Cl₂ + 2H₂O</p>
+
+<h3>Carbon and lead compounds compared</h3>
+
+<table>
+    <tr><th></th><th>Carbon</th><th>Silicon</th><th>Lead</th></tr>
+    <tr><td><strong>Oxide</strong></td><td>CO₂: covalent gas, <strong>acidic</strong></td><td>SiO₂: giant covalent, acidic</td><td>PbO: mostly ionic solid, <strong>amphoteric</strong></td></tr>
+    <tr><td><strong>Chloride</strong></td><td>CCl₄: covalent liquid</td><td>SiCl₄: covalent liquid</td><td>PbCl₂: mostly ionic solid</td></tr>
+    <tr><td><strong>Chloride + water</strong></td><td>No reaction, two layers</td><td>Steamy HCl fumes and a white solid</td><td>Hardly dissolves in cold water</td></tr>
+</table>
+
+<p>SiCl₄ + 2H₂O → SiO₂ + 4HCl</p>
+
+<p>Silicon has <strong>d orbitals</strong> that can accept a lone pair from water. Carbon does not, so CCl₄ does not react.</p>
+
+<h3>Reactions of Pb²⁺(aq)</h3>
+
+<table>
+    <tr><th>Add</th><th>See</th><th>Equation</th></tr>
+    <tr><td><strong>NaOH(aq)</strong></td><td>White precipitate, dissolves in excess</td><td>Pb²⁺ + 2OH⁻ → Pb(OH)₂</td></tr>
+    <tr><td><strong>HCl(aq) or Cl⁻</strong></td><td>White precipitate, dissolves in hot water</td><td>Pb²⁺ + 2Cl⁻ → PbCl₂</td></tr>
+    <tr><td><strong>KI(aq)</strong></td><td>Bright <strong>yellow</strong> precipitate</td><td>Pb²⁺ + 2I⁻ → PbI₂</td></tr>
+</table>
+
+<h2>5. Chlorine</h2>
+
+<p>Chlorine is a strong oxidising agent. The halogens get weaker as oxidising agents down the group, as their standard electrode potentials get less positive: Cl₂ +1.36 V, Br₂ +1.09 V, I₂ +0.54 V.</p>
+
+<h3>With sodium hydroxide</h3>
+
+<table>
+    <tr><th>Conditions</th><th>Equation</th><th>Oxidation numbers of Cl</th></tr>
+    <tr><td><strong>Cold, dilute</strong></td><td>Cl₂ + 2NaOH → NaCl + NaClO + H₂O</td><td>0 to −1 and <strong>+1</strong></td></tr>
+    <tr><td><strong>Warm, concentrated</strong></td><td>3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O</td><td>0 to −1 and <strong>+5</strong></td></tr>
+</table>
+
+<p>Both are <strong>disproportionation</strong>: chlorine is oxidised and reduced at the same time.</p>
+
+<p><strong>Bleach</strong> contains sodium chlorate(I), NaClO. The ClO⁻ ion is an oxidising agent, so it kills bacteria and takes the colour out of dyes.</p>
+
+<h3>Reactions of Halide Ions with Concentrated H<sub>2</sub>SO<sub>4</sub></h3>
+
+<p>This reaction reveals the increasing reducing power of halide ions down the group:</p>
+<ul>
+  <li><strong>NaCl + H<sub>2</sub>SO<sub>4</sub>:</strong> Steamy white fumes of HCl. Cl<sup>-</sup> is not a strong enough reducing agent to reduce the sulfuric acid. This is a straightforward acid-base reaction.</li>
+  <li><strong>NaBr + H<sub>2</sub>SO<sub>4</sub>:</strong> Initially produces HBr (steamy fumes), but Br<sup>-</sup> can reduce H<sub>2</sub>SO<sub>4</sub> to SO<sub>2</sub> (choking gas). Orange/brown vapour of Br<sub>2</sub> is also seen.</li>
+  <li><strong>NaI + H<sub>2</sub>SO<sub>4</sub>:</strong> Produces HI initially, but I<sup>-</sup> is such a strong reducing agent that it reduces H<sub>2</sub>SO<sub>4</sub> further to SO<sub>2</sub>, then to S (yellow solid), and even to H<sub>2</sub>S (rotten egg smell). Purple vapour of I<sub>2</sub> is also produced.</li>
+</ul>
+
+<div class="exam-tip">
+  The reactions of halide ions with conc. H<sub>2</sub>SO<sub>4</sub> are commonly examined. Know all the observations for each halide: Cl<sup>-</sup> gives only white fumes (HCl); Br<sup>-</sup> gives white fumes + orange vapour + choking SO<sub>2</sub>; I<sup>-</sup> gives all of these plus yellow solid (S), black solid/purple vapour (I<sub>2</sub>), and rotten egg gas (H<sub>2</sub>S). State the oxidation state changes.
+</div>
+
+<div class="exam-tip">Learn the <strong>observations</strong>. Steamy fumes are HX. Brown fumes are Br₂. A purple vapour or black solid is I₂. A yellow solid is S. A smell of bad eggs is H₂S.</div>
+
+</div>
+</body>
+</html>

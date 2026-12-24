@@ -1,0 +1,41 @@
+g What is the enthalpy change of atomisation? || Making 1 mole of gaseous atoms from an element || Making 1 mole of gaseous ions from an element || Making 1 mole of a solid from its gaseous ions || Making 1 mole of atoms solid from a gas
+g What is lattice breaking enthalpy? || Turning 1 mole of solid into gaseous ions || Turning 1 mole of solid into gaseous atoms || Dissolving 1 mole of solid in water || Making 1 mole of solid from its elements
+g What sign does the enthalpy of hydration have? || Always negative || Always positive || Always zero || Positive for small ions only
+g What bonds or attractions form when an ion is hydrated? || Attraction between the ion and polar water || Covalent bonds between two water molecules || Metallic bonds between the ion and oxygen || Van der Waals forces between two ions
+g What sign does the enthalpy of atomisation have? || Always positive || Always negative || Always zero || Negative for metals only
+g Which law is a Born–Haber cycle based on? || Hess's law || Hund's rule || Ideal gas law || Rate law
+g Which of these is the most exothermic hydration enthalpy? || Mg²⁺ || Na⁺ || K⁺ || Rb⁺
+g What are the reactants in a lattice formation enthalpy? || Gaseous ions || Gaseous atoms || Solid elements || Aqueous ions
+g What must be overcome before an ionic solid dissolves? || The lattice enthalpy || The bond enthalpy of water || The electron affinity || The ionisation energy
+g What is the first electron affinity of chlorine? || Cl(g) + e⁻ → Cl⁻(g) || Cl₂(g) + 2e⁻ → 2Cl⁻(g) || Cl(g) → Cl⁺(g) + e⁻ || ½Cl₂(g) → Cl(g)
+g Which oxide has the largest lattice enthalpy? || MgO || CaO || BaO || Na₂O
+g What is added up to find the enthalpy of solution? || Lattice breaking and hydration enthalpies || Atomisation and ionisation enthalpies || Bond enthalpies and electron affinities || Formation and combustion enthalpies
+a What does a more exothermic ΔfH suggest about two similar ionic compounds? || It is more stable compared with its elements || It is less stable compared with its elements || It dissolves in water more easily || It melts at a lower temperature
+a Why is the second electron affinity of oxygen endothermic? || The electron is repelled by the negative O⁻ ion || The electron is attracted by the positive nucleus || The O⁻ ion has no space left in its outer shell || Energy is needed to break the O=O bond first
+a Which value is needed twice in the cycle for MgCl₂? || Electron affinity of chlorine || Atomisation of magnesium || First ionisation energy of magnesium || Enthalpy of formation of MgCl₂
+a NaCl has a lattice breaking enthalpy of +780 and hydration enthalpies of −406 and −364 kJ mol⁻¹. What is ΔH of solution? || +10 kJ mol⁻¹ || −10 kJ mol⁻¹ || +1550 kJ mol⁻¹ || −1550 kJ mol⁻¹
+a Why does Li⁺ have a more exothermic hydration enthalpy than K⁺? || Li⁺ is smaller, so it attracts water more strongly || Li⁺ has a larger charge, so it attracts water more || Li⁺ has more electrons, so its forces are stronger || Li⁺ is larger, so more water fits around it
+a What usually makes an ionic solid less soluble? || A lattice enthalpy much larger than the hydration enthalpies || Hydration enthalpies much larger than the lattice enthalpy || A very low melting temperature for the solid || A very exothermic enthalpy of solution
+r CaCl₂: ΔfH −796, atomisation Ca +178, ionisations +590 and +1145, atomisation Cl +122 (per Cl), electron affinity −349 kJ mol⁻¹. What is the lattice formation enthalpy? || −2255 kJ mol⁻¹ || −2606 kJ mol⁻¹ || −663 kJ mol⁻¹ || −2133 kJ mol⁻¹
+r Salt X dissolves and the solution gets colder. What must be true? || Its lattice enthalpy is larger than its total hydration enthalpy || Its lattice enthalpy is smaller than its total hydration enthalpy || Its hydration enthalpies are both endothermic || Its lattice enthalpy is negative when broken
+wg 2 Define the enthalpy change of atomisation. || Enthalpy change when 1 mole of gaseous atoms forms (1); from the element in its standard state (1)
+wg 2 Define standard lattice formation enthalpy. || Enthalpy change when 1 mole of an ionic solid forms (1); from its gaseous ions (1)
+wg 2 Write equations, with state symbols, for the atomisation of sodium and the first electron affinity of chlorine. || Na(s) → Na(g) (1); Cl(g) + e⁻ → Cl⁻(g) (1)
+wg 3 State the two enthalpy changes that make up the enthalpy of solution, and give the sign of each. || Lattice breaking (1); Hydration of the ions (1); Breaking is positive and hydration is negative (1)
+wa 4 Explain why magnesium chloride has a larger lattice enthalpy than sodium chloride, and why it still dissolves well in water. || Mg²⁺ has a higher charge (1); and is smaller than Na⁺, so it attracts Cl⁻ more strongly (1); Mg²⁺ also has a very exothermic hydration enthalpy (1); which makes up for the energy needed to break the lattice (1)
+wa 4 Explain why NaCl exists but NaCl₂ does not, using ideas from Born–Haber cycles. || A second electron would come from an inner shell of sodium (1); so the second ionisation energy is very large (1); The larger lattice enthalpy of NaCl₂ would not make up for it (1); so ΔfH would be very endothermic and the compound unstable (1)
+wr 6 Use the data to calculate the electron affinity of bromine from a Born–Haber cycle for KBr. ΔfH(KBr) −394, atomisation of K +89, ionisation energy of K +419, atomisation of Br +112, lattice formation enthalpy −689 kJ mol⁻¹. Explain each step. || Cycle or statement that ΔfH equals the sum of the other steps, by Hess's law (1); −394 = 89 + 419 + 112 + EA − 689 (1); Sum of known steps = −69 (1); EA = −394 + 69 (1); = −325 kJ mol⁻¹ (1); Negative, because the nucleus attracts the added electron (1)
+c What is lattice formation enthalpy? ~~ The enthalpy change when 1 mole of an ionic solid forms from its gaseous ions. It is negative.
+c What is enthalpy of hydration? ~~ The enthalpy change when 1 mole of gaseous ions dissolves in water to give a very dilute solution.
+c What is enthalpy of solution? ~~ The enthalpy change when 1 mole of a solid dissolves completely in water.
+c What is electron affinity? ~~ The enthalpy change when 1 mole of gaseous atoms each gain one electron.
+c What are the steps in a Born–Haber cycle for NaCl? ~~ Atomise Na, ionise Na, atomise Cl, add an electron to Cl, then form the lattice. The total is ΔfH.
+c What makes a lattice enthalpy large? ~~ Small ions with high charges.
+c What equation gives the enthalpy of solution? ~~ ΔsolH = lattice breaking enthalpy + sum of hydration enthalpies
+c When is an ionic solid likely to dissolve? ~~ When the hydration enthalpies are about equal to or larger than the lattice breaking enthalpy.
+c What does ΔfH tell you about an ionic compound? ~~ The more exothermic it is, the more stable the compound is compared with its elements.
+c Why are ionisation energies always positive? ~~ Energy is needed to pull an electron away from the attraction of the nucleus.
+c For ½Cl₂ → Cl, is ΔatH equal to the bond enthalpy? ~~ No. It is half the Cl–Cl bond enthalpy, because only 1 mole of atoms forms.
+r Which change makes the hydration enthalpy of an ion more exothermic? || A smaller radius and a larger charge || A larger radius and a larger charge || A smaller radius and a smaller charge || A larger radius and a smaller charge
+r MgCl₂ has a lattice breaking enthalpy of +2526. ΔhydH is −1920 for Mg²⁺ and −364 for Cl⁻ (kJ mol⁻¹). What is ΔsolH? || −122 kJ mol⁻¹ || +242 kJ mol⁻¹ || +122 kJ mol⁻¹ || −4810 kJ mol⁻¹
+r Why is the lattice enthalpy of NaF larger than that of NaI? || F⁻ is smaller than I⁻, so the ions are closer || F⁻ has a larger charge than I⁻ has || Na⁺ is smaller in NaF than it is in NaI || I⁻ has a more exothermic electron affinity

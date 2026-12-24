@@ -1,0 +1,56 @@
+g What does amphoteric mean? || Reacts with both acids and bases || Reacts with neither acids nor bases || Conducts both as a solid and a liquid || Dissolves in both water and oil
+g What is the inert pair effect? || The outer s electrons are less likely to take part in bonding || The outer p electrons are held more tightly than the s electrons || Two atoms in a molecule do not react with anything || Two noble gas atoms join to make a pair
+g What oxidation state is most stable for lead? || +2 || +4 || +3 || +1
+g What oxidation state is most stable for carbon in its oxides? || +4 || +2 || +3 || −4
+g What colour is lead(II) iodide? || Yellow || White || Blue || Green
+g What is the formula of the dimer of aluminium chloride? || Al₂Cl₆ || Al₂Cl₃ || AlCl₆ || Al₂Cl₄
+g What type of bond joins the two halves of Al₂Cl₆? || Coordinate || Ionic || Hydrogen || Metallic
+g What is the reducing agent that takes oxygen from iron(III) oxide in a blast furnace? || Carbon monoxide || Lead(II) oxide || Carbon dioxide || Chlorine
+g Which solid has a layer structure like graphite? || Hexagonal boron nitride || Cubic boron nitride || Aluminium oxide || Silicon dioxide
+g What is cubic boron nitride used for? || Cutting and grinding tools || Lubricating hot machinery || Bleaching paper and cotton || Making electrical wires
+g What forms when chlorine reacts with cold dilute NaOH? || NaCl, NaClO and H₂O || NaCl, NaClO₃ and H₂O || NaCl, H₂ and O₂ || NaClO₄ and H₂O
+g What is seen when tetrachloromethane is added to water? || Two layers, with no reaction || Steamy fumes and a white solid || A clear solution and fizzing || A yellow precipitate
+g What is seen when silicon tetrachloride is added to water? || Steamy fumes and a white solid || Two layers, with no reaction || A clear, colourless solution || A yellow precipitate
+g What gas forms when concentrated sulfuric acid is added to sodium chloride? || Hydrogen chloride || Chlorine || Sulfur dioxide || Hydrogen
+g Which ion in bleach kills bacteria? || ClO⁻ || Cl⁻ || Na⁺ || OH⁻
+g Why can phosphorus form PCl₅ but nitrogen cannot form NCl₅? || Phosphorus has d orbitals available in its outer shell || Phosphorus has more outer electrons than nitrogen || Nitrogen atoms are larger than phosphorus atoms || Nitrogen has no lone pair of electrons
+a Which molecule is electron deficient? || BF₃ || NH₃ || CH₄ || H₂O
+a Why does ammonia react with BF₃? || The lone pair on N fills the empty orbital on B || The lone pair on B fills the empty orbital on N || An electron moves from boron to nitrogen || A hydrogen ion moves from ammonia to fluorine
+a What happens when excess NaOH is added to a solution of Pb²⁺ ions? || A white precipitate forms and then dissolves || A white precipitate forms and does not dissolve || A yellow precipitate forms and does not dissolve || A blue precipitate forms and then dissolves
+a What does warm PbO₂ do to concentrated hydrochloric acid? || Oxidises it to chlorine || Reduces it to hydrogen || Neutralises it to water only || Dissolves in it without change
+a Why does CCl₄ not react with water, but SiCl₄ does? || Silicon has d orbitals that can accept a lone pair || Carbon has d orbitals that can accept a lone pair || The C–Cl bond is not polar but Si–Cl is || SiCl₄ is ionic and CCl₄ is covalent
+a What is the oxidation number of chlorine in sodium chlorate(V), NaClO₃? || +5 || +1 || +3 || +7
+a What is the bonding in PbCl₂? || Mostly ionic || Simple covalent || Metallic || Giant covalent
+r Which list shows the +2 state becoming more stable down Group 4? || C, Si, Ge, Sn, Pb || Pb, Sn, Ge, Si, C || Si, C, Sn, Ge, Pb || C, Pb, Si, Sn, Ge
+r Hexagonal boron nitride is a lubricant but does not conduct electricity. Why? || Its π electrons are held close to the nitrogen atoms || It has no electrons outside its σ-bonds at all || Its layers are joined together by covalent bonds || Its boron and nitrogen are present as fixed ions
+r 3Cl₂ + 6OH⁻ → 5Cl⁻ + ClO₃⁻ + 3H₂O. What fraction of the chlorine atoms is oxidised? || 1/6 || 5/6 || 1/2 || 1/3
+r An oxide dissolves in dilute nitric acid and in aqueous NaOH. Its solution in nitric acid gives a yellow precipitate with KI. What is it? || PbO || Al₂O₃ || CO₂ || SiO₂
+r Why is thallium(I) chloride more stable than thallium(III) chloride? || The 6s² pair stays out of bonding in heavy Group 3 atoms || Thallium has only one electron in its outermost shell || The Tl–Cl bond is stronger with three chlorine atoms || Thallium has no p electrons in its outermost shell
+r Why does concentrated H₂SO₄ make HBr impure when it is added to NaBr? || Some HBr is oxidised to bromine || Some HBr is reduced to hydrogen || Some HBr reacts with NaBr crystals || Some HBr turns into sodium sulfate
+wg 2 State what is meant by the inert pair effect, and name the Group 4 element that shows it most. || The outer s² electrons tend not to be used in bonding, so the lower oxidation state becomes more stable (1); Lead (1)
+wg 2 Write equations to show that aluminium hydroxide is amphoteric. || Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O (1); Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ (1)
+wg 3 State what is seen when aqueous Pb²⁺ ions are mixed with aqueous sodium hydroxide, chloride ions and iodide ions. || NaOH: white precipitate that dissolves in excess (1); Cl⁻: white precipitate (1); I⁻: yellow precipitate (1)
+wg 2 Write the equation for the reaction of chlorine with warm concentrated sodium hydroxide and name the type of reaction. || 3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O (1); Disproportionation (1)
+wa 4 Compare CO₂ and PbO as oxides, using their acid–base behaviour and bonding. || CO₂ is a simple covalent gas (1); It is acidic: CO₂ + 2OH⁻ → CO₃²⁻ + H₂O (1); PbO is a mainly ionic solid (1); It is amphoteric: reacts with acids and with alkalis (1)
+wa 4 Explain why CO is a reducing agent but PbO₂ is an oxidising agent. || +4 is the more stable state for carbon (1); so CO is easily oxidised to CO₂ (1); +2 is the more stable state for lead, due to the inert pair effect (1); so PbO₂ is easily reduced to Pb²⁺ (1)
+wa 3 Explain why aluminium chloride forms the dimer Al₂Cl₆. || Al in AlCl₃ has only six outer electrons (1); A chlorine atom of a second molecule has a lone pair (1); It forms a coordinate bond to the aluminium, and this happens twice (1)
+p 5 Explain Boron nitride has two forms. One is used as a lubricant at high temperature, and the other is used to cut steel. Explain these uses in terms of structure and bonding, and compare them with carbon. || BN has the same number of electrons as C₂ (1); Hexagonal BN has layers of hexagons, like graphite (1); Weak forces between the layers let them slide (1); Cubic BN is a giant tetrahedral lattice, like diamond (1); with strong covalent bonds in all directions, so it is very hard (1)
+p 5 Explain Carbon tetrachloride, silicon tetrachloride and lead(II) chloride are each added to cold water. Describe and explain what is seen in each case. || CCl₄: separate layer, no reaction (1); because carbon has no d orbitals to accept a lone pair from water (1); SiCl₄: steamy fumes of HCl and white solid (1); SiCl₄ + 2H₂O → SiO₂ + 4HCl (1); PbCl₂: white ionic solid that hardly dissolves in cold water (1)
+p 4 Explain Tin(IV) and lead(IV) compounds behave differently: PbCl₄ breaks down at room temperature, but SnCl₄ does not. Explain why, and write an equation for the breakdown of PbCl₄. || The +2 state gets more stable down Group 4 (1); because of the inert pair effect (1); which is stronger in lead than in tin (1); PbCl₄ → PbCl₂ + Cl₂ (1)
+p 3 Write Lead(IV) oxide is warmed with concentrated hydrochloric acid and a green gas is given off. Write the equation, and use oxidation numbers to show what is reduced. || PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O (1); Lead goes from +4 to +2 (1); so lead is reduced and HCl is the reducing agent (1)
+c What is octet expansion? ~~ Atoms from Period 3 down can hold more than 8 outer electrons, using d orbitals, as in PCl₅ and SF₆.
+c What does electron deficient mean? ~~ Having fewer than 8 electrons in the outer shell, such as B in BF₃ and Al in AlCl₃.
+c Compare hexagonal and cubic boron nitride. ~~ Hexagonal: layers like graphite, a lubricant that does not conduct. Cubic: like diamond, very hard.
+c Why does the +2 state get more stable down Group 4? ~~ The inert pair effect: the outer s² electrons are less likely to be used in bonding.
+c What is the equation for PbO₂ with concentrated HCl? ~~ PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O
+c How does CO show that it is a reducing agent? ~~ It takes oxygen from metal oxides: Fe₂O₃ + 3CO → 2Fe + 3CO₂
+c What is the reaction of SiCl₄ with water? ~~ SiCl₄ + 2H₂O → SiO₂ + 4HCl. It gives steamy fumes and a white solid.
+c What happens to Al³⁺ ions as NaOH is added? ~~ A white precipitate of Al(OH)₃ forms. It dissolves in excess to give [Al(OH)₄]⁻.
+c What is the equation for chlorine with cold dilute NaOH? ~~ Cl₂ + 2NaOH → NaCl + NaClO + H₂O
+c What is the equation for chlorine with warm NaOH? ~~ 3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O
+c Why does chlorate(I) work as a bleach? ~~ It is an oxidising agent, so it oxidises coloured dyes and kills bacteria.
+c What is made from NaBr and concentrated H₂SO₄? ~~ HBr (steamy fumes), Br₂ (brown fumes) and SO₂.
+c What is made from NaI and concentrated H₂SO₄? ~~ HI, I₂ (purple vapour, black solid), and SO₂, S and H₂S (bad-egg smell).
+c Why does only HCl form from NaCl and concentrated H₂SO₄? ~~ Chloride is a weak reducing agent and cannot reduce sulfuric acid.
+p 4 Explain Iodine chloride, ICl₃, exists but there is no FCl₃. Explain why iodine can form three bonds here but fluorine forms only one. || Iodine has d orbitals available in its outer shell (1); so it can expand its octet and hold more than 8 outer electrons (1); Fluorine is in Period 2 and has no 2d orbitals (1); so it can hold only 8 outer electrons and forms one bond (1)
+p 3 Explain Explain why aqueous aluminium chloride gives a white precipitate with a little sodium hydroxide, which then dissolves in more. || Al³⁺ + 3OH⁻ → Al(OH)₃, a white precipitate (1); Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻, which is soluble (1); Aluminium hydroxide is amphoteric, so it reacts with a base (1)

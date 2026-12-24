@@ -1,0 +1,56 @@
+g What does entropy measure? || The freedom, or disorder, of a system || The heat given out by a system || The speed of the particles in a gas || The energy needed to start a reaction
+g What is the Gibbs equation? || ΔG = ΔH − TΔS || ΔG = ΔH + TΔS || ΔG = ΔS − TΔH || ΔG = TΔH − ΔS
+g What value of ΔG shows that a reaction is feasible? || Zero or negative || Positive only || Greater than ΔH || Equal to TΔS
+g What unit is usual for entropy? || J K⁻¹ mol⁻¹ || kJ mol⁻¹ || K mol⁻¹ || J mol⁻¹ s⁻¹
+g What happens to entropy when a solid melts? || It increases || It decreases || It stays the same || It becomes zero
+g What temperature unit is used in ΔG = ΔH − TΔS? || Kelvin || Degrees Celsius || Joules || Degrees Fahrenheit
+a Which reaction has the largest rise in entropy? || CaCO₃(s) → CaO(s) + CO₂(g) || H₂O(g) → H₂O(l) || N₂(g) + 3H₂(g) → 2NH₃(g) || Ag⁺(aq) + Cl⁻(aq) → AgCl(s)
+a When is a reaction feasible at every temperature? || ΔH negative and ΔS positive || ΔH positive and ΔS negative || ΔH negative and ΔS negative || ΔH positive and ΔS positive
+a When is a reaction never feasible? || ΔH positive and ΔS negative || ΔH negative and ΔS positive || ΔH negative and ΔS negative || ΔH positive and ΔS positive
+a How do you change ΔS before using it with ΔH in kJ mol⁻¹? || Divide it by 1000 || Multiply it by 1000 || Add 273 to it || Divide it by 298
+a Which substance has the highest entropy at 298 K? || CO₂(g) || H₂O(l) || NaCl(s) || Hg(l)
+a A reaction has ΔH = −50 kJ mol⁻¹ and ΔS = −100 J K⁻¹ mol⁻¹. What is ΔG at 300 K? || −20 kJ mol⁻¹ || −80 kJ mol⁻¹ || +29 950 kJ mol⁻¹ || +20 kJ mol⁻¹
+a What is ΔG for ice melting at exactly 0 °C? || Zero || Negative || Positive || Equal to ΔH
+r A reaction has ΔH = +120 kJ mol⁻¹ and ΔS = +150 J K⁻¹ mol⁻¹. Above what temperature is it feasible? || 800 K || 0.8 K || 1250 K || 527 K
+r A reaction is feasible below 500 K but not above it. What are the signs? || ΔH negative and ΔS negative || ΔH positive and ΔS positive || ΔH negative and ΔS positive || ΔH positive and ΔS negative
+r ΔG is plotted against T for a reaction. What does the gradient give? || −ΔS || ΔS || ΔH || −ΔH
+r Entropies are: N₂ 192, H₂ 131, NH₃ 193 J K⁻¹ mol⁻¹. What is ΔS for N₂ + 3H₂ → 2NH₃? || −199 J K⁻¹ mol⁻¹ || +199 J K⁻¹ mol⁻¹ || −130 J K⁻¹ mol⁻¹ || −392 J K⁻¹ mol⁻¹
+r Diamond turning to graphite has ΔG = −3 kJ mol⁻¹ at 298 K. Why do diamonds last? || The activation energy is very high || The reaction has a positive ΔG in air || The entropy of graphite is always zero || The change absorbs heat from the room
+wg 2 State what a negative ΔG shows about a reaction, and one thing it does not show. || The reaction is feasible (1); It does not show how fast it is (1)
+wa 4 Explain why ammonium nitrate dissolves in water although the change is endothermic. || ΔH is positive (1); Ions in solution have more freedom than in the solid, so ΔS is positive (1); TΔS is larger than ΔH (1); so ΔG is negative (1)
+wa 4 Explain how the feasibility of an exothermic reaction with negative ΔS changes as temperature rises. || −TΔS is positive (1); At low temperature ΔH is larger, so ΔG is negative (1); As T rises, −TΔS gets larger (1); Above T = ΔH/ΔS, ΔG is positive and the reaction is not feasible (1)
+wa 3 Explain how entropy changes when water boils, and why ΔG is zero at 100 °C and 1 atm. || Gas molecules have much more freedom, so entropy increases (1); At the boiling temperature liquid and gas are in equilibrium (1); so ΔH = TΔS and ΔG = 0 (1)
+p 5 Calculate Iron(III) oxide can be reduced by carbon: 2Fe₂O₃(s) + 3C(s) → 4Fe(s) + 3CO₂(g). ΔH = +468 kJ mol⁻¹ and ΔS = +558 J K⁻¹ mol⁻¹. Show that the reaction is not feasible at 298 K, and find the lowest temperature at which it is. || ΔS = 0.558 kJ K⁻¹ mol⁻¹ (1); ΔG = 468 − 298 × 0.558 (1); = +302 kJ mol⁻¹, positive so not feasible (1); At ΔG = 0, T = ΔH/ΔS (1); = 839 K (1)
+p 4 Calculate Use the entropies to find ΔS for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), and explain its sign. (S in J K⁻¹ mol⁻¹: CH₄ 186, O₂ 205, CO₂ 214, H₂O(l) 70) || Products − reactants (1); = (214 + 140) − (186 + 410) (1); = −242 J K⁻¹ mol⁻¹ (1); Negative because 3 moles of gas become 1 mole of gas (1)
+p 4 Explain A student says, "ΔG for burning wood is very negative at room temperature, so wood should catch fire by itself." Explain why the student is wrong, and why wood keeps burning once lit. || Negative ΔG shows only that it is feasible (1); The activation energy is high, so the rate at room temperature is almost zero (1); A flame gives the energy needed to start (1); The heat given out keeps enough molecules above the activation energy (1)
+p 4 Explain Explain, using ΔG = ΔH − TΔS, why the thermal decomposition of a carbonate only happens when it is heated. || Breaking down a carbonate is endothermic, so ΔH is positive (1); A gas forms, so ΔS is positive (1); At low temperature TΔS is smaller than ΔH, so ΔG is positive (1); At high temperature TΔS is larger, so ΔG is negative (1)
+p 6 Discuss Magnesium oxide could be reduced to magnesium by carbon or made by other routes. For MgO(s) + C(s) → Mg(g) + CO(g), ΔH = +640 kJ mol⁻¹ and ΔS = +300 J K⁻¹ mol⁻¹ (about). Discuss whether this is a good way to make magnesium. Include a calculation. || T = ΔH/ΔS (1); = 640 000 / 300 (1); = about 2130 K (1); Feasible only above this very high temperature (1); Heating to this temperature costs a lot of energy and few containers survive it (1); CO is toxic and Mg vapour could react back on cooling, so electrolysis may be better (1)
+c Put solids, liquids and gases in order of entropy. ~~ Gases have the most, then liquids, then solids.
+c How do you calculate ΔS? ~~ ΔS = sum of S(products) − sum of S(reactants)
+c Which change in a reaction usually raises entropy most? ~~ An increase in the number of moles of gas.
+c How do you find the temperature at which a reaction becomes feasible? ~~ Put ΔG = 0, so T = ΔH ÷ ΔS, with both in the same energy unit.
+c When does an endothermic reaction become feasible? ~~ When ΔS is positive and T is high enough for TΔS to be larger than ΔH.
+c When is an exothermic reaction with negative ΔS feasible? ~~ At low temperatures only.
+c Why may a reaction with negative ΔG not be seen? ~~ Its activation energy may be so high that it is too slow.
+c What is the most common mistake with ΔG = ΔH − TΔS? ~~ Leaving ΔS in J and ΔH in kJ. Divide ΔS by 1000.
+c Why does an ionic solid usually gain entropy when it dissolves? ~~ Its ions leave a fixed lattice and can move freely.
+c What does the freedom of a system mean? ~~ The number of ways its particles and energy can be arranged. More ways means higher entropy.
+c Is ΔG affected by a catalyst? ~~ No. A catalyst changes only the rate.
+g What sign does ΔS have when a gas dissolves in water? || Negative || Positive || Zero || It has no sign
+p 3 Calculate The enthalpy of vaporisation of water is +44.0 kJ mol⁻¹ and it boils at 373 K. Calculate the entropy change when 1 mole of water boils. || ΔG = 0 at the boiling temperature (1); ΔS = ΔH / T = 44 000 / 373 (1); = +118 J K⁻¹ mol⁻¹ (1)
+c What is ΔG at the melting or boiling temperature? ~~ Zero, because the two states are in equilibrium. So ΔS = ΔH ÷ T.
+c Which change lowers entropy: dissolving a solid, or a precipitate forming? ~~ A precipitate forming, because free ions become fixed in a solid.
+g What do we call a reaction with negative ΔG? || Feasible || Catalysed || Reversible || Endothermic
+a Why does ΔG get more negative as temperature rises for a reaction that makes gas from a solid? || ΔS is positive, so TΔS gets larger || ΔS is negative, so TΔS gets smaller || ΔH gets more negative as it gets hotter || The activation energy gets smaller
+a Which change has a negative ΔS? || C₂H₄(g) + H₂(g) → C₂H₆(g) || NaCl(s) → Na⁺(aq) + Cl⁻(aq) || H₂O(l) → H₂O(g) || 2H₂O₂(l) → 2H₂O(l) + O₂(g)
+r Bromine boils with ΔH = +30.0 kJ mol⁻¹ and ΔS = +90.4 J K⁻¹ mol⁻¹. What is its boiling temperature? || 332 K || 301 K || 273 K || 2710 K
+r A reaction has ΔG = +10 kJ mol⁻¹ at 300 K and ΔH = +40 kJ mol⁻¹. What is ΔS? || +100 J K⁻¹ mol⁻¹ || +167 J K⁻¹ mol⁻¹ || −100 J K⁻¹ mol⁻¹ || +33 J K⁻¹ mol⁻¹
+wg 2 State what feasible means and give the condition for it in terms of ΔG. || The reaction can happen without a continuous supply of energy (1); ΔG is zero or negative (1)
+p 5 Calculate Steam and carbon react: C(s) + H₂O(g) → CO(g) + H₂(g). ΔH = +131 kJ mol⁻¹. Entropies in J K⁻¹ mol⁻¹: C 5.7, H₂O(g) 189, CO 198, H₂ 131. Calculate the lowest temperature at which the reaction is feasible. || ΔS = (198 + 131) − (5.7 + 189) (1); = +134 J K⁻¹ mol⁻¹ (1); At ΔG = 0, T = ΔH/ΔS (1); Units matched: 131 000 / 134 (1); = about 977 K, accept 975 to 980 K (1)
+p 4 Explain The Haber process has ΔH = −92 kJ mol⁻¹ and ΔS = −199 J K⁻¹ mol⁻¹. Calculate the temperature above which it is not feasible under standard conditions, and explain why it is still run at about 450 °C. || T = 92 000 / 199 = 462 K (1); At a higher temperature the equilibrium yield is low, but some ammonia still forms (1); The rate would be too slow at a lower temperature (1); High pressure raises the yield and unused gas is recycled (1)
+p 3 Predict Predict the sign of ΔS for each change and give a reason: (i) steam condensing, (ii) ammonium chloride dissolving. || (i) Negative (1); (ii) Positive (1); Particles in a gas or a solution have more freedom than those in a liquid or a solid (1)
+c What is the sign of −TΔS when a reaction makes more gas? ~~ Negative, because ΔS is positive. This helps ΔG to be negative.
+p 4 Explain Water freezes at −10 °C but not at +10 °C. Explain this using ΔG = ΔH − TΔS. || Freezing is exothermic, so ΔH is negative (1); Order increases, so ΔS is negative and −TΔS is positive (1); At −10 °C, ΔH is larger than TΔS, so ΔG is negative (1); At +10 °C, TΔS is larger, so ΔG is positive (1)
+p 3 Calculate For a reaction ΔH = −25.0 kJ mol⁻¹ and ΔS = +60.0 J K⁻¹ mol⁻¹. Calculate ΔG at 350 K and state how it changes as temperature rises. || ΔG = −25.0 − 350 × 0.0600 (1); = −46.0 kJ mol⁻¹ (1); It gets more negative as temperature rises (1)
+p 3 Explain Explain why a precipitate can form although ΔS for the ions coming together is negative. || Forming a lattice gives out energy, so ΔH can be negative (1); If ΔH is more negative than TΔS (1); ΔG is negative, so the change is feasible (1)
+p 3 Calculate ΔG for a reaction is −30 kJ mol⁻¹ at 300 K and −50 kJ mol⁻¹ at 500 K. Assume ΔH and ΔS are constant. Calculate ΔS. || Gradient of ΔG against T = −ΔS (1); = −20 000 / 200 (1); ΔS = +100 J K⁻¹ mol⁻¹ (1)

@@ -1,0 +1,47 @@
+g What is a mole fraction? || Moles of one gas divided by total moles || Mass of one gas divided by total mass || Moles of one gas divided by its volume || Total moles divided by moles of one gas
+g What do the partial pressures of a gas mixture add up to? || The total pressure || The value of Kp || One atmosphere || The mole fraction
+g Which substances are left out of a Kp expression? || Solids || Gases with small amounts || Products that are gases || Reactants with large Mr
+g What change makes the value of Kp larger for an endothermic reaction? || Higher temperature || Higher pressure || Adding a catalyst || More reactant
+g What does a very small Kc show? || There is little product at equilibrium || There is little reactant at equilibrium || The reaction is very slow to start || The reaction is very exothermic
+g What must be constant for Kp to stay the same? || Temperature || Pressure || Volume || Amount of catalyst
+g What are the units of Kc when moles are equal on both sides? || It has no units || mol dm⁻³ || mol² dm⁻⁶ || mol⁻¹ dm³
+a At equilibrium there are 2 mol A, 3 mol B and 5 mol C at 200 kPa. What is the partial pressure of B? || 60 kPa || 40 kPa || 100 kPa || 67 kPa
+a What is Kp for CaCO₃(s) ⇌ CaO(s) + CO₂(g)? || p(CO₂) || p(CaO) × p(CO₂) / p(CaCO₃) || 1 / p(CO₂) || p(CO₂) / p(CaCO₃)
+a For an ester reaction with 1 mol each of acid and alcohol, 2/3 mol of ester forms. What is Kc? || 4 || 2 || 0.25 || 0.67
+a What happens to Kp when pressure is doubled at the same temperature? || It does not change || It doubles || It halves || It goes up four times
+a Kc falls as temperature rises. What does this show about the forward reaction? || It is exothermic || It is endothermic || It is very fast || It is zero order
+r At equilibrium p(NH₃) = 20, p(N₂) = 10 and p(H₂) = 20 kPa. What is Kp for N₂ + 3H₂ ⇌ 2NH₃? || 5.0 × 10⁻³ kPa⁻² || 2.0 × 10² kPa² || 0.10 kPa⁻¹ || 2.5 × 10⁻⁴ kPa⁻²
+r 1.0 mol of N₂O₄ is 50% split into NO₂ at a total pressure of 150 kPa. What is Kp for N₂O₄ ⇌ 2NO₂? || 200 kPa || 100 kPa || 50 kPa || 133 kPa
+r Kc for A ⇌ 2B is 0.25 mol dm⁻³. What is Kc for 2B ⇌ A at the same temperature? || 4.0 mol⁻¹ dm³ || 0.25 mol⁻¹ dm³ || 0.50 mol⁻¹ dm³ || −0.25 mol⁻¹ dm³
+r Pressure is raised on 2NO₂ ⇌ N₂O₄ at constant temperature. Why does more N₂O₄ form although Kp is constant? || The ratio falls below Kp, so more product forms || The value of Kp rises for a moment and then falls || The forward reaction becomes more exothermic || The NO₂ is used up faster, so its Kp is smaller
+r 1.00 mol H₂ and 1.00 mol I₂ in 1.00 dm³ give 1.56 mol HI. What is Kc for H₂ + I₂ ⇌ 2HI? || 50 || 7.1 || 2.4 || 12.6
+r Which equilibrium has Kp with units of kPa? || PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) || H₂(g) + I₂(g) ⇌ 2HI(g) || 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) || N₂(g) + 3H₂(g) ⇌ 2NH₃(g)
+wg 2 State the equation for the partial pressure of a gas and define mole fraction. || Partial pressure = mole fraction × total pressure (1); Mole fraction = moles of the gas ÷ total moles of gas (1)
+wg 2 Write the expression for Kp for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) and give its units in kPa. || p(SO₃)² / (p(SO₂)² × p(O₂)) (1); kPa⁻¹ (1)
+wa 4 Describe an experiment to find Kc for ethanoic acid + ethanol ⇌ ethyl ethanoate + water. || Mix known moles of acid and alcohol with an acid catalyst in a sealed flask (1); Leave for about a week at constant temperature to reach equilibrium (1); Titrate with standard sodium hydroxide to find the acid left (1); Take away the acid from the catalyst, then work out the other amounts and Kc (1)
+wa 4 Explain what happens to Kp and to the yield of ammonia when temperature is raised in N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ mol⁻¹. || The equilibrium moves in the endothermic direction (1); which is backwards (1); so the yield falls (1); Kp gets smaller (1)
+wa 3 Explain why Kc for the ester reaction can be calculated without knowing the volume. || Each concentration is moles ÷ volume (1); There are two moles on each side of the equation (1); so the volumes cancel (1)
+wr 6 2.00 mol of PCl₅ is heated in a sealed vessel at a total pressure of 300 kPa. At equilibrium 0.800 mol of Cl₂ is present. Calculate Kp for PCl₅ ⇌ PCl₃ + Cl₂ and explain the effect of a higher pressure on the amount of Cl₂. || PCl₅ left = 1.20 mol, PCl₃ = 0.800 mol (1); Total = 2.80 mol (1); p(PCl₅) = 129 kPa, p(PCl₃) = p(Cl₂) = 85.7 kPa (1); Kp = 85.7² / 129 = 57 kPa (1); Higher pressure moves the equilibrium to fewer moles of gas (1); so there is less Cl₂, but Kp stays the same (1)
+p 6 Calculate 0.500 mol of ethanoic acid and 0.500 mol of ethanol are mixed with a little acid catalyst. At equilibrium, titration shows 0.168 mol of ethanoic acid is left. Calculate Kc at this temperature and explain why it has no units. || Acid used = 0.332 mol (1); Ester = water = 0.332 mol (1); Alcohol left = 0.168 mol (1); Kc = 0.332² / 0.168² (1); = 3.91 (1); Two moles on each side, so units (and volume) cancel (1)
+p 5 Calculate Hydrogen and carbon dioxide react: H₂(g) + CO₂(g) ⇌ H₂O(g) + CO(g). 1.00 mol of each gas is mixed at a total pressure of 200 kPa. At equilibrium 0.450 mol of CO has formed. Calculate Kp. || H₂ and CO₂ left = 0.550 mol each (1); Total = 2.00 mol (1); p(H₂) = p(CO₂) = 55 kPa (1); p(H₂O) = p(CO) = 45 kPa (1); Kp = 0.67, no units (1)
+p 6 Explain The table shows Kp for a gas reaction at three temperatures.¦¦| Temperature / K | Kp / kPa |¦|---|---|¦| 400 | 5.1 |¦| 500 | 96 |¦| 600 | 740 |¦¦Use the data to decide whether the reaction is exothermic or endothermic. Predict, with reasons, how the yield changes with temperature and pressure if the equation is A(g) ⇌ 2B(g). || Kp rises with temperature (1); so more product forms at high temperature (1); so the forward reaction is endothermic (1); Yield rises as temperature rises (1); Two moles of gas form from one (1); so the yield falls as pressure rises (1)
+c What is partial pressure? ~~ The pressure one gas in a mixture would have alone. It is mole fraction × total pressure.
+c How do you write Kp for aA(g) ⇌ bB(g)? ~~ Kp = p(B)ᵇ ÷ p(A)ᵃ
+c How do you write Kc for aA ⇌ bB? ~~ Kc = [B]ᵇ ÷ [A]ᵃ
+c How does temperature change K for an exothermic forward reaction? ~~ K gets smaller as temperature rises.
+c How does temperature change K for an endothermic forward reaction? ~~ K gets larger as temperature rises.
+c What are the steps in a Kp calculation? ~~ Equilibrium moles, total moles, mole fractions, partial pressures, then the Kp expression and units.
+c What is the difference between a change in position and a change in K? ~~ Pressure and concentration move the position but not K. Temperature changes both.
+c When can you leave volume out of a Kc calculation? ~~ When there are equal numbers of moles on both sides, so the volumes cancel.
+c How do you find the units of Kp? ~~ Put the pressure units in the expression and cancel.
+c Why does a catalyst not change K? ~~ It speeds up the forward and reverse reactions equally.
+c How is Kc for an ester reaction found by experiment? ~~ Leave the mixture to reach equilibrium, titrate the acid with NaOH, then work out the other amounts.
+c What happens if a system has a ratio smaller than K? ~~ The forward reaction goes until the ratio equals K.
+c What does a K value near 1 show? ~~ There are similar amounts of reactants and products at equilibrium.
+c What units can partial pressures have? ~~ Pa, kPa or atm. Use the same one for every gas.
+c How do you find moles at equilibrium? ~~ Use the balanced equation: moles at start, change, then moles left.
+c What does a very large K tell you? ~~ The equilibrium mixture is almost all product.
+a For CO + 2H₂ ⇌ CH₃OH, all gases, what are the units of Kp in kPa? || kPa⁻² || kPa² || kPa⁻¹ || No units
+a What happens to the ratio [products]/[reactants] when more reactant is added? || It falls below Kc, then goes back to Kc || It rises above Kc and then stays there || It becomes zero, then rises to a new Kc || It does not change at any moment
+r For 2A(g) ⇌ B(g), the mole fraction of A is 0.40 at 500 kPa. What is Kp? || 7.5 × 10⁻³ kPa⁻¹ || 1.5 kPa⁻¹ || 133 kPa || 3.0 × 10⁻³ kPa⁻¹
+c How is mole fraction found? ~~ Moles of the gas ÷ total moles of all the gases.

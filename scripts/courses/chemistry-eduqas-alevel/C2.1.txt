@@ -1,0 +1,12 @@
+wa 4 Explain the difference between a strong acid and a concentrated acid, using hydrochloric acid and ethanoic acid. || Strong means fully dissociated in water (1); Concentrated means a large amount of acid in each dm³ (1); HCl is strong at any concentration (1); Ethanoic acid is weak even when concentrated, because few molecules dissociate (1)
+wa 3 A mixture of a carbonate and sodium chloride is studied by back titration. Describe how a back titration works. || Add a known excess amount of standard acid (1); Titrate the acid left over with standard alkali (1); Take the acid left over from the amount added to find the amount that reacted (1)
+p 6 Calculate A 1.50 g sample of impure calcium carbonate is added to 50.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid. The acid left over needs 26.0 cm³ of 1.00 mol dm⁻³ sodium hydroxide. Calculate the percentage by mass of CaCO₃ in the sample. (Mr CaCO₃ = 100.1) || HCl added = 0.0500 mol (1); HCl left over = 0.0260 mol (1); HCl used = 0.0240 mol (1); CaCO₃ = 0.0120 mol (1); mass = 1.20 g (1); 80.1% (1)
+c What is a back titration? ~~ React the sample with a known excess of acid or alkali, then titrate what is left over.
+c How does a double titration find Na₂CO₃ and NaHCO₃ in one mixture? ~~ Phenolphthalein shows when CO₃²⁻ has become HCO₃⁻. Methyl orange then shows when all the HCO₃⁻ has reacted.
+c What is a dynamic equilibrium? ~~ The forward and reverse reactions go at the same rate, so the concentrations stay constant.
+c What is the only thing that changes the value of Kc? ~~ Temperature.
+c What is an acid? ~~ A proton (H⁺) donor.
+c What is a base? ~~ A proton (H⁺) acceptor.
+c What is the equation for pH? ~~ pH = −log₁₀[H⁺]
+c How do you find [H⁺] from pH? ~~ [H⁺] = 10⁻ᵖᴴ
+c How do you make crystals of a soluble salt by titration? ~~ Find the volume that neutralises, repeat without the indicator, evaporate some of the water, then leave to crystallise.

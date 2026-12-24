@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI4.1 — Enthalpy Changes for Solids and Solutions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI4.1 Enthalpy Changes for Solids and Solutions</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to define the enthalpy changes for ionic solids, draw and use Born–Haber cycles, and explain why some solids dissolve.</p>
+
+<h3>Key Enthalpy Terms</h3>
+
+<table>
+  <tr><th>Term</th><th>Symbol</th><th>Definition (per mole, standard conditions)</th><th>Sign</th></tr>
+  <tr><td>Enthalpy of formation</td><td>&Delta;<sub>f</sub>H&deg;</td><td>Formation of 1 mol of compound from its elements in standard states</td><td>Usually negative</td></tr>
+  <tr><td>Enthalpy of atomisation</td><td>&Delta;<sub>at</sub>H&deg;</td><td>Formation of 1 mol of gaseous atoms from the element in its standard state</td><td>Always positive (endothermic)</td></tr>
+  <tr><td>Ionisation energy</td><td>IE</td><td>Removal of 1 mol of electrons from 1 mol of gaseous atoms (or ions)</td><td>Always positive (endothermic)</td></tr>
+  <tr><td>Electron affinity (1st)</td><td>EA<sub>1</sub></td><td>Addition of 1 mol of electrons to 1 mol of gaseous atoms</td><td>Usually negative (exothermic)</td></tr>
+  <tr><td>Electron affinity (2nd)</td><td>EA<sub>2</sub></td><td>Addition of a second electron to a gaseous 1- ion</td><td>Always positive (endothermic &mdash; repulsion)</td></tr>
+  <tr><td>Lattice enthalpy (formation)</td><td>&Delta;<sub>LE</sub>H&deg;</td><td>Formation of 1 mol of ionic lattice from gaseous ions</td><td>Always negative (exothermic)</td></tr>
+  <tr><td>Lattice enthalpy (dissociation)</td><td>&Delta;<sub>LE</sub>H&deg;</td><td>Breaking of 1 mol of ionic lattice into gaseous ions</td><td>Always positive (endothermic)</td></tr>
+</table>
+
+<div class="exam-tip">
+  Lattice enthalpy can be defined as breaking the lattice (positive value) or forming it (negative value). Always check the question wording. The magnitude of lattice enthalpy is the same for both definitions; only the sign differs.
+</div>
+
+<h3>Two ways to give a lattice enthalpy</h3>
+
+<ul>
+    <li><strong>Lattice formation:</strong> gaseous ions → solid. Always <strong>negative</strong>.</li>
+    <li><strong>Lattice breaking:</strong> solid → gaseous ions. Always <strong>positive</strong>.</li>
+</ul>
+
+<p>They have the same size and opposite signs. Read the question to see which one it uses.</p>
+
+<h3>Constructing a Born-Haber Cycle for NaCl</h3>
+
+<p>The cycle connects elements in standard states to the ionic compound via two routes:</p>
+<p><strong>Direct route:</strong> Na(s) + &frac12;Cl<sub>2</sub>(g) &rarr; NaCl(s) &nbsp;&nbsp; [&Delta;<sub>f</sub>H&deg; = -411 kJ mol<sup>-1</sup>]</p>
+<p><strong>Indirect route (via gaseous ions):</strong></p>
+<ol>
+  <li>Atomise Na: Na(s) &rarr; Na(g) &nbsp; [&Delta;<sub>at</sub>H&deg; = +108 kJ mol<sup>-1</sup>]</li>
+  <li>Atomise Cl: &frac12;Cl<sub>2</sub>(g) &rarr; Cl(g) &nbsp; [&Delta;<sub>at</sub>H&deg; = +121 kJ mol<sup>-1</sup>]</li>
+  <li>Ionise Na: Na(g) &rarr; Na<sup>+</sup>(g) + e<sup>-</sup> &nbsp; [IE<sub>1</sub> = +496 kJ mol<sup>-1</sup>]</li>
+  <li>Add electron to Cl: Cl(g) + e<sup>-</sup> &rarr; Cl<sup>-</sup>(g) &nbsp; [EA<sub>1</sub> = -349 kJ mol<sup>-1</sup>]</li>
+  <li>Form lattice: Na<sup>+</sup>(g) + Cl<sup>-</sup>(g) &rarr; NaCl(s) &nbsp; [&Delta;<sub>LE</sub>H&deg; = ?]</li>
+</ol>
+
+<p>By Hess's law: &Delta;<sub>f</sub>H&deg; = &Delta;<sub>at</sub>H&deg;(Na) + &Delta;<sub>at</sub>H&deg;(Cl) + IE<sub>1</sub> + EA<sub>1</sub> + &Delta;<sub>LE</sub>H&deg;</p>
+<p>Rearranging: &Delta;<sub>LE</sub>H&deg; = &Delta;<sub>f</sub>H&deg; - &Delta;<sub>at</sub>H&deg;(Na) - &Delta;<sub>at</sub>H&deg;(Cl) - IE<sub>1</sub> - EA<sub>1</sub></p>
+<p>&Delta;<sub>LE</sub>H&deg; = -411 - 108 - 121 - 496 - (-349) = -411 - 108 - 121 - 496 + 349 = <strong>-787 kJ mol<sup>-1</sup></strong></p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 420" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Born-Haber Cycle for NaCl</text>
+  <defs>
+    <marker id="bh5ArrowB" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#1a73e8"/></marker>
+    <marker id="bh5ArrowR" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#DC2626"/></marker>
+    <marker id="bh5ArrowG" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#16A34A"/></marker>
+    <marker id="bh5ArrowA" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#D97706"/></marker>
+    <marker id="bh5ArrowK" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#1a1a2e"/></marker>
+  </defs>
+  
+  
+  <line x1="180" y1="50" x2="480" y2="50" stroke="#D97706" stroke-width="2"/>
+  <text x="330" y="44" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Na+(g) + Cl(g) + e-</text>
+  
+  <line x1="280" y1="125" x2="480" y2="125" stroke="#16A34A" stroke-width="2"/>
+  <text x="380" y="119" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Na+(g) + Cl-(g)</text>
+  
+  <line x1="30" y1="140" x2="200" y2="140" stroke="#1a73e8" stroke-width="2"/>
+  <text x="115" y="134" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Na(g) + Cl(g)</text>
+  
+  <line x1="30" y1="210" x2="200" y2="210" stroke="#1a73e8" stroke-width="2"/>
+  <text x="115" y="204" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Na(g) + 1/2Cl2(g)</text>
+  
+  <line x1="30" y1="290" x2="200" y2="290" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="115" y="284" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na(s) + 1/2Cl2(g)</text>
+  
+  <line x1="320" y1="380" x2="490" y2="380" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="405" y="398" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">NaCl(s)</text>
+  
+  
+  <line x1="70" y1="287" x2="70" y2="215" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#bh5ArrowB)"/>
+  <text x="25" y="255" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;atH(Na)</text>
+  <text x="25" y="267" font-family="system-ui" font-size="8" fill="#1a73e8">+108</text>
+  
+  <line x1="70" y1="207" x2="70" y2="145" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#bh5ArrowB)"/>
+  <text x="25" y="178" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;atH(Cl)</text>
+  <text x="25" y="190" font-family="system-ui" font-size="8" fill="#1a73e8">+121</text>
+  
+  <line x1="140" y1="137" x2="200" y2="55" stroke="#D97706" stroke-width="1.5" marker-end="url(#bh5ArrowA)"/>
+  <text x="135" y="96" font-family="system-ui" font-size="9" fill="#D97706">IE1(Na)</text>
+  <text x="135" y="108" font-family="system-ui" font-size="8" fill="#D97706">+496</text>
+  
+  <line x1="405" y1="55" x2="405" y2="120" stroke="#16A34A" stroke-width="1.5" marker-end="url(#bh5ArrowG)"/>
+  <text x="448" y="82" font-family="system-ui" font-size="9" fill="#16A34A">EA1(Cl)</text>
+  <text x="448" y="94" font-family="system-ui" font-size="8" fill="#16A34A">-349</text>
+  
+  <line x1="405" y1="130" x2="405" y2="375" stroke="#DC2626" stroke-width="2" marker-end="url(#bh5ArrowR)"/>
+  <text x="470" y="250" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">Lattice</text>
+  <text x="470" y="262" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">enthalpy</text>
+  <text x="470" y="274" font-family="system-ui" font-size="8" fill="#DC2626">-787</text>
+  
+  <path d="M190,293 Q260,340 325,380" fill="none" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#bh5ArrowK)"/>
+  <text x="225" y="350" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">&Delta;fH&deg;</text>
+  <text x="225" y="362" font-family="system-ui" font-size="8" fill="#1a1a2e">-411</text>
+  
+  <text x="260" y="414" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">All values in kJ mol<tspan font-size="7" dy="-3">-1</tspan><tspan dy="3"> | Endothermic steps go UP | Exothermic steps go DOWN</tspan></text>
+</svg>
+</div>
+
+<h3>A cycle for a Group 2 halide</h3>
+
+<p>For CaCl₂ you need the first <strong>and</strong> second ionisation energies of calcium, and <strong>two</strong> chlorine atoms.</p>
+
+<table>
+    <tr><th>Step</th><th>Value / kJ mol⁻¹</th></tr>
+    <tr><td><strong>Atomise Ca</strong></td><td>+178</td></tr>
+    <tr><td><strong>First ionisation of Ca</strong></td><td>+590</td></tr>
+    <tr><td><strong>Second ionisation of Ca</strong></td><td>+1145</td></tr>
+    <tr><td><strong>Atomise 2Cl</strong></td><td>2 × +122 = +244</td></tr>
+    <tr><td><strong>Electron affinity, 2Cl</strong></td><td>2 × −349 = −698</td></tr>
+    <tr><td><strong>Formation of CaCl₂</strong></td><td>−796</td></tr>
+</table>
+
+<p>ΔfH = sum of all the other steps, so −796 = 1459 + lattice formation enthalpy.</p>
+
+<p>Lattice formation enthalpy = −796 − 1459 = <strong>−2255 kJ mol⁻¹</strong>.</p>
+
+<h3>Factors Affecting Lattice Enthalpy</h3>
+<p>Lattice enthalpy becomes more exothermic (larger magnitude) with:</p>
+<ul>
+  <li><strong>Smaller ionic radii:</strong> Ions closer together &rarr; stronger electrostatic attraction (Coulomb's law: F &propto; 1/r<sup>2</sup>)</li>
+  <li><strong>Higher ionic charges:</strong> Greater charges &rarr; stronger attraction (F &propto; q<sub>1</sub>q<sub>2</sub>)</li>
+</ul>
+<p>Example: MgO has a much larger lattice enthalpy (-3850 kJ mol<sup>-1</sup>) than NaCl (-787 kJ mol<sup>-1</sup>) because Mg<sup>2+</sup>/O<sup>2-</sup> have double the charges and smaller radii than Na<sup>+</sup>/Cl<sup>-</sup>.</p>
+
+<h3>Stability</h3>
+
+<p>The more <strong>exothermic</strong> the enthalpy of formation, the more <strong>stable</strong> the compound is compared with its elements. A Born–Haber cycle can also show why a compound does not exist. NaCl₂ would need a second electron from an inner shell of sodium. This takes so much energy that ΔfH would be very positive.</p>
+
+<h2>1. Enthalpies of Hydration and Solution</h2>
+
+<div class="definition">
+  <strong>Enthalpy of hydration (&Delta;<sub>hyd</sub>H&deg;):</strong> The enthalpy change when 1 mol of gaseous ions is dissolved in sufficient water to form an infinitely dilute solution. Always exothermic (energy released as ion-dipole bonds form between ions and water molecules).<br><br>
+  <strong>Enthalpy of solution (&Delta;<sub>sol</sub>H&deg;):</strong> The enthalpy change when 1 mol of an ionic solid dissolves in sufficient water to form an infinitely dilute solution. Can be exothermic or endothermic.
+</div>
+
+<p>Dissolving involves two processes: (1) breaking the ionic lattice (endothermic, requires energy equal to the lattice dissociation enthalpy), and (2) hydrating the ions (exothermic, releasing hydration enthalpy). The overall enthalpy of solution is the sum:</p>
+
+<div class="equation">
+  &Delta;<sub>sol</sub>H&deg; = -&Delta;<sub>LE</sub>H&deg;(formation) + &Delta;<sub>hyd</sub>H&deg;(cation) + &Delta;<sub>hyd</sub>H&deg;(anion)
+</div>
+
+<p>If the sum of hydration enthalpies exceeds the lattice dissociation enthalpy, &Delta;<sub>sol</sub>H is negative (exothermic dissolution). If not, dissolution is endothermic but may still occur if the entropy increase is sufficient to make &Delta;G negative.</p>
+
+<p><strong>Factors affecting hydration enthalpy:</strong> More exothermic with smaller ionic radius and higher ionic charge (higher charge density creates stronger ion-dipole interactions with water).</p>
+
+<h3>Will it dissolve?</h3>
+
+<p><strong>ΔH(solution) = lattice breaking enthalpy + sum of hydration enthalpies</strong></p>
+
+<ul>
+    <li>If hydration gives out about as much energy as breaking the lattice takes in, or more, the solid is likely to dissolve.</li>
+    <li>If the lattice enthalpy is much larger, the solid is likely to be insoluble.</li>
+    <li>A slightly endothermic change can still happen, because dissolving usually increases <strong>entropy</strong>. See PI4.2.</li>
+</ul>
+
+<div class="exam-tip">Include <strong>state symbols</strong> in every equation. Na(g) → Na⁺(g) + e⁻ is an ionisation energy, but Na(s) → Na⁺(g) + e⁻ is two steps.</div>
+
+</div>
+</body>
+</html>

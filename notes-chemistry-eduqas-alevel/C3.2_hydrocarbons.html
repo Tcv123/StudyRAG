@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C3.2 — Hydrocarbons</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C3.2 Hydrocarbons</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know about fuels, the reaction of alkanes with halogens, the reactions of alkenes and how addition polymers form.</p>
+
+<h3>Structure and Properties</h3>
+<p>Alkanes are saturated hydrocarbons containing only C-C single bonds and C-H bonds. General formula: C<sub>n</sub>H<sub>2n+2</sub>. They are relatively unreactive because:</p>
+<ul>
+  <li>C-C bonds (346 kJ mol<sup>-1</sup>) and C-H bonds (413 kJ mol<sup>-1</sup>) are strong and require significant energy to break.</li>
+  <li>The C-H bond is only very slightly polar (electronegativity of C = 2.5, H = 2.1), so alkanes are not attacked by nucleophiles or electrophiles.</li>
+</ul>
+
+<p><strong>Boiling point trends:</strong></p>
+<ul>
+  <li>Boiling points <strong>increase with chain length</strong> because longer chains have more electrons, leading to stronger London dispersion forces between molecules.</li>
+  <li>Boiling points <strong>decrease with branching</strong> because branched molecules are more compact with less surface area, reducing intermolecular contact and weakening London forces.</li>
+</ul>
+
+<h3>Combustion</h3>
+<p><strong>Complete combustion</strong> (excess oxygen) produces carbon dioxide and water:</p>
+<div class="equation">
+  C<sub>n</sub>H<sub>2n+2</sub> + (3n+1)/2 O<sub>2</sub> &rarr; nCO<sub>2</sub> + (n+1)H<sub>2</sub>O
+</div>
+<p>Example: CH<sub>4</sub> + 2O<sub>2</sub> &rarr; CO<sub>2</sub> + 2H<sub>2</sub>O &nbsp; &Delta;H = -890 kJ mol<sup>-1</sup></p>
+<p>Alkanes are the primary component of fossil fuels (natural gas, petrol, diesel). CO<sub>2</sub> is a greenhouse gas that contributes to climate change by absorbing and re-emitting infrared radiation.</p>
+
+<p><strong>Incomplete combustion</strong> (limited oxygen supply) produces:</p>
+<ul>
+  <li><strong>Carbon monoxide (CO)</strong> — a toxic, colourless, odourless gas. It binds strongly (but reversibly) to haemoglobin (forming carboxyhaemoglobin), preventing oxygen transport. CO has a higher affinity for haemoglobin than O<sub>2</sub>.</li>
+  <li><strong>Carbon/soot (C)</strong> — particulates that cause respiratory problems, reduce air quality, and contribute to global dimming.</li>
+  <li><strong>Water (H<sub>2</sub>O)</strong> — always produced.</li>
+</ul>
+
+<p><strong>Other pollutants from combustion engines:</strong></p>
+<ul>
+  <li><strong>NO<sub>x</sub> (nitrogen oxides)</strong> — formed when N<sub>2</sub> and O<sub>2</sub> react at high temperatures inside engines. Contributes to acid rain and photochemical smog.</li>
+  <li><strong>SO<sub>2</sub></strong> — from sulfur impurities in fuel. Causes acid rain.</li>
+  <li><strong>Unburned hydrocarbons (VOCs)</strong> — contribute to smog formation.</li>
+</ul>
+<p>Catalytic converters reduce these pollutants: 2CO + 2NO &rarr; 2CO<sub>2</sub> + N<sub>2</sub>.</p>
+
+<h3>Free Radical Substitution</h3>
+<p>Alkanes react with halogens (Cl<sub>2</sub> or Br<sub>2</sub>) in the presence of UV light via a free radical chain mechanism. This is the only useful reaction of alkanes (besides combustion).</p>
+
+<div class="definition">
+  <strong>Free radical:</strong> A reactive species with an unpaired electron, written with a dot notation (e.g. Cl&bull;). Radicals are formed by <strong>homolytic fission</strong> — the equal splitting of a covalent bond, where each atom takes one electron.
+</div>
+
+<p><strong>Mechanism (three stages) — chlorination of methane:</strong></p>
+
+<p><strong>1. Initiation:</strong> UV light causes homolytic fission of the Cl-Cl bond, generating two chlorine radicals:</p>
+<div class="equation">
+  Cl<sub>2</sub> &rarr; 2Cl&bull; &nbsp;&nbsp;(UV light provides the energy)
+</div>
+
+<p><strong>2. Propagation:</strong> Chain reactions that consume and regenerate radicals. Each step produces one radical from one radical, maintaining the chain:</p>
+<div class="equation">
+  CH<sub>4</sub> + Cl&bull; &rarr; &bull;CH<sub>3</sub> + HCl &nbsp;&nbsp;(Step 1: Cl&bull; abstracts an H atom)
+</div>
+<div class="equation">
+  &bull;CH<sub>3</sub> + Cl<sub>2</sub> &rarr; CH<sub>3</sub>Cl + Cl&bull; &nbsp;&nbsp;(Step 2: &bull;CH<sub>3</sub> reacts with Cl<sub>2</sub>; Cl&bull; regenerated)
+</div>
+
+<p><strong>3. Termination:</strong> Any two radicals combine, ending the chain:</p>
+<div class="equation">
+  Cl&bull; + Cl&bull; &rarr; Cl<sub>2</sub> &nbsp;&nbsp;&nbsp; &bull;CH<sub>3</sub> + Cl&bull; &rarr; CH<sub>3</sub>Cl &nbsp;&nbsp;&nbsp; &bull;CH<sub>3</sub> + &bull;CH<sub>3</sub> &rarr; C<sub>2</sub>H<sub>6</sub>
+</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 340" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Free Radical Substitution of Methane</text>
+  <rect x="20" y="45" width="480" height="55" rx="6" fill="#fff" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="40" y="65" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">Initiation</text>
+  <text x="260" y="65" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">UV light breaks Cl-Cl bond by homolytic fission</text>
+  <text x="260" y="88" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="bold">Cl-Cl &rarr; Cl&bull; + Cl&bull;</text>
+  <text x="440" y="88" font-family="system-ui" font-size="9" fill="#DC2626">(two radicals)</text>
+  <rect x="20" y="115" width="480" height="100" rx="6" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="40" y="135" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Propagation</text>
+  <text x="340" y="135" font-family="system-ui" font-size="9" fill="#1a73e8">(chain reaction &mdash; radicals regenerated)</text>
+  <text x="50" y="158" font-family="system-ui" font-size="10" fill="#D97706" font-weight="bold">Step 1:</text>
+  <text x="260" y="158" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="bold">CH&#8324; + Cl&bull; &rarr; &bull;CH&#8323; + HCl</text>
+  <text x="225" y="185" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">Use single-headed (fishhook) curly arrows</text>
+  <text x="50" y="202" font-family="system-ui" font-size="10" fill="#D97706" font-weight="bold">Step 2:</text>
+  <text x="260" y="202" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="bold">&bull;CH&#8323; + Cl&#8322; &rarr; CH&#8323;Cl + Cl&bull;</text>
+  <rect x="20" y="230" width="480" height="80" rx="6" fill="#fff" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="40" y="250" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">Termination</text>
+  <text x="340" y="250" font-family="system-ui" font-size="9" fill="#16A34A">(two radicals combine &mdash; chain ends)</text>
+  <text x="130" y="275" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Cl&bull; + Cl&bull; &rarr; Cl&#8322;</text>
+  <text x="300" y="275" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">&bull;CH&#8323; + Cl&bull; &rarr; CH&#8323;Cl</text>
+  <text x="460" y="275" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">&bull;CH&#8323; + &bull;CH&#8323; &rarr; C&#8322;H&#8326;</text>
+  <text x="260" y="300" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Limitation: further substitution gives CH&#8322;Cl&#8322;, CHCl&#8323;, CCl&#8324; (mixture of products)</text>
+  <text x="260" y="330" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">&bull; = unpaired electron (free radical) | Use single-headed (fishhook) curly arrows</text>
+</svg>
+</div>
+
+<p><strong>Limitations of free radical substitution:</strong></p>
+<ul>
+  <li><strong>Further substitution:</strong> The product CH<sub>3</sub>Cl can react further to give CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub>, and CCl<sub>4</sub>, producing a mixture of mono-, di-, tri-, and tetra-substituted products.</li>
+  <li><strong>Multiple products from longer alkanes:</strong> For propane, the H on C-1 or C-2 can be replaced, giving a mixture of 1-chloropropane and 2-chloropropane.</li>
+  <li>The C<sub>2</sub>H<sub>6</sub> formed in termination shows that CH<sub>3</sub>&bull; + CH<sub>3</sub>&bull; combination occurred.</li>
+  <li>This makes free radical substitution a poor preparative method for specific halogenoalkanes.</li>
+</ul>
+
+<div class="exam-tip">
+  Use single-headed curly arrows (fishhooks) for free radical mechanisms to show the movement of single electrons. Use full-headed curly arrows for ionic mechanisms. You must show all three stages clearly labelled. The C<sub>2</sub>H<sub>6</sub> by-product in termination is evidence for the radical mechanism (it cannot form from CH<sub>4</sub> and Cl<sub>2</sub> alone).
+</div>
+
+<h3>Structure and Bonding</h3>
+<p>Alkenes are unsaturated hydrocarbons containing at least one C=C double bond. General formula: C<sub>n</sub>H<sub>2n</sub> (for monoenes). The C=C double bond consists of:</p>
+<ul>
+  <li>A <strong>sigma (&sigma;) bond</strong> — formed by head-on overlap of sp<sup>2</sup> hybrid orbitals. This is a strong bond with electron density concentrated between the nuclei.</li>
+  <li>A <strong>pi (&pi;) bond</strong> — formed by sideways overlap of unhybridised p orbitals above and below the plane of the molecule. The &pi; bond is weaker than the &sigma; bond and is the region of high electron density that makes alkenes reactive.</li>
+</ul>
+<p>The &pi; electron cloud makes alkenes susceptible to attack by electrophiles (electron-pair acceptors). The C=C bond cannot rotate freely (the &pi; bond would have to break), which is why E/Z isomerism exists in alkenes.</p>
+
+<h3>E/Z Isomerism (Geometric Isomerism)</h3>
+<p>E/Z isomerism is a form of stereoisomerism that arises when there is:</p>
+<ol>
+  <li><strong>Restricted rotation</strong> about a bond (usually a C=C double bond), AND</li>
+  <li><strong>Two different groups</strong> attached to each carbon of the double bond.</li>
+</ol>
+<ul>
+  <li><strong>Z-isomer (zusammen = together):</strong> The higher priority groups on each carbon are on the same side of the double bond.</li>
+  <li><strong>E-isomer (entgegen = opposite):</strong> The higher priority groups are on opposite sides.</li>
+</ul>
+<p>Priority is assigned using the Cahn-Ingold-Prelog (CIP) rules: the atom with the higher atomic number has higher priority. If the first atoms are the same, move along the chain until a difference is found.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 310" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Types of Isomerism</text>
+  
+  <rect x="195" y="40" width="130" height="30" rx="6" fill="#1a1a2e"/>
+  <text x="260" y="60" text-anchor="middle" font-family="system-ui" font-size="11" fill="#fff" font-weight="bold">Isomerism</text>
+  
+  <line x1="220" y1="70" x2="130" y2="95" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="50" y="95" width="160" height="28" rx="6" fill="#1a73e8"/>
+  <text x="130" y="114" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="bold">Structural Isomerism</text>
+  <line x1="80" y1="123" x2="55" y2="140" stroke="#1a73e8" stroke-width="1"/>
+  <line x1="130" y1="123" x2="130" y2="140" stroke="#1a73e8" stroke-width="1"/>
+  <line x1="180" y1="123" x2="205" y2="140" stroke="#1a73e8" stroke-width="1"/>
+  <rect x="10" y="140" width="90" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="55" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Chain</text>
+  <rect x="85" y="140" width="90" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="130" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Position</text>
+  <rect x="160" y="140" width="90" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="205" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Functional group</text>
+  
+  <line x1="300" y1="70" x2="390" y2="95" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="310" y="95" width="160" height="28" rx="6" fill="#DC2626"/>
+  <text x="390" y="114" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="bold">Stereoisomerism</text>
+  <line x1="355" y1="123" x2="330" y2="140" stroke="#DC2626" stroke-width="1"/>
+  <line x1="425" y1="123" x2="450" y2="140" stroke="#DC2626" stroke-width="1"/>
+  <rect x="275" y="140" width="110" height="22" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="330" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">E/Z (geometric)</text>
+  <rect x="395" y="140" width="110" height="22" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="450" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">Optical</text>
+  
+  <text x="260" y="190" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#D97706">E/Z Isomers of But-2-ene</text>
+  <rect x="40" y="200" width="195" height="95" rx="6" fill="#fff" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="138" y="218" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Z-isomer (zusammen)</text>
+  <text x="138" y="232" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Higher priority groups SAME side</text>
+  <text x="80" y="258" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <text x="160" y="258" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <line x1="105" y1="254" x2="140" y2="254" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="107" y1="260" x2="138" y2="260" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="122" y="250" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">C=C</text>
+  <text x="80" y="280" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="160" y="280" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="138" y="290" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">Both CH&#8323; on same side</text>
+  <rect x="285" y="200" width="195" height="95" rx="6" fill="#fff" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="383" y="218" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">E-isomer (entgegen)</text>
+  <text x="383" y="232" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Higher priority groups OPPOSITE sides</text>
+  <text x="325" y="258" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <text x="405" y="280" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <line x1="350" y1="260" x2="385" y2="260" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="352" y1="266" x2="383" y2="266" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="367" y="256" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">C=C</text>
+  <text x="325" y="280" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="405" y="258" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="383" y="290" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">CH&#8323; groups on opposite sides</text>
+  <text x="260" y="308" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Requires: restricted rotation (C=C) + two different groups on each carbon of the double bond</text>
+</svg>
+</div>
+
+<h3>Electrophilic Addition</h3>
+
+<div class="definition">
+  <strong>Electrophile:</strong> An electron-pair acceptor; a species that is attracted to areas of high electron density. It accepts a pair of electrons from the electron-rich &pi; bond to form a new covalent bond. Examples: H<sup>+</sup>, NO<sub>2</sub><sup>+</sup>, Br<sup>&delta;+</sup>, carbocations (R<sup>+</sup>).
+</div>
+
+<p>The general mechanism for electrophilic addition to alkenes has two steps:</p>
+<ol>
+  <li>The &pi; bond electrons are attracted to the electrophilic part of the reagent. A curly arrow shows the &pi; bond electrons forming a new bond to the electrophile, while the bond within the electrophilic species breaks heterolytically.</li>
+  <li>The carbocation intermediate is rapidly attacked by the nucleophilic negative species to form the second new bond.</li>
+</ol>
+
+<p><strong>Key electrophilic addition reactions:</strong></p>
+<table>
+  <tr><th>Reagent</th><th>Conditions</th><th>Product</th><th>Type of product</th></tr>
+  <tr><td>HBr (or HCl, HI)</td><td>Room temperature, gas bubbled through</td><td>Halogenoalkane</td><td>e.g. CH<sub>3</sub>CHBrCH<sub>3</sub> from propene</td></tr>
+  <tr><td>Br<sub>2</sub> (in organic solvent or aqueous)</td><td>Room temperature</td><td>Dihalogenoalkane</td><td>e.g. CH<sub>2</sub>BrCHBrCH<sub>3</sub></td></tr>
+  <tr><td>H<sub>2</sub>O (steam)</td><td>H<sub>3</sub>PO<sub>4</sub> catalyst, 300&deg;C, 60-70 atm</td><td>Alcohol</td><td>e.g. ethanol from ethene (industrial method)</td></tr>
+  <tr><td>H<sub>2</sub></td><td>Ni catalyst, 150&deg;C</td><td>Alkane</td><td>e.g. ethane from ethene (hydrogenation)</td></tr>
+  <tr><td>H<sub>2</sub>SO<sub>4</sub> (conc.)</td><td>Room temperature, then add water and warm</td><td>Alcohol (indirect hydration)</td><td>Via alkyl hydrogen sulfate intermediate</td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 310" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Electrophilic Addition of HBr to Ethene</text>
+  <text x="30" y="55" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Step 1</text>
+  <text x="90" y="105" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="bold">H&#8322;C</text>
+  <line x1="115" y1="97" x2="155" y2="97" stroke="#1a1a2e" stroke-width="2.5"/>
+  <line x1="115" y1="105" x2="155" y2="105" stroke="#1a1a2e" stroke-width="2.5"/>
+  <text x="178" y="105" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="bold">CH&#8322;</text>
+  <text x="135" y="60" text-anchor="middle" font-family="system-ui" font-size="12" fill="#DC2626">H&#8314;&mdash;Br&#8315;</text>
+  <text x="135" y="48" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">&delta;+ &nbsp;&nbsp;&nbsp; &delta;-</text>
+  <path d="M135,93 Q135,78 135,68" fill="none" stroke="#D97706" stroke-width="1.8"/>
+  <polygon points="135,68 132,75 138,75" fill="#D97706"/>
+  <text x="118" y="78" font-family="system-ui" font-size="8" fill="#D97706">&pi; bond</text>
+  <path d="M150,55 Q165,50 170,55" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="170,55 165,50 167,58" fill="#D97706"/>
+  <line x1="210" y1="95" x2="240" y2="95" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="240,95 233,91 233,99" fill="#1a1a2e"/>
+  <text x="250" y="55" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Step 2</text>
+  <text x="290" y="92" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <line x1="308" y1="87" x2="338" y2="87" stroke="#1a1a2e" stroke-width="2.5"/>
+  <text x="360" y="92" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="bold">CH&#8322;</text>
+  <text x="380" y="82" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="bold">+</text>
+  <text x="325" y="112" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">carbocation intermediate</text>
+  <text x="430" y="92" text-anchor="middle" font-family="system-ui" font-size="12" fill="#16A34A">Br&#8315;</text>
+  <path d="M418,88 Q400,85 385,88" fill="none" stroke="#D97706" stroke-width="1.8"/>
+  <polygon points="385,88 392,85 390,92" fill="#D97706"/>
+  <line x1="450" y1="95" x2="480" y2="95" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="480,95 473,91 473,99" fill="#1a1a2e"/>
+  <text x="500" y="82" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A" font-weight="bold">Product:</text>
+  <text x="500" y="98" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">CH&#8323;CH&#8322;Br</text>
+  <rect x="30" y="135" width="460" height="50" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="260" y="153" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">Mechanism summary: Electrophilic Addition</text>
+  <text x="260" y="170" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">&pi; bond electrons attack the electrophile &rarr; carbocation forms &rarr; nucleophile attacks C&#8314;</text>
+  <text x="260" y="205" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#D97706">Markownikoff's Rule (unsymmetrical alkenes)</text>
+  <text x="100" y="235" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">CH&#8323;CH=CH&#8322; + HBr</text>
+  <line x1="175" y1="230" x2="210" y2="230" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="210,230 203,226 203,234" fill="#1a1a2e"/>
+  <rect x="215" y="218" width="135" height="30" rx="5" fill="#d1fae5" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="283" y="237" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">CH&#8323;CHBrCH&#8323;</text>
+  <text x="283" y="260" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Major product</text>
+  <text x="283" y="275" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">(2&deg; carbocation more stable)</text>
+  <rect x="365" y="218" width="135" height="30" rx="5" fill="#fef2f2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="433" y="237" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">CH&#8323;CH&#8322;CH&#8322;Br</text>
+  <text x="433" y="260" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Minor product</text>
+  <text x="433" y="275" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">(1&deg; carbocation less stable)</text>
+  <text x="260" y="300" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">H adds to the carbon with more H atoms; charge goes to the more substituted carbon</text>
+</svg>
+</div>
+
+<p><strong>Markownikoff's rule:</strong> When HX adds across an unsymmetrical alkene (e.g. propene), the hydrogen atom adds to the carbon already bonded to more hydrogen atoms. The major product has the halogen on the more substituted carbon. This is because the intermediate carbocation is more stable when the positive charge is on the more substituted carbon (stability order: tertiary > secondary > primary). The inductive (electron-pushing) effect of alkyl groups stabilises the positive charge through hyperconjugation.</p>
+
+<p><strong>Test for unsaturation (C=C):</strong> Add bromine water (orange/brown). Alkenes decolourise bromine water immediately at room temperature without UV light. Alkanes do not decolourise bromine water (unless UV light is present, which would cause free radical substitution).</p>
+
+<h2>1. Other reactions of alkenes</h2>
+
+<table>
+    <tr><th>Reagent</th><th>Conditions</th><th>Product</th><th>What you see</th></tr>
+    <tr><td><strong>Bromine water</strong></td><td>Room temperature</td><td>Bromo-alcohol and dibromoalkane</td><td>Orange to colourless</td></tr>
+    <tr><td><strong>Cold, dilute, acidified KMnO₄</strong></td><td>Room temperature</td><td>A <strong>diol</strong> (two –OH groups)</td><td>Purple to colourless</td></tr>
+    <tr><td><strong>Hydrogen</strong></td><td>Nickel catalyst, about 150 °C</td><td>An alkane</td><td>No clear change</td></tr>
+    <tr><td><strong>Hydrogen bromide</strong></td><td>Room temperature</td><td>A bromoalkane</td><td>No clear change</td></tr>
+    <tr><td><strong>Steam</strong></td><td>300 °C, 60–70 atm, H₃PO₄ catalyst</td><td>An alcohol</td><td>No clear change</td></tr>
+</table>
+
+<p>Bromine water and KMnO₄ are both tests for a <strong>C=C</strong> bond. <strong>Hydrogenation</strong> is used to turn vegetable oils into solid fats.</p>
+
+<h3>Addition Polymerisation</h3>
+<p>Many alkene monomers can join together to form a long-chain polymer by addition polymerisation. The C=C double bond in each monomer opens up, and each carbon forms a new bond to the adjacent monomer:</p>
+<div class="equation">
+  nCH<sub>2</sub>=CH<sub>2</sub> &rarr; -(CH<sub>2</sub>-CH<sub>2</sub>)<sub>n</sub>- &nbsp;&nbsp;(poly(ethene))
+</div>
+<div class="equation">
+  nCH<sub>2</sub>=CHCl &rarr; -(CH<sub>2</sub>-CHCl)<sub>n</sub>- &nbsp;&nbsp;(poly(chloroethene), PVC)
+</div>
+
+<p><strong>Environmental issues:</strong> Addition polymers are chemically inert and non-biodegradable because of the strong C-C backbone. Disposal methods include:</p>
+<ul>
+  <li><strong>Landfill:</strong> Cheap but wasteful; takes up space; polymers persist for centuries.</li>
+  <li><strong>Incineration:</strong> Releases energy (can generate electricity) but produces CO<sub>2</sub> and possibly toxic gases (HCl from PVC).</li>
+  <li><strong>Recycling:</strong> Mechanical (melt and remould) or feedstock (crack back to monomers). Requires sorting by polymer type.</li>
+</ul>
+
+<h3>Changing the monomer</h3>
+
+<table>
+    <tr><th>Monomer</th><th>Polymer</th><th>Uses</th></tr>
+    <tr><td><strong>CH₂=CH₂</strong></td><td>Poly(ethene)</td><td>Bags, bottles</td></tr>
+    <tr><td><strong>CH₂=CHCH₃</strong></td><td>Poly(propene)</td><td>Ropes, food boxes</td></tr>
+    <tr><td><strong>CH₂=CHCl</strong></td><td>Poly(chloroethene), PVC</td><td>Window frames, wire covers</td></tr>
+    <tr><td><strong>CH₂=CHC₆H₅</strong></td><td>Poly(phenylethene), polystyrene</td><td>Packaging, insulation</td></tr>
+</table>
+
+<div class="exam-tip">To draw a repeat unit, change C=C to C–C, keep the same four groups, and draw a bond out through each bracket. Do not leave the double bond in.</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+wa 4 Compare thin layer chromatography with gas chromatography for analysing a mixture. || TLC: solid stationary phase and liquid mobile phase (1); compares Rf values with known samples (1); GC: gas mobile phase, for compounds that evaporate without breaking down (1); gives retention times, and peak areas show how much of each is present (1)
+c What are the two types of condensation polymer? ~~ Polyesters and polyamides. A small molecule such as water or HCl is lost at each link.
+c What two monomers make a polyester? ~~ A dicarboxylic acid (or diacid chloride) and a diol.
+c What two monomers make a polyamide? ~~ A dicarboxylic acid (or diacid chloride) and a diamine.
+c How does condensation polymerisation differ from addition polymerisation? ~~ Condensation loses a small molecule. Addition uses C=C bonds and makes only the polymer.
+c What does a melting temperature tell you about purity? ~~ A pure solid melts sharply at the data book value. Impurities lower and widen the range.
+c How do you choose a solvent for recrystallisation? ~~ The product dissolves well when it is hot and very little when it is cold.
+c How is a liquid organic product purified? ~~ Wash in a separating funnel, dry with an anhydrous salt, then distil at its boiling temperature.
+c What does the n + 1 rule say? ~~ A peak is split into n + 1 lines by n hydrogens on the next carbon.
+c What does overall yield mean for a multi-step route? ~~ Multiply the yields of the steps: two 50% steps give 25%.
+c What is retention time? ~~ The time a compound takes to pass through a chromatography column.
+c How is Rf calculated? ~~ Distance moved by the spot ÷ distance moved by the solvent front.
+c What do you see in a ¹H NMR spectrum when D₂O is added to an alcohol? ~~ The O–H peak goes, because H is swapped for D.
+a What is the repeat unit of a polyamide made from? || One dicarboxylic acid and one diamine || Two alkenes with different side groups || One alcohol and one carboxylic acid || Two molecules of the same diol

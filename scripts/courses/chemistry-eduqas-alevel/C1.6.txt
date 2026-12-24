@@ -1,0 +1,10 @@
+g What flame colour does a potassium compound give? || Lilac || Crimson || Apple green || Yellow-orange
+g Which halide precipitate dissolves in dilute ammonia? || Silver chloride || Silver bromide || Silver iodide || All three of them
+a Why is fluoride added to some water supplies? || To reduce tooth decay || To kill harmful bacteria || To remove calcium ions || To make the water acidic
+r Drops of dilute sulfuric acid give no precipitate with solution P but a white one with Q. Both give a white precipitate with sodium carbonate. Which is likely? || P is MgCl₂ and Q is BaCl₂ || P is BaCl₂ and Q is MgCl₂ || P is NaCl and Q is BaCl₂ || P is MgCl₂ and Q is KCl
+r A solid gives a crimson flame. Its solution gives a cream precipitate with silver nitrate that dissolves only in concentrated ammonia. What is it? || Strontium bromide || Lithium iodide || Barium bromide || Calcium chloride
+r Which solution gives a precipitate with aqueous NaOH but almost none with dilute sulfuric acid? || Magnesium nitrate || Barium nitrate || Potassium nitrate || Sodium nitrate
+r 1.00 g of a soluble chloride gives 2.45 g of AgCl (Mr 143.5). What percentage of the solid is chloride? || 60.6% || 24.7% || 40.8% || 35.5%
+wr 6 A student has three unlabelled white solids: barium chloride, magnesium sulfate and sodium carbonate. Plan tests to identify each one, using only dilute hydrochloric acid, dilute sulfuric acid and flame tests. Give the results and any ionic equations. || Add HCl to each: only the carbonate fizzes (1); CO₃²⁻ + 2H⁺ → CO₂ + H₂O (1); Flame test: apple green shows barium (1); Yellow-orange shows sodium, no colour shows magnesium (1); Add H₂SO₄ to solutions: white precipitate with barium chloride (1); Ba²⁺ + SO₄²⁻ → BaSO₄ (1)
+c What flame colours do Li, Na, K, Ca, Sr and Ba give? ~~ Li red, Na yellow-orange, K lilac, Ca brick-red, Sr crimson, Ba apple green. Mg gives none.
+c How does chlorine make water safe? ~~ Cl₂ + H₂O ⇌ HCl + HClO. The chlorate(I) kills bacteria.

@@ -440,6 +440,12 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Drama', date: '2027-05-20', time: 'AM', duration: '2h' },
     { paper: 'Component 3 — Unseen Texts', date: '2027-05-28', time: 'AM', duration: '2h' },
   ],
+  // Eduqas A-level Chemistry A410, from Eduqas's final summer 2027 timetable.
+  'Chemistry_Eduqas|alevel': [
+    { paper: 'Component 1 — Physical and Inorganic Chemistry', date: '2027-05-28', time: 'AM', duration: '2h 30m' },
+    { paper: 'Component 2 — Organic Chemistry and Analysis', date: '2027-06-10', time: 'AM', duration: '2h 30m' },
+    { paper: 'Component 3 — Chemistry in Practice', date: '2027-06-17', time: 'AM', duration: '1h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

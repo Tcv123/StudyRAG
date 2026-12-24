@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C3.5 — Instrumental Analysis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C3.5 Instrumental Analysis</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to use mass spectra, infrared spectra and low resolution NMR spectra to find the structure of an organic compound. High resolution NMR is in OA4.</p>
+
+<h3>Mass Spectrometry</h3>
+<p>The <strong>molecular ion peak</strong> (M<sup>+</sup>) in a mass spectrum gives the relative molecular mass of the compound. The molecular ion forms when the molecule loses one electron in the ionisation chamber: M &rarr; M<sup>+&bull;</sup> + e<sup>-</sup>.</p>
+
+<p><strong>Fragmentation:</strong> The molecular ion can break apart into smaller fragments. The m/z values of fragment ions help deduce the structure. Common fragment losses:</p>
+<table>
+  <tr><th>m/z loss</th><th>Fragment lost</th></tr>
+  <tr><td>15</td><td>CH<sub>3</sub>&bull; (methyl group)</td></tr>
+  <tr><td>17</td><td>OH&bull; (hydroxyl group)</td></tr>
+  <tr><td>18</td><td>H<sub>2</sub>O (from alcohols/carboxylic acids)</td></tr>
+  <tr><td>28</td><td>CO (from aldehydes/ketones) or C<sub>2</sub>H<sub>4</sub></td></tr>
+  <tr><td>29</td><td>CHO&bull; or C<sub>2</sub>H<sub>5</sub>&bull;</td></tr>
+  <tr><td>31</td><td>CH<sub>2</sub>OH&bull; (from primary alcohols)</td></tr>
+  <tr><td>45</td><td>OC<sub>2</sub>H<sub>5</sub>&bull; (from ethyl esters)</td></tr>
+</table>
+
+<p>The <strong>M+1 peak</strong> (due to <sup>13</sup>C) can help determine the number of carbon atoms in the molecule. The height of M+1 as a percentage of M is approximately 1.1 &times; (number of C atoms).</p>
+
+<h3>Useful fragments</h3>
+
+<table>
+    <tr><th>m/z</th><th>Fragment</th><th>Suggests</th></tr>
+    <tr><td><strong>15</strong></td><td>CH₃⁺</td><td>A methyl group</td></tr>
+    <tr><td><strong>29</strong></td><td>C₂H₅⁺ or CHO⁺</td><td>An ethyl group or an aldehyde</td></tr>
+    <tr><td><strong>31</strong></td><td>CH₂OH⁺</td><td>A primary alcohol</td></tr>
+    <tr><td><strong>43</strong></td><td>CH₃CO⁺ or C₃H₇⁺</td><td>CH₃C=O or a propyl group</td></tr>
+    <tr><td><strong>77</strong></td><td>C₆H₅⁺</td><td>A benzene ring</td></tr>
+</table>
+
+<p>The <strong>loss</strong> also helps. A loss of 15 is CH₃, 17 is OH, 29 is C₂H₅ or CHO, and 45 is COOH.</p>
+
+<p>If the compound has <strong>chlorine</strong>, there are two molecular ion peaks, M and M+2, in the ratio <strong>3 : 1</strong>. With <strong>bromine</strong>, they are about <strong>1 : 1</strong>.</p>
+
+<h3>Infrared Spectroscopy</h3>
+<p>Different covalent bonds absorb infrared radiation at characteristic frequencies (wavenumbers, cm<sup>-1</sup>). IR spectroscopy identifies functional groups present in a molecule.</p>
+
+<table>
+  <tr><th>Bond</th><th>Wavenumber / cm<sup>-1</sup></th><th>Appearance</th><th>Found in</th></tr>
+  <tr><td>O-H (alcohol, hydrogen-bonded)</td><td>3230-3550</td><td>Broad absorption</td><td>Alcohols, phenols</td></tr>
+  <tr><td>O-H (carboxylic acid)</td><td>2500-3300</td><td>Very broad absorption</td><td>Carboxylic acids</td></tr>
+  <tr><td>N-H</td><td>3300-3500</td><td>Medium, may show 2 peaks (NH<sub>2</sub>)</td><td>Amines, amides</td></tr>
+  <tr><td>C-H</td><td>2850-3100</td><td>Strong</td><td>Most organic compounds</td></tr>
+  <tr><td>C=O</td><td>1680-1750</td><td>Strong, sharp</td><td>Aldehydes, ketones, carboxylic acids, esters, amides</td></tr>
+  <tr><td>C=C</td><td>1620-1680</td><td>Medium</td><td>Alkenes</td></tr>
+  <tr><td>C-O</td><td>1000-1300</td><td>Strong</td><td>Alcohols, esters, ethers</td></tr>
+</table>
+
+<p>The <strong>fingerprint region</strong> (below ~1500 cm<sup>-1</sup>) is unique to each molecule, like a molecular fingerprint. Computer databases can match an unknown spectrum to a known compound in this region.</p>
+
+<p><strong>Greenhouse gases and IR:</strong> CO<sub>2</sub>, H<sub>2</sub>O, and CH<sub>4</sub> absorb IR radiation because their bonds can change dipole moment when they vibrate (asymmetric stretching and bending). N<sub>2</sub> and O<sub>2</sub> do not absorb IR because they are non-polar and have no change in dipole during vibration.</p>
+
+<div class="exam-tip">
+  You do NOT need to memorise exact wavenumbers &mdash; they are given in the data booklet. Focus on recognising: (1) the broad O-H absorption in alcohols vs the very broad O-H in carboxylic acids, (2) the strong sharp C=O peak, (3) the absence of O-H after esterification. When interpreting spectra, look at the absorption shape and position, not just whether a peak exists.
+</div>
+
+<h2>1. Low resolution NMR</h2>
+
+<p>NMR shows the <strong>environments</strong> of the carbon or hydrogen atoms in a molecule. Atoms in the same environment give one peak.</p>
+
+<ul>
+    <li>The <strong>number of peaks</strong> is the number of environments.</li>
+    <li>The <strong>chemical shift</strong>, δ, in ppm, shows the type of environment. Atoms near O or in C=O have larger shifts.</li>
+    <li>In a ¹H spectrum, the <strong>area</strong> under each peak gives the ratio of hydrogen atoms.</li>
+</ul>
+
+<h3>Carbon-13 (<sup>13</sup>C) NMR</h3>
+<p><sup>13</sup>C NMR shows the number of different carbon environments in a molecule. Each chemically non-equivalent carbon produces a separate peak. The number of peaks tells you the number of distinct carbon environments.</p>
+
+<p><strong>Key features:</strong></p>
+<ul>
+  <li>Each peak represents one type of carbon environment (no splitting pattern information &mdash; peaks are singlets).</li>
+  <li>The peak height does NOT indicate the number of carbons (unlike <sup>1</sup>H NMR integration).</li>
+  <li>Symmetrical molecules have fewer peaks than carbon atoms (e.g. propanone CH<sub>3</sub>COCH<sub>3</sub> has only 2 peaks: the two equivalent CH<sub>3</sub> carbons, and the C=O carbon).</li>
+</ul>
+
+<table>
+  <tr><th>Carbon environment</th><th>Approximate &delta; / ppm</th></tr>
+  <tr><td>C-C (alkyl, R-CH<sub>3</sub>, R-CH<sub>2</sub>-R)</td><td>5-40</td></tr>
+  <tr><td>C-Cl, C-Br</td><td>25-55</td></tr>
+  <tr><td>C-O (alcohol, ether)</td><td>50-90</td></tr>
+  <tr><td>C=C (alkene)</td><td>110-140</td></tr>
+  <tr><td>C=C (aromatic)</td><td>120-160</td></tr>
+  <tr><td>C=O (aldehyde, ketone)</td><td>190-220</td></tr>
+  <tr><td>C=O (carboxylic acid, ester)</td><td>160-185</td></tr>
+</table>
+
+<h3>Examples</h3>
+
+<table>
+    <tr><th>Compound</th><th>¹³C peaks</th><th>¹H peaks</th><th>¹H area ratio</th></tr>
+    <tr><td><strong>Ethanol, CH₃CH₂OH</strong></td><td>2</td><td>3</td><td>3 : 2 : 1</td></tr>
+    <tr><td><strong>Propanone, CH₃COCH₃</strong></td><td>2</td><td>1</td><td>–</td></tr>
+    <tr><td><strong>Propan-1-ol, CH₃CH₂CH₂OH</strong></td><td>3</td><td>4</td><td>3 : 2 : 2 : 1</td></tr>
+    <tr><td><strong>Propan-2-ol, CH₃CH(OH)CH₃</strong></td><td>2</td><td>3</td><td>6 : 1 : 1</td></tr>
+    <tr><td><strong>Ethyl ethanoate, CH₃COOCH₂CH₃</strong></td><td>4</td><td>3</td><td>3 : 2 : 3</td></tr>
+</table>
+
+<h2>2. Putting the evidence together</h2>
+
+<ol>
+    <li>Find the <strong>empirical formula</strong> from the percentages, then use Mᵣ from the mass spectrum to get the molecular formula.</li>
+    <li>Use the <strong>infrared</strong> spectrum to find the functional groups.</li>
+    <li>Use the <strong>NMR</strong> spectra to count environments and hydrogens.</li>
+    <li>Draw a structure, and check it against the <strong>fragments</strong>.</li>
+</ol>
+
+<p><strong>Example.</strong> A compound C₃H₆O₂ has a very broad absorption at 2500–3200 cm⁻¹ and a strong one at 1715 cm⁻¹. Its ¹H spectrum has three peaks with areas 3 : 2 : 1.</p>
+
+<ul>
+    <li>The infrared spectrum shows O–H of an acid and C=O.</li>
+    <li>The areas fit CH₃, CH₂ and COOH.</li>
+    <li>The compound is <strong>propanoic acid</strong>, CH₃CH₂COOH.</li>
+</ul>
+
+<div class="exam-tip">State which <strong>bond</strong> gives each infrared absorption and quote its wavenumber. "There is a peak at 1715" is not enough. Write "C=O at 1715 cm⁻¹".</div>
+
+</div>
+</body>
+</html>

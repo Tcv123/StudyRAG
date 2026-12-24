@@ -1,0 +1,43 @@
+g What is the bond angle in a benzene ring? || 120° || 109.5° || 60° || 90°
+g What mixture is used to nitrate benzene? || Concentrated nitric and sulfuric acids || Dilute nitric and hydrochloric acids || Sodium nitrate and dilute sulfuric acid || Nitrogen gas and concentrated sulfuric acid
+g What catalyst is used when chlorine reacts with benzene? || Anhydrous aluminium chloride || Finely divided nickel || Concentrated sulfuric acid || Vanadium(V) oxide
+g What is formed when benzene reacts with chloromethane and AlCl₃? || Methylbenzene || Chlorobenzene || Benzoic acid || Phenol
+a Why does chlorobenzene react much more slowly with NaOH than chloroethane does? || A lone pair on Cl joins the ring electrons, making C–Cl stronger || The chlorine atom in chlorobenzene has no lone pairs to share || The ring takes electrons from Na⁺ and stops the reaction || Chlorobenzene is ionic, so OH⁻ ions are repelled by chloride
+r What electrophile attacks benzene when chloroethane and aluminium chloride are used? || CH₃CH₂⁺ || AlCl₄⁻ || Cl⁺ || CH₃CH₂⁻
+wg 2 Give the reagent and catalyst needed to make bromobenzene from benzene. || Bromine (1); Iron(III) bromide / iron filings / aluminium bromide (1)
+wr 6 Explain why benzene reacts by substitution but cyclohexene reacts by addition. Include the evidence that benzene is more stable than the Kekulé structure predicts. || Benzene has a ring of delocalised π electrons (1); Hydrogenation of cyclohexene gives about −120 kJ mol⁻¹, so three C=C should give −360 (1); The value for benzene is about −208, so it is about 152 kJ mol⁻¹ more stable (1); Addition would destroy the delocalisation (1); Substitution keeps it (1); Electrons in cyclohexene are localised in one C=C, which attracts electrophiles strongly (1)
+c What are the C–C bond lengths in benzene like? ~~ All the same: between a single and a double bond.
+c What is delocalisation energy? ~~ How much more stable benzene is than the Kekulé structure predicts, about 150 kJ mol⁻¹.
+c How is the nitronium ion made? ~~ HNO₃ + 2H₂SO₄ → NO₂⁺ + 2HSO₄⁻ + H₃O⁺
+c What temperature is used to nitrate benzene, and why? ~~ About 50 °C. Higher temperatures give more than one nitro group.
+c What is the job of a halogen carrier such as AlCl₃? ~~ It accepts a lone pair from the halogen and makes a stronger electrophile, such as Cl⁺.
+c What is Friedel–Crafts alkylation? ~~ Joining an alkyl group to a benzene ring, using a halogenoalkane and anhydrous AlCl₃.
+c Why must AlCl₃ be anhydrous? ~~ It reacts with water, so it would no longer work as a catalyst.
+c What happens in the mechanism of electrophilic substitution? ~~ The ring gives two electrons to the electrophile. A positive intermediate forms, then H⁺ leaves and the ring is restored.
+c Why does benzene not decolourise bromine water? ~~ Its delocalised electrons are too spread out to polarise Br₂. It needs a catalyst.
+c Why is C–Cl stronger in chlorobenzene than in chloroalkanes? ~~ A lone pair on Cl overlaps with the ring electrons, giving the bond some double bond character.
+c How is AlCl₃ made again at the end of the chlorination of benzene? ~~ AlCl₄⁻ + H⁺ → AlCl₃ + HCl
+g What is a halogen carrier? || A catalyst that helps a halogen form an electrophile || A solvent that carries a halogen into the flask || A nucleophile that takes a halogen from benzene || A gas that carries bromine away from the ring
+g What gas is given off when benzene reacts with chlorine and AlCl₃? || HCl || H₂ || Cl₂O || CO₂
+g What is the main reason benzene does not add bromine easily? || Its ring of delocalised electrons is very stable || Its ring has no electrons that can form bonds || Its carbon atoms have no hydrogen to give up || Its molecule is too large to meet bromine
+g What is the Kekulé structure of benzene? || A ring with alternate single and double bonds || A ring with six equal bonds and a circle || A chain of six carbons with three double bonds || A ring of six carbons with only single bonds
+a What is the electrophile when methylbenzene is made from benzene? || CH₃⁺ || CH₃⁻ || CH₃• || Cl⁻
+a How much energy would be given out if benzene had three C=C bonds, using −120 kJ mol⁻¹ for cyclohexene? || 360 kJ mol⁻¹ || 120 kJ mol⁻¹ || 208 kJ mol⁻¹ || 152 kJ mol⁻¹
+a What does X-ray evidence show about benzene? || All six C–C bonds are the same length || Three C–C bonds are shorter than the others || The ring is bent like a chair || Two hydrogen atoms are above the ring
+a What leaves the ring in the last step of electrophilic substitution? || H⁺ || H⁻ || OH⁻ || NO₂⁺
+a Why is sulfuric acid needed to nitrate benzene? || It gives H⁺ to nitric acid so that NO₂⁺ forms || It takes H⁺ from benzene to start the reaction || It removes nitrobenzene from the ring by dissolving it || It turns nitric acid into nitrate ions
+a Why does NaOH(aq) not turn chlorobenzene into phenol under normal conditions? || The C–Cl bond is strong and the ring repels OH⁻ || The C–Cl bond is weak and breaks to give Cl• || OH⁻ is an electrophile and cannot attack the ring || Phenol turns back into chlorobenzene at once
+a What is the equation for ethylbenzene being made from benzene? || C₆H₆ + C₂H₅Cl → C₆H₅C₂H₅ + HCl || C₆H₆ + C₂H₆ → C₆H₅C₂H₅ + H₂ || C₆H₆ + C₂H₅OH → C₆H₅C₂H₅ + O₂ || C₆H₆ + C₂H₅Cl → C₆H₅Cl + C₂H₆
+a How many π electrons does the ring of benzene hold? || 6 || 3 || 12 || 2
+a Which statement about bromine and benzene in the dark without a catalyst is right? || There is no reaction || HBr is given off at once || Tribromobenzene forms || The bromine loses its colour
+a What product forms if benzene is nitrated above 55 °C? || Some 1,3-dinitrobenzene || Only phenol || Cyclohexane || Benzoic acid
+r Friedel–Crafts alkylation often gives several alkyl groups on the ring. Why? || The alkyl group makes the ring react faster || The AlCl₃ is used up in the first reaction || The product loses its delocalised electrons || The alkyl group takes electrons from the ring
+r 7.80 g of benzene (Mr 78.0) gives 9.84 g of nitrobenzene (Mr 123). What is the yield? || 80.0% || 63.4% || 79.3% || 100%
+r Which compound reacts fastest with warm aqueous NaOH? || C₆H₅CH₂Cl || C₆H₅Cl || CH₃C₆H₄Cl || ClC₆H₄Cl
+r Cyclohexa-1,3-diene gives out 232 kJ mol⁻¹ when it is hydrogenated, and cyclohexene gives 120. What does this suggest? || A small amount of stability comes from conjugated bonds || Each C=C in the diene is stronger than in cyclohexene || The diene is as stable as benzene is || The diene has three double bonds in its ring
+wg 2 State two pieces of evidence against the Kekulé structure of benzene. || Any two: all C–C bonds are the same length; hydrogenation gives out less energy than expected; it does not decolourise bromine water (2)
+wa 4 Describe the mechanism for the chlorination of benzene. || AlCl₃ accepts a pair of electrons from Cl₂, giving Cl⁺ and AlCl₄⁻ (1); Curly arrow from the ring to Cl⁺ (1); Positive intermediate with a broken ring of electrons (1); H⁺ is lost, the ring is restored, and H⁺ + AlCl₄⁻ → AlCl₃ + HCl (1)
+p 4 Explain Explain why chlorobenzene is not hydrolysed by heating with aqueous sodium hydroxide, but (chloromethyl)benzene, C₆H₅CH₂Cl, is. || In chlorobenzene a lone pair on Cl overlaps with the ring (1); so the C–Cl bond is stronger (1); and the electron-rich ring repels OH⁻ (1); In C₆H₅CH₂Cl the Cl is on a side chain, so it behaves like a halogenoalkane (1)
+p 5 Describe Describe how nitrobenzene is made from benzene in a laboratory and separated from the acids. || Add concentrated sulfuric acid to concentrated nitric acid, keeping it cool (1); Add benzene slowly, and keep at about 50 °C (1); Pour into cold water and separate the oily layer in a separating funnel (1); Wash with sodium hydrogencarbonate solution to remove acid (1); Dry with anhydrous calcium chloride and distil (1)
+c Why does benzene react by substitution, not addition? ~~ Substitution keeps the stable ring of delocalised electrons. Addition would destroy it.
+wa 4 Explain how hydrogenation data show that benzene is more stable than the Kekulé structure. || Cyclohexene has one C=C and gives out about 120 kJ mol⁻¹ (1); Three C=C bonds should give out 360 kJ mol⁻¹ (1); Benzene gives out only 208 kJ mol⁻¹ (1); so it is 152 kJ mol⁻¹ more stable, because of delocalisation (1)

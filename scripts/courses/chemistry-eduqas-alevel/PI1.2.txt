@@ -1,0 +1,42 @@
+g What colour change shows the end point when MnO₄⁻ is added to Fe²⁺? || Colourless to pale pink || Pink to colourless || Orange to green || Blue-black to colourless
+g Which indicator is used in an iodine–thiosulfate titration? || Starch || Phenolphthalein || Methyl orange || None is needed
+g What colour is acidified dichromate(VI) after it has been reduced? || Green || Orange || Purple || Yellow
+g What is the oxidation number of manganese in MnO₄⁻? || +7 || +4 || +2 || +8
+g What forms when thiosulfate reacts with iodine? || S₄O₆²⁻ and I⁻ || SO₄²⁻ and I₂ || SO₂ and HI || S₂O₈²⁻ and I⁻
+g Which acid is used with potassium manganate(VII)? || Dilute sulfuric || Dilute hydrochloric || Concentrated nitric || Dilute ethanoic
+g What is made when Cu²⁺ ions react with iodide ions? || CuI and I₂ || CuI₂ only || Cu and I₂ || Cu₂O and HI
+g When is starch added in an iodine titration? || When the solution is pale yellow || Before any thiosulfate is added || After the solution goes colourless || When the solution is dark brown
+a How many moles of Fe²⁺ react with one mole of MnO₄⁻ in acid? || 5 || 1 || 2 || 6
+a How many moles of Fe²⁺ react with one mole of Cr₂O₇²⁻ in acid? || 6 || 3 || 5 || 2
+a How many moles of thiosulfate react with one mole of I₂? || 2 || 1 || 4 || ½
+a In 2Cu²⁺ + 4I⁻ → 2CuI + I₂, how many moles of thiosulfate match one mole of Cu²⁺? || 1 || 2 || ½ || 4
+a How many electrons does Cr₂O₇²⁻ gain when it forms 2Cr³⁺? || 6 || 3 || 7 || 12
+a Why is hydrochloric acid not used with MnO₄⁻? || Chloride ions are oxidised to chlorine || The acid is too weak to supply H⁺ ions || Manganese(II) chloride is a brown solid || Hydrogen ions reduce the manganate(VII)
+a What is the half-equation for the reduction of MnO₄⁻ in acid? || MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O || MnO₄⁻ + 4H⁺ + 3e⁻ → Mn²⁺ + 2H₂O || MnO₄⁻ + 8H⁺ → Mn²⁺ + 4H₂O + 5e⁻ || MnO₄⁻ + 8H⁺ + 7e⁻ → Mn + 4H₂O
+a What is added to a redox half-equation to balance oxygen in acid? || H₂O molecules || OH⁻ ions || O₂ molecules || O²⁻ ions
+a What does excess iodide do in the copper titration? || Makes sure all the Cu²⁺ reacts || Acts as the indicator for iodine || Stops the thiosulfate decomposing || Turns the copper back into Cu²⁺
+a Which change is an oxidation? || S₂O₃²⁻ to S₄O₆²⁻ || I₂ to I⁻ || MnO₄⁻ to Mn²⁺ || Cu²⁺ to CuI
+r 25.0 cm³ of Fe²⁺ solution needs 20.0 cm³ of 0.0200 mol dm⁻³ MnO₄⁻. What is the concentration of Fe²⁺? || 0.0800 mol dm⁻³ || 0.0160 mol dm⁻³ || 0.0032 mol dm⁻³ || 0.125 mol dm⁻³
+r 25.0 cm³ of Cu²⁺ solution with excess KI needs 18.0 cm³ of 0.100 mol dm⁻³ thiosulfate. What is the concentration of Cu²⁺? || 0.0720 mol dm⁻³ || 0.0360 mol dm⁻³ || 0.144 mol dm⁻³ || 0.139 mol dm⁻³
+r Ethanedioate is oxidised: C₂O₄²⁻ → 2CO₂ + 2e⁻. In what ratio do MnO₄⁻ and C₂O₄²⁻ react? || 2 : 5 || 5 : 2 || 1 : 5 || 1 : 2
+r One mole of an ion XO₃⁻ oxidises six moles of Fe²⁺. What is the final oxidation number of X? || −1 || +1 || −6 || +5
+r Too little acid is used in a manganate(VII) titration and a brown solid forms. What is it? || MnO₂ || Mn(OH)₂ || Fe(OH)₃ || I₂
+r 0.200 g of iron ore is dissolved and all the iron made into Fe²⁺. It needs 24.0 cm³ of 0.0200 mol dm⁻³ MnO₄⁻. What is the percentage of iron? (Ar 55.8) || 67.0% || 13.4% || 33.5% || 47.9%
+r Why must an iodine titration be done soon after the iodine is made? || Iodine evaporates and iodide is oxidised by air || Thiosulfate turns into sulfuric acid in light || Starch turns iodine back into iodide ions || Copper(I) iodide dissolves slowly in water
+wg 2 Write the half-equation for thiosulfate in its reaction with iodine and say whether it is oxidation or reduction. || 2S₂O₃²⁻ → S₄O₆²⁻ + 2e⁻ (1); Oxidation (1)
+wg 2 Explain why no indicator is needed in a manganate(VII) titration. || MnO₄⁻ is purple and Mn²⁺ is almost colourless (1); so the first drop in excess turns the solution pink (1)
+wg 3 Write the half-equation for the reduction of dichromate(VI) in acid and give the colour change. || Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O: species (1); balanced (1); Orange to green (1)
+wa 4 Combine the half-equations for Cr₂O₇²⁻ and Fe²⁺ to give the overall equation, and explain your method. || Fe²⁺ → Fe³⁺ + e⁻ (1); Multiply by 6 so electrons cancel (1); Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 7H₂O + 6Fe³⁺ (1); Charges are +24 on both sides (1)
+wa 4 Describe the colours seen when potassium iodide is added to copper(II) sulfate and the mixture is then titrated with thiosulfate. || Blue solution turns brown with a white solid, CuI (1); Brown fades to pale yellow as thiosulfate is added (1); Starch gives a blue-black colour (1); At the end point the blue-black goes, leaving an off-white solid (1)
+wa 3 Explain how you would use a redox titration to show that iron tablets contain the mass of iron stated on the label. || Dissolve a weighed tablet in dilute sulfuric acid and make up to a known volume (1); Titrate portions with standard MnO₄⁻ to a pale pink colour (1); Use the 1 : 5 ratio to find moles, then mass, of iron per tablet (1)
+wr 6 A brass sample of mass 2.00 g is dissolved in nitric acid, neutralised and made up to 250 cm³. 25.0 cm³ portions with excess KI need 22.0 cm³ of 0.100 mol dm⁻³ thiosulfate. Calculate the percentage of copper by mass. (Ar Cu = 63.5) Give the ionic equations you use. || 2Cu²⁺ + 4I⁻ → 2CuI + I₂ (1); I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻ (1); Thiosulfate = 2.20 × 10⁻³ mol (1); Cu²⁺ in 25.0 cm³ = 2.20 × 10⁻³ mol, because the ratio is 1 : 1 (1); In 250 cm³ = 0.0220 mol = 1.397 g (1); 69.9% (1)
+c What is the half-equation for Fe²⁺ being oxidised? ~~ Fe²⁺ → Fe³⁺ + e⁻
+c What is the overall equation for MnO₄⁻ and Fe²⁺? ~~ MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺
+c What is the equation for iodine and thiosulfate? ~~ I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+c How do you balance a half-equation in acid? ~~ Balance the main element, add H₂O for oxygen, add H⁺ for hydrogen, then add electrons to balance charge.
+c How do you join two half-equations? ~~ Multiply them so the electrons are equal, add them, then cancel electrons and any H⁺ or H₂O.
+c What is seen at the end of an iodine–thiosulfate titration with starch? ~~ Blue-black turns colourless.
+c Why is starch not added at the start of the titration? ~~ With a lot of iodine it forms a complex that does not break up easily, so the end point is wrong.
+c How is copper in an alloy estimated? ~~ Dissolve in nitric acid, neutralise, add excess KI, then titrate the iodine with thiosulfate.
+g What does an oxidising agent do in a reaction? || Takes electrons from another species || Gives electrons to another species || Gives protons to another species || Takes protons from another species
+g What does a reducing agent do in a reaction? || Gives electrons to another species || Takes electrons from another species || Takes oxygen into itself as O²⁺ ions || Speeds up a reaction without being used

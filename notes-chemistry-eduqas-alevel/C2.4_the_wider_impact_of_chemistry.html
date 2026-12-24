@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C2.4 — The Wider Impact of Chemistry</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C2.4 The Wider Impact of Chemistry</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to use your chemistry to discuss how making chemicals and energy affects people, money and the environment. Questions often give data that you have not seen before.</p>
+
+<h2>1. Three kinds of effect</h2>
+
+<table>
+    <tr><th>Kind</th><th>Questions to ask</th></tr>
+    <tr><td><strong>Social</strong></td><td>Does it give jobs? Is it safe for people nearby? Does it make useful products such as medicines?</td></tr>
+    <tr><td><strong>Economic</strong></td><td>What do the raw materials and energy cost? Is the yield high? Can the waste be sold?</td></tr>
+    <tr><td><strong>Environmental</strong></td><td>Does it give out CO₂ or toxic waste? Does it use up a resource that will run out?</td></tr>
+</table>
+
+<h2>2. Energy</h2>
+
+<h3>Fossil fuels</h3>
+
+<p>Coal, oil and gas are <strong>non-renewable</strong>. They give a lot of energy and can be used at any time. But:</p>
+
+<ul>
+    <li>burning them gives <strong>CO₂</strong>, a greenhouse gas that adds to climate change</li>
+    <li>sulfur in coal and oil gives <strong>SO₂</strong>, which causes acid rain</li>
+    <li>high temperatures in engines and power stations make <strong>NO</strong> and <strong>NO₂</strong>.</li>
+</ul>
+
+<p>SO₂ can be removed from waste gases by reacting it with calcium oxide or calcium carbonate.</p>
+
+<h3>Alternatives</h3>
+
+<table>
+    <tr><th>Source</th><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Nuclear</strong></td><td>Almost no CO₂ in use. A lot of energy from a little fuel.</td><td>Radioactive waste lasts for thousands of years. High cost to build and close.</td></tr>
+    <tr><td><strong>Solar and wind</strong></td><td>Renewable. No CO₂ in use.</td><td>Depend on the weather. Energy must be stored.</td></tr>
+    <tr><td><strong>Biomass</strong></td><td>Renewable. Near carbon neutral if new plants are grown.</td><td>Needs land. Farming and transport give out CO₂.</td></tr>
+    <tr><td><strong>Hydrogen</strong></td><td>Only water forms when it is used.</td><td>Most is made from methane, which gives CO₂. Hard to store.</td></tr>
+</table>
+
+<div class="definition">
+    A fuel is <strong>carbon neutral</strong> if the CO₂ it gives out equals the CO₂ taken in when it was made.
+</div>
+
+<p>For ethanol made from sugar:</p>
+
+<ul>
+    <li>Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Takes in <strong>6</strong> CO₂.</li>
+    <li>Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Gives out <strong>2</strong> CO₂.</li>
+    <li>Combustion: 2C₂H₅OH + 6O₂ → 4CO₂ + 6H₂O. Gives out <strong>4</strong> CO₂.</li>
+</ul>
+
+<p>This looks balanced. But fuel is also burned to run tractors, make fertiliser, distil the ethanol and move it. So it is <strong>not</strong> fully carbon neutral.</p>
+
+<h3>Hydrogen</h3>
+
+<p>Hydrogen can be used in a <strong>fuel cell</strong> or burned. It can be made by:</p>
+
+<ul>
+    <li>reacting methane with steam: CH₄ + H₂O → CO + 3H₂. This is cheap but uses a fossil fuel.</li>
+    <li>splitting water with electricity. This is clean only if the electricity is renewable.</li>
+</ul>
+
+<h2>3. Green chemistry</h2>
+
+<p>Green chemistry aims to make the products we need with less harm. The main ideas are:</p>
+
+<ol>
+    <li>Use <strong>renewable</strong> raw materials.</li>
+    <li>Choose reactions with a high <strong>atom economy</strong>, so less mass becomes waste.</li>
+    <li>Use <strong>catalysts</strong>, so less energy is needed and fewer side products form.</li>
+    <li>Use lower temperatures and pressures.</li>
+    <li>Avoid <strong>toxic</strong> chemicals. Choose safe solvents, such as water or supercritical CO₂.</li>
+    <li>Make products that are <strong>biodegradable</strong> or can be recycled.</li>
+    <li><strong>Prevent</strong> waste instead of treating it later.</li>
+</ol>
+
+<h3>Atom Economy is Not Percentage Yield</h3>
+
+<p>These two measures are constantly confused, and they answer different questions.</p>
+
+<table>
+  <tr><th></th><th>Percentage yield</th><th>Atom economy</th></tr>
+  <tr><td>What it measures</td><td>How much of the theoretical maximum you actually obtained</td><td>How much of the reactant mass is <em>capable</em> of ending up in the product</td></tr>
+  <tr><td>Depends on</td><td>How well the reaction and the separation were carried out; losses, side reactions, position of equilibrium</td><td>The balanced equation alone</td></tr>
+  <tr><td>Can it be improved by better technique?</td><td>Yes</td><td>No &mdash; only by choosing a different reaction</td></tr>
+  <tr><td>Calculated from</td><td>Experimental masses</td><td>Relative formula masses</td></tr>
+</table>
+
+<p>A reaction with only one product has an atom economy of 100% however badly the experiment goes. Addition reactions are therefore always 100% atom-economical; substitution and elimination reactions never are, because something else is always formed alongside the product.</p>
+
+<h3>A Larger Example: Ibuprofen</h3>
+
+<p>Ibuprofen was originally manufactured by Boots in a six-step synthesis with an atom economy of about 40% &mdash; three-fifths of the mass of the reactants ended up as waste. The BHC process, developed in the 1990s and recognised by a US Presidential Green Chemistry Challenge award in 1997, makes the same molecule in three catalytic steps with an atom economy of about 77%, rising higher still when the ethanoic acid by-product is recovered and reused. Fewer steps also means fewer solvents, fewer purifications and less energy.</p>
+
+<p>The general lesson is worth carrying into any question: the biggest green gains usually come from <em>redesigning the route</em>, not from squeezing a few more percent of yield out of the route you already have.</p>
+
+<h3>A case to compare: ethanoic acid</h3>
+
+<table>
+    <tr><th></th><th>Oxidation of naphtha</th><th>Methanol + CO</th></tr>
+    <tr><td><strong>Atom economy</strong></td><td>Low, with many other products</td><td>100%</td></tr>
+    <tr><td><strong>Temperature</strong></td><td>About 180 °C</td><td>150–200 °C</td></tr>
+    <tr><td><strong>Catalyst</strong></td><td>None</td><td>Rhodium or iridium compound</td></tr>
+    <tr><td><strong>Problem</strong></td><td>A lot of waste to separate</td><td>CO is toxic. The metal is rare and costly.</td></tr>
+</table>
+
+<p>The second route is greener because almost no mass is wasted. The rare metal is recovered and used again.</p>
+
+<h2>4. Using resources well</h2>
+
+<ul>
+    <li><strong>Heat exchangers</strong> pass hot products over cold reactants, so less fuel is needed.</li>
+    <li>An <strong>exothermic</strong> step can supply heat for an endothermic one.</li>
+    <li><strong>Unreacted</strong> gases can be recycled, as in the Haber process.</li>
+    <li><strong>Waste</strong> from one process can be the raw material for another.</li>
+    <li><strong>Recycling</strong> metals and plastics saves energy and raw materials.</li>
+</ul>
+
+<h2>5. Answering "discuss" and "evaluate" questions</h2>
+
+<ol>
+    <li>Use the <strong>data</strong> you are given. Quote numbers and compare them.</li>
+    <li>Give points <strong>for</strong> and <strong>against</strong>.</li>
+    <li>Cover more than one kind of effect: social, economic, environmental.</li>
+    <li>End with a <strong>conclusion</strong> that follows from your points.</li>
+</ol>
+
+<div class="exam-tip">"It is better for the environment" gets no marks. Say <strong>what</strong> changes and <strong>why</strong> it matters: "It works at 35 °C and not 300 °C, so less fuel is burned and less CO₂ is given out."</div>
+
+</div>
+</body>
+</html>

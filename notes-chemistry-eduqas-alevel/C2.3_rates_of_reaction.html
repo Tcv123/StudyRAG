@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C2.3 — Rates of Reaction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C2.3 Rates of Reaction</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to explain what changes the rate of a reaction, use a Boltzmann distribution, and describe ways to measure rate.</p>
+
+<div class="definition">
+    <strong>Rate of reaction</strong> is the change in concentration (or amount) of a reactant or product in a given time. A common unit is mol dm⁻³ s⁻¹.
+</div>
+
+<h3>Collision Theory</h3>
+
+<div class="definition">
+  <strong>Collision theory:</strong> For a reaction to occur, particles must collide with sufficient energy (equal to or greater than the activation energy, E<sub>a</sub>) and with the correct orientation.
+</div>
+
+<div class="definition">
+  <strong>Activation energy (E<sub>a</sub>):</strong> The minimum energy that colliding particles must have in order to react. It represents the energy barrier that must be overcome for bonds to break and new bonds to form.
+</div>
+
+<h3>Factors Affecting Rate</h3>
+
+<table>
+  <tr><th>Factor</th><th>Effect</th><th>Explanation</th></tr>
+  <tr><td>Concentration (or pressure for gases)</td><td>Increases rate</td><td>More particles per unit volume &rarr; more frequent collisions &rarr; more successful collisions per unit time</td></tr>
+  <tr><td>Temperature</td><td>Increases rate</td><td>Particles have greater kinetic energy &rarr; more frequent collisions AND a greater proportion of particles exceed E<sub>a</sub> (the latter is the dominant effect)</td></tr>
+  <tr><td>Surface area</td><td>Increases rate</td><td>More surface exposed to reactant particles &rarr; more frequent collisions</td></tr>
+  <tr><td>Catalyst</td><td>Increases rate</td><td>Provides an alternative reaction pathway with a lower activation energy</td></tr>
+</table>
+
+<h3>Maxwell-Boltzmann Distribution</h3>
+<p>The Maxwell-Boltzmann distribution shows the spread of molecular kinetic energies in a gas at a given temperature. Key features to remember:</p>
+<ul>
+  <li>The curve starts at the origin — no molecules have zero kinetic energy.</li>
+  <li>The peak represents the most probable energy (the energy possessed by the largest number of molecules).</li>
+  <li>The mean energy is slightly to the right of the peak.</li>
+  <li>The curve is asymmetric with a long tail to the right — there is no maximum energy.</li>
+  <li>The area under the curve represents the total number of molecules and is constant (it does not change with temperature or addition of catalyst).</li>
+  <li>The shaded area to the right of E<sub>a</sub> represents the number of molecules with sufficient energy to react.</li>
+</ul>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 320" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Maxwell-Boltzmann Distribution</text>
+  
+  <line x1="60" y1="45" x2="60" y2="270" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="60,45 56,55 64,55" fill="#1a1a2e"/>
+  <line x1="60" y1="270" x2="470" y2="270" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="470,270 460,266 460,274" fill="#1a1a2e"/>
+  <text x="30" y="160" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,30,160)">Number of molecules</text>
+  <text x="265" y="295" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Kinetic energy</text>
+  
+  <path d="M62,268 Q80,265 100,240 Q130,160 155,100 Q170,70 185,100 Q220,180 280,235 Q340,258 400,264 Q440,267 465,268" fill="none" stroke="#1a73e8" stroke-width="2.2"/>
+  
+  <path d="M62,268 Q85,264 110,252 Q150,220 180,190 Q210,160 230,155 Q260,152 290,170 Q330,200 370,230 Q410,252 445,262 Q460,266 465,268" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="6,3"/>
+  
+  <line x1="340" y1="50" x2="340" y2="270" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="345" y="62" font-family="system-ui" font-size="11" fill="#D97706" font-weight="bold">E&#8336;</text>
+  
+  <path d="M340,247 Q370,256 400,262 Q440,267 465,268 L340,268 Z" fill="#1a73e8" fill-opacity="0.1" stroke="none"/>
+  
+  <path d="M340,212 Q370,232 410,252 Q445,263 465,268 L340,268 Z" fill="#DC2626" fill-opacity="0.1" stroke="none"/>
+  
+  <line x1="90" y1="305" x2="120" y2="305" stroke="#1a73e8" stroke-width="2"/>
+  <text x="125" y="309" font-family="system-ui" font-size="11" fill="#1a73e8">Lower temperature (T&#8321;)</text>
+  <line x1="290" y1="305" x2="320" y2="305" stroke="#DC2626" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="325" y="309" font-family="system-ui" font-size="11" fill="#DC2626">Higher temperature (T&#8322;)</text>
+</svg>
+</div>
+
+<p><strong>Effect of temperature increase:</strong> The peak shifts right and becomes lower and broader (flatter). The total area stays the same. Significantly more molecules now have energy &ge; E<sub>a</sub>, so the rate increases. A 10 &deg;C rise in temperature approximately doubles the rate for many reactions.</p>
+
+<p><strong>Effect of a catalyst:</strong> A catalyst provides an alternative reaction pathway with a lower activation energy. The distribution curve stays the same (temperature hasn't changed), but the E<sub>a</sub> line moves to the left, so a greater proportion of molecules have sufficient energy to react, increasing the rate.</p>
+
+<p><strong>Real-world applications of catalysts:</strong></p>
+<ul>
+  <li><strong>Haber process:</strong> Iron catalyst in the synthesis of ammonia (N<sub>2</sub> + 3H<sub>2</sub> &#8652; 2NH<sub>3</sub>)</li>
+  <li><strong>Contact process:</strong> V<sub>2</sub>O<sub>5</sub> catalyst in the manufacture of sulfuric acid</li>
+  <li><strong>Catalytic converters:</strong> Platinum, palladium, and rhodium catalyse the conversion of CO and NO<sub>x</sub> to CO<sub>2</sub> and N<sub>2</sub> in car exhausts</li>
+  <li><strong>Biological enzymes:</strong> Highly specific biological catalysts that operate at body temperature</li>
+</ul>
+
+<div class="exam-tip">
+  When explaining why rate increases with temperature, do NOT just say "particles move faster and collide more often." The main reason is that a significantly greater proportion of molecules have energy &ge; E<sub>a</sub>, so a greater proportion of collisions are successful. The increase in collision frequency is a minor factor compared to the increase in successful collisions. Always refer to the Maxwell-Boltzmann distribution in your answer.
+</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 518 319" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Effect of Concentration on Rate of Reaction</text>
+  
+  <line x1="65" y1="42" x2="65" y2="260" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="65,42 61,52 69,52" fill="#1a1a2e"/>
+  <line x1="65" y1="260" x2="460" y2="260" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="460,260 450,256 450,264" fill="#1a1a2e"/>
+  <text x="32" y="155" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,32,155)">Volume of gas produced</text>
+  <text x="265" y="283" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Time</text>
+  
+  <path d="M67,258 Q100,250 140,200 Q180,140 220,100 Q270,72 320,65 Q370,62 420,62" fill="none" stroke="#DC2626" stroke-width="2.2"/>
+  <text x="425" y="58" font-family="system-ui" font-size="10" fill="#DC2626">High conc.</text>
+  
+  <path d="M67,258 Q110,250 160,215 Q210,170 260,135 Q310,108 360,98 Q400,94 440,93" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <text x="445" y="88" font-family="system-ui" font-size="10" fill="#D97706">Medium conc.</text>
+  
+  <path d="M67,258 Q120,252 180,230 Q240,200 300,175 Q350,158 400,150 Q430,147 450,146" fill="none" stroke="#1a73e8" stroke-width="2.2"/>
+  <text x="455" y="141" font-family="system-ui" font-size="10" fill="#1a73e8">Low conc.</text>
+  
+  <text x="130" y="300" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Steeper initial gradient</text>
+  <text x="130" y="310" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">= faster initial rate</text>
+  <text x="380" y="300" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Same final volume if same</text>
+  <text x="380" y="310" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">amount of limiting reagent</text>
+</svg>
+</div>
+
+<h3>Energy profiles</h3>
+
+<p>An energy profile shows the energy of the reactants, the products and the top of the barrier.</p>
+
+<ul>
+    <li><strong>Activation energy (forward)</strong> = top − reactants.</li>
+    <li><strong>Activation energy (reverse)</strong> = top − products.</li>
+    <li><strong>ΔH</strong> = forward Eₐ − reverse Eₐ.</li>
+</ul>
+
+<p>A catalyst lowers both activation energies by the same amount. ΔH does not change.</p>
+
+<h3>Catalysts</h3>
+
+<div class="definition">
+  <strong>Catalyst:</strong> A substance that increases the rate of a reaction by providing an <strong>alternative reaction pathway with a lower activation energy</strong>, without being consumed in the overall reaction. It is regenerated at the end.
+</div>
+
+<p>On a Boltzmann distribution, a catalyst is shown by a new, lower E<sub>a</sub> line to the left of the original. The distribution curve itself does <em>not</em> change. More molecules now have energy exceeding this lower activation energy, so the rate increases. On an enthalpy profile diagram, the catalyst produces a lower "hump" (activation energy) but the overall &Delta;H remains unchanged.</p>
+
+<p>Catalysts can be <strong>homogeneous</strong> (same phase as reactants, e.g. H<sup>+</sup> in esterification) or <strong>heterogeneous</strong> (different phase, e.g. iron in the Haber process, vanadium(V) oxide in the Contact process). Heterogeneous catalysts work by adsorbing reactant molecules onto their surface, weakening bonds and holding molecules in the correct orientation.</p>
+
+<h3>Why industry uses catalysts</h3>
+
+<ul>
+    <li>The reaction runs at a lower temperature and pressure, which saves energy and money.</li>
+    <li>Less fuel is burned, so less CO₂ is given out.</li>
+    <li>A catalyst can give more of the product that is wanted.</li>
+    <li><strong>Enzymes</strong> are biological catalysts. They work at room temperature and pressure, and they give very pure products.</li>
+</ul>
+
+<h2>1. Ways to measure rate</h2>
+
+<table>
+    <tr><th>What you measure</th><th>When it works</th><th>How</th></tr>
+    <tr><td><strong>Volume of gas</strong></td><td>A gas forms</td><td>Gas syringe, or over water in a burette</td></tr>
+    <tr><td><strong>Loss of mass</strong></td><td>A dense gas such as CO₂ escapes</td><td>Flask on a balance, with cotton wool in its neck</td></tr>
+    <tr><td><strong>Colour</strong></td><td>A coloured substance is made or used up</td><td>Colorimeter with the right filter</td></tr>
+    <tr><td><strong>Precipitate</strong></td><td>A solid forms</td><td>Time for a cross under the flask to disappear</td></tr>
+    <tr><td><strong>pH</strong></td><td>H⁺ or OH⁻ is used up</td><td>pH probe</td></tr>
+    <tr><td><strong>Pressure</strong></td><td>The number of moles of gas changes</td><td>Pressure sensor</td></tr>
+</table>
+
+<h3>Initial rate</h3>
+
+<p>Draw a <strong>tangent</strong> to the curve at t = 0. Its gradient is the <strong>initial rate</strong>. The curve is steepest here because the reactants are most concentrated. For a precipitate or a clock reaction, use <strong>1/time</strong> as a measure of the rate.</p>
+
+<h3>Iodine clock</h3>
+
+<ol>
+    <li>Mix hydrogen peroxide, acid, iodide ions, starch and a small fixed amount of sodium thiosulfate.</li>
+    <li>H₂O₂ + 2H⁺ + 2I⁻ → I₂ + 2H₂O makes iodine slowly.</li>
+    <li>Thiosulfate turns the iodine back into iodide at once: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻.</li>
+    <li>When the thiosulfate runs out, iodine stays, and the starch suddenly goes <strong>blue-black</strong>.</li>
+    <li>Time this. The shorter the time, the faster the reaction.</li>
+</ol>
+
+<p>Change one thing at a time, such as the concentration of iodide. Keep the total volume the same with water, and keep the temperature constant in a water bath.</p>
+
+<h3>Precipitation</h3>
+
+<p>Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O</p>
+
+<p>Sulfur makes the mixture cloudy. Look down through the flask and time how long it takes for a cross to disappear. Use the same flask, the same depth of liquid and the same cross each time. SO₂ is toxic, so use a fume cupboard or small amounts.</p>
+
+<div class="exam-tip">For temperature, the main reason is that <strong>many more molecules have at least the activation energy</strong>. More frequent collisions are only a small part of the effect.</div>
+
+</div>
+</body>
+</html>

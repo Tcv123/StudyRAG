@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI5.2 — Acid–Base Equilibria</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI5.2 Acid–Base Equilibria</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to calculate the pH of strong and weak acids, strong bases and buffers, explain how buffers work, use titration curves and explain the pH of salt solutions.</p>
+
+<h3>Bronsted-Lowry Theory</h3>
+
+<div class="definition">
+  <strong>Bronsted-Lowry acid:</strong> A proton (H<sup>+</sup>) donor.<br>
+  <strong>Bronsted-Lowry base:</strong> A proton (H<sup>+</sup>) acceptor.
+</div>
+
+<p><strong>Conjugate acid-base pairs:</strong> When an acid donates a proton, it forms its conjugate base. When a base accepts a proton, it forms its conjugate acid. For example:</p>
+<div class="equation">
+  CH<sub>3</sub>COOH + H<sub>2</sub>O &#8652; CH<sub>3</sub>COO<sup>-</sup> + H<sub>3</sub>O<sup>+</sup>
+</div>
+<p>CH<sub>3</sub>COOH/CH<sub>3</sub>COO<sup>-</sup> is one conjugate pair; H<sub>2</sub>O/H<sub>3</sub>O<sup>+</sup> is the other.</p>
+
+<p><strong>Strong acids</strong> (HCl, H<sub>2</sub>SO<sub>4</sub>, HNO<sub>3</sub>) fully dissociate in water — the equilibrium lies completely to the right. <strong>Weak acids</strong> (CH<sub>3</sub>COOH, H<sub>2</sub>CO<sub>3</sub>, HF) only partially dissociate — an equilibrium is established, with most molecules remaining undissociated.</p>
+
+<h3>pH and [H<sup>+</sup>] Calculations</h3>
+<div class="equation">
+  pH = -log<sub>10</sub>[H<sup>+</sup>] &nbsp;&nbsp;&nbsp; and &nbsp;&nbsp;&nbsp; [H<sup>+</sup>] = 10<sup>-pH</sup>
+</div>
+
+<p><strong>Strong acid pH:</strong> For a monobasic strong acid (e.g. HCl): [H<sup>+</sup>] = concentration of acid. For dibasic H<sub>2</sub>SO<sub>4</sub>: [H<sup>+</sup>] = 2 &times; concentration.</p>
+
+<p><strong>Strong base pH:</strong> Calculate [OH<sup>-</sup>] first, then use K<sub>w</sub>:</p>
+<div class="equation">
+  K<sub>w</sub> = [H<sup>+</sup>][OH<sup>-</sup>] = 1.00 &times; 10<sup>-14</sup> mol<sup>2</sup> dm<sup>-6</sup> at 298 K
+</div>
+<p>At 298 K: [H<sup>+</sup>] = K<sub>w</sub> / [OH<sup>-</sup>], then pH = -log[H<sup>+</sup>].</p>
+
+<p>K<sub>w</sub> increases with temperature because the dissociation of water is endothermic (&Delta;H = +57.1 kJ mol<sup>-1</sup>). At higher temperatures, [H<sup>+</sup>] and [OH<sup>-</sup>] both increase (K<sub>w</sub> is larger), so pH of pure water decreases below 7 — but the water is still neutral because [H<sup>+</sup>] = [OH<sup>-</sup>].</p>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> Calculate the pH of 0.050 mol dm<sup>-3</sup> NaOH at 298 K.<br><br>
+  [OH<sup>-</sup>] = 0.050 mol dm<sup>-3</sup> (strong base, fully dissociates)<br>
+  [H<sup>+</sup>] = K<sub>w</sub> / [OH<sup>-</sup>] = 1.00 &times; 10<sup>-14</sup> / 0.050 = 2.00 &times; 10<sup>-13</sup> mol dm<sup>-3</sup><br>
+  pH = -log(2.00 &times; 10<sup>-13</sup>) = <strong>12.70</strong>
+</div>
+
+<h3>The Acid Dissociation Constant K<sub>a</sub></h3>
+<p>For a weak acid HA:</p>
+<div class="equation">
+  HA(aq) &#8652; H<sup>+</sup>(aq) + A<sup>-</sup>(aq)
+</div>
+<div class="equation">
+  K<sub>a</sub> = [H<sup>+</sup>][A<sup>-</sup>] / [HA]
+</div>
+
+<p><strong>Assumptions for weak acid pH calculations:</strong></p>
+<ul>
+  <li>[H<sup>+</sup>] = [A<sup>-</sup>] (because virtually all H<sup>+</sup> comes from the weak acid, not from water).</li>
+  <li>[HA]<sub>equilibrium</sub> &approx; [HA]<sub>initial</sub> (very little of the acid has dissociated).</li>
+</ul>
+
+<p>Therefore:</p>
+<div class="equation">
+  K<sub>a</sub> &approx; [H<sup>+</sup>]<sup>2</sup> / [HA]<sub>initial</sub> &nbsp;&nbsp; so &nbsp;&nbsp; [H<sup>+</sup>] = &radic;(K<sub>a</sub> &times; [HA])
+</div>
+
+<div class="equation">
+  pK<sub>a</sub> = -log<sub>10</sub> K<sub>a</sub>
+</div>
+<p>A smaller K<sub>a</sub> (larger pK<sub>a</sub>) means a weaker acid — less dissociation.</p>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> Calculate the pH of 0.100 mol dm<sup>-3</sup> ethanoic acid (K<sub>a</sub> = 1.74 &times; 10<sup>-5</sup> mol dm<sup>-3</sup>).<br><br>
+  [H<sup>+</sup>] = &radic;(K<sub>a</sub> &times; [HA]) = &radic;(1.74 &times; 10<sup>-5</sup> &times; 0.100) = &radic;(1.74 &times; 10<sup>-6</sup>) = 1.32 &times; 10<sup>-3</sup> mol dm<sup>-3</sup><br>
+  pH = -log(1.32 &times; 10<sup>-3</sup>) = <strong>2.88</strong>
+</div>
+
+<h3>Buffer Solutions</h3>
+
+<div class="definition">
+  <strong>Buffer solution:</strong> A solution that resists changes in pH when small amounts of acid or base are added, or when diluted with water. It consists of a weak acid and its conjugate base (or a weak base and its conjugate acid) in roughly equal concentrations.
+</div>
+
+<p><strong>Making an acidic buffer:</strong></p>
+<ul>
+  <li>Mix a weak acid with its sodium/potassium salt (e.g. CH<sub>3</sub>COOH + CH<sub>3</sub>COONa).</li>
+  <li>Or partially neutralise a weak acid with a strong base (e.g. add NaOH to excess CH<sub>3</sub>COOH).</li>
+</ul>
+
+<p><strong>How a buffer works (using CH<sub>3</sub>COOH / CH<sub>3</sub>COO<sup>-</sup> as example):</strong></p>
+<ul>
+  <li><strong>If H<sup>+</sup> is added:</strong> The conjugate base (CH<sub>3</sub>COO<sup>-</sup>, present in large reserve) reacts with the added H<sup>+</sup>: CH<sub>3</sub>COO<sup>-</sup> + H<sup>+</sup> &#8594; CH<sub>3</sub>COOH. This removes the added H<sup>+</sup>, preventing pH from falling significantly.</li>
+  <li><strong>If OH<sup>-</sup> is added:</strong> The weak acid (CH<sub>3</sub>COOH, present in large reserve) reacts with the added OH<sup>-</sup>: CH<sub>3</sub>COOH + OH<sup>-</sup> &#8594; CH<sub>3</sub>COO<sup>-</sup> + H<sub>2</sub>O. This removes the added OH<sup>-</sup>, preventing pH from rising significantly.</li>
+</ul>
+
+<p><strong>Calculating buffer pH:</strong></p>
+<div class="equation">
+  [H<sup>+</sup>] = K<sub>a</sub> &times; [HA] / [A<sup>-</sup>]
+</div>
+<p>Since [HA] and [A<sup>-</sup>] are in the same volume of solution, you can use moles instead of concentrations.</p>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> A buffer is made by mixing 100 cm<sup>3</sup> of 0.200 mol dm<sup>-3</sup> CH<sub>3</sub>COOH with 50 cm<sup>3</sup> of 0.200 mol dm<sup>-3</sup> NaOH. Calculate its pH. (K<sub>a</sub> = 1.74 &times; 10<sup>-5</sup>)<br><br>
+  Moles CH<sub>3</sub>COOH = 0.100 &times; 0.200 = 0.0200 mol<br>
+  Moles NaOH = 0.050 &times; 0.200 = 0.0100 mol<br>
+  NaOH neutralises some acid: CH<sub>3</sub>COOH + NaOH &#8594; CH<sub>3</sub>COONa + H<sub>2</sub>O<br>
+  Moles CH<sub>3</sub>COOH remaining = 0.0200 - 0.0100 = 0.0100 mol<br>
+  Moles CH<sub>3</sub>COO<sup>-</sup> formed = 0.0100 mol<br>
+  [H<sup>+</sup>] = K<sub>a</sub> &times; [HA] / [A<sup>-</sup>] = 1.74 &times; 10<sup>-5</sup> &times; (0.0100 / 0.0100) = 1.74 &times; 10<sup>-5</sup><br>
+  pH = -log(1.74 &times; 10<sup>-5</sup>) = <strong>4.76</strong> (= pK<sub>a</sub>, because [HA] = [A<sup>-</sup>])
+</div>
+
+<p><strong>Biological importance of buffers:</strong> Blood is maintained at pH 7.4 by the carbonic acid/hydrogencarbonate buffer system (H<sub>2</sub>CO<sub>3</sub>/HCO<sub>3</sub><sup>-</sup>). Enzymes require specific pH ranges to function — even small changes can denature proteins. Buffer systems in the body prevent dangerous pH fluctuations.</p>
+
+<div class="exam-tip">
+  When explaining how a buffer works in exam questions, you MUST name the specific species that react (e.g. "the ethanoate ions react with the added H<sup>+</sup>" not just "the conjugate base"). Include the equation for each case (adding acid and adding base). Also state that the large reserves of both HA and A<sup>-</sup> are barely changed by the small addition.
+</div>
+
+<h3>Titration Curves and Indicators</h3>
+<p>The shape of a pH titration curve depends on the strengths of the acid and base used:</p>
+
+<table>
+  <tr><th>Combination</th><th>pH at equivalence point</th><th>Suitable indicator</th><th>Buffer region?</th></tr>
+  <tr><td>Strong acid + strong base</td><td>7</td><td>Any (phenolphthalein or methyl orange)</td><td>No</td></tr>
+  <tr><td>Strong acid + weak base</td><td>&lt; 7 (acidic salt formed)</td><td>Methyl orange (range 3.1-4.4)</td><td>After equivalence</td></tr>
+  <tr><td>Weak acid + strong base</td><td>&gt; 7 (basic salt formed)</td><td>Phenolphthalein (range 8.3-10)</td><td>Before equivalence</td></tr>
+  <tr><td>Weak acid + weak base</td><td>~7 (gradual change, no sharp endpoint)</td><td>No suitable indicator</td><td>Both sides</td></tr>
+</table>
+
+<p><strong>Key features of a weak acid / strong base titration curve:</strong></p>
+<ul>
+  <li>Initial pH is higher than a strong acid (weak acid only partially dissociates).</li>
+  <li>Buffer region before the equivalence point (mixture of weak acid and its conjugate base).</li>
+  <li>Half-equivalence point: pH = pK<sub>a</sub> (because [HA] = [A<sup>-</sup>], so K<sub>a</sub> = [H<sup>+</sup>]).</li>
+  <li>Equivalence point: pH > 7 (the salt formed is basic).</li>
+  <li>Use phenolphthalein as indicator (its colour change range includes the steep section of the curve).</li>
+</ul>
+
+<p>An indicator changes colour over a range of about 2 pH units. It must be chosen so that its colour change range falls within the steep (vertical) section of the titration curve, ensuring a sharp, precise endpoint.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 340" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">pH Titration Curves Comparison</text>
+  
+  <line x1="65" y1="42" x2="65" y2="275" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="65,42 61,52 69,52" fill="#1a1a2e"/>
+  <line x1="65" y1="275" x2="460" y2="275" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="32" y="160" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,32,160)">pH</text>
+  <text x="265" y="298" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Volume of base added (cm&#179;)</text>
+  
+  <text x="56" y="272" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">0</text>
+  <text x="56" y="157" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">7</text>
+  <line x1="62" y1="155" x2="460" y2="155" stroke="#cbd5e1" stroke-width="0.5" stroke-dasharray="3,3"/>
+  <text x="56" y="75" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">14</text>
+  
+  <path d="M67,253 Q150,250 230,245 Q255,240 265,220 Q272,195 275,155 Q278,115 282,100 Q290,82 310,76 Q380,70 450,67" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  
+  <path d="M67,220 Q120,200 170,192 Q220,188 250,183 Q265,170 275,125 Q278,105 285,92 Q300,80 340,75 Q400,72 450,67" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8,4"/>
+  
+  <circle cx="275" cy="155" r="4" fill="#1a73e8"/>
+  
+  <circle cx="275" cy="125" r="4" fill="#16A34A"/>
+  
+  <circle cx="170" cy="192" r="4" fill="#D97706"/>
+  <text x="180" y="210" font-family="system-ui" font-size="8" fill="#D97706">pH = pK&#8336;</text>
+  
+  <line x1="80" y1="315" x2="110" y2="315" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="115" y="319" font-family="system-ui" font-size="9" fill="#1a73e8">Strong acid + strong base (pH=7 at eq.)</text>
+  <line x1="300" y1="315" x2="330" y2="315" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8,4"/>
+  <text x="335" y="319" font-family="system-ui" font-size="9" fill="#16A34A">Weak acid + strong base (pH>7 at eq.)</text>
+</svg>
+</div>
+
+<h3>Which indicator?</h3>
+
+<table>
+    <tr><th>Titration</th><th>pH at the equivalence point</th><th>Indicator</th></tr>
+    <tr><td><strong>Strong acid, strong base</strong></td><td>7</td><td>Methyl orange or phenolphthalein</td></tr>
+    <tr><td><strong>Weak acid, strong base</strong></td><td>Above 7</td><td>Phenolphthalein</td></tr>
+    <tr><td><strong>Strong acid, weak base</strong></td><td>Below 7</td><td>Methyl orange</td></tr>
+    <tr><td><strong>Weak acid, weak base</strong></td><td>About 7</td><td>None works. Use a <strong>pH probe</strong>.</td></tr>
+</table>
+
+<p>For a weak acid with a weak base, the pH changes slowly with no steep part. So no indicator changes colour sharply.</p>
+
+<p>At <strong>half-neutralisation</strong> of a weak acid, [HA] = [A⁻], so <strong>pH = pKa</strong>. You can read pKa from the curve.</p>
+
+<h2>1. Salt hydrolysis: why some salts are not neutral</h2>
+
+<table>
+    <tr><th>Salt made from</th><th>Example</th><th>pH of solution</th><th>Why</th></tr>
+    <tr><td><strong>Strong acid, strong base</strong></td><td>NaCl</td><td>7</td><td>Neither ion reacts with water</td></tr>
+    <tr><td><strong>Strong acid, weak base</strong></td><td>NH₄Cl</td><td>Below 7</td><td>NH₄⁺ ⇌ NH₃ + H⁺</td></tr>
+    <tr><td><strong>Weak acid, strong base</strong></td><td>CH₃COONa</td><td>Above 7</td><td>CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻</td></tr>
+</table>
+
+<p>This also explains the pH at the equivalence point of each titration.</p>
+
+<h2>2. Why buffers matter</h2>
+
+<ul>
+    <li><strong>Blood</strong> is kept near pH 7.4 by hydrogencarbonate ions and carbonic acid.</li>
+    <li><strong>Enzymes</strong> in food and medicine making need a steady pH.</li>
+    <li><strong>Dyeing</strong> and <strong>shampoo</strong> need the right pH.</li>
+</ul>
+
+<p>A <strong>basic buffer</strong> is a weak base with its salt, such as NH₃ with NH₄Cl.</p>
+
+<div class="exam-tip">To explain a buffer, give <strong>both</strong> equations: what removes added H⁺, and what replaces H⁺ when OH⁻ is added. Then say that the ratio [HA] ÷ [A⁻] hardly changes.</div>
+
+</div>
+</body>
+</html>

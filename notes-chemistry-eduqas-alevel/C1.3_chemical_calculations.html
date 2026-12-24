@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C1.3 — Chemical Calculations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C1.3 Chemical Calculations</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to use relative masses, mass spectra, moles, gas volumes, solutions, titrations, yield, atom economy and errors.</p>
+
+<h2>1. Relative masses</h2>
+
+<ul>
+    <li><strong>Relative atomic mass, Aᵣ:</strong> the average mass of one atom of an element compared with 1/12 of the mass of one atom of carbon-12.</li>
+    <li><strong>Relative isotopic mass:</strong> the mass of one atom of an isotope compared with 1/12 of the mass of one atom of carbon-12.</li>
+    <li><strong>Relative formula mass, Mᵣ:</strong> the sum of the relative atomic masses in a formula.</li>
+</ul>
+
+<h3>Relative Atomic Mass and Mass Spectrometry</h3>
+
+<div class="definition">
+  <strong>Relative atomic mass (A<sub>r</sub>):</strong> The weighted mean mass of an atom of an element compared to 1/12 of the mass of a carbon-12 atom. It is a dimensionless quantity (no units) because it is a ratio.
+</div>
+
+<div class="equation">
+  A<sub>r</sub> = &Sigma;(isotopic mass &times; percentage abundance) / 100
+</div>
+
+<p>Relative atomic masses are determined using a <strong>mass spectrometer</strong>. The mass spectrum shows m/z values (mass-to-charge ratio) on the x-axis and relative abundance (or percentage abundance) on the y-axis. For elements, the spectrum reveals the isotopic composition. For molecules, the <strong>molecular ion peak (M<sup>+</sup>)</strong> gives the relative molecular mass, and fragmentation patterns provide structural information.</p>
+
+<p>The four stages of mass spectrometry are: (1) <strong>Ionisation</strong> &mdash; electrons are fired at the sample to knock off an electron, forming positive ions; (2) <strong>Acceleration</strong> &mdash; ions are accelerated by an electric field; (3) <strong>Deflection</strong> &mdash; ions are deflected by a magnetic field (lighter ions and higher-charged ions deflect more); (4) <strong>Detection</strong> &mdash; ions reaching the detector produce a signal proportional to abundance.</p>
+
+<div class="worked-example">
+  <strong>Worked Example &mdash; Calculating A<sub>r</sub> from a Mass Spectrum:</strong><br><br>
+  A mass spectrum of boron shows two peaks: m/z = 10 (abundance 20%) and m/z = 11 (abundance 80%).<br><br>
+  A<sub>r</sub> = (10 &times; 20 + 11 &times; 80) / 100 = (200 + 880) / 100 = <strong>10.8</strong><br><br>
+  This explains why boron's A<sub>r</sub> on the periodic table is 10.8, not a whole number.
+</div>
+
+<h3>The mass spectrum of chlorine</h3>
+
+<p>Chlorine has ³⁵Cl and ³⁷Cl in the ratio 3 : 1. The gas is made of Cl₂ molecules, so there are peaks for atoms and for molecules.</p>
+
+<table>
+    <tr><th>m/z</th><th>Ion</th><th>Relative height</th></tr>
+    <tr><td><strong>35, 37</strong></td><td>Cl⁺</td><td>3 : 1</td></tr>
+    <tr><td><strong>70</strong></td><td>(³⁵Cl–³⁵Cl)⁺</td><td>¾ × ¾ = 9/16</td></tr>
+    <tr><td><strong>72</strong></td><td>(³⁵Cl–³⁷Cl)⁺</td><td>2 × ¾ × ¼ = 6/16</td></tr>
+    <tr><td><strong>74</strong></td><td>(³⁷Cl–³⁷Cl)⁺</td><td>¼ × ¼ = 1/16</td></tr>
+</table>
+
+<p>So the molecular ion peaks are in the ratio <strong>9 : 6 : 1</strong>.</p>
+
+<h3>The Mole and Avogadro's Constant</h3>
+
+<div class="definition">
+  <strong>One mole:</strong> The amount of substance that contains 6.022 &times; 10<sup>23</sup> particles (Avogadro's constant, N<sub>A</sub>). This is the number of atoms in exactly 12 g of carbon-12.
+</div>
+
+<p>The mole allows chemists to count atoms and molecules by weighing them. Since atoms are far too small to count individually, we use the relationship between mass and amount in moles.</p>
+
+<div class="definition">
+  <strong>Relative atomic mass (A<sub>r</sub>):</strong> The weighted mean mass of an atom of an element relative to 1/12 of the mass of an atom of carbon-12.
+</div>
+
+<div class="definition">
+  <strong>Relative molecular mass (M<sub>r</sub>):</strong> The weighted mean mass of a molecule relative to 1/12 of the mass of an atom of carbon-12. Found by adding up the A<sub>r</sub> values of all atoms in the molecular formula.
+</div>
+
+<div class="definition">
+  <strong>Relative formula mass:</strong> Used for ionic compounds instead of M<sub>r</sub> (since ionic compounds don't contain discrete molecules). Calculated the same way from the formula unit.
+</div>
+
+<h3>Empirical and Molecular Formulae</h3>
+
+<div class="definition">
+  <strong>Empirical formula:</strong> The simplest whole number ratio of atoms of each element in a compound.
+</div>
+
+<div class="definition">
+  <strong>Molecular formula:</strong> The actual number of atoms of each element in one molecule of a compound. It is a whole number multiple of the empirical formula.
+</div>
+
+<p><strong>Method to find the empirical formula from percentage composition or masses:</strong></p>
+<ol>
+  <li>Divide each element's mass (or %) by its A<sub>r</sub> to find the moles of each element.</li>
+  <li>Divide all the mole values by the smallest value to get the simplest ratio.</li>
+  <li>If the ratios are not whole numbers, multiply them all by an appropriate integer (e.g. if you get 1:1.5, multiply by 2 to get 2:3).</li>
+</ol>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> A compound contains 40.0% C, 6.7% H, and 53.3% O by mass. Its M<sub>r</sub> = 180. Find the empirical and molecular formulae.<br><br>
+  C: 40.0/12.0 = 3.33 &nbsp;&nbsp; H: 6.7/1.0 = 6.7 &nbsp;&nbsp; O: 53.3/16.0 = 3.33<br>
+  Divide by smallest (3.33): C = 1, H = 2.01, O = 1<br>
+  Empirical formula = <strong>CH<sub>2</sub>O</strong> (empirical formula mass = 30)<br>
+  Molecular formula = (180/30) &times; CH<sub>2</sub>O = 6 &times; CH<sub>2</sub>O = <strong>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></strong> (glucose)
+</div>
+
+<h3>Moles and Gas Volumes</h3>
+<p>At room temperature and pressure (RTP: approximately 298 K and 101.3 kPa), one mole of any gas occupies approximately 24.0 dm<sup>3</sup> (24,000 cm<sup>3</sup>). This is the molar gas volume.</p>
+<div class="equation">
+  n = V / 24.0 &nbsp;&nbsp;(at RTP, V in dm<sup>3</sup>)
+</div>
+<p>At STP (273 K, 100 kPa), the molar volume is approximately 22.7 dm<sup>3</sup>.</p>
+
+<p>This relationship applies to all gases because, according to Avogadro's law, equal volumes of all gases at the same temperature and pressure contain the same number of molecules. The identity of the gas does not matter.</p>
+
+<h3>The Ideal Gas Equation</h3>
+<div class="equation">
+  pV = nRT
+</div>
+<p>Where p = pressure (Pa), V = volume (m<sup>3</sup>), n = moles, R = 8.314 J K<sup>-1</sup> mol<sup>-1</sup> (gas constant), T = temperature (K).</p>
+
+<p>An ideal gas is one that perfectly obeys pV = nRT at all temperatures and pressures. Real gases approximate to ideal behaviour at high temperatures and low pressures (when intermolecular forces are negligible and molecular volume is negligible compared to container volume).</p>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> Calculate the volume of 0.250 mol of an ideal gas at 50.0 &deg;C and 100 kPa.<br><br>
+  T = 50.0 + 273 = 323 K<br>
+  p = 100 &times; 1000 = 100,000 Pa<br>
+  V = nRT/p = (0.250 &times; 8.314 &times; 323) / 100,000 = 0.00671 m<sup>3</sup> = <strong>6.71 dm<sup>3</sup></strong>
+</div>
+
+<div class="exam-tip">
+  Unit conversions are critical for pV = nRT: 1 kPa = 1000 Pa; 1 dm<sup>3</sup> = 0.001 m<sup>3</sup> = 1 &times; 10<sup>-3</sup> m<sup>3</sup>; 1 cm<sup>3</sup> = 1 &times; 10<sup>-6</sup> m<sup>3</sup>. Temperature must be in Kelvin: K = &deg;C + 273. Always convert before substituting.
+</div>
+
+<h3>Moles in Solutions</h3>
+<div class="equation">
+  n = c &times; V
+</div>
+<p>Where n = moles, c = concentration (mol dm<sup>-3</sup>), V = volume (dm<sup>3</sup>). If V is in cm<sup>3</sup>, divide by 1000 first.</p>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> What volume of 0.150 mol dm<sup>-3</sup> HCl is needed to provide 0.00300 mol?<br><br>
+  V = n / c = 0.00300 / 0.150 = 0.0200 dm<sup>3</sup> = <strong>20.0 cm<sup>3</sup></strong>
+</div>
+
+<h3>Changing conditions for a gas</h3>
+
+<p>For a fixed amount of gas, p₁V₁/T₁ = p₂V₂/T₂, with temperature in <strong>kelvin</strong>.</p>
+
+<h2>2. Water of crystallisation</h2>
+
+<p>Some salts hold water in their crystals, such as CuSO₄·5H₂O. To find the amount:</p>
+
+<ol>
+    <li>Weigh the crystals, heat them, cool and weigh again. Repeat until the mass is <strong>constant</strong>.</li>
+    <li>Moles of water = mass lost ÷ 18.0. Moles of salt = mass left ÷ Mᵣ.</li>
+    <li>Divide both by the smaller number to get the ratio.</li>
+</ol>
+
+<h3>Titrations</h3>
+
+<div class="definition">
+  <strong>Titration:</strong> A quantitative technique used to determine the concentration of a solution by reacting it with a solution of known concentration until the equivalence point is reached. The equivalence point is the exact point where the moles of reactants are in the stoichiometric ratio.
+</div>
+
+<p>Standard procedure for an acid-base titration:</p>
+<ol>
+  <li>Rinse the burette with the solution it will contain (e.g. the acid) to prevent dilution. Fill and record the initial reading to 2 decimal places (e.g. 0.50 cm&sup3;, not 0.5).</li>
+  <li>Use a pipette (rinsed with the solution it will contain) to transfer a fixed volume (e.g. 25.0 cm&sup3;) of the other solution into a conical flask. The pipette should be allowed to drain freely &mdash; do not blow out the last drop.</li>
+  <li>Add 2&ndash;3 drops of a suitable indicator:
+    <ul>
+      <li><strong>Methyl orange:</strong> for strong acid + weak base (red in acid, yellow in alkali; endpoint is orange)</li>
+      <li><strong>Phenolphthalein:</strong> for weak acid + strong base (colourless in acid, pink in alkali)</li>
+      <li>For strong acid + strong base, either indicator works as the pH change at equivalence is very sharp</li>
+    </ul>
+  </li>
+  <li>Add the solution from the burette slowly, swirling the flask constantly for mixing, until the indicator changes colour permanently (lasting at least 30 seconds). Record the final burette reading.</li>
+  <li>Perform a rough titration first, then repeat to obtain at least two concordant results (within 0.10 cm&sup3; of each other).</li>
+  <li>Calculate the mean titre from concordant results only, discarding the rough and any anomalous values.</li>
+</ol>
+
+<div class="exam-tip">
+  The conical flask is rinsed with deionised water only (not with the solution), because adding extra solution would change the amount of substance present and alter the result. The pipette and burette are rinsed with their respective solutions to avoid dilution. A white tile is placed underneath the flask to help observe the colour change more clearly. These are common 1-mark points in practical questions.
+</div>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 340" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Titration Apparatus Setup</text>
+  
+  <rect x="60" y="290" width="120" height="8" rx="2" fill="#94a3b8"/>
+  <rect x="115" y="40" width="6" height="250" fill="#94a3b8"/>
+  
+  <rect x="121" y="55" width="40" height="5" fill="#94a3b8"/>
+  <rect x="155" y="50" width="8" height="15" rx="2" fill="#64748b"/>
+  
+  <rect x="156" y="60" width="12" height="180" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.2"/>
+  <line x1="162" y1="60" x2="162" y2="240" stroke="#1a73e8" stroke-width="0.5" stroke-dasharray="3,6"/>
+  
+  <line x1="168" y1="70" x2="173" y2="70" stroke="#1a1a2e" stroke-width="0.5"/>
+  <text x="175" y="73" font-family="system-ui" font-size="7" fill="#1a1a2e">0</text>
+  <line x1="168" y1="106" x2="173" y2="106" stroke="#1a1a2e" stroke-width="0.5"/>
+  <text x="175" y="109" font-family="system-ui" font-size="7" fill="#1a1a2e">10</text>
+  <line x1="168" y1="142" x2="173" y2="142" stroke="#1a1a2e" stroke-width="0.5"/>
+  <text x="175" y="145" font-family="system-ui" font-size="7" fill="#1a1a2e">25</text>
+  <line x1="168" y1="214" x2="173" y2="214" stroke="#1a1a2e" stroke-width="0.5"/>
+  <text x="175" y="217" font-family="system-ui" font-size="7" fill="#1a1a2e">50</text>
+  
+  <rect x="157" y="80" width="10" height="160" fill="#93c5fd" opacity="0.5"/>
+  
+  <rect x="155" y="238" width="14" height="6" rx="1" fill="#D97706"/>
+  <line x1="162" y1="244" x2="162" y2="260" stroke="#1a73e8" stroke-width="1.5"/>
+  
+  <polygon points="120,310 204,310 185,260 139,260" fill="#e0f2fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <rect x="148" y="252" width="28" height="10" rx="1" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+  
+  <polygon points="125,305 199,305 187,270 137,270" fill="#fef3c7" opacity="0.6"/>
+  
+  <rect x="105" y="310" width="114" height="6" rx="1" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8"/>
+  
+  <line x1="195" y1="150" x2="230" y2="130" stroke="#64748b" stroke-width="0.7"/>
+  <text x="232" y="133" font-family="system-ui" font-size="10" fill="#1a1a2e">Burette</text>
+  <text x="232" y="145" font-family="system-ui" font-size="9" fill="#64748b">(+/- 0.05 cm&#179;)</text>
+  <line x1="195" y1="242" x2="230" y2="240" stroke="#64748b" stroke-width="0.7"/>
+  <text x="232" y="243" font-family="system-ui" font-size="10" fill="#1a1a2e">Stopcock</text>
+  <line x1="205" y1="285" x2="260" y2="270" stroke="#64748b" stroke-width="0.7"/>
+  <text x="262" y="273" font-family="system-ui" font-size="10" fill="#1a1a2e">Conical flask</text>
+  <text x="262" y="285" font-family="system-ui" font-size="9" fill="#64748b">(swirl while adding)</text>
+  <line x1="162" y1="315" x2="262" y2="310" stroke="#64748b" stroke-width="0.7"/>
+  <text x="264" y="313" font-family="system-ui" font-size="10" fill="#1a1a2e">White tile</text>
+  
+  <circle cx="158" cy="288" r="2" fill="#DC2626" opacity="0.7"/>
+  <circle cx="166" cy="292" r="2" fill="#DC2626" opacity="0.7"/>
+  
+  <rect x="310" y="55" width="170" height="120" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="0.8"/>
+  <text x="395" y="72" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1e3a5f">Key Steps</text>
+  <text x="320" y="88" font-family="system-ui" font-size="9" fill="#1a1a2e">1. Rinse burette with acid</text>
+  <text x="320" y="101" font-family="system-ui" font-size="9" fill="#1a1a2e">2. Pipette 25.0 cm&#179; alkali</text>
+  <text x="320" y="114" font-family="system-ui" font-size="9" fill="#1a1a2e">3. Add indicator drops</text>
+  <text x="320" y="127" font-family="system-ui" font-size="9" fill="#1a1a2e">4. Add acid until colour</text>
+  <text x="327" y="139" font-family="system-ui" font-size="9" fill="#1a1a2e">change is permanent</text>
+  <text x="320" y="152" font-family="system-ui" font-size="9" fill="#1a1a2e">5. Record concordant titres</text>
+  <text x="320" y="168" font-family="system-ui" font-size="9" fill="#DC2626">6. Mean from concordant</text>
+</svg>
+</div>
+
+<div class="worked-example">
+  <strong>Worked Example &mdash; Titration Calculation:</strong><br><br>
+  25.0 cm&sup3; of 0.100 mol dm<sup>&minus;3</sup> NaOH was titrated against HCl of unknown concentration. The mean concordant titre was 22.50 cm&sup3;.<br><br>
+  <strong>Step 1:</strong> Moles of NaOH = c &times; V = 0.100 &times; (25.0/1000) = 2.50 &times; 10<sup>&minus;3</sup> mol<br>
+  <strong>Step 2:</strong> From the equation NaOH + HCl &rarr; NaCl + H<sub>2</sub>O, the ratio is 1:1, so moles of HCl = 2.50 &times; 10<sup>&minus;3</sup> mol<br>
+  <strong>Step 3:</strong> Concentration of HCl = n / V = 2.50 &times; 10<sup>&minus;3</sup> / (22.50/1000) = <strong>0.111 mol dm<sup>&minus;3</sup></strong> (3 s.f.)
+</div>
+
+<h3>Percentage Yield and Atom Economy</h3>
+
+<div class="equation">
+  Percentage yield = (actual yield / theoretical yield) &times; 100%
+</div>
+
+<p>Percentage yield is always less than 100% due to: incomplete reactions (equilibrium), side reactions producing unwanted by-products, practical losses during purification (e.g. filtration, distillation, transfer losses).</p>
+
+<div class="definition">
+  <strong>Atom economy:</strong> A measure of how much of the reactant atoms end up in the desired product.<br>
+  Atom economy = (M<sub>r</sub> of desired product / &Sigma; M<sub>r</sub> of all products) &times; 100%
+</div>
+
+<p>High atom economy means less waste, which is desirable for both economic and environmental reasons. This is a key principle of green chemistry.</p>
+
+<table>
+  <tr><th>Reaction type</th><th>Atom economy</th><th>Example</th></tr>
+  <tr><td>Addition</td><td>100%</td><td>Ethene + HBr &#8594; bromoethane</td></tr>
+  <tr><td>Substitution</td><td>&lt; 100%</td><td>CH<sub>4</sub> + Cl<sub>2</sub> &#8594; CH<sub>3</sub>Cl + HCl</td></tr>
+  <tr><td>Elimination</td><td>&lt; 100%</td><td>Ethanol &#8594; ethene + water</td></tr>
+</table>
+
+<div class="exam-tip">
+  Don't confuse percentage yield with atom economy. Yield depends on practical losses (how well you carried out the experiment); atom economy depends on the type of reaction and is calculated from the equation alone. A reaction can have 100% atom economy but low yield, or vice versa.
+</div>
+
+<h2>3. Errors in measurements</h2>
+
+<div class="definition">
+    <strong>Percentage error</strong> = (error in the measurement ÷ the measurement) × 100
+</div>
+
+<ul>
+    <li>A burette is read to ±0.05 cm³, and you take <strong>two</strong> readings for each titre. So the error in a titre is ±0.10 cm³. For 25.00 cm³ this is 0.40%.</li>
+    <li>A balance reading to ±0.01 g is used twice when you weigh by difference.</li>
+    <li>Larger titres or masses give a <strong>smaller</strong> percentage error.</li>
+    <li>Add up the percentage errors of each piece of apparatus to get the total.</li>
+</ul>
+
+<p>Give your answer to the number of <strong>significant figures</strong> of the least exact value in the question.</p>
+
+<div class="exam-tip">Do not round during a calculation. Keep the full number in your calculator and round only at the end.</div>
+
+</div>
+</body>
+</html>

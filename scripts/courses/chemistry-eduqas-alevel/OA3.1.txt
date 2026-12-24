@@ -1,0 +1,50 @@
+g What makes an amine a base? || The lone pair on nitrogen can accept H⁺ || The nitrogen atom gives away an H⁺ ion || The nitrogen atom has a positive charge || The carbon chain gives electrons to water
+g What type of amine is (CH₃)₂NH? || Secondary || Primary || Tertiary || Aromatic
+g What reduces nitrobenzene to phenylamine? || Tin and concentrated HCl || Nickel and concentrated HNO₃ || NaBH₄ in cold water || Acidified KMnO₄
+g What gas forms when ethylamine reacts with cold nitrous acid? || Nitrogen || Ammonia || Hydrogen || Nitrogen dioxide
+g At what temperature is benzenediazonium chloride made? || Below 10 °C || About 25 °C || About 50 °C || Above 100 °C
+g What is made when a diazonium salt couples with a phenol? || An azo dye || An amide || A nitrile || A polyester
+g What is a chromophore? || The part of a molecule that absorbs visible light || The part of a molecule that dissolves in water || A compound that speeds up a dye reaction || A sheet that separates coloured compounds
+g What group joins the two rings in an azo dye? || –N=N– || –NH–NH– || –C=N– || –CO–NH–
+g What is made when ethylamine reacts with ethanoyl chloride? || N-ethylethanamide || Ethyl ethanoate || Diethylamine || Ethanenitrile
+g Which chemical makes nitrous acid in the flask? || Sodium nitrite with dilute HCl || Sodium nitrate with dilute NaOH || Ammonia with nitric acid || Nitrogen with hot water
+g What does phenylamine form with hydrochloric acid? || Phenylammonium chloride || Chlorobenzene || Benzenediazonium chloride || Phenol
+a Why is benzenediazonium chloride kept cold? || It breaks down to phenol and nitrogen when warm || It turns to a solid and is lost when it is warm || It takes in oxygen and turns to nitrobenzene || It gives off chlorine gas when it is warm
+a What colour absorbs when a dye looks orange in white light? || Blue || Orange || Red || Yellow
+a What makes butylamine from butanenitrile? || LiAlH₄ in dry ether || HCl(aq) with heat || KCN in ethanol || NaOH(aq) with heat
+a What is needed to make mainly primary amine from a halogenoalkane? || A large excess of ammonia || A large excess of halogenoalkane || Dilute sulfuric acid || A temperature below 5 °C
+a What does phenylamine give with bromine water? || A white precipitate || A purple solution || A silver mirror || A yellow gas
+r Which list has the bases in order, weakest first? || Phenylamine, ammonia, ethylamine || Ammonia, phenylamine, ethylamine || Ethylamine, ammonia, phenylamine || Phenylamine, ethylamine, ammonia
+r Which test tells ethylamine from phenylamine? || Cold nitrous acid, then alkaline naphthalen-2-ol || Dilute hydrochloric acid at room temperature || Aqueous silver nitrate with dilute nitric acid || Sodium hydrogencarbonate solution, then limewater
+r Tin and HCl are used to make phenylamine. Why is NaOH added afterwards? || To free phenylamine from its salt || To oxidise the tin that is left || To cool the mixture before distilling || To make the diazonium ion stable
+r An azo dye is made from phenylamine and phenol. Which two groups does the dye have, apart from the rings? || –N=N– and –OH || –NH₂ and –OH || –N=N– and –NO₂ || –CONH– and –OH
+r Why is propylamine soluble in water but dodecylamine hardly soluble? || A long carbon chain cannot form hydrogen bonds with water || A long carbon chain makes the nitrogen lose its lone pair || Propylamine is ionic, but dodecylamine is covalent || Dodecylamine has no hydrogen atoms joined to nitrogen
+r 6.15 g of nitrobenzene (Mr 123) gives 3.72 g of phenylamine (Mr 93.0). What is the yield? || 80.0% || 60.5% || 75.6% || 45.7%
+wg 2 Give the reagents and temperature used to make benzenediazonium chloride from phenylamine. || Sodium nitrite and hydrochloric acid (1); Below 10 °C (0 to 5 °C) (1)
+wg 2 Name the two organic products when phenylamine is made from nitrobenzene in stages with tin and acid, then alkali. || Phenylammonium salt (1); Phenylamine (1)
+wr 6 Describe how an orange azo dye can be made from benzene. Give reagents and conditions for each stage and explain why the product is coloured. || Benzene with concentrated HNO₃ and H₂SO₄ at 50 °C gives nitrobenzene (1); Tin and concentrated HCl, then NaOH, gives phenylamine (1); Sodium nitrite and HCl below 10 °C gives benzenediazonium chloride (1); Couple with alkaline naphthalen-2-ol or phenol (1); The –N=N– group joins the delocalised rings (1); so the molecule absorbs blue light and looks orange (1)
+wr 6 Compare the base strengths of ammonia, ethylamine and phenylamine, and compare how the two amines react with cold nitrous acid. || Base strength depends on how available the N lone pair is (1); Ethyl group pushes electrons to N, so ethylamine is stronger than ammonia (1); In phenylamine the lone pair is delocalised into the ring, so it is weaker (1); Ethylamine gives ethanol and nitrogen gas, so it fizzes (1); Phenylamine gives a diazonium salt (1); which is stable below 10 °C and couples to make azo dyes (1)
+c How is a primary amine made from a halogenoalkane? ~~ Heat with excess ammonia in ethanol in a sealed tube.
+c How is a primary amine made from a nitrile? ~~ Reduce it with LiAlH₄ in dry ether.
+c How is phenylamine made from nitrobenzene? ~~ Heat with tin and concentrated HCl, then add NaOH to free the amine.
+c Why is ethylamine a stronger base than ammonia? ~~ The ethyl group pushes electrons to N, so its lone pair accepts H⁺ more easily.
+c Why is phenylamine a weaker base than ammonia? ~~ The lone pair on N is partly delocalised into the ring, so it is less available.
+c What is ethanoylation of an amine? ~~ Reaction with ethanoyl chloride. It gives an N-substituted amide and HCl.
+c What does a primary aliphatic amine do with cold nitrous acid? ~~ It fizzes, giving nitrogen and an alcohol.
+c What does phenylamine do with cold nitrous acid? ~~ It forms benzenediazonium chloride, which is stable below 10 °C.
+c What happens when benzenediazonium chloride is warmed? ~~ It gives phenol and nitrogen gas.
+c What is a coupling reaction? ~~ A diazonium ion joins to a phenol or aromatic amine to give an azo dye with –N=N–.
+c Why are azo dyes coloured? ~~ –N=N– links the delocalised rings. The molecule absorbs some visible light, and you see the colours that are left.
+c What is a chromophore? ~~ The group in a molecule that causes its colour, such as –N=N–.
+c How can you tell what colour a dye absorbs? ~~ It absorbs the colour opposite to the one you see. An orange dye absorbs blue.
+c What conditions are used for coupling with naphthalen-2-ol? ~~ Dissolve it in NaOH(aq), keep it cold, then add the diazonium salt. A red-orange solid forms.
+c What is the equation for ethylamine with hydrochloric acid? ~~ C₂H₅NH₂ + HCl → C₂H₅NH₃⁺Cl⁻
+c How is an amine freed from its salt? ~~ Add a strong alkali such as NaOH.
+c Why can an amine smell be removed with vinegar? ~~ Amines are bases, so an acid turns them into salts that do not evaporate.
+c What are primary, secondary and tertiary amines? ~~ Nitrogen joined to one, two or three carbon groups.
+c How does an amine act as a nucleophile? ~~ The lone pair on nitrogen attacks a δ+ carbon, such as in a halogenoalkane or acid chloride.
+a What is made when bromoethane reacts with too little ammonia? || A mixture of amines and a salt || Only ethylamine as a pure liquid || Ethanenitrile and hydrogen || Ethanamide and hydrogen bromide
+wa 4 Explain why ethylamine is a stronger base than ammonia but phenylamine is a weaker one. || A base accepts H⁺ using the lone pair on nitrogen (1); The ethyl group pushes electrons towards N (1); so its lone pair is more available than in ammonia (1); In phenylamine the lone pair is partly delocalised into the ring, so it is less available (1)
+wa 4 A student makes an azo dye. Explain why the temperature is kept between 0 and 10 °C, and why the naphthalen-2-ol is dissolved in alkali. || Above 10 °C the diazonium salt breaks down (1); to phenol and nitrogen (1); Alkali turns naphthalen-2-ol into its ion, which dissolves (1); The ion has a higher electron density, so it couples faster (1)
+p 6 Describe Describe how an orange or red azo dye can be made in the laboratory starting from nitrobenzene. Give the reagents and conditions for each step and name the intermediate compounds. || Reduce nitrobenzene by heating with tin and concentrated hydrochloric acid; Add sodium hydroxide to release phenylamine; Make nitrous acid from sodium nitrite and dilute hydrochloric acid; React phenylamine with it below 10 °C to give benzenediazonium chloride; Add the cold solution to an alkaline solution of a phenol such as naphthalen-2-ol; A coloured azo compound with an –N=N– group forms straight away
+p 6 Explain Put ammonia, ethylamine and phenylamine in order of increasing base strength, and explain the order. || Amines and ammonia are bases because the lone pair on nitrogen can accept a proton; The order is phenylamine, ammonia, ethylamine; The ethyl group releases electrons towards the nitrogen; So the lone pair of ethylamine is more available than that of ammonia; In phenylamine the nitrogen lone pair is partly delocalised into the benzene ring; So it is less available to accept a proton and phenylamine is the weakest base

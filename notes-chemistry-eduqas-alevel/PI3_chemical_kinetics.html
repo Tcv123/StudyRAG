@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI3 — Chemical Kinetics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI3 Chemical Kinetics</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to follow a reaction, find orders and rate equations, link them to a mechanism and use the Arrhenius equation. The ideas in C2.3 are needed here too.</p>
+
+<h2>1. Following a reaction</h2>
+
+<h3>Sampling and quenching</h3>
+
+<ol>
+    <li>Start the reaction at a constant temperature, and start a clock.</li>
+    <li>Take a small sample at set times.</li>
+    <li><strong>Quench</strong> each sample to stop the reaction. Cool it in ice, dilute it with a lot of cold water, or neutralise an acid catalyst.</li>
+    <li>Titrate the sample to find the concentration of one substance.</li>
+    <li>Plot concentration against time.</li>
+</ol>
+
+<p>For iodine and propanone with an acid catalyst, sodium hydrogencarbonate quenches the reaction by removing the acid. The iodine left is titrated with thiosulfate.</p>
+
+<p>If a substance is coloured, use a <strong>colorimeter</strong>. No samples are needed.</p>
+
+<h3>Rate Equations and Orders</h3>
+
+<div class="definition">
+  <strong>Rate equation:</strong> An experimentally determined expression that relates the rate of a reaction to the concentrations of reactants raised to certain powers (orders). For a reaction A + B &rarr; products: <strong>Rate = k[A]<sup>m</sup>[B]<sup>n</sup></strong>, where m and n are the orders with respect to A and B, and k is the rate constant. The rate equation can only be determined from experimental data, <em>not</em> from the balanced equation.
+</div>
+
+<div class="definition">
+  <strong>Order of reaction:</strong> The power to which the concentration of a reactant is raised in the rate equation. The <strong>overall order</strong> is the sum of the individual orders (m + n). Orders are always small whole numbers (0, 1, or 2) at A-level.
+</div>
+
+<ul>
+  <li><strong>Zero order:</strong> Changing the concentration has no effect on rate. Rate vs [A] graph is a horizontal line. Concentration-time graph is a straight line with negative gradient.</li>
+  <li><strong>First order:</strong> Rate is directly proportional to concentration. Rate vs [A] gives a straight line through the origin. The concentration-time graph shows <strong>exponential decay with a constant half-life</strong> &mdash; this is the key test for first order.</li>
+  <li><strong>Second order:</strong> Rate is proportional to concentration squared. Rate vs [A] gives an upward curve; Rate vs [A]<sup>2</sup> gives a straight line through the origin. Half-life increases as reaction proceeds.</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 300" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Rate vs Concentration Graphs (Determining Order)</text>
+  
+  <g transform="translate(25,45)">
+    <text x="65" y="8" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Zero Order</text>
+    <line x1="20" y1="140" x2="120" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+    <line x1="20" y1="140" x2="20" y2="25" stroke="#1a1a2e" stroke-width="1"/>
+    <text x="70" y="155" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e">[A]</text>
+    <text x="12" y="85" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e" transform="rotate(-90,12,85)">Rate</text>
+    <line x1="25" y1="60" x2="115" y2="60" stroke="#1a73e8" stroke-width="2"/>
+    <text x="70" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">Rate independent</text>
+    <text x="70" y="186" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">of [A]</text>
+  </g>
+  
+  <g transform="translate(175,45)">
+    <text x="65" y="8" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">First Order</text>
+    <line x1="20" y1="140" x2="120" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+    <line x1="20" y1="140" x2="20" y2="25" stroke="#1a1a2e" stroke-width="1"/>
+    <text x="70" y="155" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e">[A]</text>
+    <text x="12" y="85" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e" transform="rotate(-90,12,85)">Rate</text>
+    <line x1="20" y1="140" x2="115" y2="40" stroke="#16A34A" stroke-width="2"/>
+    <text x="70" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">Rate &prop; [A]</text>
+    <text x="70" y="186" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">straight line</text>
+  </g>
+  
+  <g transform="translate(325,45)">
+    <text x="65" y="8" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Second Order</text>
+    <line x1="20" y1="140" x2="120" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+    <line x1="20" y1="140" x2="20" y2="25" stroke="#1a1a2e" stroke-width="1"/>
+    <text x="70" y="155" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e">[A]</text>
+    <text x="12" y="85" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e" transform="rotate(-90,12,85)">Rate</text>
+    <path d="M20,140 Q60,135 80,100 Q95,70 115,35" fill="none" stroke="#DC2626" stroke-width="2"/>
+    <text x="70" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">Rate &prop; [A]&sup2;</text>
+    <text x="70" y="186" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">upward curve</text>
+  </g>
+  
+  <rect x="50" y="250" width="400" height="38" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="0.8"/>
+  <text x="250" y="266" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1e3a5f">If doubling [A]: no effect = zero order | doubles rate = first | quadruples rate = second</text>
+  <text x="250" y="280" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1e3a5f">First order also identified by constant half-life on [A] vs time graph</text>
+</svg>
+</div>
+
+<h3>Determining Orders from Experimental Data</h3>
+
+<p>The <strong>initial rates method</strong> uses data from experiments where the initial concentration of one reactant is varied while others are held constant. Compare pairs of experiments to see how changing the concentration of one reactant affects the initial rate.</p>
+
+<div class="worked-example">
+  <strong>Worked Example &mdash; Rate Equation from Initial Rates:</strong><br><br>
+  Nitrogen monoxide, the intermediate in nitric acid manufacture, is reduced by hydrogen:<br>
+  2NO(g) + 2H<sub>2</sub>(g) &rarr; N<sub>2</sub>(g) + 2H<sub>2</sub>O(g)<br><br>
+  <table style="margin-top:8px;">
+    <tr><th>Experiment</th><th>[NO] / mol dm<sup>&minus;3</sup></th><th>[H<sub>2</sub>] / mol dm<sup>&minus;3</sup></th><th>Initial rate / mol dm<sup>&minus;3</sup> s<sup>&minus;1</sup></th></tr>
+    <tr><td>1</td><td>0.10</td><td>0.10</td><td>1.2 &times; 10<sup>&minus;4</sup></td></tr>
+    <tr><td>2</td><td>0.20</td><td>0.10</td><td>4.8 &times; 10<sup>&minus;4</sup></td></tr>
+    <tr><td>3</td><td>0.10</td><td>0.20</td><td>2.4 &times; 10<sup>&minus;4</sup></td></tr>
+  </table>
+  <strong>Order with respect to NO:</strong> compare 1 and 2. [H<sub>2</sub>] is unchanged; [NO] doubles and the rate goes up by 4.8/1.2 = 4 = 2<sup>2</sup>. <strong>Second order.</strong><br><br>
+  <strong>Order with respect to H<sub>2</sub>:</strong> compare 1 and 3. [NO] is unchanged; [H<sub>2</sub>] doubles and the rate goes up by 2.4/1.2 = 2 = 2<sup>1</sup>. <strong>First order.</strong><br><br>
+  <strong>Rate equation:</strong> rate = k[NO]<sup>2</sup>[H<sub>2</sub>], overall order 3.<br><br>
+  <strong>Rate constant:</strong> substitute experiment 1.<br>
+  k = rate / ([NO]<sup>2</sup>[H<sub>2</sub>]) = 1.2 &times; 10<sup>&minus;4</sup> / (0.10<sup>2</sup> &times; 0.10) = 1.2 &times; 10<sup>&minus;4</sup> / 1.0 &times; 10<sup>&minus;3</sup><br>
+  k = <strong>0.12 mol<sup>&minus;2</sup> dm<sup>6</sup> s<sup>&minus;1</sup></strong>
+</div>
+
+<h3>The Rate Constant (k) and its Units</h3>
+<p>Units of k depend on the overall order of the reaction:</p>
+<table>
+  <tr><th>Overall order</th><th>Units of k</th><th>Derivation</th></tr>
+  <tr><td>0</td><td>mol dm<sup>-3</sup> s<sup>-1</sup></td><td>Rate / 1</td></tr>
+  <tr><td>1</td><td>s<sup>-1</sup></td><td>Rate / [A]</td></tr>
+  <tr><td>2</td><td>dm<sup>3</sup> mol<sup>-1</sup> s<sup>-1</sup></td><td>Rate / [A]<sup>2</sup></td></tr>
+  <tr><td>3</td><td>dm<sup>6</sup> mol<sup>-2</sup> s<sup>-1</sup></td><td>Rate / [A]<sup>3</sup></td></tr>
+</table>
+
+<p>The value of k increases with temperature because at higher temperature, a greater proportion of collisions are successful. The relationship is quantified by the Arrhenius equation.</p>
+
+<h2>2. Practical: the order for iodide ions</h2>
+
+<p>H₂O₂ + 2H⁺ + 2I⁻ → I₂ + 2H₂O</p>
+
+<ol>
+    <li>Use an <strong>iodine clock</strong> with a fixed small amount of thiosulfate, and starch.</li>
+    <li>Change the volume of KI solution. Add water to keep the total volume the same.</li>
+    <li>Keep the hydrogen peroxide, acid and temperature the same.</li>
+    <li>Time how long it takes to go blue-black. Rate is proportional to 1/time.</li>
+    <li>Plot 1/time against [I⁻]. A straight line through the origin shows <strong>first order</strong>.</li>
+</ol>
+
+<h3>Rate-Determining Step</h3>
+
+<div class="definition">
+  <strong>Rate-determining step (RDS):</strong> The slowest step in a multi-step reaction mechanism. It acts as a bottleneck and controls the overall rate of reaction.
+</div>
+
+<p>The species that appear in the rate equation are those that appear in or before the rate-determining step. The molecularity of the RDS corresponds to the rate equation:</p>
+<ul>
+  <li>If Rate = k[A][B], the RDS involves one molecule of A and one molecule of B (bimolecular).</li>
+  <li>If Rate = k[A]<sup>2</sup>, the RDS involves two molecules of A.</li>
+  <li>If Rate = k[A] (and B is also a reactant), then B is not involved in or before the RDS — it must be involved in a fast step after the RDS.</li>
+</ul>
+
+<p><strong>Example — SN1 reaction:</strong> The hydrolysis of tertiary halogenoalkanes has Rate = k[RX]. This tells us the RDS only involves the halogenoalkane, consistent with the slow heterolytic fission of the C-X bond (step 1), followed by fast nucleophilic attack (step 2).</p>
+
+<div class="exam-tip">
+  If asked to propose a mechanism consistent with a rate equation, check that the species and their stoichiometry in the RDS match the rate equation exactly. Species absent from the rate equation must appear in steps after the RDS.
+</div>
+
+<h3>Halogenoalkanes and mechanism</h3>
+
+<p>The hydrolysis of 2-bromo-2-methylpropane has rate = k[(CH₃)₃CBr]. OH⁻ is zero order, so it is <strong>not</strong> in the slow step. The slow step is the C–Br bond breaking to give a carbocation. Then OH⁻ joins quickly.</p>
+
+<p>The hydrolysis of 1-bromobutane has rate = k[C₄H₉Br][OH⁻]. Both are in the slow step.</p>
+
+<h3>The Arrhenius Equation</h3>
+<div class="equation">
+  k = Ae<sup>-E<sub>a</sub>/RT</sup>
+</div>
+<p>Where k = rate constant, A = the pre-exponential factor (Arrhenius constant, related to collision frequency and orientation), E<sub>a</sub> = activation energy (J mol<sup>-1</sup>), R = 8.314 J K<sup>-1</sup> mol<sup>-1</sup>, T = temperature (K).</p>
+
+<p>The exponential term e<sup>-E<sub>a</sub>/RT</sup> represents the fraction of molecules with energy greater than E<sub>a</sub>. As T increases, E<sub>a</sub>/RT decreases, so e<sup>-E<sub>a</sub>/RT</sup> increases, meaning k increases.</p>
+
+<p>Taking the natural logarithm gives a linear form:</p>
+<div class="equation">
+  ln k = ln A - E<sub>a</sub> / RT
+</div>
+<p>This has the form y = mx + c. A graph of ln k (y-axis) against 1/T (x-axis) gives a straight line with:</p>
+<ul>
+  <li>Gradient = -E<sub>a</sub>/R</li>
+  <li>y-intercept = ln A</li>
+</ul>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> From an Arrhenius plot, the gradient is found to be -1.25 &times; 10<sup>4</sup> K. Calculate E<sub>a</sub>.<br><br>
+  Gradient = -E<sub>a</sub>/R<br>
+  E<sub>a</sub> = -gradient &times; R = -(-1.25 &times; 10<sup>4</sup>) &times; 8.314 = 103,925 J mol<sup>-1</sup> = <strong>104 kJ mol<sup>-1</sup></strong>
+</div>
+
+<div class="exam-tip">
+  To calculate E<sub>a</sub> from an Arrhenius plot: gradient = -E<sub>a</sub>/R, so E<sub>a</sub> = -gradient &times; R. Use R = 8.314 J K<sup>-1</sup> mol<sup>-1</sup>. The answer will be in J mol<sup>-1</sup>; divide by 1000 to convert to kJ mol<sup>-1</sup>. When calculating the gradient, take two points far apart on the best-fit line (not data points).
+</div>
+
+<div class="exam-tip">In the Arrhenius equation, use <strong>R = 8.31 J K⁻¹ mol⁻¹</strong>, T in <strong>kelvin</strong>, and Eₐ in <strong>J mol⁻¹</strong>. Divide by 1000 at the end to give kJ mol⁻¹.</div>
+
+</div>
+</body>
+</html>

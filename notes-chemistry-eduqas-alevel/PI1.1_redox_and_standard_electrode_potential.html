@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI1.1 — Redox and Standard Electrode Potential</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI1.1 Redox and Standard Electrode Potential</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to describe half-cells and cells, use standard electrode potentials to find an EMF and predict whether a reaction is feasible, and know about fuel cells.</p>
+
+<h3>Standard Electrode Potential</h3>
+
+<div class="definition">
+  <strong>Standard electrode potential (E&deg;):</strong> The EMF (electromotive force) of a half-cell connected to a standard hydrogen electrode under standard conditions: 298 K, 100 kPa, 1.00 mol dm<sup>-3</sup> solutions of all aqueous species.
+</div>
+
+<p>The <strong>standard hydrogen electrode (SHE)</strong> is assigned a potential of exactly 0.00 V. It consists of hydrogen gas at 100 kPa bubbled over a platinum electrode in 1.00 mol dm<sup>-3</sup> H<sup>+</sup>(aq). The half-equation is: 2H<sup>+</sup>(aq) + 2e<sup>-</sup> &#8652; H<sub>2</sub>(g) &nbsp; E&deg; = 0.00 V.</p>
+
+<p><strong>More negative E&deg;</strong> = stronger reducing agent (greater tendency to lose electrons / be oxidised).<br>
+<strong>More positive E&deg;</strong> = stronger oxidising agent (greater tendency to gain electrons / be reduced).</p>
+
+<p><strong>Common standard electrode potentials:</strong></p>
+<table>
+  <tr><th>Half-equation</th><th>E&deg; / V</th></tr>
+  <tr><td>Li<sup>+</sup>(aq) + e<sup>-</sup> &#8652; Li(s)</td><td>-3.04</td></tr>
+  <tr><td>Zn<sup>2+</sup>(aq) + 2e<sup>-</sup> &#8652; Zn(s)</td><td>-0.76</td></tr>
+  <tr><td>Fe<sup>2+</sup>(aq) + 2e<sup>-</sup> &#8652; Fe(s)</td><td>-0.44</td></tr>
+  <tr><td>2H<sup>+</sup>(aq) + 2e<sup>-</sup> &#8652; H<sub>2</sub>(g)</td><td>0.00</td></tr>
+  <tr><td>Cu<sup>2+</sup>(aq) + 2e<sup>-</sup> &#8652; Cu(s)</td><td>+0.34</td></tr>
+  <tr><td>Ag<sup>+</sup>(aq) + e<sup>-</sup> &#8652; Ag(s)</td><td>+0.80</td></tr>
+  <tr><td>MnO<sub>4</sub><sup>-</sup>(aq) + 8H<sup>+</sup>(aq) + 5e<sup>-</sup> &#8652; Mn<sup>2+</sup>(aq) + 4H<sub>2</sub>O(l)</td><td>+1.51</td></tr>
+</table>
+
+<h3>Three kinds of half-cell</h3>
+
+<table>
+    <tr><th>Type</th><th>Example</th><th>Electrode</th></tr>
+    <tr><td><strong>Metal in its ions</strong></td><td>Zn in Zn²⁺(aq)</td><td>The metal itself</td></tr>
+    <tr><td><strong>Gas and its ions</strong></td><td>H₂ and H⁺(aq), Cl₂ and Cl⁻(aq)</td><td>Platinum</td></tr>
+    <tr><td><strong>Two ions of one element</strong></td><td>Fe³⁺(aq) and Fe²⁺(aq)</td><td>Platinum</td></tr>
+</table>
+
+<p>Platinum is used because it conducts but does not react. For two ions, both must be 1 mol dm⁻³.</p>
+
+<h3>Electrochemical Cells</h3>
+<p>An electrochemical cell consists of two half-cells connected by a wire (external circuit) and a salt bridge. The cell EMF is calculated as:</p>
+<div class="equation">
+  E<sub>cell</sub> = E&deg;(cathode, more positive) - E&deg;(anode, more negative)
+</div>
+
+<p>The more positive half-cell is the <strong>cathode</strong> (positive terminal, where reduction occurs). The more negative half-cell is the <strong>anode</strong> (negative terminal, where oxidation occurs). Electrons flow from the anode to the cathode through the external circuit.</p>
+
+<p>The <strong>salt bridge</strong> completes the circuit by allowing ions to flow between the half-cells, maintaining electrical neutrality. It is typically a strip of filter paper soaked in a saturated solution of KNO<sub>3</sub> (which doesn't react with the half-cell solutions).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 340" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Electrochemical Cell: Zn | Cu</text>
+  
+  <circle cx="260" cy="62" r="22" fill="#fff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="260" y="67" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">V</text>
+  
+  <line x1="238" y1="62" x2="120" y2="62" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="120" y1="62" x2="120" y2="140" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="282" y1="62" x2="400" y2="62" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="400" y1="62" x2="400" y2="140" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <text x="260" y="48" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">e&#8315; flow &#8594;</text>
+  <line x1="195" y1="55" x2="230" y2="55" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="230,55 224,52 224,58" fill="#D97706"/>
+  
+  <rect x="55" y="140" width="130" height="140" rx="4" fill="#e0f2fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="120" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">Zn²⁺(aq)</text>
+  <text x="120" y="175" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">1.00 mol dm⁻³</text>
+  <rect x="112" y="120" width="16" height="120" rx="2" fill="#94a3b8" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="120" y="305" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Anode (-)</text>
+  <text x="120" y="320" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">E&deg; = -0.76 V</text>
+  <text x="120" y="333" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Zn &#8594; Zn²⁺ + 2e⁻</text>
+  
+  <rect x="335" y="140" width="130" height="140" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="400" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">Cu²⁺(aq)</text>
+  <text x="400" y="175" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">1.00 mol dm⁻³</text>
+  <rect x="392" y="120" width="16" height="120" rx="2" fill="#c2732e" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="400" y="305" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">Cathode (+)</text>
+  <text x="400" y="320" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">E&deg; = +0.34 V</text>
+  <text x="400" y="333" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Cu²⁺ + 2e⁻ &#8594; Cu</text>
+  
+  <path d="M175,170 Q180,130 260,130 Q340,130 345,170" fill="none" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+  <text x="260" y="120" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Salt bridge</text>
+  <text x="260" y="108" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">(KNO₃ in agar)</text>
+</svg>
+</div>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> Calculate E<sub>cell</sub> for the Zn/Cu cell above.<br><br>
+  E<sub>cell</sub> = E&deg;(cathode) - E&deg;(anode) = (+0.34) - (-0.76) = <strong>+1.10 V</strong>
+</div>
+
+<h3>Setting up a cell in the laboratory</h3>
+
+<ol>
+    <li>Clean each metal strip with emery paper and place it in a 1 mol dm⁻³ solution of its ions.</li>
+    <li>Join the solutions with a <strong>salt bridge</strong>: filter paper soaked in potassium nitrate solution.</li>
+    <li>Connect the metals to a <strong>high-resistance voltmeter</strong>. Almost no current flows, so the concentrations stay the same.</li>
+    <li>Record the EMF, and note which metal is the negative electrode.</li>
+</ol>
+
+<h3>Feasibility of Reactions from Electrode Potentials</h3>
+<p>A reaction is thermodynamically feasible if E<sub>cell</sub> is positive. To predict whether a redox reaction will occur:</p>
+<ol>
+  <li>Identify the two relevant half-equations from the data.</li>
+  <li>The half-cell with the more positive E&deg; undergoes reduction (the forward reaction).</li>
+  <li>The half-cell with the more negative E&deg; undergoes oxidation (the reverse reaction).</li>
+  <li>Calculate E<sub>cell</sub> = E&deg;(reduction) - E&deg;(oxidation). If positive, the reaction is feasible.</li>
+</ol>
+
+<p><strong>Limitations of electrode potential predictions:</strong></p>
+<ul>
+  <li>A positive E<sub>cell</sub> only indicates <strong>thermodynamic feasibility</strong>. The reaction may be kinetically too slow (high activation energy barrier) — e.g. the reaction of permanganate with oxalic acid is very slow at room temperature despite having a large positive E<sub>cell</sub>.</li>
+  <li>Standard conditions may not apply — non-standard concentrations, temperatures, or pressures can shift electrode potentials.</li>
+  <li>The prediction says nothing about the rate of the reaction.</li>
+</ul>
+
+<h3>Using a list of standard electrode potentials</h3>
+
+<ul>
+    <li>A <strong>very positive</strong> E° means the species on the <strong>left</strong> is a strong <strong>oxidising agent</strong>, such as F₂.</li>
+    <li>A <strong>very negative</strong> E° means the species on the <strong>right</strong> is a strong <strong>reducing agent</strong>, such as Na.</li>
+    <li>A species on the left will oxidise anything on the right that has a <strong>less positive</strong> E°.</li>
+</ul>
+
+<p><strong>Example.</strong> Fe³⁺/Fe²⁺ is +0.77 V, I₂/I⁻ is +0.54 V and Br₂/Br⁻ is +1.09 V. So Fe³⁺ can oxidise I⁻ (EMF +0.23 V) but not Br⁻ (EMF −0.32 V).</p>
+
+<h3>Fuel Cells</h3>
+
+<div class="definition">
+  <strong>Fuel cell:</strong> An electrochemical cell that converts the chemical energy of a fuel (e.g. hydrogen) directly into electrical energy, as long as fuel and oxidant are continuously supplied. Unlike batteries, fuel cells do not run down or need recharging.
+</div>
+
+<p>In a hydrogen fuel cell:</p>
+<ul>
+  <li><strong>Anode:</strong> H<sub>2</sub>(g) &rarr; 2H<sup>+</sup>(aq) + 2e<sup>&minus;</sup> (oxidation)</li>
+  <li><strong>Cathode:</strong> O<sub>2</sub>(g) + 4H<sup>+</sup>(aq) + 4e<sup>&minus;</sup> &rarr; 2H<sub>2</sub>O(l) (reduction)</li>
+  <li><strong>Overall:</strong> 2H<sub>2</sub>(g) + O<sub>2</sub>(g) &rarr; 2H<sub>2</sub>O(l)</li>
+</ul>
+
+<p><strong>Advantages:</strong> only product is water (zero emissions at point of use), higher theoretical efficiency than combustion engines (not limited by Carnot cycle), quiet operation.</p>
+<p><strong>Challenges:</strong> hydrogen production is currently energy-intensive (often from steam reforming of methane, which produces CO<sub>2</sub>), storage requires high pressure (700 bar) or cryogenic temperatures, distribution infrastructure is limited, platinum catalyst is expensive and scarce.</p>
+
+<div class="exam-tip">A positive EMF shows that a reaction is <strong>feasible</strong>. It does not show that it is fast. If nothing happens, the activation energy may be too high, or the conditions may not be standard.</div>
+
+</div>
+</body>
+</html>

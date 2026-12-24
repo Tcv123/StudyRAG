@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI5.1 — Equilibrium Constants</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI5.1 Equilibrium Constants</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to calculate Kp and Kc, work out their units, and explain how temperature changes them. Le Chatelier's principle is in C2.1.</p>
+
+<h3>Kc — The Equilibrium Constant (Concentrations)</h3>
+<p>For the reaction: aA + bB &#8652; cC + dD</p>
+<div class="equation">
+  K<sub>c</sub> = [C]<sup>c</sup>[D]<sup>d</sup> / [A]<sup>a</sup>[B]<sup>b</sup>
+</div>
+<p>Where square brackets denote equilibrium concentrations in mol dm<sup>-3</sup>. K<sub>c</sub> has units that must be worked out from the expression (they depend on the powers).</p>
+
+<p><strong>Interpreting Kc:</strong></p>
+<ul>
+  <li>K<sub>c</sub> >> 1: Equilibrium lies far to the right — products strongly favoured.</li>
+  <li>K<sub>c</sub> << 1: Equilibrium lies far to the left — reactants strongly favoured.</li>
+  <li>K<sub>c</sub> &approx; 1: Significant amounts of both reactants and products present.</li>
+</ul>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> For N<sub>2</sub>O<sub>4</sub>(g) &#8652; 2NO<sub>2</sub>(g), at equilibrium [N<sub>2</sub>O<sub>4</sub>] = 0.0400 mol dm<sup>-3</sup> and [NO<sub>2</sub>] = 0.0280 mol dm<sup>-3</sup>. Calculate K<sub>c</sub>.<br><br>
+  K<sub>c</sub> = [NO<sub>2</sub>]<sup>2</sup> / [N<sub>2</sub>O<sub>4</sub>] = (0.0280)<sup>2</sup> / 0.0400 = 7.84 &times; 10<sup>-4</sup> / 0.0400 = <strong>0.0196 mol dm<sup>-3</sup></strong><br>
+  Units: (mol dm<sup>-3</sup>)<sup>2</sup> / (mol dm<sup>-3</sup>) = mol dm<sup>-3</sup>
+</div>
+
+<h3>The Equilibrium Constant K<sub>p</sub></h3>
+
+<p>For gaseous equilibria, K<sub>p</sub> is expressed in terms of partial pressures:</p>
+
+<div class="equation">
+  K<sub>p</sub> = p<sub>C</sub><sup>c</sup> &middot; p<sub>D</sub><sup>d</sup> / (p<sub>A</sub><sup>a</sup> &middot; p<sub>B</sub><sup>b</sup>)
+</div>
+
+<div class="definition">
+  <strong>Partial pressure:</strong> The pressure that a gas would exert if it alone occupied the total volume of the mixture at the same temperature. The partial pressure of gas A is: p<sub>A</sub> = x<sub>A</sub> &times; P<sub>total</sub>, where x<sub>A</sub> is the mole fraction of A.<br><br>
+  <strong>Mole fraction:</strong> x<sub>A</sub> = moles of A / total moles of all gases.
+</div>
+
+<p>The total pressure equals the sum of all partial pressures (Dalton's law): P<sub>total</sub> = p<sub>A</sub> + p<sub>B</sub> + p<sub>C</sub> + ...</p>
+
+<div class="exam-tip">
+  When calculating K<sub>p</sub>, pay careful attention to units. The units of K<sub>p</sub> depend on the stoichiometry of the reaction. Work out the overall power of pressure in the numerator minus the denominator to determine the unit (e.g. Pa, kPa, atm, or dimensionless).
+</div>
+
+<div class="worked-example">
+  <strong>Worked Example &mdash; K<sub>p</sub> from Mole Fractions:</strong><br><br>
+  An equilibrium mixture of the brown gas NO<sub>2</sub> and its colourless dimer N<sub>2</sub>O<sub>4</sub>,<br>
+  N<sub>2</sub>O<sub>4</sub>(g) &rlhar; 2NO<sub>2</sub>(g),<br>
+  contains 0.60 mol N<sub>2</sub>O<sub>4</sub> and 0.40 mol NO<sub>2</sub> at a total pressure of 100 kPa. Calculate K<sub>p</sub>.<br><br>
+  <strong>Step 1 &mdash; total moles of gas:</strong> 0.60 + 0.40 = 1.00 mol<br><br>
+  <strong>Step 2 &mdash; mole fractions:</strong> x(N<sub>2</sub>O<sub>4</sub>) = 0.60/1.00 = 0.60; x(NO<sub>2</sub>) = 0.40/1.00 = 0.40<br>
+  (They must add to 1 &mdash; check this every time.)<br><br>
+  <strong>Step 3 &mdash; partial pressures:</strong> p = x &times; P<sub>total</sub><br>
+  p(N<sub>2</sub>O<sub>4</sub>) = 0.60 &times; 100 = 60 kPa; p(NO<sub>2</sub>) = 0.40 &times; 100 = 40 kPa<br><br>
+  <strong>Step 4 &mdash; substitute:</strong><br>
+  K<sub>p</sub> = p(NO<sub>2</sub>)<sup>2</sup> / p(N<sub>2</sub>O<sub>4</sub>) = 40<sup>2</sup> / 60 = 1600 / 60 = <strong>26.7 kPa</strong><br><br>
+  The unit is kPa because there are two moles of gas on top and one underneath: kPa<sup>2</sup>/kPa = kPa.
+</div>
+
+<h3>Steps for a Kp calculation</h3>
+
+<ol>
+    <li>Write the moles at the start, the change, and the moles at equilibrium.</li>
+    <li>Add them up to get the <strong>total</strong> moles of gas.</li>
+    <li>Mole fraction = moles of the gas ÷ total moles.</li>
+    <li>Partial pressure = mole fraction × total pressure.</li>
+    <li>Put the partial pressures into the expression for Kp.</li>
+    <li>Work out the units.</li>
+</ol>
+
+<p><strong>Example.</strong> 2.00 mol of PCl₅ is heated at 300 kPa. At equilibrium there is 0.800 mol of Cl₂. PCl₅ ⇌ PCl₃ + Cl₂</p>
+
+<table>
+    <tr><th></th><th>PCl₅</th><th>PCl₃</th><th>Cl₂</th><th>Total</th></tr>
+    <tr><td><strong>Start / mol</strong></td><td>2.00</td><td>0</td><td>0</td><td></td></tr>
+    <tr><td><strong>Equilibrium / mol</strong></td><td>1.20</td><td>0.800</td><td>0.800</td><td>2.80</td></tr>
+    <tr><td><strong>Partial pressure / kPa</strong></td><td>129</td><td>85.7</td><td>85.7</td><td>300</td></tr>
+</table>
+
+<p>Kp = (85.7 × 85.7) ÷ 129 = <strong>57 kPa</strong></p>
+
+<h3>What Changes the Value of K &mdash; and What Does Not</h3>
+
+<p>This is often tested, because the everyday language of "shifting the equilibrium" invites the wrong answer.</p>
+
+<table>
+  <tr><th>Change</th><th>Position of equilibrium</th><th>Value of K<sub>c</sub> or K<sub>p</sub></th></tr>
+  <tr><td>Increase the concentration of a reactant</td><td>Shifts right</td><td><strong>Unchanged</strong></td></tr>
+  <tr><td>Increase the total pressure</td><td>Shifts towards the side with fewer moles of gas (no shift if the totals are equal)</td><td><strong>Unchanged</strong></td></tr>
+  <tr><td>Add a catalyst</td><td><strong>Unchanged</strong> &mdash; equilibrium is simply reached sooner</td><td><strong>Unchanged</strong></td></tr>
+  <tr><td>Increase the temperature, forward reaction exothermic</td><td>Shifts left</td><td><strong>Decreases</strong></td></tr>
+  <tr><td>Increase the temperature, forward reaction endothermic</td><td>Shifts right</td><td><strong>Increases</strong></td></tr>
+</table>
+
+<p>The logic behind the first two rows is worth spelling out, because it is the answer to "explain why". K is a fixed number at a fixed temperature. If you raise one concentration on the bottom of the expression, the value would momentarily fall below K, so the reaction proceeds forward until the top has risen and the bottom fallen enough to restore the original value. The position has moved; the constant has not. Only a change of temperature alters K itself, and it does so in the direction that absorbs the energy you have added &mdash; which is why K for the Contact process, an exothermic reaction, gets <em>smaller</em> as the plant is run hotter.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 280" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Equilibrium Constants &mdash; What K Tells Us</text>
+  
+  <defs>
+    <linearGradient id="kGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#DC2626"/>
+      <stop offset="50%" style="stop-color:#D97706"/>
+      <stop offset="100%" style="stop-color:#16A34A"/>
+    </linearGradient>
+  </defs>
+  <rect x="50" y="48" width="400" height="20" rx="10" fill="url(#kGrad)" stroke="#cbd5e1" stroke-width="1"/>
+  
+  <text x="80" y="85" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">K &#171; 1</text>
+  <text x="80" y="97" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Reactants favoured</text>
+  <text x="250" y="85" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">K &#8776; 1</text>
+  <text x="250" y="97" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Neither side favoured</text>
+  <text x="420" y="85" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">K &#187; 1</text>
+  <text x="420" y="97" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Products favoured</text>
+  
+  <rect x="30" y="115" width="210" height="70" rx="8" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="135" y="133" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">K<tspan baseline-shift="sub" font-size="75%">c</tspan> (concentrations)</text>
+  <text x="135" y="152" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">aA + bB &#8652; cC + dD</text>
+  <text x="135" y="172" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">K<tspan baseline-shift="sub" font-size="75%">c</tspan> = [C]<tspan baseline-shift="super" font-size="75%">c</tspan>[D]<tspan baseline-shift="super" font-size="75%">d</tspan> / [A]<tspan baseline-shift="super" font-size="75%">a</tspan>[B]<tspan baseline-shift="super" font-size="75%">b</tspan></text>
+  
+  <rect x="260" y="115" width="210" height="70" rx="8" fill="#dcfce7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="365" y="133" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">K<tspan baseline-shift="sub" font-size="75%">p</tspan> (partial pressures)</text>
+  <text x="365" y="152" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">For gaseous equilibria</text>
+  <text x="365" y="172" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">K<tspan baseline-shift="sub" font-size="75%">p</tspan> = p<tspan baseline-shift="sub" font-size="75%">C</tspan><tspan baseline-shift="super" font-size="75%">c</tspan> p<tspan baseline-shift="sub" font-size="75%">D</tspan><tspan baseline-shift="super" font-size="75%">d</tspan> / p<tspan baseline-shift="sub" font-size="75%">A</tspan><tspan baseline-shift="super" font-size="75%">a</tspan> p<tspan baseline-shift="sub" font-size="75%">B</tspan><tspan baseline-shift="super" font-size="75%">b</tspan></text>
+  
+  <rect x="50" y="200" width="400" height="68" rx="8" fill="#fff8e1" stroke="#D97706" stroke-width="1.5"/>
+  <text x="250" y="218" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#D97706">What affects the value of K?</text>
+  <text x="250" y="236" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A">&#10004; Temperature changes K (shifts equilibrium in endothermic direction)</text>
+  <text x="250" y="253" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">&#10008; Concentration, pressure, and catalysts do NOT change K</text>
+</svg>
+</div>
+
+<h2>1. Practical: finding Kc for an ester</h2>
+
+<p>CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O</p>
+
+<ol>
+    <li>Mix known moles of ethanoic acid and ethanol with a small known amount of hydrochloric acid as a catalyst.</li>
+    <li>Seal the flask, so nothing evaporates. Leave it for about a <strong>week</strong> at a constant temperature to reach equilibrium.</li>
+    <li>Titrate the mixture with standard sodium hydroxide, using phenolphthalein. Do this quickly, so that the equilibrium does not move much.</li>
+    <li>Take away the volume that reacts with the catalyst. What is left gives the ethanoic acid at equilibrium.</li>
+    <li>Use the equation to work out the moles of the other three substances.</li>
+</ol>
+
+<p><strong>Example.</strong> 0.500 mol of each is mixed. 0.168 mol of ethanoic acid is left.</p>
+
+<ul>
+    <li>Acid used = 0.332 mol, so ester = water = 0.332 mol. Ethanol left = 0.168 mol.</li>
+    <li>Kc = (0.332 × 0.332) ÷ (0.168 × 0.168) = <strong>3.91</strong>.</li>
+    <li>There are two moles on each side, so the volume cancels and Kc has <strong>no units</strong>.</li>
+</ul>
+
+<div class="exam-tip">Do not mix up <strong>position</strong> and <strong>K</strong>. A change of pressure or concentration can move the position of equilibrium. Only <strong>temperature</strong> changes K.</div>
+
+</div>
+</body>
+</html>

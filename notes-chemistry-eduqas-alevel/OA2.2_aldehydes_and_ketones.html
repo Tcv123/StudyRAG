@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas OA2.2 — Aldehydes and Ketones</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>OA2.2 Aldehydes and Ketones</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 2: Organic Chemistry and Analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to know how aldehydes and ketones are made, tested, reduced and reacted with hydrogen cyanide.</p>
+
+<h3>Structure and Properties</h3>
+<p>Both aldehydes and ketones contain the <strong>carbonyl group (C=O)</strong>. In aldehydes, the carbonyl carbon is bonded to at least one hydrogen atom (it is always at the end of the chain). In ketones, the carbonyl carbon is bonded to two carbon atoms (it is within the chain).</p>
+
+<p>The C=O bond is strongly polar (&delta;+C=O&delta;-) because oxygen is much more electronegative than carbon (O = 3.5, C = 2.5). This makes the carbonyl carbon electron-deficient and susceptible to attack by nucleophiles. The polarity of C=O also means aldehydes and ketones have higher boiling points than alkanes of similar mass (dipole-dipole forces), but lower than alcohols (cannot form hydrogen bonds with themselves, though they can accept hydrogen bonds from water).</p>
+
+<p><strong>Physical properties:</strong></p>
+<ul>
+  <li>Methanal (HCHO) is a gas at room temperature; ethanal (CH<sub>3</sub>CHO) is a volatile liquid (bp 20&deg;C).</li>
+  <li>Short-chain aldehydes and ketones are soluble in water because C=O can hydrogen-bond with water.</li>
+  <li>Solubility decreases as the hydrocarbon chain lengthens.</li>
+</ul>
+
+<h3>How they are made</h3>
+
+<ul>
+    <li><strong>Primary</strong> alcohol + acidified dichromate, distilled off as it forms → <strong>aldehyde</strong></li>
+    <li><strong>Secondary</strong> alcohol + acidified dichromate, heated → <strong>ketone</strong></li>
+</ul>
+
+<h3>Distinguishing Aldehydes from Ketones</h3>
+
+<p>Aldehydes can be oxidised to carboxylic acids (they have a hydrogen on the carbonyl carbon that can be lost). Ketones cannot be further oxidised under normal conditions. This difference is the basis for distinguishing them:</p>
+
+<table>
+  <tr><th>Test</th><th>Reagent</th><th>Result with aldehyde</th><th>Result with ketone</th></tr>
+  <tr><td>Tollens' test</td><td>[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> (ammoniacal silver nitrate), warm in water bath</td><td>Silver mirror forms on the glass (Ag<sup>+</sup> &rarr; Ag)</td><td>No reaction (stays colourless)</td></tr>
+  <tr><td>Fehling's test</td><td>Cu<sup>2+</sup> in NaOH/tartrate solution, heat</td><td>Blue solution &rarr; brick-red precipitate of Cu<sub>2</sub>O</td><td>No reaction (stays blue)</td></tr>
+  <tr><td>Acidified K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></td><td>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> / H<sub>2</sub>SO<sub>4</sub>, warm</td><td>Orange &rarr; green (aldehyde oxidised to carboxylic acid)</td><td>No reaction (stays orange)</td></tr>
+</table>
+
+<p><strong>2,4-DNPH test (Brady's reagent):</strong> Both aldehydes AND ketones react with 2,4-dinitrophenylhydrazine to give an orange/yellow precipitate (a 2,4-dinitrophenylhydrazone). This test confirms the presence of a C=O group but does not distinguish between aldehydes and ketones. The precipitate can be recrystallised and its melting point compared with known values to identify the specific compound.</p>
+
+<h3>Nucleophilic Addition</h3>
+<p>The characteristic reaction of aldehydes and ketones is <strong>nucleophilic addition</strong>. The nucleophile attacks the &delta;+ carbonyl carbon, and the &pi; bond in C=O breaks, with both electrons moving to the oxygen.</p>
+
+<h4>Reaction with NaBH<sub>4</sub> (sodium borohydride) — Reduction</h4>
+<p>NaBH<sub>4</sub> provides the hydride ion (H<sup>-</sup>) as the nucleophile. This is a reduction reaction (addition of hydrogen/removal of oxygen):</p>
+<div class="equation">
+  RCHO + 2[H] &rarr; RCH<sub>2</sub>OH &nbsp;&nbsp;(aldehyde &rarr; primary alcohol)
+</div>
+<div class="equation">
+  RCOR' + 2[H] &rarr; RCHOHR' &nbsp;&nbsp;(ketone &rarr; secondary alcohol)
+</div>
+<p><strong>Conditions:</strong> NaBH<sub>4</sub> in aqueous solution or methanol at room temperature. NaBH<sub>4</sub> is a mild, selective reducing agent (it reduces C=O in aldehydes and ketones but does not reduce C=C or carboxylic acids; LiAlH<sub>4</sub> also reduces carboxylic acids).</p>
+
+<p><strong>Mechanism:</strong> The H<sup>-</sup> ion (from BH<sub>4</sub><sup>-</sup>) attacks the &delta;+ carbon of the C=O group. The &pi; bond breaks and both electrons move to oxygen, forming an alkoxide intermediate (R-CH<sub>2</sub>-O<sup>-</sup>). The alkoxide is then protonated by water to give the alcohol product.</p>
+
+<h4>Reaction with HCN (hydrogen cyanide) — Nucleophilic Addition</h4>
+<div class="equation">
+  RCHO + HCN &rarr; RCH(OH)CN &nbsp;&nbsp;(2-hydroxynitrile / cyanohydrin)
+</div>
+<p><strong>Conditions:</strong> HCN with a trace of NaCN or KCN as a catalyst. The CN<sup>-</sup> ion is the actual nucleophile (HCN itself is too weak a nucleophile). The reaction must be carried out in a fume cupboard because HCN is extremely toxic.</p>
+
+<p><strong>Mechanism (two steps):</strong></p>
+<ol>
+  <li><strong>Nucleophilic addition:</strong> The lone pair on CN<sup>-</sup> attacks the &delta;+ carbon of C=O. A curly arrow shows the lone pair on CN<sup>-</sup> forming a new C-CN bond. Simultaneously, the C=O &pi; bond breaks and both electrons move to the oxygen, creating an alkoxide intermediate (C-O<sup>-</sup>).</li>
+  <li><strong>Protonation:</strong> The alkoxide ion (O<sup>-</sup>) is protonated by HCN to form the -OH group, regenerating CN<sup>-</sup> (which acts catalytically).</li>
+</ol>
+
+<p><strong>Importance of this reaction:</strong> It extends the carbon chain by one carbon. The nitrile group (-CN) can be subsequently:</p>
+<ul>
+  <li><strong>Hydrolysed</strong> to a carboxylic acid: RCN + 2H<sub>2</sub>O + H<sup>+</sup> &rarr; RCOOH + NH<sub>4</sub><sup>+</sup> (dilute acid, reflux)</li>
+  <li><strong>Reduced</strong> to a primary amine: RCN + 4[H] &rarr; RCH<sub>2</sub>NH<sub>2</sub> (LiAlH<sub>4</sub> in dry ether, or H<sub>2</sub>/Ni catalyst)</li>
+</ul>
+
+<p><strong>Chirality:</strong> If the carbonyl compound is an aldehyde (or an unsymmetrical ketone), the hydroxynitrile product contains a new chiral centre. A <strong>racemic mixture</strong> is produced because the planar carbonyl group can be attacked equally from either side by the nucleophile.</p>
+
+<div class="exam-tip">
+  In nucleophilic addition mechanism questions, you must show: (1) a curly arrow from the lone pair on CN<sup>-</sup> to the &delta;+ carbonyl carbon, (2) a curly arrow from the C=O &pi; bond to the oxygen, (3) the intermediate alkoxide ion with O<sup>-</sup> clearly shown, (4) protonation by HCN in a separate step. Show the &delta;+ and &delta;- charges on the C=O bond. State that a racemic mixture forms and explain why (attack from either side of the planar C=O).
+</div>
+
+<h2>1. Testing for a carbonyl group</h2>
+
+<p>Add <strong>2,4-dinitrophenylhydrazine (2,4-DNPH)</strong>. An <strong>orange or yellow precipitate</strong> shows a C=O group in an aldehyde or a ketone. Esters, acids and amides give no result.</p>
+
+<h3>Identifying the compound</h3>
+
+<ol>
+    <li>Filter off the precipitate and wash it.</li>
+    <li><strong>Recrystallise</strong> it from hot ethanol, then dry it.</li>
+    <li>Find its <strong>melting temperature</strong>.</li>
+    <li>Compare with a table of known values.</li>
+</ol>
+
+<p>This is better than using boiling temperatures, because many small carbonyl compounds boil at similar temperatures. The solids melt sharply at different temperatures.</p>
+
+<h2>2. The triiodomethane (iodoform) test</h2>
+
+<p>Warm the compound gently with <strong>iodine and sodium hydroxide</strong>. You can also use potassium iodide with sodium chlorate(I).</p>
+
+<p>A <strong>yellow precipitate</strong> of triiodomethane, CHI₃, with an antiseptic smell shows one of these groups:</p>
+
+<ul>
+    <li><strong>CH₃CO–</strong>, as in ethanal and propanone</li>
+    <li><strong>CH₃CH(OH)–</strong>, as in ethanol and propan-2-ol. The mixture oxidises it to CH₃CO– first.</li>
+</ul>
+
+<table>
+    <tr><th>Compound</th><th>2,4-DNPH</th><th>Tollens'</th><th>Triiodomethane test</th></tr>
+    <tr><td><strong>Ethanal</strong></td><td>Orange solid</td><td>Silver mirror</td><td><strong>Yellow solid</strong></td></tr>
+    <tr><td><strong>Propanal</strong></td><td>Orange solid</td><td>Silver mirror</td><td>No</td></tr>
+    <tr><td><strong>Propanone</strong></td><td>Orange solid</td><td>No</td><td><strong>Yellow solid</strong></td></tr>
+    <tr><td><strong>Pentan-3-one</strong></td><td>Orange solid</td><td>No</td><td>No</td></tr>
+    <tr><td><strong>Ethanol</strong></td><td>No</td><td>No</td><td><strong>Yellow solid</strong></td></tr>
+    <tr><td><strong>Methanol</strong></td><td>No</td><td>No</td><td>No</td></tr>
+</table>
+
+<div class="exam-tip">Read the question for "a methyl ketone" or "CH₃CO". This is a signal for the triiodomethane test. Remember that <strong>ethanol and ethanal</strong> also give a positive result.</div>
+
+</div>
+</body>
+</html>

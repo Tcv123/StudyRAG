@@ -34,7 +34,7 @@
   const boards = {
     'Mathematics':         ['AQA', 'OCR', 'Edexcel', 'Edexcel IGCSE', 'Eduqas', 'OCR B'],
     'Further Mathematics': ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
-    'Chemistry':           ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
+    'Chemistry':           ['AQA', 'Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
     'Biology':             ['AQA', 'Edexcel', 'Edexcel IGCSE', 'Edexcel A', 'Edexcel B', 'OCR A', 'OCR B', 'Eduqas'],
     // GCSE only. AQA is Trilogy (8464), Edexcel is 1SC0, OCR A is Gateway (J250),
     // OCR B is Twenty First Century (J260).
@@ -88,6 +88,7 @@
   // Eduqas has no GCSE sciences in England.
   const alevelOnlyBoards = {
     'Biology':     ['Edexcel A', 'Edexcel B', 'Eduqas'],
+    'Chemistry':   ['Eduqas'],
     'Mathematics': ['OCR B'],
     // A-level History is one OCR course (H505); at GCSE it is OCR A and OCR B.
     'History':     ['OCR'],

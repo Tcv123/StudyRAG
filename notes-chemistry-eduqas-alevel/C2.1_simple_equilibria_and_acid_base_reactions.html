@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C2.1 — Simple Equilibria and Acid–Base Reactions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C2.1 Simple Equilibria and Acid–Base Reactions</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know about reversible reactions, Le Chatelier's principle, Kc, acids, bases, pH and titrations.</p>
+
+<h2>1. Dynamic Equilibrium</h2>
+
+<div class="definition">
+  <strong>Dynamic equilibrium:</strong> A state in a reversible reaction (in a closed system) where the rate of the forward reaction equals the rate of the reverse reaction, so the concentrations of reactants and products remain constant (though not necessarily equal). Both forward and reverse reactions continue to occur &mdash; the system is dynamic, not static.
+</div>
+
+<p><strong>Conditions for dynamic equilibrium:</strong></p>
+<ul>
+  <li>The system must be <strong>closed</strong> (no matter enters or leaves)</li>
+  <li>The reaction must be <strong>reversible</strong></li>
+  <li>The rates of forward and reverse reactions must be <strong>equal</strong></li>
+  <li>Macroscopic properties (concentration, colour, pressure) remain <strong>constant</strong></li>
+</ul>
+
+<h3>Le Chatelier's Principle</h3>
+
+<div class="definition">
+  <strong>Le Chatelier's Principle:</strong> If a system at dynamic equilibrium is subjected to a change in conditions (concentration, temperature, or pressure), the position of equilibrium shifts in the direction that tends to counteract the change and restore equilibrium.
+</div>
+
+<table>
+  <tr><th>Change</th><th>Effect on position of equilibrium</th><th>Effect on K</th></tr>
+  <tr><td>Increase concentration of reactant</td><td>Shifts right (towards products)</td><td>No change</td></tr>
+  <tr><td>Decrease concentration of product</td><td>Shifts right (towards products)</td><td>No change</td></tr>
+  <tr><td>Increase temperature (exothermic forward)</td><td>Shifts left (endothermic direction)</td><td>K decreases</td></tr>
+  <tr><td>Increase temperature (endothermic forward)</td><td>Shifts right (endothermic direction)</td><td>K increases</td></tr>
+  <tr><td>Increase pressure</td><td>Shifts to side with fewer moles of gas</td><td>No change</td></tr>
+  <tr><td>Add catalyst</td><td>No change in position</td><td>No change</td></tr>
+</table>
+
+<p><strong>Critical point:</strong> Only temperature changes the value of K<sub>c</sub> or K<sub>p</sub>. Changes in concentration, pressure, or catalysts change the position of equilibrium but do NOT change K. A catalyst speeds up both forward and reverse reactions equally, so equilibrium is reached faster but at the same position.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 300" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Le Chatelier's Principle — Equilibrium Shifts</text>
+  
+  <rect x="180" y="110" width="160" height="50" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="260" y="132" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1a73e8">Equilibrium</text>
+  <text x="260" y="150" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">A + B &#8652; C + D</text>
+  
+  <rect x="15" y="50" width="140" height="75" rx="6" fill="#fff" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="85" y="70" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Shifts RIGHT &#8594;</text>
+  <text x="85" y="85" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Increase [reactant]</text>
+  <text x="85" y="98" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Decrease [product]</text>
+  <text x="85" y="111" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Increase P (fewer gas mol on right)</text>
+  <text x="85" y="124" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Increase T (if endo fwd)</text>
+  <line x1="155" y1="100" x2="178" y2="125" stroke="#16A34A" stroke-width="1.8"/>
+  <polygon points="178,125 170,120 174,128" fill="#16A34A"/>
+  
+  <rect x="365" y="50" width="140" height="75" rx="6" fill="#fff" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="435" y="70" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">&#8592; Shifts LEFT</text>
+  <text x="435" y="85" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Increase [product]</text>
+  <text x="435" y="98" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Decrease [reactant]</text>
+  <text x="435" y="111" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Decrease P (more gas mol on left)</text>
+  <text x="435" y="124" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Increase T (if exo fwd)</text>
+  <line x1="365" y1="100" x2="342" y2="125" stroke="#DC2626" stroke-width="1.8"/>
+  <polygon points="342,125 346,118 350,126" fill="#DC2626"/>
+  
+  <rect x="180" y="195" width="160" height="50" rx="6" fill="#fff" stroke="#D97706" stroke-width="1.2"/>
+  <text x="260" y="215" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">No Shift in Position</text>
+  <text x="260" y="232" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Adding a catalyst</text>
+  <line x1="260" y1="160" x2="260" y2="193" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="260,193 257,186 263,186" fill="#D97706"/>
+  <text x="260" y="272" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="bold">Only temperature changes the value of K</text>
+  <text x="260" y="288" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706">Catalyst speeds up both forward and reverse rates equally</text>
+</svg>
+</div>
+
+<h3>Two equilibria you can see</h3>
+
+<ul>
+    <li><strong>Cobalt:</strong> [Co(H₂O)₆]²⁺ (pink) + 4Cl⁻ ⇌ [CoCl₄]²⁻ (blue) + 6H₂O. The forward change is endothermic, so heating turns it blue and cooling turns it pink.</li>
+    <li><strong>Nitrogen dioxide:</strong> 2NO₂ (brown) ⇌ N₂O₄ (colourless). The forward change is exothermic, so heating makes it darker brown.</li>
+</ul>
+
+<h2>2. The equilibrium constant, Kc</h2>
+
+<p>For aA + bB ⇌ cC + dD:</p>
+
+<p><strong>Kc = [C]ᶜ[D]ᵈ ÷ [A]ᵃ[B]ᵇ</strong></p>
+
+<p>Square brackets mean concentration in mol dm⁻³ <strong>at equilibrium</strong>.</p>
+
+<ul>
+    <li>A large Kc means there is a lot of product.</li>
+    <li>Only <strong>temperature</strong> changes Kc. Concentration, pressure and catalysts do not.</li>
+    <li>Work out the units each time: put mol dm⁻³ in the expression and cancel.</li>
+</ul>
+
+<p>For N₂ + 3H₂ ⇌ 2NH₃, Kc = [NH₃]² ÷ [N₂][H₂]³. Its units are (mol dm⁻³)² ÷ (mol dm⁻³)⁴ = <strong>mol⁻² dm⁶</strong>.</p>
+
+<h2>3. Acids and bases</h2>
+
+<div class="definition">
+    An <strong>acid</strong> is a proton (H⁺) donor. A <strong>base</strong> is a proton acceptor. An <strong>alkali</strong> is a base that dissolves in water and gives OH⁻ ions.
+</div>
+
+<table>
+    <tr><th></th><th>Meaning</th></tr>
+    <tr><td><strong>Strong acid</strong></td><td>Fully dissociated in water, such as HCl, HNO₃, H₂SO₄</td></tr>
+    <tr><td><strong>Weak acid</strong></td><td>Only partly dissociated, such as CH₃COOH</td></tr>
+    <tr><td><strong>Concentrated</strong></td><td>A large amount of acid in each dm³</td></tr>
+    <tr><td><strong>Dilute</strong></td><td>A small amount of acid in each dm³</td></tr>
+</table>
+
+<p>"Strong" and "concentrated" are <strong>not</strong> the same. Ethanoic acid is weak at any concentration.</p>
+
+<h3>Reactions of acids</h3>
+
+<ul>
+    <li>Acid + metal → salt + hydrogen</li>
+    <li>Acid + base (metal oxide or hydroxide) → salt + water</li>
+    <li>Acid + carbonate → salt + water + carbon dioxide</li>
+</ul>
+
+<h3>pH</h3>
+
+<p><strong>pH = −log₁₀[H⁺]</strong> and <strong>[H⁺] = 10⁻ᵖᴴ</strong></p>
+
+<ul>
+    <li>0.0250 mol dm⁻³ HCl: [H⁺] = 0.0250, so pH = <strong>1.60</strong>.</li>
+    <li>pH 3.40: [H⁺] = 10⁻³·⁴⁰ = <strong>3.98 × 10⁻⁴ mol dm⁻³</strong>.</li>
+    <li>When pH goes up by 1, [H⁺] falls to one tenth.</li>
+</ul>
+
+<h2>4. Titrations</h2>
+
+<h3>Method: Preparing a Standard Solution</h3>
+<ol>
+  <li>Calculate the mass of solute needed for the desired concentration and volume using: mass = n x M<sub>r</sub> = c x V x M<sub>r</sub>.</li>
+  <li>Weigh the solid accurately on a balance (record to <strong>2 decimal places</strong>). Transfer to a beaker.</li>
+  <li>Add a small volume (~50 cm<sup>3</sup>) of distilled water to the beaker. Stir with a glass rod to dissolve the solid completely. Gentle warming may be needed for slow-dissolving solids.</li>
+  <li>Allow the solution to cool to room temperature (volumetric flasks are calibrated at 20 degrees C). Pour the solution into the <strong>250 cm<sup>3</sup> volumetric flask</strong> using a funnel.</li>
+  <li><strong>Rinse the beaker, stirring rod, and funnel several times</strong> with small volumes of distilled water, adding all washings to the flask. This ensures complete transfer of all solute.</li>
+  <li>Add distilled water to just below the graduation mark. Then use a <strong>dropping pipette</strong> to add the final drops until the bottom of the <strong>meniscus</strong> sits exactly on the 250 cm<sup>3</sup> line. (Read at eye level to avoid parallax.)</li>
+  <li>Stopper the flask and <strong>invert 10&ndash;20 times</strong> to mix thoroughly.</li>
+</ol>
+
+<h3>Method: Titration</h3>
+<ol>
+  <li><strong>Rinse the pipette</strong> with a small volume of the alkali solution (to prevent dilution from residual water). Then pipette exactly <strong>25.0 cm<sup>3</sup></strong> of alkali into a clean conical flask.</li>
+  <li>Add <strong>2&ndash;3 drops</strong> of indicator.</li>
+  <li><strong>Rinse the burette</strong> with a small volume of the acid solution. Fill the burette with acid and run some through the tap to remove air bubbles from the jet. Record the <strong>initial burette reading</strong> to the nearest <strong>0.05 cm<sup>3</sup></strong> (half the smallest division).</li>
+  <li><strong>Rough titration:</strong> Add acid from the burette to the conical flask while <strong>swirling continuously</strong>. When the indicator changes colour <strong>permanently</strong> (persists for &gt;30 seconds), record the final burette reading. Calculate the rough titre (this gives you an approximate end-point volume).</li>
+  <li><strong>Accurate titrations:</strong> Repeat with fresh pipetted alkali. Add acid rapidly until ~2 cm<sup>3</sup> before the expected end-point, then add <strong>drop by drop</strong> (or half-drops, by turning the tap to let a drop hang and washing it in with distilled water from a wash bottle). Record the final burette reading.</li>
+  <li>Repeat until you have at least <strong>two concordant results</strong> (within <strong>0.10 cm<sup>3</sup></strong> of each other).</li>
+  <li>Calculate the <strong>mean titre</strong> from concordant results only (exclude the rough and any anomalous results).</li>
+</ol>
+
+<h3>Back titration</h3>
+
+<p>Use this when the sample does not dissolve in water or reacts slowly, such as limestone.</p>
+
+<ol>
+    <li>Add a known <strong>excess</strong> of standard acid.</li>
+    <li>When the reaction has finished, titrate the acid <strong>left over</strong> with standard alkali.</li>
+    <li>Acid used = acid added − acid left over.</li>
+</ol>
+
+<p><strong>Example.</strong> 1.50 g of limestone is added to 50.0 cm³ of 1.00 mol dm⁻³ HCl. The acid left needs 26.0 cm³ of 1.00 mol dm⁻³ NaOH.</p>
+
+<ul>
+    <li>HCl added = 0.0500 mol. HCl left = 0.0260 mol. HCl used = 0.0240 mol.</li>
+    <li>CaCO₃ + 2HCl, so CaCO₃ = 0.0120 mol = 1.20 g. This is <strong>80.1%</strong> of the sample.</li>
+</ul>
+
+<h3>Double titration</h3>
+
+<p>Use this for a mixture of two bases, such as NaOH with Na₂CO₃, or Na₂CO₃ with NaHCO₃.</p>
+
+<table>
+    <tr><th>Stage</th><th>Indicator</th><th>What has reacted</th></tr>
+    <tr><td><strong>First end point</strong></td><td>Phenolphthalein, pink to colourless</td><td>All OH⁻, and CO₃²⁻ + H⁺ → HCO₃⁻</td></tr>
+    <tr><td><strong>Second end point</strong></td><td>Methyl orange, yellow to orange</td><td>HCO₃⁻ + H⁺ → CO₂ + H₂O</td></tr>
+</table>
+
+<p>The volume between the two end points gives the moles of HCO₃⁻. From this you can find each part of the mixture.</p>
+
+<div class="exam-tip">Use only concordant titres (within 0.20 cm³ of each other, or closer) for the mean. Say what happens to the indicator at the end point, not just its name.</div>
+
+</div>
+</body>
+</html>

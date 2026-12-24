@@ -1,0 +1,34 @@
+g What is the standard electrode potential of the hydrogen electrode? || 0.00 V || 1.00 V || 0.76 V || −1.00 V
+g What metal is used in the hydrogen electrode? || Platinum || Zinc || Copper || Iron
+g What does a salt bridge do? || Lets ions move between the half-cells || Lets electrons move between the half-cells || Keeps the two metals at one temperature || Supplies the reactants for both electrodes
+g What does a high-resistance voltmeter prevent in a cell? || A current that changes the concentrations || A voltage that is too low to measure || A reaction between the voltmeter and salt bridge || A loss of water from the two solutions
+g At which electrode does oxidation happen in a cell? || The negative electrode || The positive electrode || The salt bridge || Both electrodes equally
+g What conditions are standard for a half-cell? || 298 K, 1 atm, 1 mol dm⁻³ || 273 K, 1 atm, 1 mol dm⁻³ || 298 K, 1 atm, 0.1 mol dm⁻³ || 373 K, 2 atm, 2 mol dm⁻³
+a What does a very positive standard electrode potential show? || The species on the left is easily reduced || The species on the right is easily oxidised || The metal reacts fast with dilute acid || The half-cell cannot be used in a cell
+a Why is platinum used in an Fe³⁺/Fe²⁺ half-cell? || There is no solid metal in the half-equation to conduct || Platinum reduces the iron(III) ions to iron || Platinum forms a complex with the iron ions || Iron metal would be too costly to use
+a What does | mean in a cell diagram? || A boundary between two phases || The salt bridge || The flow of electrons || A change of temperature
+a What is the overall reaction in an alkaline hydrogen–oxygen fuel cell? || 2H₂ + O₂ → 2H₂O || H₂ + O₂ → H₂O₂ || 2H₂O → 2H₂ + O₂ || H₂ + 2OH⁻ → 2H₂O
+a E° for Mg²⁺/Mg is −2.37 V and for Ag⁺/Ag is +0.80 V. What is the cell EMF? || 3.17 V || 1.57 V || −1.57 V || 3.97 V
+wg 2 State what is meant by standard electrode potential. || The potential difference between a half-cell and the standard hydrogen electrode (1); under standard conditions: 298 K, 1 atm, 1 mol dm⁻³ (1)
+wg 2 State two conditions for the standard hydrogen electrode, other than temperature. || Hydrogen gas at 1 atm / 100 kPa (1); H⁺(aq) at 1 mol dm⁻³ (1)
+wa 4 Explain how standard electrode potentials show whether iron(III) ions can oxidise iodide ions. (Fe³⁺/Fe²⁺ +0.77 V, I₂/I⁻ +0.54 V) || Fe³⁺/Fe²⁺ is more positive, so Fe³⁺ is reduced (1); I⁻ is oxidised to I₂ (1); EMF = 0.77 − 0.54 = +0.23 V (1); Positive EMF, so the reaction is feasible (1)
+wa 4 Describe how a hydrogen–oxygen fuel cell gives electricity, and give one advantage and one problem compared with petrol. || Hydrogen is oxidised at one electrode and oxygen is reduced at the other (1); Electrons flow through the outside circuit (1); Advantage: only water is made / higher efficiency (1); Problem: hydrogen is hard to store or is made from fossil fuels (1)
+c What is a half-cell? ~~ An electrode in contact with the oxidised and reduced forms of a species, such as Zn in Zn²⁺(aq).
+c What is the half-equation for the hydrogen electrode? ~~ 2H⁺(aq) + 2e⁻ ⇌ H₂(g)
+c How do you work out cell EMF? ~~ E°(positive electrode) − E°(negative electrode)
+c Which way do electrons flow in a cell? ~~ Through the wire from the negative electrode to the positive electrode.
+c What does a double line mean in a cell diagram? ~~ The salt bridge.
+c What does a negative EMF tell you? ~~ The reaction is not feasible in that direction. The reverse is.
+c Why might a feasible reaction not be seen? ~~ It may have a high activation energy and be too slow, or conditions may not be standard.
+c What is a salt bridge made from? ~~ Filter paper soaked in potassium nitrate solution.
+c What reacts at the two electrodes of an acidic fuel cell? ~~ H₂ → 2H⁺ + 2e⁻ and ½O₂ + 2H⁺ + 2e⁻ → H₂O
+c Which species is the strongest reducing agent in a table of E° values? ~~ The one on the right of the half-equation with the most negative E°.
+g What unit is cell EMF measured in? || Volts || Amps || Joules || Ohms
+wg 2 Give the half-equations for the two electrodes when a zinc half-cell is joined to a copper half-cell. (Zn is the negative electrode) || Zn → Zn²⁺ + 2e⁻ (1); Cu²⁺ + 2e⁻ → Cu (1)
+c Why must standard conditions be used for E°? ~~ The electrode potential changes with temperature, concentration and gas pressure.
+wg 2 State how the EMF of a cell shows whether a reaction is feasible. || Positive EMF: feasible (1); Negative EMF: not feasible in that direction (1)
+g What drives electrons through the wire of a cell? || The difference in potential between the half-cells || The flow of ions out of the salt bridge into the wire || The heat given out by the reaction in the cell || The high resistance of the voltmeter
+a Zn²⁺/Zn is −0.76 V, Fe²⁺/Fe is −0.44 V and Sn²⁺/Sn is −0.14 V. Which is the strongest reducing agent? || Zn || Sn || Fe || Sn²⁺
+a Which halogen has the most positive standard electrode potential? || Fluorine || Chlorine || Bromine || Iodine
+a Why is a fuel cell different from a battery that runs down? || Its reactants are supplied all the time || Its reactants are sealed inside the cell || It gives out energy only as heat || It needs to be charged from the mains
+c What makes a metal a good reducing agent, in terms of E°? ~~ A very negative E° for its ion/metal half-cell, because it loses electrons easily.

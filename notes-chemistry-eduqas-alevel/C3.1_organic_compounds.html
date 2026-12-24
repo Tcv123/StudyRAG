@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C3.1 — Organic Compounds</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C3.1 Organic Compounds</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to use the different kinds of formula, name compounds, find isomers, explain boiling temperatures and describe how bonds break.</p>
+
+<h3>IUPAC Naming Rules</h3>
+<p>Organic molecules are named systematically using the IUPAC (International Union of Pure and Applied Chemistry) convention. The name consists of three parts:</p>
+<ol>
+  <li><strong>Root/prefix:</strong> Identifies the longest continuous carbon chain: meth- (1C), eth- (2C), prop- (3C), but- (4C), pent- (5C), hex- (6C), hept- (7C), oct- (8C), non- (9C), dec- (10C).</li>
+  <li><strong>Suffix:</strong> Identifies the highest-priority functional group: -ane (alkane), -ene (alkene), -ol (alcohol), -al (aldehyde), -one (ketone), -oic acid (carboxylic acid), -amine (amine), -amide (amide).</li>
+  <li><strong>Substituents/side chains:</strong> Named with a position number (locant) and prefix. Use the lowest set of locants. Multiple identical substituents use di-, tri-, tetra- prefixes.</li>
+</ol>
+
+<p><strong>Naming procedure:</strong></p>
+<ol>
+  <li>Find the longest continuous carbon chain that includes the principal functional group.</li>
+  <li>Number from the end nearest to the principal functional group (or nearest branch point if no functional group suffix).</li>
+  <li>Identify and name all substituents with their position numbers.</li>
+  <li>List substituents alphabetically (ignore multiplying prefixes like di-, tri-).</li>
+  <li>Combine: substituents + root + suffix (e.g. 2-methylbutan-1-ol).</li>
+</ol>
+
+<div class="exam-tip">
+  Common naming errors: (1) Not finding the longest chain that includes the functional group. (2) Numbering from the wrong end. (3) Forgetting to use commas between numbers and hyphens between numbers and letters (e.g. 2,3-dimethylbutane). Practise naming at least 10 structures before the exam.
+</div>
+
+<h3>Key Functional Groups</h3>
+
+<table>
+  <tr><th>Functional group</th><th>General formula</th><th>Name suffix/prefix</th><th>Example</th></tr>
+  <tr><td>Alkane (C-C)</td><td>C<sub>n</sub>H<sub>2n+2</sub></td><td>-ane</td><td>Propane CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub></td></tr>
+  <tr><td>Alkene (C=C)</td><td>C<sub>n</sub>H<sub>2n</sub></td><td>-ene</td><td>Propene CH<sub>3</sub>CH=CH<sub>2</sub></td></tr>
+  <tr><td>Alcohol (-OH)</td><td>C<sub>n</sub>H<sub>2n+1</sub>OH</td><td>-ol</td><td>Ethanol CH<sub>3</sub>CH<sub>2</sub>OH</td></tr>
+  <tr><td>Halogenoalkane (-X)</td><td>C<sub>n</sub>H<sub>2n+1</sub>X</td><td>chloro-/bromo-/iodo-</td><td>1-bromopropane CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br</td></tr>
+  <tr><td>Aldehyde (-CHO)</td><td>C<sub>n</sub>H<sub>2n</sub>O</td><td>-al</td><td>Propanal CH<sub>3</sub>CH<sub>2</sub>CHO</td></tr>
+  <tr><td>Ketone (-CO-)</td><td>C<sub>n</sub>H<sub>2n</sub>O</td><td>-one</td><td>Propanone CH<sub>3</sub>COCH<sub>3</sub></td></tr>
+  <tr><td>Carboxylic acid (-COOH)</td><td>C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub></td><td>-oic acid</td><td>Ethanoic acid CH<sub>3</sub>COOH</td></tr>
+  <tr><td>Ester (-COO-)</td><td>&mdash;</td><td>-yl -oate</td><td>Ethyl ethanoate CH<sub>3</sub>COOCH<sub>2</sub>CH<sub>3</sub></td></tr>
+  <tr><td>Amine (-NH<sub>2</sub>)</td><td>C<sub>n</sub>H<sub>2n+1</sub>NH<sub>2</sub></td><td>-amine / amino-</td><td>Ethylamine CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub></td></tr>
+  <tr><td>Amide (-CONH<sub>2</sub>)</td><td>&mdash;</td><td>-amide</td><td>Ethanamide CH<sub>3</sub>CONH<sub>2</sub></td></tr>
+  <tr><td>Nitrile (-CN)</td><td>&mdash;</td><td>-nitrile</td><td>Ethanenitrile CH<sub>3</sub>CN</td></tr>
+  <tr><td>Acyl chloride (-COCl)</td><td>&mdash;</td><td>-oyl chloride</td><td>Ethanoyl chloride CH<sub>3</sub>COCl</td></tr>
+  <tr><td>Acid anhydride</td><td>(RCO)<sub>2</sub>O</td><td>-ic anhydride</td><td>Ethanoic anhydride (CH<sub>3</sub>CO)<sub>2</sub>O</td></tr>
+</table>
+
+<h3>Types of Formulae</h3>
+<ul>
+  <li><strong>Molecular formula:</strong> Shows the actual number of each type of atom (e.g. C<sub>3</sub>H<sub>8</sub>O).</li>
+  <li><strong>Empirical formula:</strong> Simplest whole-number ratio of atoms (e.g. CH<sub>2</sub>O for glucose C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>).</li>
+  <li><strong>Structural formula:</strong> Shows the minimal detail to make the structure unambiguous (e.g. CH<sub>3</sub>CH<sub>2</sub>OH).</li>
+  <li><strong>Displayed formula:</strong> Shows all bonds between all atoms.</li>
+  <li><strong>Skeletal formula:</strong> Lines represent carbon-carbon bonds; hydrogen atoms on carbon are not shown; heteroatoms (O, N, Cl) and their hydrogens are shown.</li>
+</ul>
+
+<div class="definition">
+  <strong>Homologous series:</strong> A family of organic compounds with the same functional group, the same general formula, and similar chemical properties. Each successive member differs by CH<sub>2</sub>. Physical properties (boiling point, density) show a gradual trend as chain length increases.
+</div>
+
+<h3>Functional Groups and Homologous Series</h3>
+
+<div class="definition">
+  <strong>Functional group:</strong> An atom or group of atoms responsible for the characteristic chemical reactions of a compound. Compounds with the same functional group belong to the same <strong>homologous series</strong> &mdash; a family of compounds with the same functional group, the same general formula, and similar chemical properties. Successive members differ by CH<sub>2</sub>.
+</div>
+
+<table>
+  <tr><th>Homologous Series</th><th>Functional Group</th><th>General Formula</th><th>Example</th></tr>
+  <tr><td>Alkane</td><td>C&ndash;C and C&ndash;H only (saturated)</td><td>C<sub>n</sub>H<sub>2n+2</sub></td><td>Ethane, C<sub>2</sub>H<sub>6</sub></td></tr>
+  <tr><td>Alkene</td><td>C=C (carbon-carbon double bond)</td><td>C<sub>n</sub>H<sub>2n</sub></td><td>Propene, C<sub>3</sub>H<sub>6</sub></td></tr>
+  <tr><td>Alcohol</td><td>&ndash;OH (hydroxyl group)</td><td>C<sub>n</sub>H<sub>2n+1</sub>OH</td><td>Ethanol, C<sub>2</sub>H<sub>5</sub>OH</td></tr>
+  <tr><td>Haloalkane</td><td>&ndash;X (halogen: F, Cl, Br, I)</td><td>C<sub>n</sub>H<sub>2n+1</sub>X</td><td>Chloroethane, C<sub>2</sub>H<sub>5</sub>Cl</td></tr>
+  <tr><td>Aldehyde</td><td>&ndash;CHO (terminal carbonyl)</td><td>C<sub>n</sub>H<sub>2n</sub>O</td><td>Ethanal, CH<sub>3</sub>CHO</td></tr>
+  <tr><td>Ketone</td><td>&gt;C=O (non-terminal carbonyl)</td><td>C<sub>n</sub>H<sub>2n</sub>O</td><td>Propanone, CH<sub>3</sub>COCH<sub>3</sub></td></tr>
+  <tr><td>Carboxylic acid</td><td>&ndash;COOH</td><td>C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub></td><td>Ethanoic acid, CH<sub>3</sub>COOH</td></tr>
+  <tr><td>Ester</td><td>&ndash;COO&ndash;</td><td>Variable</td><td>Ethyl ethanoate, CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></td></tr>
+</table>
+
+<h3>Structural Isomerism</h3>
+<p>Structural isomers have the same molecular formula but different structural formulae. There are three types:</p>
+<ul>
+  <li><strong>Chain isomerism:</strong> Different arrangements of the carbon skeleton (e.g. butane CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> and methylpropane (CH<sub>3</sub>)<sub>3</sub>CH, both C<sub>4</sub>H<sub>10</sub>). Branched isomers have lower boiling points because they are more compact with less surface area for London forces.</li>
+  <li><strong>Position isomerism:</strong> Same carbon chain and functional group, but the functional group is at a different position (e.g. butan-1-ol and butan-2-ol, both C<sub>4</sub>H<sub>9</sub>OH).</li>
+  <li><strong>Functional group isomerism:</strong> Same molecular formula but different functional groups (e.g. propanal C<sub>2</sub>H<sub>5</sub>CHO and propanone CH<sub>3</sub>COCH<sub>3</sub>, both C<sub>3</sub>H<sub>6</sub>O; or ethanol C<sub>2</sub>H<sub>5</sub>OH and methoxymethane CH<sub>3</sub>OCH<sub>3</sub>, both C<sub>2</sub>H<sub>6</sub>O).</li>
+</ul>
+
+<h3>Finding all the isomers</h3>
+
+<p>Work in order, so you do not miss any or count one twice. For C₄H₁₀O alcohols:</p>
+
+<ol>
+    <li>Longest chain, 4 carbons: butan-1-ol, butan-2-ol.</li>
+    <li>Chain of 3 with one branch: 2-methylpropan-1-ol, 2-methylpropan-2-ol.</li>
+</ol>
+
+<p>That makes <strong>four</strong> alcohols. Name each one to check that they are different.</p>
+
+<h2>1. Melting and boiling temperatures</h2>
+
+<ul>
+    <li><strong>Longer chain:</strong> more electrons, so stronger van der Waals forces and a higher boiling temperature.</li>
+    <li><strong>More branches:</strong> less contact between molecules, so weaker forces and a lower boiling temperature.</li>
+    <li><strong>–OH or –COOH group:</strong> hydrogen bonds between molecules, so a much higher boiling temperature.</li>
+</ul>
+
+<table>
+    <tr><th>Compound</th><th>Mᵣ</th><th>Main force between molecules</th><th>Boiling temperature / °C</th></tr>
+    <tr><td><strong>Butane</strong></td><td>58</td><td>Van der Waals</td><td>−0.5</td></tr>
+    <tr><td><strong>Propanone</strong></td><td>58</td><td>Permanent dipole</td><td>56</td></tr>
+    <tr><td><strong>Propan-1-ol</strong></td><td>60</td><td>Hydrogen bonds</td><td>97</td></tr>
+    <tr><td><strong>Ethanoic acid</strong></td><td>60</td><td>Hydrogen bonds</td><td>118</td></tr>
+</table>
+
+<p>Small alcohols and carboxylic acids mix with water, because they form hydrogen bonds with it. Solubility falls as the hydrocarbon chain gets longer.</p>
+
+<h2>2. How bonds break and form</h2>
+
+<h3>Homolytic and Heterolytic Fission</h3>
+
+<table>
+  <tr><th></th><th>Homolytic fission</th><th>Heterolytic fission</th></tr>
+  <tr><td>How the pair splits</td><td>One electron to each atom</td><td>Both electrons to one atom</td></tr>
+  <tr><td>Products</td><td>Two radicals: X&bull; and Y&bull;</td><td>Two ions: X<sup>+</sup> and Y<sup>&minus;</sup></td></tr>
+  <tr><td>Arrow used</td><td>Half curly arrow (single-headed, "fishhook") &mdash; one electron moves</td><td>Full curly arrow (double-headed) &mdash; a pair of electrons moves</td></tr>
+  <tr><td>Typical setting</td><td>Non-polar bonds, gas phase, UV light or high temperature</td><td>Polar bonds, solution</td></tr>
+</table>
+
+<div class="definition">
+  <strong>Radical:</strong> A species with an unpaired electron, shown by a dot, e.g. Cl&bull; or &bull;CH<sub>3</sub>. Radicals are extremely reactive because the unpaired electron readily pairs up, and they are usually very short-lived.
+</div>
+
+<table>
+    <tr><th>Type of reagent</th><th>Meaning</th><th>Examples</th></tr>
+    <tr><td><strong>Nucleophile</strong></td><td>Gives a lone pair of electrons</td><td>OH⁻, CN⁻, NH₃, H₂O</td></tr>
+    <tr><td><strong>Electrophile</strong></td><td>Accepts a pair of electrons</td><td>H⁺, Br₂ (polarised), NO₂⁺</td></tr>
+    <tr><td><strong>Radical</strong></td><td>Has an unpaired electron</td><td>Cl•, CH₃•</td></tr>
+</table>
+
+<table>
+    <tr><th>Type of reaction</th><th>What happens</th></tr>
+    <tr><td><strong>Addition</strong></td><td>Two molecules join to make one</td></tr>
+    <tr><td><strong>Elimination</strong></td><td>A small molecule is lost and a C=C forms</td></tr>
+    <tr><td><strong>Substitution</strong></td><td>One atom or group replaces another</td></tr>
+    <tr><td><strong>Oxidation</strong></td><td>Oxygen is gained or hydrogen is lost. Use [O] in equations.</td></tr>
+    <tr><td><strong>Reduction</strong></td><td>Hydrogen is gained or oxygen is lost. Use [H] in equations.</td></tr>
+    <tr><td><strong>Hydrolysis</strong></td><td>Water breaks a molecule apart</td></tr>
+</table>
+
+<div class="exam-tip">A <strong>curly arrow</strong> starts at a bond or a lone pair and ends where the electrons go. It never starts at a hydrogen ion or a plus sign.</div>
+
+</div>
+</body>
+</html>

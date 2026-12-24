@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI1.2 — Redox Reactions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI1.2 Redox Reactions</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to write half-equations, combine them, and use redox titrations with manganate(VII), dichromate(VI) and thiosulfate.</p>
+
+<h2>1. Redox Equations and Half-Equations</h2>
+
+<p>Half-equations show oxidation and reduction separately. They are useful for balancing complex redox equations.</p>
+
+<p><strong>Steps to balance half-equations in acidic solution:</strong></p>
+<ol>
+  <li>Write the unbalanced half-equation with the species being oxidised or reduced</li>
+  <li>Balance all atoms except O and H</li>
+  <li>Balance O by adding H<sub>2</sub>O to the side that needs oxygen</li>
+  <li>Balance H by adding H<sup>+</sup> to the side that needs hydrogen</li>
+  <li>Balance charge by adding electrons (e<sup>-</sup>) to the more positive side</li>
+  <li>To combine half-equations: multiply so the number of electrons in both half-equations is equal, then add them together (electrons should cancel)</li>
+</ol>
+
+<p><strong>Example &mdash; MnO<sub>4</sub><sup>-</sup> reacting with Fe<sup>2+</sup>:</strong></p>
+<div class="equation">Reduction: MnO<sub>4</sub><sup>-</sup> + 8H<sup>+</sup> + 5e<sup>-</sup> &rarr; Mn<sup>2+</sup> + 4H<sub>2</sub>O</div>
+<div class="equation">Oxidation: Fe<sup>2+</sup> &rarr; Fe<sup>3+</sup> + e<sup>-</sup> &nbsp;&nbsp; (&times;5)</div>
+<div class="equation">Overall: MnO<sub>4</sub><sup>-</sup> + 8H<sup>+</sup> + 5Fe<sup>2+</sup> &rarr; Mn<sup>2+</sup> + 4H<sub>2</sub>O + 5Fe<sup>3+</sup></div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 260" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Oxidation State Changes in Redox</text>
+  <text x="260" y="40" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Example: Zn + CuSO<tspan font-size="7" dy="2">4</tspan><tspan dy="-2"> &rarr; ZnSO</tspan><tspan font-size="7" dy="2">4</tspan><tspan dy="-2"> + Cu</tspan></text>
+  <line x1="60" y1="70" x2="60" y2="220" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="60,68 56,78 64,78" fill="#1a1a2e"/>
+  <text x="30" y="148" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" transform="rotate(-90,30,148)">Oxidation state</text>
+  <text x="50" y="93" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">+2</text>
+  <line x1="55" y1="90" x2="65" y2="90" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="50" y="153" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">0</text>
+  <line x1="55" y1="150" x2="65" y2="150" stroke="#1a1a2e" stroke-width="1"/>
+  
+  <circle cx="160" cy="150" r="20" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/>
+  <text x="160" y="154" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Zn</text>
+  <text x="160" y="178" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">(0)</text>
+  <line x1="185" y1="145" x2="240" y2="95" stroke="#DC2626" stroke-width="2"/>
+  <polygon points="240,95 233,98 237,105" fill="#DC2626"/>
+  <circle cx="260" cy="90" r="20" fill="#fee2e2" stroke="#DC2626" stroke-width="2"/>
+  <text x="260" y="94" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Zn<tspan font-size="8" dy="-4">2+</tspan></text>
+  <text x="260" y="118" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">(+2)</text>
+  <text x="210" y="108" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">OXIDATION</text>
+  <text x="210" y="122" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626" transform="translate(-4 0)">(loses 2e⁻, OS increases)</text>
+  
+  <circle cx="360" cy="90" r="20" fill="#fff8e1" stroke="#D97706" stroke-width="2"/>
+  <text x="360" y="94" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">Cu<tspan font-size="8" dy="-4">2+</tspan></text>
+  <text x="360" y="72" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">(+2)</text>
+  <line x1="383" y1="100" x2="430" y2="140" stroke="#1a73e8" stroke-width="2"/>
+  <polygon points="430,140 423,137 427,130" fill="#1a73e8"/>
+  <circle cx="450" cy="150" r="20" fill="#dcfce7" stroke="#16A34A" stroke-width="2"/>
+  <text x="450" y="154" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">Cu</text>
+  <text x="450" y="178" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">(0)</text>
+  <text x="420" y="108" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">REDUCTION</text>
+  <text x="420" y="122" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">(gains 2e⁻, OS decreases)</text>
+  <rect x="100" y="225" width="320" height="28" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="260" y="243" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e"><tspan fill="#DC2626" font-weight="bold">OIL</tspan> (Oxidation Is Loss of e⁻) &nbsp; <tspan fill="#1a73e8" font-weight="bold">RIG</tspan> (Reduction Is Gain of e⁻)</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  Always check that atoms AND charges balance on both sides of the final equation. Electrons must cancel completely &mdash; they should NOT appear in the overall balanced equation. When asked to identify the oxidising/reducing agent, remember: the oxidising agent is REDUCED (it gains electrons), and the reducing agent is OXIDISED (it loses electrons). This causes frequent confusion.
+</div>
+
+<h2>2. The reactions to know</h2>
+
+<table>
+    <tr><th>Species</th><th>Half-equation</th><th>Colour change</th></tr>
+    <tr><td><strong>Manganate(VII)</strong></td><td>MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O</td><td>Purple to very pale pink (looks colourless)</td></tr>
+    <tr><td><strong>Dichromate(VI)</strong></td><td>Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O</td><td>Orange to green</td></tr>
+    <tr><td><strong>Iron(II)</strong></td><td>Fe²⁺ → Fe³⁺ + e⁻</td><td>Pale green to yellow</td></tr>
+    <tr><td><strong>Iodide</strong></td><td>2I⁻ → I₂ + 2e⁻</td><td>Colourless to brown</td></tr>
+    <tr><td><strong>Thiosulfate</strong></td><td>2S₂O₃²⁻ → S₄O₆²⁻ + 2e⁻</td><td>Stays colourless</td></tr>
+</table>
+
+<h3>Overall equations</h3>
+
+<ul>
+    <li>MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺</li>
+    <li>Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 7H₂O + 6Fe³⁺</li>
+    <li>I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻</li>
+</ul>
+
+<h3>Redox Titrations Using Potassium Manganate(VII)</h3>
+
+<p>KMnO<sub>4</sub> is widely used as an oxidising agent in redox titrations because it acts as its own indicator — the purple MnO<sub>4</sub><sup>-</sup> is decolourised as it is reduced to the almost colourless Mn<sup>2+</sup>:</p>
+
+<div class="equation">
+  MnO<sub>4</sub><sup>-</sup>(aq) + 8H<sup>+</sup>(aq) + 5e<sup>-</sup> &rarr; Mn<sup>2+</sup>(aq) + 4H<sub>2</sub>O(l) &nbsp;&nbsp;(E&deg; = +1.52 V)
+</div>
+
+<p><strong>Common titration with iron(II):</strong></p>
+<div class="equation">
+  MnO<sub>4</sub><sup>-</sup> + 8H<sup>+</sup> + 5Fe<sup>2+</sup> &rarr; Mn<sup>2+</sup> + 4H<sub>2</sub>O + 5Fe<sup>3+</sup>
+</div>
+<p>The solution is acidified with dilute H<sub>2</sub>SO<sub>4</sub> (not HCl, which would be oxidised by MnO<sub>4</sub><sup>-</sup>). The end point is when the first drop of KMnO<sub>4</sub> gives a persistent pink/purple colour that does not fade after 30 seconds.</p>
+
+<p><strong>Common titration with ethanedioate (oxalate):</strong></p>
+<div class="equation">
+  2MnO<sub>4</sub><sup>-</sup> + 16H<sup>+</sup> + 5C<sub>2</sub>O<sub>4</sub><sup>2-</sup> &rarr; 2Mn<sup>2+</sup> + 8H<sub>2</sub>O + 10CO<sub>2</sub>
+</div>
+<p>This must be heated to ~60&deg;C. It demonstrates autocatalysis: the reaction starts slowly because there is no catalyst, but as Mn<sup>2+</sup> forms, it catalyses the reaction, so it speeds up (the purple colour fades more quickly as the titration proceeds).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 480 370" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="240" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Catalytic Cycle — Homogeneous Catalysis</text>
+  <text x="240" y="42" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706">Variable oxidation states provide alternative reaction pathway</text>
+  <circle cx="240" cy="190" r="95" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="190" y="80" width="100" height="36" rx="8" fill="#1a73e8" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="240" y="95" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="bold">Fe&#179;&#8314;</text>
+  <text x="240" y="109" text-anchor="middle" font-family="system-ui" font-size="9" fill="#fff">Oxidation state +3</text>
+  <rect x="185" y="268" width="110" height="36" rx="8" fill="#DC2626" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="240" y="283" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="bold">Fe&#178;&#8314;</text>
+  <text x="240" y="297" text-anchor="middle" font-family="system-ui" font-size="9" fill="#fff">Oxidation state +2</text>
+  <path d="M200,116 Q140,160 185,272" fill="none" stroke="#16A34A" stroke-width="2"/>
+  <polygon points="185,272 180,263 188,265" fill="#16A34A"/>
+  <rect x="30" y="172" width="110" height="36" rx="6" fill="#f0fdf4" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="85" y="187" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A" font-weight="bold">2I&#8315; &rarr; I&#8322;</text>
+  <text x="85" y="201" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">Fe&#179;&#8314; reduced to Fe&#178;&#8314;</text>
+  <line x1="140" y1="190" x2="165" y2="200" stroke="#16A34A" stroke-width="1.2"/>
+  <polygon points="165,200 158,196 160,203" fill="#16A34A"/>
+  <path d="M295,272 Q340,220 280,116" fill="none" stroke="#D97706" stroke-width="2"/>
+  <polygon points="280,116 285,125 278,123" fill="#D97706"/>
+  <rect x="340" y="172" width="120" height="36" rx="6" fill="#fff8e1" stroke="#D97706" stroke-width="1.2"/>
+  <text x="400" y="187" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706" font-weight="bold">S&#8322;O&#8328;&#178;&#8315; &rarr; 2SO&#8324;&#178;&#8315;</text>
+  <text x="400" y="201" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">Fe&#178;&#8314; oxidised to Fe&#179;&#8314;</text>
+  <line x1="340" y1="190" x2="315" y2="200" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="315,200 322,196 320,203" fill="#D97706"/>
+  <text x="240" y="330" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="bold">Overall: S&#8322;O&#8328;&#178;&#8315; + 2I&#8315; &rarr; 2SO&#8324;&#178;&#8315; + I&#8322;</text>
+  <text x="240" y="348" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Step 1: 2Fe&#179;&#8314; + 2I&#8315; &rarr; 2Fe&#178;&#8314; + I&#8322;</text>
+  <text x="240" y="363" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Step 2: 2Fe&#178;&#8314; + S&#8322;O&#8328;&#178;&#8315; &rarr; 2Fe&#179;&#8314; + 2SO&#8324;&#178;&#8315;</text>
+</svg>
+</div>
+
+<h3>Iron in a tablet</h3>
+
+<ol>
+    <li>Dissolve a weighed iron tablet in dilute sulfuric acid.</li>
+    <li>Make the solution up to 250 cm³ in a volumetric flask.</li>
+    <li>Titrate 25.0 cm³ portions with 0.0050 mol dm⁻³ KMnO₄ until a pale pink colour stays.</li>
+    <li>Moles of Fe²⁺ = <strong>5 ×</strong> moles of MnO₄⁻.</li>
+</ol>
+
+<h2>3. Iodine and thiosulfate titrations</h2>
+
+<p>Use this to find the amount of an <strong>oxidising agent</strong>.</p>
+
+<ol>
+    <li>Add <strong>excess</strong> potassium iodide. The oxidising agent turns I⁻ into I₂, and the solution goes brown.</li>
+    <li>Titrate the iodine with standard sodium thiosulfate until the solution is <strong>pale yellow</strong>.</li>
+    <li>Add <strong>starch</strong>. The solution goes blue-black.</li>
+    <li>Keep adding thiosulfate one drop at a time until the blue-black colour just goes.</li>
+</ol>
+
+<p>Do not add starch at the start. With a lot of iodine it forms a complex that breaks up slowly, and the end point would be wrong.</p>
+
+<h3>Finding copper</h3>
+
+<p>Copper(II) ions oxidise iodide ions:</p>
+
+<p>2Cu²⁺(aq) + 4I⁻(aq) → 2CuI(s) + I₂(aq)</p>
+
+<p>Then I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. So <strong>1 mole of Cu²⁺ matches 1 mole of S₂O₃²⁻</strong>.</p>
+
+<p><strong>Example.</strong> 2.00 g of brass is dissolved in nitric acid, neutralised and made up to 250 cm³. With excess KI, 25.0 cm³ needs 22.0 cm³ of 0.100 mol dm⁻³ thiosulfate.</p>
+
+<ol>
+    <li>Moles of S₂O₃²⁻ = 0.0220 × 0.100 = 2.20 × 10⁻³.</li>
+    <li>Moles of Cu²⁺ in 25.0 cm³ = 2.20 × 10⁻³.</li>
+    <li>Moles in 250 cm³ = 0.0220, so mass = 0.0220 × 63.5 = 1.397 g.</li>
+    <li>Percentage = 1.397 ÷ 2.00 × 100 = <strong>69.9%</strong>.</li>
+</ol>
+
+<p>The white solid is copper(I) iodide. It makes the mixture cloudy, so the end point looks <strong>off-white</strong>, not clear.</p>
+
+<div class="exam-tip">Always write the mole ratio before you do the sum: <strong>1 : 5</strong> for MnO₄⁻ and Fe²⁺, <strong>1 : 6</strong> for Cr₂O₇²⁻ and Fe²⁺, <strong>1 : 2</strong> for I₂ and S₂O₃²⁻.</div>
+
+</div>
+</body>
+</html>

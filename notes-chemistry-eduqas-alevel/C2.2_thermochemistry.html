@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C2.2 — Thermochemistry</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C2.2 Thermochemistry</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know enthalpy definitions, how to measure enthalpy changes, Hess's law and bond enthalpies.</p>
+
+<h3>Enthalpy Changes</h3>
+
+<div class="definition">
+  <strong>Enthalpy change (&Delta;H):</strong> The heat energy transferred in a reaction at constant pressure. Measured in kJ mol<sup>-1</sup>.
+</div>
+
+<div class="definition">
+  <strong>Standard conditions:</strong> 100 kPa pressure, a stated temperature (usually 298 K), all substances in their standard states (the most stable form of an element/compound under these conditions). Denoted by the &theta; symbol: &Delta;H&deg;.
+</div>
+
+<p><strong>Exothermic reactions (&Delta;H is negative):</strong> Heat energy is released to the surroundings. The temperature of the surroundings rises. Energy is released because the bonds in the products are stronger than those in the reactants. Examples: combustion, neutralisation, oxidation of metals.</p>
+
+<p><strong>Endothermic reactions (&Delta;H is positive):</strong> Heat energy is absorbed from the surroundings. The temperature of the surroundings falls. Energy is absorbed because the bonds in the products are weaker than those in the reactants. Examples: thermal decomposition, photosynthesis, dissolving ammonium nitrate in water.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 537 320" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Enthalpy Profile Diagrams</text>
+  
+  <text x="140" y="48" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1a73e8">Exothermic</text>
+  
+  <line x1="40" y1="60" x2="40" y2="290" stroke="#1a1a2e" stroke-width="1.2"/>
+  <polygon points="40,60 36,70 44,70" fill="#1a1a2e"/>
+  <text x="18" y="175" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" transform="rotate(-90,18,175)">Enthalpy (H)</text>
+  <line x1="40" y1="290" x2="250" y2="290" stroke="#1a1a2e" stroke-width="1.2"/>
+  <text x="145" y="306" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Progress of reaction</text>
+  
+  <path d="M55,120 L90,120 Q130,120 145,85 Q160,55 175,85 Q190,120 210,230 L245,230" fill="none" stroke="#1a73e8" stroke-width="2"/>
+  
+  <text x="72" y="115" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Reactants</text>
+  
+  <text x="228" y="225" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Products</text>
+  
+  <line x1="235" y1="120" x2="235" y2="230" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="235,230 232,222 238,222" fill="#DC2626"/>
+  <text x="248" y="180" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="bold">&Delta;H &lt; 0</text>
+  
+  <line x1="80" y1="120" x2="80" y2="55" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="80,55 77,63 83,63" fill="#D97706"/>
+  <text x="100" y="80" font-family="system-ui" font-size="10" fill="#D97706">E&#8336;</text>
+
+  
+  <text x="395" y="48" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#DC2626">Endothermic</text>
+  
+  <line x1="290" y1="60" x2="290" y2="290" stroke="#1a1a2e" stroke-width="1.2"/>
+  <polygon points="290,60 286,70 294,70" fill="#1a1a2e"/>
+  <line x1="290" y1="290" x2="500" y2="290" stroke="#1a1a2e" stroke-width="1.2"/>
+  <text x="395" y="306" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Progress of reaction</text>
+  
+  <path d="M305,220 L340,220 Q380,220 395,100 Q405,55 415,100 Q430,160 450,130 L495,130" fill="none" stroke="#DC2626" stroke-width="2"/>
+  
+  <text x="322" y="215" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Reactants</text>
+  
+  <text x="478" y="125" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Products</text>
+  
+  <line x1="485" y1="220" x2="485" y2="130" stroke="#1a73e8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="485,130 482,138 488,138" fill="#1a73e8"/>
+  <text x="498" y="180" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">&Delta;H &gt; 0</text>
+  
+  <line x1="330" y1="220" x2="330" y2="55" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="330,55 327,63 333,63" fill="#D97706"/>
+  <text x="350" y="90" font-family="system-ui" font-size="10" fill="#D97706">E&#8336;</text>
+</svg>
+</div>
+
+<h3>Standard Enthalpy Definitions</h3>
+
+<table>
+  <tr><th>Enthalpy change</th><th>Symbol</th><th>Definition</th></tr>
+  <tr><td>Formation</td><td>&Delta;H<sub>f</sub>&deg;</td><td>The enthalpy change when <strong>one mole</strong> of a compound is formed from its elements in their standard states under standard conditions. By convention, &Delta;H<sub>f</sub>&deg; of an element in its standard state = 0.</td></tr>
+  <tr><td>Combustion</td><td>&Delta;H<sub>c</sub>&deg;</td><td>The enthalpy change when <strong>one mole</strong> of a substance is completely burned in excess oxygen under standard conditions. Always exothermic (negative).</td></tr>
+  <tr><td>Neutralisation</td><td>&Delta;H<sub>neut</sub>&deg;</td><td>The enthalpy change when one mole of water is formed by the reaction of an acid with a base under standard conditions. Approximately -57.1 kJ mol<sup>-1</sup> for strong acid + strong base.</td></tr>
+  <tr><td>Atomisation</td><td>&Delta;H<sub>at</sub>&deg;</td><td>The enthalpy change when <strong>one mole of gaseous atoms</strong> is formed from the element in its standard state. Always endothermic (positive).</td></tr>
+</table>
+
+<div class="exam-tip">
+  When writing equations for standard enthalpy changes, ensure the correct amount: formation = one mole of product; combustion = one mole of reactant burned; atomisation = one mole of gaseous atoms formed. Use fractional coefficients if needed (e.g. &frac12;N<sub>2</sub>(g) + <sup>3</sup>&frasl;<sub>2</sub>H<sub>2</sub>(g) &#8594; NH<sub>3</sub>(g) for &Delta;H<sub>f</sub> of ammonia).
+</div>
+
+<h3>Calorimetry</h3>
+<p>Calorimetry is the experimental measurement of enthalpy changes. For reactions in solution, a polystyrene cup is used as a calorimeter (it insulates well and has low heat capacity).</p>
+<div class="equation">
+  q = mc&Delta;T
+</div>
+<p>Where q = heat energy transferred (J), m = mass of solution (g), c = specific heat capacity of water (4.18 J g<sup>-1</sup> K<sup>-1</sup>), &Delta;T = temperature change (K or &deg;C).</p>
+
+<p>Then convert to molar enthalpy change: &Delta;H = -q / n, where n = moles of the limiting reagent. The negative sign accounts for the fact that if the temperature rises (exothermic), &Delta;H must be negative.</p>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>-3</sup> HCl is added to 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>-3</sup> NaOH. The temperature rises by 6.80 &deg;C. Calculate &Delta;H<sub>neut</sub>.<br><br>
+  Total volume = 100.0 cm<sup>3</sup>, so mass = 100.0 g (assuming density = 1 g cm<sup>-3</sup>)<br>
+  q = 100.0 &times; 4.18 &times; 6.80 = 2842 J = 2.842 kJ<br>
+  Moles HCl = 0.0500 &times; 1.00 = 0.0500 mol<br>
+  &Delta;H<sub>neut</sub> = -2.842 / 0.0500 = <strong>-56.8 kJ mol<sup>-1</sup></strong>
+</div>
+
+<p><strong>Sources of error in calorimetry:</strong></p>
+<ul>
+  <li>Heat loss to the surroundings (minimised by using a lid, insulation, or extrapolation on a temperature-time graph)</li>
+  <li>Assumption that the solution has the same density and specific heat capacity as pure water</li>
+  <li>Incomplete combustion (in combustion calorimetry)</li>
+  <li>Heat absorbed by the calorimeter itself (not accounted for in the simple calculation)</li>
+  <li>Evaporation of volatile reagents</li>
+</ul>
+
+<h3>Correcting for heat loss</h3>
+
+<p>Some heat is lost while the reaction is going on, so the highest reading is too low.</p>
+
+<ol>
+    <li>Record the temperature every half minute for a few minutes <strong>before</strong> mixing.</li>
+    <li>Mix, then keep recording for several minutes <strong>after</strong> the highest reading.</li>
+    <li>Plot temperature against time.</li>
+    <li>Draw the cooling line <strong>back</strong> to the time of mixing. Read ΔT there.</li>
+</ol>
+
+<h3>Hess's Law</h3>
+
+<div class="definition">
+  <strong>Hess's Law:</strong> The total enthalpy change for a reaction is independent of the route taken, provided the initial and final conditions are the same. This is a direct consequence of the law of conservation of energy.
+</div>
+
+<p>Hess's law allows us to calculate enthalpy changes that cannot be measured directly by constructing energy cycles. Two standard routes:</p>
+
+<p><strong>Route 1: Using enthalpies of formation:</strong></p>
+<div class="equation">
+  &Delta;H<sub>r</sub>&deg; = &Sigma;&Delta;H<sub>f</sub>&deg;(products) - &Sigma;&Delta;H<sub>f</sub>&deg;(reactants)
+</div>
+
+<p><strong>Route 2: Using enthalpies of combustion:</strong></p>
+<div class="equation">
+  &Delta;H<sub>r</sub>&deg; = &Sigma;&Delta;H<sub>c</sub>&deg;(reactants) - &Sigma;&Delta;H<sub>c</sub>&deg;(products)
+</div>
+
+<div class="worked-example">
+  <strong>Worked Example:</strong> Calculate &Delta;H for C<sub>3</sub>H<sub>8</sub>(g) + 5O<sub>2</sub>(g) &#8594; 3CO<sub>2</sub>(g) + 4H<sub>2</sub>O(l) using formation data: &Delta;H<sub>f</sub>&deg;[C<sub>3</sub>H<sub>8</sub>] = -104 kJ mol<sup>-1</sup>, &Delta;H<sub>f</sub>&deg;[CO<sub>2</sub>] = -394 kJ mol<sup>-1</sup>, &Delta;H<sub>f</sub>&deg;[H<sub>2</sub>O] = -286 kJ mol<sup>-1</sup>.<br><br>
+  &Delta;H = [3(-394) + 4(-286)] - [(-104) + 5(0)]<br>
+  &Delta;H = [-1182 + (-1144)] - [-104]<br>
+  &Delta;H = -2326 - (-104) = <strong>-2222 kJ mol<sup>-1</sup></strong>
+</div>
+
+<div class="exam-tip">
+  Note the reversal: for formation data, it's products minus reactants. For combustion data, it's reactants minus products. If in doubt, draw a Hess cycle and use arrows. Remember that &Delta;H<sub>f</sub>&deg; of elements in their standard states = 0, and O<sub>2</sub> has no &Delta;H<sub>c</sub>&deg; value.
+</div>
+
+<h2>1. An indirect method: MgO + CO₂</h2>
+
+<p>The reaction MgO(s) + CO₂(g) → MgCO₃(s) is too slow to measure. Use Hess's law instead.</p>
+
+<ol>
+    <li>Add a known mass of MgO to excess dilute HCl in a polystyrene cup. Find ΔH₁ for MgO + 2HCl → MgCl₂ + H₂O.</li>
+    <li>Do the same with MgCO₃. Find ΔH₂ for MgCO₃ + 2HCl → MgCl₂ + H₂O + CO₂.</li>
+    <li>Both routes end with the same products, so <strong>ΔH = ΔH₁ − ΔH₂</strong>.</li>
+</ol>
+
+<h3>Bond Enthalpies</h3>
+
+<div class="definition">
+  <strong>Mean bond enthalpy:</strong> The average energy required to break one mole of a particular type of covalent bond in the gaseous phase, measured over a range of different compounds. It is the enthalpy change for the process: X-Y(g) &#8594; X(g) + Y(g).
+</div>
+
+<div class="equation">
+  &Delta;H = &Sigma;(bond enthalpies of bonds broken) - &Sigma;(bond enthalpies of bonds formed)
+</div>
+
+<p><strong>Key principles:</strong></p>
+<ul>
+  <li>Breaking bonds is <strong>endothermic</strong> (requires energy input) — always positive.</li>
+  <li>Making (forming) bonds is <strong>exothermic</strong> (releases energy) — always negative.</li>
+  <li>If more energy is released forming new bonds than is required to break old bonds, the reaction is exothermic overall (&Delta;H negative).</li>
+</ul>
+
+<p><strong>Why bond enthalpy calculations are approximate:</strong> Mean bond enthalpies are averages over many different compounds. The exact energy of a bond depends on its molecular environment (e.g. the O-H bond energy in H<sub>2</sub>O is different from O-H in CH<sub>3</sub>OH). Calculations using Hess's law with &Delta;H<sub>f</sub> or &Delta;H<sub>c</sub> data are more accurate because they use compound-specific values.</p>
+
+<p><strong>Important bond enthalpy values:</strong></p>
+<table>
+  <tr><th>Bond</th><th>Mean bond enthalpy (kJ mol<sup>-1</sup>)</th></tr>
+  <tr><td>C-H</td><td>412</td></tr>
+  <tr><td>C-C</td><td>348</td></tr>
+  <tr><td>C=C</td><td>612</td></tr>
+  <tr><td>C-O</td><td>360</td></tr>
+  <tr><td>C=O</td><td>743</td></tr>
+  <tr><td>O-H</td><td>463</td></tr>
+  <tr><td>O=O</td><td>496</td></tr>
+  <tr><td>N-H</td><td>388</td></tr>
+  <tr><td>H-H</td><td>436</td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 420" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Born-Haber Cycle for NaCl</text>
+  <defs>
+    <marker id="aq8bh5ArrowB" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#1a73e8"/></marker>
+    <marker id="aq8bh5ArrowR" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#DC2626"/></marker>
+    <marker id="aq8bh5ArrowG" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#16A34A"/></marker>
+    <marker id="aq8bh5ArrowA" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#D97706"/></marker>
+    <marker id="aq8bh5ArrowK" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#1a1a2e"/></marker>
+  </defs>
+  
+  
+  <line x1="180" y1="50" x2="480" y2="50" stroke="#D97706" stroke-width="2"/>
+  <text x="330" y="44" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Na+(g) + Cl(g) + e-</text>
+  
+  <line x1="280" y1="125" x2="480" y2="125" stroke="#16A34A" stroke-width="2"/>
+  <text x="380" y="119" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Na+(g) + Cl-(g)</text>
+  
+  <line x1="30" y1="140" x2="200" y2="140" stroke="#1a73e8" stroke-width="2"/>
+  <text x="115" y="134" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Na(g) + Cl(g)</text>
+  
+  <line x1="30" y1="210" x2="200" y2="210" stroke="#1a73e8" stroke-width="2"/>
+  <text x="115" y="204" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Na(g) + 1/2Cl2(g)</text>
+  
+  <line x1="30" y1="290" x2="200" y2="290" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="115" y="284" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na(s) + 1/2Cl2(g)</text>
+  
+  <line x1="320" y1="380" x2="490" y2="380" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="405" y="398" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">NaCl(s)</text>
+  
+  
+  <line x1="70" y1="287" x2="70" y2="215" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aq8bh5ArrowB)"/>
+  <text x="25" y="255" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;atH(Na)</text>
+  <text x="25" y="267" font-family="system-ui" font-size="8" fill="#1a73e8">+108</text>
+  
+  <line x1="70" y1="207" x2="70" y2="145" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aq8bh5ArrowB)"/>
+  <text x="25" y="178" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;atH(Cl)</text>
+  <text x="25" y="190" font-family="system-ui" font-size="8" fill="#1a73e8">+121</text>
+  
+  <line x1="140" y1="137" x2="200" y2="55" stroke="#D97706" stroke-width="1.5" marker-end="url(#aq8bh5ArrowA)"/>
+  <text x="135" y="96" font-family="system-ui" font-size="9" fill="#D97706">IE1(Na)</text>
+  <text x="135" y="108" font-family="system-ui" font-size="8" fill="#D97706">+496</text>
+  
+  <line x1="405" y1="55" x2="405" y2="120" stroke="#16A34A" stroke-width="1.5" marker-end="url(#aq8bh5ArrowG)"/>
+  <text x="448" y="82" font-family="system-ui" font-size="9" fill="#16A34A">EA1(Cl)</text>
+  <text x="448" y="94" font-family="system-ui" font-size="8" fill="#16A34A">-349</text>
+  
+  <line x1="405" y1="130" x2="405" y2="375" stroke="#DC2626" stroke-width="2" marker-end="url(#aq8bh5ArrowR)"/>
+  <text x="470" y="250" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">Lattice</text>
+  <text x="470" y="262" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">enthalpy</text>
+  <text x="470" y="274" font-family="system-ui" font-size="8" fill="#DC2626">-787</text>
+  
+  <path d="M190,293 Q260,340 325,380" fill="none" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#aq8bh5ArrowK)"/>
+  <text x="225" y="350" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">&Delta;fH&deg;</text>
+  <text x="225" y="362" font-family="system-ui" font-size="8" fill="#1a1a2e">-411</text>
+  
+  <text x="260" y="414" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">All values in kJ mol<tspan font-size="7" dy="-3">-1</tspan><tspan dy="3"> | Endothermic steps go UP | Exothermic steps go DOWN</tspan></text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  In bond enthalpy questions, draw out the full structural formulae of reactants and products showing all bonds. Count every bond carefully — don't forget double bonds in O=O and C=O in CO<sub>2</sub> (which has 2 C=O bonds). All species must be in the gaseous state for bond enthalpy calculations. The Born-Haber cycle is covered in more detail in P2 (Year 2 thermodynamics).
+</div>
+
+<div class="exam-tip">Show the sign and the units in every enthalpy answer. In q = mcΔT, m is the mass of the <strong>water or solution</strong> that heats up, not the mass of the solid you add.</div>
+
+</div>
+</body>
+</html>

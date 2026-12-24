@@ -1,0 +1,28 @@
+wg 2 State what the molecular ion peak and the fragment peaks show in the mass spectrum of an organic compound. || Molecular ion: the relative molecular mass (1); Fragments: pieces of the molecule, which give clues to its structure (1)
+wg 2 State two things that a low resolution ¹H NMR spectrum tells you about a compound. || Number of peaks: number of hydrogen environments (1); Area ratio (or chemical shift): number of hydrogens in each environment (or the type of environment) (1)
+c What does the molecular ion peak tell you? ~~ The relative molecular mass of the compound.
+c What fragment has m/z 15? ~~ CH₃⁺
+c What fragment has m/z 29? ~~ C₂H₅⁺ or CHO⁺
+c What fragment has m/z 31? ~~ CH₂OH⁺, often from a primary alcohol.
+c What fragment has m/z 43? ~~ CH₃CO⁺ or C₃H₇⁺
+c What fragment has m/z 77? ~~ C₆H₅⁺, from a benzene ring.
+c What does the loss of 17 from a molecular ion suggest? ~~ Loss of OH.
+c What do two molecular ion peaks, M and M+2, in a 3 : 1 ratio show? ~~ One chlorine atom in the molecule.
+c What do two molecular ion peaks, M and M+2, of equal height show? ~~ One bromine atom in the molecule.
+c What happens to a molecule when it absorbs infrared? ~~ Its bonds vibrate more, by stretching or bending.
+c Where is the C=O absorption in infrared? ~~ About 1650 to 1750 cm⁻¹. It is strong and sharp.
+c Where is the O–H absorption of an alcohol in infrared? ~~ About 3200 to 3550 cm⁻¹. It is broad.
+c Where is the O–H absorption of a carboxylic acid in infrared? ~~ About 2500 to 3200 cm⁻¹. It is very broad.
+c Where is the C–O absorption in infrared? ~~ About 1000 to 1300 cm⁻¹.
+c How does infrared show that an alcohol has become a ketone? ~~ The broad O–H absorption goes and a C=O absorption appears.
+c How does infrared tell propanal from prop-2-en-1-ol? ~~ Propanal has C=O near 1700 cm⁻¹. The alcohol has broad O–H and C=C near 1650 cm⁻¹.
+c What does the number of peaks in a ¹³C NMR spectrum show? ~~ The number of different carbon environments.
+c What does the chemical shift show? ~~ The type of environment, such as next to O or in C=O.
+c What does the area under each peak in ¹H NMR show? ~~ The ratio of hydrogens in each environment.
+c How many ¹³C peaks does propan-2-ol give? ~~ 2, because the two CH₃ groups are the same.
+c How many ¹³C peaks does propan-1-ol give? ~~ 3.
+c What are the peak areas in the low resolution ¹H NMR spectrum of ethanol? ~~ 3 : 2 : 1 (CH₃, CH₂, OH).
+c How many ¹H peaks does propanone give? ~~ 1. All six hydrogens are in the same environment.
+c Where does the carbon of C=O appear in a ¹³C spectrum? ~~ About 160 to 220 ppm.
+c Why is one spectrum not usually enough to find a structure? ~~ Each shows only part: mass (Mr), infrared (bonds) and NMR (C and H environments).
+c In what order should you use the evidence? ~~ Mr and formula first, then functional groups from infrared, then NMR to build the structure. Check it against the fragments.

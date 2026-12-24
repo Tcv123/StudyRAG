@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C3.3 — Halogenoalkanes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C3.3 Halogenoalkanes</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know how halogenoalkanes react with hydroxide ions, what controls the rate, how to test for the halogen, and how CFCs harm ozone.</p>
+
+<h3>Classification and Bonding</h3>
+<p>Halogenoalkanes contain a halogen atom (F, Cl, Br, or I) bonded to a saturated carbon atom. They are classified by the number of carbon atoms bonded to the carbon carrying the halogen:</p>
+<ul>
+  <li><strong>Primary (1&deg;):</strong> The halogen-bearing carbon is bonded to one other carbon (e.g. CH<sub>3</sub>CH<sub>2</sub>Br, bromoethane).</li>
+  <li><strong>Secondary (2&deg;):</strong> Bonded to two other carbons (e.g. (CH<sub>3</sub>)<sub>2</sub>CHBr, 2-bromopropane).</li>
+  <li><strong>Tertiary (3&deg;):</strong> Bonded to three other carbons (e.g. (CH<sub>3</sub>)<sub>3</sub>CBr, 2-bromo-2-methylpropane).</li>
+</ul>
+
+<p>The C-X bond is polar (&delta;+C-X&delta;-) because halogens are more electronegative than carbon. The &delta;+ carbon is susceptible to attack by nucleophiles. The polarity and bond strength of C-X bonds determine the reactivity.</p>
+
+<h2>1. Nucleophilic substitution</h2>
+
+<div class="definition">
+    A <strong>nucleophile</strong> is a species that gives a lone pair of electrons to form a new bond.
+</div>
+
+<p>Halogens are more electronegative than carbon, so the C–X bond is <strong>polar</strong>: C is δ+ and X is δ−. The δ+ carbon attracts nucleophiles such as OH⁻.</p>
+
+<p>CH₃CH₂CH₂Br + OH⁻ → CH₃CH₂CH₂OH + Br⁻</p>
+
+<p><strong>Reagent and conditions:</strong> aqueous sodium hydroxide, heat under reflux. This is also called <strong>hydrolysis</strong>.</p>
+
+<h3>The mechanism</h3>
+
+<ol>
+    <li>The δ+ carbon is attacked by the <strong>lone pair</strong> on OH⁻. Draw a curly arrow from the lone pair to the carbon.</li>
+    <li>At the same time the C–Br bond breaks. Draw a curly arrow from the C–Br bond to Br.</li>
+    <li>Br⁻ leaves with both electrons of the bond. This is <strong>heterolytic</strong> fission.</li>
+</ol>
+
+<p>Show the dipole (Cδ+ and Brδ−), the lone pair and the negative charge on OH⁻, both arrows, and the products.</p>
+
+<h3>Other nucleophiles</h3>
+
+<table>
+    <tr><th>Nucleophile</th><th>Conditions</th><th>Product</th></tr>
+    <tr><td><strong>OH⁻</strong></td><td>NaOH(aq), reflux</td><td>Alcohol</td></tr>
+    <tr><td><strong>CN⁻</strong></td><td>KCN in ethanol, reflux</td><td>Nitrile, with one more carbon</td></tr>
+    <tr><td><strong>NH₃</strong></td><td>Excess ammonia in ethanol, sealed tube</td><td>Amine</td></tr>
+</table>
+
+<h2>2. Substitution or elimination?</h2>
+
+<h3>Elimination</h3>
+<p>Halogenoalkanes can also undergo elimination, losing HX to form an alkene:</p>
+<div class="equation">
+  CH<sub>3</sub>CHBrCH<sub>3</sub> + KOH &rarr; CH<sub>3</sub>CH=CH<sub>2</sub> + KBr + H<sub>2</sub>O
+</div>
+<p><strong>Conditions:</strong> Hot ethanolic KOH (KOH dissolved in ethanol, heated under reflux). The OH<sup>-</sup> acts as a <strong>base</strong> (not a nucleophile), removing an H<sup>+</sup> from a carbon adjacent to the halogen. As the C-H bond breaks, the electrons form the C=C double bond, and the C-X bond breaks to release X<sup>-</sup>.</p>
+
+<p><strong>Substitution vs Elimination — how to control which occurs:</strong></p>
+<table>
+  <tr><th>Factor</th><th>Favours substitution</th><th>Favours elimination</th></tr>
+  <tr><td>Solvent</td><td>Aqueous (water)</td><td>Ethanolic (ethanol)</td></tr>
+  <tr><td>Temperature</td><td>Warm</td><td>Hot (higher temperature)</td></tr>
+  <tr><td>Type of halogenoalkane</td><td>Primary</td><td>Tertiary</td></tr>
+  <tr><td>OH<sup>-</sup> acts as...</td><td>Nucleophile</td><td>Base</td></tr>
+</table>
+
+<table>
+    <tr><th></th><th>Substitution</th><th>Elimination</th></tr>
+    <tr><td><strong>Reagent</strong></td><td>Aqueous NaOH or KOH</td><td>NaOH or KOH in <strong>ethanol</strong></td></tr>
+    <tr><td><strong>Conditions</strong></td><td>Heat under reflux</td><td>Heat</td></tr>
+    <tr><td><strong>OH⁻ acts as</strong></td><td>A nucleophile</td><td>A base</td></tr>
+    <tr><td><strong>1-bromopropane gives</strong></td><td>Propan-1-ol</td><td>Propene</td></tr>
+</table>
+
+<p>An unsymmetrical halogenoalkane can give more than one alkene. 2-bromobutane gives but-1-ene, E-but-2-ene and Z-but-2-ene.</p>
+
+<h2>3. What controls the rate of hydrolysis?</h2>
+
+<p>Two things could matter:</p>
+
+<ul>
+    <li><strong>Bond polarity:</strong> C–Cl is the most polar, so the carbon is the most δ+. This would make chloroalkanes fastest.</li>
+    <li><strong>Bond strength:</strong> C–I is the weakest, so it breaks most easily. This would make iodoalkanes fastest.</li>
+</ul>
+
+<p>Experiments show that the order is <strong>C–I &gt; C–Br &gt; C–Cl &gt; C–F</strong>. So <strong>bond strength</strong> matters most.</p>
+
+<table>
+    <tr><th>Bond</th><th>C–F</th><th>C–Cl</th><th>C–Br</th><th>C–I</th></tr>
+    <tr><td><strong>Bond enthalpy / kJ mol⁻¹</strong></td><td>467</td><td>346</td><td>290</td><td>228</td></tr>
+</table>
+
+<h2>4. Testing for the halogen</h2>
+
+<ol>
+    <li>Heat the halogenoalkane with aqueous sodium hydroxide. This frees the halide ion.</li>
+    <li>Cool, then add <strong>dilute nitric acid</strong> until acidic. This removes OH⁻, which would give a precipitate of its own.</li>
+    <li>Add aqueous <strong>silver nitrate</strong>.</li>
+</ol>
+
+<table>
+    <tr><th>Halogen</th><th>Precipitate</th><th>With ammonia</th></tr>
+    <tr><td><strong>Chlorine</strong></td><td>White</td><td>Dissolves in dilute ammonia</td></tr>
+    <tr><td><strong>Bromine</strong></td><td>Cream</td><td>Dissolves in concentrated ammonia</td></tr>
+    <tr><td><strong>Iodine</strong></td><td>Yellow</td><td>Does not dissolve</td></tr>
+</table>
+
+<p>To compare <strong>rates</strong>, warm the halogenoalkanes with aqueous silver nitrate and ethanol in a water bath. Water is the nucleophile. Time how long each precipitate takes to appear.</p>
+
+<h2>5. Uses, CFCs and the ozone layer</h2>
+
+<p>Halogenoalkanes are used as solvents, anaesthetics and refrigerants, and to make polymers such as PVC and PTFE.</p>
+
+<h3>Which Bond Breaks?</h3>
+
+<table>
+  <tr><th>Bond</th><th>Bond enthalpy / kJ mol<sup>&minus;1</sup></th><th>Longest wavelength able to break it / nm</th></tr>
+  <tr><td>C&ndash;F</td><td>467</td><td>256</td></tr>
+  <tr><td>C&ndash;Cl</td><td>346</td><td>346</td></tr>
+  <tr><td>C&ndash;Br</td><td>290</td><td>413</td></tr>
+  <tr><td>C&ndash;I</td><td>228</td><td>525</td></tr>
+</table>
+
+<p>Bond enthalpy falls down the group as the C&ndash;X bond gets longer, so photodissociation gets easier from fluoro- to iodo-compounds. In the stratosphere the C&ndash;Cl bond is the weak link: the UV present there has plenty of energy to break C&ndash;Cl but not enough to break the much stronger C&ndash;F bond. So a CFC releases chlorine radicals, not fluorine radicals:</p>
+
+<div class="equation">
+  CCl<sub>2</sub>F<sub>2</sub> + h&nu; &rarr; &bull;CClF<sub>2</sub> + &bull;Cl
+</div>
+
+<h3>Catalytic Destruction of Ozone</h3>
+
+<p>A single chlorine radical then runs a catalytic cycle:</p>
+
+<div class="equation">
+  &bull;Cl + O<sub>3</sub> &rarr; &bull;ClO + O<sub>2</sub>
+</div>
+<div class="equation">
+  &bull;ClO + O&bull; &rarr; &bull;Cl + O<sub>2</sub>
+</div>
+<div class="equation">
+  Overall: O<sub>3</sub> + O&bull; &rarr; 2O<sub>2</sub>
+</div>
+
+<p>The chlorine radical is regenerated in the second step, so it is not consumed: it is a <strong>homogeneous catalyst</strong> (same phase as the reactants) and &bull;ClO is the reaction intermediate. It provides an alternative route of lower activation enthalpy for a reaction that would otherwise be slow. One chlorine radical can destroy of the order of 10<sup>5</sup> ozone molecules before it is finally removed, which is why parts per <em>trillion</em> of CFCs were able to thin the whole ozone layer.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 270" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Catalytic Ozone Destruction by Chlorine Radicals</text>
+  <defs><marker id="arrOZ5" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#1a73e8"/></marker></defs>
+  
+  <rect x="20" y="45" width="140" height="46" rx="6" fill="#fef9c3" stroke="#D97706" stroke-width="1.5"/>
+  <text x="90" y="63" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#D97706">UV photodissociation</text>
+  <text x="90" y="79" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">CCl&#8322;F&#8322; &#8594; &#8226;CClF&#8322; + &#8226;Cl</text>
+  <line x1="162" y1="68" x2="196" y2="90" stroke="#D97706" stroke-width="2" marker-end="url(#arrOZ5)"/>
+  
+  <circle cx="270" cy="150" r="72" fill="none" stroke="#1a73e8" stroke-width="2" stroke-dasharray="5,4"/>
+  
+  <circle cx="270" cy="78" r="22" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/>
+  <text x="270" y="82" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">&#8226;Cl</text>
+  
+  <circle cx="270" cy="222" r="22" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="270" y="226" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#7c3aed">&#8226;ClO</text>
+  
+  <path d="M 336 128 A 72 72 0 0 1 336 172" fill="none" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#arrOZ5)"/>
+  <path d="M 204 172 A 72 72 0 0 1 204 128" fill="none" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#arrOZ5)"/>
+  
+  <text x="356" y="124" text-anchor="start" font-family="system-ui" font-size="9" fill="#DC2626">+ O&#8323;</text>
+  <text x="356" y="140" text-anchor="start" font-family="system-ui" font-size="9" fill="#16A34A">&#8594; O&#8322;</text>
+  <text x="356" y="160" text-anchor="start" font-family="system-ui" font-size="8" fill="#94a3b8">&#8226;Cl + O&#8323; &#8594;</text>
+  <text x="356" y="171" text-anchor="start" font-family="system-ui" font-size="8" fill="#94a3b8">&#8226;ClO + O&#8322;</text>
+  
+  <text x="184" y="124" text-anchor="end" font-family="system-ui" font-size="9" fill="#DC2626">+ O&#8226;</text>
+  <text x="184" y="140" text-anchor="end" font-family="system-ui" font-size="9" fill="#16A34A">&#8594; O&#8322;</text>
+  <text x="184" y="160" text-anchor="end" font-family="system-ui" font-size="8" fill="#94a3b8">&#8226;ClO + O&#8226; &#8594;</text>
+  <text x="184" y="171" text-anchor="end" font-family="system-ui" font-size="8" fill="#94a3b8">&#8226;Cl + O&#8322;</text>
+  
+  <text x="270" y="146" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">&#8226;Cl regenerated</text>
+  <text x="270" y="160" text-anchor="middle" font-family="system-ui" font-size="8" fill="#94a3b8">catalyst, not consumed</text>
+  
+  <rect x="20" y="106" width="140" height="40" rx="6" fill="#dcfce7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="90" y="123" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#16A34A">Overall reaction</text>
+  <text x="90" y="138" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">O&#8323; + O&#8226; &#8594; 2O&#8322;</text>
+  <rect x="20" y="162" width="140" height="56" rx="6" fill="#fee2e2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="90" y="180" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">One &#8226;Cl destroys of the</text>
+  <text x="90" y="194" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">order of 10&#8309; molecules</text>
+  <text x="90" y="208" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">of ozone before removal</text>
+</svg>
+</div>
+
+<h3>Replacing CFCs</h3>
+
+<table>
+  <tr><th>Replacement</th><th>Structure</th><th>Why it is better</th><th>Remaining problem</th></tr>
+  <tr><td>HCFCs</td><td>Contain C&ndash;H as well as C&ndash;Cl, e.g. CHClF<sub>2</sub></td><td>The C&ndash;H bond is attacked by hydroxyl radicals in the troposphere, so most molecules are destroyed before reaching the stratosphere</td><td>Still contain chlorine, so a small ozone-depleting potential remains; now being phased out</td></tr>
+  <tr><td>HFCs</td><td>Contain only C, H and F, e.g. CH<sub>2</sub>FCF<sub>3</sub></td><td>No chlorine at all, so essentially zero ozone-depleting potential</td><td>Powerful greenhouse gases, which is why they are themselves being phased down</td></tr>
+  <tr><td>Hydrocarbons and CO<sub>2</sub></td><td>e.g. propane, butane, CO<sub>2</sub></td><td>No chlorine and very low global-warming potential</td><td>Hydrocarbons are flammable; CO<sub>2</sub> systems run at high pressure</td></tr>
+</table>
+
+<p>The international response is the <strong>Montreal Protocol</strong>, agreed in 1987 and since ratified by every UN member state, which phased out CFC production. The 2016 <strong>Kigali Amendment</strong> extended it to phase down HFCs on climate grounds. Atmospheric chlorine levels peaked in the late 1990s and have been falling since. The 2022 WMO/UNEP scientific assessment &mdash; the most recent full assessment as of 2026 &mdash; projected that, if current controls hold, ozone will return to 1980 values by about 2040 over most of the world, about 2045 over the Arctic and about 2066 over the Antarctic.</p>
+
+<div class="exam-tip">
+  A very common exam question asks why CFCs were used <em>and</em> why they are a problem, and the answer to both is the same word: unreactive. Being unreactive made them safe to handle and gave them a long enough atmospheric lifetime to reach the stratosphere intact. Make that link explicitly rather than listing the two facts separately.
+</div>
+
+<div class="exam-tip">In the ozone equations, show that Cl• is <strong>used up in the first step and made again in the second</strong>. That is what makes it a catalyst.</div>
+
+</div>
+</body>
+</html>

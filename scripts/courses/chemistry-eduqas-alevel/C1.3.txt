@@ -1,0 +1,8 @@
+g What is the ideal gas equation? || pV = nRT || pT = nRV || pR = nVT || pV = RT/n
+wg 2 State what is meant by the molecular ion peak in a mass spectrum and what it shows. || The peak from the whole molecule with one electron lost (1); Its m/z value is the relative molecular mass (1)
+wg 2 State the difference between an empirical formula and a molecular formula. || Empirical: simplest whole number ratio of atoms (1); Molecular: actual number of atoms of each element in a molecule (1)
+wr 6 Chlorine has two isotopes, ³⁵Cl and ³⁷Cl, in the ratio 3 : 1. Predict and explain the molecular ion peaks in the mass spectrum of chlorine gas, Cl₂, and their relative heights. || Peaks at m/z 70, 72 and 74 (1); 70 is ³⁵Cl–³⁵Cl, 72 is ³⁵Cl–³⁷Cl, 74 is ³⁷Cl–³⁷Cl (1); Chance of 70 = ¾ × ¾ = 9/16 (1); Chance of 72 = 2 × ¾ × ¼ = 6/16 (1); Chance of 74 = ¼ × ¼ = 1/16 (1); Ratio 9 : 6 : 1 (1)
+p 3 Calculate Calculate the volume, in dm³, of 0.250 mol of an ideal gas at 298 K and 101 kPa. (R = 8.31 J K⁻¹ mol⁻¹) || V = nRT/p (1); = 0.250 × 8.31 × 298 / 101 000 = 6.13 × 10⁻³ m³ (1); = 6.13 dm³ (1)
+c What units go into pV = nRT? ~~ p in Pa, V in m³, T in K, with R = 8.31 J K⁻¹ mol⁻¹.
+c How do you turn dm³ and cm³ into m³? ~~ Divide dm³ by 1000. Divide cm³ by 1 000 000.
+c What is the ratio of the Cl₂ molecular ion peaks at m/z 70, 72 and 74? ~~ 9 : 6 : 1, because ³⁵Cl and ³⁷Cl are in the ratio 3 : 1.

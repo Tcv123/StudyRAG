@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C1.6 — The Periodic Table</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C1.6 The Periodic Table</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know the trends in the Periodic Table, the reactions of Group 2 and Group 7, tests for ions, and why water is treated.</p>
+
+<h2>1. Trends in the Periodic Table</h2>
+
+<p>Elements are in order of atomic number. The <strong>block</strong> (s, p, d or f) is the sub-shell that holds the highest-energy electron. Elements in one group have the same number of outer electrons, so they react in similar ways.</p>
+
+<h3>Period 3 Trends</h3>
+
+<p><strong>Atomic radius:</strong> Decreases across Period 3 from Na to Cl. The nuclear charge increases by +1 for each successive element (one extra proton), but the shielding remains approximately the same because electrons are added to the same shell (3rd shell). The increased effective nuclear charge pulls the outer electrons closer to the nucleus, reducing the atomic radius.</p>
+
+<p><strong>First ionisation energy:</strong> Generally increases across Period 3 from Na to Ar due to increasing nuclear charge and decreasing atomic radius with approximately constant shielding.</p>
+
+<table>
+  <tr><th>Element</th><th>Na</th><th>Mg</th><th>Al</th><th>Si</th><th>P</th><th>S</th><th>Cl</th><th>Ar</th></tr>
+  <tr><td>1st IE (kJ mol<sup>-1</sup>)</td><td>496</td><td>738</td><td>578</td><td>789</td><td>1012</td><td>1000</td><td>1251</td><td>1521</td></tr>
+  <tr><td>Config. (outer)</td><td>3s<sup>1</sup></td><td>3s<sup>2</sup></td><td>3p<sup>1</sup></td><td>3p<sup>2</sup></td><td>3p<sup>3</sup></td><td>3p<sup>4</sup></td><td>3p<sup>5</sup></td><td>3p<sup>6</sup></td></tr>
+</table>
+
+<p><strong>Two anomalies (drops) in the general trend across Period 3:</strong></p>
+<ul>
+  <li><strong>Mg (738) &gt; Al (578):</strong> Aluminium loses a 3p electron, which is in a higher-energy sub-shell and further from the nucleus than magnesium's 3s electron. The 3p electron is also slightly shielded by the full 3s<sup>2</sup> pair, so less energy is needed to remove it. This is sometimes called the "s to p" drop.</li>
+  <li><strong>P (1012) &gt; S (1000):</strong> Sulfur has a paired electron in one of its 3p orbitals (configuration: 3p<sup>4</sup> means one orbital has a pair). The extra electron-electron repulsion between this paired pair makes one of sulfur's electrons easier to remove than one of phosphorus's three unpaired 3p electrons (3p<sup>3</sup>, half-filled, more stable). This is sometimes called the "pairing" drop.</li>
+</ul>
+
+<div class="exam-tip">
+  When explaining IE anomalies across a period, you MUST: (1) State the specific sub-shell involved for each element (e.g. "Al loses a 3p electron, Mg loses a 3s electron"); (2) Explain WHY one is easier to remove (higher energy sub-shell / electron-electron repulsion from pairing); (3) Give the electron configurations. Generic answers about "nuclear charge" will not earn the marks.
+</div>
+
+<p><strong>Electronegativity:</strong> Increases across Period 3 from Na to Cl. Noble gases are excluded as they do not generally form bonds. The increase is due to increasing nuclear charge and decreasing atomic radius — atoms have a stronger pull on bonding electrons.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 330" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Periodic Table Trends</text>
+  <rect x="80" y="55" width="380" height="200" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="65" y="95" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Period 1</text>
+  <text x="65" y="135" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Period 2</text>
+  <text x="65" y="175" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Period 3</text>
+  <text x="65" y="215" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Period 4</text>
+  <text x="110" y="70" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">1</text>
+  <text x="150" y="70" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">2</text>
+  <text x="370" y="70" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">6</text>
+  <text x="410" y="70" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">7</text>
+  <text x="440" y="70" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">0</text>
+  <rect x="90" y="80" width="35" height="25" rx="3" fill="#e0f2fe" stroke="#1a73e8" stroke-width="0.8"/>
+  <text x="108" y="97" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">H</text>
+  <rect x="425" y="80" width="35" height="25" rx="3" fill="#f0fdf4" stroke="#16A34A" stroke-width="0.8"/>
+  <text x="443" y="97" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A">He</text>
+  <rect x="90" y="120" width="35" height="25" rx="3" fill="#e0f2fe" stroke="#1a73e8" stroke-width="0.8"/>
+  <text x="108" y="137" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">Li</text>
+  <rect x="425" y="120" width="35" height="25" rx="3" fill="#f0fdf4" stroke="#16A34A" stroke-width="0.8"/>
+  <text x="443" y="137" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A">Ne</text>
+  <rect x="90" y="160" width="35" height="25" rx="3" fill="#e0f2fe" stroke="#1a73e8" stroke-width="0.8"/>
+  <text x="108" y="177" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">Na</text>
+  <rect x="425" y="160" width="35" height="25" rx="3" fill="#f0fdf4" stroke="#16A34A" stroke-width="0.8"/>
+  <text x="443" y="177" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A">Ar</text>
+  <rect x="90" y="200" width="35" height="25" rx="3" fill="#e0f2fe" stroke="#1a73e8" stroke-width="0.8"/>
+  <text x="108" y="217" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">K</text>
+  
+  <line x1="120" y1="48" x2="420" y2="48" stroke="#DC2626" stroke-width="2"/>
+  <polygon points="420,48 412,44 412,52" fill="#DC2626"/>
+  <text x="270" y="43" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="bold">Ionisation energy &amp; Electronegativity increase &#8594;</text>
+  
+  <line x1="420" y1="268" x2="120" y2="268" stroke="#1a73e8" stroke-width="2"/>
+  <polygon points="120,268 128,264 128,272" fill="#1a73e8"/>
+  <text x="270" y="285" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">&#8592; Atomic radius decreases across period</text>
+  
+  <line x1="82" y1="90" x2="82" y2="230" stroke="#16A34A" stroke-width="2"/>
+  <polygon points="82,230 78,222 86,222" fill="#16A34A"/>
+  <text x="38" y="140" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A" transform="rotate(-90,38,140)">Atomic radius increases</text>
+  
+  <line x1="468" y1="90" x2="468" y2="230" stroke="#D97706" stroke-width="2"/>
+  <polygon points="468,230 464,222 472,222" fill="#D97706"/>
+  <text x="500" y="165" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706" transform="rotate(90,500,165)">IE decreases down group</text>
+  <text x="260" y="310" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Across: more protons, same shielding &#8594; stronger attraction on electrons</text>
+  <text x="260" y="325" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Down: more shells, more shielding &#8594; weaker attraction on outer electrons</text>
+</svg>
+</div>
+
+<h2>2. Group 2</h2>
+
+<h3>Reactions of Group 2 Elements</h3>
+
+<p><strong>With water:</strong> Group 2 metals react with water to form a metal hydroxide and hydrogen gas. Reactivity increases down the group because ionisation energy decreases.</p>
+<div class="equation">
+  Mg(s) + 2H<sub>2</sub>O(l) &rarr; Mg(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g) &nbsp;&nbsp;(very slow with cold water; reacts vigorously with steam)
+</div>
+<div class="equation">
+  Ca(s) + 2H<sub>2</sub>O(l) &rarr; Ca(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g) &nbsp;&nbsp;(steady reaction; fizzing observed)
+</div>
+<div class="equation">
+  Ba(s) + 2H<sub>2</sub>O(l) &rarr; Ba(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g) &nbsp;&nbsp;(vigorous; strongly exothermic)
+</div>
+
+<p><strong>With dilute acid:</strong> All Group 2 metals react vigorously with acids to produce a salt and hydrogen.</p>
+<div class="equation">
+  Mg(s) + 2HCl(aq) &rarr; MgCl<sub>2</sub>(aq) + H<sub>2</sub>(g)
+</div>
+
+<h3>Solubility Trends</h3>
+
+<table>
+  <tr><th>Compound type</th><th>Trend down the group</th><th>Illustration</th></tr>
+  <tr><td>Hydroxides, M(OH)<sub>2</sub></td><td>Solubility <strong>increases</strong></td><td>Mg(OH)<sub>2</sub> sparingly soluble (milk of magnesia) &rarr; Ba(OH)<sub>2</sub> soluble</td></tr>
+  <tr><td>Sulfates, MSO<sub>4</sub></td><td>Solubility <strong>decreases</strong></td><td>MgSO<sub>4</sub> soluble (Epsom salts) &rarr; BaSO<sub>4</sub> essentially insoluble</td></tr>
+  <tr><td>Carbonates, MCO<sub>3</sub></td><td>All insoluble</td><td>CaCO<sub>3</sub> is limestone, chalk and seashell</td></tr>
+</table>
+
+<p>The two opposite trends are the basis of two standard tests. Barium sulfate is so insoluble that adding acidified barium chloride solution to an unknown gives a <strong>white precipitate</strong> only if sulfate ions are present:</p>
+
+<div class="equation">
+  Ba<sup>2+</sup>(aq) + SO<sub>4</sub><sup>2&minus;</sup>(aq) &rarr; BaSO<sub>4</sub>(s)
+</div>
+
+<p>It is also why a "barium meal" is safe to swallow for an X-ray: soluble barium salts are highly toxic, but barium sulfate does not dissolve in the gut, so essentially no Ba<sup>2+</sup>(aq) is absorbed. The acid is added first to destroy any carbonate, which would otherwise also give a white precipitate.</p>
+
+<h3>Thermal Decomposition of Group 2 Carbonates and Nitrates</h3>
+<p>Group 2 carbonates decompose on heating to form the metal oxide and carbon dioxide:</p>
+<div class="equation">
+  CaCO<sub>3</sub>(s) &rarr; CaO(s) + CO<sub>2</sub>(g)
+</div>
+<p>The temperature required for decomposition <strong>increases</strong> down the group. This is because larger cations have a lower charge density and therefore polarise the carbonate ion less. The less the carbonate ion is distorted, the harder it is to break the C&ndash;O bond and release CO<sub>2</sub>. MgCO<sub>3</sub> decomposes at a relatively low temperature (~540 &deg;C), while BaCO<sub>3</sub> requires a very high temperature (~1360 &deg;C).</p>
+
+<p>The same trend applies to Group 2 nitrates (decomposition temperature increases down the group), but nitrates decompose to give the metal oxide, nitrogen dioxide, and oxygen:</p>
+<div class="equation">
+  2Ca(NO<sub>3</sub>)<sub>2</sub>(s) &rarr; 2CaO(s) + 4NO<sub>2</sub>(g) + O<sub>2</sub>(g)
+</div>
+
+<h3>Group 2 ions with OH⁻, CO₃²⁻ and SO₄²⁻</h3>
+
+<table>
+    <tr><th>Ion</th><th>With OH⁻(aq)</th><th>With CO₃²⁻(aq)</th><th>With SO₄²⁻(aq)</th></tr>
+    <tr><td><strong>Mg²⁺</strong></td><td>White precipitate</td><td>White precipitate</td><td>No precipitate</td></tr>
+    <tr><td><strong>Ca²⁺</strong></td><td>Slight white precipitate</td><td>White precipitate</td><td>Slight white precipitate</td></tr>
+    <tr><td><strong>Ba²⁺</strong></td><td>No precipitate</td><td>White precipitate</td><td>White precipitate</td></tr>
+</table>
+
+<h3>Flame colours</h3>
+
+<table>
+    <tr><th>Li⁺</th><th>Na⁺</th><th>K⁺</th><th>Mg²⁺</th><th>Ca²⁺</th><th>Sr²⁺</th><th>Ba²⁺</th></tr>
+    <tr><td>Red</td><td>Yellow-orange</td><td>Lilac</td><td>None</td><td>Brick-red</td><td>Crimson</td><td>Apple green</td></tr>
+</table>
+
+<h2>3. Group 7</h2>
+
+<h3>Physical Properties and Trends</h3>
+
+<table>
+  <tr><th>Halogen</th><th>State at RTP</th><th>Colour</th><th>Electron config (outer)</th><th>Electronegativity</th></tr>
+  <tr><td>F<sub>2</sub></td><td>Pale yellow gas</td><td>Pale yellow</td><td>2s<sup>2</sup> 2p<sup>5</sup></td><td>4.0</td></tr>
+  <tr><td>Cl<sub>2</sub></td><td>Yellow-green gas</td><td>Yellow-green</td><td>3s<sup>2</sup> 3p<sup>5</sup></td><td>3.0</td></tr>
+  <tr><td>Br<sub>2</sub></td><td>Red-brown liquid</td><td>Red-brown</td><td>4s<sup>2</sup> 4p<sup>5</sup></td><td>2.8</td></tr>
+  <tr><td>I<sub>2</sub></td><td>Dark grey solid</td><td>Purple vapour</td><td>5s<sup>2</sup> 5p<sup>5</sup></td><td>2.5</td></tr>
+</table>
+
+<p><strong>Boiling points increase</strong> down the group because the molecules become larger with more electrons, so London (dispersion) forces become stronger and require more energy to overcome. This explains the trend from gas (F<sub>2</sub>, Cl<sub>2</sub>) to liquid (Br<sub>2</sub>) to solid (I<sub>2</sub>).</p>
+
+<h3>Displacement Reactions of Halogens</h3>
+<p>A more reactive halogen will displace a less reactive halide ion from an aqueous solution of its salt. This demonstrates the relative oxidising power of the halogens — the stronger oxidising agent oxidises the weaker halide.</p>
+
+<table>
+  <tr><th>Halogen added</th><th>KCl(aq)</th><th>KBr(aq)</th><th>KI(aq)</th></tr>
+  <tr><td>Cl<sub>2</sub>(aq)</td><td>No reaction</td><td>Orange/brown colour (Br<sub>2</sub> displaced)</td><td>Brown colour (I<sub>2</sub> displaced)</td></tr>
+  <tr><td>Br<sub>2</sub>(aq)</td><td>No reaction</td><td>No reaction</td><td>Brown/black colour (I<sub>2</sub> displaced)</td></tr>
+  <tr><td>I<sub>2</sub>(aq)</td><td>No reaction</td><td>No reaction</td><td>No reaction</td></tr>
+</table>
+
+<p><strong>Ionic equations for displacement reactions:</strong></p>
+<div class="equation">
+  Cl<sub>2</sub>(aq) + 2Br<sup>-</sup>(aq) &#8594; 2Cl<sup>-</sup>(aq) + Br<sub>2</sub>(aq)
+</div>
+<div class="equation">
+  Cl<sub>2</sub>(aq) + 2I<sup>-</sup>(aq) &#8594; 2Cl<sup>-</sup>(aq) + I<sub>2</sub>(aq)
+</div>
+<div class="equation">
+  Br<sub>2</sub>(aq) + 2I<sup>-</sup>(aq) &#8594; 2Br<sup>-</sup>(aq) + I<sub>2</sub>(aq)
+</div>
+
+<p>In each case, the halogen is the oxidising agent (it is reduced: Cl<sub>2</sub> + 2e<sup>-</sup> &#8594; 2Cl<sup>-</sup>), and the halide ion is the reducing agent (it is oxidised: 2Br<sup>-</sup> &#8594; Br<sub>2</sub> + 2e<sup>-</sup>).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 280" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Halogen Displacement — Observations</text>
+  <line x1="40" y1="55" x2="40" y2="200" stroke="#DC2626" stroke-width="2"/>
+  <polygon points="40,55 36,65 44,65" fill="#DC2626"/>
+  <text x="22" y="130" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626" font-weight="bold" transform="rotate(-90,22,130)">Stronger oxidiser</text>
+  <rect x="60" y="50" width="50" height="35" rx="5" fill="#d1fae5" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="85" y="72" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#16A34A">Cl&#8322;</text>
+  <rect x="120" y="100" width="50" height="35" rx="5" fill="#ffedd5" stroke="#D97706" stroke-width="1.5"/>
+  <text x="145" y="122" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#D97706">Br&#8322;</text>
+  <rect x="210" y="155" width="50" height="35" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="235" y="177" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#7c3aed">I&#8322;</text>
+  <line x1="110" y1="68" x2="145" y2="118" stroke="#16A34A" stroke-width="1.5"/>
+  <polygon points="145,118 138,114 142,122" fill="#16A34A"/>
+  <line x1="110" y1="68" x2="235" y2="170" stroke="#16A34A" stroke-width="1.5"/>
+  <polygon points="235,170 228,166 232,174" fill="#16A34A"/>
+  <line x1="170" y1="118" x2="235" y2="170" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="235,170 230,163 236,167" fill="#D97706"/>
+  <rect x="290" y="48" width="195" height="38" rx="5" fill="#d1fae5" stroke="#16A34A" stroke-width="1"/>
+  <text x="388" y="63" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">Cl&#8322; displaces Br&#8315; and I&#8315;</text>
+  <text x="388" y="78" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Cl&#8322; + 2Br&#8315; &#8594; 2Cl&#8315; + Br&#8322; (orange)</text>
+  <rect x="290" y="98" width="195" height="38" rx="5" fill="#ffedd5" stroke="#D97706" stroke-width="1"/>
+  <text x="388" y="113" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706" font-weight="bold">Br&#8322; displaces I&#8315; only</text>
+  <text x="388" y="128" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Br&#8322; + 2I&#8315; &#8594; 2Br&#8315; + I&#8322; (brown)</text>
+  <rect x="290" y="148" width="195" height="38" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="388" y="163" text-anchor="middle" font-family="system-ui" font-size="10" fill="#7c3aed" font-weight="bold">I&#8322; cannot displace Cl&#8315; or Br&#8315;</text>
+  <text x="388" y="178" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Least reactive halogen</text>
+  <rect x="60" y="210" width="425" height="28" rx="6" fill="#fff8e1" stroke="#D97706" stroke-width="1"/>
+  <text x="272" y="228" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="bold">Key: A more reactive halogen oxidises the less reactive halide ion</text>
+  <text x="250" y="260" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Confirm with cyclohexane layer: Br&#8322; = orange; I&#8322; = purple/violet</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  In displacement questions, always write the ionic equation and identify the oxidising and reducing agents. State which species is oxidised and which is reduced. Adding a non-polar solvent (cyclohexane) helps confirm the identity of the displaced halogen — Br<sub>2</sub> gives an orange organic layer, I<sub>2</sub> gives a purple/violet organic layer.
+</div>
+
+<h3>Tests for Halide Ions (Silver Nitrate Test)</h3>
+<p><strong>Method:</strong> Add dilute nitric acid (HNO<sub>3</sub>) to the solution first (to remove interfering ions like carbonate and hydroxide that would form precipitates with silver), then add a few drops of silver nitrate solution (AgNO<sub>3</sub>).</p>
+
+<table>
+  <tr><th>Halide ion</th><th>Silver halide precipitate</th><th>Colour</th><th>Solubility in dilute NH<sub>3</sub></th><th>Solubility in conc. NH<sub>3</sub></th></tr>
+  <tr><td>Cl<sup>-</sup></td><td>AgCl</td><td>White</td><td>Soluble (dissolves)</td><td>Soluble</td></tr>
+  <tr><td>Br<sup>-</sup></td><td>AgBr</td><td>Cream (off-white)</td><td>Insoluble</td><td>Soluble (dissolves)</td></tr>
+  <tr><td>I<sup>-</sup></td><td>AgI</td><td>Yellow</td><td>Insoluble</td><td>Insoluble</td></tr>
+</table>
+
+<div class="equation">
+  Ag<sup>+</sup>(aq) + X<sup>-</sup>(aq) &#8594; AgX(s)
+</div>
+
+<p>The ammonia test helps distinguish the precipitates if the colours are ambiguous. AgCl dissolves in dilute NH<sub>3</sub> because the ammonia forms a soluble complex: AgCl + 2NH<sub>3</sub> &#8594; [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + Cl<sup>-</sup>. AgBr requires concentrated NH<sub>3</sub>, and AgI does not dissolve at all.</p>
+
+<div class="exam-tip">
+  You MUST state that dilute nitric acid is added first — NOT hydrochloric acid (which would add chloride ions and give a false positive). NOT sulfuric acid either (which could precipitate insoluble sulfates). State the colour AND the formula of the precipitate for full marks.
+</div>
+
+<h2>4. Treating water</h2>
+
+<p><strong>Chlorine</strong> is added to drinking water to kill bacteria that cause diseases such as cholera and typhoid.</p>
+
+<p>Cl₂(g) + H₂O(l) ⇌ HCl(aq) + HClO(aq)</p>
+
+<ul>
+    <li><strong>For:</strong> it has stopped many deaths, and it keeps working in the pipes.</li>
+    <li><strong>Against:</strong> chlorine is toxic, and it can react with organic matter in water to make chlorinated compounds that may be harmful.</li>
+</ul>
+
+<p><strong>Fluoride</strong> ions are added in some areas to reduce tooth decay.</p>
+
+<ul>
+    <li><strong>For:</strong> fewer children need fillings.</li>
+    <li><strong>Against:</strong> too much can stain teeth and may weaken bones, and people cannot choose whether to take it.</li>
+</ul>
+
+<h2>5. Making and testing salts</h2>
+
+<table>
+    <tr><th>Type of salt</th><th>How to make it</th></tr>
+    <tr><td><strong>Insoluble</strong></td><td>Mix two solutions, filter off the precipitate, wash and dry</td></tr>
+    <tr><td><strong>Soluble, from an insoluble base</strong></td><td>Add excess base to warm acid, filter, evaporate some water, leave to crystallise</td></tr>
+    <tr><td><strong>Soluble, from an alkali</strong></td><td>Titrate, repeat without the indicator, evaporate some water, leave to crystallise</td></tr>
+</table>
+
+<h3>Gravimetric analysis</h3>
+
+<p>This finds the amount of an ion from the <strong>mass</strong> of a precipitate. To find sulfate in a solution:</p>
+
+<ol>
+    <li>Add <strong>excess</strong> barium chloride solution. BaSO₄ forms.</li>
+    <li>Filter through a weighed sintered glass crucible or ashless paper.</li>
+    <li>Wash with distilled water to remove soluble ions.</li>
+    <li>Dry and weigh until the mass is <strong>constant</strong>.</li>
+    <li>Moles of SO₄²⁻ = mass of BaSO₄ ÷ 233.</li>
+</ol>
+
+<div class="exam-tip">In tests, always give <strong>three</strong> things: the reagent, what you see, and what it shows. "Add barium chloride and dilute HCl. White precipitate. Sulfate is present."</div>
+
+</div>
+</body>
+</html>

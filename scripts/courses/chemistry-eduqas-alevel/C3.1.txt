@@ -1,0 +1,27 @@
+a What is the name of CH₃CH(CH₃)CH₂CH₃? || 2-methylbutane || 3-methylbutane || 2-ethylpropane || 1,1-dimethylpropane
+a What is the molecular formula of an alkane with 12 carbon atoms? || C₁₂H₂₆ || C₁₂H₂₄ || C₁₂H₂₂ || C₁₂H₂₈
+a Which compound has the highest boiling temperature? || Hexane || 2-methylpentane || 2,2-dimethylbutane || 2,3-dimethylbutane
+a Which pair are structural isomers? || Propan-1-ol and propan-2-ol || Propane and propene || Ethanol and ethanoic acid || Butane and pentane
+a What does a curly arrow show? || Movement of a pair of electrons || Movement of a hydrogen atom || Breaking of a molecule in half || Direction the molecule is moving
+a Which species is an electrophile? || H⁺ || OH⁻ || NH₃ || CN⁻
+a How many structural isomers have the formula C₅H₁₂? || 3 || 2 || 4 || 5
+r Which name is correct for CH₃CH₂CH(Br)CH(CH₃)₂? || 3-bromo-2-methylpentane || 2-methyl-3-bromopentane || 3-bromo-4-methylpentane || 2-bromo-1-methylbutane
+r How many structural isomers have the formula C₄H₉Br? || 4 || 3 || 5 || 2
+r Why does ethanol boil at a higher temperature than propane, although their Mr values are close? || Ethanol molecules form hydrogen bonds to each other || Ethanol molecules have more electrons than propane || The C–O bond is stronger than the C–C bond || Ethanol molecules have a longer carbon chain
+r Which formula belongs to a compound with one C=C and one –OH group in an open chain? || C₄H₈O || C₄H₁₀O || C₄H₆O || C₄H₈O₂
+r Bond fission gives CH₃⁺ and Cl⁻ from CH₃Cl. Which statement is right? || It is heterolytic, and Cl takes both electrons || It is homolytic, and Cl takes both electrons || It is heterolytic, and each atom takes one electron || It is homolytic, and each atom takes one electron
+r Which compound has the same empirical formula as ethene? || Cyclohexane || Hexane || Benzene || Ethane
+r A compound C₃H₆O₂ fizzes with sodium hydrogencarbonate. What is it? || Propanoic acid || Methyl ethanoate || Ethyl methanoate || 1-Hydroxypropanone
+wa 4 Explain why the boiling temperature rises from methane to hexane, and why branched alkanes boil lower than straight-chain isomers. || Larger molecules have more electrons (1); so van der Waals forces between them are stronger (1); Branched molecules have less surface contact (1); so the forces are weaker and need less energy to overcome (1)
+wa 4 Explain the difference between homolytic and heterolytic fission, giving what each one makes. || Homolytic: each atom takes one electron of the bond (1); Makes two radicals (1); Heterolytic: one atom takes both electrons (1); Makes a positive ion and a negative ion (1)
+wa 3 Define nucleophile, electrophile and radical. || Nucleophile: an electron pair donor (1); Electrophile: an electron pair acceptor (1); Radical: a species with an unpaired electron (1)
+wr 6 A compound contains 64.9% C, 13.5% H and 21.6% O by mass, and its Mr is 74. Find its molecular formula, then give the names of all the alcohols with this formula. || Moles: 5.41 C, 13.5 H, 1.35 O (1); Ratio 4 : 10 : 1, so C₄H₁₀O (1); Butan-1-ol (1); Butan-2-ol (1); 2-methylpropan-1-ol (1); 2-methylpropan-2-ol (1)
+wr 5 Butan-1-ol, butanal and pentane have similar Mr values. They boil at 118, 75 and 36 °C. Explain the order. || Pentane has only van der Waals forces (1); Butanal is polar, so it also has permanent dipole forces (1); Butan-1-ol has O–H, so it forms hydrogen bonds (1); Hydrogen bonds are the strongest of these forces (1); More energy is needed to separate the molecules (1)
+c What is a homologous series? ~~ Compounds with the same functional group and general formula. Each differs from the next by CH₂.
+c What are the general formulae of alkanes and alkenes? ~~ Alkanes CₙH₂ₙ₊₂. Alkenes CₙH₂ₙ.
+c What does a skeletal formula leave out? ~~ The C and H atoms of the chain. Each corner and end is a carbon.
+c How do you choose the numbers in an organic name? ~~ Number the longest chain so the functional group gets the lowest number.
+c What makes a substance dissolve in water? ~~ It can form hydrogen bonds with water. A long hydrocarbon chain makes it less soluble.
+a What is the empirical formula of C₆H₁₂O₂? || C₃H₆O || C₆H₁₂O₂ || CH₂O || C₂H₄O
+a Which type of formula is CH₃CH₂CHO? || Shortened (structural) || Displayed || Empirical || Skeletal
+r Which compound is most soluble in water? || CH₃CH₂CH₂OH || CH₃CH₂CH₂CH₂CH₂OH || CH₃CH₂CH₂CH₃ || CH₃CH₂CH₂Br

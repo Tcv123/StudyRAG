@@ -1,0 +1,18 @@
+r Butan-2-ol is heated with concentrated phosphoric acid. How many different alkenes form, counting stereoisomers? || 3 || 1 || 2 || 4
+r An alcohol C₄H₁₀O does not change the colour of hot acidified dichromate. What is it? || 2-methylpropan-2-ol || Butan-1-ol || Butan-2-ol || 2-methylpropan-1-ol
+r Which ester forms from CH₃CH₂COOH and CH₃OH? || Methyl propanoate || Propyl methanoate || Ethyl ethanoate || Methyl ethanoate
+r How is butanal made from butan-1-ol with little butanoic acid? || Distil off the product as it forms || Heat under reflux with excess dichromate || Leave at room temperature for a week || Add the alcohol to concentrated sulfuric acid
+r 9.20 g of ethanol (Mr 46.0) gives 11.0 g of ethyl ethanoate (Mr 88.0) with excess acid. What is the percentage yield? || 62.5% || 83.6% || 31.3% || 52.3%
+wa 4 Describe a test to tell ethanoic acid from ethanol, and explain why warming ethanoic acid with ethanol and concentrated sulfuric acid gives a sweet smell. || Add sodium hydrogencarbonate (1); Only the acid fizzes, giving CO₂ (1); The acid and alcohol react to make an ester, ethyl ethanoate (1); Sulfuric acid is the catalyst (1)
+c What are the conditions for making ethanol from ethene? ~~ Steam, about 300 °C, 60–70 atm and a phosphoric acid catalyst.
+c What are the conditions for making ethanol by fermentation? ~~ Sugar solution and yeast, about 35 °C, with no air.
+c What colour change shows that an alcohol has been oxidised by dichromate? ~~ Orange to green.
+c What does oxidising a primary alcohol make? ~~ An aldehyde first, then a carboxylic acid.
+c What does oxidising a secondary alcohol make? ~~ A ketone.
+c What is seen when a carboxylic acid is added to NaHCO₃? ~~ Fizzing. The gas (CO₂) turns limewater cloudy.
+c What reagent dehydrates an alcohol, and what forms? ~~ Hot concentrated sulfuric or phosphoric acid, or heated aluminium oxide. An alkene and water form.
+c What is the catalyst for esterification? ~~ Concentrated sulfuric acid.
+c Why are esters less soluble in water than acids of the same size? ~~ They have no O–H group, so they form fewer hydrogen bonds with water.
+c How is an ester separated from the reaction mixture? ~~ Distil it off, shake with aqueous sodium carbonate in a separating funnel, dry the ester layer, then distil again.
+p 6 Describe Three unlabelled bottles contain propan-1-ol, 2-methylpropan-2-ol and propanoic acid. Describe chemical tests that would identify each one. Give the reagents, conditions and observations. || Add sodium hydrogencarbonate (or sodium carbonate) to a sample of each; Only propanoic acid fizzes, giving off carbon dioxide; Warm the other two with potassium dichromate(VI) acidified with dilute sulfuric acid; Propan-1-ol turns the mixture from orange to green; This is because a primary alcohol can be oxidised; 2-methylpropan-2-ol is a tertiary alcohol, is not oxidised, and leaves the mixture orange
+p 6 Describe A student makes ethyl ethanoate from ethanol and ethanoic acid. Give the equation and conditions, and explain how the student could separate a reasonably pure sample of the ester. || CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O; Warm with a concentrated sulfuric acid catalyst; Distil off the ester, which has the lowest boiling point in the mixture; Shake the distillate with sodium hydrogencarbonate or sodium carbonate solution to remove acid; Run off the lower aqueous layer in a separating funnel; Dry the ester with an anhydrous salt such as calcium chloride, then distil again and collect at its boiling point

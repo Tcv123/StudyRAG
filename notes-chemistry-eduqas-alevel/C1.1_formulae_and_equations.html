@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C1.1 — Formulae and Equations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C1.1 Formulae and Equations</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to write formulae, use oxidation numbers, and write balanced full and ionic equations with state symbols.</p>
+
+<h2>1. Formulae of common ions</h2>
+
+<p>Learn these. Every formula in the course is built from them.</p>
+
+<table>
+    <tr><th>Charge</th><th>Ions</th></tr>
+    <tr><td><strong>1+</strong></td><td>Li⁺, Na⁺, K⁺, H⁺, Ag⁺, ammonium NH₄⁺</td></tr>
+    <tr><td><strong>2+</strong></td><td>Mg²⁺, Ca²⁺, Ba²⁺, Cu²⁺, Zn²⁺, Fe²⁺, Pb²⁺</td></tr>
+    <tr><td><strong>3+</strong></td><td>Al³⁺, Fe³⁺, Cr³⁺</td></tr>
+    <tr><td><strong>1−</strong></td><td>F⁻, Cl⁻, Br⁻, I⁻, hydroxide OH⁻, nitrate NO₃⁻, hydrogencarbonate HCO₃⁻</td></tr>
+    <tr><td><strong>2−</strong></td><td>O²⁻, S²⁻, carbonate CO₃²⁻, sulfate SO₄²⁻</td></tr>
+    <tr><td><strong>3−</strong></td><td>N³⁻, phosphate PO₄³⁻</td></tr>
+</table>
+
+<p>To write a formula, make the total charge <strong>zero</strong>. Use brackets when there is more than one ion made of several atoms.</p>
+
+<ul>
+    <li>Al³⁺ and SO₄²⁻: two Al³⁺ (6+) balance three SO₄²⁻ (6−), so the formula is <strong>Al₂(SO₄)₃</strong>.</li>
+    <li>Ca²⁺ and OH⁻: <strong>Ca(OH)₂</strong>.</li>
+    <li>NH₄⁺ and CO₃²⁻: <strong>(NH₄)₂CO₃</strong>.</li>
+</ul>
+
+<p>A Roman numeral gives the oxidation number of the metal: iron(II) is Fe²⁺ and iron(III) is Fe³⁺.</p>
+
+<h3>Rules for Assigning Oxidation States</h3>
+<ol>
+  <li>Elements in their standard state: oxidation state = <strong>0</strong> (e.g. O<sub>2</sub>, Fe, Na, Cl<sub>2</sub>)</li>
+  <li>Monatomic ions: oxidation state = <strong>ion charge</strong> (e.g. Na<sup>+</sup> = +1, Cl<sup>-</sup> = -1, Fe<sup>3+</sup> = +3)</li>
+  <li>Oxygen: usually <strong>-2</strong> (exceptions: peroxides like H<sub>2</sub>O<sub>2</sub> = -1, OF<sub>2</sub> = +2)</li>
+  <li>Hydrogen: usually <strong>+1</strong> (exception: metal hydrides like NaH = -1)</li>
+  <li>Fluorine: always <strong>-1</strong> (most electronegative element)</li>
+  <li>Sum of oxidation states in a neutral compound = <strong>0</strong></li>
+  <li>Sum of oxidation states in a polyatomic ion = <strong>ion charge</strong></li>
+</ol>
+
+<p><strong>Disproportionation:</strong> A reaction in which the same element is simultaneously oxidised and reduced. Example: Cl<sub>2</sub> + 2NaOH &rarr; NaCl + NaClO + H<sub>2</sub>O. Chlorine starts at oxidation state 0 and is both reduced to -1 (in NaCl) and oxidised to +1 (in NaClO).</p>
+
+<h3>Worked examples</h3>
+
+<ul>
+    <li><strong>S in H₂SO₄:</strong> 2(+1) + S + 4(−2) = 0, so S = <strong>+6</strong>.</li>
+    <li><strong>N in NO₃⁻:</strong> N + 3(−2) = −1, so N = <strong>+5</strong>.</li>
+    <li><strong>Cr in Cr₂O₇²⁻:</strong> 2Cr + 7(−2) = −2, so Cr = <strong>+6</strong>.</li>
+    <li><strong>O in H₂O₂:</strong> hydrogen is +1, so oxygen is <strong>−1</strong>. Peroxides are an exception.</li>
+</ul>
+
+<div class="definition">
+    <strong>Oxidation</strong> is loss of electrons, and the oxidation number goes <strong>up</strong>. <strong>Reduction</strong> is gain of electrons, and the oxidation number goes <strong>down</strong>.
+</div>
+
+<h2>2. Balanced equations</h2>
+
+<ol>
+    <li>Write the correct formulae. Never change them to make an equation balance.</li>
+    <li>Balance each element with numbers <strong>in front</strong> of the formulae.</li>
+    <li>Leave elements such as O₂ until last.</li>
+    <li>Add state symbols: (s), (l), (g), (aq).</li>
+</ol>
+
+<p>For butane: C₄H₁₀ needs 4CO₂ and 5H₂O. That is 13 oxygen atoms, so 6½O₂.</p>
+
+<p>C₄H₁₀(g) + 6½O₂(g) → 4CO₂(g) + 5H₂O(l)</p>
+
+<h2>3. Ionic equations</h2>
+
+<p>An <strong>ionic equation</strong> shows only the ions that change. Ions that stay the same are <strong>spectator ions</strong>.</p>
+
+<ol>
+    <li>Write the full equation.</li>
+    <li>Split anything that is dissolved <strong>and</strong> ionic, or a strong acid, into ions.</li>
+    <li>Leave solids, liquids, gases and covalent molecules whole.</li>
+    <li>Cancel the ions that are on both sides.</li>
+    <li>Check that atoms <strong>and</strong> total charge balance.</li>
+</ol>
+
+<table>
+    <tr><th>Reaction</th><th>Ionic equation</th></tr>
+    <tr><td><strong>Acid and alkali</strong></td><td>H⁺(aq) + OH⁻(aq) → H₂O(l)</td></tr>
+    <tr><td><strong>Acid and carbonate</strong></td><td>2H⁺(aq) + CO₃²⁻(aq) → CO₂(g) + H₂O(l)</td></tr>
+    <tr><td><strong>Acid and magnesium</strong></td><td>Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)</td></tr>
+    <tr><td><strong>Precipitate of barium sulfate</strong></td><td>Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)</td></tr>
+    <tr><td><strong>Precipitate of silver chloride</strong></td><td>Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</td></tr>
+    <tr><td><strong>Halogen displacement</strong></td><td>Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)</td></tr>
+</table>
+
+<div class="exam-tip">Always check the charge as well as the atoms. Al + Cu²⁺ → Al³⁺ + Cu has the right atoms but the wrong charge. The correct equation is 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu.</div>
+
+<h2>4. Using oxidation numbers to spot redox</h2>
+
+<p>In 2Mg + CO₂ → 2MgO + C, magnesium goes from 0 to +2, so it is <strong>oxidised</strong>. Carbon goes from +4 to 0, so it is <strong>reduced</strong>. Oxygen stays at −2.</p>
+
+<p>In BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl, no oxidation number changes, so it is <strong>not</strong> redox.</p>
+
+<div class="exam-tip">When a question says "use oxidation numbers", give the element, both numbers with their signs, and the word oxidised or reduced.</div>
+
+<h2>5. Practice in steps</h2>
+
+<p><strong>Question.</strong> Aqueous sodium carbonate is added to dilute nitric acid. Write the full and ionic equations.</p>
+
+<ol>
+    <li>Formulae: Na₂CO₃, HNO₃, NaNO₃, H₂O, CO₂.</li>
+    <li>Balance: Na₂CO₃ + 2HNO₃ → 2NaNO₃ + H₂O + CO₂.</li>
+    <li>Split into ions: 2Na⁺ + CO₃²⁻ + 2H⁺ + 2NO₃⁻ → 2Na⁺ + 2NO₃⁻ + H₂O + CO₂.</li>
+    <li>Cancel 2Na⁺ and 2NO₃⁻.</li>
+    <li>Result: <strong>CO₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + CO₂(g)</strong>. The charge is 0 on both sides.</li>
+</ol>
+
+<p>If the carbonate is a <strong>solid</strong> that does not dissolve, such as CaCO₃, do not split it: CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g).</p>
+
+<h3>Molecules with formulae you should know</h3>
+
+<p>Water H₂O, ammonia NH₃, methane CH₄, hydrogen peroxide H₂O₂, sulfur dioxide SO₂, nitrogen dioxide NO₂, hydrochloric acid HCl, sulfuric acid H₂SO₄, nitric acid HNO₃, ethanoic acid CH₃COOH.</p>
+
+</div>
+</body>
+</html>

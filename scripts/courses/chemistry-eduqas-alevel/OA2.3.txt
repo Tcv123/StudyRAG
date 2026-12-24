@@ -1,0 +1,58 @@
+g What reagent reduces a carboxylic acid to a primary alcohol? || LiAlH₄ in dry ether || NaBH₄ in water || Acidified K₂Cr₂O₇ || Tollens' reagent
+g What gas is lost when a carboxylic acid is decarboxylated? || Carbon dioxide || Carbon monoxide || Hydrogen || Methane
+g What is used to decarboxylate sodium ethanoate? || Soda lime || Limewater || Dilute HCl || Nickel
+g What forms when ethanoyl chloride reacts with ammonia? || Ethanamide || Ethanenitrile || Ethylamine || Ammonium ethanoate only
+g What oxidises methylbenzene to benzoic acid? || Alkaline KMnO₄, then acid || Cold dilute nitric acid || NaBH₄ in water || Bromine water in the dark
+a Which list has the acids in order, weakest first? || Phenol, ethanoic acid, hydrochloric acid || Ethanoic acid, phenol, hydrochloric acid || Hydrochloric acid, ethanoic acid, phenol || Phenol, hydrochloric acid, ethanoic acid
+a What forms when ethanenitrile is heated with dilute hydrochloric acid? || Ethanoic acid and NH₄Cl || Ethanol and N₂ || Methanoic acid and NH₃ || Ethylamine and Cl₂
+a What forms when ethanenitrile is reduced with LiAlH₄? || Ethylamine || Ethanamide || Ethanol || Methylamine
+a What turns an amide into a nitrile? || P₄O₁₀ with heat || LiAlH₄ in ether || Dilute HCl with heat || NaOH(aq) with heat
+a What is made when 1-bromopropane is heated with KCN in ethanol? || Butanenitrile || Propanenitrile || Propanamide || Butylamine
+a What turns a carboxylic acid into an acid chloride? || SOCl₂ or PCl₅ || HCl(aq) || NaCl and heat || Cl₂ in UV light
+a What forms when an ester is heated under reflux with NaOH(aq)? || A carboxylate salt and an alcohol || A carboxylic acid and an alcohol || A carboxylate salt and an aldehyde || An acid chloride and water
+a Which hydrocarbon forms when sodium propanoate is heated with soda lime? || Ethane || Propane || Methane || Ethene
+a What forms when ethanamide is warmed with NaOH(aq)? || Sodium ethanoate and NH₃ || Ethanoic acid and N₂ || Ethylamine and CO₂ || Sodium ethoxide and NH₃
+a Which compound reacts fastest with cold water? || Ethanoyl chloride || Chloroethane || Chlorobenzene || Ethyl ethanoate
+r Bromoethane is to be made into propanoic acid. Which route works? || KCN in ethanol, then dilute acid with heat || NaOH(aq), then acidified dichromate || NH₃ in ethanol, then dilute acid with heat || KOH in ethanol, then concentrated acid
+r Why does ethanoyl chloride hydrolyse faster than chloroethane? || Its C is very δ+ because it is joined to O and Cl || Its C–Cl bond is stronger because of the C=O || Its molecule is larger, so it collides more often || Its chlorine is a better nucleophile than water
+r Which compound gives ammonia when warmed with NaOH(aq), and a carboxylic acid when the solution is then acidified? || CH₃CH₂CONH₂ || CH₃CH₂CH₂NH₂ || CH₃COOCH₃ || CH₃CH₂COCl
+r Why is ethanoic acid a stronger acid than phenol? || The charge in ethanoate is shared equally by two O atoms || The charge in phenoxide is shared equally by two O atoms || Ethanoic acid has more hydrogen atoms that can be lost || Phenol cannot lose a hydrogen ion in any solution
+r 2.40 g of benzamide (Mr 121) is hydrolysed and 2.17 g of benzoic acid (Mr 122) is made. What is the yield? || 89.7% || 90.4% || 98.0% || 78.6%
+r Ethylbenzene is heated with alkaline KMnO₄ and then acidified. What is the main organic product? || Benzoic acid || Phenylethanoic acid || Phenylethanone || Ethanoic acid
+r A nitrile C₃H₅N is reduced with LiAlH₄, and the product is treated with ethanoyl chloride. What type of compound forms? || An N-substituted amide || A secondary amine || An acid chloride || An ester
+wg 2 State the reagents needed to turn benzoic acid into benzene. || Soda lime (sodium hydroxide and calcium oxide) (1); Heat (1)
+wg 2 Write the equation for the hydrolysis of ethanoyl chloride and state what is seen. || CH₃COCl + H₂O → CH₃COOH + HCl (1); Steamy white fumes (1)
+wg 3 Name the type of compound made when ethanoyl chloride reacts with water, ethanol and ammonia. || Carboxylic acid (1); Ester (1); Amide (1)
+wa 4 Explain why heating a halogenoalkane with potassium cyanide is useful in synthesis, and give two reactions of the product. || It adds a carbon atom to the chain (1); by nucleophilic substitution, giving a nitrile (1); Heating with dilute acid gives a carboxylic acid (1); LiAlH₄ gives a primary amine (1)
+wa 4 Compare acid hydrolysis and alkaline hydrolysis of ethyl ethanoate. || Both need heating under reflux (1); Acid gives ethanoic acid and ethanol (1); and is reversible (1); Alkali gives sodium ethanoate and ethanol and goes to completion (1)
+wa 3 Describe how benzoic acid is made from methylbenzene and collected as a solid. || Heat under reflux with alkaline potassium manganate(VII) (1); Filter off MnO₂ and acidify with dilute HCl (1); Benzoic acid comes out of the cold solution, then filter it off (1)
+wa 4 Put chloroethane, chlorobenzene and ethanoyl chloride in order of how fast they hydrolyse, and explain the order. || Ethanoyl chloride, then chloroethane, then chlorobenzene (1); Carbon in ethanoyl chloride is joined to two electronegative atoms, so it is very δ+ (1); Chloroethane has only one, so it needs warm alkali (1); In chlorobenzene a lone pair on Cl strengthens C–Cl and the ring repels nucleophiles (1)
+wr 6 Plan a route from 1-bromobutane to pentan-1-ol. Give reagents, conditions, the products of each stage and the types of reaction. || KCN in ethanol, heat under reflux (1); gives pentanenitrile, nucleophilic substitution (1); Heat with dilute hydrochloric acid (1); gives pentanoic acid, hydrolysis (1); LiAlH₄ in dry ether (1); gives pentan-1-ol, reduction (1)
+c What does LiAlH₄ do to a carboxylic acid? ~~ Reduces it to a primary alcohol. It is used in dry ether, because it reacts with water.
+c What does decarboxylation mean? ~~ Losing CO₂. Heating a sodium salt of a carboxylic acid with soda lime gives a hydrocarbon with one carbon less.
+c How do you make an acid chloride? ~~ Warm the carboxylic acid with SOCl₂ or PCl₅.
+c How is an amide hydrolysed? ~~ Heat with dilute acid (gives the acid and NH₄⁺) or alkali (gives the salt and NH₃).
+c How is a nitrile made from a halogenoalkane? ~~ Heat with KCN in ethanol. The chain gets one carbon longer.
+c How is a nitrile hydrolysed? ~~ Heat under reflux with dilute acid. It gives a carboxylic acid and an ammonium salt.
+c What does LiAlH₄ do to a nitrile? ~~ Reduces it to a primary amine.
+c How is an amide made from an acid chloride? ~~ React it with ammonia at room temperature. HCl also forms.
+c How is an amide turned into a nitrile? ~~ Remove water by heating with P₄O₁₀.
+c How is methylbenzene turned into benzoic acid? ~~ Heat under reflux with alkaline KMnO₄, then add acid.
+c Put water, ethanol, phenol and carboxylic acids in order of acidity. ~~ Carboxylic acids are strongest, then phenol, then water, then ethanol.
+c Why is a carboxylic acid more acidic than an alcohol? ~~ The charge on its ion is shared by two O atoms, which makes the ion more stable.
+c What is alkaline hydrolysis of an ester? ~~ Heat with NaOH(aq). It gives a carboxylate salt and an alcohol, and it is not reversible.
+c How do you get ethanoic acid from sodium ethanoate? ~~ Add a strong acid such as HCl.
+c What does a hydroxynitrile give with hot dilute acid? ~~ A hydroxy acid, such as 2-hydroxypropanoic acid from 2-hydroxypropanenitrile.
+c Why do acid chlorides react so easily with nucleophiles? ~~ The carbon of –COCl is very δ+ because both O and Cl pull electrons from it.
+c What gas shows that a compound is an amide when it is warmed with NaOH? ~~ Ammonia, which turns damp red litmus paper blue.
+g What is the formula of ethanamide? || CH₃CONH₂ || CH₃CH₂NH₂ || CH₃CN || CH₃COONH₄
+g What is the functional group of a nitrile? || –C≡N || –CONH₂ || –NH₂ || –N=N–
+g What is a carboxylic acid turned into by SOCl₂? || An acid chloride || An ester || An amide || An aldehyde
+g What is seen when ethanoyl chloride is added to water? || Steamy white fumes || A silver mirror || A yellow solid || A purple solution
+g What happens to the number of carbons when a halogenoalkane becomes a nitrile? || It goes up by one || It goes down by one || It stays the same || It doubles
+g Which gas is given off when an acid reacts with NaHCO₃? || CO₂ || NH₃ || HCl || H₂
+g What is the solvent for LiAlH₄? || Dry ether || Water || Dilute acid || Ethanol
+a What forms when butanoic acid reacts with propan-1-ol and acid? || Propyl butanoate || Butyl propanoate || Propyl propanoate || Butanamide
+r Which reagent turns C₆H₅COOH into C₆H₅CH₂OH? || LiAlH₄ in dry ether || NaBH₄ in water || Tin and concentrated HCl || Hydrogen with a warm nickel catalyst
+wr 5 Methyl benzoate is heated under reflux with aqueous sodium hydroxide, and the mixture is cooled and acidified. Explain what happens at each stage and how solid benzoic acid is purified. || Alkaline hydrolysis gives sodium benzoate and methanol (1); Reflux is used because the reaction is slow (1); Adding HCl gives a white precipitate of benzoic acid, which hardly dissolves in cold water (1); Filter and recrystallise from the minimum volume of hot water (1); Check that the melting temperature is sharp, at about 122 °C (1)
+p 3 Write Write equations for ethanamide reacting with (i) hot dilute hydrochloric acid and (ii) hot aqueous sodium hydroxide, and say how you would test for the gas in (ii). || CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl (1); CH₃CONH₂ + NaOH → CH₃COONa + NH₃ (1); Damp red litmus paper turns blue (1)

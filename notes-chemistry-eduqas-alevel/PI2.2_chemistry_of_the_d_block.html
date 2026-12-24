@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas PI2.2 — Chemistry of the d-Block</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PI2.2 Chemistry of the d-Block</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 1: Physical and Inorganic Chemistry</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to know what makes a transition element, why its compounds are coloured, the shapes and reactions of complexes, and how transition metals act as catalysts.</p>
+
+<h3>Definition and Electron Configuration</h3>
+
+<div class="definition">
+  <strong>Transition metal:</strong> A d-block element that forms at least one stable ion with a partially filled d sub-shell. This definition excludes scandium (Sc<sup>3+</sup> = [Ar] 3d<sup>0</sup>) and zinc (Zn<sup>2+</sup> = [Ar] 3d<sup>10</sup>) because their ions have either empty or full d orbitals.
+</div>
+
+<p><strong>Key rule for electron configurations:</strong> When atoms form ions, the 4s electrons are removed first (despite being filled first in atoms) because once the 3d orbitals are occupied, the 4s orbital is at a higher energy. Then 3d electrons are removed if necessary.</p>
+
+<table>
+  <tr><th>Species</th><th>Electron configuration</th><th>Notes</th></tr>
+  <tr><td>Fe</td><td>[Ar] 3d<sup>6</sup> 4s<sup>2</sup></td><td>Standard filling</td></tr>
+  <tr><td>Fe<sup>2+</sup></td><td>[Ar] 3d<sup>6</sup></td><td>Both 4s electrons removed first</td></tr>
+  <tr><td>Fe<sup>3+</sup></td><td>[Ar] 3d<sup>5</sup></td><td>Half-filled d sub-shell (stable)</td></tr>
+  <tr><td>Cu</td><td>[Ar] 3d<sup>10</sup> 4s<sup>1</sup></td><td>Anomalous: one 4s electron promoted to complete 3d</td></tr>
+  <tr><td>Cu<sup>+</sup></td><td>[Ar] 3d<sup>10</sup></td><td>Full d sub-shell (not a transition metal ion)</td></tr>
+  <tr><td>Cu<sup>2+</sup></td><td>[Ar] 3d<sup>9</sup></td><td>Partially filled d sub-shell (transition metal ion)</td></tr>
+  <tr><td>Cr</td><td>[Ar] 3d<sup>5</sup> 4s<sup>1</sup></td><td>Anomalous: half-filled 3d is more stable</td></tr>
+  <tr><td>Cr<sup>3+</sup></td><td>[Ar] 3d<sup>3</sup></td><td>Most common Cr ion</td></tr>
+  <tr><td>V</td><td>[Ar] 3d<sup>3</sup> 4s<sup>2</sup></td><td>Standard filling</td></tr>
+  <tr><td>Mn<sup>2+</sup></td><td>[Ar] 3d<sup>5</sup></td><td>Half-filled, very stable</td></tr>
+</table>
+
+<div class="exam-tip">
+  Cr and Cu have anomalous electron configurations. Cr is [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (not 3d<sup>4</sup> 4s<sup>2</sup>) because a half-filled 3d sub-shell provides extra stability through exchange energy. Cu is [Ar] 3d<sup>10</sup> 4s<sup>1</sup> (not 3d<sup>9</sup> 4s<sup>2</sup>) because a fully filled 3d sub-shell is more stable. These are very commonly examined.
+</div>
+
+<h3>Oxidation states to know</h3>
+
+<p>Transition elements have several oxidation states because their 4s and 3d electrons have <strong>similar energies</strong>.</p>
+
+<table>
+    <tr><th>Element</th><th>Oxidation states</th><th>Examples and colours</th></tr>
+    <tr><td><strong>Chromium</strong></td><td>+3, +6</td><td>Cr³⁺ green, CrO₄²⁻ yellow, Cr₂O₇²⁻ orange</td></tr>
+    <tr><td><strong>Manganese</strong></td><td>+2, +4, +7</td><td>Mn²⁺ very pale pink, MnO₂ black-brown solid, MnO₄⁻ purple</td></tr>
+    <tr><td><strong>Iron</strong></td><td>+2, +3</td><td>Fe²⁺ pale green, Fe³⁺ yellow</td></tr>
+    <tr><td><strong>Cobalt</strong></td><td>+2, +3</td><td>[Co(H₂O)₆]²⁺ pink</td></tr>
+    <tr><td><strong>Copper</strong></td><td>+1, +2</td><td>[Cu(H₂O)₆]²⁺ blue, Cu⁺ compounds often white</td></tr>
+</table>
+
+<p>Chromium also turns between two ions: Cr₂O₇²⁻ + 2OH⁻ ⇌ 2CrO₄²⁻ + H₂O. Alkali turns orange dichromate into yellow chromate. Acid turns it back.</p>
+
+<h3>Complex Ions</h3>
+
+<div class="definition">
+  <strong>Complex ion:</strong> A central metal ion surrounded by ligands. A <strong>ligand</strong> is a molecule or ion that donates a <strong>lone pair</strong> of electrons to the central metal ion to form a <strong>dative (coordinate) bond</strong>. The <strong>coordination number</strong> is the total number of dative bonds to the central metal ion.
+</div>
+
+<table>
+  <tr><th>Ligand</th><th>Type</th><th>Lone Pairs Donated</th><th>Example Complex</th></tr>
+  <tr><td>H<sub>2</sub>O</td><td>Monodentate</td><td>1</td><td>[Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> (pale blue)</td></tr>
+  <tr><td>NH<sub>3</sub></td><td>Monodentate</td><td>1</td><td>[Cu(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>2</sub>]<sup>2+</sup> (deep blue)</td></tr>
+  <tr><td>Cl<sup>&minus;</sup></td><td>Monodentate</td><td>1</td><td>[CuCl<sub>4</sub>]<sup>2&minus;</sup> (yellow-green)</td></tr>
+  <tr><td>NH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> (en)</td><td>Bidentate</td><td>2</td><td>[Ni(en)<sub>3</sub>]<sup>2+</sup></td></tr>
+  <tr><td>EDTA<sup>4&minus;</sup></td><td>Hexadentate</td><td>6</td><td>[Fe(EDTA)]<sup>&minus;</sup></td></tr>
+</table>
+
+<div class="definition">
+  <strong>Monodentate:</strong> A ligand that donates one lone pair (forms one dative bond). <strong>Bidentate:</strong> Donates two lone pairs from two different atoms. <strong>Hexadentate (polydentate):</strong> Donates six lone pairs, e.g. EDTA wraps around the central ion, forming 6 bonds.
+</div>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 300" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Shapes of Complex Ions</text>
+  
+  <g transform="translate(90,160)">
+    <text x="0" y="-90" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Octahedral</text>
+    <text x="0" y="-78" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">Coord. no. = 6</text>
+    <circle cx="0" cy="0" r="14" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+    <text x="0" y="4" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a73e8">Cu&#178;&#8314;</text>
+    <line x1="0" y1="-14" x2="0" y2="-45" stroke="#1a73e8" stroke-width="1.2"/>
+    <circle cx="0" cy="-50" r="10" fill="#bfdbfe" stroke="#1a73e8" stroke-width="0.8"/>
+    <text x="0" y="-47" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">H&#8322;O</text>
+    <line x1="0" y1="14" x2="0" y2="45" stroke="#1a73e8" stroke-width="1.2"/>
+    <circle cx="0" cy="50" r="10" fill="#bfdbfe" stroke="#1a73e8" stroke-width="0.8"/>
+    <text x="0" y="53" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">H&#8322;O</text>
+    <line x1="-14" y1="0" x2="-45" y2="0" stroke="#1a73e8" stroke-width="1.2"/>
+    <circle cx="-50" cy="0" r="10" fill="#bfdbfe" stroke="#1a73e8" stroke-width="0.8"/>
+    <text x="-50" y="3" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">H&#8322;O</text>
+    <line x1="14" y1="0" x2="45" y2="0" stroke="#1a73e8" stroke-width="1.2"/>
+    <circle cx="50" cy="0" r="10" fill="#bfdbfe" stroke="#1a73e8" stroke-width="0.8"/>
+    <text x="50" y="3" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">H&#8322;O</text>
+    <line x1="8" y1="10" x2="30" y2="35" stroke="#1a73e8" stroke-width="1.2"/>
+    <circle cx="35" cy="40" r="10" fill="#bfdbfe" stroke="#1a73e8" stroke-width="0.8"/>
+    <text x="35" y="43" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">H&#8322;O</text>
+    <line x1="-8" y1="-10" x2="-30" y2="-35" stroke="#1a73e8" stroke-width="1" stroke-dasharray="3,2"/>
+    <circle cx="-35" cy="-40" r="10" fill="#bfdbfe" stroke="#1a73e8" stroke-width="0.8"/>
+    <text x="-35" y="-37" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">H&#8322;O</text>
+    <text x="0" y="80" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">90&deg; bond angles</text>
+    <text x="0" y="95" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">[Cu(H&#8322;O)&#8326;]&#178;&#8314;</text>
+    <text x="0" y="107" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a73e8">pale blue</text>
+  </g>
+  
+  <g transform="translate(280,160)">
+    <text x="0" y="-90" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Tetrahedral</text>
+    <text x="0" y="-78" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">Coord. no. = 4</text>
+    <circle cx="0" cy="0" r="14" fill="#fef2f2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="0" y="4" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">Cu&#178;&#8314;</text>
+    <line x1="-8" y1="-12" x2="-35" y2="-45" stroke="#DC2626" stroke-width="1.2"/>
+    <circle cx="-40" cy="-50" r="10" fill="#fecaca" stroke="#DC2626" stroke-width="0.8"/>
+    <text x="-40" y="-47" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">Cl&#8315;</text>
+    <line x1="8" y1="-12" x2="35" y2="-45" stroke="#DC2626" stroke-width="1.2"/>
+    <circle cx="40" cy="-50" r="10" fill="#fecaca" stroke="#DC2626" stroke-width="0.8"/>
+    <text x="40" y="-47" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">Cl&#8315;</text>
+    <line x1="-10" y1="10" x2="-35" y2="40" stroke="#DC2626" stroke-width="1.2"/>
+    <circle cx="-40" cy="46" r="10" fill="#fecaca" stroke="#DC2626" stroke-width="0.8"/>
+    <text x="-40" y="49" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">Cl&#8315;</text>
+    <line x1="10" y1="10" x2="35" y2="40" stroke="#DC2626" stroke-width="1.2"/>
+    <circle cx="40" cy="46" r="10" fill="#fecaca" stroke="#DC2626" stroke-width="0.8"/>
+    <text x="40" y="49" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">Cl&#8315;</text>
+    <text x="0" y="80" text-anchor="middle" font-family="system-ui" font-size="8" fill="#64748b">109.5&deg; bond angles</text>
+    <text x="0" y="95" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">[CuCl&#8324;]&#178;&#8315;</text>
+    <text x="0" y="107" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">yellow-green</text>
+  </g>
+  
+  <rect x="360" y="115" width="125" height="70" rx="5" fill="#fff8e1" stroke="#D97706" stroke-width="0.8"/>
+  <text x="422" y="130" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#b45309">Why shape changes:</text>
+  <text x="368" y="144" font-family="system-ui" font-size="7" fill="#1a1a2e">Cl&#8315; is larger than H&#8322;O,</text>
+  <text x="368" y="155" font-family="system-ui" font-size="7" fill="#1a1a2e">so only 4 Cl&#8315; can fit</text>
+  <text x="368" y="166" font-family="system-ui" font-size="7" fill="#1a1a2e">around the central ion.</text>
+  <text x="368" y="178" font-family="system-ui" font-size="7" fill="#1a1a2e">Coord. no. 6 &rarr; 4</text>
+</svg>
+</div>
+
+<h3>Complexes to know</h3>
+
+<table>
+    <tr><th>Complex</th><th>Shape</th><th>Colour</th></tr>
+    <tr><td><strong>[Cu(H₂O)₆]²⁺</strong></td><td>Octahedral</td><td>Pale blue</td></tr>
+    <tr><td><strong>[Cu(NH₃)₄(H₂O)₂]²⁺</strong></td><td>Octahedral</td><td>Royal blue</td></tr>
+    <tr><td><strong>[CuCl₄]²⁻</strong></td><td>Tetrahedral</td><td>Yellow or green</td></tr>
+    <tr><td><strong>[Co(H₂O)₆]²⁺</strong></td><td>Octahedral</td><td>Pink</td></tr>
+    <tr><td><strong>[CoCl₄]²⁻</strong></td><td>Tetrahedral</td><td>Blue</td></tr>
+</table>
+
+<p>Chloride ions are larger than water molecules, so only <strong>four</strong> fit round the metal ion.</p>
+
+<h3>Ligand exchange</h3>
+
+<ul>
+    <li><strong>Copper with ammonia:</strong> a little NH₃ gives a pale blue precipitate of Cu(OH)₂. Excess NH₃ dissolves it to a royal blue solution: [Cu(H₂O)₆]²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O.</li>
+    <li><strong>Copper with concentrated HCl:</strong> [Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O. Blue goes to green, then yellow. Water turns it back to blue.</li>
+    <li><strong>Cobalt with concentrated HCl:</strong> [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O. Pink goes to blue.</li>
+</ul>
+
+<h2>1. Why complexes are coloured</h2>
+
+<ol>
+    <li>In a free ion, the five 3d orbitals have the <strong>same</strong> energy.</li>
+    <li>Six ligands in an octahedral complex split them into <strong>three lower</strong> and <strong>two higher</strong> orbitals.</li>
+    <li>An electron absorbs light and moves from a lower to a higher d orbital. The energy absorbed is ΔE = hf.</li>
+    <li>The rest of the light passes through. You see the colours that were <strong>not</strong> absorbed.</li>
+</ol>
+
+<p>In a tetrahedral complex, the split is the other way up: two lower and three higher, with a smaller gap. So changing the shape or the ligand changes the colour.</p>
+
+<ul>
+    <li><strong>Sc³⁺</strong> has no d electrons, so it is colourless.</li>
+    <li><strong>Zn²⁺ and Cu⁺</strong> have a full 3d¹⁰ sub-shell. No electron can move up, so they are colourless.</li>
+</ul>
+
+<h2>2. Catalysts</h2>
+
+<p>Transition metals make good catalysts because they have <strong>partly filled d orbitals</strong> and <strong>variable oxidation states</strong>.</p>
+
+<ul>
+    <li><strong>Heterogeneous:</strong> reactants stick to the surface (<strong>adsorption</strong>), bonds weaken, they react, and the products leave.</li>
+    <li><strong>Homogeneous:</strong> the metal ion changes oxidation state in one step and changes back in the next.</li>
+</ul>
+
+<table>
+    <tr><th>Catalyst</th><th>Reaction</th></tr>
+    <tr><td><strong>Iron</strong></td><td>N₂ + 3H₂ ⇌ 2NH₃ (Haber process)</td></tr>
+    <tr><td><strong>Vanadium(V) oxide</strong></td><td>2SO₂ + O₂ ⇌ 2SO₃ (Contact process)</td></tr>
+    <tr><td><strong>Nickel</strong></td><td>Adding hydrogen to alkenes</td></tr>
+    <tr><td><strong>Manganese(IV) oxide</strong></td><td>Breaking down hydrogen peroxide</td></tr>
+</table>
+
+<h2>3. Reactions with sodium hydroxide</h2>
+
+<table>
+    <tr><th>Ion</th><th>A little NaOH(aq)</th><th>Excess NaOH(aq)</th></tr>
+    <tr><td><strong>Cr³⁺</strong></td><td>Grey-green precipitate, Cr(OH)₃</td><td><strong>Dissolves</strong> to a deep green solution, [Cr(OH)₆]³⁻</td></tr>
+    <tr><td><strong>Fe²⁺</strong></td><td>Dark green precipitate, Fe(OH)₂, turns brown in air</td><td>No change</td></tr>
+    <tr><td><strong>Fe³⁺</strong></td><td>Red-brown precipitate, Fe(OH)₃</td><td>No change</td></tr>
+    <tr><td><strong>Cu²⁺</strong></td><td>Pale blue precipitate, Cu(OH)₂</td><td>No change</td></tr>
+</table>
+
+<p>Only chromium(III) hydroxide is <strong>amphoteric</strong> here. Fe(OH)₂ turns brown because oxygen in the air oxidises it to iron(III).</p>
+
+<div class="exam-tip">For "explain the colour", you must say <strong>d orbitals split</strong>, <strong>electron moves up by absorbing light</strong>, and <strong>the colour seen is what is left</strong>. Do not say that light is given out.</div>
+
+</div>
+</body>
+</html>

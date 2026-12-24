@@ -1,0 +1,22 @@
+wg 2 State whether solutions of ammonium chloride and sodium ethanoate are acidic, neutral or alkaline. || Ammonium chloride is acidic (1); Sodium ethanoate is alkaline (1)
+c What is Ka? ~~ The acid dissociation constant: Ka = [H⁺][A⁻] ÷ [HA]
+c How do you find the pH of a weak acid? ~~ [H⁺] = √(Ka × [HA]), then pH = −log[H⁺]
+c What does a small Ka (large pKa) mean? ~~ The acid is weak. Few molecules dissociate.
+c What is Kw at 298 K? ~~ [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ mol² dm⁻⁶
+c How do you find the pH of a strong base? ~~ [H⁺] = Kw ÷ [OH⁻], then pH = −log[H⁺]
+c Why is a solution of ammonium chloride acidic? ~~ NH₄⁺ is a weak acid: NH₄⁺ ⇌ NH₃ + H⁺
+c Why is a solution of sodium ethanoate alkaline? ~~ CH₃COO⁻ takes H⁺ from water and leaves OH⁻: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻
+c What is a buffer? ~~ A solution that keeps its pH almost constant when small amounts of acid or alkali are added.
+c How does an ethanoic acid buffer deal with added acid? ~~ H⁺ + CH₃COO⁻ → CH₃COOH
+c How do you find the pH of a buffer? ~~ [H⁺] = Ka × [HA] ÷ [A⁻]
+c How do you choose an indicator? ~~ Its colour change must fall in the steep part of the titration curve.
+c Why is there no good indicator for a weak acid with a weak base? ~~ The curve has no steep part, so use a pH probe.
+c What is true at half-neutralisation of a weak acid? ~~ [HA] = [A⁻], so pH = pKa.
+c Give two uses of buffers. ~~ Keeping blood near pH 7.4, and keeping enzymes, shampoos or dyes at the right pH.
+c What is the equation for pKa? ~~ pKa = −log₁₀Ka. The smaller the pKa, the stronger the acid.
+g What is a conjugate pair? || Two species that differ by one H⁺ || Two acids with the same pH || Two ions with opposite charges || Two bases that share an H⁺
+r Which salt gives the most acidic solution in water? || NH₄Cl || NaCl || CH₃COONa || KNO₃
+wg 2 Write the expression for Kw and give its value at 298 K. || Kw = [H⁺][OH⁻] (1); 1.0 × 10⁻¹⁴ mol² dm⁻⁶ (1)
+wg 2 State what is meant by a buffer solution. || A solution that resists change in pH (1); when small amounts of acid or alkali are added (1)
+wr 6 A student titrates 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (Ka 1.74 × 10⁻⁵ mol dm⁻³) with 0.100 mol dm⁻³ NaOH. Describe the pH curve, calculating the pH at the start and at half-neutralisation, and choose an indicator. || [H⁺] = √(1.74 × 10⁻⁵ × 0.100) = 1.32 × 10⁻³ (1); Starting pH = 2.88 (1); At 12.5 cm³, [HA] = [A⁻], so pH = pKa = 4.76 (1); The curve is nearly flat here, because it is a buffer (1); Steep rise at 25.0 cm³, from about 7 to 11 (1); Phenolphthalein, because it changes in the steep part (1)
+c What is a conjugate base? ~~ What is left when an acid loses H⁺. For ethanoic acid it is CH₃COO⁻.

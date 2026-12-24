@@ -1,0 +1,32 @@
+g What does the rate constant depend on? || Temperature and any catalyst || Concentration of the reactants || Volume of the reaction mixture || Time since the reaction started
+g What does quenching a sample do? || Stops the reaction in it || Makes the reaction faster || Measures its temperature || Turns it into a gas
+g What is the overall order for rate = k[A][B]²? || 3 || 2 || 1 || 4
+g How can a sample be quenched? || Dilute it with a lot of cold water || Heat it quickly to 100 °C || Add more of both reactants || Shake it with a solid catalyst
+g What are the units of k for a first order reaction? || s⁻¹ || mol dm⁻³ s⁻¹ || mol⁻¹ dm³ s⁻¹ || mol dm⁻³
+g What are the units of k for a second order reaction? || mol⁻¹ dm³ s⁻¹ || s⁻¹ || mol dm⁻³ s⁻¹ || mol⁻² dm⁶ s⁻¹
+g What is the slowest step in a mechanism called? || The rate-determining step || The initial step || The propagation step || The equilibrium step
+g What does the A stand for in the Arrhenius equation? || Frequency factor || Activation energy || Area of the catalyst || Absorbance reading
+g What does a graph of ln k against 1/T give? || A straight line with a negative gradient || A straight line with a positive gradient || A curve that levels off at high values || A horizontal line at a value of ln A
+wg 2 State what is meant by the order of reaction with respect to a reactant. || The power (1); to which its concentration is raised in the rate equation (1)
+wg 2 State what is meant by quenching and give one way to do it. || Stopping or greatly slowing the reaction in a sample (1); Cool it, dilute it, or neutralise the acid or catalyst (1)
+wg 3 Write the units of rate, and of the rate constant for a first and a second order reaction. || mol dm⁻³ s⁻¹ (1); s⁻¹ (1); mol⁻¹ dm³ s⁻¹ (1)
+c What is a rate equation? ~~ An equation found by experiment: rate = k[A]ᵐ[B]ⁿ, where m and n are the orders.
+c Why can a rate equation not be read from the balanced equation? ~~ The orders depend on the mechanism, so they must be found by experiment.
+c What does zero order mean? ~~ Changing the concentration of that reactant does not change the rate.
+c What happens to a first order rate when concentration doubles? ~~ It doubles.
+c What happens to a second order rate when concentration doubles? ~~ It goes up four times.
+c How do you work out the units of k? ~~ Rearrange the rate equation for k, put in the units of rate and concentration, then cancel.
+c What does the rate equation tell you about a mechanism? ~~ The species in it, with their orders, take part in or before the rate-determining step.
+c State the Arrhenius equation. ~~ k = A e^(−Eₐ/RT), or ln k = ln A − Eₐ/RT
+c How do you get activation energy from an Arrhenius graph? ~~ Plot ln k against 1/T. Eₐ = −gradient × R.
+c What happens to k when temperature goes up? ~~ It increases, because more collisions have at least the activation energy.
+c What units must Eₐ and T have in the Arrhenius equation? ~~ Eₐ in J mol⁻¹ (not kJ) and T in kelvin.
+c How does the initial rates method work? ~~ Change one concentration at a time, measure the rate at the start, and compare.
+c How do you follow a reaction by sampling? ~~ Take samples at set times, quench each one, then find the concentration by titration.
+c How do you follow the reaction of iodide with hydrogen peroxide? ~~ An iodine clock: time how long until starch turns blue-black, with a fixed amount of thiosulfate.
+c The hydrolysis of 2-bromo-2-methylpropane is zero order in OH⁻. What does this show? ~~ OH⁻ is not in the rate-determining step. The slow step involves only the halogenoalkane.
+c How does a concentration–time graph show first order? ~~ It has a constant half-life.
+c How does a rate–concentration graph show zero, first and second order? ~~ Zero: horizontal line. First: straight line through the origin. Second: upward curve.
+wg 2 State the effect on the rate of doubling the concentration of a reactant that is zero order, and one that is second order. || Zero order: no change (1); Second order: four times faster (1)
+g Which quantity goes up when a catalyst is added to a reaction? || The rate constant || The activation energy || The enthalpy change || The order of reaction
+g What is a half-life constant for? || A first order reaction || A zero order reaction || A second order reaction || Any reaction with a catalyst

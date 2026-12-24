@@ -28167,6 +28167,17 @@ window.SUBJECTS = [
   {
     name: 'Chemistry', icon: '🧪',
     boards: [
+      // ── Eduqas A-level Chemistry A410. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'A410', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/chemistry-asa-level/',
+        papers: [
+          {"id": "chem-eduqas-a410-2025-c1", "year": "June 2025", "paperName": "Component 1 — Physical and Inorganic Chemistry", "paperCode": "A410U10-1", "totalMarks": 120, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A410U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A410U10-1-ms.pdf"},
+          {"id": "chem-eduqas-a410-2025-c2", "year": "June 2025", "paperName": "Component 2 — Organic Chemistry and Analysis", "paperCode": "A410U20-1", "totalMarks": 120, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A410U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A410U20-1-ms.pdf"},
+          {"id": "chem-eduqas-a410-2025-c3", "year": "June 2025", "paperName": "Component 3 — Chemistry in Practice", "paperCode": "A410U30-1", "totalMarks": 60, "durationMins": 75, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A410U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A410U30-1-ms.pdf"},
+          {"id": "chem-eduqas-a410-2024-c1", "year": "June 2024", "paperName": "Component 1 — Physical and Inorganic Chemistry", "paperCode": "A410U10-1", "totalMarks": 120, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A410U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A410U10-1-ms.pdf"},
+          {"id": "chem-eduqas-a410-2024-c2", "year": "June 2024", "paperName": "Component 2 — Organic Chemistry and Analysis", "paperCode": "A410U20-1", "totalMarks": 120, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A410U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A410U20-1-ms.pdf"},
+          {"id": "chem-eduqas-a410-2024-c3", "year": "June 2024", "paperName": "Component 3 — Chemistry in Practice", "paperCode": "A410U30-1", "totalMarks": 60, "durationMins": 75, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A410U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A410U30-1-ms.pdf"},
+        ] },
       { board: 'AQA', specCode: '7405',
         officialPageUrl: 'https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/assessment-resources',
         papers: [

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas OA2.3 — Carboxylic Acids and Their Derivatives</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>OA2.3 Carboxylic Acids and Their Derivatives</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 2: Organic Chemistry and Analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to know how acidic carboxylic acids are, how they are made and changed, and the reactions of acid chlorides, esters, amides and nitriles.</p>
+
+<h2>1. Order of acidity</h2>
+
+<p><strong>Carboxylic acid &gt; phenol &gt; water &gt; ethanol</strong></p>
+
+<ul>
+    <li>In <strong>RCOO⁻</strong> the negative charge is shared by <strong>two oxygen atoms</strong>. This makes the ion the most stable.</li>
+    <li>In <strong>C₆H₅O⁻</strong> the charge is partly spread into the ring.</li>
+    <li>In <strong>C₂H₅O⁻</strong> the charge stays on one oxygen, and the ethyl group pushes electrons towards it. This ion is the least stable.</li>
+</ul>
+
+<p>The more stable the ion, the stronger the acid. Only the carboxylic acid fizzes with sodium hydrogencarbonate.</p>
+
+<h2>2. Making carboxylic acids</h2>
+
+<table>
+    <tr><th>From</th><th>How</th></tr>
+    <tr><td><strong>Primary alcohol or aldehyde</strong></td><td>Acidified potassium dichromate, heat under reflux</td></tr>
+    <tr><td><strong>Nitrile</strong></td><td>Dilute HCl, heat under reflux</td></tr>
+    <tr><td><strong>Ester or amide</strong></td><td>Hydrolysis with acid, or with alkali and then acid</td></tr>
+    <tr><td><strong>Methylbenzene</strong></td><td>Alkaline KMnO₄, heat under reflux, then add dilute acid. It gives <strong>benzoic acid</strong>.</td></tr>
+</table>
+
+<p>Any alkyl side chain on a benzene ring is oxidised to –COOH, whatever its length.</p>
+
+<h2>3. Changing carboxylic acids</h2>
+
+<table>
+    <tr><th>Change</th><th>Reagent and conditions</th><th>Product</th></tr>
+    <tr><td><strong>Reduction</strong></td><td>LiAlH₄ in <strong>dry ether</strong>, then water</td><td>Primary alcohol</td></tr>
+    <tr><td><strong>Decarboxylation</strong></td><td>Heat the sodium salt with <strong>soda lime</strong></td><td>Hydrocarbon with one carbon less</td></tr>
+    <tr><td><strong>To an acid chloride</strong></td><td>PCl₅, or SOCl₂ with warming</td><td>RCOCl</td></tr>
+    <tr><td><strong>To an ester</strong></td><td>An alcohol, concentrated H₂SO₄, heat</td><td>RCOOR′</td></tr>
+    <tr><td><strong>To an amide</strong></td><td>Ammonia, then heat the ammonium salt</td><td>RCONH₂</td></tr>
+</table>
+
+<p>Decarboxylation: CH₃COONa + NaOH → CH₄ + Na₂CO₃. In the same way, sodium benzoate gives benzene.</p>
+
+<p>NaBH₄ is not strong enough to reduce a carboxylic acid. LiAlH₄ reacts violently with water, so the ether must be dry.</p>
+
+<h3>Acyl Chlorides</h3>
+<p>Acyl chlorides (R-COCl) are very reactive carboxylic acid derivatives. The C=O carbon is highly &delta;+ due to the combined electron-withdrawing effects of both the O and Cl atoms. They react vigorously with nucleophiles at room temperature via a <strong>nucleophilic addition-elimination</strong> mechanism.</p>
+
+<table>
+  <tr><th>Nucleophile</th><th>Reaction</th><th>Products</th><th>Observations</th></tr>
+  <tr><td>Water (H<sub>2</sub>O)</td><td>RCOCl + H<sub>2</sub>O &rarr; RCOOH + HCl</td><td>Carboxylic acid</td><td>White/steamy fumes of HCl</td></tr>
+  <tr><td>Alcohol (R'OH)</td><td>RCOCl + R'OH &rarr; RCOOR' + HCl</td><td>Ester</td><td>White fumes of HCl</td></tr>
+  <tr><td>Ammonia (NH<sub>3</sub>)</td><td>RCOCl + 2NH<sub>3</sub> &rarr; RCONH<sub>2</sub> + NH<sub>4</sub>Cl</td><td>Primary amide</td><td>White fumes; excess NH<sub>3</sub> needed</td></tr>
+  <tr><td>Primary amine (R'NH<sub>2</sub>)</td><td>RCOCl + 2R'NH<sub>2</sub> &rarr; RCONHR' + R'NH<sub>3</sub><sup>+</sup>Cl<sup>-</sup></td><td>N-substituted amide</td><td>Second equivalent of amine acts as base</td></tr>
+</table>
+
+<p><strong>Why acyl chlorides are preferred over carboxylic acids for ester/amide synthesis:</strong></p>
+<ul>
+  <li>Reactions are <strong>faster</strong> (more reactive C=O due to Cl electron withdrawal)</li>
+  <li>Reactions go to <strong>completion</strong> (irreversible &mdash; HCl leaves as gas)</li>
+  <li>Higher yields (&gt;95% compared to ~67% equilibrium yield for acid + alcohol)</li>
+  <li>No catalyst needed</li>
+</ul>
+
+<p><strong>Addition-elimination mechanism (e.g. with alcohol):</strong></p>
+<ol>
+  <li><strong>Addition:</strong> The lone pair on the oxygen of R'OH attacks the &delta;+ carbonyl carbon. The C=O &pi; bond breaks, electrons move to oxygen, forming a tetrahedral intermediate.</li>
+  <li><strong>Elimination:</strong> The C-O<sup>-</sup> reforms the C=O bond, and the Cl<sup>-</sup> is expelled as the leaving group.</li>
+  <li>The H on the oxygen then transfers (or is lost as HCl with the Cl<sup>-</sup>).</li>
+</ol>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 280" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Acyl Chloride: Addition-Elimination Mechanism</text>
+  <text x="260" y="42" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706">e.g. RCOCl + R'OH &rarr; RCOOR' + HCl</text>
+  <rect x="15" y="55" width="240" height="175" rx="8" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="135" y="75" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Step 1: Nucleophilic Addition</text>
+  <text x="85" y="108" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">R</text>
+  <line x1="98" y1="105" x2="120" y2="105" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="130" y="108" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">C</text>
+  <text x="130" y="98" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">&delta;+</text>
+  <line x1="137" y1="105" x2="160" y2="105" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="175" y="108" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="bold">Cl</text>
+  <line x1="130" y1="98" x2="130" y2="82" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="135" y1="98" x2="135" y2="82" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="140" y="80" font-family="system-ui" font-size="9" fill="#1a1a2e" transform="translate(0 4)">O&delta;-</text>
+  <text x="55" y="140" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">R'OH</text>
+  <path d="M80,135 Q100,120 120,108" fill="none" stroke="#D97706" stroke-width="1.8"/>
+  <polygon points="120,108 114,112 118,104" fill="#D97706"/>
+  <text x="85" y="125" font-family="system-ui" font-size="8" fill="#D97706">lone pair</text>
+  <path d="M128,88 Q120,78 128,75" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="128,75 123,80 130,80" fill="#D97706"/>
+  <text x="135" y="170" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Tetrahedral intermediate:</text>
+  <text x="135" y="188" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">R'O-C(R)(Cl)(O⁻)</text>
+  <text x="135" y="205" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">C now has 4 bonds (sp&sup3;)</text>
+  <text x="135" y="222" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">Nu adds to &delta;+ carbon</text>
+  <rect x="265" y="55" width="240" height="175" rx="8" fill="#fff" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="385" y="75" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">Step 2: Elimination</text>
+  <text x="385" y="110" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">From tetrahedral intermediate:</text>
+  <text x="385" y="135" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">O⁻ lone pair reforms C=O</text>
+  <path d="M385,145 Q385,155 385,160" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="385,160 382,153 388,153" fill="#D97706"/>
+  <text x="385" y="178" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="bold">Cl⁻ expelled as leaving group</text>
+  <rect x="310" y="190" width="150" height="30" rx="5" fill="#d1fae5" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="385" y="210" text-anchor="middle" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="bold">RCOOR' + HCl</text>
+  <text x="385" y="222" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">(ester + hydrogen chloride)</text>
+  <rect x="30" y="240" width="460" height="30" rx="6" fill="#fff8e1" stroke="#D97706" stroke-width="1"/>
+  <text x="260" y="260" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706">Addition of nucleophile &rarr; tetrahedral intermediate &rarr; elimination of Cl⁻</text>
+</svg>
+</div>
+
+<h3>How fast is the hydrolysis?</h3>
+
+<table>
+    <tr><th>Compound</th><th>With water</th><th>Why</th></tr>
+    <tr><td><strong>Ethanoyl chloride</strong></td><td>Fast, cold</td><td>C is joined to O <strong>and</strong> Cl, so it is very δ+</td></tr>
+    <tr><td><strong>Chloroethane</strong></td><td>Slow. Needs warm alkali.</td><td>C is only slightly δ+</td></tr>
+    <tr><td><strong>Chlorobenzene</strong></td><td>No reaction</td><td>C–Cl is strong, and the ring repels nucleophiles</td></tr>
+</table>
+
+<h2>4. Hydrolysis of esters</h2>
+
+<ul>
+    <li><strong>With acid:</strong> heat under reflux with dilute HCl. It gives the carboxylic acid and the alcohol. It is <strong>reversible</strong>.</li>
+    <li><strong>With alkali:</strong> heat under reflux with NaOH(aq). It gives the carboxylate <strong>salt</strong> and the alcohol. It goes to <strong>completion</strong>. Add strong acid to get the carboxylic acid.</li>
+</ul>
+
+<h2>5. Amides</h2>
+
+<ul>
+    <li><strong>Made from</strong> an acid chloride and ammonia: CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl.</li>
+    <li><strong>Hydrolysed by acid:</strong> CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl.</li>
+    <li><strong>Hydrolysed by alkali:</strong> CH₃CONH₂ + NaOH → CH₃COONa + NH₃. The ammonia turns damp red litmus paper blue.</li>
+    <li><strong>Dehydrated</strong> by heating with P₄O₁₀. This gives a nitrile.</li>
+</ul>
+
+<h2>6. Nitriles</h2>
+
+<ul>
+    <li><strong>From a halogenoalkane:</strong> heat with KCN in ethanol. RBr + CN⁻ → RCN + Br⁻. The chain gets <strong>one carbon longer</strong>.</li>
+    <li><strong>From an aldehyde or ketone:</strong> add HCN. This gives a <strong>hydroxynitrile</strong>.</li>
+    <li><strong>Hydrolysis:</strong> heat with dilute HCl. RCN + 2H₂O + HCl → RCOOH + NH₄Cl.</li>
+    <li><strong>Reduction:</strong> LiAlH₄ in dry ether. RCN + 4[H] → RCH₂NH₂.</li>
+</ul>
+
+<div class="exam-tip">A nitrile is the key to making a chain <strong>longer</strong>. If the product has one more carbon than the starting material, think of <strong>CN⁻</strong>.</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C1.2 — Basic Ideas About Atoms</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C1.2 Basic Ideas About Atoms</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know about radioactive decay, electron configurations, ionisation energies, and how atomic spectra give evidence for energy levels.</p>
+
+<h3>Fundamental Particles</h3>
+<p>Atoms consist of a nucleus containing protons and neutrons, surrounded by electrons in energy levels (shells). The nucleus is extremely small compared to the overall atom — if an atom were the size of a football stadium, the nucleus would be the size of a pea, yet it contains virtually all of the atom's mass.</p>
+
+<table>
+  <tr><th>Particle</th><th>Relative Mass</th><th>Relative Charge</th><th>Location</th></tr>
+  <tr><td>Proton</td><td>1</td><td>+1</td><td>Nucleus</td></tr>
+  <tr><td>Neutron</td><td>1</td><td>0</td><td>Nucleus</td></tr>
+  <tr><td>Electron</td><td>1/1836 (negligible)</td><td>-1</td><td>Shells/orbitals</td></tr>
+</table>
+
+<p>The actual masses are: proton = 1.673 &times; 10<sup>-27</sup> kg, neutron = 1.675 &times; 10<sup>-27</sup> kg, electron = 9.109 &times; 10<sup>-31</sup> kg. We use relative masses because these absolute values are inconveniently small.</p>
+
+<div class="definition">
+  <strong>Atomic (proton) number (Z):</strong> The number of protons in the nucleus of an atom. This defines the element and determines its position in the periodic table.
+</div>
+
+<div class="definition">
+  <strong>Mass number (A):</strong> The total number of protons and neutrons in the nucleus of an atom.
+</div>
+
+<p>Number of neutrons = A - Z. In a neutral atom, the number of electrons equals the number of protons. In ions, the number of electrons differs: cations (positive ions) have lost electrons, anions (negative ions) have gained electrons.</p>
+
+<h2>1. Radioactivity</h2>
+
+<p>Some nuclei are unstable. They break down and give out radiation.</p>
+
+<table>
+    <tr><th>Radiation</th><th>What it is</th><th>Stopped by</th><th>In a field</th></tr>
+    <tr><td><strong>Alpha, α</strong></td><td>2 protons + 2 neutrons (a helium nucleus)</td><td>Paper, or a few cm of air</td><td>Moves to the negative plate</td></tr>
+    <tr><td><strong>Beta, β</strong></td><td>A fast electron from the nucleus</td><td>A few mm of aluminium</td><td>Moves to the positive plate</td></tr>
+    <tr><td><strong>Gamma, γ</strong></td><td>High-energy electromagnetic waves</td><td>Thick lead or concrete</td><td>Not moved</td></tr>
+</table>
+
+<h3>How the nucleus changes</h3>
+
+<table>
+    <tr><th>Change</th><th>Mass number</th><th>Atomic number</th><th>Example</th></tr>
+    <tr><td><strong>Alpha emission</strong></td><td>Down 4</td><td>Down 2</td><td>²³⁸U → ²³⁴Th + α</td></tr>
+    <tr><td><strong>Beta emission</strong></td><td>Same</td><td>Up 1</td><td>¹⁴C → ¹⁴N + β</td></tr>
+    <tr><td><strong>Positron emission</strong></td><td>Same</td><td>Down 1</td><td>²²Na → ²²Ne + β⁺</td></tr>
+    <tr><td><strong>Electron capture</strong></td><td>Same</td><td>Down 1</td><td>⁴⁰K + e⁻ → ⁴⁰Ar</td></tr>
+</table>
+
+<ul>
+    <li>In <strong>beta emission</strong>, a neutron turns into a proton and an electron.</li>
+    <li>A <strong>positron</strong> is like an electron but with a positive charge. A proton turns into a neutron and a positron.</li>
+    <li>In <strong>electron capture</strong>, the nucleus takes in an inner electron. A proton turns into a neutron.</li>
+</ul>
+
+<h3>Half-life</h3>
+
+<div class="definition">
+    <strong>Half-life</strong> is the time it takes for half the radioactive nuclei in a sample to decay.
+</div>
+
+<p>Half-life is constant. It does not depend on temperature or on how much there is. For 40 g of an isotope with a half-life of 8 days, 24 days is three half-lives: 40 → 20 → 10 → <strong>5 g</strong>.</p>
+
+<h3>Harm and uses</h3>
+
+<p>Radiation is <strong>ionising</strong>. It can damage DNA and cause cancer. Alpha is the most harmful <strong>inside</strong> the body, because it ionises strongly over a short distance. Gamma is the most harmful from <strong>outside</strong>, because it passes through the skin.</p>
+
+<ul>
+    <li><strong>Medicine:</strong> cobalt-60 (gamma) treats cancer. Technetium-99m is a tracer. It gives gamma rays that can be detected outside the body, and its half-life is only 6 hours.</li>
+    <li><strong>Dating:</strong> carbon-14 for remains of living things, potassium-40 for rocks.</li>
+    <li><strong>Industry:</strong> measuring the thickness of metal strips and foil.</li>
+</ul>
+
+<h2>2. Orbitals and electron configuration</h2>
+
+<h3>Sub-shells and Orbitals</h3>
+
+<table>
+  <tr><th>Sub-shell</th><th>Number of Orbitals</th><th>Maximum Electrons</th><th>Shape</th></tr>
+  <tr><td>s</td><td>1</td><td>2</td><td>Spherical</td></tr>
+  <tr><td>p</td><td>3</td><td>6</td><td>Dumbbell (three orientations: p<sub>x</sub>, p<sub>y</sub>, p<sub>z</sub>)</td></tr>
+  <tr><td>d</td><td>5</td><td>10</td><td>Cloverleaf (various orientations)</td></tr>
+  <tr><td>f</td><td>7</td><td>14</td><td>Complex shapes</td></tr>
+</table>
+
+<p><strong>Three rules govern how electrons fill orbitals:</strong></p>
+<ol>
+  <li><strong>Aufbau principle:</strong> Electrons fill the lowest energy sub-shell available first. The filling order is: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p...</li>
+  <li><strong>Pauli exclusion principle:</strong> Each orbital holds a maximum of two electrons, which must have opposite spins (represented by &uarr;&darr;).</li>
+  <li><strong>Hund's rule:</strong> Electrons occupy orbitals of the same sub-shell singly (with parallel spins) before pairing up. This minimises electron-electron repulsion.</li>
+</ol>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 370" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="28" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Orbital Energy Level Diagram</text>
+  <line x1="40" y1="50" x2="40" y2="340" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="40,48 36,58 44,58" fill="#1a1a2e"/>
+  <text x="18" y="195" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,18,195)">Energy</text>
+  
+  <line x1="80" y1="320" x2="130" y2="320" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="105" y="336" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="bold">1s</text>
+  
+  <line x1="80" y1="275" x2="130" y2="275" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="105" y="291" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="bold">2s</text>
+  
+  <line x1="165" y1="260" x2="215" y2="260" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="230" y1="260" x2="280" y2="260" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="295" y1="260" x2="345" y2="260" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="255" y="276" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="bold">2p</text>
+  
+  <line x1="80" y1="220" x2="130" y2="220" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="105" y="236" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="bold">3s</text>
+  
+  <line x1="165" y1="205" x2="215" y2="205" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="230" y1="205" x2="280" y2="205" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="295" y1="205" x2="345" y2="205" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="255" y="221" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="bold">3p</text>
+  
+  <line x1="80" y1="160" x2="130" y2="160" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="105" y="176" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="bold">4s</text>
+  
+  <line x1="165" y1="140" x2="205" y2="140" stroke="#16A34A" stroke-width="2.5"/>
+  <line x1="220" y1="140" x2="260" y2="140" stroke="#16A34A" stroke-width="2.5"/>
+  <line x1="275" y1="140" x2="315" y2="140" stroke="#16A34A" stroke-width="2.5"/>
+  <line x1="330" y1="140" x2="370" y2="140" stroke="#16A34A" stroke-width="2.5"/>
+  <line x1="385" y1="140" x2="425" y2="140" stroke="#16A34A" stroke-width="2.5"/>
+  <text x="295" y="156" text-anchor="middle" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="bold">3d</text>
+  
+  <line x1="165" y1="100" x2="215" y2="100" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="230" y1="100" x2="280" y2="100" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="295" y1="100" x2="345" y2="100" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="255" y="116" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="bold">4p</text>
+  
+  <line x1="400" y1="310" x2="430" y2="310" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="435" y="314" font-family="system-ui" font-size="10" fill="#1a1a2e">s orbitals</text>
+  <line x1="400" y1="325" x2="430" y2="325" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="435" y="329" font-family="system-ui" font-size="10" fill="#1a1a2e">p orbitals</text>
+  <line x1="400" y1="340" x2="430" y2="340" stroke="#16A34A" stroke-width="2.5"/>
+  <text x="435" y="344" font-family="system-ui" font-size="10" fill="#1a1a2e">d orbitals</text>
+  <text x="460" y="70" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706">Note: 4s fills</text>
+  <text x="460" y="82" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706">before 3d</text>
+</svg>
+</div>
+
+<h3>Electron Configuration Notation</h3>
+
+<p><strong>Full notation</strong> writes out every sub-shell, e.g. iron (Z=26): 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>2</sup>.</p>
+<p><strong>Shorthand notation</strong> uses the previous noble gas core: [Ar] 3d<sup>6</sup> 4s<sup>2</sup>.</p>
+
+<p><strong>Key anomalous configurations:</strong></p>
+<ul>
+  <li><strong>Chromium:</strong> [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (NOT 3d<sup>4</sup> 4s<sup>2</sup>) &mdash; a half-filled 3d sub-shell provides extra stability due to exchange energy (electrons with parallel spins in different orbitals have lower repulsion).</li>
+  <li><strong>Copper:</strong> [Ar] 3d<sup>10</sup> 4s<sup>1</sup> (NOT 3d<sup>9</sup> 4s<sup>2</sup>) &mdash; a fully filled 3d sub-shell is more stable.</li>
+</ul>
+
+<p><strong>Ions of transition metals:</strong> When forming ions, electrons are removed from the 4s sub-shell first (not 3d), because in the presence of d electrons, 4s is actually at a higher energy than 3d. Examples:</p>
+<ul>
+  <li>Fe<sup>2+</sup>: [Ar] 3d<sup>6</sup> (both 4s electrons removed)</li>
+  <li>Fe<sup>3+</sup>: [Ar] 3d<sup>5</sup> (both 4s electrons and one 3d electron removed)</li>
+  <li>Cu<sup>2+</sup>: [Ar] 3d<sup>9</sup></li>
+</ul>
+
+<div class="exam-tip">
+  The anomalous configurations of Cr and Cu are very commonly examined. Always remove 4s electrons first when writing ion configurations. A common mistake is writing Fe<sup>2+</sup> as [Ar] 3d<sup>4</sup> 4s<sup>2</sup> &mdash; this is wrong. The correct answer is [Ar] 3d<sup>6</sup>.
+</div>
+
+<h2>3. Ionisation energies</h2>
+
+<div class="definition">
+    The <strong>molar first ionisation energy</strong> is the energy needed to remove one mole of electrons from one mole of gaseous atoms: X(g) → X⁺(g) + e⁻
+</div>
+
+<h3>Factors Affecting Ionisation Energy</h3>
+<ul>
+  <li><strong>Nuclear charge (Z):</strong> More protons = stronger attraction on outer electrons = higher IE</li>
+  <li><strong>Atomic radius/distance:</strong> Greater distance from nucleus = weaker electrostatic attraction = lower IE</li>
+  <li><strong>Electron shielding:</strong> More complete inner shells between the nucleus and the outer electron = reduced effective nuclear charge = lower IE</li>
+  <li><strong>Sub-shell structure:</strong> Electrons in p orbitals are slightly higher in energy (easier to remove) than electrons in s orbitals of the same shell. Paired electrons experience extra repulsion, making them easier to remove than unpaired electrons.</li>
+</ul>
+
+<h3>Trends in First Ionisation Energy</h3>
+
+<p><strong>Across a period (e.g. Na to Ar):</strong> General increase due to increasing nuclear charge with the same number of inner shielding electrons. However, two notable decreases occur:</p>
+<ol>
+  <li><strong>Group 2 &rarr; Group 3 (Mg &rarr; Al):</strong> Al (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>1</sup>) loses a 3p electron, which is higher in energy and further from the nucleus than the 3s electron lost by Mg. The 3p electron is also shielded by the 3s<sup>2</sup> pair.</li>
+  <li><strong>Group 5 &rarr; Group 6 (N &rarr; O / P &rarr; S):</strong> In Group 6, the fourth electron in the 3p sub-shell must pair up with an existing electron. The electron-electron repulsion in this pair makes the paired electron easier to remove.</li>
+</ol>
+
+<p><strong>Down a group:</strong> Ionisation energy decreases because: (1) atomic radius increases (more shells), (2) shielding by inner electrons increases. Both effects outweigh the increase in nuclear charge.</p>
+
+<h3>Successive Ionisation Energies</h3>
+
+<p>Each successive ionisation energy is always higher than the previous one because: (1) the ion becomes more positive, so there is greater electrostatic attraction on the remaining electrons, and (2) there are fewer electrons repelling each other, so each remaining electron is held more tightly.</p>
+
+<p>A <strong>large jump</strong> between consecutive ionisation energies indicates that an electron has been removed from a new, inner shell (which is closer to the nucleus and has less shielding). The position of this jump reveals the group number of the element.</p>
+
+<div class="exam-tip">
+  If asked to deduce the group of an unknown element from successive IE data, look for the biggest jump between consecutive IEs. If the big jump is between the 2nd and 3rd IE, the element is in Group 2. If between the 3rd and 4th, it is in Group 3. The number of electrons removed before the big jump equals the number of outer-shell electrons.
+</div>
+
+<h2>4. Atomic spectra</h2>
+
+<p>Atoms can absorb energy. An electron moves to a higher energy level, and the atom is <strong>excited</strong>. When the electron falls back, the atom gives out a photon. Its energy equals the gap between the levels.</p>
+
+<p><strong>E = hf</strong> and <strong>c = fλ</strong></p>
+
+<p>Here E is energy (J), h is the Planck constant (6.63 × 10⁻³⁴ J s), f is frequency (Hz), λ is wavelength (m) and c is the speed of light (3.00 × 10⁸ m s⁻¹).</p>
+
+<ul>
+    <li>An <strong>emission spectrum</strong> has bright lines on a dark background.</li>
+    <li>An <strong>absorption spectrum</strong> has dark lines on a bright background, at the same frequencies.</li>
+    <li>There are <strong>lines</strong>, not a full range of colours, because energy levels are fixed (<strong>quantised</strong>).</li>
+</ul>
+
+<p>Frequency goes up as energy goes up. Wavelength goes down as energy goes up. So violet light has more energy than red light.</p>
+
+<h3>The hydrogen spectrum</h3>
+
+<table>
+    <tr><th>Series</th><th>Electrons fall to</th><th>Seen in</th></tr>
+    <tr><td><strong>Lyman</strong></td><td>n = 1</td><td>Ultraviolet</td></tr>
+    <tr><td><strong>Balmer</strong></td><td>n = 2</td><td>Visible</td></tr>
+</table>
+
+<p>The lines in each series get closer together as frequency rises, because the energy levels get closer together. They meet at the <strong>convergence limit</strong>.</p>
+
+<p>In the Lyman series, the convergence limit is the fall from n = ∞ to n = 1. That is the same size as the energy needed to remove the electron from n = 1. So it gives the <strong>ionisation energy</strong>.</p>
+
+<ul>
+    <li>f = 3.28 × 10¹⁵ Hz, so E = 6.63 × 10⁻³⁴ × 3.28 × 10¹⁵ = 2.17 × 10⁻¹⁸ J for one atom.</li>
+    <li>For one mole, multiply by 6.02 × 10²³ and divide by 1000: <strong>1310 kJ mol⁻¹</strong>.</li>
+</ul>
+
+<div class="exam-tip">Only the <strong>Lyman</strong> series gives the ionisation energy of hydrogen, because ionisation starts from n = 1. The Balmer limit starts from n = 2.</div>
+
+</div>
+</body>
+</html>

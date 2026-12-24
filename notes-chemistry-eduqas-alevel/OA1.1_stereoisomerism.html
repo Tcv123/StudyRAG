@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas OA1.1 — Stereoisomerism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>OA1.1 Stereoisomerism</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Component 2: Organic Chemistry and Analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to know the two kinds of stereoisomerism: E–Z isomerism and optical isomerism.</p>
+
+<div class="definition">
+    <strong>Stereoisomers</strong> have the same structural formula but a different arrangement of atoms in space.
+</div>
+
+<h3>E/Z Isomerism (Geometric Isomerism)</h3>
+<p>E/Z isomerism is a form of stereoisomerism that arises when there is:</p>
+<ol>
+  <li><strong>Restricted rotation</strong> about a bond (usually a C=C double bond), AND</li>
+  <li><strong>Two different groups</strong> attached to each carbon of the double bond.</li>
+</ol>
+<ul>
+  <li><strong>Z-isomer (zusammen = together):</strong> The higher priority groups on each carbon are on the same side of the double bond.</li>
+  <li><strong>E-isomer (entgegen = opposite):</strong> The higher priority groups are on opposite sides.</li>
+</ul>
+<p>Priority is assigned using the Cahn-Ingold-Prelog (CIP) rules: the atom with the higher atomic number has higher priority. If the first atoms are the same, move along the chain until a difference is found.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 310" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Types of Isomerism</text>
+  
+  <rect x="195" y="40" width="130" height="30" rx="6" fill="#1a1a2e"/>
+  <text x="260" y="60" text-anchor="middle" font-family="system-ui" font-size="11" fill="#fff" font-weight="bold">Isomerism</text>
+  
+  <line x1="220" y1="70" x2="130" y2="95" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="50" y="95" width="160" height="28" rx="6" fill="#1a73e8"/>
+  <text x="130" y="114" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="bold">Structural Isomerism</text>
+  <line x1="80" y1="123" x2="55" y2="140" stroke="#1a73e8" stroke-width="1"/>
+  <line x1="130" y1="123" x2="130" y2="140" stroke="#1a73e8" stroke-width="1"/>
+  <line x1="180" y1="123" x2="205" y2="140" stroke="#1a73e8" stroke-width="1"/>
+  <rect x="10" y="140" width="90" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="55" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Chain</text>
+  <rect x="85" y="140" width="90" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="130" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Position</text>
+  <rect x="160" y="140" width="90" height="22" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="205" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Functional group</text>
+  
+  <line x1="300" y1="70" x2="390" y2="95" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="310" y="95" width="160" height="28" rx="6" fill="#DC2626"/>
+  <text x="390" y="114" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="bold">Stereoisomerism</text>
+  <line x1="355" y1="123" x2="330" y2="140" stroke="#DC2626" stroke-width="1"/>
+  <line x1="425" y1="123" x2="450" y2="140" stroke="#DC2626" stroke-width="1"/>
+  <rect x="275" y="140" width="110" height="22" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="330" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">E/Z (geometric)</text>
+  <rect x="395" y="140" width="110" height="22" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="450" y="155" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">Optical</text>
+  
+  <text x="260" y="190" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#D97706">E/Z Isomers of But-2-ene</text>
+  <rect x="40" y="200" width="195" height="95" rx="6" fill="#fff" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="138" y="218" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Z-isomer (zusammen)</text>
+  <text x="138" y="232" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Higher priority groups SAME side</text>
+  <text x="80" y="258" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <text x="160" y="258" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <line x1="105" y1="254" x2="140" y2="254" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="107" y1="260" x2="138" y2="260" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="122" y="250" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">C=C</text>
+  <text x="80" y="280" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="160" y="280" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="138" y="290" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">Both CH&#8323; on same side</text>
+  <rect x="285" y="200" width="195" height="95" rx="6" fill="#fff" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="383" y="218" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">E-isomer (entgegen)</text>
+  <text x="383" y="232" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Higher priority groups OPPOSITE sides</text>
+  <text x="325" y="258" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <text x="405" y="280" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="bold">CH&#8323;</text>
+  <line x1="350" y1="260" x2="385" y2="260" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="352" y1="266" x2="383" y2="266" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="367" y="256" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">C=C</text>
+  <text x="325" y="280" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="405" y="258" font-family="system-ui" font-size="9" fill="#999">H</text>
+  <text x="383" y="290" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">CH&#8323; groups on opposite sides</text>
+  <text x="260" y="308" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Requires: restricted rotation (C=C) + two different groups on each carbon of the double bond</text>
+</svg>
+</div>
+
+<h3>Steps for naming E and Z</h3>
+
+<ol>
+    <li>Look at one carbon of the C=C. The atom with the <strong>higher atomic number</strong> has priority.</li>
+    <li>If the two atoms are the same, move along to the next atoms until there is a difference.</li>
+    <li>Do the same for the other carbon.</li>
+    <li>High-priority groups on the <strong>same</strong> side: <strong>Z</strong>. On <strong>opposite</strong> sides: <strong>E</strong>.</li>
+</ol>
+
+<p><strong>Example.</strong> In CHCl=CBrCH₃, the first carbon has Cl (17) above H. The second has Br (35) above C. If Cl and Br are on the same side, it is the <strong>Z</strong> isomer.</p>
+
+<h2>1. Optical isomerism</h2>
+
+<h3>Finding the Chiral Centre</h3>
+
+<p>To test a carbon atom, list the four things attached to it and ask whether any two are identical. If all four differ, that carbon is a chiral centre and is usually marked with an asterisk.</p>
+
+<table>
+  <tr><th>Molecule</th><th>Groups on the carbon in question</th><th>Chiral?</th></tr>
+  <tr><td>Glycine, H<sub>2</sub>NCH<sub>2</sub>COOH</td><td>&minus;NH<sub>2</sub>, &minus;COOH, &minus;H, &minus;H</td><td>No &mdash; two hydrogens are the same</td></tr>
+  <tr><td>Alanine, CH<sub>3</sub>CH(NH<sub>2</sub>)COOH</td><td>&minus;NH<sub>2</sub>, &minus;COOH, &minus;H, &minus;CH<sub>3</sub></td><td>Yes</td></tr>
+  <tr><td>Butan-2-ol, CH<sub>3</sub>CH(OH)C<sub>2</sub>H<sub>5</sub></td><td>&minus;OH, &minus;H, &minus;CH<sub>3</sub>, &minus;C<sub>2</sub>H<sub>5</sub></td><td>Yes</td></tr>
+  <tr><td>Propan-2-ol, CH<sub>3</sub>CH(OH)CH<sub>3</sub></td><td>&minus;OH, &minus;H, &minus;CH<sub>3</sub>, &minus;CH<sub>3</sub></td><td>No &mdash; two methyl groups are the same</td></tr>
+  <tr><td>2-hydroxypropanoic acid (lactic acid)</td><td>&minus;OH, &minus;H, &minus;CH<sub>3</sub>, &minus;COOH</td><td>Yes</td></tr>
+</table>
+
+<p>Glycine is therefore the only one of the twenty amino acids coded for in proteins that is <em>not</em> chiral. All the others exist as a pair of enantiomers, and in living organisms essentially only one of each pair &mdash; the L-form &mdash; is used to build proteins.</p>
+
+<h3>Drawing Optical Isomers</h3>
+
+<p>The marks in this question are for showing three dimensions properly, so use the wedge-and-dash convention: two ordinary lines in the plane of the paper, one bold wedge coming towards you, one dashed line going away. Draw the first isomer, then draw a vertical mirror line and reflect every group across it.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 250" style="max-width: 560px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="250" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">The Two Enantiomers of Alanine</text>
+  <text x="250" y="39" text-anchor="middle" font-family="system-ui" font-size="10" fill="#94a3b8">Non-superimposable mirror images &mdash; rotate one as you like, it will never match the other</text>
+  
+  <line x1="250" y1="55" x2="250" y2="225" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="250" y="243" text-anchor="middle" font-family="system-ui" font-size="9" fill="#94a3b8">mirror plane</text>
+  
+  <text x="130" y="80" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">COOH</text>
+  <line x1="130" y1="88" x2="130" y2="130" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="130" cy="140" r="9" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/>
+  <text x="130" y="144" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">C</text>
+  <text x="142" y="133" font-family="system-ui" font-size="12" font-weight="bold" fill="#DC2626">*</text>
+  <line x1="130" y1="149" x2="130" y2="185" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="130" y="200" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">CH<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+  
+  <path d="M122,137 L72,122 L72,132 Z" fill="#16A34A"/>
+  <text x="55" y="122" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">H<tspan baseline-shift="sub" font-size="75%">2</tspan>N</text>
+  
+  <line x1="139" y1="146" x2="182" y2="166" stroke="#7c3aed" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="192" y="171" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#7c3aed">H</text>
+  
+  <text x="370" y="80" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">COOH</text>
+  <line x1="370" y1="88" x2="370" y2="130" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="370" cy="140" r="9" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/>
+  <text x="370" y="144" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">C</text>
+  <text x="352" y="133" font-family="system-ui" font-size="12" font-weight="bold" fill="#DC2626">*</text>
+  <line x1="370" y1="149" x2="370" y2="185" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="370" y="200" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">CH<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+  <path d="M378,137 L428,122 L428,132 Z" fill="#16A34A"/>
+  <text x="448" y="122" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">NH<tspan baseline-shift="sub" font-size="75%">2</tspan></text>
+  <line x1="361" y1="146" x2="318" y2="166" stroke="#7c3aed" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="308" y="171" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#7c3aed">H</text>
+  
+  <rect x="60" y="212" width="160" height="22" rx="5" fill="#dcfce7" stroke="#16A34A" stroke-width="1"/>
+  <text x="140" y="227" text-anchor="middle" font-family="system-ui" font-size="9" fill="#166534">bold wedge = towards you</text>
+  <rect x="280" y="212" width="160" height="22" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="360" y="227" text-anchor="middle" font-family="system-ui" font-size="9" fill="#5b21b6">dashed = away from you</text>
+</svg>
+</div>
+
+<h3>Effect on light</h3>
+
+<p>Ordinary light vibrates in every direction. <strong>Plane-polarised light</strong> vibrates in one plane only.</p>
+
+<ul>
+    <li>One enantiomer turns the plane <strong>clockwise</strong>. The other turns it <strong>anticlockwise</strong> by the same angle.</li>
+    <li>This is called being <strong>optically active</strong>. It is measured with a <strong>polarimeter</strong>.</li>
+    <li>Other physical properties, such as melting temperature and density, are the <strong>same</strong>.</li>
+</ul>
+
+<div class="definition">
+    A <strong>racemic mixture</strong> has equal amounts of the two enantiomers. It has no effect on plane-polarised light, because the two rotations cancel.
+</div>
+
+<h3>Why reactions often give a racemic mixture</h3>
+
+<p>The C=O group in ethanal is <strong>flat</strong>. When CN⁻ attacks, it can come from above or below with equal chance. So the product, 2-hydroxypropanenitrile, is made as equal amounts of both enantiomers.</p>
+
+<h3>Why This Matters for Medicines</h3>
+
+<p>Because a receptor site can distinguish enantiomers, the two forms of a chiral drug can have quite different effects. Only one enantiomer of thalidomide acts as the intended sedative; the other is a teratogen, and the two interconvert in the body, so even administering the pure "safe" form would not have prevented harm. In the case of ibuprofen only the S-enantiomer is the active anti-inflammatory, but the body converts much of the inactive R-form into it, so the racemate can still be sold. Producing a single enantiomer is expensive &mdash; it needs a chiral starting material, a chiral catalyst, an enzyme, or separation of the racemate &mdash; but it halves the dose needed and removes whatever the unwanted enantiomer would have done.</p>
+
+<div class="exam-tip">
+  Three marks are regularly lost here. First, when asked to identify chiral centres in a large molecule, check <em>every</em> carbon systematically rather than guessing &mdash; and remember a carbon in a C=C or a benzene ring can never be chiral, because it has only three groups attached. Second, when asked to draw the isomers, you must use wedges and dashes; two flat structures drawn side by side score nothing. Third, if asked how the isomers differ, "they rotate plane-polarised light in opposite directions" is the physical difference &mdash; do not say they have different melting points or different chemical reactions with ordinary achiral reagents, because they do not.
+</div>
+
+<h2>2. Comparing the two kinds</h2>
+
+<table>
+    <tr><th></th><th>E–Z</th><th>Optical</th></tr>
+    <tr><td><strong>Caused by</strong></td><td>No free rotation about C=C</td><td>A carbon with four different groups</td></tr>
+    <tr><td><strong>Physical properties</strong></td><td>Different</td><td>Same, except for effect on polarised light</td></tr>
+    <tr><td><strong>Mirror images?</strong></td><td>No</td><td>Yes</td></tr>
+    <tr><td><strong>Example</strong></td><td>But-2-ene</td><td>Butan-2-ol</td></tr>
+</table>
+
+<div class="exam-tip">To show that a carbon is chiral, <strong>name the four different groups</strong> on it. For butan-2-ol: H, OH, CH₃ and C₂H₅.</div>
+
+</div>
+</body>
+</html>

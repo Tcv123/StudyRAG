@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C1.4 — Bonding</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6d28d9; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #6d28d9; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f5f3ff; border: 1px solid #ede9fe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C1.4 Bonding</h1>
+<p class="spec-ref">Eduqas A-Level Chemistry (A410) &mdash; Core Ideas (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core idea</strong>, so any component can test it. You need to know about ionic, covalent and coordinate bonds, polarity, the forces between molecules, and shapes.</p>
+
+<h3>Ionic Bonding</h3>
+
+<div class="definition">
+  <strong>Ionic bonding:</strong> The strong electrostatic attraction between oppositely charged ions, formed by the transfer of one or more electrons from a metal atom to a non-metal atom.
+</div>
+
+<p>Metals (low ionisation energies) lose electrons to form positive cations. Non-metals (high electron affinities) gain electrons to form negative anions. For example, in NaCl: Na loses 1 electron to become Na<sup>+</sup> [2,8], and Cl gains 1 electron to become Cl<sup>-</sup> [2,8,8]. Both achieve a noble gas electron configuration.</p>
+
+<p>Ionic compounds form <strong>giant ionic lattices</strong> — a regular three-dimensional arrangement of alternating positive and negative ions held together by electrostatic forces acting in all directions (not just between one pair of ions). Properties of ionic compounds:</p>
+<ul>
+  <li><strong>High melting and boiling points:</strong> Strong electrostatic forces between ions in all directions require large amounts of energy to overcome.</li>
+  <li><strong>Conduct electricity when molten or dissolved in water:</strong> Ions are free to move and carry charge. Do NOT conduct when solid because ions are fixed in position in the lattice.</li>
+  <li><strong>Often soluble in water:</strong> Polar water molecules can surround and stabilise the ions (hydration). The hydration enthalpy must compensate for the lattice enthalpy for the compound to dissolve.</li>
+  <li><strong>Brittle:</strong> When a force displaces layers, ions of like charge are brought next to each other, causing repulsion that shatters the crystal.</li>
+</ul>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 434 200" style="max-width: 500px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="210" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Dot-and-Cross Diagram: NaCl</text>
+  
+  <text x="60" y="55" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na atom</text>
+  <circle cx="60" cy="100" r="30" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+  <circle cx="60" cy="100" r="15" fill="none" stroke="#1a73e8" stroke-width="1"/>
+  <text x="60" y="104" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">Na</text>
+  <circle cx="60" cy="68" r="3" fill="#DC2626"/>
+  <text x="60" y="145" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">2, 8, 1</text>
+  
+  <line x1="100" y1="100" x2="140" y2="100" stroke="#D97706" stroke-width="2"/>
+  <polygon points="140,100 133,96 133,104" fill="#D97706"/>
+  <text x="120" y="90" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">electron</text>
+  <text x="120" y="118" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">transfer</text>
+  
+  <text x="180" y="55" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Cl atom</text>
+  <circle cx="180" cy="100" r="35" fill="none" stroke="#16A34A" stroke-width="1.5"/>
+  <circle cx="180" cy="100" r="20" fill="none" stroke="#16A34A" stroke-width="1"/>
+  <circle cx="180" cy="100" r="10" fill="none" stroke="#16A34A" stroke-width="1"/>
+  <text x="180" y="104" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">Cl</text>
+  <text x="180" y="145" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">2, 8, 7</text>
+  
+  <line x1="225" y1="100" x2="260" y2="100" stroke="#D97706" stroke-width="2"/>
+  <polygon points="260,100 253,96 253,104" fill="#D97706"/>
+  
+  <circle cx="300" cy="100" r="22" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="300" y="97" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">Na</text>
+  <text x="315" y="90" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">+</text>
+  <text x="300" y="135" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">[2, 8]⁺</text>
+  
+  <circle cx="370" cy="100" r="30" fill="none" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="370" y="97" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">Cl</text>
+  <text x="390" y="85" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">-</text>
+  
+  <circle cx="370" cy="68" r="3" fill="#DC2626"/>
+  <text x="370" y="145" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">[2, 8, 8]⁻</text>
+  
+  <text x="335" y="170" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Electrostatic attraction between Na&#8314; and Cl&#8315;</text>
+  <text x="335" y="185" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">forms ionic bond</text>
+</svg>
+</div>
+
+<h3>Covalent Bonding</h3>
+
+<div class="definition">
+  <strong>Covalent bond:</strong> A shared pair of electrons between two non-metal atoms, where the bonding pair of electrons is attracted to both nuclei.
+</div>
+
+<p>Covalent bonding occurs between non-metal atoms that have similar electronegativities. Each atom contributes one electron to the bonding pair. The electrostatic attraction between the positive nuclei and the shared pair of electrons holds the atoms together.</p>
+
+<p>A <strong>dative (coordinate) covalent bond</strong> is a covalent bond where both electrons in the shared pair come from the same atom (the donor). The atom that donates must have a lone pair. For example:</p>
+<ul>
+  <li>In NH<sub>4</sub><sup>+</sup>: the nitrogen donates its lone pair to H<sup>+</sup>.</li>
+  <li>In Al<sub>2</sub>Cl<sub>6</sub>: a lone pair on Cl forms a dative bond to the electron-deficient Al.</li>
+  <li>In CO: the carbon-oxygen triple bond includes one dative bond from oxygen to carbon.</li>
+</ul>
+<p>Once formed, a dative bond is indistinguishable from an ordinary covalent bond.</p>
+
+<p><strong>Multiple bonding:</strong> A double bond consists of one sigma (&sigma;) bond (head-on overlap of orbitals, electron density between the nuclei) and one pi (&pi;) bond (sideways overlap of p orbitals, electron density above and below the bond axis). A triple bond consists of one &sigma; and two &pi; bonds. Double and triple bonds are shorter and stronger than single bonds.</p>
+
+<h3>What holds a covalent bond together?</h3>
+
+<p>Two things act at once. The shared pair of electrons is <strong>attracted</strong> to both nuclei. The two nuclei <strong>repel</strong> each other, and so do the electrons. The bond length is the distance where these balance. The two electrons in the bond have <strong>opposite spins</strong>.</p>
+
+<h3>Electronegativity and Bond Polarity</h3>
+
+<div class="definition">
+  <strong>Electronegativity:</strong> The ability of an atom to attract the bonding pair of electrons in a covalent bond towards itself. Measured on the Pauling scale.
+</div>
+
+<p>Electronegativity increases across a period (increasing nuclear charge, decreasing atomic radius, electrons in the same shell experience greater pull) and decreases down a group (increasing shielding and atomic radius). Fluorine is the most electronegative element (4.0 on the Pauling scale), followed by oxygen (3.5), nitrogen and chlorine (3.0).</p>
+
+<p>A <strong>polar bond</strong> forms when atoms with different electronegativities share electrons unequally, creating partial charges (&delta;+ on the less electronegative atom and &delta;- on the more electronegative atom). The greater the difference in electronegativity, the more polar the bond.</p>
+
+<p>A molecule is <strong>polar overall</strong> only if the individual bond dipole moments do not cancel out due to symmetry:</p>
+<ul>
+  <li><strong>Polar molecules:</strong> H<sub>2</sub>O (bent, dipoles don't cancel), HCl (only one bond), NH<sub>3</sub> (pyramidal, dipoles don't cancel), CHCl<sub>3</sub></li>
+  <li><strong>Non-polar molecules despite polar bonds:</strong> CO<sub>2</sub> (linear, dipoles cancel), CCl<sub>4</sub> (tetrahedral, dipoles cancel), BF<sub>3</sub> (trigonal planar, dipoles cancel)</li>
+</ul>
+
+<h3>Between ionic and covalent</h3>
+
+<p>Few bonds are fully ionic or fully covalent. The bigger the difference in electronegativity, the more ionic the bond is. A small ion with a high charge, such as Al³⁺, pulls the electron cloud of a large negative ion towards it. This gives the bond some covalent character.</p>
+
+<h3>Intermolecular Forces</h3>
+
+<p>Intermolecular forces are much weaker than covalent, ionic, or metallic bonds but determine physical properties like boiling point, solubility, and viscosity. There are three types, in order of increasing strength:</p>
+
+<p><strong>1. London (dispersion) forces (van der Waals):</strong> Present in ALL molecules. Caused by temporary (instantaneous) dipoles that arise from random fluctuations in electron density. A temporary dipole in one molecule induces a dipole in a neighbouring molecule, creating a short-lived attraction. Strength increases with:</p>
+<ul>
+  <li>Number of electrons (larger M<sub>r</sub> = more electrons = stronger London forces)</li>
+  <li>Surface area of contact (straight-chain molecules have stronger London forces than branched isomers)</li>
+</ul>
+
+<p><strong>2. Permanent dipole-dipole forces:</strong> Attractions between the &delta;+ end of one polar molecule and the &delta;- end of another. Present in polar molecules only (e.g. HCl, propanone). Stronger than London forces alone for molecules of similar size.</p>
+
+<p><strong>3. Hydrogen bonding:</strong> A special, strong type of permanent dipole-dipole interaction. It occurs when hydrogen is bonded directly to a highly electronegative atom with a lone pair (N, O, or F). The &delta;+ hydrogen on one molecule is attracted to a lone pair on the N, O, or F of an adjacent molecule.</p>
+
+<p><strong>Requirements for hydrogen bonding:</strong></p>
+<ul>
+  <li>A hydrogen atom bonded to N, O, or F (the &delta;+ H)</li>
+  <li>A lone pair on N, O, or F on an adjacent molecule (the electron-pair donor)</li>
+</ul>
+
+<p><strong>Consequences of hydrogen bonding:</strong></p>
+<ul>
+  <li>Anomalously high boiling points of NH<sub>3</sub>, H<sub>2</sub>O, and HF compared to other hydrides in their groups (e.g. H<sub>2</sub>O boils at 100 &deg;C while H<sub>2</sub>S boils at -60 &deg;C).</li>
+  <li>The relatively low density of ice compared to liquid water — hydrogen bonds hold water molecules in an open, hexagonal lattice structure in ice, making it less dense than liquid water. This is why ice floats, which is vital for aquatic life in cold climates.</li>
+  <li>High surface tension and viscosity of water.</li>
+  <li>Solubility of alcohols and sugars in water (they can form hydrogen bonds with water molecules).</li>
+  <li>The structure of DNA (hydrogen bonds between complementary base pairs hold the double helix together) and protein folding.</li>
+</ul>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 420 220" style="max-width: 500px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="210" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Hydrogen Bonding Between Water Molecules</text>
+  
+  <circle cx="120" cy="100" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="120" y="104" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">O</text>
+  <text x="120" y="116" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">&delta;-</text>
+  <line x1="108" y1="112" x2="88" y2="135" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="132" y1="112" x2="152" y2="135" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="83" cy="140" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="83" y="144" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">H</text>
+  <text x="70" y="140" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">&delta;+</text>
+  <circle cx="157" cy="140" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="157" y="144" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">H</text>
+  <text x="170" y="140" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">&delta;+</text>
+  
+  <circle cx="110" cy="84" r="2" fill="#1a73e8"/>
+  <circle cx="114" cy="82" r="2" fill="#1a73e8"/>
+  <circle cx="130" cy="84" r="2" fill="#1a73e8"/>
+  <circle cx="126" cy="82" r="2" fill="#1a73e8"/>
+  
+  <line x1="165" y1="140" x2="230" y2="100" stroke="#D97706" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="205" y="110" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706" font-weight="bold">H bond</text>
+  
+  <circle cx="250" cy="90" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="250" y="94" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="bold">O</text>
+  <text x="250" y="106" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">&delta;-</text>
+  <line x1="262" y1="78" x2="282" y2="58" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="262" y1="100" x2="290" y2="110" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="287" cy="53" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="287" y="57" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">H</text>
+  <circle cx="295" cy="115" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="295" y="119" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">H</text>
+  
+  <text x="210" y="170" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">H bond: &delta;+ H on one molecule attracted to lone pair on O of another</text>
+  <text x="210" y="185" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Bond energy: ~20 kJ mol&#8315;&#185; (vs ~460 kJ mol&#8315;&#185; for O-H covalent bond)</text>
+  <text x="210" y="205" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Each water molecule can form up to 4 hydrogen bonds (2 donors + 2 acceptors)</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  Hydrogen bonds are NOT between the H and the lone pair on the same molecule. They are between the &delta;+ H on one molecule and a lone pair on N, O, or F of another molecule. Draw them clearly as a dotted line between molecules. In exam answers, always specify the type of intermolecular force AND explain how it relates to the property being asked about.
+</div>
+
+<h3>How intermolecular forces affect solubility</h3>
+
+<ul>
+    <li>A substance dissolves in <strong>water</strong> if it can form hydrogen bonds with water molecules, or if it is made of ions that attract them.</li>
+    <li>Ethanol dissolves because its –OH forms hydrogen bonds. Hexane does not, because it is non-polar.</li>
+    <li>As the carbon chain of an alcohol gets longer, less of the molecule can form hydrogen bonds, so it gets <strong>less</strong> soluble.</li>
+</ul>
+
+<h3>Shapes of Molecules — VSEPR Theory</h3>
+<p><strong>Valence Shell Electron Pair Repulsion (VSEPR) theory:</strong> Electron pairs around a central atom repel each other and arrange themselves as far apart as possible to minimise repulsion. This determines the shape and bond angles of molecules.</p>
+<p>The order of repulsion: lone pair-lone pair (LP-LP) &gt; lone pair-bonding pair (LP-BP) &gt; bonding pair-bonding pair (BP-BP). Lone pairs occupy more space than bonding pairs because they are held closer to the nucleus and spread out more.</p>
+
+<table>
+  <tr><th>Electron pairs</th><th>Bonding pairs</th><th>Lone pairs</th><th>Shape</th><th>Bond angle</th><th>Example</th></tr>
+  <tr><td>2</td><td>2</td><td>0</td><td>Linear</td><td>180&deg;</td><td>BeCl<sub>2</sub>, CO<sub>2</sub></td></tr>
+  <tr><td>3</td><td>3</td><td>0</td><td>Trigonal planar</td><td>120&deg;</td><td>BF<sub>3</sub>, AlCl<sub>3</sub></td></tr>
+  <tr><td>3</td><td>2</td><td>1</td><td>Bent (V-shape)</td><td>~117&deg;</td><td>SO<sub>2</sub>, NO<sub>2</sub><sup>-</sup></td></tr>
+  <tr><td>4</td><td>4</td><td>0</td><td>Tetrahedral</td><td>109.5&deg;</td><td>CH<sub>4</sub>, NH<sub>4</sub><sup>+</sup></td></tr>
+  <tr><td>4</td><td>3</td><td>1</td><td>Trigonal pyramidal</td><td>107&deg;</td><td>NH<sub>3</sub>, PCl<sub>3</sub></td></tr>
+  <tr><td>4</td><td>2</td><td>2</td><td>Bent (V-shape)</td><td>104.5&deg;</td><td>H<sub>2</sub>O</td></tr>
+  <tr><td>5</td><td>5</td><td>0</td><td>Trigonal bipyramidal</td><td>90&deg;, 120&deg;</td><td>PCl<sub>5</sub></td></tr>
+  <tr><td>6</td><td>6</td><td>0</td><td>Octahedral</td><td>90&deg;</td><td>SF<sub>6</sub></td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 350" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">VSEPR Molecular Shapes</text>
+  
+  <text x="85" y="55" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Linear (180&deg;)</text>
+  <circle cx="85" cy="80" r="12" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="85" y="84" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Be</text>
+  <line x1="40" y1="80" x2="73" y2="80" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="97" y1="80" x2="130" y2="80" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="35" cy="80" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="35" y="84" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">Cl</text>
+  <circle cx="135" cy="80" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="135" y="84" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">Cl</text>
+  
+  <text x="260" y="55" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Trig. planar (120&deg;)</text>
+  <circle cx="260" cy="85" r="12" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="260" y="89" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">B</text>
+  <line x1="260" y1="73" x2="260" y2="60" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="249" y1="95" x2="230" y2="115" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="271" y1="95" x2="290" y2="115" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="260" cy="54" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="260" y="58" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626" transform="translate(0 4)">F</text>
+  <circle cx="225" cy="120" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="225" y="124" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">F</text>
+  <circle cx="295" cy="120" r="8" fill="#fef2f2" stroke="#DC2626" stroke-width="1"/>
+  <text x="295" y="124" text-anchor="middle" font-family="system-ui" font-size="7" fill="#DC2626">F</text>
+  
+  <text x="435" y="55" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Tetrahedral (109.5&deg;)</text>
+  <circle cx="435" cy="85" r="12" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="435" y="89" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">C</text>
+  <line x1="435" y1="73" x2="435" y2="58" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="424" y1="95" x2="405" y2="115" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="446" y1="95" x2="465" y2="115" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="435" y1="97" x2="435" y2="120" stroke="#1a1a2e" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="435" y="135" text-anchor="middle" font-family="system-ui" font-size="7" fill="#1a1a2e">H (behind)</text>
+  
+  <text x="85" y="175" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">Pyramidal (107&deg;)</text>
+  <circle cx="85" cy="205" r="12" fill="#fef9c3" stroke="#D97706" stroke-width="1.5"/>
+  <text x="85" y="209" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">N</text>
+  <line x1="74" y1="215" x2="55" y2="240" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="96" y1="215" x2="115" y2="240" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="85" y1="217" x2="85" y2="245" stroke="#1a1a2e" stroke-width="2" stroke-dasharray="4,3"/>
+  
+  <text x="85" y="192" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">LP</text>
+  <text x="85" y="265" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">LP repels more &#8594; 107&deg;</text>
+  
+  <text x="260" y="175" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Bent (104.5&deg;)</text>
+  <circle cx="260" cy="210" r="12" fill="#fef2f2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="260" y="214" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">O</text>
+  <line x1="249" y1="220" x2="230" y2="245" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="271" y1="220" x2="290" y2="245" stroke="#1a1a2e" stroke-width="2"/>
+  
+  <text x="248" y="198" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">LP</text>
+  <text x="272" y="198" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">LP</text>
+  <text x="260" y="265" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">2 LPs repel more &#8594; 104.5&deg;</text>
+  
+  <text x="435" y="175" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Octahedral (90&deg;)</text>
+  <circle cx="435" cy="240" r="12" fill="#f0fdf4" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="435" y="244" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">S</text>
+  <line x1="435" y1="228" x2="435" y2="205" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="435" y1="252" x2="435" y2="275" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="423" y1="240" x2="400" y2="240" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="447" y1="240" x2="470" y2="240" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="425" y1="230" x2="412" y2="215" stroke="#1a1a2e" stroke-width="2" stroke-dasharray="3,2"/>
+  <line x1="445" y1="250" x2="458" y2="265" stroke="#1a1a2e" stroke-width="2" stroke-dasharray="3,2"/>
+  
+  <text x="260" y="300" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="bold">Key: Lone pairs reduce bond angles from the ideal value</text>
+  <text x="260" y="318" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Each lone pair reduces angle by approximately 2.5&deg;</text>
+  <text x="260" y="335" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">109.5&deg; (0 LP) &#8594; 107&deg; (1 LP) &#8594; 104.5&deg; (2 LP)</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  Always state the name of the shape, the bond angle, and explain it in terms of electron pair repulsion. If there are lone pairs, explain that they repel more than bonding pairs, reducing the bond angle. For 6-mark questions, draw the 3D shape with lone pairs clearly shown and state both the number of bonding pairs and lone pairs.
+</div>
+
+<div class="exam-tip">In an answer about shape, give the number of bonding pairs and lone pairs, then say that electron pairs repel each other as far apart as possible. Lone pairs repel <strong>more</strong> than bonding pairs.</div>
+
+</div>
+</body>
+</html>

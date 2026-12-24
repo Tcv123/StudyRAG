@@ -1,0 +1,35 @@
+g What does the triiodomethane test show? || A CH₃CO– or CH₃CH(OH)– group || A –CHO or –COOH group || A C=C bond in any position || A benzene ring with an –OH
+r Which compound gives a yellow solid with alkaline iodine and also a silver mirror with Tollens' reagent? || Ethanal || Propanal || Propanone || Ethanol
+r A compound C₄H₈O gives an orange solid with 2,4-DNPH, no change with Tollens' and a yellow solid with alkaline iodine. What is it? || Butanone || Butanal || 2-methylpropanal || But-3-en-2-ol
+r Which alcohol gives a yellow precipitate with alkaline iodine? || Butan-2-ol || Butan-1-ol || Pentan-3-ol || Propan-1-ol
+r Why does ethanal react with CN⁻ faster than propanone does? || It has one alkyl group releasing electrons to the C, not two || It has no hydrogen atom joined to its carbonyl carbon || Its C=O bond is not polar, so the nucleophile is not repelled || It has a larger molecule with more space around the carbon
+r How does the carbon chain change when HCN adds to propanal? || One more carbon in the chain || One fewer carbon in the chain || Two more carbons in the chain || No change in the number of carbons
+r The melting temperature of an orange solid made with 2,4-DNPH is measured. What is this used for? || To identify the aldehyde or ketone || To find the yield of the reaction || To show if the compound is an acid || To find the strength of the C=O bond
+r Which pair can NOT be told apart with Fehling's reagent? || Propanone and butanone || Propanal and propanone || Ethanal and propan-2-ol || Butanal and butanone
+wa 4 Describe two tests that together show that an unknown liquid is a ketone with a CH₃CO– group. || 2,4-DNPH: orange precipitate, so it has C=O (1); Tollens' or Fehling's: no change, so not an aldehyde (1); Warm with iodine and NaOH (1); Yellow precipitate shows CH₃CO– (1)
+wr 6 Hydrogen cyanide adds to ethanal. Describe the mechanism, explain why KCN is used with acid, and explain the optical activity of the product. || CN⁻ is a nucleophile and gives a lone pair to the δ+ carbon (1); The C=O π electrons move to oxygen (1); The O⁻ intermediate takes H⁺ from HCN or water, giving 2-hydroxypropanenitrile (1); HCN is a weak acid and gives few CN⁻ ions, so KCN supplies more (1); The product has a chiral carbon (1); C=O is flat, so attack from both sides gives a racemic mixture with no optical activity (1)
+wr 6 You are given unlabelled samples of propan-2-ol, propanal and propanone. Plan a series of tests to identify each one, giving the reagents, results and conclusions. || Add 2,4-DNPH to each (1); Orange precipitate with propanal and propanone, none with propan-2-ol (1); Warm the two carbonyls with Tollens' reagent (1); Silver mirror with propanal only (1); Confirm propan-2-ol: warm with acidified dichromate, orange to green (1); or alkaline iodine gives yellow CHI₃ with propan-2-ol and propanone but not propanal (1)
+c What is the difference between an aldehyde and a ketone? ~~ Aldehyde: C=O at the end of a chain (–CHO). Ketone: C=O between two carbons.
+c What is seen in a positive Tollens' test? ~~ A silver mirror. Ag⁺ is reduced to Ag by an aldehyde.
+c What is seen in a positive Fehling's test? ~~ Blue solution gives a brick-red precipitate of Cu₂O with an aldehyde.
+c What is 2,4-DNPH used for? ~~ An orange or yellow precipitate shows C=O. Its melting temperature identifies the compound.
+c What is seen in a positive triiodomethane test? ~~ A yellow precipitate of CHI₃ with an antiseptic smell.
+c What are the reagents for the triiodomethane test? ~~ Iodine and sodium hydroxide, warmed gently (or KI with NaClO).
+c What does NaBH₄ do to a carbonyl compound? ~~ Reduces it: aldehyde to primary alcohol, ketone to secondary alcohol.
+c What type of mechanism adds HCN to a carbonyl compound? ~~ Nucleophilic addition.
+c What does HCN form with propanone? ~~ 2-hydroxy-2-methylpropanenitrile, (CH₃)₂C(OH)CN.
+c Why can aldehydes be oxidised but not ketones? ~~ The carbonyl carbon of an aldehyde has a hydrogen that can be lost. A ketone's does not.
+c Why is KCN with acid used in place of HCN gas? ~~ HCN is very toxic, and it gives few CN⁻ ions because it is a weak acid.
+c Why are small aldehydes and ketones soluble in water? ~~ The O of C=O forms hydrogen bonds with water molecules.
+c How is a 2,4-DNPH product purified? ~~ Filter, recrystallise from hot ethanol, filter again, wash with cold solvent and dry.
+c Why do aldehydes boil at a lower temperature than alcohols of similar Mr? ~~ They have no O–H, so there are no hydrogen bonds between their molecules.
+c Which aldehyde gives a positive triiodomethane test? ~~ Ethanal only.
+c What is made when propanal is oxidised? ~~ Propanoic acid.
+c Which alcohols give a positive triiodomethane test? ~~ Those with a CH₃CH(OH)– group, including ethanol.
+r Which reagent turns 2-hydroxypropanenitrile back towards a chain with a –COOH group? || Dilute hydrochloric acid, heated under reflux || NaBH₄ in water at room temperature || Bromine water in bright sunlight || Iodine in cold aqueous sodium hydroxide
+g What does Tollens' reagent contain? || [Ag(NH₃)₂]⁺ || Cu²⁺ in alkali || Cr₂O₇²⁻ in acid || Fe³⁺ in water
+g What colour is a positive Fehling's test? || Brick-red || Yellow || Purple || Silver
+g What formula does triiodomethane have? || CHI₃ || CH₃I || CI₄ || CH₂I₂
+g What kind of alcohol forms when propanone is reduced? || Secondary || Primary || Tertiary || Phenol
+g What nucleophile attacks the carbonyl group when HCN is added? || CN⁻ || H⁺ || HCN₂ || OH⁻
+g What is the formula of propanal? || CH₃CH₂CHO || CH₃COCH₃ || CH₃CH₂CH₂OH || CH₃CH₂COOH

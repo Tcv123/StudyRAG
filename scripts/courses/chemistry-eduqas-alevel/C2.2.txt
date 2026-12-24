@@ -1,0 +1,19 @@
+r A cooling curve is drawn back to the time of mixing. What does this correct for? || Heat lost while the reaction is going on || Heat gained by the thermometer bulb only || Evaporation of the reactants before mixing || Impurities in the solid that was added
+r Magnesium oxide and magnesium are each reacted with acid, and ΔH is −150 and −467 kJ mol⁻¹. ΔfH of water is −286 kJ mol⁻¹. What is ΔfH of MgO? || −603 kJ mol⁻¹ || −31 kJ mol⁻¹ || −317 kJ mol⁻¹ || −903 kJ mol⁻¹
+wr 6 The enthalpy change of MgO + CO₂ → MgCO₃ cannot be measured directly. Plan an indirect method that uses dilute hydrochloric acid, and show how the result is calculated. || React a known mass of MgO with excess acid in a polystyrene cup (1); Record temperature every half minute and extrapolate to find ΔT (1); Repeat with a known mass of MgCO₃ (1); q = mcΔT, then divide by moles for each (1); Hess's law cycle: both give MgCl₂ + H₂O, with CO₂ from MgCO₃ (1); ΔH = ΔH(MgO + acid) − ΔH(MgCO₃ + acid) (1)
+c What is the standard enthalpy change of combustion? ~~ The enthalpy change when 1 mole of a substance burns completely in oxygen under standard conditions.
+c What is standard enthalpy change of formation? ~~ The enthalpy change when 1 mole of a compound forms from its elements in their standard states.
+c Why is ΔfH of an element zero? ~~ Forming an element from itself is no change.
+c Which way round is Hess's law with ΔfH data? ~~ ΔH = Σ ΔfH(products) − Σ ΔfH(reactants)
+c Which way round is Hess's law with ΔcH data? ~~ ΔH = Σ ΔcH(reactants) − Σ ΔcH(products)
+c How do you use bond enthalpies to find ΔH? ~~ ΔH = bonds broken − bonds made
+c Why do bond enthalpies give only approximate values? ~~ They are averages from many molecules, and they apply to gases only.
+c What do you do with q after using q = mcΔT? ~~ Divide by the moles that reacted, turn J into kJ, and use a minus sign if it got hotter.
+c Why do you extrapolate a temperature–time graph? ~~ To find the temperature rise as if no heat had been lost.
+c Why is a polystyrene cup used in calorimetry? ~~ It insulates well and has a very small heat capacity.
+c Why is measured ΔcH of a fuel less exothermic than the data book value? ~~ Heat is lost to the air and the can, and some fuel burns incompletely or evaporates.
+c What are standard conditions? ~~ 298 K and 100 kPa (1 atm), with solutions at 1 mol dm⁻³.
+c Why can the enthalpy change for MgO + CO₂ be found only indirectly? ~~ The reaction is too slow to measure. React each solid with acid and use Hess's law.
+c State the principle of conservation of energy. ~~ Energy cannot be made or destroyed, only changed from one form to another.
+c Define standard enthalpy change of reaction. ~~ The enthalpy change when the moles shown in the equation react, with everything in its standard state.
+c How do you calculate the enthalpy change per mole from a combustion experiment? ~~ q = mcΔT for the water, change to kJ, then divide by the moles of fuel burned. Add a minus sign.
