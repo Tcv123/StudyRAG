@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('Y1011', 'Alfred’s war with the Vikings', [['871', 'Alfred becomes', 'king'], ['Jan 878', 'Surprise at', 'Chippenham'], ['May 878', 'Victory at', 'Edington'], ['886', 'London', 'taken'], ['892–96', 'Last invasion', 'fails'], ['899', 'Death of', 'Alfred']]),
+  line('Y1012', 'Building a kingdom', [['870s', 'Better', 'silver coins'], ['c.880', 'Mercia accepts', 'his lordship'], ['880s', 'Burhs built', 'and manned'], ['886', 'English submit', 'at London'], ['c.890', 'Law code', 'issued']]),
+  line('Y1013', 'The revival of learning', [['c.885', 'Asser first', 'at court'], ['c.886', 'Grimbald', 'invited'], ['890', 'Plegmund made', 'archbishop'], ['c.892', 'Chronicle', 'put together'], ['893', 'Asser’s Life', 'of Alfred']]),
+  line('Y1014', 'The conquest of the Danelaw', [['c.902', 'Aethelwold', 'killed'], ['910', 'Tettenhall', ''], ['917', 'Derby and East', 'Anglia won'], ['918', 'Death of', 'Aethelflaed'], ['920', 'Northern rulers', 'submit'], ['924', 'Edward dies', '']]),
+  line('Y1015', 'The reign of Athelstan', [['925', 'Crowned at', 'Kingston'], ['927', 'York taken;', 'Eamont'], ['934', 'Scotland', 'invaded'], ['936', 'Louis returns', 'to France'], ['937', 'Battle of', 'Brunanburh'], ['939', 'York lost', 'again']]),
+  line('Y1016', 'From York to Bath', [['942', 'Five Boroughs', 'recovered'], ['954', 'End of Viking', 'York'], ['957', 'Kingdom', 'divided'], ['959', 'Edgar rules', 'all'], ['c.970', 'Regularis', 'Concordia'], ['973', 'Crowned at', 'Bath']]),
+  line('Y1017', 'The fall of Aethelred', [['978', 'Murder at', 'Corfe'], ['991', 'Maldon; first', 'tribute'], ['1002', 'St Brice’s', 'Day'], ['1009', 'Thorkell’s', 'army'], ['1013', 'Sweyn', 'conquers'], ['1016', 'Cnut king of', 'all England']]),
   line('Y1031', 'the loss of Normandy', [['1200', 'Le Goulet'], ['1202', 'Mirebeau'], ['1203', 'Arthur', 'disappears'], ['Mar 1204', 'Gaillard', 'falls'], ['June 1204', 'Rouen', 'falls']]),
   line('Y1032', 'the road to civil war', [['1212', 'Plot against', 'John'], ['July 1214', 'Bouvines'], ['June 1215', 'Magna Carta'], ['Aug 1215', 'Charter', 'annulled'], ['Oct 1216', 'John dies']]),
   line('Y1033', 'John and the Pope', [['1205', 'Hubert Walter', 'dies'], ['1207', 'Langton'], ['1208', 'Interdict'], ['1209', 'John', 'excommunicated'], ['1213', 'John', 'submits']]),

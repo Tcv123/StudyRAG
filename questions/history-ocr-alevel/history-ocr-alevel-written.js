@@ -4,6 +4,552 @@
  */
 
 const HISTORY_OCR_ALEVEL_WRITTEN = {
+ "Y101.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why Wessex nearly fell in 878.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Surprise\n• Chippenham\n• Submission\n• Fyrd\n• Flight",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes that Alfred made to the defence of Wessex.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Burhs\n• Fyrd\n• Ships\n• Garrisons\n• Mercia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the battle of Edington.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Baptism\n• Withdrawal\n• Boundary\n• Prestige\n• Time",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in Alfred's wars with the Vikings.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ashdown\n• Wareham\n• Chippenham\n• Edington\n• London\n• Hastein",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Alfred was able to defeat Guthrum in 878.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Athelney\n• Loyalty\n• Three shires\n• Edington\n• Siege",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the capture of London in 886 was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Mercia\n• Submission\n• Thames\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alfred reorganised the fyrd.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Food\n• Garrisons\n• Harvest\n• Vikings",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Viking attacks of 892 to 896 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Burhs\n• Army\n• Mercia\n• Edward\n• Rivers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From the Anglo-Saxon Chronicle for 878 (adapted). \"The army came secretly to Chippenham and occupied the land of the West Saxons, and drove many of the people over the sea. The rest submitted to them, except the king, who went with a small force through the woods and into the strongholds of the marsh.\"\nSource B: From Asser, Life of King Alfred, 893 (adapted). \"The king, fighting fiercely with a dense shield wall against the whole army of the pagans, persevered for a long time. By God's will he gained the victory, and he pursued them to their stronghold and besieged it for fourteen nights.\"\nSource C: From the Anglo-Saxon Chronicle for 893 (adapted). \"The king had divided his army into two, so that always half of its men were at home and half on service, apart from the men who guarded the burhs.\"\nSource D: From the Anglo-Saxon Chronicle for 896 (adapted). \"By the grace of God the army had not on the whole afflicted the English people very greatly. They were much more afflicted in those three years by the death of cattle and men, and by the loss of the best of the king's servants.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that Alfred's own leadership was the main reason for the survival of Wessex.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: he alone holds out\n• Written at or near his court\n• B: courage and God's help, by a man whom he rewarded\n• C: practical reform, more specific than praise\n• D: success, but others served and died too\n• Context: burhs, Mercia, divisions among Vikings\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The battle of Edington was the most important event in Alfred's struggle with the Vikings.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: survival, baptism, time\n• Against: London, burhs, 890s\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y101.2": {
+  "green": [
+   {
+    "q": "Outline two functions of the burhs.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Refuge\n• Garrison\n• Rivers\n• Markets\n• Mints",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Alfred's law code.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Commandments\n• Ine\n• Lordship\n• Feud\n• Compensation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three parts of Alfred's government.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ealdormen\n• Reeves\n• Witan\n• Charters\n• Coins\n• Burhs\n• Household",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three features of the burh system described in the Burghal Hidage.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Number\n• Hides\n• Men\n• Walls\n• Spacing\n• Rivers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Alfred built burhs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vikings\n• Refuge\n• Army base\n• Trade\n• Authority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alfred issued a law code.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Order\n• Faith\n• Unity\n• Lordship\n• Image",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alfred used the title King of the Anglo-Saxons.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• London\n• Mercia\n• Unity\n• Danes\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why burhs helped the local economy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Safety\n• Markets\n• Mints\n• Streets\n• Tolls",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From Asser, Life of King Alfred (adapted). \"He would carefully look into nearly all the judgements passed in his absence. If he found any unjust, he would ask the judges why they had given so wrong a sentence, and whether from ignorance or for love or fear or greed.\"\nSource B: From Asser, on the building of fortresses (adapted). \"By gentle instruction, by praise and by command, and at last by sharp punishment, he bent his bishops, ealdormen and reeves to the common good. Yet when the enemy burst in, many repented too late that they had not obeyed.\"\nSource C: From the laws of King Alfred (adapted). \"I, Alfred, collected these together and ordered to be written many which our forefathers held, those which I liked; and many of those which I did not like I rejected with the advice of my councillors.\"\nSource D: From the Burghal Hidage (adapted). \"To Winchester belong 2,400 hides. To Wallingford belong 2,400 hides. To Wareham belong 1,600 hides.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that Alfred ruled his kingdom efficiently.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: close supervision, but from an admirer\n• B: resistance to orders\n• C: law made with advice, though chosen by the king\n• D: organised service, though later in date\n• Context: war, burhs working by the 890s, limits\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The building of the burhs was Alfred's greatest achievement as a ruler.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: defence, towns, lasting use\n• Against: law, London, learning, the fyrd\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y101.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why Alfred encouraged learning.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• God's favour\n• Justice\n• Priests\n• Prestige\n• Own interest",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of Alfred's work for learning.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Translations\n• School\n• Chronicle\n• English\n• Bishops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three scholars and works of the Alfredian Renaissance.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Asser\n• Grimbald\n• John\n• Plegmund\n• Pastoral Care\n• Boethius\n• Bede",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three parts of Alfred's programme for religion and learning.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• School\n• Translation\n• Athelney\n• Shaftesbury\n• Alms\n• Bishops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Alfred had Latin books translated into English.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Decline\n• Access\n• Officials\n• Wisdom\n• Precedent",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alfred invited scholars to his court.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shortage\n• Translation\n• School\n• Prestige\n• Franks",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Asser wrote his Life of King Alfred.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reward\n• Welsh readers\n• Model king\n• Praise\n• Record",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alfred linked learning with victory over the Vikings.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Punishment\n• Favour\n• Solomon\n• Unity\n• Duty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From Alfred's preface to Pastoral Care (adapted). \"Remember what punishments came upon us in this world when we neither loved wisdom ourselves nor allowed it to other men. We loved only to be called Christians, and very few of us loved the virtues.\"\nSource B: From the same preface (adapted). \"It seems better to me that we should turn into the language that we can all understand certain books which are most necessary for all men to know, and bring it about that all free-born young men who have the means be set to learning.\"\nSource C: From Asser, Life of King Alfred (adapted). \"He told his judges: either give up at once the offices of worldly power which you hold, or else apply yourselves with much more zeal to the study of wisdom.\"\nSource D: From Alfred's version of Boethius (adapted). \"I desired to live worthily as long as I lived, and to leave after my life, to the men who should come after me, my memory in good works.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that Alfred encouraged learning mainly for religious reasons.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: sin and punishment\n• B: useful knowledge for free men\n• C: better government\n• D: a king's memory and moral duty\n• Context: Frankish models, war, prestige\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Alfredian Renaissance had little effect outside the royal court.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small numbers, few monks\n• Against: bishops, English prose, Chronicle\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y101.4": {
+  "green": [
+   {
+    "q": "Outline two reasons for Edward the Elder's success against the Danes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Burhs\n• Æthelflæd\n• Division\n• Army\n• Terms",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two gains made by Edward the Elder and Æthelflæd.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• East Anglia\n• Midlands\n• Five Boroughs\n• Mercia\n• Submission",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two limits to Edward the Elder's power in 924.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• York\n• Norse\n• Scots\n• Mercian feeling\n• Succession",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the reign of Edward the Elder.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Holme\n• Tettenhall\n• Derby\n• 918\n• 920\n• Chester",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Æthelwold's revolt was dangerous.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Claim\n• Danes\n• Timing\n• Essex\n• Mercia",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Æthelflæd was important to the conquest of the Danelaw.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Burhs\n• Derby\n• Leicester\n• Mercians\n• York",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Danes of the Danelaw were defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Division\n• Tettenhall\n• Burhs\n• Settlement\n• Terms",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Edward the Elder took control of Mercia in 918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Death\n• Ælfwynn\n• Unity\n• Norse\n• Ambition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Edward the Elder's success was mainly the result of the work of Alfred.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: burhs, fyrd, Mercia\n• Against: attack, planning, Danish weakness\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By 924 Edward the Elder had made himself ruler of the whole of England.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: south of Humber, Mercia, 920\n• Against: York, Norse, loose lordship\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y101.5": {
+  "green": [
+   {
+    "q": "Outline two reasons why Athelstan was able to extend his power in the north.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sihtric's death\n• Speed\n• Army\n• Mercia\n• Rivals divided",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Athelstan's government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Laws\n• Coinage\n• Assemblies\n• Charters\n• Ealdormen",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two links between Athelstan and rulers abroad.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Otto\n• Louis\n• Hugh\n• Hakon\n• Relics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the reign of Athelstan.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Kingston\n• York\n• Eamont\n• Scotland\n• Louis\n• Brunanburh",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Athelstan captured York in 927.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sihtric\n• Guthfrith\n• Unity\n• Security\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why an alliance was formed against Athelstan in 937.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Scotland 934\n• Dublin\n• York\n• Strathclyde\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Athelstan issued so many laws.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Theft\n• Order\n• Unity\n• Church\n• Feuds",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why foreign rulers valued links with Athelstan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prestige\n• Marriage\n• Vikings\n• Gifts\n• Exiles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Athelstan deserves to be called the first King of England.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: York, all English, laws, coins\n• Against: north lost, loose control\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Military success was the main reason for the strength of Athelstan's kingship.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: York, Scotland, Brunanburh\n• Against: law, assemblies, Church, marriages\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y101.6": {
+  "green": [
+   {
+    "q": "Outline two features of the monastic reform movement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Benedict\n• Dunstan\n• Æthelwold\n• Oswald\n• Concordia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions taken by Edgar to strengthen royal government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Law\n• Hundreds\n• Coins\n• Fleet\n• Coronation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why York was hard to control in the years 939 to 954.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Dublin\n• Wulfstan\n• Bamburgh\n• Eric\n• Distance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events of the years 939 to 975.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Olaf\n• Five Boroughs\n• Pucklechurch\n• Eric\n• Division\n• Reform\n• Bath",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Viking kingdom of York came to an end in 954.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Eadred\n• Ravaging\n• Eric\n• Oswulf\n• Dublin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Edgar supported monastic reform.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Dunstan\n• Prayer\n• Power\n• Learning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Edgar was crowned at Bath in 973.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Power\n• Church\n• Rome\n• Otto\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the kingdom was divided in 957.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Edwy\n• Dunstan\n• Nobles\n• Mercia\n• Edgar",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The achievements of Edgar were greater than those of Edmund and Eadred.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: law, coins, reform, peace\n• Against: York, survival, base laid\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Monastic reform was the most important development of the reign of Edgar.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: bishops, learning, royal support\n• Against: coinage, law, unity\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y101.7": {
+  "green": [
+   {
+    "q": "Outline two reasons why Viking attacks on England succeeded after 980.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leaders\n• Wealth\n• Divisions\n• Ships\n• Treachery",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods that Æthelred used against the Vikings.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tribute\n• Treaty\n• Marriage\n• Fleet\n• Hire",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for criticism of Æthelred's advisers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Eadric\n• Ælfric\n• Quarrels\n• Betrayal\n• Greed",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the reign of Æthelred.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Corfe\n• Maldon\n• St Brice\n• 1009\n• Canterbury\n• 1013\n• 1016",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a crisis after the death of Edgar in 975.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Succession\n• Monks\n• Nobles\n• Ælfhere\n• Murder",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Æthelred paid tribute to the Vikings.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defeat\n• Time\n• Precedent\n• Wealth\n• Division",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Sweyn was able to conquer England in 1013.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Aim\n• Danelaw\n• Exhaustion\n• Thorkell\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the St Brice's Day massacre was ordered.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Plot\n• Fear\n• Paid Danes\n• Revenge\n• Weakness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Æthelred's own failings were the main reason for the Danish conquest of England.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: advisers, 1002, tribute\n• Against: Sweyn, Cnut, treachery, scale\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"England was well governed in the reign of Æthelred.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: tax, coinage, law, culture\n• Against: defence, nobles, murder, tribute\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
  "Y103.1": {
   "green": [
    {

@@ -2,6 +2,230 @@ deck: History|OCR|alevel
 # OCR A-level History (H505).
 # Made by scripts/build-course.js from scripts/courses/history-ocr-alevel/.
 
+## Y101.1
+Whom did Alfred follow as king? ~~ His brother Æthelred.
+What did English writers call the Viking force that landed in 865? ~~ The Great Heathen Army.
+Which victory did the West Saxons win in January 871? ~~ Ashdown.
+Which kingdom was the only one still ruled by its own English king in 878? ~~ Wessex.
+Which Viking leader fought Alfred in 876 to 878? ~~ Guthrum.
+Where was Alfred surprised in January 878? ~~ Chippenham.
+Where did Alfred take refuge in 878? ~~ Athelney.
+Which battle of 878 saved Wessex? ~~ Edington.
+What did Guthrum agree to do after his defeat? ~~ Accept baptism.
+What name did Guthrum take? ~~ Athelstan.
+Which kingdom did Guthrum rule after 880? ~~ East Anglia.
+Which city did Alfred take in 886? ~~ London.
+Who was given charge of Mercia by Alfred? ~~ Æthelred, ealdorman of the Mercians.
+Whom did this Mercian ruler marry? ~~ Æthelflæd, Alfred's daughter.
+What was the fyrd? ~~ The army raised from free men.
+What were burhs? ~~ Fortified places.
+Which Viking leader arrived with a large fleet in 892? ~~ Hastein.
+What did Alfred have built in 896 to meet Viking raids? ~~ Long ships of a new design.
+Why was Alfred's position weak in 871? ~~ He became king in the middle of a war, after heavy losses and with little time to prepare.
+What did Alfred do about the Vikings at the end of 871? ~~ He paid them to leave Wessex.
+Why were the Vikings hard to defeat? ~~ They moved fast by river and horse, and used fortified camps.
+What did the Vikings gain from the surprise attack at Chippenham? ~~ Much of Wessex submitted, and Alfred became a fugitive.
+How did Alfred recover in 878? ~~ He raided from the marshes, and then called out men from three shires.
+Why was Guthrum's baptism important? ~~ It made Alfred his godfather and allowed a lasting settlement.
+What did the treaty between Alfred and Guthrum do? ~~ It set a boundary between them and gave rules for dealings between their peoples.
+Why did the capture of London matter in 886? ~~ It brought a great trading town under Alfred, and the free English accepted his lordship.
+Why did Alfred give London to Æthelred of Mercia? ~~ To respect Mercian feeling and bind an ally to him.
+How did Alfred reorganise the fyrd? ~~ Half of the men served while the other half stayed at home.
+What was the weakness of the old fyrd? ~~ It was slow to gather, and men went home when their food or service ran out.
+How did burhs change the war? ~~ Raiders could no longer move freely or find easy plunder.
+
+## Y101.2
+What was a burh? ~~ A fortified settlement.
+What is the Burghal Hidage? ~~ A list of burhs with the hides that supported them.
+What was a hide? ~~ A unit of land used to work out service and tax.
+Which town was the most important royal centre in Wessex? ~~ Winchester.
+What was an ealdorman? ~~ A noble who governed a shire for the king.
+What was a reeve? ~~ An official who looked after royal interests locally.
+What was the Witan? ~~ A meeting of great men who advised the king.
+Which older king's laws did Alfred add to his own code? ~~ Ine of Wessex.
+What was wergild? ~~ The price to be paid for a man's life.
+What was a blood feud? ~~ Revenge between families for a killing.
+What title was Alfred given in charters after the 880s? ~~ King of the Anglo-Saxons.
+What did Alfred do to the coinage? ~~ He raised the silver content.
+Who judged disputes in the shires? ~~ Ealdormen and reeves.
+What did Alfred tell his judges to do, according to Asser? ~~ Learn to read or give up their office.
+Which lands were governed for Alfred by Æthelred? ~~ Western Mercia.
+Which peoples of the west sought Alfred's protection? ~~ Several Welsh kings.
+Who followed Alfred as king? ~~ Edward the Elder.
+What were the main purposes of the burhs? ~~ To protect people, control routes and act as bases for troops.
+Where were burhs placed? ~~ So that few places were more than about twenty miles from one.
+How were the burhs garrisoned? ~~ Land around each burh had to send men, according to its hides.
+How did burhs encourage trade? ~~ They had planned streets, markets, mints and safe walls.
+Why did some people fail to build burhs as ordered? ~~ They were unwilling to do the work until danger came.
+Why did Alfred issue a law code? ~~ To strengthen order, and to appear as a Christian lawgiver.
+How did Alfred treat the blood feud? ~~ He limited it by rules, but did not abolish it.
+What did the code say about loyalty to a lord? ~~ Plotting against a lord was among the worst of crimes.
+What was new about the laws? ~~ They joined customs from Wessex, Mercia and Kent under one king.
+Why did the improvement of the coinage matter? ~~ It showed royal authority and gave merchants confidence.
+How did Alfred's title change during the reign? ~~ From King of the West Saxons to King of the Anglo-Saxons.
+What did the new title suggest? ~~ A wider kingship over the English who were not under Danish rule.
+Why did Alfred rely on ealdormen? ~~ He could not be everywhere, and they led local men and courts.
+
+## Y101.3
+What do historians mean by the Alfredian Renaissance? ~~ A revival of learning and religion at Alfred's court.
+Which Welsh monk wrote a life of Alfred? ~~ Asser.
+Which Frankish scholar came to Alfred from Saint-Bertin? ~~ Grimbald.
+Which scholar came from Saxony? ~~ John the Old Saxon.
+Which Mercian became Archbishop of Canterbury in 890? ~~ Plegmund.
+Which book by Pope Gregory did Alfred translate? ~~ Pastoral Care.
+Who wrote The Consolation of Philosophy? ~~ Boethius.
+Which work by Bede was put into English in this period? ~~ The Ecclesiastical History.
+Which yearly record of events was begun in its present form in Alfred's reign? ~~ The Anglo-Saxon Chronicle.
+What was sent to each bishop with his copy of Pastoral Care? ~~ An aestel, probably a pointer for reading.
+What famous object is inscribed "Alfred ordered me to be made"? ~~ The Alfred Jewel.
+What did Alfred say had decayed in England? ~~ The knowledge of Latin.
+Who should learn to read English, according to Alfred? ~~ All free-born young men who had the means.
+Who should go on to learn Latin? ~~ Those who were to enter the Church.
+Where did Alfred found a monastery to give thanks for his survival? ~~ Athelney.
+Which place did Alfred choose for a house of nuns? ~~ Shaftesbury.
+Which city had Alfred visited as a child? ~~ Rome.
+What gift did Asser receive from Alfred? ~~ Two monasteries and other church lands.
+How did Alfred explain the Viking attacks? ~~ As God's punishment for neglect of learning and faith.
+Why had learning declined before 871? ~~ Raids had destroyed monasteries, and standards had already been falling.
+Why did Alfred bring scholars from outside Wessex? ~~ Wessex itself had too few learned men.
+Why did Alfred have books translated into English? ~~ So that people who had no Latin could gain wisdom from them.
+What did Alfred say in his preface to Pastoral Care? ~~ That few people south of the Humber could understand Latin when he became king.
+How did translation differ from a word-for-word copy? ~~ Passages were adapted, with new examples and thoughts on kingship.
+Why did wisdom matter to Alfred as a ruler? ~~ He believed that good government depended on it, as with Solomon.
+What was taught at the court school? ~~ Reading in English and Latin, to nobles' sons and some others.
+How did the Chronicle help Alfred? ~~ It gave his dynasty a long history and made the West Saxons the centre of resistance.
+Why is Asser's book hard to use? ~~ He owed much to Alfred, and he modelled parts of it on lives of holy men and kings.
+Why have some historians doubted that Asser wrote it? ~~ The only medieval copy was burned in 1731, and parts of the text seem odd.
+What do most historians now think about Asser's book? ~~ That it is a genuine work of the 890s, though it needs to be used with care.
+
+## Y101.4
+Who was Edward the Elder's father? ~~ Alfred the Great.
+Which cousin claimed the throne in 899? ~~ Æthelwold.
+Which people supported the rebel cousin? ~~ The Danes of Northumbria and East Anglia.
+Who was Edward's sister, who ruled Mercia? ~~ Æthelflæd.
+What title did the Mercians give her? ~~ Lady of the Mercians.
+Which victory of 910 broke the power of the Northumbrian Danes? ~~ Tettenhall.
+What name is given to the area of England under Danish law and settlement? ~~ The Danelaw.
+Which group of towns included Derby, Leicester, Lincoln, Nottingham and Stamford? ~~ The Five Boroughs.
+Where did she die? ~~ Tamworth.
+Who was her daughter, removed by Edward from Mercia? ~~ Ælfwynn.
+Which method did Edward use to hold conquered land? ~~ Building burhs.
+Which Norse leader took York in about 919? ~~ Ragnall.
+Which kingdom accepted Edward's authority after the defeat of its Danes in 917? ~~ East Anglia.
+Where did Edward die in 924? ~~ Farndon.
+Which revolt did he put down shortly before his death? ~~ A revolt at Chester.
+Which new minster did Edward found? ~~ The New Minster at Winchester.
+Why did Æthelwold have a claim to the throne in 899? ~~ He was the son of Alfred's elder brother, King Æthelred.
+How did Æthelwold begin his revolt? ~~ He seized Wimborne and Christchurch, and then fled to the Danes.
+Why was his death so useful to Edward? ~~ It removed the one rival who could unite the Danes with a claim in Wessex.
+How did Edward avoid a quarrel with Mercia? ~~ He worked with Æthelred and Æthelflæd as partners under his own lordship.
+How did Edward and Æthelflæd advance into the Danelaw? ~~ They built lines of burhs step by step, and used them as bases.
+Why was 917 such an important year? ~~ Derby fell, the East Anglian Danes were beaten and most of the south-east submitted.
+Why were the Danes of the Danelaw unable to resist? ~~ They were divided into separate armies, with no single king or plan.
+What did Edward do with Danish settlers who submitted? ~~ He let many keep their land and customs under his lordship.
+Why did Edward take direct control of Mercia in 918 to 919? ~~ He wished to join it to Wessex and prevent a separate ruler.
+Why were the Norse from Ireland a new danger? ~~ They settled in the north-west and took control of York.
+Why did Edward build burhs at places such as Thelwall and Manchester? ~~ To guard the north-west against the Norse of Dublin and York.
+What did the submission of 920 probably mean? ~~ A meeting at which rulers recognised his power without giving up their own.
+Why should the Chronicle's account of 920 be read with care? ~~ It was written from a West Saxon point of view and may exaggerate.
+What was the position of the Welsh kings? ~~ They accepted Edward's lordship, but went on ruling their own lands.
+
+## Y101.5
+Who was Athelstan's father? ~~ Edward the Elder.
+Where was Athelstan crowned in 925? ~~ Kingston upon Thames.
+Which city did Athelstan take in 927? ~~ York.
+Who was the Norse ruler of York who married Athelstan's sister in 926? ~~ Sihtric.
+Where did northern rulers accept Athelstan's authority in July 927? ~~ Eamont Bridge.
+Which kingdom did Athelstan invade in 934? ~~ Scotland.
+Who was King of Scots at that time? ~~ Constantine II.
+Which Norse king of Dublin fought there against him? ~~ Olaf Guthfrithson.
+Which kingdom joined the Scots and the Norse against Athelstan? ~~ Strathclyde.
+What title appears on Athelstan's coins? ~~ King of all Britain.
+What did Athelstan's law codes say about coinage? ~~ There should be one coinage in the king's land.
+What was the punishment for a dishonest moneyer? ~~ The loss of a hand.
+Which German ruler married Athelstan's half-sister Eadgyth? ~~ Otto I.
+Which future King of France was brought up at Athelstan's court? ~~ Louis IV.
+Which Norwegian prince is said to have been Athelstan's foster-son? ~~ Hakon the Good.
+What did Athelstan collect with great enthusiasm? ~~ Relics of saints.
+Where was Athelstan buried? ~~ Malmesbury.
+Who followed Athelstan as king in 939? ~~ His half-brother Edmund.
+Why was Athelstan's succession in 924 to 925 difficult? ~~ Mercia accepted him at once, but some West Saxons preferred a half-brother.
+How did the death of Ælfweard help Athelstan? ~~ It removed the half-brother who had support in Wessex.
+What did Athelstan gain from being brought up in Mercia? ~~ Loyalty in both halves of the kingdom that his father had joined.
+Why was Athelstan able to take York in 927? ~~ Sihtric had died, and Athelstan moved before the Norse of Dublin could take over.
+Why was the taking of York so important? ~~ He became the first king to rule all of the English peoples.
+What was agreed at Eamont in 927? ~~ Other rulers in Britain accepted his lordship and promised to give up idolatry.
+Why did Athelstan invade Scotland in 934? ~~ Constantine had probably broken his agreement, and Athelstan wished to show his strength.
+What was the result of the campaign of 934? ~~ The Scots submitted, and their king attended Athelstan's court.
+Why did his enemies combine in 937? ~~ They feared his growing power and wished to restore the Norse kingdom of York.
+Why was Brunanburh important? ~~ It preserved the united kingdom, although it did not end the threat to the north.
+How do we know about Brunanburh? ~~ From a poem in the Chronicle and from Irish, Welsh and other later accounts.
+What was the purpose of Athelstan's large assemblies? ~~ To bring nobles, bishops and under-kings together and display his authority.
+
+## Y101.6
+Who became king in 939? ~~ Edmund.
+Which Norse king took York in 939? ~~ Olaf Guthfrithson.
+Which area did Edmund win back in 942? ~~ The Five Boroughs.
+How did Edmund die in 946? ~~ He was stabbed by a robber at Pucklechurch.
+Who followed Edmund? ~~ His brother Eadred.
+Which Norwegian was the last Viking king of York? ~~ Eric Bloodaxe.
+Which king, son of Edmund, reigned from 955 to 959? ~~ Edwy (Eadwig).
+Which land did Edgar rule from 957? ~~ Mercia and Northumbria.
+Who was Archbishop of Canterbury from about 960? ~~ Dunstan.
+Which reformer was Bishop of Winchester from 963? ~~ Æthelwold.
+Which reformer was Bishop of Worcester and later Archbishop of York? ~~ Oswald.
+Which rule did reformed monks follow? ~~ The Rule of St Benedict.
+What was the Regularis Concordia? ~~ An agreed set of customs for English monasteries.
+Where was Edgar crowned in 973? ~~ Bath.
+Where are other rulers said to have rowed Edgar on the river? ~~ Chester.
+What did Edgar do to the coinage in about 973? ~~ He ordered one standard design for the whole country.
+When did Edgar die? ~~ 975.
+Why did Edmund lose York and the Five Boroughs at first? ~~ Olaf Guthfrithson moved quickly after Athelstan's death, while Edmund was only 18.
+What did Edmund do about Strathclyde in 945? ~~ He ravaged it and gave it to Malcolm, King of Scots, in return for support.
+Why did York change hands so often between 939 and 954? ~~ Local leaders, Norse kings and the English king all tried to control it.
+What part did Archbishop Wulfstan of York play? ~~ He supported Norse kings at times and was arrested by Eadred in 952.
+How did Eadred punish Northumbria in 948? ~~ He burned and ravaged it, including the church at Ripon.
+Why is 954 an important date? ~~ It marks the end of a separate Viking kingdom at York.
+What went wrong in the reign of Edwy? ~~ He offended leading churchmen and nobles, and the kingdom was divided.
+Why was the division of 957 not a disaster? ~~ Edwy died in 959, and Edgar was able to reunite the kingdom.
+Why was Edgar's reign so peaceful? ~~ He had no strong Viking enemy, a good fleet and powerful loyal nobles.
+How did Edgar treat the people of the Danelaw? ~~ He let them keep their own laws in return for loyalty.
+What was the hundred? ~~ A local district with a court that met about every four weeks.
+Why was the coinage reform of about 973 important? ~~ It gave England one controlled currency, which could be changed at regular times.
+Why did reformers want monks to replace secular clerks? ~~ They thought that clerks with wives and private wealth lived unworthy lives.
+
+## Y101.7
+Who became king when Edgar died in 975? ~~ Edward the Martyr.
+Where was Edward the Martyr murdered in 978? ~~ Corfe.
+Who was the mother of Æthelred? ~~ Ælfthryth.
+What did the nickname "Unræd" mean? ~~ Badly advised.
+Who was Byrhtnoth? ~~ Ealdorman of Essex.
+How much was paid to the Vikings in 991? ~~ 10,000 pounds.
+Which Norwegian leader made peace with Æthelred in 994? ~~ Olaf Tryggvason.
+Whom did Æthelred marry in 1002? ~~ Emma of Normandy.
+What happened on St Brice's Day, 1002? ~~ Æthelred ordered the killing of Danes in England.
+Who was King of Denmark and led attacks on England? ~~ Sweyn Forkbeard.
+Which Viking leader brought a great army in 1009? ~~ Thorkell the Tall.
+Which archbishop was killed by Vikings in 1012? ~~ Ælfheah (Alphege).
+Which ealdorman of Mercia was known for treachery? ~~ Eadric Streona.
+Who was Edmund Ironside? ~~ Æthelred's son.
+Who became king of all England at the end of 1016? ~~ Cnut.
+Which archbishop wrote laws for Æthelred and the "Sermon of the Wolf"? ~~ Wulfstan of York.
+Which writer of sermons and lives of the saints worked in this period? ~~ Ælfric.
+What was the crisis that followed the death of Edgar? ~~ A disputed succession, joined with attacks by some nobles on monastic lands.
+Why did the murder of Edward harm Æthelred? ~~ He gained from it, and no one was properly punished.
+Why did Viking raids begin again in the 980s? ~~ England was rich and divided, and there were political changes in Scandinavia.
+What was agreed with the Duke of Normandy in 991? ~~ That neither side would help the other's enemies.
+Why did England need a treaty with Normandy? ~~ Vikings were using Norman ports to rest and to sell plunder.
+What was the purpose of paying tribute? ~~ To buy time and remove an army without the risk of battle.
+What was the main drawback of tribute? ~~ It encouraged armies to come back for more.
+What does the poem on Maldon praise? ~~ Loyalty to a lord even when all is lost.
+Why was the massacre of 1002 a mistake? ~~ It could not remove the settlers of the Danelaw, and it gave Danes a reason for revenge.
+Why did the great fleet of 1009 fail? ~~ Quarrels among English leaders led to the loss of about a hundred ships.
+Why was Eadric Streona so harmful? ~~ He gave bad advice and changed sides more than once.
+Why did Sweyn succeed in 1013? ~~ He came to conquer, won over the Danelaw first, and the country was worn out.
+What went wrong between Æthelred and Edmund in 1015? ~~ Edmund took over the lands of two murdered thegns in the north against his father's will.
+
 ## Y103.1
 Who was the rival who also claimed the throne in 1199? ~~ Arthur of Brittany.
 When did Château Gaillard fall to the French? ~~ March 1204.

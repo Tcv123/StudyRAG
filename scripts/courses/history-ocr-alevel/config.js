@@ -88,6 +88,7 @@ module.exports = {
   subject: 'History', board: 'OCR', level: 'alevel', levelName: 'A-level', code: 'H505',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('Y101', 'England 871–1016', ['Alfred and the Vikings, 871–99', 'Alfred and the governance of England', 'The Alfredian Renaissance', 'Edward the Elder, 899–924', 'Athelstan, 924–39', 'Edmund, Eadred and Edgar, 939–75', 'Aethelred and the Danish conquest, 975–1016']),
     ...list('Y103', 'England 1199–1272', ['John and the Loss of Normandy', 'The Baronial Rebellion of 1215', 'John and the Church', 'The Minority of Henry III, 1216–32', 'Henry III’s Rule, 1232–58', 'Reform and Crisis, 1258–63', 'Simon de Montfort and Recovery, 1263–72']),
     ...list('Y104', 'England 1377–1455', ['Richard II’s minority and the Peasants’ Revolt, 1377–81', 'Richard II, his favourites and the Lords Appellant, 1381–88', 'Richard II’s personal rule and fall, 1389–99', 'Henry IV, 1399–1413', 'Henry V, 1413–22', 'The English war with France, 1422–53', 'Henry VI: from minority to the brink of civil war, 1422–55']),
     ...list('Y105', 'England 1445–1509', ['The Outbreak of the Wars of the Roses', 'The Early Actions of Richard, Duke of York', 'War and the Defeat of York, 1455–61', 'Edward IV’s First Rule and the Crisis of 1470–71', 'Edward IV and Richard III, 1471–85', 'Henry VII’s Rule in England', 'Henry VII’s Foreign Policy']),
