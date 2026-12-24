@@ -63,7 +63,10 @@ async function post(body, { token = 'good', says = 'Je suis allé', binding = ai
   assert.equal(merge(['a b c d', 'a', 'a b c d']).text, 'a b c d');
   assert.equal(merge(['a b c', 'a b c', 'a b c c c c c c']).text, 'a b c');
   // A line the middle reader skipped comes back when both others have it.
-  assert.equal(merge(['a b x y z e f g', 'a b e f g h i j', 'a b x y z e f g h i j k l']).text.includes('x y z'), true);
+  const lines = ['the war began in', 'nineteen fourteen and it', 'ended four years later in november when both sides stopped'];
+  const skipped = merge([lines.join(' '), `${lines[0]} ${lines[2]} with an armistice signed`, `${lines.join(' ')} with an armistice signed`]);
+  assert.equal(skipped.text, `${lines.join(' ')} with an armistice signed`);
+  assert.equal(skipped.unsure.includes('fourteen'), true);
   // A dollar sign in a word is text, not a replace pattern.
   assert.equal(merge(['(5$&5)', '(5$&5)', '(5)']).text, '(5$&5)');
 
