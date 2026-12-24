@@ -1,5 +1,6 @@
 /*
- * The Edexcel, OCR and Eduqas GCSE English Language courses.
+ * The Edexcel, OCR and Eduqas GCSE English Language courses, and the exam-skills
+ * topics of Edexcel International GCSE (its anthology topics are in scripts/courses/).
  *
  * Each topic lists where its questions come from:
  *   own   files in this folder (rows for this topic, or for the section named after ":")
@@ -11,6 +12,7 @@
  */
 const strip = q => q.replace(/ You could write about .*$/, '').replace(/ You could include .*$/, '').replace('language here to', 'language to');
 const both = q => strip(q).replace('use language to', 'use language and structure to');
+const igcse = q => `${both(q)} Support your answer with close reference to the text, including brief quotations.`;
 const eduqasWrite = 'You should comment on what is said, the language and tone, and how the text is organised.';
 
 const accuracy = 'Accuracy (16 marks)';
@@ -46,6 +48,25 @@ module.exports = {
       { id: '2.4', name: 'Similarities Between Two Texts', own: ['edexcel/rows.txt', 'edexcel/pairs.txt'], aqa: ['2.2'], drop: /differen/i, marks: { SYNTHESIS8: [6, 'SYN6'] } },
       { id: '2.5', name: 'Comparing Ideas and Perspectives', own: ['edexcel/rows.txt', 'edexcel/pairs.txt'], aqa: ['2.4'], marks: { COMPARE16: [14, 'COMP14'] } },
       { id: '2.6', name: 'Transactional Writing', own: ['edexcel/rows.txt', 'writing.txt:transactional'], aqa: ['2.5'], could: 'you could' },
+    ],
+  },
+  'edexcel-igcse': {
+    board: 'Edexcel IGCSE', code: '4EA1', slug: 'english-language-edexcel-igcse',
+    // scripts/courses/english-language-edexcel-igcse/ joins these to the anthology topics.
+    part: true,
+    levels: {
+      LS12: ['Level 5 (11 to 12 marks): perceptive analysis of language and structure, with precisely chosen references.', 'Level 4 (8 to 10): thorough exploration of both, including sentences, with detailed references.', 'Level 3 (5 to 7): clear explanation of how both create effects, with relevant references.', 'Level 2 (3 to 4): some comments on language and structure, not developed.', 'Level 1 (1 to 2): basic points, with little understanding of language or structure.'],
+      COMP22: ['Level 5 (19 to 22 marks): a full and varied comparison that analyses how ideas and perspectives are shown, with balanced, precise references.', 'Level 4 (14 to 18): a wide range of comparisons that explore ideas, language and structure in both texts.', 'Level 3 (9 to 13): a range of comparisons that explain the writers\' ideas, with relevant references.', 'Level 2 (5 to 8): obvious comparisons, with limited comment.', 'Level 1 (1 to 4): describes the texts, with no real comparison.', 'An answer about only one text cannot go above Level 2.'],
+      WRITING8: ['Content and organisation (5 marks): 5 for compelling and carefully shaped, 3 to 4 for clear and engaging, 1 to 2 for simple.', 'Technical accuracy (3 marks): 3 for varied sentences with very few mistakes, 2 for mostly accurate, 1 for some control.', 'This is a short practice task. The exam task is a full piece of writing that takes about 45 minutes.'],
+      WRITING45: ['Communication and organisation (27 marks): 23 to 27 subtle and sophisticated, 18 to 22 effective and secure, 12 to 17 clear, 6 to 11 broadly suitable, 1 to 5 basic.', 'Accuracy (18 marks): 16 to 18 a wide range with very few mistakes, 12 to 15 varied and deliberate, 8 to 11 mostly accurate with some variety, 4 to 7 some control, 1 to 3 limited.', 'Mark the two parts separately and add them together.'],
+      WRITING30: ['Communication and organisation (18 marks): 16 to 18 subtle and sophisticated, 12 to 15 effective and secure, 8 to 11 clear, 4 to 7 broadly suitable, 1 to 3 basic.', 'Accuracy (12 marks): 11 to 12 a wide range with very few mistakes, 8 to 10 varied and deliberate, 5 to 7 mostly accurate with some variety, 3 to 4 some control, 1 to 2 limited.', 'Mark the two parts separately and add them together.'],
+    },
+    topics: [
+      { id: '1.1', name: 'Finding and Explaining Information', own: ['edexcel-igcse/rows.txt'], aqa: ['2.1'], avoid: /N\db/, drop: /Choose the four|Choose four|List four|Say whether each|Rewrite these two|A student thinks/ },
+      { id: '1.2', name: 'Language and Structure', own: ['edexcel-igcse/rows.txt'], aqa: ['2.3'], avoid: /N\db/, marks: { LANGUAGE12: [12, 'LS12'] }, ask: igcse, merge: true },
+      { id: '1.3', name: 'Comparing Two Texts', own: ['edexcel-igcse/rows.txt', 'edexcel/pairs.txt@2.5'], aqa: ['2.4'], drop: /shorter version/, marks: { COMPARE16: [22, 'COMP22'], COMP14: [22, 'COMP22'] } },
+      { id: '1.4', name: 'Transactional Writing', own: ['edexcel-igcse/rows.txt', 'writing.txt:transactional'], aqa: ['2.5'], could: 'you may', marks: { WRITING40: [45, 'WRITING45'] } },
+      { id: '4.1', name: 'Imaginative Writing', own: ['edexcel-igcse/rows.txt', 'writing.txt:creative'], aqa: ['1.5'], real: true, marks: { WRITING40: [30, 'WRITING30'] } },
     ],
   },
   ocr: {

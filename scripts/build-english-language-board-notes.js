@@ -2,7 +2,7 @@
 /*
  * Builds the notes for GCSE English Language on Edexcel, OCR and Eduqas.
  *
- *   node scripts/build-english-language-board-notes.js edexcel|ocr|eduqas
+ *   node scripts/build-english-language-board-notes.js edexcel|ocr|eduqas|edexcel-igcse
  *
  * Source: scripts/english-language/boards/<board>/notes.md, one "# " page per topic.
  *   + 1.4 | A method            brings in that section of the AQA notes (skills are shared)
@@ -84,12 +84,15 @@ function passage(id, inline) {
 const render = require('./notes-markdown.js')({}, passage);
 
 const fileName = heading => heading.replace(/^(\S+) (.*)$/, (_, n, w) => `${n}_${w.toLowerCase().replace(/,/g, '').replace(/ /g, '_')}`);
-fs.mkdirSync(OUT, { recursive: true });
 const pages = fs.readFileSync(path.join(SRC, 'boards', key, 'notes.md'), 'utf8').split(/^# /m).slice(1);
 const names = pages.map(p => p.split('\n')[0].trim());
 const want = cfg.topics.map(t => `${t.id} ${t.name}`);
 if (names.join() !== want.join()) throw new Error(`notes pages do not match the topics:\n${names.join('\n')}`);
-for (const text of pages) {
+if (cfg.part) { // build-course.js makes the pages, along with the course's other topics
+  const md = pages.map(p => { const [heading, ...rest] = p.split('\n'); return [heading.split(' ')[0], rest.map(expand).join('\n')]; });
+  fs.writeFileSync(path.join(require('os').tmpdir(), `${cfg.slug}-notes.json`), JSON.stringify(Object.fromEntries(md)));
+} else fs.mkdirSync(OUT, { recursive: true });
+for (const text of cfg.part ? [] : pages) {
   const [heading, paper, ...rest] = text.split('\n');
   page = rest.map(expand).join('\n');
   const [, num, words] = heading.match(/^(\S+) (.*)$/);

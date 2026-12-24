@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel IGCSE 3.1 — Anthology: Disabled, Out Out</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Anthology: Disabled, Out Out</h1>
+<p class="spec-ref">Edexcel IGCSE English Language (4EA1) &mdash; Paper 2, Section A, Question 1 (anthology Part 2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers two poems about <strong>young lives that are destroyed</strong>: one by war, and one by a machine on a farm. Both are old enough to be out of copyright, so we can quote from them.</p>
+
+<h2>1. How Paper 2 Section A works</h2>
+
+<ul>
+    <li><strong>One question</strong>, worth <strong>30 marks</strong>, on <strong>one text</strong> from Part 2 of the anthology. You do not know which one it will be.</li>
+    <li>The text is <strong>printed</strong> in the paper. Spend about <strong>45 minutes</strong> on it.</li>
+    <li>The question is close to: "How does the writer present...?" It gives you <strong>three bullet points</strong>, and the last one is about <strong>language and structure</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Marks</th><th>What for</th></tr>
+    <tr><td>12</td><td>Understanding the text and choosing evidence (AO1)</td></tr>
+    <tr><td>18</td><td>Analysing language and structure (AO2)</td></tr>
+</table>
+
+<div class="exam-tip">You need all ten texts in Part 2, because only one appears and you cannot choose. If you are doing coursework (Paper 3), your teacher will tell you which texts to use.</div>
+
+<h2>2. Disabled, by Wilfred Owen</h2>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Poet</strong></td><td>Wilfred Owen (1893 to 1918), a British officer who was killed a week before the war ended</td></tr>
+    <tr><td><strong>Written</strong></td><td>1917, when he was a patient at a military hospital near Edinburgh</td></tr>
+    <tr><td><strong>Speaker</strong></td><td>An observer who seems to know the soldier's thoughts</td></tr>
+</table>
+
+<h3>What happens</h3>
+
+<ol>
+    <li>A man without legs sits in a wheelchair at dusk. He hears boys playing.</li>
+    <li>He remembers evenings in town, dancing and girls. Now girls avoid him.</li>
+    <li>Only a year ago he was so handsome that an artist wanted to paint him.</li>
+    <li>After a football match and a drink he <strong>joined up</strong>, to look good and to please <strong>Meg</strong>. He was too young, and the recruiters did not mind.</li>
+    <li>He thought about uniforms and not about <strong>fear</strong>.</li>
+    <li>A few people cheered when he came home. One man thanked him.</li>
+    <li>He faces years in "institutes". Women look past him, and he waits for somebody to put him to bed.</li>
+</ol>
+
+<h3>Key quotations</h3>
+
+<table>
+    <tr><th>Quotation</th><th>What to say</th></tr>
+    <tr><td>"waiting for dark"</td><td>He has nothing to do but wait, and "dark" suggests death</td></tr>
+    <tr><td>"threw away his knees"</td><td>The sacrifice sounds careless and wasted</td></tr>
+    <tr><td>"like some queer disease"</td><td>Girls treat him as if he could infect them</td></tr>
+    <tr><td>"Smiling they wrote his lie"</td><td>The men in charge knew, and did not care</td></tr>
+    <tr><td>"not as crowds cheer Goal"</td><td>Sport earned him more praise than his sacrifice did</td></tr>
+    <tr><td>"Why don't they come?"</td><td>Repeated, it sounds like a child. He has no power left</td></tr>
+</table>
+
+<h3>Structure and form</h3>
+
+<ul>
+    <li><strong>Time shifts.</strong> The poem moves between then and now, so every happy memory hurts.</li>
+    <li><strong>Uneven stanzas.</strong> The shortest one is about his return, which nobody made much of.</li>
+    <li><strong>Rhymes that reach a long way.</strong> The poem holds together, but not neatly.</li>
+    <li><strong>The same image twice.</strong> Blood on his leg was once a proud mark from football.</li>
+</ul>
+
+<div class="definition">
+    <strong>Irony</strong> runs through the poem. He joined to be admired by women, and now they cannot look at him.
+</div>
+
+<h2>3. "Out, Out–", by Robert Frost</h2>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Poet</strong></td><td>Robert Frost (1874 to 1963), an American who often wrote about farms in New England</td></tr>
+    <tr><td><strong>Published</strong></td><td>1916. It is based on a real accident to a boy whom Frost knew of</td></tr>
+    <tr><td><strong>Speaker</strong></td><td>Somebody who tells the story calmly but wishes that it had been different</td></tr>
+</table>
+
+<h3>What happens</h3>
+
+<ol>
+    <li>A <strong>buzz saw</strong> is cutting firewood in a yard in <strong>Vermont</strong>, with mountains and a sunset behind.</li>
+    <li>It is nearly the end of the day. The speaker <strong>wishes</strong> that somebody had let the boy stop early.</li>
+    <li>His <strong>sister</strong> calls "Supper". The saw seems to <strong>leap</strong> at his hand.</li>
+    <li>He laughs from shock, then understands and begs her not to let the doctor <strong>cut off his hand</strong>.</li>
+    <li>It is too late. The doctor gives him <strong>ether</strong>, and his heart stops.</li>
+    <li>The others go back to what they were doing.</li>
+</ol>
+
+<h3>Key quotations</h3>
+
+<table>
+    <tr><th>Quotation</th><th>What to say</th></tr>
+    <tr><td>"snarled and rattled"</td><td>An animal's sound. It is repeated, so the danger never goes away</td></tr>
+    <tr><td>"Five mountain ranges one behind the other"</td><td>Beauty that nobody working there has time to see</td></tr>
+    <tr><td>"Call it a day, I wish they might have said"</td><td>The speaker's quiet regret</td></tr>
+    <tr><td>"a child at heart"</td><td>He is not ready for this work</td></tr>
+    <tr><td>"Little—less—nothing!"</td><td>The dashes copy a pulse that is slowing down</td></tr>
+    <tr><td>"turned to their affairs"</td><td>Cold, or just realistic? Give both readings</td></tr>
+</table>
+
+<h3>Structure and form</h3>
+
+<ul>
+    <li><strong>One long block</strong> of unrhymed verse. There is no break to warn us of the accident.</li>
+    <li><strong>Short, broken sentences</strong> after the accident. "So." is a sentence on its own.</li>
+    <li><strong>The title</strong> comes from <em>Macbeth</em>: "Out, out, brief candle!" Life can be put out in a moment.</li>
+</ul>
+
+<h2>4. Links between the poems</h2>
+
+<table>
+    <tr><th></th><th>Disabled</th><th>"Out, Out–"</th></tr>
+    <tr><td><strong>Who suffers?</strong></td><td>A soldier, not yet twenty</td><td>A boy who works on a farm</td></tr>
+    <tr><td><strong>Who is to blame?</strong></td><td>Recruiters, and a society that loves heroes</td><td>Nobody says, but the adults kept him working</td></tr>
+    <tr><td><strong>How long?</strong></td><td>A lifetime of loss</td><td>A few minutes</td></tr>
+    <tr><td><strong>How do others react?</strong></td><td>They look away</td><td>They go back to work</td></tr>
+</table>
+
+<p>You will be asked about only one, but comparing them helps you to remember both.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does the writer present the man's suffering in "Disabled"? (30 marks)</em></p>
+
+<div class="answer">
+    <p>Owen shows from the first line that the man's suffering is not only physical. He is "waiting for dark", as if the only thing left to look forward to is the end of the day, or of his life. The boys' voices ring "saddening like a hymn". A hymn belongs to a church or a funeral, so the sound of play turns into mourning for his own youth.</p>
+    <p>He suffers most from how he is seen. Girls who once danced with him now touch him "like some queer disease". The simile treats his injury as something that might spread. The word "All" leaves no exceptions, and it makes his loneliness complete.</p>
+    <p>The structure increases the pain. Owen moves back to the football field, where he "liked a blood-smear down his leg" and was "carried shoulder-high". A small wound made him a hero, but a terrible one has made him invisible. Because the memory comes in the middle of the poem, we know what he lost at the same moment as we see what he has become.</p>
+    <p>The last lines take away even his adult voice. "Why don't they come?" is asked twice and is never answered. The man who was once carried by a crowd now cannot get to bed by himself.</p>
+</div>
+
+<p><strong>Why this works:</strong> each paragraph makes a point about <strong>suffering</strong>, quotes briefly, and explains a word or a choice of order.</p>
+
+<div class="exam-tip">For 30 marks, aim for five or six paragraphs like these. Cover the beginning, the middle and the end of the poem.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three reasons why the man joined the army?</li>
+    <li>Can you explain how football and war are linked?</li>
+    <li>Can you explain what the saw is compared with, and how?</li>
+    <li>Can you give two ways to read the last line of "Out, Out–"?</li>
+    <li>Can you explain the title of Frost's poem?</li>
+</ul>
+
+</div>
+</body>
+</html>

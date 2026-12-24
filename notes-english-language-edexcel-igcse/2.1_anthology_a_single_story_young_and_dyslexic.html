@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel IGCSE 2.1 — Anthology: A Single Story, Young and Dyslexic</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Anthology: A Single Story, Young and Dyslexic</h1>
+<p class="spec-ref">Edexcel IGCSE English Language (4EA1) &mdash; Paper 1, Questions 4 and 5 (anthology Part 1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers two texts about being <strong>misjudged</strong>: a speech by <strong>Chimamanda Ngozi Adichie</strong> and an article by <strong>Benjamin Zephaniah</strong>. Either could be the anthology text in Paper 1.</p>
+
+<div class="exam-tip">Both texts are in copyright, so we do not print quotations here. Use your own anthology to find the words in the <strong>"Find it"</strong> boxes. In the exam the text is printed for you.</div>
+
+<h2>1. The Danger of a Single Story</h2>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Writer</strong></td><td>Chimamanda Ngozi Adichie, a novelist from Nigeria</td></tr>
+    <tr><td><strong>Form</strong></td><td>A speech, given as a TED talk in 2009</td></tr>
+    <tr><td><strong>Audience</strong></td><td>The people in the hall, and millions who have watched it online</td></tr>
+    <tr><td><strong>Purpose</strong></td><td>To warn, to persuade and to entertain</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>single story</strong> is one narrow version of a people or a place that is repeated until it seems to be the only truth.
+</div>
+
+<h3>What happens</h3>
+
+<ol>
+    <li>Adichie introduces herself as a <strong>storyteller</strong>. As a child in Nigeria she read <strong>British and American</strong> books, so she wrote about snow and apples, which she had never known.</li>
+    <li>She discovers <strong>African writers</strong> and sees that people like her can be in books.</li>
+    <li><strong>Fide</strong>, a boy who works for her family, comes from a poor village. She is told only that his family is poor. Then she sees a beautiful <strong>basket</strong> that his brother made.</li>
+    <li>At university in the <strong>United States</strong>, her roommate <strong>pities</strong> her. She expects "tribal" music and is given a pop singer.</li>
+    <li>In <strong>Mexico</strong>, Adichie sees ordinary, happy people and is <strong>ashamed</strong>. She had believed a single story too.</li>
+    <li>She ends by saying that stories can harm, but they can also <strong>repair</strong>. When we refuse the single story, we get back a kind of <strong>paradise</strong>.</li>
+</ol>
+
+<h3>How she does it</h3>
+
+<table>
+    <tr><th>Method</th><th>Effect</th></tr>
+    <tr><td><strong>Personal stories</strong></td><td>A big idea becomes easy to follow, and we trust her</td></tr>
+    <tr><td><strong>Humour</strong>, often against herself</td><td>We relax, so the criticism does not feel like an attack</td></tr>
+    <tr><td><strong>Repetition</strong> of the title phrase</td><td>It links the examples and becomes a warning</td></tr>
+    <tr><td><strong>Admitting her mistakes</strong> with Fide and in Mexico</td><td>She is not above us: anybody can do this</td></tr>
+    <tr><td><strong>Widening focus</strong>: child, village, America, the world</td><td>The problem turns out to be everywhere</td></tr>
+    <tr><td><strong>A hopeful ending</strong></td><td>We leave with something to do and not only something to feel bad about</td></tr>
+</table>
+
+<h3>Find it</h3>
+
+<ul>
+    <li>The two or three words that show how the roommate felt before they met.</li>
+    <li>The strongest word that Adichie uses about her own feelings in Mexico.</li>
+    <li>A short sentence that sums up what is wrong with stereotypes.</li>
+    <li>The image in the very last line.</li>
+</ul>
+
+<h2>2. Young and dyslexic? You've got it going on</h2>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Writer</strong></td><td>Benjamin Zephaniah (1958 to 2023), a poet from Birmingham</td></tr>
+    <tr><td><strong>Form</strong></td><td>A newspaper article, taken from a book about dyslexia</td></tr>
+    <tr><td><strong>Audience</strong></td><td>Young dyslexic people, and also parents and teachers</td></tr>
+    <tr><td><strong>Purpose</strong></td><td>To encourage, and to challenge what people think about dyslexia</td></tr>
+</table>
+
+<h3>What happens</h3>
+
+<ol>
+    <li>He opens with a surprise: dyslexia can be an <strong>advantage</strong> for a creative person.</li>
+    <li>He remembers <strong>school</strong>. Teachers showed no understanding. One told him to go outside and play <strong>football</strong>.</li>
+    <li>He made up <strong>poems</strong> in his head, and his <strong>sister</strong> wrote some of them down.</li>
+    <li>He was <strong>expelled</strong> from several schools and got into trouble with the police.</li>
+    <li>The <strong>statistics</strong> say that somebody like him should be in prison. He explains why he is not: he <strong>believed in himself</strong>.</li>
+    <li>At <strong>21</strong> he joined an <strong>adult education class</strong>, learned to read and write, and found out that he was dyslexic.</li>
+    <li>He explains the tricks that he uses, such as <strong>drawing</strong> a word that he cannot spell.</li>
+    <li>He speaks directly to dyslexic readers: it is not their fault, and they are the <strong>builders and designers</strong> of the world.</li>
+</ol>
+
+<h3>How he does it</h3>
+
+<table>
+    <tr><th>Method</th><th>Effect</th></tr>
+    <tr><td><strong>Informal voice</strong> with slang and short sentences</td><td>He sounds like an older friend and not like an expert</td></tr>
+    <tr><td><strong>Direct speech</strong> from teachers</td><td>We hear the insult for ourselves and judge them</td></tr>
+    <tr><td><strong>Jokes</strong>, for example about his diagnosis</td><td>They take the fear out of the subject</td></tr>
+    <tr><td><strong>Statistics</strong> set against his own life</td><td>They show how far he has travelled from what was expected</td></tr>
+    <tr><td><strong>Turning ideas round</strong>: reading is what is unnatural</td><td>The reader has to think again about who has the problem</td></tr>
+    <tr><td><strong>Direct address</strong> at the end</td><td>Young readers feel that he is speaking to them</td></tr>
+</table>
+
+<h3>Find it</h3>
+
+<ul>
+    <li>A line of direct speech that shows how a teacher judged him.</li>
+    <li>The words that he uses to compare dyslexic thinkers with other people.</li>
+    <li>A joke that he makes when he learns that he is dyslexic.</li>
+    <li>The two jobs that he uses to describe dyslexic people at the end.</li>
+</ul>
+
+<h2>3. Comparing the two</h2>
+
+<table>
+    <tr><th></th><th>Adichie</th><th>Zephaniah</th></tr>
+    <tr><td><strong>What went wrong?</strong></td><td>People knew only one story about her</td><td>Schools saw him as stupid</td></tr>
+    <tr><td><strong>Who is to blame?</strong></td><td>Everybody, and she includes herself</td><td>Mostly the teachers of the time</td></tr>
+    <tr><td><strong>Tone</strong></td><td>Warm, witty, gently ironic</td><td>Bold, funny, rebellious</td></tr>
+    <tr><td><strong>Structure</strong></td><td>A chain of examples, from childhood outwards</td><td>His life in order, with advice at the end</td></tr>
+    <tr><td><strong>Ending</strong></td><td>A hopeful image for everyone</td><td>Pride for one group of readers</td></tr>
+</table>
+
+<p>Other good partners are "Chinese Cinderella" (childhood and education) and "Beyond the Sky and the Earth" (what we expect of other countries).</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does the writer use language and structure in "The Danger of a Single Story" to persuade her audience? (12 marks)</em></p>
+
+<div class="answer">
+    <p>Adichie persuades us by accusing herself before she accuses anybody else. She remembers how she could think of Fide's family only as poor, until she saw the basket that his brother had made. The detail is small and beautiful, and it does more than a statistic could: one object is enough to break the single story.</p>
+    <p>The order of the examples matters. We have already seen Adichie misjudge Fide when we meet the roommate who misjudges her. Because the two scenes match, the roommate does not seem like a villain. She has simply made the same mistake, and so might we.</p>
+    <p>Humour does a lot of the work. When the roommate asks for African music and is handed an American pop star, the audience laughs, but the laughter turns into discomfort as Adichie explains the pity behind the question.</p>
+    <p>By the end, the phrase from the title has been repeated so often that it sounds like a warning sign. The last image then changes the mood, because it tells us what we stand to gain.</p>
+</div>
+
+<p><strong>Why this works:</strong> it keeps to the word "persuade", it covers language <strong>and</strong> structure, and it explains effects. In the exam, add brief quotations from the printed text.</p>
+
+<div class="exam-tip">In Question 5 this text will be compared with an <strong>unseen</strong> one. Know the writer's <strong>attitude</strong> and be ready to compare it with anything.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what a single story is, with two examples?</li>
+    <li>Can you say why Adichie includes Fide and Mexico?</li>
+    <li>Can you name three things that make each text sound spoken?</li>
+    <li>Can you explain how Zephaniah's ending changes the way we see dyslexia?</li>
+    <li>Can you compare the two tones in one sentence?</li>
+</ul>
+
+</div>
+</body>
+</html>

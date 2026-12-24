@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel IGCSE 3.4 — Anthology: The Story of an Hour, The Necklace</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Anthology: The Story of an Hour, The Necklace</h1>
+<p class="spec-ref">Edexcel IGCSE English Language (4EA1) &mdash; Paper 2, Section A, Question 1 (anthology Part 2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers two short stories from the <strong>1880s and 1890s</strong> about wives who want a <strong>different life</strong>. Both have one of the most famous endings in fiction. They are old enough to be out of copyright, so we can quote from them.</p>
+
+<div class="exam-tip"><em>The Necklace</em> was written in French, and there are many translations. The quotations from it here are our own versions, so the words in your anthology will be a little different.</div>
+
+<h2>1. The Story of an Hour, by Kate Chopin</h2>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Writer</strong></td><td>Kate Chopin (1850 to 1904), an American who often wrote about women's lives</td></tr>
+    <tr><td><strong>Published</strong></td><td>1894</td></tr>
+    <tr><td><strong>Setting</strong></td><td>One house, in one hour</td></tr>
+    <tr><td><strong>Narrator</strong></td><td>Third person, very close to Mrs Mallard's thoughts</td></tr>
+</table>
+
+<h3>What happens</h3>
+
+<ol>
+    <li><strong>Mrs Mallard</strong> has <strong>heart trouble</strong>. Her sister <strong>Josephine</strong> tells her gently that her husband, <strong>Brently</strong>, has been killed in a train crash. His friend <strong>Richards</strong> brought the news.</li>
+    <li>She weeps wildly and goes to her room <strong>alone</strong>.</li>
+    <li>She sits at an <strong>open window</strong> and looks at the spring.</li>
+    <li>A strange feeling comes to her. She tries to fight it, and then she whispers: "free, free, free!"</li>
+    <li>She knows that she will cry at the funeral. But she also sees years ahead that will belong to <strong>her</strong>.</li>
+    <li>Josephine begs her to open the door. She comes out "like a goddess of Victory".</li>
+    <li>The front door opens. It is <strong>Brently</strong>, who was nowhere near the accident.</li>
+    <li>She falls dead. The doctors say that she died of "the joy that kills".</li>
+</ol>
+
+<h3>Key quotations</h3>
+
+<table>
+    <tr><th>Quotation</th><th>What to say</th></tr>
+    <tr><td>"new spring life"</td><td>Nature is beginning again, just as she is</td></tr>
+    <tr><td>"patches of blue sky"</td><td>Hope shows through the clouds of grief</td></tr>
+    <tr><td>"free, free, free!"</td><td>Repetition, like a heartbeat or a prayer</td></tr>
+    <tr><td>"a monstrous joy"</td><td>She knows that other people would be horrified</td></tr>
+    <tr><td>"she would live for herself"</td><td>As a wife, she has lived for somebody else</td></tr>
+    <tr><td>"the joy that kills"</td><td>Irony: only the reader knows the truth</td></tr>
+</table>
+
+<h3>Language and structure</h3>
+
+<ul>
+    <li><strong>One hour</strong>, very short paragraphs, and no wasted details. Her freedom is as short as the story.</li>
+    <li><strong>Inside and outside.</strong> The closed door keeps people out, and the open window lets life in.</li>
+    <li><strong>Her name.</strong> She is "Mrs. Mallard" at first. When she feels free, we hear that she is <strong>Louise</strong>.</li>
+    <li><strong>Clues.</strong> The weak heart in the first line prepares the last one.</li>
+    <li><strong>Dramatic irony.</strong> We know more than the doctors do.</li>
+</ul>
+
+<div class="definition">
+    Brently is <strong>not cruel</strong>. She remembers his "kind, tender hands". Chopin's point is that even a kind marriage at that time could take away a woman's own will.
+</div>
+
+<h2>2. The Necklace, by Guy de Maupassant</h2>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Writer</strong></td><td>Guy de Maupassant (1850 to 1893), a French master of the short story</td></tr>
+    <tr><td><strong>Published</strong></td><td>1884</td></tr>
+    <tr><td><strong>Setting</strong></td><td>Paris, among clerks who have enough to live on but no luxuries</td></tr>
+    <tr><td><strong>Narrator</strong></td><td>Third person, often ironic about Mathilde</td></tr>
+</table>
+
+<h3>What happens</h3>
+
+<ol>
+    <li><strong>Mathilde Loisel</strong> is pretty and poor. She married a <strong>clerk</strong>, but she dreams of silk, silver and grand dinners.</li>
+    <li>Her husband proudly brings an <strong>invitation</strong> to a ball at the Ministry. She cries, because she has nothing to wear.</li>
+    <li>He gives her the <strong>400 francs</strong> that he had saved for a gun. She buys a dress.</li>
+    <li>She borrows a <strong>diamond necklace</strong> from her rich friend, <strong>Madame Forestier</strong>.</li>
+    <li>At the ball she is a <strong>triumph</strong>. She leaves in a hurry, so that nobody will see her cheap coat.</li>
+    <li>At home she looks in the mirror. The necklace has <strong>gone</strong>.</li>
+    <li>They cannot find it. They buy another for <strong>36,000 francs</strong>, mostly with borrowed money, and say nothing.</li>
+    <li>For <strong>ten years</strong> they live in poverty and work. Mathilde becomes rough and old.</li>
+    <li>She meets her friend and proudly tells her everything. Madame Forestier is upset: the necklace was a <strong>fake</strong>. It was worth 500 francs at most.</li>
+</ol>
+
+<h3>Key ideas</h3>
+
+<table>
+    <tr><th>Idea</th><th>How the story shows it</th></tr>
+    <tr><td><strong>Appearance and reality</strong></td><td>Everybody admires false diamonds on a false lady</td></tr>
+    <tr><td><strong>Vanity</strong></td><td>She loses the necklace because she runs away to hide her coat</td></tr>
+    <tr><td><strong>Class</strong></td><td>The door opens for one night, and then it shuts</td></tr>
+    <tr><td><strong>Honesty</strong></td><td>One true sentence would have saved ten years</td></tr>
+    <tr><td><strong>Courage</strong></td><td>She pays every coin. Is she a better person at the end?</td></tr>
+</table>
+
+<h3>Language and structure</h3>
+
+<ul>
+    <li><strong>Lists</strong> of what she dreams about. They take up more space than her real life.</li>
+    <li><strong>Pace.</strong> One evening is slow and detailed. Ten years pass in half a page.</li>
+    <li><strong>Contrast</strong> between the young woman at the ball and the red-handed one in the park.</li>
+    <li><strong>The twist</strong> is in the very last line, and there is no comment. We are left to imagine her face.</li>
+</ul>
+
+<h2>3. Links between the stories</h2>
+
+<table>
+    <tr><th></th><th>The Story of an Hour</th><th>The Necklace</th></tr>
+    <tr><td><strong>What does she want?</strong></td><td>Freedom</td><td>Luxury and admiration</td></tr>
+    <tr><td><strong>How is her husband shown?</strong></td><td>Kind, but in control</td><td>Kind, and anxious to please</td></tr>
+    <tr><td><strong>How long is her happiness?</strong></td><td>About an hour</td><td>One evening</td></tr>
+    <tr><td><strong>What is the twist?</strong></td><td>The dead man is alive</td><td>The diamonds are false</td></tr>
+    <tr><td><strong>Who knows the truth?</strong></td><td>The reader, not the doctors</td><td>Madame Forestier, all along</td></tr>
+</table>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does the writer present Mrs Mallard's feelings in "The Story of an Hour"? (30 marks)</em></p>
+
+<div class="answer">
+    <p>At first Mrs Mallard seems to feel exactly what a wife should. She weeps "with sudden, wild abandonment". But Chopin notes that she does not hear the news as many women would, with a refusal to believe it. This small remark is our first hint that her feelings will not be simple.</p>
+    <p>The setting tells us about the change before she understands it herself. Through the open window come "the delicious breath of rain" and "new spring life". "Delicious" is a word of pleasure and appetite, and it is a strange one to use minutes after a death. Outside, the world is beginning again.</p>
+    <p>When the feeling reaches her, she is afraid of it and tries to "beat it back with her will". The violent verb shows how strongly she has been taught to hide such thoughts. Then she whispers "free" again and again, and the repetition sounds like someone learning a new word. Chopin calls it "monstrous joy", as if she were borrowing the voice of a shocked neighbour, but the passage that follows is calm, clear and full of light.</p>
+    <p>The ending gives us the opposite of what she has felt. In a few short lines the husband returns, there is a cry, and it is over. The doctors speak of "the joy that kills". They are right that joy is involved, but wrong about which joy. Her true feelings die with her, and only the reader knows what they were.</p>
+</div>
+
+<p><strong>Why this works:</strong> it follows the feelings <strong>step by step</strong>, and it chooses single words, such as "delicious", to explore.</p>
+
+<div class="exam-tip">Do not only retell the twist. Explain how the writer <strong>prepares</strong> for it.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four details from the window?</li>
+    <li>Can you explain why Brently is not a villain?</li>
+    <li>Can you explain how Mathilde's vanity causes the disaster?</li>
+    <li>Can you say how each writer uses time?</li>
+    <li>Can you explain both twists in one sentence each?</li>
+</ul>
+
+</div>
+</body>
+</html>

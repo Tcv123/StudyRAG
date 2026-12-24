@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel IGCSE 1.2 — Language and Structure</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Language and Structure</h1>
+<p class="spec-ref">Edexcel IGCSE English Language (4EA1) &mdash; Paper 1, Question 4 (12 marks)</p>
+
+<p>This question is about the <strong>anthology text</strong>. You have read it before, so the marks go to students who explain <strong>how</strong> it works, not to those who remember the most about it.</p>
+
+<h2>1. What Question 4 asks</h2>
+
+<ul>
+    <li>It is worth <strong>12 marks</strong>. Spend about <strong>20 minutes</strong> on it.</li>
+    <li>It uses the text from <strong>Part 1 of the anthology</strong>, which is printed in the paper.</li>
+    <li>The wording is close to: "How does the writer use language and structure to...?" You are told to support your answer with <strong>close reference</strong> to the text and <strong>brief quotations</strong>.</li>
+    <li>It tests <strong>AO2</strong>: how writers use language and structure to create effects.</li>
+</ul>
+
+<h2>2. How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>5</td><td>11 to 12</td><td>Perceptive analysis of language and structure, with precisely chosen references</td></tr>
+    <tr><td>4</td><td>8 to 10</td><td>Thorough exploration of both, including sentences, with detailed references</td></tr>
+    <tr><td>3</td><td>5 to 7</td><td>Clear explanation of how both create effects, with relevant references</td></tr>
+    <tr><td>2</td><td>3 to 4</td><td>Some comments on language and structure</td></tr>
+    <tr><td>1</td><td>1 to 2</td><td>Basic points</td></tr>
+</table>
+
+<div class="exam-tip">Cover <strong>both</strong> language and structure. Sentence structure counts too, so look at length, order and punctuation.</div>
+
+<h2>3. Terms for non-fiction</h2>
+
+<p>The language terms from the fiction notes still apply: similes, metaphors, verbs and sentence forms. These features are more common in non-fiction.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th><th>What it can do</th></tr>
+    <tr><td>Direct address</td><td>Speaking to the reader as "you"</td><td>"You are not a bad person."</td><td>Makes it personal</td></tr>
+    <tr><td>Rhetorical question</td><td>A question asked for effect</td><td>"Is there half a pepper in there?"</td><td>Makes readers answer in their own heads</td></tr>
+    <tr><td>Imperative</td><td>A command</td><td>"Freeze the bread."</td><td>Sounds simple and possible</td></tr>
+    <tr><td>Triplet</td><td>Three words or phrases together</td><td>"Plan three dinners. Freeze the bread. Eat the pepper."</td><td>Gives rhythm and makes it easy to remember</td></tr>
+    <tr><td>Anecdote</td><td>A short personal story</td><td>The boy who could not say what a river was</td><td>Makes a big problem human</td></tr>
+    <tr><td>Statistic</td><td>A fact given as a number</td><td>"eight meals every week"</td><td>Makes a problem feel real and measurable</td></tr>
+    <tr><td>Hyperbole</td><td>Exaggeration for effect</td><td>"weighs as much as a sheep"</td><td>Humour or outrage</td></tr>
+    <tr><td>Irony</td><td>Meaning the opposite, or a result opposite to what we expect</td><td>Sea water is "excellent for the nerves", but hers are shaken</td><td>Mocks somebody without attacking them</td></tr>
+    <tr><td>Emotive language</td><td>Words chosen to make us feel</td><td>"prisoner"</td><td>Creates pity or anger</td></tr>
+    <tr><td>Understatement</td><td>Making something sound smaller than it is</td><td>"It does not seem a great deal to ask"</td><td>Makes the request sound reasonable</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Tone</strong> is the writer's attitude, as shown by the words. It might be angry, amused, bitter, fond or polite. Naming the tone, and saying when it changes, is one of the quickest ways to improve an answer.
+</div>
+
+<h2>4. Structure in non-fiction</h2>
+
+<p>Structure is how the text is put together. These are the features that come up most often:</p>
+
+<table>
+    <tr><th>Feature</th><th>What to say about it</th></tr>
+    <tr><td>Opening</td><td>What does the writer show us first, and why?</td></tr>
+    <tr><td>Shift in focus</td><td>Where does our attention move: from a place to a person, or from outside to inside?</td></tr>
+    <tr><td>Order of information</td><td>What is held back? What is told early?</td></tr>
+    <tr><td>Contrast</td><td>What is placed next to its opposite?</td></tr>
+    <tr><td>Repetition</td><td>What comes back, and has it changed?</td></tr>
+    <tr><td>Sentence length</td><td>Where do the sentences become short, or suddenly long?</td></tr>
+    <tr><td>Ending</td><td>Does it answer our questions, or leave them open?</td></tr>
+</table>
+
+<div class="exam-tip">If you could make the same point after shuffling the sentences, it is a language point. If shuffling would destroy it, it is a structure point.</div>
+
+<h2>5. A method for each paragraph</h2>
+
+<ol>
+    <li><strong>Point.</strong> What impression, feeling or attitude does the writer create?</li>
+    <li><strong>Quotation.</strong> A few words.</li>
+    <li><strong>Zoom in</strong> on one word or feature.</li>
+    <li><strong>Effect.</strong> How does it make the reader feel, think or see?</li>
+    <li><strong>Purpose.</strong> Why would this writer want that?</li>
+</ol>
+
+<p>Step 5 is what makes non-fiction different. A leaflet wants you to act. A diary wants to remember. A letter wants to amuse a friend.</p>
+
+<h2>6. Using what you know</h2>
+
+<p>You know the text, so use that knowledge to be <strong>quick</strong> and <strong>selective</strong>.</p>
+
+<ul>
+    <li>For each anthology text, learn <strong>four strong moments</strong>: one near the beginning, two in the middle and one at the end.</li>
+    <li>For each moment, know <strong>one thing to say about language</strong> and <strong>one about structure</strong>.</li>
+    <li>In the exam, choose the moments that fit the question, and leave the others out.</li>
+</ul>
+
+<div class="exam-tip">Do not write out an essay that you learned. The question names a focus, and answers that ignore it stay in the lower levels.</div>
+
+<h2>7. Worked example</h2>
+
+<p>This is a practice text and not one from the anthology, but the method is the same.</p>
+
+<div class="passage">
+    <div class="passage-label">From a campaign website, 2025</div>
+    I cycle to work through the middle of the city, and I would like to arrive alive. It does not seem a great deal to ask. In the last year I have been shouted at, squeezed against a bus and knocked into a hedge by a man who was eating noodles at the wheel. The council has painted a white bicycle on the road, as though a picture could protect me. Paint is not a cycle lane. A kerb is a cycle lane. Until we build proper ones, we are asking children to ride to school behind a drawing.
+</div>
+
+<p><strong>How does the writer use language and structure to argue for better cycle lanes?</strong></p>
+
+<table>
+    <tr><th>Language</th><th>Structure</th></tr>
+    <tr><td>Understatement: "I would like to arrive alive"</td><td>Starts with one person's wish</td></tr>
+    <tr><td>A list of verbs: "shouted at, squeezed... knocked"</td><td>Moves from the writer's story to the council</td></tr>
+    <tr><td>The contrast between "paint" and "a kerb"</td><td>Two short, balanced sentences mark the turning point</td></tr>
+    <tr><td>"behind a drawing"</td><td>Ends with children, not with the writer</td></tr>
+</table>
+
+<div class="answer">
+    <p>The article opens with a joke that is not really a joke: "I would like to arrive alive. It does not seem a great deal to ask." The understatement makes a matter of life and death sound like a small favour. By placing it first, the writer wins our sympathy before making any demand, and makes the council look unreasonable for refusing.</p>
+    <p>Next comes the evidence. In one sentence the writer has been "shouted at, squeezed against a bus and knocked into a hedge". The verbs are passive and get more physical as the list goes on, so the cyclist seems helpless and the danger seems to grow. The driver who was "eating noodles at the wheel" makes us laugh, but the detail also shows how little care was taken.</p>
+    <p>The turning point is a pair of short sentences: "Paint is not a cycle lane. A kerb is a cycle lane." They have the same shape, so the one word that changes stands out. After the longer, chattier sentences before them, they sound like a verdict. This is where the text stops being a complaint and becomes an argument.</p>
+    <p>Finally, the focus widens. The article began with "I", but it ends with "we" and "children", who must ride to school "behind a drawing". Calling the council's painted bicycle "a drawing" makes it sound childish and useless. Putting children in the last line means that readers who do not cycle still have a reason to care.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> it explains what each choice does to the reader, it covers language and structure together, and it links them to what the writer wants.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Retelling what happens in the text.</li>
+    <li>Writing about the author's life for a whole paragraph.</li>
+    <li>Naming a technique without explaining its effect.</li>
+    <li>Leaving structure until the last line.</li>
+    <li>Stopping halfway through the text.</li>
+</ul>
+
+<h2>9. Quick recap</h2>
+
+<ul>
+    <li>12 marks, about 20 minutes, anthology text.</li>
+    <li>Three or four developed points, covering language and structure.</li>
+    <li>Keep going back to the focus in the question.</li>
+</ul>
+
+</div>
+</body>
+</html>

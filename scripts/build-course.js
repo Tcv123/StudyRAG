@@ -14,7 +14,7 @@
  *   a course's config can add its own short forms (cfg.practice, cfg.written)
  *   and turn one practice row into several (cfg.expand)
  *   cfg.source and cfg.noteSource can supply a topic's rows and notes from elsewhere;
- *   a row's `audio` is a recording that plays with the question.
+ *   a row marked `checked` skips the repeat check; a row's `audio` is a recording that plays with the question.
  *   cfg.from takes every topic file from another course's folder; cfg.notes and
  *   cfg.paper then give the board's own exam guidance and paper line.
  * "\n" in a question starts a new line. The correct option is written first
@@ -70,7 +70,7 @@ const need = (c, n) => { if (c.length !== n) throw new Error(`${c.at}: ${c.lengt
 
 const cardCount = cfg.cardCount || 30;
 const mcq = {}, written = {}, practice = {};
-const course = `${cfg.board} ${cfg.levelName} ${cfg.subject} (${cfg.code})`;
+const course = [cfg.board, cfg.levelName, cfg.subject, `(${cfg.code})`].filter(Boolean).join(' ');
 let deck = `deck: ${cfg.subject}|${cfg.boardKey || cfg.board}|${cfg.level}\n# ${course}.\n# Made by scripts/build-course.js from scripts/courses/${slug}/.\n`;
 Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
   const file = path.join(home, `${id}.txt`);
@@ -79,7 +79,7 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
   mcq[id] = { name };
   written[id] = {};
   const seen = new Set();
-  const once = c => { const k = (c.find(x => x.length > 14) || c[0]).toLowerCase(); if (seen.has(k)) { console.log(`  ${c.at}: REPEATED ${k.slice(0, 80)}`); process.exitCode = 1; } seen.add(k); };
+  const once = c => { if (c.checked) return; const k = (c.find(x => x.length > 14) || c[0]).toLowerCase(); if (seen.has(k)) { console.log(`  ${c.at}: REPEATED ${k.slice(0, 80)}`); process.exitCode = 1; } seen.add(k); };
   for (const tier of TIERS) {
     let longest = 0;
     mcq[id][tier] = src[tier].map((c, i) => {
@@ -95,20 +95,20 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
     });
     if (longest / src[tier].length > 0.4) console.log(`  ${id} ${tier}: correct answer is clearly longest in ${longest} of ${src[tier].length}`);
     written[id][tier] = src[`w-${tier}`].map(c => {
-      if (cfg.written) { const at = c.at; c = cfg.written(c, id); c.at = at; }
+      if (cfg.written) { const { at, checked } = c; c = cfg.written(c, id); Object.assign(c, { at, checked }); }
       need(c, 4);
       const [marks, q, model, ms] = c;
-      once([q]);
+      if (!c.checked) once([q]);
       if (/^[A-Z]+\d+$/.test(ms) && !cfg.levels[ms]) throw new Error(`${c.at}: no level ${ms}`);
       return { q, marks: +marks, tier, modelAnswer: split(model).map(p => `• ${p}`).join('\n'), marks_scheme: cfg.levels[ms] || ms };
     });
   }
   practice[id] = { name, questions: src.practice.flatMap(c => (cfg.expand ? cfg.expand(c).map(r => Object.assign(r, { at: c.at })) : [c])).map(c => {
-    if (cfg.practice) { const at = c.at; c = cfg.practice(c, id); c.at = at; }
+    if (cfg.practice) { const { at, checked } = c; c = cfg.practice(c, id); Object.assign(c, { at, checked }); }
     need(c, 4);
     const { audio, modelAudio } = c;
     const [marks, command, q, ms] = c;
-    once([q]);
+    if (!c.checked) once([q]);
     const [points, level] = ms.split(' @@ ');
     if (level && !cfg.levels[level]) throw new Error(`${c.at}: no level "${level}"`);
     return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : ''), ...(audio && { audio }), ...(modelAudio && { modelAudio }) };
@@ -143,7 +143,8 @@ fs.writeFileSync(path.join(ROOT, 'flashcards', 'topup', 'src', `${slug}.txt`), d
 const stylePage = fs.readFileSync(path.join(ROOT, 'notes-psychology-aqa-alevel', '1_social_influence.html'), 'utf8');
 const [c1, c2, c3, c4, c5] = cfg.colours;
 const top = stylePage.slice(0, stylePage.indexOf('<h1>'))
-  .replace(/#ea580c/g, c1).replace(/#9a3412/g, c2).replace(/#7c2d12/g, c3).replace(/#ffedd5/g, c4).replace(/#fff7ed/g, c5);
+  .replace(/#ea580c/g, c1).replace(/#9a3412/g, c2).replace(/#7c2d12/g, c3).replace(/#ffedd5/g, c4).replace(/#fff7ed/g, c5)
+  .replace('</style>', cfg.css || '</style>');
 const listenStyle = "    .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }\n        .listen audio { height: 38px; min-width: 240px; }\n        @media print { .listen { display: none; } }\n    </style>";
 const render = require('./notes-markdown.js')(cfg.diagrams || {}, cfg.passage || null);
 const NOTES = path.join(ROOT, `notes-${slug}`);

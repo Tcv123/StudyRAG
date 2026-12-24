@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel IGCSE 1.1 — Finding and Explaining Information</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Finding and Explaining Information</h1>
+<p class="spec-ref">Edexcel IGCSE English Language (4EA1) &mdash; Paper 1, Questions 1, 2 and 3 (11 marks)</p>
+
+<p>The first three questions check that you understand a text that you have <strong>never seen before</strong>. They are the quickest marks on the paper, as long as you answer in the way that each one asks.</p>
+
+<h2>1. What Paper 1 looks like</h2>
+
+<p>Paper 1 is called <strong>Non-fiction Texts and Transactional Writing</strong>. It lasts <strong>2 hours 15 minutes</strong>, is worth <strong>90 marks</strong> and counts for <strong>60%</strong> of the International GCSE. You get two non-fiction texts, linked by a subject: one that is <strong>unseen</strong>, and one from <strong>Part 1 of the anthology</strong>. Both are printed for you.</p>
+
+<table>
+    <tr><th>Question</th><th>Text</th><th>Marks</th><th>What you do</th></tr>
+    <tr><td>1</td><td>Unseen</td><td>2</td><td>Select two words or phrases</td></tr>
+    <tr><td>2</td><td>Unseen</td><td>4</td><td>Describe or explain something in your own words</td></tr>
+    <tr><td>3</td><td>Unseen</td><td>5</td><td>Explain ideas, with brief quotations if you wish</td></tr>
+    <tr><td>4</td><td>Anthology</td><td>12</td><td>Analyse language and structure</td></tr>
+    <tr><td>5</td><td>Both</td><td>22</td><td>Compare ideas and perspectives</td></tr>
+    <tr><td>6 or 7</td><td></td><td>45</td><td>Transactional writing</td></tr>
+</table>
+
+<p>Pearson advises about 1 hour 30 minutes for the reading questions and 45 minutes for the writing.</p>
+
+<div class="exam-tip">Read the paper carefully on the day. The anthology text is the one that you know, but the first three questions are about the <strong>other</strong> one.</div>
+
+<h2>2. What the short questions ask</h2>
+
+<ul>
+    <li>They test <strong>AO1</strong>: reading and understanding a text, and selecting and interpreting information.</li>
+    <li>Question 1 names a few lines. Your two words or phrases must come <strong>from those lines</strong>.</li>
+    <li>Question 2 names a longer section and usually says <strong>"in your own words"</strong>.</li>
+    <li>Question 3 names another section. It asks you to <strong>explain</strong> and lets you use <strong>brief quotations</strong>.</li>
+    <li>Together they should take about <strong>15 minutes</strong> after your first reading.</li>
+</ul>
+
+<h2>3. Marks and points</h2>
+
+<table>
+    <tr><th>Question</th><th>Marks</th><th>How many points?</th><th>What earns the mark</th></tr>
+    <tr><td>1</td><td>2</td><td>Two</td><td>The right words, copied correctly</td></tr>
+    <tr><td>2</td><td>4</td><td>Four</td><td>A clear idea in your own words</td></tr>
+    <tr><td>3</td><td>5</td><td>Five</td><td>An idea that is explained, with or without a quotation</td></tr>
+</table>
+
+<div class="exam-tip">Do not write about language techniques here. A brilliant comment on a metaphor earns nothing in Questions 1 to 3.</div>
+
+<h2>4. A method that works</h2>
+
+<ol>
+    <li><strong>Draw a box</strong> around the lines named in the question.</li>
+    <li><strong>Read all eight statements</strong> before you choose any.</li>
+    <li><strong>Take them one at a time.</strong> Find the words in the text that prove the statement true or false.</li>
+    <li><strong>Mark each one</strong> T, F or ? in pencil.</li>
+    <li><strong>Return to the ? statements</strong> and look again.</li>
+    <li><strong>Count.</strong> You should have four.</li>
+</ol>
+
+<h2>5. Using your own words</h2>
+
+<p>Putting an idea into your own words shows that you understand it.</p>
+
+<ol>
+    <li>Read the phrase and ask <strong>what it means</strong>.</li>
+    <li>Cover the text.</li>
+    <li>Say the idea as if you were telling a friend.</li>
+    <li>Check that you have kept the meaning and changed the main words.</li>
+</ol>
+
+<table>
+    <tr><th>Text</th><th>Copied</th><th>In your own words</th></tr>
+    <tr><td>"It is never warm."</td><td>The sea is never warm</td><td>The sea is cold all year round</td></tr>
+    <tr><td>"the noise in your head simply stops"</td><td>The noise stops</td><td>The writer no longer worries</td></tr>
+    <tr><td>"blue and shaking"</td><td>The writer was blue and shaking</td><td>The writer was dangerously cold</td></tr>
+</table>
+
+<p>You may keep simple words such as "sea" or "train". Nobody expects you to find another word for everything.</p>
+
+<h2>6. Explaining what is suggested</h2>
+
+<p>Some points are <strong>stated</strong>: the text says them. Others are <strong>suggested</strong>: you work them out. This is called <strong>inference</strong>.</p>
+
+<ul>
+    <li>Text: "I forgot my own address."</li>
+    <li>Stated: the writer could not remember an address.</li>
+    <li>Suggested: the cold was so shocking that the writer could not think.</li>
+</ul>
+
+<p>Question 3 often needs both kinds. A good answer sounds like this: <em>The writer feels..., because...</em></p>
+
+<h2>7. Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From a personal blog, 2024</div>
+    My friends told me that open-water swimming would change my life. It very nearly ended it. I had bought the hat, the gloves and a robe the size of a tent. What I had not bought was any sense. The lake was the colour of old tea, and it closed around my chest like a fist. I forgot how to swim. I forgot my own address. A cheerful woman of seventy glided past and called out, "It's lovely once you're in!" I was in. It was not lovely. Two minutes later I was on the bank, blue and shaking, being fed fudge like a rescued pony. People keep asking when I am going back. The leisure centre has a pool. It is heated.
+</div>
+
+<p><strong>Question 1. Select two words or phrases that show that the water was cold. (2 marks)</strong></p>
+
+<div class="answer">
+    <p>"closed around my chest like a fist"</p>
+    <p>"blue and shaking"</p>
+</div>
+
+<p><strong>Question 2. In your own words, describe what happened when the writer tried open-water swimming. (4 marks)</strong></p>
+
+<div class="answer">
+    <p>The writer bought lots of equipment first.</p>
+    <p>The cold was such a shock that swimming became impossible.</p>
+    <p>Somebody much older found it easy.</p>
+    <p>The writer got out almost at once and had to be looked after.</p>
+</div>
+
+<p><strong>Question 3. Explain how the writer feels about the experience. You may support your points with brief quotations. (5 marks)</strong></p>
+
+<div class="answer">
+    <p>The writer feels foolish, because the one thing that they had not bought was "any sense".</p>
+    <p>The writer was frightened, because the lake "very nearly ended" their life.</p>
+    <p>The writer feels that other people exaggerate how pleasant it is. The woman says that it is "lovely", but the writer says that "it was not lovely".</p>
+    <p>The writer feels helpless afterwards, "like a rescued pony".</p>
+    <p>The writer has no wish to go back, and jokes that the pool at the leisure centre "is heated".</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Using lines that the question did not name.</li>
+    <li>Copying whole sentences in Question 2.</li>
+    <li>Making the same point twice in different words.</li>
+    <li>Writing an introduction. Start with your first point.</li>
+    <li>Spending 30 minutes here and rushing Question 5.</li>
+</ul>
+
+<h2>9. Quick recap</h2>
+
+<ul>
+    <li>11 marks, about 15 minutes, unseen text only.</li>
+    <li>Two phrases, then four points in your own words, then five explained points.</li>
+    <li>No language analysis.</li>
+</ul>
+
+</div>
+</body>
+</html>

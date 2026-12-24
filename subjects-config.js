@@ -44,7 +44,7 @@
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
     'Geography':           ['AQA', 'Edexcel', 'Eduqas', 'OCR'],
     'Politics':            ['AQA', 'Edexcel'],
-    'English Language':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
+    'English Language':    ['AQA', 'Edexcel', 'Edexcel IGCSE', 'OCR', 'Eduqas'],
     // At A-level AQA has two English Literature courses: A (7712) and B (7717).
     'English Literature':  ['AQA', 'AQA A', 'AQA B', 'Edexcel', 'OCR', 'Eduqas'],
     // Add a board here only when its content is built.
@@ -69,10 +69,11 @@
   const noEdexcelAlevel = ['Computer Science', 'Biology'];
 
   // Boards that are GCSE-only for a given subject (hidden at A-Level / AS).
-  // "Edexcel IGCSE" is the International GCSE: Biology (4BI1) and Mathematics A (4MA1). GCSE-level only.
+  // "Edexcel IGCSE" is the International GCSE: Biology (4BI1), Mathematics A (4MA1) and English Language A (4EA1). GCSE-level only.
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
     'Mathematics': ['Edexcel IGCSE'],
+    'English Language': ['Edexcel IGCSE'],
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
     'History': ['OCR A', 'OCR B', 'Eduqas'],
     'English Literature': ['AQA'],

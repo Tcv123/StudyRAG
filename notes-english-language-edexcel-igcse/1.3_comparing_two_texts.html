@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel IGCSE 1.3 — Comparing Two Texts</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Comparing Two Texts</h1>
+<p class="spec-ref">Edexcel IGCSE English Language (4EA1) &mdash; Paper 1, Question 5 (22 marks)</p>
+
+<p>This is the biggest reading question on Paper 1. You compare what the two writers <strong>think and feel</strong>, and how they show it.</p>
+
+<h2>1. What Question 5 asks</h2>
+
+<ul>
+    <li>It is worth <strong>22 marks</strong>. Spend about <strong>35 minutes</strong> on it, with 5 minutes of planning.</li>
+    <li>It uses <strong>both</strong> the unseen text and the anthology text.</li>
+    <li>The wording is close to: "Compare how the writers present their ideas and perspectives about their experiences."</li>
+    <li>It tests <strong>AO3</strong>: comparing writers' ideas and perspectives, and how these are conveyed.</li>
+    <li>You can write about similarities <strong>and</strong> differences.</li>
+</ul>
+
+<div class="definition">
+    A <strong>perspective</strong> is the position somebody sees a subject from, together with what they think and feel about it. It depends on who they are, when they are writing and what has happened to them.
+</div>
+
+<h2>2. How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>5</td><td>19 to 22</td><td>A full, varied comparison that analyses how ideas are shown, with balanced references</td></tr>
+    <tr><td>4</td><td>14 to 18</td><td>A wide range of comparisons that explore ideas, language and structure</td></tr>
+    <tr><td>3</td><td>9 to 13</td><td>A range of comparisons that explain the ideas</td></tr>
+    <tr><td>2</td><td>5 to 8</td><td>Obvious comparisons</td></tr>
+    <tr><td>1</td><td>1 to 4</td><td>Describes the texts</td></tr>
+</table>
+
+<div class="exam-tip">If you write about only one text, you cannot go above Level 2. Two separate essays, one after the other, will not do well either. Compare in <strong>every paragraph</strong>.</div>
+
+<h2>3. A method</h2>
+
+<ol>
+    <li><strong>Find each writer's overall view.</strong> Sum it up in a few words, such as "ashamed and angry" or "thrilled, with a small doubt".</li>
+    <li><strong>Find where it is shown.</strong> Choose two or three quotations from each text.</li>
+    <li><strong>Pair them up.</strong> Find points where they agree or disagree about the same thing.</li>
+    <li><strong>Write three paragraphs</strong>, each comparing <strong>both</strong> writers.</li>
+    <li><strong>Include a method for each writer</strong>: a word, an image, a tone, a story, or what they choose to leave out.</li>
+</ol>
+
+<h3>Words for attitudes</h3>
+
+<table>
+    <tr><th>Positive</th><th>Negative</th><th>Mixed</th></tr>
+    <tr><td>admiring</td><td>critical</td><td>ambivalent</td></tr>
+    <tr><td>enthusiastic</td><td>bitter</td><td>resigned</td></tr>
+    <tr><td>amused</td><td>horrified</td><td>uneasy</td></tr>
+    <tr><td>nostalgic</td><td>ashamed</td><td>sceptical</td></tr>
+    <tr><td>proud</td><td>frustrated</td><td>reluctant</td></tr>
+</table>
+
+<p><strong>Ambivalent</strong> means having mixed feelings. <strong>Resigned</strong> means accepting something bad because you cannot change it. <strong>Sceptical</strong> means doubting that something is true.</p>
+
+<p>Try to use two words for each writer. "Amused but uneasy" is more precise than "negative".</p>
+
+<h2>4. What can you compare?</h2>
+
+<table>
+    <tr><th>Compare</th><th>Ask yourself</th></tr>
+    <tr><td><strong>The experience</strong></td><td>What happened to each writer? Was it chosen or forced on them?</td></tr>
+    <tr><td><strong>Attitude</strong></td><td>Do they enjoy it, fear it, or regret it? Does this change?</td></tr>
+    <tr><td><strong>Other people</strong></td><td>Are they kind, funny, threatening or suffering?</td></tr>
+    <tr><td><strong>Tone</strong></td><td>Is it serious, amused, angry or calm?</td></tr>
+    <tr><td><strong>Language</strong></td><td>Which images does each writer choose, and what do they show?</td></tr>
+    <tr><td><strong>Structure</strong></td><td>Where does each text begin and end? Is there a turning point?</td></tr>
+</table>
+
+<p>Four or five of these make a full answer. Start with the clearest one.</p>
+
+<h2>5. Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Text A: From a travel blog, 2024</div>
+    My train was six minutes late, which I spent complaining to strangers online. Then I had a seat, a socket and a sandwich, and I was in York before my coffee went cold. Nobody spoke. We never do. Two hundred of us sat in rows with our headphones in, hurtling through some of the loveliest countryside in England at a hundred and twenty miles an hour, and I don't think one person looked up. I certainly didn't. I found out later that we had passed a castle.
+</div>
+
+<div class="passage">
+    <div class="passage-label">Text B: From a magazine article, 2019</div>
+    There is no better hotel in Europe than a slow train. I boarded the night service to Vienna with a novel I did not open and a cheese roll I shared with a retired dentist called Marta. By ten o'clock the whole carriage knew that her son was getting married and that she did not approve. By midnight we had formed a committee on the subject. I slept badly, on a bunk as narrow as a bookshelf, while Germany slid past the window in the dark. We were two hours late. I could have flown there before breakfast, and I would have remembered nothing at all.
+</div>
+
+<p><strong>Compare how the writers present their ideas and perspectives about travelling by train. (14 marks)</strong></p>
+
+<div class="answer">
+    <p>The writers have different ideas about what a journey is for. For the writer of Text A, the train is a way of getting to York "before my coffee went cold", and the passengers do nothing with the time. For the writer of Text B, the journey is the whole point: a slow train is the best "hotel in Europe". Text A is a confession, but Text B is a celebration.</p>
+    <p>This difference shows most clearly in how they describe other people. In Text A, "Nobody spoke. We never do." The two short sentences are as flat as the silence, and "we" makes it sound like a rule for the whole country. In Text B the writer meets "a retired dentist called Marta", and by midnight the carriage has "formed a committee" about her son's wedding. The joke treats strangers as if they were old friends. One writer is alone among two hundred people, and the other is at home among a few.</p>
+    <p>Their attitudes to time are also opposites. The writer of Text A complains about a delay of "six minutes" and then mocks that impatience. The writer of Text B is "two hours late" and does not mind at all. Both of them use humour against themselves, but in Text A it covers regret, whereas in Text B it is affectionate.</p>
+    <p>The endings bring the two perspectives together. Text A finishes with something that was missed: "we had passed a castle". Text B finishes by saying that a flight would have left "nothing at all" to remember. From opposite directions, both writers reach the same idea, which is that a journey is only worth as much as the attention that you give it.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> every paragraph compares both writers. It deals with ideas <strong>and</strong> with how they are presented, and the last paragraph finds a link that is not obvious.</p>
+
+<p>That example was written for 14 marks. For 22 marks, aim for one or two more paragraphs in the same style, for example on tone and on how each text is organised.</p>
+
+<h2>6. Building comparative sentences</h2>
+
+<ul>
+    <li>Both writers..., but A... whereas B...</li>
+    <li>While A is..., B seems more...</li>
+    <li>A presents... as a problem. For B, it is...</li>
+    <li>Like A, the writer of B notices..., yet...</li>
+</ul>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing one page on each text, then a sentence that compares them.</li>
+    <li>Comparing techniques and not views: "One uses a metaphor and the other uses a simile."</li>
+    <li>Writing much more about the anthology text because you know it better.</li>
+    <li>Repeating Question 4 word for word.</li>
+</ul>
+
+<h2>8. Quick recap</h2>
+
+<ul>
+    <li>22 marks, about 35 minutes, both texts.</li>
+    <li>Compare what the writers think and feel, and how they show it.</li>
+    <li>Put both writers in every paragraph.</li>
+    <li>Give both texts equal space.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -3205,6 +3205,33 @@ const SUBJECT_TOPICS = {
       ]},
     ]
   },
+  'English Language_Edexcel IGCSE|gcse': {
+    sections: [
+      { label: 'Paper 1: Reading and Writing Skills', topics: [
+        { id: '1.1', name: 'Finding and Explaining Information', sub: 'Paper 1 Questions 1 to 3, 11 marks' },
+        { id: '1.2', name: 'Language and Structure', sub: 'Paper 1 Question 4, 12 marks' },
+        { id: '1.3', name: 'Comparing Two Texts', sub: 'Paper 1 Question 5, 22 marks' },
+        { id: '1.4', name: 'Transactional Writing', sub: 'Paper 1 Section B, 45 marks' },
+      ]},
+      { label: 'Paper 1: Anthology Part 1, Non-fiction', topics: [
+        { id: '2.1', name: 'A Single Story, Young and Dyslexic', sub: 'Adichie; Zephaniah' },
+        { id: '2.2', name: 'A Passage to Africa, The Explorer’s Daughter', sub: 'Alagiah; Herbert' },
+        { id: '2.3', name: 'Explorers or Boys, 127 Hours', sub: 'Morris; Ralston' },
+        { id: '2.4', name: 'Headless Goat, Beyond the Sky and the Earth', sub: 'Levine; Zeppa' },
+        { id: '2.5', name: 'H is for Hawk, Chinese Cinderella', sub: 'Macdonald; Yen Mah' },
+      ]},
+      { label: 'Paper 2: Anthology Part 2, Poetry and Prose', topics: [
+        { id: '3.1', name: 'Disabled, Out Out', sub: 'Poems by Owen and Frost' },
+        { id: '3.2', name: 'An Unknown Girl, Still I Rise', sub: 'Poems by Alvi and Angelou' },
+        { id: '3.3', name: 'Bright Lights of Sarajevo, Significant Cigarettes', sub: 'Harrison; Tremain' },
+        { id: '3.4', name: 'The Story of an Hour, The Necklace', sub: 'Chopin; Maupassant' },
+        { id: '3.5', name: 'Whistle and I’ll Come to You, Night', sub: 'Hill; Munro' },
+      ]},
+      { label: 'Paper 2: Imaginative Writing', topics: [
+        { id: '4.1', name: 'Imaginative Writing', sub: 'Paper 2 Section B, 30 marks' },
+      ]},
+    ]
+  },
   'Politics_AQA|alevel': {
     sections: [
       { label: 'AQA A-Level — Paper 1: Government and Politics of the UK', topics: [
@@ -4653,6 +4680,7 @@ const DIAG_PAGE = {
   'English Language_OCR|alevel': { url: 'diagnostics/english-language-ocr-alevel-diagnostic.html', total: 24, first: 'LT.1' },
   'English Language_Edexcel|alevel': { url: 'diagnostics/english-language-edexcel-alevel-diagnostic.html', total: 25, first: 'LT.1' },
   'English Language_Eduqas|alevel': { url: 'diagnostics/english-language-eduqas-alevel-diagnostic.html', total: 23, first: 'LT.1' },
+  'English Language_Edexcel IGCSE|gcse': { url: 'diagnostics/english-language-edexcel-igcse-diagnostic.html', total: 15, first: '1.1' },
   'Politics_AQA|alevel':          { url: 'diagnostics/politics-aqa-alevel-diagnostic.html', total: 28, first: '1.1' },
   'Politics_Edexcel|alevel':      { url: 'diagnostics/politics-edexcel-alevel-diagnostic.html', total: 28, first: '1.1' },
   'Business Studies_Edexcel|alevel': { url: 'diagnostics/business-edexcel-alevel-diagnostic.html', total: 20, first: '1.1' },
@@ -5161,7 +5189,7 @@ function escQ(s) {
 // question. Show it as body text, with the question itself in bold underneath.
 function questionHtml(text) {
   const cut = text.lastIndexOf('\n\n');
-  if (cut < 0 || !/^(Passage|Source A)(:| \([^\n]*\):)\n/.test(text)) return `<div class="q-text">${escQ(text)}</div>`;
+  if (cut < 0 || !/^(Passage|Source A|Text A)(:| \([^\n]*\):)\n/.test(text)) return `<div class="q-text">${escQ(text)}</div>`;
   const passages = text.slice(0, cut).split('\n\n').map(p => {
     const nl = p.indexOf('\n');
     return `<div class="q-passage"><div class="q-passage-label">${escQ(p.slice(0, nl))}</div>${escQ(p.slice(nl + 1))}</div>`;

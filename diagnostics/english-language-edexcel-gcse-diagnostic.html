@@ -139,6 +139,12 @@
       font-size: 13px; font-weight: 600; color: var(--muted);
     }
 
+    .q-passage {
+      font-size: 16px; line-height: 1.75; color: var(--text);
+      background: var(--surface2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 20px;
+    }
+    .q-passage-label { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
     .q-text {
       font-size: 22px; font-weight: 700; line-height: 1.5;
       color: var(--text); margin-bottom: 32px;
@@ -636,6 +642,18 @@ function buildPips() {
 /* ═══════════════════════════════════════
    RENDER QUESTION
 ═══════════════════════════════════════ */
+// Reading passages sit in front of the question in the same string. Show them
+// as body text, with the question itself in bold underneath.
+function questionHtml(text) {
+  if (!/^(Passage|Source A|Text A)\b/.test(text)) return `<div class="q-text">${qText(text)}</div>`;
+  const cut = text.lastIndexOf('\n\n');
+  const passages = text.slice(0, cut).split('\n\n').map(p => {
+    const nl = p.indexOf('\n');
+    return `<div class="q-passage"><div class="q-passage-label">${qText(p.slice(0, nl))}</div>${qText(p.slice(nl + 1))}</div>`;
+  }).join('');
+  return `${passages}<div class="q-text">${qText(text.slice(cut + 2))}</div>`;
+}
+
 function renderQuestion() {
   selectedI = null;
   const q     = questions[qIndex];
@@ -662,7 +680,7 @@ function renderQuestion() {
         ${typeBadge}
         ${marks}
       </div>
-      <div class="q-text">${qText(q.q)}</div>
+      ${questionHtml(q.q)}
       ${q.type === 'written' ? renderWritten(q) : renderMCQ(q)}
     </div>
   `;

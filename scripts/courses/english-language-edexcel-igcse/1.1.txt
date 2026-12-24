@@ -1,0 +1,24 @@
+# Skill cards shared with the GCSE course. The questions come from scripts/english-language/boards/edexcel-igcse/.
+## cards
+What is non-fiction? ~~ Writing about real people, places, events or ideas.
+Name five kinds of non-fiction text that could appear. ~~ Letters, diaries, articles, travel writing and speeches.
+What is an autobiography? ~~ The story of a person's life, written by that person.
+What is a biography? ~~ The story of a person's life, written by somebody else.
+What is a memoir? ~~ A writer's account of part of their own life.
+What does "I shall" mean in an older text? ~~ I will.
+What does "upon" mean? ~~ On.
+What should you do with a word that you do not know? ~~ Use the words around it to work out a likely meaning.
+"I do not intend to repeat it." What does this polite phrase mean? ~~ I will never do it again.
+What is a fact? ~~ Something that can be proved to be true.
+What is an opinion? ~~ What somebody thinks or believes.
+What is bias? ~~ Favouring one side, so that the account is not balanced.
+What is explicit information? ~~ Information that is stated directly in the text.
+What is implicit information? ~~ Information that is suggested and that you have to work out.
+What is an inference? ~~ Something you work out from clues in the text.
+What are the two parts of a good inference? ~~ The clue in the text, and what you work out from it.
+What does skimming mean? ~~ Reading quickly to get the general idea.
+What does scanning mean? ~~ Looking quickly for one particular word or detail.
+What does "context" mean when you meet a word you do not know? ~~ The words around it, which help you to work out its meaning.
+What does "perceptive" mean when it describes an answer? ~~ It notices something that is not obvious and explains it clearly.
+What does "in your own words" mean in a question? ~~ Explain the idea without copying the main words from the text.
+What is the difference between "stated" and "suggested"? ~~ Stated means the text says it. Suggested means you work it out from clues.
