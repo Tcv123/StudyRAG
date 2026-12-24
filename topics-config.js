@@ -4358,8 +4358,8 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 150 topics are examined.
-         AQA has more options than these; they are added when their content is built. */
+      /* One breadth study and one depth study, so 10 of these 158 topics are examined.
+         These are all of the options that AQA offers. */
       optionGroups: [
         {
           key: 'halc1',
@@ -4367,8 +4367,10 @@
           prompt: 'Which breadth study are you taking for Component 1?',
           choices: [
             { value: '1A', label: '1A The Age of the Crusades, c1071–1204', prefix: '1A.' },
+            { value: '1B', label: '1B Spain in the Age of Discovery, 1469–1598', prefix: '1B.' },
             { value: '1C', label: '1C The Tudors, 1485–1603', prefix: '1C.' },
             { value: '1D', label: '1D Stuart Britain, 1603–1702', prefix: '1D.' },
+            { value: '1E', label: '1E Russia in the Age of Absolutism and Enlightenment, 1682–1796', prefix: '1E.' },
             { value: '1F', label: '1F Industrialisation and the People: Britain, c1783–1885', prefix: '1F.' },
             { value: '1G', label: '1G Challenge and Transformation: Britain, c1851–1964', prefix: '1G.' },
             { value: '1H', label: '1H Tsarist and Communist Russia, 1855–1964', prefix: '1H.' },
@@ -4409,6 +4411,10 @@
         { id: '1A.2', name: 'The Crusades: The Crusader States and the Second Crusade, c1099–1149', sub: 'Zengi, the military orders, the Second Crusade' },
         { id: '1A.3', name: 'The Crusades: The Muslim Counter-Crusade, 1149–87', sub: 'Nur ad-Din, Baldwin IV, Hattin' },
         { id: '1A.4', name: 'The Crusades: The Third and Fourth Crusades, 1187–1204', sub: 'The Third Crusade, Innocent III, Constantinople' },
+        { id: '1B.1', name: 'Golden Age Spain: The Forging of a New State, 1469–1516', sub: 'Isabella and Ferdinand, Granada, the Inquisition' },
+        { id: '1B.2', name: 'Golden Age Spain: The Drive to “Great Power” Status, 1516–56', sub: 'Comuneros, wars, the conquest of the Americas' },
+        { id: '1B.3', name: 'Golden Age Spain: Philip II: the “Golden Age”, 1556–98', sub: 'Philip’s government, Moriscos, Aragon, the economy' },
+        { id: '1B.4', name: 'Golden Age Spain: Philip II: Spain the “Great Power”, 1556–98', sub: 'Lepanto, Portugal, the Dutch Revolt, the Armada' },
         { id: '1C.1', name: 'Tudors: Henry VII, 1485–1509', sub: 'Bosworth, pretenders, nobles, finance' },
         { id: '1C.2', name: 'Tudors: Henry VIII, 1509–47', sub: 'Wolsey, the break with Rome, Cromwell, war' },
         { id: '1C.3', name: 'Tudors: Mid-Tudor Crisis, 1547–63', sub: 'Somerset, Northumberland, Mary I, the 1559 settlement' },
@@ -4417,6 +4423,10 @@
         { id: '1D.2', name: 'Stuart Britain: Revolution, 1629–49', sub: 'Personal Rule, Civil Wars, trial of the king' },
         { id: '1D.3', name: 'Stuart Britain: Republic to Restored Monarchy, 1649–78', sub: 'Cromwell, Restoration, Clarendon, the Cabal, Danby' },
         { id: '1D.4', name: 'Stuart Britain: Constitutional Monarchy, 1678–1702', sub: 'Exclusion, James II, 1688, William III' },
+        { id: '1E.1', name: 'Russia 1682–1796: Establishing Authority, 1682–1707', sub: 'Sophia, the Streltsy, the Great Embassy, Narva' },
+        { id: '1E.2', name: 'Russia 1682–1796: Increasing the Glory of Russia, 1707–25', sub: 'Poltava, the Senate, the Table of Ranks, Alexis' },
+        { id: '1E.3', name: 'Russia 1682–1796: The Era of Palace Coups, 1725–62', sub: 'The Guards, Anna, Elizabeth, Peter III' },
+        { id: '1E.4', name: 'Russia 1682–1796: Catherine the Great, 1762–96', sub: 'The Nakaz, Pugachev, the nobles, Poland' },
         { id: '1F.1', name: 'Industrial Britain: Pressure for Change, 1783–1812', sub: 'Pitt, early factories, France, Ireland' },
         { id: '1F.2', name: 'Industrial Britain: Government and a Changing Society, 1812–32', sub: 'Liverpool, Peterloo, Catholics, 1832' },
         { id: '1F.3', name: 'Industrial Britain: Political Change and Social Reform, 1832–46', sub: 'Whigs, Poor Law, Chartism, Peel' },
