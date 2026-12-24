@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 249 topics are examined.
+      /* One unit from each of three groups, so 18 of these 253 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4637,6 +4637,7 @@
             { value: 'Y202', label: 'Y202 Charlemagne 768–814', prefix: 'Y202.' },
             { value: 'Y203', label: 'Y203 The Crusades and the Crusader States 1095–1192', prefix: 'Y203.' },
             { value: 'Y204', label: 'Y204 Genghis Khan and the Explosion from the Steppes c.1167–1405', prefix: 'Y204.' },
+            { value: 'Y205', label: 'Y205 Exploration, Encounters and Empire 1445–1570', prefix: 'Y205.' },
             { value: 'Y206', label: 'Y206 Spain 1469–1556', prefix: 'Y206.' },
             { value: 'Y207', label: 'Y207 The German Reformation and the Rule of Charles V 1500–1559', prefix: 'Y207.' },
             { value: 'Y208', label: 'Y208 Philip II 1556–1598', prefix: 'Y208.' },
@@ -4780,6 +4781,10 @@
         { id: 'Y204.2', name: 'Genghis Khan and the Mongols c.1167–1405: The reign of Khubilai Khan, 1264–94', sub: 'The Song, government, religion, Dadu and failure overseas' },
         { id: 'Y204.3', name: 'Genghis Khan and the Mongols c.1167–1405: The khanates, 1294–1405', sub: 'Ghazan, Uzbeg, the fall of the Yuan and Tamerlane' },
         { id: 'Y204.4', name: 'Genghis Khan and the Mongols c.1167–1405: The impact of the Mongols and contact between East and West', sub: 'The Silk Road, travellers, science, religion and plague' },
+        { id: 'Y205.1', name: 'Exploration, Encounters and Empire 1445–1570: Exploration', sub: 'Motives, ships, patrons, explorers and the dangers they faced' },
+        { id: 'Y205.2', name: 'Exploration, Encounters and Empire 1445–1570: Encounters and conquest', sub: 'Tordesillas, Portuguese Asia, Mexico and Peru' },
+        { id: 'Y205.3', name: 'Exploration, Encounters and Empire 1445–1570: Settlement and its consequences', sub: 'Forts, towns, government, the encomienda and indigenous peoples' },
+        { id: 'Y205.4', name: 'Exploration, Encounters and Empire 1445–1570: The impact of empire on Europe', sub: 'Silver, spices, the slave trade, rivalry and the balance sheet' },
         { id: 'Y206.1', name: 'Spain 1469–1556: Isabella and Ferdinand: Government', sub: 'Civil war, nobles, Castile and Aragon' },
         { id: 'Y206.2', name: 'Spain 1469–1556: Isabella and Ferdinand: Religion', sub: 'Granada, the Inquisition, Cisneros' },
         { id: 'Y206.3', name: 'Spain 1469–1556: Charles I: Government and Religion', sub: 'Comuneros, councils, Erasmians' },
