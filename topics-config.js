@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 282 topics are examined.
+      /* One unit from each of three groups, so 18 of these 289 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4666,6 +4666,7 @@
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
+            { value: 'Y308', label: 'Y308 The Catholic Reformation', prefix: 'Y308.' },
             { value: 'Y310', label: 'Y310 The Development of the Nation State: France', prefix: 'Y310.' },
             { value: 'Y311', label: 'Y311 The Origins and Growth of the British Empire', prefix: 'Y311.' },
             { value: 'Y312', label: 'Y312 Popular Culture and the Witchcraze of the 16th and 17th Centuries', prefix: 'Y312.' },
@@ -4880,6 +4881,13 @@
         { id: 'Y307.5', name: 'Tudor Foreign Policy: Henry VIII’s Foreign Policy, 1509–20', sub: 'Flodden, Tournai, London, Cloth of Gold' },
         { id: 'Y307.6', name: 'Tudor Foreign Policy: The Loss of Calais, 1557–59', sub: 'Philip, Guise, the garrison, the treaty' },
         { id: 'Y307.7', name: 'Tudor Foreign Policy: The Armada, 1588', sub: 'Cadiz, Calais, Gravelines, Tilbury' },
+        { id: 'Y308.1', name: 'The Catholic Reformation 1492–1610: The nature of the Catholic Reformation, 1492–1610', sub: 'Abuses, early reform and the Counter-Reformation debate' },
+        { id: 'Y308.2', name: 'The Catholic Reformation 1492–1610: Institutional reform: papacy, councils and orders', sub: 'Trent, the Jesuits, the Inquisition and the Index' },
+        { id: 'Y308.3', name: 'The Catholic Reformation 1492–1610: The role of individuals in the Catholic Reformation', sub: 'Erasmus, Cisneros, Loyola, Borromeo, Teresa and the popes' },
+        { id: 'Y308.4', name: 'The Catholic Reformation 1492–1610: The impact of the Catholic Reformation', sub: 'Spain, France, Poland, missions, art and the laity' },
+        { id: 'Y308.5', name: 'The Catholic Reformation 1492–1610: The Council of Trent, 1545–1563', sub: 'Causes, sessions, decrees and results' },
+        { id: 'Y308.6', name: 'The Catholic Reformation 1492–1610: Philip II and Catholicism in Spain', sub: 'The Inquisition, Moriscos, Trent and the crown' },
+        { id: 'Y308.7', name: 'The Catholic Reformation 1492–1610: The St Bartholomew\'s Day Massacre', sub: 'Religion, politics and the reaction of Europe' },
         { id: 'Y310.1', name: 'The Development of the Nation State: France 1498–1610: The French monarchy and central government, 1498–1610', sub: 'The kings, the council, the court and the limits of power' },
         { id: 'Y310.2', name: 'The Development of the Nation State: France 1498–1610: Law, provincial government and society, 1498–1610', sub: 'Customs, taxes, governors, clientage and Bourbon' },
         { id: 'Y310.3', name: 'The Development of the Nation State: France 1498–1610: Religion, the Church and the state, 1498–1610', sub: 'The Concordat, Calvinism, the League and Nantes' },
