@@ -366,6 +366,7 @@ const EXAM_DATES = {
     { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
   ],
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
+  // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
   'History_Edexcel|alevel': [
     { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
     { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },

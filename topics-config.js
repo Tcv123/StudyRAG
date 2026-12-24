@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 106 topics are examined.
+      /* One option from each of three papers, so 16 of these 110 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4907,6 +4907,7 @@
             { value: '2A.1', label: '2A.1 Anglo-Saxon England and the Anglo-Norman Kingdom c1053–1106', prefix: '2A.1.' },
             { value: '2A.2', label: '2A.2 England and the Angevin Empire in the reign of Henry II 1154–89', prefix: '2A.2.' },
             { value: '2B.1', label: '2B.1 Luther and the German Reformation c1515–55', prefix: '2B.1.' },
+            { value: '2B.2', label: '2B.2 The Dutch Revolt c1563–1609', prefix: '2B.2.' },
             { value: '2C.1', label: '2C.1 France in Revolution 1774–99', prefix: '2C.1.' },
             { value: '2C.2', label: '2C.2 Russia in Revolution 1894–1924', prefix: '2C.2.' },
             { value: '2D.1', label: '2D.1 The Unification of Italy c1830–70', prefix: '2D.1.' },
@@ -4982,6 +4983,10 @@
         { id: '2B.1.2', name: 'Luther and Germany: Luther’s Early Challenge, 1517–21', sub: 'Theses, Cajetan, Eck, excommunication' },
         { id: '2B.1.3', name: 'Luther and Germany: Lutheran Beliefs and Leadership, 1521–46', sub: 'Worms, radicals, peasants, Melanchthon' },
         { id: '2B.1.4', name: 'Luther and Germany: Spread and Survival, 1521–55', sub: 'Princes, Charles V, Trent, Augsburg' },
+        { id: '2B.2.1', name: 'The Dutch Revolt: Origins, c1563–67', sub: 'Granvelle, grandees, image-breaking' },
+        { id: '2B.2.2', name: 'The Dutch Revolt: Alva and Orange, 1567–73', sub: 'Council of Troubles, Sea Beggars, Holland' },
+        { id: '2B.2.3', name: 'The Dutch Revolt: Spain and the Reconquest, 1573–85', sub: 'Ghent, Arras, Utrecht, Parma, Orange' },
+        { id: '2B.2.4', name: 'The Dutch Revolt: Securing Independence, 1585–1609', sub: 'Maurice, Oldenbarnevelt, truce of 1609' },
         { id: '2C.1.1', name: 'France in Revolution: Origins and Onset, 1774–89', sub: 'Ancien Régime, debt, ideas, 1789' },
         { id: '2C.1.2', name: 'France in Revolution: The Failure of Constitutional Monarchy, 1789–93', sub: 'Reform, Varennes, war, the King’s trial' },
         { id: '2C.1.3', name: 'France in Revolution: The Convention, Jacobins and Terror, 1793–94', sub: 'Vendée, the Committees, Robespierre' },
