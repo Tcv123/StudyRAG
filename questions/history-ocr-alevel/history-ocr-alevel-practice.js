@@ -12510,6 +12510,506 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y204.1": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: Genghis Khan and the creation of the Mongol Empire, c.1167–1264",
+  "questions": [
+   {
+    "q": "Outline two methods used by Genghis Khan to control the tribes.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Units\nGuard\nLaw\nRewards\nMarriage\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why Mongol armies could travel so far.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Horses\nFood\nPost\nWinter\nScouts\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of the fall of Baghdad.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Caliph\nBooks\nTrade\nMamluks\nBerke\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three leaders of the Mongols between 1206 and 1264.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Genghis\nOgodei\nGuyuk\nMongke\nBatu\nHulegu\nSubedei\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Jin were hard to defeat.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Walls\nNumbers\nHeat\nKaifeng\nOther wars\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Karakorum was built up as a capital.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Position\nTribute\nPrestige\nCraftsmen\nEnvoys\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mongols allowed freedom of religion.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sky god\nPeace\nPrayer\nAllies\nPractical\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mongols were defeated at Ain Jalut.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mongke\nHulegu\nNumbers\nBaybars\nTactics\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mongols conquered Russia so easily.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Princes\nWinter\nSpeed\nSiege\nTerror\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The weakness of their enemies explains the success of the Mongols.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Jin, princes, Khwarazm\nAgainst: army, leaders\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Genghis Khan was a destroyer more than a builder.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: cities\nAgainst: law, post, unity\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Ogodei did more than Genghis Khan to create a lasting empire.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: capital, tax, conquest\nAgainst: foundations\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Mongols were driven to expand by economic need.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: pasture, goods\nAgainst: belief, revenge\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Family rivalry was the greatest weakness of the Mongol Empire.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1241, 1260\nAgainst: size, methods\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Mongol Empire was well governed in the years 1206 to 1259.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: post, census\nAgainst: demands, destruction\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater conquest?\n(i) (i) the defeat of the Jin\n(ii) (ii) the defeat of Khwarazm\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) walls, length, wealth\n(ii) speed, range\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the greater leader?\n(i) (i) Ogodei\n(ii) (ii) Mongke\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) capital, China, Europe\n(ii) reform, Baghdad, Song\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had more lasting effects?\n(i) (i) the invasion of Russia\n(ii) (ii) the capture of Baghdad\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Golden Horde\n(ii) caliphate\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to end Mongol unity?\n(i) (i) the war between Khubilai and Ariq Boke\n(ii) (ii) the war between Berke and Hulegu\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Great Khan\n(ii) khanates\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more important to Mongol rule?\n(i) (i) the yam\n(ii) (ii) the Yasa\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) news, trade\n(ii) order, unity\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y204.2": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: The reign of Khubilai Khan, 1264–94",
+  "questions": [
+   {
+    "q": "Outline two reasons for opposition to Khubilai among the Mongols.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ariq Boke\nQaidu\nSettled\nChinese\nCapital\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of the city of Dadu.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Grid\nWalls\nLakes\nPalace\nTrade\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of the court of Khubilai.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ritual\nHunts\nGuards\nDrama\nShangdu\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three groups used by Khubilai to govern.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Mongols\nSemu\nTibetans\nNorthern Chinese\nPersians\nUighurs\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Khubilai became Great Khan by 1264.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "China\nSupplies\nAriq Boke\nAllies\nHulegu\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why paper money caused problems.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nPrinting\nAhmad\nTrust\nPrices\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Khubilai did not trust Chinese officials.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Numbers\nSong\n1262\nAhmad\nCulture\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Grand Canal was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rice\nDadu\nTrade\nJobs\nCost\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Qaidu opposed Khubilai.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ogodei\nSteppe\nLands\nTradition\nThrone\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Khubilai's conquest of the Song was his only real success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Japan, Java\nAgainst: government, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Khubilai abandoned Mongol traditions.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dadu, ritual\nAgainst: guard, hunt, classes\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Khubilai's religious policies were guided by politics and not by belief.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: balance\nAgainst: Chabi, Phagspa\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Costly wars were the main weakness of the reign of Khubilai.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: money, prestige\nAgainst: classes, prices\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Khubilai governed China in a Chinese way.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ministries\nAgainst: no exams, overseers\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Mongol Empire was already finished when Khubilai died.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: khanates\nAgainst: Yuan, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following brought greater benefit to China?\n(i) (i) the Grand Canal\n(ii) (ii) the growth of trade\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) food, unity\n(ii) ports, silver\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to damage Khubilai's prestige?\n(i) (i) the defeats in Japan\n(ii) (ii) the failures in South East Asia\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) fleets lost\n(ii) long wars\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more important to Khubilai's control of China?\n(i) (i) the army\n(ii) (ii) the administration\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) garrisons\n(ii) provinces, tax\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following mattered more to Khubilai?\n(i) (i) being Emperor of China\n(ii) (ii) being Great Khan\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Dadu, Yuan\n(ii) Ariq Boke, Qaidu\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the more serious problem in his last years?\n(i) (i) inflation\n(ii) (ii) military failure\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) notes, tax\n(ii) Java, Vietnam\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y204.3": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: The khanates, 1294–1405",
+  "questions": [
+   {
+    "q": "Outline two reasons for the success of Tamerlane.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Leadership\nArmy\nTerror\nPlunder\nRivals\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of Mongol rule on Russia.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tribute\nMoscow\nTrade\nChurch\nIsolation\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of Yuan rule after 1294.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Short reigns\nExams\nFactions\nPaper money\nFloods\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three places linked with the later khanates.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Dadu\nTabriz\nSarai\nSamarkand\nMoscow\nDelhi\nAnkara\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Tokhtamysh attacked Moscow in 1382.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kulikovo\nTribute\nPrestige\nDmitri\nControl\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Tamerlane invaded India in 1398.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Wealth\nWeakness\nFaith\nArmy\nRoute\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the battle of Ankara was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bayezid\nByzantium\nCivil war\nAnatolia\nPrestige\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why peasants suffered under the Ilkhans before Ghazan.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Taxes\nSoldiers\nIrrigation\nFlight\nOfficials\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Yuan brought back the civil service exams in 1315.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Officials\nScholars\nSupport\nQuotas\nTradition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Ghazan was the greatest of the later Mongol rulers.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: reform, Islam\nAgainst: Uzbeg, short reign\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Natural disasters brought down the Yuan dynasty.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: floods, plague\nAgainst: factions, money\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Tamerlane destroyed more than he created.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Delhi, Baghdad\nAgainst: Samarkand\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Golden Horde was the most successful of the khanates.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: length, tribute\nAgainst: troubles, 1395\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Disunity was the result of the size of the Mongol Empire.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: distance\nAgainst: family, religion\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Mongols were poor rulers but great soldiers.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tax, disputes\nAgainst: Ghazan, Uzbeg, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater impact on Persia?\n(i) (i) the rule of Ghazan\n(ii) (ii) the conquests of Tamerlane\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) recovery, Islam\n(ii) destruction, art\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to bring down the Yuan?\n(i) (i) weaknesses at court\n(ii) (ii) peasant revolt\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) factions, short reigns\n(ii) Red Turbans\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the more important ruler?\n(i) (i) Uzbeg\n(ii) (ii) Tokhtamysh\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) long strength\n(ii) reunion, defeat\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the greater victory for Tamerlane?\n(i) (i) the sack of Delhi\n(ii) (ii) the battle of Ankara\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) wealth\n(ii) Ottomans\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following caused more disunity among the khanates?\n(i) (i) religion\n(ii) (ii) rivalry over land and trade\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Islam, Buddhism\n(ii) Azerbaijan, Caucasus\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y204.4": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: The impact of the Mongols and contact between East and West",
+  "questions": [
+   {
+    "q": "Outline two features of the Pax Mongolica.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Safety\nPost\nPaiza\nTrade\nTravel\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the Mongols on Muslim lands.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Baghdad\nIrrigation\nConversion\nArt\nPersian\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which the Mongols were changed by the peoples they ruled.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Religion\nLanguage\nTowns\nLaw\nArt\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three goods carried on the Silk Road.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Silk\nSpices\nPorcelain\nHorses\nFurs\nSilver\nCarpets\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Ilkhans wanted an alliance with Europe.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mamluks\nSyria\nCrusaders\nTrade\nFailure\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Christian missions to China had limited success.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distance\nNumbers\nNestorians\nYuan fall\nLanguage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Persian influence was strong at the Yuan court.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Semu\nFinance\nMedicine\nAstronomy\nTrust\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why gunpowder spread to the west.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nEngineers\nTrade\nMuslims\nSieges\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why overland trade declined after about 1350.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Plague\nIlkhanate\nMing\nTamerlane\nWar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Mongols did more harm than good to the lands that they conquered.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Harm: cities, people\nGood: trade, unity\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Mongol peace has been exaggerated by historians.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: wars\nAgainst: travellers\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Muslim world was affected more than any other by the Mongols.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Baghdad, Persia\nAgainst: China, Russia\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Marco Polo is of limited use to historians of the Mongols.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: gaps, boasting\nAgainst: detail\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The spread of ideas was more important than the spread of goods in the years 1206 to 1405.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: gunpowder, medicine\nAgainst: silk, spices\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Mongols were changed by their subjects more than their subjects were changed by them.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: religion, towns\nAgainst: Russia, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following travellers is more useful to historians?\n(i) (i) William of Rubruck\n(ii) (ii) Marco Polo\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) report, honest\n(ii) range, book\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater effect on China?\n(i) (i) contact with Persia\n(ii) (ii) contact with Europe\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) science, officials\n(ii) few friars\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more important in the exchange between East and West?\n(i) (i) merchants\n(ii) (ii) missionaries\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) goods, routes\n(ii) reports, letters\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to encourage contact across Asia?\n(i) (i) Mongol tolerance\n(ii) (ii) Mongol communications\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) faiths\n(ii) yam, safety\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater importance for later history?\n(i) (i) the spread of gunpowder\n(ii) (ii) European interest in Asia\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) war\n(ii) exploration\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y206.1": {
   "name": "Spain 1469–1556: Isabella and Ferdinand: Government",
   "questions": [

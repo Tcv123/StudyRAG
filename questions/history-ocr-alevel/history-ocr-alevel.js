@@ -50904,6 +50904,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y204.1": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: Genghis Khan and the creation of the Mongol Empire, c.1167–1264",
+  "green": [
+   {
+    "q": "What was Genghis Khan's name before he took that title?",
+    "options": [
+     "Temujin",
+     "Jamukha",
+     "Ogodei",
+     "Yesugei"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was he recognised as ruler of all the Mongol tribes?",
+    "options": [
+     "1167",
+     "1227",
+     "1264",
+     "1206"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the great assembly of the Mongols called?",
+    "options": [
+     "Yam",
+     "Yasa",
+     "Kurultai",
+     "Tumen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the general name for the grasslands of Central Asia?",
+    "options": [
+     "The tundra",
+     "The steppe",
+     "The savannah",
+     "The delta"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a ger?",
+    "options": [
+     "A round felt tent",
+     "A small bronze coin",
+     "A type of war horse",
+     "A Mongol prince"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a tumen?",
+    "options": [
+     "A unit of 100 men",
+     "A wooden siege tower",
+     "A tax paid in horses",
+     "A unit of 10,000 men"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main weapon of a Mongol horseman?",
+    "options": [
+     "The longbow",
+     "The crossbow",
+     "The composite bow",
+     "The musket"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the yam?",
+    "options": [
+     "A book of laws",
+     "A system of post stations",
+     "A kind of sour milk",
+     "A yearly hunt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the greatest of the Mongol generals?",
+    "options": [
+     "Subedei",
+     "Kitbuqa",
+     "Toghrul",
+     "Jamukha"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which dynasty ruled northern China when the Mongols invaded in 1211?",
+    "options": [
+     "Song",
+     "Tang",
+     "Ming",
+     "Jin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which city did Genghis take in 1215?",
+    "options": [
+     "Hangzhou, on the coast",
+     "Baghdad, on the Tigris",
+     "Zhongdu, near modern Beijing",
+     "Kiev, on the Dnieper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which empire was destroyed between 1219 and 1221?",
+    "options": [
+     "Byzantium",
+     "Khwarazm",
+     "Ghana",
+     "Vijayanagar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who followed Genghis as Great Khan?",
+    "options": [
+     "Ogodei",
+     "Tolui",
+     "Jochi",
+     "Chagatai"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Genghis die?",
+    "options": [
+     "1206",
+     "1241",
+     "1259",
+     "1227"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which city did Ogodei make his capital?",
+    "options": [
+     "Samarkand",
+     "Dadu",
+     "Karakorum",
+     "Sarai"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the invasion of Russia and Eastern Europe from 1236?",
+    "options": [
+     "Hulegu",
+     "Batu",
+     "Kublai",
+     "Berke"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which battle in April 1241 was won in Hungary?",
+    "options": [
+     "Mohi",
+     "Ain Jalut",
+     "Kalka",
+     "Liegnitz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city fell to Hulegu in 1258?",
+    "options": [
+     "Cairo",
+     "Damascus",
+     "Constantinople",
+     "Baghdad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who defeated the Mongols at Ain Jalut in 1260?",
+    "options": [
+     "The Franks",
+     "The Ottomans",
+     "The Mamluks",
+     "The Song"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which brother fought Khubilai for the throne until 1264?",
+    "options": [
+     "Hulegu",
+     "Ariq Boke",
+     "Mongke",
+     "Berke"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the steppe tribes live?",
+    "options": [
+     "They moved with their herds between pastures and depended on the horse",
+     "They farmed rice in river valleys and lived in large walled cities",
+     "They fished along the coast and sold their catch to Chinese ships",
+     "They mined silver in the hills and paid others to fight their wars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were the tribes often at war?",
+    "options": [
+     "They were paid by the Pope to attack one another",
+     "They disagreed about the teachings of the Buddha",
+     "They each wished to be the first to conquer Japan",
+     "They competed for pasture, animals, wives and revenge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did steppe peoples depend on settled lands?",
+    "options": [
+     "They needed horses, milk and wool, by trade, purchase or gift",
+     "They needed soldiers, bows and arrows, which they could not make",
+     "They needed grain, metal and cloth, by trade, tribute or raiding",
+     "They needed winter homes, which were rented from Chinese farmers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Temujin's early life shape him?",
+    "options": [
+     "His father was a Chinese official, so he valued books and learning above war",
+     "His father was murdered and his family abandoned, so he valued loyalty above birth",
+     "He grew up as a prince in Karakorum, so he expected to rule from the start",
+     "He was brought up as a monk, so he wished to bring peace to all the tribes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did he rise to power?",
+    "options": [
+     "He made and broke alliances, defeated rivals and rewarded talent",
+     "He inherited a large kingdom, married an empress and bought an army",
+     "He was chosen by the Chinese emperor and given ten thousand soldiers",
+     "He led a peaceful movement and won the votes of the smaller tribes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did he break the power of the old tribes?",
+    "options": [
+     "He sent their men to China and replaced them with hired Turks",
+     "He made each tribe choose a new name and a new home every year",
+     "He gave each chief a province and allowed him to make his own laws",
+     "He mixed their men in new units of ten, a hundred and a thousand"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was promoted in the Mongol army?",
+    "options": [
+     "Only members of the family of Genghis Khan",
+     "Only those who had been born in Karakorum",
+     "Men of ability and loyalty, whatever their birth",
+     "Men who had paid the khan with gold or silk"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Yasa?",
+    "options": [
+     "The silver badge carried by a royal messenger",
+     "The body of laws and orders linked with Genghis Khan",
+     "The tent in which the Great Khan was crowned",
+     "The tax that was paid by Chinese merchants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Genghis attack Khwarazm?",
+    "options": [
+     "Its ruler had killed Mongol merchants and envoys",
+     "Its ruler had refused to become a Buddhist monk",
+     "Its ruler had captured Karakorum and burned it",
+     "Its ruler had promised his daughter to the Jin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the feigned retreat work?",
+    "options": [
+     "Riders hid in the hills, waited for night and then burned the camp",
+     "Riders gave up their horses, dug trenches and then waited for siege",
+     "Riders asked for a truce, sent hostages and then poisoned the wells",
+     "Riders pretended to flee, drew the enemy out and then turned on them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Mongols use terror?",
+    "options": [
+     "To punish their own soldiers for running from battle",
+     "To please the priests, who had asked for sacrifices",
+     "To persuade other cities to surrender without a fight",
+     "To prevent trade between the Muslims and China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Mongols learn to take walled cities?",
+    "options": [
+     "They trained their horses to climb walls by night",
+     "They used Chinese and Persian engineers with siege machines",
+     "They paid the Venetians to dig tunnels under gates",
+     "They refused to attack them and waited for peace"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What made Mongol armies move so quickly?",
+    "options": [
+     "Each man had several horses and carried little",
+     "Each man rode in a cart pulled by six oxen",
+     "Each man had a boat for use on the rivers",
+     "Each man was fed by farms along the route"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Mongols leave Hungary in 1242?",
+    "options": [
+     "The Pope had defeated them, and they had promised never to return",
+     "The Danube had flooded, and their entire army had been drowned",
+     "The Germans had paid them, and they had accepted the Christian faith",
+     "The Great Khan Ogodei had died, and pasture may have been short"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What strengths did Mongol rule have?",
+    "options": [
+     "A single language, free schools and an elected council",
+     "A strong navy, low taxes and a written constitution",
+     "Religious tolerance, protected trade and good communications",
+     "A settled court, a state church and a class of judges"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What weaknesses did it have?",
+    "options": [
+     "No army of its own, few horses and a fear of open country",
+     "No clear rule of succession, heavy demands and great destruction",
+     "No laws of any kind, no taxes and no contact with traders",
+     "No interest in conquest, poor generals and a lack of allies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Karakorum important?",
+    "options": [
+     "It became a centre for tribute, craftsmen, envoys and trade",
+     "It was the birthplace of Genghis and the site of his tomb",
+     "It was a port that joined the empire with the Indian Ocean",
+     "It was the only Chinese city that the Mongols did not burn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Mongke do as Great Khan (1251 to 1259)?",
+    "options": [
+     "He ended all wars and divided the empire among the sons of his generals",
+     "He moved the capital to Baghdad and accepted the religion of Islam",
+     "He lost most of China and was removed from power by his own mother",
+     "He tightened government and sent brothers to attack China and the Middle East"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Ain Jalut important?",
+    "options": [
+     "It gave the Mongols control of Egypt and of the trade of the Red Sea",
+     "It led to the death of Hulegu and to the end of Mongol rule in Persia",
+     "It ended the idea that the Mongols could not be beaten and saved Egypt",
+     "It brought the crusaders back to Jerusalem and destroyed the Mamluks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Berke and Hulegu go to war?",
+    "options": [
+     "Berke was a Christian angered by Kiev, and both claimed the throne of Hungary",
+     "Berke was a Muslim angered by Baghdad, and both claimed the lands of the Caucasus",
+     "Berke had supported the Song, and Hulegu had been sent to punish him for it",
+     "Berke had killed Mongke, and Hulegu wished to take revenge for his brother"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main reason for Mongol success?",
+    "options": [
+     "Mobility and discipline under outstanding leaders, against enemies who were often divided",
+     "Superior numbers, since the Mongol armies had always been larger than those of their enemies",
+     "Gunpowder weapons, since no other army in Asia had known of them until the year 1264",
+     "Good fortune, since plague had already killed the armies of China, Persia and of Russia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the empire the achievement of Genghis Khan alone?",
+    "options": [
+     "He did everything, since no land at all was added to the empire after his death in 1227",
+     "He did little, since the tribes had been united and China had been conquered by his father",
+     "He did nothing, since he was a figure of legend invented by the court of Khubilai Khan",
+     "He created the unity, army and aims, but much of the conquest was done by his successors"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Mongols expand?",
+    "options": [
+     "They had been driven from their homes by the Chinese and needed somewhere to live",
+     "They wished to spread one religion and to destroy each of the others that they met",
+     "Need, revenge, ambition and a belief in a divine right to rule all combined",
+     "They had been hired by merchants to open a road between Venice and the Pacific Ocean"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the destruction caused by the Mongols be judged?",
+    "options": [
+     "It was invented by later writers, since the Mongols had never destroyed a city",
+     "It was terrible in some regions, though numbers in the chronicles are often exaggerated",
+     "It was the same everywhere, since no region had ever recovered from an attack",
+     "It was limited to China, since other peoples had joined the empire by choice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the fall of Baghdad in 1258 a turning point?",
+    "options": [
+     "It ended the Abbasid caliphate there and shocked Muslims, though Baghdad's power had long been fading",
+     "It had no importance, since the city had been empty since the first of the Mongol attacks in 1220",
+     "It ended Islam in the Middle East, since no Muslim state had survived it for more than a year or two",
+     "It ended the Mongol Empire, since the army had been destroyed by the plague within the walls"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Mongols not conquer Europe?",
+    "options": [
+     "They had been beaten in every battle by knights, and had lost their best generals in Poland",
+     "They had never intended to go there, and had entered Hungary only because they were lost",
+     "They had been converted by the Pope, and had agreed to protect the kingdoms of the West",
+     "Succession politics, distance and limited pasture turned them away more than any defeat did"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was Subedei?",
+    "options": [
+     "He was a minor officer, and his victories had been won by the sons of Genghis Khan",
+     "He was a Chinese engineer, and his only work had been the building of siege machines",
+     "He planned and led many of the greatest campaigns, which shows the value of promotion by merit",
+     "He was a rival of Genghis, and he had spent his life in fighting against the empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main cause of disunity by 1264?",
+    "options": [
+     "The strength of the Song, who had sent agents to each of the khanates to stir up trouble",
+     "The lack of an agreed succession in a family whose branches had their own lands and interests",
+     "The spread of Buddhism, which had been forbidden by the Yasa but accepted by all the khans",
+     "The poverty of the empire, which had led the khans to sell their lands to the merchants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the empire still exist as one state in 1264?",
+    "options": [
+     "In name it did, but Khubilai's authority over the western khanates was already limited",
+     "It did, since each of the khans had come to Dadu every year to receive his orders",
+     "It did not, since the title of Great Khan had been abolished on the death of Mongke",
+     "It did not, since the whole of it had been conquered by the Mamluks after Ain Jalut"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the years c.1167 to 1264 is best supported?",
+    "options": [
+     "Trade and diplomacy built a small empire, but natural disasters soon destroyed it",
+     "Religion and learning built a lasting state, but foreign invasion soon conquered it",
+     "Accident and luck built a loose alliance, but its members soon returned to farming",
+     "War and discipline built the largest land empire yet seen, but family rivalry soon divided it"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y204.2": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: The reign of Khubilai Khan, 1264–94",
+  "green": [
+   {
+    "q": "Who was Khubilai's grandfather?",
+    "options": [
+     "Ogodei",
+     "Genghis Khan",
+     "Batu",
+     "Subedei"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Chinese dynasty did Khubilai found?",
+    "options": [
+     "Yuan",
+     "Song",
+     "Ming",
+     "Tang"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did he give his dynasty that name?",
+    "options": [
+     "1206",
+     "1260",
+     "1294",
+     "1271"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which dynasty ruled southern China until he conquered it?",
+    "options": [
+     "Jin",
+     "Han",
+     "Song",
+     "Liao"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was that conquest completed?",
+    "options": [
+     "1264",
+     "1279",
+     "1294",
+     "1258"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which twin cities on the Han River were besieged from 1268 to 1273?",
+    "options": [
+     "Xiangyang and Fancheng",
+     "Hangzhou and Suzhou",
+     "Kaifeng and Luoyang",
+     "Dadu and Shangdu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which capital did he build on the site of modern Beijing?",
+    "options": [
+     "Karakorum",
+     "Hangzhou",
+     "Nanjing",
+     "Dadu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Shangdu?",
+    "options": [
+     "His largest port",
+     "His silver mine",
+     "His summer capital",
+     "His father's tomb"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "By what name is Shangdu known in English poetry?",
+    "options": [
+     "Cathay",
+     "Xanadu",
+     "Avalon",
+     "Samarkand"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which waterway did he extend to bring grain to the north?",
+    "options": [
+     "The Grand Canal",
+     "The Yangzi River",
+     "The Red River",
+     "The Suez Canal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which form of money did he use widely?",
+    "options": [
+     "Gold coins",
+     "Cowrie shells",
+     "Bars of salt",
+     "Paper notes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did he try to invade in 1274 and 1281?",
+    "options": [
+     "India",
+     "Russia",
+     "Japan",
+     "Egypt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What helped to destroy his fleets there?",
+    "options": [
+     "Fire ships",
+     "Storms",
+     "An earthquake",
+     "Whales"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which island did he attack in 1292 to 1293?",
+    "options": [
+     "Java",
+     "Ceylon",
+     "Taiwan",
+     "Borneo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Tibetan monk became his religious adviser?",
+    "options": [
+     "The Dalai Lama",
+     "Xuanzang",
+     "Marpa",
+     "Phagspa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people formed the highest class under his rule?",
+    "options": [
+     "The northern Chinese",
+     "The southern Chinese",
+     "The Mongols",
+     "The Koreans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the semu?",
+    "options": [
+     "Soldiers from the conquered lands of the south",
+     "Central and western Asians used as officials",
+     "Monks who followed the teachings of the Dao",
+     "Peasants who worked on the Grand Canal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was his influential wife?",
+    "options": [
+     "Chabi",
+     "Borte",
+     "Toregene",
+     "Sorghaghtani"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which rival from the house of Ogodei fought him in Central Asia?",
+    "options": [
+     "Ariq Boke",
+     "Berke",
+     "Hulegu",
+     "Qaidu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which European wrote about his court?",
+    "options": [
+     "John of Plano Carpini",
+     "Ibn Battuta",
+     "Marco Polo",
+     "Vasco da Gama"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Khubilai become Great Khan?",
+    "options": [
+     "He was named as heir by Genghis and was accepted by every one of the khanates at once",
+     "He was proclaimed by his own supporters and beat his brother Ariq Boke in a civil war",
+     "He was elected by the people of China and was crowned in Karakorum by Tibetan monks",
+     "He bought the title from Hulegu and was given the army that had captured Baghdad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was he criticised by some Mongols?",
+    "options": [
+     "They thought that he had become too Chinese and settled",
+     "They thought that he had refused to fight any more wars",
+     "They thought that he had given China to his brother Hulegu",
+     "They thought that he had banned the use of the horse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he take a Chinese dynastic name?",
+    "options": [
+     "To hide from the Chinese the fact that he was born a Mongol prince",
+     "To please the Song, who had agreed to share the throne with him",
+     "To end the title of Great Khan, which he had promised to give up",
+     "To present himself as a lawful emperor who held the Mandate of Heaven"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Song harder to conquer than the steppe?",
+    "options": [
+     "It had deserts, few towns, no roads and a small nomadic people",
+     "It had an alliance with Japan, which had sent it a great army",
+     "It had walled cities, rivers, a navy and a very large population",
+     "It had captured the Mongol horses and had learned to ride them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did he win the war against the Song?",
+    "options": [
+     "He waited for famine, used hired Japanese soldiers and killed all who surrendered",
+     "He built a navy, used foreign siege engineers and treated those who surrendered well",
+     "He attacked in winter, used elephants and moved the whole population to the north",
+     "He married the Song empress, used no soldiers and paid the generals to go home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was central government organised?",
+    "options": [
+     "On Chinese lines, with a Secretariat, a Privy Council and a Censorate",
+     "On Persian lines, with a vizier, a chief judge and a council of tribes",
+     "On Mongol lines, with a yearly assembly at which all laws were made",
+     "On Roman lines, with two consuls, a senate and provincial governors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were the provinces controlled?",
+    "options": [
+     "By Chinese princes who had been left in their old posts",
+     "By Buddhist abbots who paid a fixed sum each year",
+     "By elected councils of merchants and of landowners",
+     "By branch secretariats and by Mongol or semu overseers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did he not restore the civil service exams?",
+    "options": [
+     "He had never heard of them and no one at his court had dared to tell him",
+     "He had promised the scholars that they would never have to work again",
+     "He did not wish to depend on Chinese scholars trained in Confucian ideas",
+     "He thought that they were too easy and wished to make them harder"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did he help farming?",
+    "options": [
+     "He turned the fields into pasture and gave them to the Mongol horsemen",
+     "He set up an office for agriculture, village associations and grain stores",
+     "He ended all land taxes and allowed farmers to move wherever they liked",
+     "He sent the farmers to Mongolia and used soldiers to harvest the crops"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he extend the Grand Canal?",
+    "options": [
+     "Dadu needed rice from the south to feed its people",
+     "Shangdu needed water from the south to fill its lakes",
+     "Japan could be attacked more easily from the canal",
+     "Merchants had refused to use the roads to Karakorum"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the danger of paper money?",
+    "options": [
+     "It could be used only by foreign merchants",
+     "It wore out in one day and had to be replaced",
+     "No one but the khan was allowed to own any",
+     "Too much was printed, and its value fell"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Ahmad?",
+    "options": [
+     "A general, praised for taking Japan, who was made a prince in 1281",
+     "A Persian doctor who had cured the khan and was given a province",
+     "A finance minister, hated for raising revenue, who was murdered in 1282",
+     "A Song admiral who had changed sides and was put to death in 1279"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did he treat different religions?",
+    "options": [
+     "He banned them all, except for the worship of the Mongol sky god",
+     "He protected them and used their leaders, while favouring Tibetan Buddhism",
+     "He forced everyone to become Christian, as his mother had wished",
+     "He took no interest in them and left the matter to his ministers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he act against the Daoists?",
+    "options": [
+     "They had quarrelled with the Buddhists and had taken over their temples",
+     "They had supported the Song and had led the defence of Hangzhou",
+     "They had refused to pay for the canal and had destroyed its banks",
+     "They had tried to convert him and had insulted Genghis Khan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did he do for culture?",
+    "options": [
+     "He burned plays and paintings and closed the porcelain works",
+     "He allowed only Mongol songs and banned books in Chinese",
+     "He sent all artists to Persia and replaced them with soldiers",
+     "He was a patron of drama, painting, crafts and a new script"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the purpose of the Phagspa script?",
+    "options": [
+     "To hide the khan's orders from his Chinese ministers",
+     "To print the paper money used in the south of China",
+     "To write all the languages of the empire in one alphabet",
+     "To teach the Mongols how to read the Persian laws"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the invasions of Japan fail?",
+    "options": [
+     "Lack of food, a mutiny by the Mongols and a deep winter snow",
+     "Samurai resistance, coastal defences, poor ships and storms",
+     "The death of Khubilai, a plague and the loss of the Grand Canal",
+     "A Song fleet, a Japanese attack on Korea and a volcanic eruption"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did campaigns in South East Asia bring little gain?",
+    "options": [
+     "Heat, disease, jungle and guerrilla resistance wore his armies down",
+     "The rulers had larger cavalry forces and defeated him in open battle",
+     "The people had already left, and there was no one from whom to take tribute",
+     "The armies refused to fight, because the lands were holy to Buddhists"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How strong was his authority over the other khanates?",
+    "options": [
+     "All of them obeyed him, and each khan was chosen by him in Dadu",
+     "None of them had heard of him, and they were at war with China",
+     "The Golden Horde was ruled by his son, and the others paid him tax",
+     "The Ilkhanate accepted his title, but the others were in practice independent"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What problems marked his last years?",
+    "options": [
+     "A successful revolt, exile and the loss of Dadu",
+     "A new religion, a civil war and the return of the Song",
+     "Grief, illness, costly failures and rising prices",
+     "A Japanese invasion, a famine and the end of the canal"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Khubilai more a Chinese emperor than a Mongol khan?",
+    "options": [
+     "He was wholly Chinese, since he had given up his Mongol name, dress, army and hunting",
+     "He ruled through both roles, and had to satisfy two very different audiences",
+     "He was wholly Mongol, since he had never lived in China or used any Chinese official",
+     "He was neither, since he had been brought up in Persia and had governed as a caliph"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was his greatest achievement?",
+    "options": [
+     "The reunion of China under one ruler, which has lasted in most periods since",
+     "The conquest of Japan, which had brought great wealth to the Yuan treasury",
+     "The reform of paper money, which had kept prices steady for a hundred years",
+     "The union of the khanates, which had been governed from Dadu until 1405"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How successful were his economic policies?",
+    "options": [
+     "They failed at once, since trade had stopped and the Grand Canal had never been finished",
+     "They were a complete success, since taxes had been ended and prices had gone on falling",
+     "They cannot be judged, since he had left the economy to the merchants of Venice",
+     "Farming, trade and transport gained at first, but war and overspending led to inflation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did military failure overseas matter so much?",
+    "options": [
+     "It led to the loss of northern China, which was occupied by Japan until 1294",
+     "It ended the use of cavalry, which had been the main part of the Mongol army",
+     "It cost huge sums and damaged the image of Mongol power, which rested on success",
+     "It did not matter at all, since news of it had been kept from everyone in China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How fair was the four-class system?",
+    "options": [
+     "It was completely fair, since each of the classes had the same taxes, laws and posts",
+     "It gave Mongols and semu clear advantages, though practice was less rigid than theory",
+     "It was the work of the Song, and Khubilai had abolished it in the first year of his reign",
+     "It applied only to monks, and had no effect on government, on taxation or on justice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How tolerant was Khubilai in religion?",
+    "options": [
+     "Broadly tolerant for practical reasons, though he could be harsh when order or loyalty was in doubt",
+     "Entirely intolerant, since he had destroyed all of the temples and mosques in northern China",
+     "Entirely tolerant, since he had never interfered in any religious question during his long reign",
+     "Tolerant only to Christians, since his mother had been one and had ruled the empire with him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far had the Mongol Empire broken up by 1294?",
+    "options": [
+     "It was still one state, since all four khans had been removed and replaced by governors",
+     "It had vanished, since each of the khanates had been conquered by its neighbours",
+     "It had been divided in two, since the Song had won back all of the land in the east",
+     "Four separate states shared a family and some trade, but not a common government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should Marco Polo's account of Khubilai be used?",
+    "options": [
+     "It is completely reliable, since it was written in Chinese by the khan's own secretary at Dadu",
+     "It is worthless, since it does not describe the court, the money, the canal or any of the cities",
+     "It gives valuable detail, but was written to impress and does not mention some things we would expect",
+     "It is hostile, since Marco had been put in prison by the khan for seventeen years and more"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Chinese scholars resent his rule?",
+    "options": [
+     "They were made to serve in the army and to fight against the Japanese",
+     "They lost their usual path to office and were placed below foreigners",
+     "They were forbidden to own land, to marry or to write in Chinese",
+     "They were sent to Persia and were replaced by scholars from Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on Khubilai Khan is best supported?",
+    "options": [
+     "A gifted ruler of China whose ambitions abroad and spending at home weakened what he had built",
+     "A cruel conqueror of China who had taken no interest in government and left it in ruins",
+     "A peaceful scholar who had given up war and left his armies to his brothers and cousins",
+     "A weak ruler of the Mongols who had been controlled by the Song and by his ministers"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y204.3": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: The khanates, 1294–1405",
+  "green": [
+   {
+    "q": "Which khanate ruled Persia and Iraq?",
+    "options": [
+     "The Golden Horde",
+     "The Chagatai Khanate",
+     "The Ilkhanate",
+     "The Yuan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which khanate ruled the Russian steppe?",
+    "options": [
+     "The Ilkhanate",
+     "The Golden Horde",
+     "The Chagatai Khanate",
+     "The Yuan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which khanate lay in Central Asia?",
+    "options": [
+     "The Chagatai Khanate",
+     "The Golden Horde",
+     "The Ilkhanate",
+     "The White Lotus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became Ilkhan in 1295 and converted to Islam?",
+    "options": [
+     "Uzbeg",
+     "Tokhtamysh",
+     "Hulegu",
+     "Ghazan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which historian served as his minister?",
+    "options": [
+     "Juvaini",
+     "Ibn Khaldun",
+     "Rashid al-Din",
+     "Marco Polo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which khan made Islam the religion of the Golden Horde?",
+    "options": [
+     "Batu",
+     "Uzbeg",
+     "Berke",
+     "Mamai"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the capital of the Golden Horde?",
+    "options": [
+     "Sarai",
+     "Tabriz",
+     "Dadu",
+     "Samarkand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a main capital of the Ilkhanate?",
+    "options": [
+     "Sarai",
+     "Karakorum",
+     "Delhi",
+     "Tabriz"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the last effective Ilkhan, who died in 1335?",
+    "options": [
+     "Ghazan",
+     "Oljeitu",
+     "Abu Sa'id",
+     "Arghun"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which dynasty replaced the Yuan in 1368?",
+    "options": [
+     "Song",
+     "Ming",
+     "Qing",
+     "Jin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which peasant rising helped to bring down the Yuan?",
+    "options": [
+     "The Red Turbans",
+     "The Boxers",
+     "The White Horse Rising",
+     "The Yellow Turbans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first Ming emperor?",
+    "options": [
+     "Khubilai",
+     "Toghon Temur",
+     "Wen Tianxiang",
+     "Zhu Yuanzhang"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which battle of 1380 did Moscow's prince defeat Mamai?",
+    "options": [
+     "Kalka",
+     "Mohi",
+     "Kulikovo",
+     "Ankara"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which khan burned Moscow in 1382?",
+    "options": [
+     "Tamerlane",
+     "Tokhtamysh",
+     "Uzbeg",
+     "Batu"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Tamerlane's capital?",
+    "options": [
+     "Samarkand",
+     "Baghdad",
+     "Tabriz",
+     "Sarai"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the name Tamerlane mean?",
+    "options": [
+     "Timur the Great",
+     "Lord of the East",
+     "Son of the Khan",
+     "Timur the Lame"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Indian city did Tamerlane sack in 1398?",
+    "options": [
+     "Agra",
+     "Calicut",
+     "Delhi",
+     "Lahore"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which sultan did he capture at Ankara in 1402?",
+    "options": [
+     "Mehmed II",
+     "Bayezid I",
+     "Murad I",
+     "Saladin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Syrian city was sacked in 1401?",
+    "options": [
+     "Damascus",
+     "Antioch",
+     "Acre",
+     "Palmyra"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Tamerlane die?",
+    "options": [
+     "1380",
+     "1398",
+     "1335",
+     "1405"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Ghazan become a Muslim?",
+    "options": [
+     "The Yuan emperor had ordered it, and it won him a large army from China",
+     "The Pope had refused to help him, and it won him an alliance with Egypt",
+     "Most of his subjects were Muslims, and it won him support for the throne",
+     "His wife was a Mamluk, and it ended the war that he was fighting in Syria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Ghazan's reforms try to do?",
+    "options": [
+     "End farming, raise more taxes, close mints and give power to the generals",
+     "Restore farming, fix taxes, standardise coins and curb corrupt officials",
+     "Bring back the old religion, move the capital to China and end the use of law",
+     "Divide Persia among his sons, free the peasants and stop paying the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were reforms needed in Persia?",
+    "options": [
+     "Heavy, irregular taxes had driven peasants from the land",
+     "Farmers had grown rich and refused to serve in the army",
+     "Trade had stopped because the Yuan had closed the roads",
+     "The Mamluks had occupied the country and taken the grain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Ilkhanate collapse after 1335?",
+    "options": [
+     "The last khan gave his throne to the Mamluks, and left for China",
+     "Tamerlane killed the last khan, and made himself the new Ilkhan",
+     "The Ming conquered it, and replaced the khan with a governor",
+     "The last khan left no heir, and rival families divided the land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Uzbeg achieve (1313 to 1341)?",
+    "options": [
+     "A short, weak reign with the loss of Sarai to the princes of Moscow",
+     "A union with the Ilkhanate and with the Yuan under a single khan",
+     "A long, strong reign with wide trade and Islam as the state religion",
+     "The conquest of Egypt and an alliance with the Pope against Islam"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Golden Horde control the Russian princes?",
+    "options": [
+     "It lived among them in their towns and forced them to accept Islam",
+     "It gave them their titles, took tribute and set them against each other",
+     "It replaced them with Mongol governors who ruled from Moscow itself",
+     "It held elections and let the people choose which prince should rule"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Moscow gain from Mongol rule?",
+    "options": [
+     "Its princes collected tribute for the khan and grew rich and favoured",
+     "Its princes refused to pay tribute and were left alone by the khan",
+     "Its princes married the khan's daughters and became khans in turn",
+     "Its princes moved to Sarai and controlled the army of the Horde"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What role did Islam play in the western khanates?",
+    "options": [
+     "It joined all four of the khanates again under a single great khan",
+     "It was forced on every subject and led to a revolt by the Mongols",
+     "It was forbidden by the khans and practised only by merchants",
+     "It joined rulers to their subjects but divided them from the Yuan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What problems weakened the Yuan after 1294?",
+    "options": [
+     "Long reigns, stable prices, good harvests and foreign trade",
+     "War with Persia, the loss of the canal and a lack of soldiers",
+     "Short reigns, court plots, inflation, floods and famine",
+     "Attacks by Japan, the rise of Islam and the end of paper money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were Chinese peasants ready to rebel by the 1350s?",
+    "options": [
+     "High wages, low taxes, free land and a dislike of the Red Turbans",
+     "Hunger, plague, forced labour on the Yellow River and hatred of foreign rule",
+     "The closing of temples, the loss of the exams and the return of the Song",
+     "The burning of Dadu, the end of the canal and the arrival of Tamerlane"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to the Yuan court in 1368?",
+    "options": [
+     "It fled to Mongolia, where it continued as the Northern Yuan",
+     "It surrendered to the Ming and was allowed to stay in Dadu",
+     "It moved to Persia and joined together with the Ilkhanate",
+     "It was destroyed by plague, and no member of it survived"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Great Troubles of the Golden Horde?",
+    "options": [
+     "Twenty years of war against the Yuan from about 1294",
+     "A plague that had killed most of the Russians in 1238",
+     "A revolt of the Mamluks against their ruler in 1260",
+     "Twenty years of rapid changes of khan from about 1359"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Tokhtamysh rise to power?",
+    "options": [
+     "With the help of Moscow, he drove Tamerlane from Persia",
+     "With the help of the Ming, he became Great Khan in Dadu",
+     "With the help of Tamerlane, he reunited the Golden Horde",
+     "With the help of the Pope, he became ruler of Hungary"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Tokhtamysh and Tamerlane become enemies?",
+    "options": [
+     "Tokhtamysh refused to become a Muslim and burned Tamerlane's new mosque",
+     "Tokhtamysh attacked lands in Persia and Central Asia that Tamerlane claimed",
+     "Tamerlane had supported Moscow and had sent an army to Kulikovo in 1380",
+     "Tamerlane had stolen the title of khan and had been crowned king in Sarai"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of Tamerlane's attack on the Golden Horde in 1395?",
+    "options": [
+     "Sarai was sacked, its trade was ruined and the khanate began to break up",
+     "Sarai was captured, and it became the capital of Tamerlane's empire",
+     "Moscow was captured, and the princes agreed to pay tribute to Persia",
+     "Tokhtamysh was victorious, and he took control of the city of Samarkand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Tamerlane not call himself khan?",
+    "options": [
+     "He wished to be known as caliph, and so gave up all other titles and names",
+     "He had promised the Ming that he would obey them, and had sworn an oath to them",
+     "He was a Christian, and the title could be held only by those who were Muslims",
+     "He was not descended from Genghis, and so ruled in the name of a puppet khan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Tamerlane keep his armies loyal?",
+    "options": [
+     "Peace and high pay let them live at home with their families",
+     "Each soldier was promised a farm in China after five years",
+     "Constant campaigns gave them plunder and kept rivals busy",
+     "He shared power with his generals in an elected council"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did he treat cities that resisted?",
+    "options": [
+     "With mercy, since he wished to be seen as a just and gentle ruler",
+     "With massacre and towers of skulls, though craftsmen were often spared",
+     "With heavy fines, which were used to build new walls and markets",
+     "With exile, since all of the people were moved to live in China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did he do for Samarkand?",
+    "options": [
+     "He filled it with fine buildings, scholars and craftsmen",
+     "He destroyed it and built a new capital in Persia",
+     "He left it as a small village and lived only in tents",
+     "He gave it to the Ottomans in return for peace"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did his empire not last?",
+    "options": [
+     "It rested on trade with Europe, and Venice had closed the ports to his ships",
+     "It was conquered by the Ming, whose army had followed him home to Samarkand",
+     "It was destroyed by Bayezid, who had escaped and had raised a new army",
+     "It rested on his personal leadership, and his heirs fought for the succession"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main reason for the decline of the khanates?",
+    "options": [
+     "Attacks from outside destroyed them, since none of them had faced any problems at home",
+     "The spread of Islam destroyed them, since it had forbidden Muslims to serve in an army",
+     "Disputes over the succession weakened them, and plague, taxes and revolt then did the rest",
+     "The loss of the horse destroyed them, since disease had killed most of the herds by 1300"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did Ghazan succeed?",
+    "options": [
+     "His reforms failed at once, since he had been overthrown by his ministers in the first year of the new reign",
+     "His reforms brought some recovery and closer ties with Persian society, but they did not outlive the dynasty for long",
+     "His reforms were a complete success, since the Ilkhanate had remained strong and united until the year 1405",
+     "He made no reforms, since the records of Rashid al-Din had been invented by writers at the Ottoman court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the effect of Mongol rule on Russia be judged?",
+    "options": [
+     "It brought heavy tribute and isolation in some ways, but also helped Moscow to rise above its rivals",
+     "It brought nothing but peace and wealth, since the princes had been free to rule as they wished",
+     "It had no effect, since the Mongols had left the country in 1242 and had never come back again",
+     "It made Russia a Muslim country, since each of the princes had been forced to accept the religion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Yuan fall earlier than other foreign dynasties in China?",
+    "options": [
+     "They had adopted Chinese ways so completely that their own armies refused to fight for them",
+     "They had lost a war with Japan, which had placed a ruler of its own on the throne in Dadu",
+     "They had moved the capital to Samarkand, and had left China without any form of government",
+     "They never fully won over the Chinese elite, and faced disaster and faction at the same time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Tamerlane a second Genghis Khan?",
+    "options": [
+     "He surpassed him, since his empire had been larger and had lasted for another two centuries",
+     "He was nothing like him, since he had been a peaceful trader who had avoided all battles",
+     "He matched him as a commander, but built no lasting system or agreed succession",
+     "He was his grandson, and had followed the same laws, the same religion and the same plans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Tamerlane affect the balance of power in the Middle East?",
+    "options": [
+     "He destroyed Byzantium and gave its capital to the Ottomans, who were his allies",
+     "He gave Byzantium fifty more years by crushing Bayezid, and damaged Mamluk Syria",
+     "He joined Persia to Egypt under one ruler, and so ended the wars between them",
+     "He had no effect upon it, since he had fought only in China and in Mongolia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did conversion to Islam strengthen the khanates?",
+    "options": [
+     "It brought rulers closer to their subjects, but gave no answer to disputes over the throne",
+     "It destroyed them, since the Mongol armies had left their khans as soon as they converted",
+     "It ended all of their problems, since Muslim law had set out a clear rule of succession",
+     "It made no difference, since none of the subjects of the khans had been Muslims before"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the plague in the decline of the Mongols?",
+    "options": [
+     "It was the only cause, since the khanates had been peaceful and rich until the year 1346",
+     "It had no part in it, since the disease had affected only the countries of western Europe",
+     "It helped the Mongols, since their enemies had died and they themselves had been immune",
+     "It cut population, trade and tax, and so made existing political weaknesses much worse"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the khanates still have in common after 1294?",
+    "options": [
+     "A single army, a single tax and a single capital at Karakorum",
+     "A shared religion, a shared language and a shared code of coins",
+     "Descent from Genghis, similar methods of rule and links of trade",
+     "Nothing, since they had stopped all contact with one another"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on the khanates in the years 1294 to 1405 is best supported?",
+    "options": [
+     "They refused to adapt, and so were driven back to the steppe within a few years of 1294",
+     "They adapted to the lands they ruled, but in doing so grew apart and lost their strength",
+     "They joined together again, and reached their greatest size in the reign of Tokhtamysh",
+     "They gave up their lands by choice, and became traders in the towns along the Silk Road"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y204.4": {
+  "name": "Genghis Khan and the Mongols c.1167–1405: The impact of the Mongols and contact between East and West",
+  "green": [
+   {
+    "q": "What does the term Pax Mongolica mean?",
+    "options": [
+     "The Mongol law that banned the use of weapons",
+     "The treaty that ended the war against the Song",
+     "The tax paid by merchants on the Silk Road",
+     "The Mongol peace, when travel across Asia was safer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Silk Road?",
+    "options": [
+     "A canal from Dadu to Hangzhou",
+     "A single paved road built by Rome",
+     "A network of trade routes across Asia",
+     "A sea route from Venice to Japan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a paiza?",
+    "options": [
+     "A bag used for carrying silk",
+     "A tablet that gave its holder safe passage",
+     "A Persian coin made of silver",
+     "A guard who rode with caravans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "From which city did Marco Polo come?",
+    "options": [
+     "Venice",
+     "Genoa",
+     "Paris",
+     "Lisbon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote down his story?",
+    "options": [
+     "Rashid al-Din",
+     "John of Plano Carpini",
+     "William of Rubruck",
+     "Rustichello of Pisa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which friar reached the Mongol court in 1246 with a letter from the Pope?",
+    "options": [
+     "William of Rubruck",
+     "John of Montecorvino",
+     "John of Plano Carpini",
+     "Odoric"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which friar visited Mongke at Karakorum in 1254?",
+    "options": [
+     "John of Plano Carpini",
+     "William of Rubruck",
+     "John of Montecorvino",
+     "Francis of Assisi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became the first Catholic Archbishop of Khanbaliq (Dadu)?",
+    "options": [
+     "John of Montecorvino",
+     "William of Rubruck",
+     "Marco Polo",
+     "Odoric of Pordenone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Christian monk from China visited the kings of Europe in 1287 to 1288?",
+    "options": [
+     "Mar Yaballaha",
+     "Phagspa",
+     "Ibn Battuta",
+     "Rabban Sauma"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Moroccan traveller visited the Golden Horde and China?",
+    "options": [
+     "Ibn Khaldun",
+     "Al-Idrisi",
+     "Ibn Battuta",
+     "Ibn Sina"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the legend of Prester John?",
+    "options": [
+     "A story of a merchant who had sailed around Africa to reach India",
+     "A story of a Christian king in the East who would help the crusaders",
+     "A story of a khan who had lived for three hundred years in a cave",
+     "A story of a saint who had converted all of the people of China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What disease spread along the trade routes in the 1340s?",
+    "options": [
+     "Bubonic plague",
+     "Cholera",
+     "Malaria",
+     "Leprosy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "From which Black Sea port is the plague said to have reached Europe?",
+    "options": [
+     "Sarai",
+     "Tabriz",
+     "Acre",
+     "Caffa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which explosive substance spread from China to the west?",
+    "options": [
+     "Dynamite",
+     "Petrol",
+     "Gunpowder",
+     "Greek fire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which place did the Ilkhans found a great observatory?",
+    "options": [
+     "Mecca",
+     "Maragha",
+     "Karakorum",
+     "Delhi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the astronomer in charge of it?",
+    "options": [
+     "Nasir al-Din al-Tusi",
+     "Rashid al-Din",
+     "Omar Khayyam",
+     "Ibn Battuta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which blue mineral colour went from Persia to China for use on porcelain?",
+    "options": [
+     "Indigo",
+     "Lapis from Wales",
+     "Copper sulphate",
+     "Cobalt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Persian minister wrote a history of the world?",
+    "options": [
+     "Al-Tusi",
+     "Hafiz",
+     "Rashid al-Din",
+     "Juvaini"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which form of Christianity had followers among the Mongols?",
+    "options": [
+     "Lutheran",
+     "Nestorian (Church of the East)",
+     "Coptic",
+     "Russian Orthodox only"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were ortogh?",
+    "options": [
+     "Merchants who traded in partnership with Mongol nobles",
+     "Soldiers who guarded the post stations on the steppe",
+     "Doctors who had come from Persia to the court of China",
+     "Monks who carried letters between the Pope and the khan"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did trade grow under the Mongols?",
+    "options": [
+     "They forced everyone to trade and punished those who stayed at home",
+     "They closed the sea routes and allowed only Mongols to own caravans",
+     "They ended the use of money and gave goods away to win new friends",
+     "They protected merchants, lowered barriers and valued foreign goods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Mongols value merchants?",
+    "options": [
+     "They wished to make all merchants into soldiers for the war in Japan",
+     "They were descended from merchants and disliked the life of herders",
+     "They had few crafts of their own and gained news, luxuries and income",
+     "They needed them to convert the people of China to the Mongol faith"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Mongols move skills around the empire?",
+    "options": [
+     "They set up universities in each city and paid students to travel between them each year",
+     "They took craftsmen, doctors and engineers from conquered cities to where they were needed",
+     "They banned the use of foreign skills and kept craftsmen locked in the towns of their birth",
+     "They sent Mongol craftsmen to teach the Chinese and Persians how to weave and to build"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Persia give to China in this period?",
+    "options": [
+     "Astronomy, medicine, carpets and new colours for pottery",
+     "Paper money, tea, silk and the game of mah-jong",
+     "Gunpowder, printing, the compass and porcelain",
+     "Horses, felt tents, milk and the composite bow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did China give to the West?",
+    "options": [
+     "Knowledge of astronomy, algebra, carpets and coffee",
+     "Knowledge of glass, clocks, wine and the longbow",
+     "Knowledge of cobalt, wool, figs and the Bible",
+     "Knowledge of gunpowder, paper money, silk and porcelain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did popes and kings send envoys to the Mongols?",
+    "options": [
+     "They hoped to conquer them and to take the city of Karakorum",
+     "They wished to buy land in China and to build a trading fleet",
+     "They hoped to convert them and to win allies against the Muslims",
+     "They wished to join the empire and to pay tribute to the khan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What reply did the Great Khan Guyuk send to the Pope?",
+    "options": [
+     "He asked for a hundred priests and a bishop",
+     "He told him to come in person and submit",
+     "He agreed to attack Egypt in the next spring",
+     "He sent gold and the hand of his daughter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did no lasting alliance come from these contacts?",
+    "options": [
+     "The Mongols expected submission, distances were great and aims did not match",
+     "The Mongols had become Christian, and had no more need of help from the West",
+     "The Europeans had already made an alliance with China against the Persians",
+     "The letters had all been lost, and no envoy had ever returned to Europe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did some European writers fear the Mongols?",
+    "options": [
+     "They thought that they were ghosts who could not be killed by any weapon",
+     "They believed that they had invented the plague to destroy Christian towns",
+     "They had been told that they were the lost army of the emperor Alexander",
+     "They saw them as a punishment from God or as peoples of the end of the world"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Marco Polo's book important?",
+    "options": [
+     "It gave the Pope a plan for the conquest of China by a crusading army",
+     "It gave the Mongols their first knowledge of the kingdoms of Europe",
+     "It gave Europeans a picture of the wealth of Asia that lasted for centuries",
+     "It gave merchants the first accurate map of the Pacific Ocean"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why have some historians doubted that he reached China?",
+    "options": [
+     "He says that China was a desert, that it had no cities and that it was ruled by a Christian",
+     "He does not mention the Great Wall, tea or foot-binding, and is not named in Chinese records",
+     "He wrote his book before he was born, according to the dates that are given in the text",
+     "He had told his friends that the book was a joke, and he had asked for it to be burned"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do most historians accept that he was there?",
+    "options": [
+     "He gives accurate detail about money, salt and officials that he could hardly have invented",
+     "He brought back a letter from Khubilai that can still be seen in a museum in Venice",
+     "He is described in a long passage of the official history of the Yuan dynasty in China",
+     "He took a Chinese artist with him, who had made drawings of each stage of the journey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the plague spread?",
+    "options": [
+     "Dirty water moved along the rivers of Persia and Russia",
+     "Infected silk was sold by the Yuan to their enemies",
+     "Birds carried it from India to the ports of Africa",
+     "Fleas on rodents moved with traders, grain and armies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did plague do to trade across Asia?",
+    "options": [
+     "It made trade grow, since the survivors had more money to spend on spices",
+     "It had no effect, since the traders had already given up the land routes",
+     "It cut numbers and demand, and helped to break up the peace that trade needed",
+     "It moved trade to the north, since the disease had not reached any cold country"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Mongols affect Muslim culture?",
+    "options": [
+     "They destroyed Islam itself, and Persian was no longer written after the year 1258",
+     "They destroyed great cities, but later patronised Persian art and history as Muslims",
+     "They had no contact with it, because they had ruled only over Buddhists and Christians",
+     "They supported it from the start, and Hulegu had been a well-known Muslim scholar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did contact change the Mongols themselves?",
+    "options": [
+     "Many took on the faiths, languages and town life of the peoples they ruled",
+     "They refused all outside influence and still lived only in tents in 1405",
+     "They gave up riding and hunting and became sailors on the Indian Ocean",
+     "They became Christians and moved the capital of the empire to Constantinople"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did art change under the Ilkhans?",
+    "options": [
+     "Persian painting was banned, and only calligraphy was allowed",
+     "Persian artists moved to Venice and began to paint in oils",
+     "Persian artists copied the style of the Franks in Jerusalem",
+     "Persian painting took in Chinese landscapes, dragons and clouds"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What medical knowledge was exchanged?",
+    "options": [
+     "Chinese doctors had found a cure for plague, which was then used in Venice",
+     "European surgeons were hired by Khubilai, and taught the use of anaesthetics",
+     "Persian hospitals worked in Dadu, and Chinese texts were translated in Tabriz",
+     "Mongol healers wrote textbooks that were used in all of the universities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who gained most from the trade routes in Italy?",
+    "options": [
+     "Rome and Naples, which had bases in Central Asia",
+     "Genoa and Venice, which had posts on the Black Sea",
+     "Florence and Milan, which owned the port of Acre",
+     "Pisa and Siena, which controlled the Red Sea"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the end of Mongol peace affect Europe later?",
+    "options": [
+     "Overland routes became harder, and this added to interest in sea routes to Asia",
+     "Overland routes became easier, and this ended all interest in sea routes to Asia",
+     "Europeans forgot about Asia, and no one read Marco Polo's book until the year 1800",
+     "Europeans moved to Asia, and Venice was left with only a small number of people"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did the Mongols create a more connected world?",
+    "options": [
+     "They created all of the routes, since no goods had ever passed between China and the West before 1206",
+     "They cut off contact, since trade had been banned in each of the khanates by the laws of Genghis Khan",
+     "They had no effect on contact, since all trade had gone by sea to the ports of Portugal and of Spain",
+     "They linked existing routes under fewer rulers, so ideas, goods and disease moved further and faster"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Pax Mongolica a reality?",
+    "options": [
+     "It was complete, since there had been no war of any kind in Asia between 1206 and 1405",
+     "It was a myth, since no traveller had ever crossed Asia and returned to tell the story",
+     "For some decades travel was safer, but wars between khanates often broke the peace",
+     "It existed only in Mongolia, since the other khanates had not allowed traders to enter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which had the greater effect on Europe: Mongol armies or Mongol trade routes?",
+    "options": [
+     "The armies, since they had occupied France, Italy and England for more than a hundred years",
+     "The routes, since they carried goods, knowledge and plague, while invasion was brief and limited",
+     "Neither, since Europe had had no contact with Asia until the voyages of Christopher Columbus",
+     "The armies, since they had brought the universities, the printing press and the Renaissance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was the plague as a result of Mongol expansion?",
+    "options": [
+     "It was probably the most far-reaching result, though it was not intended and its origins are debated",
+     "It was unimportant, since the disease had killed only a few sailors in the ports of the Black Sea",
+     "It was a deliberate policy, since the Yuan had planned to destroy the kingdoms of western Europe",
+     "It was unrelated, since the disease had begun in England and had spread from there to the east"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should Mongol influence on science and technology be described?",
+    "options": [
+     "As creating new knowledge, since most discoveries had been made by Mongol princes",
+     "As destroying all knowledge, since no book had survived the capture of Baghdad",
+     "As without effect, since the Chinese and Persians had refused to share anything",
+     "As carrying and combining the knowledge of others more than creating new knowledge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did contact change European ideas?",
+    "options": [
+     "It changed them completely, since most Europeans had given up Christianity for Buddhism",
+     "It had no effect, since the friars had been forbidden to describe what they had seen",
+     "It widened knowledge and curiosity among a few, but old legends and fears remained strong",
+     "It made them hostile to trade, since the merchants had returned poor and ill from China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How balanced was exchange between East and West?",
+    "options": [
+     "More ideas and goods moved from west to east, since Asia had few crafts or cities",
+     "More ideas and goods moved from east to west than the other way in this period",
+     "It was equal, since the same number of merchants had travelled in each direction",
+     "There was no exchange, since the Mongols had kept everything for their own use"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Mongol rule help or harm Christianity in Asia?",
+    "options": [
+     "Tolerance gave it openings, but it stayed small and lost ground as khanates turned to Islam",
+     "It made Christianity the main religion of China, where it had replaced Buddhism by 1300",
+     "It destroyed Christianity at once, since the friars had been killed on their arrival",
+     "It helped it everywhere, since each of the four khans had been baptised by the Pope"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was cultural exchange the aim of the Mongols?",
+    "options": [
+     "It was their main aim, since Genghis had wished to found a world university at Karakorum",
+     "It was forbidden, since the Yasa had set the death penalty for learning a foreign language",
+     "It was the aim of the Pope, and the Mongols had been forced to accept it by a treaty",
+     "It was mostly a result of practical needs, such as skilled workers, taxes and prestige"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the impact of the Mongols by 1405 is best supported?",
+    "options": [
+     "They brought only benefits, since the stories of destruction had been made up by their enemies",
+     "They brought only destruction, since nothing of value had been exchanged under their rule",
+     "They brought great destruction and also drew Asia and Europe closer together than before",
+     "They brought little change, since the world of 1405 was the same as the world of 1206"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y206.1": {
   "name": "Spain 1469–1556: Isabella and Ferdinand: Government",
   "green": [

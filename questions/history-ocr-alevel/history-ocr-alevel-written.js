@@ -7804,6 +7804,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y204.1": {
+  "green": [
+   {
+    "q": "Outline two features of life on the steppe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Herds\n• Horses\n• Tribes\n• Raids\n• Tents",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the military success of the Mongols.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mobility\n• Discipline\n• Bow\n• Intelligence\n• Terror\n• Engineers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two strengths of Mongol rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tolerance\n• Post\n• Trade\n• Law\n• Merit",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three campaigns of the Mongols up to 1264.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Jin\n• Khwarazm\n• Russia\n• Hungary\n• Baghdad\n• Syria\n• Song",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Temujin was able to unite the Mongol tribes.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Alliances\n• Loyalty\n• Rivals\n• Merit\n• Organisation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Khwarazmian Empire was defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Murder\n• Garrisons\n• Speed\n• Terror\n• Division",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mongols withdrew from Europe in 1242.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ogodei\n• Batu\n• Pasture\n• Distance\n• Losses",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was civil war in the Mongol Empire by 1264.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mongke\n• Succession\n• Ariq Boke\n• Berke\n• Lands",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The leadership of Genghis Khan was the main reason for the creation of the Mongol Empire.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: unity, army, law\n• Against: tactics, generals, successors, weak enemies\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more important to the success of the Mongols?\n(i) (i) military tactics\n(ii) (ii) the use of terror\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) mobility, feints, siege\n• (ii) surrender, speed, fear\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y204.2": {
+  "green": [
+   {
+    "q": "Outline two methods that Khubilai used to govern China.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ministries\n• Provinces\n• Classes\n• Semu\n• Canal",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two military failures of Khubilai Khan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Japan 1274\n• Japan 1281\n• Vietnam\n• Champa\n• Java",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two economic policies of Khubilai Khan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Paper money\n• Canal\n• Farming\n• Trade\n• Tax",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three religions and beliefs at the court of Khubilai.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Buddhism\n• Confucianism\n• Daoism\n• Nestorians\n• Islam\n• Sky god",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Khubilai was able to defeat the Song.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Navy\n• Siege\n• Defectors\n• Division\n• Persistence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the invasions of Japan failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Storms\n• Samurai\n• Walls\n• Ships\n• Command",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Khubilai built Dadu.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• China\n• Steppe\n• Legitimacy\n• Canal\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Khubilai favoured Tibetan Buddhism.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Phagspa\n• Universal ruler\n• Tibet\n• Balance\n• Chabi",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Khubilai Khan was a successful ruler of China.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: unity, canal, trade, government\n• Against: inflation, classes, overseas wars\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater limit on Khubilai's power?\n(i) (i) the independence of the other khanates\n(ii) (ii) the resistance of the Chinese\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Qaidu, Golden Horde\n• (ii) Song loyalty, scholars\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y204.3": {
+  "green": [
+   {
+    "q": "Outline two reasons for the fall of the Yuan dynasty.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Succession\n• Inflation\n• Floods\n• Plague\n• Red Turbans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms of Ghazan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tax\n• Coins\n• Farming\n• Islam\n• Officials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two campaigns of Tamerlane.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Persia\n• Golden Horde\n• Delhi\n• Syria\n• Ankara",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three leading rulers of the khanates after 1294.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Temur\n• Ghazan\n• Oljeitu\n• Uzbeg\n• Mamai\n• Tokhtamysh\n• Tamerlane",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ilkhanate collapsed in the 1330s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Heir\n• Nobles\n• Plague\n• Regions\n• Taxes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Uzbeg was a successful khan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Length\n• Islam\n• Trade\n• Russia\n• Control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Red Turbans rebelled.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Flood\n• Labour\n• Belief\n• Hunger\n• Foreign rule",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Tamerlane attacked the Golden Horde.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tokhtamysh\n• Persia\n• Trade\n• Revenge\n• Security",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The spread of Islam was the most important development in the khanates in the years 1294 to 1405.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Ghazan, Uzbeg, unity with subjects\n• Against: succession, plague, Yuan fall, Tamerlane\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to weaken the Golden Horde?\n(i) (i) disputes over the succession\n(ii) (ii) the attacks of Tamerlane\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) troubles after 1359\n• (ii) 1395, Sarai, trade\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y204.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why trade grew under Mongol rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Safety\n• Post\n• Merchants\n• Tax\n• Demand",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ideas and goods that moved between East and West.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gunpowder\n• Silk\n• Porcelain\n• Astronomy\n• Medicine",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the plague on the lands of the Mongols.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Trade\n• Tax\n• Revolt\n• Fear",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three travellers between East and West.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Carpini\n• Rubruck\n• Polo\n• Montecorvino\n• Sauma\n• Ibn Battuta\n• Odoric",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Europeans sent envoys to the Mongols.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear\n• Conversion\n• Crusade\n• News\n• Prester John",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Marco Polo's book had such influence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Detail\n• Copies\n• Curiosity\n• Later explorers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why bubonic plague spread so far.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Routes\n• Rodents\n• Armies\n• Caffa\n• Ships",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mongols moved craftsmen across their empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Skill\n• Prestige\n• Need\n• War\n• Cities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The most important result of the Mongol invasions was the growth of trade between East and West.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: routes, goods, travellers\n• Against: plague, destruction, Islam, ideas\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater impact on Europe by 1405?\n(i) (i) the bubonic plague\n(ii) (ii) contact with Asia through trade and travel\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) deaths, society, economy\n• (ii) goods, knowledge, Polo\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y206.1": {
   "green": [
    {
