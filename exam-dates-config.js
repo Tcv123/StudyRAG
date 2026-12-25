@@ -620,6 +620,21 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Exploring Physical Education', date: '2027-05-20', time: 'AM', duration: '2h' },
     { paper: 'Component 2 — Evaluating Physical Education', date: '2027-05-27', time: 'PM', duration: '2h' },
   ],
+  // AQA 7572, from the final summer 2027 timetable.
+  'Media Studies_AQA|alevel': [
+    { paper: 'Media One', date: '2027-05-12', time: 'PM', duration: '2h' },
+    { paper: 'Media Two', date: '2027-05-21', time: 'PM', duration: '2h' },
+  ],
+  // OCR H409, from the final summer 2027 timetable.
+  'Media Studies_OCR|alevel': [
+    { paper: 'Component 01 — Media Messages', date: '2027-05-12', time: 'PM', duration: '2h' },
+    { paper: 'Component 02 — Evolving Media', date: '2027-05-21', time: 'PM', duration: '2h' },
+  ],
+  // Eduqas A680, from the final summer 2027 timetable.
+  'Media Studies_Eduqas|alevel': [
+    { paper: 'Component 1 — Media Products, Industries and Audiences', date: '2027-05-12', time: 'PM', duration: '2h 15m' },
+    { paper: 'Component 2 — Media Forms and Products in Depth', date: '2027-05-21', time: 'PM', duration: '2h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.3 — Atypical</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.3 Atypical</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: US drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Atypical" is one of the four <strong>US</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Episode</strong></td><td>"Antarctica"</td></tr>
+    <tr><td><strong>Released</strong></td><td>Netflix, 11 August 2017</td></tr>
+    <tr><td><strong>Created by</strong></td><td>Robia Rashid</td></tr>
+    <tr><td><strong>Made by</strong></td><td>Sony Pictures Television with smaller companies</td></tr>
+    <tr><td><strong>Stars</strong></td><td>Keir Gilchrist, Jennifer Jason Leigh, Michael Rapaport</td></tr>
+    <tr><td><strong>Length</strong></td><td>About 30 minutes, shorter than most set dramas</td></tr>
+</table>
+
+<h2>1. Episode 1 in brief</h2>
+
+<p><strong>Sam Gardner</strong> is 18, autistic and an expert on <strong>Antarctica</strong>. His therapist, <strong>Julia</strong>, tells him that he can date like anybody else. <strong>Zahid</strong>, his friend at the electronics shop <strong>Techtropolis</strong>, gives him loud and doubtful advice.</p>
+
+<p>His mother <strong>Elsa</strong> is alarmed. She has organised her life around him. His father <strong>Doug</strong> is pleased, as Sam asks for his help for the first time. His sister <strong>Casey</strong> protects him and others: at school she hits a girl who has bullied a classmate, and is punished.</p>
+
+<p>Sam's first tries at dating go wrong. Meanwhile Elsa goes to a dance class and meets <strong>Nick</strong>, a barman. So each member of the family begins to look for something new.</p>
+
+<h2>2. Media language</h2>
+
+<ul>
+    <li><strong>Voice-over:</strong> Sam explains himself, usually in the therapy room. His honesty is funny and moving.</li>
+    <li><strong>Antarctica as metaphor:</strong> penguins, cold and distance express what he can't easily say about love and loneliness.</li>
+    <li><strong>Subjective sound:</strong> in a noisy place, sounds become sharp or muffled. <strong>Extreme close-ups</strong> and slow motion add stress.</li>
+    <li><strong>Costume and props:</strong> <strong>headphones</strong>, soft clothes, ordered bedroom.</li>
+    <li><strong>Lighting:</strong> bright and warm, close to sitcom.</li>
+    <li><strong>Hybrid genre:</strong> family drama, romantic comedy, coming-of-age story.</li>
+    <li><strong>Flexi-narrative:</strong> four family members have linked stories.</li>
+</ul>
+
+<h2>3. Representation</h2>
+
+<h3>Autism</h3>
+
+<table>
+    <tr><th>Praise</th><th>Criticism</th></tr>
+    <tr><td>An autistic hero with humour, desire and a point of view</td><td>The leading actor isn't autistic</td></tr>
+    <tr><td>We hear his thoughts, not only the worries of others</td><td>Few autistic people worked on season 1</td></tr>
+    <tr><td>Shows how confusing "normal" rules are</td><td>Familiar type: white, male, clever, literal</td></tr>
+    <tr><td>Starts public discussion</td><td>Sometimes the audience may laugh <strong>at</strong> him</td></tr>
+</table>
+
+<p>After the criticism, later seasons included <strong>autistic actors and writers</strong>. This is a good example of <strong>audience influence</strong>.</p>
+
+<h3>Gender and family</h3>
+
+<ul>
+    <li><strong>Elsa</strong> is loving and controlling. Feminist critics may ask why a mother's care is treated as a fault.</li>
+    <li><strong>Doug</strong> is kind but distant. He has to learn to be a father to the son he has.</li>
+    <li><strong>Casey</strong> is sporty, sharp and brave, and is often overlooked.</li>
+    <li><strong>Girls</strong> sometimes appear as steps in Sam's project.</li>
+</ul>
+
+<div class="answer">
+    <p>The scene at the noisy club or shop doesn't tell us that Sam is "different". It makes us hear as he hears. For a moment the neurotypical viewer has the problem and Sam's reaction seems reasonable. In Hall's terms, the drama tries to move the "other" to the centre. But the power to design that sound still lies with people who, in the first season, were mostly not autistic themselves.</p>
+</div>
+
+<h2>4. Contexts</h2>
+
+<ul>
+    <li><strong>Social:</strong> the <strong>neurodiversity</strong> movement asks society to accept different minds and not to "cure" them. Its slogan is "Nothing about us without us".</li>
+    <li><strong>Cultural:</strong> earlier images such as "Rain Man" (1988) made many people think that autism always means genius. "The Good Doctor" also began in 2017.</li>
+    <li><strong>Economic:</strong> services compete for <strong>niche</strong> audiences with distinctive subjects.</li>
+    <li><strong>Political:</strong> health care and school support in the USA depend on money and insurance.</li>
+</ul>
+
+<h2>5. Industry and audience</h2>
+
+<ul>
+    <li>As a <strong>Netflix original</strong>, it was released worldwide on one day, all episodes together.</li>
+    <li>The half-hour form and suburban setting make it <strong>cheaper</strong> than fantasy or spy drama.</li>
+    <li>Rashid had written for sitcoms such as "How I Met Your Mother". This influences the <strong>tone</strong>.</li>
+    <li>Its audience includes teenagers, families, and people who know autism from their own lives. <strong>Gratifications:</strong> identity, emotion, laughter and learning.</li>
+    <li>It ran for <strong>four seasons</strong>, a good result for a small drama.</li>
+</ul>
+
+<h2>6. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>Sam in the therapist's room</strong></td><td>Direct explanation, voice-over, who asks the questions</td></tr>
+    <tr><td><strong>Sam with headphones at school</strong></td><td>Subjective sound, the school as a hostile place</td></tr>
+    <tr><td><strong>The advice from Zahid at work</strong></td><td>Comedy, a doubtful model of masculinity</td></tr>
+    <tr><td><strong>The dinner table</strong></td><td>Family roles, a mother who finds it hard to let go</td></tr>
+    <tr><td><strong>Casey defends another student</strong></td><td>A strong girl, sibling loyalty</td></tr>
+    <tr><td><strong>The facts about penguins</strong></td><td>Metaphor, how Sam makes sense of people</td></tr>
+</table>
+
+<p>For each scene, note <strong>one shot, one sound and one line of dialogue in your own words</strong>. That is enough evidence for two paragraphs of an essay.</p>
+
+<h2>7. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Hall</strong></td><td>Stereotype, difference, power</td><td>The character grows beyond the type</td></tr>
+    <tr><td><strong>Gauntlett</strong></td><td>Role model, changing identities</td><td>One character can't stand for all</td></tr>
+    <tr><td><strong>Todorov</strong></td><td>The wish to date disturbs the family</td><td>Several disruptions</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Teen romance from a new viewpoint</td><td>Representation matters more here</td></tr>
+    <tr><td><strong>van Zoonen</strong></td><td>Mother and girls</td><td>Male disability changes the picture</td></tr>
+    <tr><td><strong>Shirky</strong></td><td>Viewers answered back</td><td>Netflix kept control</td></tr>
+</table>
+
+<h2>8. Linking with a European drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Lupin</strong></td><td>Outsiders and their voices. Fathers and sons</td></tr>
+    <tr><td><strong>Deutschland 83</strong></td><td>A young man learns strange rules</td></tr>
+    <tr><td><strong>Trapped</strong></td><td>Family under pressure, very different tone</td></tr>
+    <tr><td><strong>Money Heist</strong></td><td>Point of view and voice-over</td></tr>
+</table>
+
+<div class="exam-tip">Use respectful language. "Autistic person" is preferred by many autistic people.</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you describe four scenes with exact sound and image details?</li>
+    <li>Can you argue both for and against the representation of autism?</li>
+    <li>Can you explain how Netflix's business model made this drama possible?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.10 — Regulation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.10 Regulation</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Both components: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Regulation means the rules that control the media and the bodies that apply them. The named theorists are <strong>Sonia Livingstone and Peter Lunt</strong>. You need to know who regulates what in the UK, and why global and online media make the job harder.</p>
+
+<h2>1. Why regulate?</h2>
+
+<table>
+    <tr><th>For regulation</th><th>Against regulation</th></tr>
+    <tr><td>Protects children and vulnerable people</td><td>Limits freedom of expression</td></tr>
+    <tr><td>Protects privacy and accuracy</td><td>May be used by those in power to hide the truth</td></tr>
+    <tr><td>Supports a range of voices and fair news</td><td>May stop experiments and new ideas</td></tr>
+    <tr><td>Stops dishonest advertising</td><td>Adults can choose for themselves</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Censorship</strong> is stopping, cutting or banning content. Regulation is wider. It includes ratings, codes of practice and duties to provide certain programmes.
+</div>
+
+<h2>2. Who regulates what in the UK?</h2>
+
+<table>
+    <tr><th>Body</th><th>What it covers</th><th>How it works</th></tr>
+    <tr><td><strong>Ofcom</strong></td><td>Television, radio, telecoms, and now online safety</td><td>Set up by law. It can fine companies</td></tr>
+    <tr><td><strong>BBFC</strong></td><td>Films in cinemas and on disc, and some online video</td><td>Gives age ratings: U, PG, 12A, 12, 15, 18, R18</td></tr>
+    <tr><td><strong>PEGI</strong> (applied in the UK by the Games Rating Authority)</td><td>Video games</td><td>Ages 3, 7, 12, 16 and 18, with symbols for the type of content</td></tr>
+    <tr><td><strong>IPSO</strong></td><td>Most newspapers and magazines</td><td>Self-regulation. Deals with complaints under the Editors' Code</td></tr>
+    <tr><td><strong>ASA</strong></td><td>Adverts, including those by influencers</td><td>Can order an advert to be removed</td></tr>
+</table>
+
+<h3>Broadcasting</h3>
+
+<p>Broadcasters must follow the <strong>Broadcasting Code</strong>. News must be <strong>accurate and impartial</strong>. The <strong>watershed</strong> at 9 pm marks the time after which adult content can be shown.</p>
+
+<div class="definition">
+    A <strong>public service remit</strong> is the set of duties that a broadcaster has to the public, such as serving all parts of the UK.
+</div>
+
+<h3>The press</h3>
+
+<p>Newspapers don't have to be impartial. They can support a party. After the <strong>phone hacking</strong> scandal, the <strong>Leveson Inquiry</strong> (set up in 2011, report in 2012) called for a stronger, independent system. <strong>IPSO</strong> replaced the Press Complaints Commission in 2014. Critics say that it's still too close to the industry that pays for it. <strong>The Guardian</strong> is not a member and deals with complaints itself.</p>
+
+<div class="definition">
+    <strong>Self-regulation</strong> is when an industry writes and applies its own rules.
+</div>
+
+<h3>Online</h3>
+
+<p>The <strong>Online Safety Act 2023</strong> gives platforms duties to deal with illegal content and to protect children, and makes Ofcom the regulator. It can order very large fines. Debate continues about how well it can be enforced and what it means for free speech.</p>
+
+<h2>3. Livingstone and Lunt</h2>
+
+<p>Their book <strong>Media Regulation</strong> (2012) studied the work of Ofcom, which was set up in 2003 as a single regulator for converging media.</p>
+
+<div class="definition">
+    They argue that there is a tension between protecting <strong>citizens</strong> and serving <strong>consumers</strong>.
+</div>
+
+<table>
+    <tr><th>Citizens</th><th>Consumers</th></tr>
+    <tr><td>Members of a society with rights and duties</td><td>Individuals who buy and choose</td></tr>
+    <tr><td>Need reliable news, diversity, protection from harm</td><td>Need choice, quality and low prices</td></tr>
+    <tr><td>Regulation in the <strong>public interest</strong></td><td>Regulation to keep the <strong>market</strong> fair</td></tr>
+</table>
+
+<p>Their main points:</p>
+
+<ol>
+    <li>In UK policy, the interests of <strong>consumers</strong> have often been put before those of <strong>citizens</strong>.</li>
+    <li><strong>Globalisation</strong> gives power to companies that work across borders and so weakens national regulation.</li>
+    <li><strong>Convergence</strong> blurs the line between television, press and internet, though each had its own rules.</li>
+    <li>All this puts traditional regulation <strong>at risk</strong>, while the public still needs protection.</li>
+</ol>
+
+<div class="definition">
+    The <strong>public sphere</strong>, an idea from Jürgen Habermas, is a space in which citizens can discuss public matters freely. Reliable media help to keep it alive.
+</div>
+
+<div class="exam-tip">Use the words <strong>citizen</strong> and <strong>consumer</strong> exactly. They show an examiner that you know this theory and not only the names of the regulators.</div>
+
+<h2>4. How regulation shapes products</h2>
+
+<ul>
+    <li><strong>Production:</strong> a studio may cut violence to get a 12A, since more people can then see the film.</li>
+    <li><strong>Scheduling:</strong> a channel places an adult drama after 9 pm.</li>
+    <li><strong>Marketing:</strong> an 18 rating may be used to make a horror film sound exciting.</li>
+    <li><strong>Content:</strong> a public broadcaster makes programmes for minority groups because its remit asks for them.</li>
+    <li><strong>Interaction:</strong> platforms add age checks, report buttons and parental controls.</li>
+</ul>
+
+<div class="answer">
+    <p>The drama was made for a global streaming service, so there was no watershed to plan for. The company gave its own content warning and relied on a PIN. This moves responsibility from the broadcaster to the parent. Livingstone and Lunt would see a viewer treated as a consumer who makes choices, and less as a citizen who is protected.</p>
+</div>
+
+<h2>5. Why online regulation is hard</h2>
+
+<ul>
+    <li>Content <strong>crosses borders</strong>, while laws are national.</li>
+    <li>There is <strong>far too much</strong> for people to check.</li>
+    <li>Users are <strong>producers</strong>, not only audiences.</li>
+    <li>Harmful posts can be <strong>copied</strong> faster than they're removed.</li>
+    <li>Companies earn money from attention, so extreme content may even help them.</li>
+</ul>
+
+<p>Some answers are stronger laws, better software, age checks and <strong>media literacy</strong>, which means teaching people to question what they see. Critics say that literacy alone lets companies avoid blame.</p>
+
+<h2>6. Evaluating the theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>Explains how the aims of regulation can conflict</td><td>Based mainly on UK broadcasting and Ofcom</td></tr>
+    <tr><td>Predicts the problems of global, converging media</td><td>Less useful for the press, where freedom matters most</td></tr>
+    <tr><td>Helps to compare public service with commercial media</td><td>Written before streaming and social platforms became so powerful</td></tr>
+    <tr><td>Links regulation with democracy</td><td>New laws show that states can still act</td></tr>
+</table>
+
+<div class="exam-tip">For a newspaper question, say that the theory is only <strong>partly</strong> useful, and explain why: print has a tradition of press freedom and self-regulation.</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the regulators. Ofcom doesn't regulate newspapers, and the BBFC doesn't rate most games.</li>
+    <li>Saying that newspapers must be impartial. Only broadcasters must.</li>
+    <li>Saying that there are "no rules online".</li>
+    <li>Listing rules without explaining their effect on a <strong>product</strong>.</li>
+</ul>
+
+<h2>8. Quick check</h2>
+
+<ul>
+    <li>Can you match five regulators with their media?</li>
+    <li>Can you explain the difference between a citizen and a consumer?</li>
+    <li>Can you name the regulator and one effect of regulation for two products that you have studied?</li>
+</ul>
+
+</div>
+</body>
+</html>

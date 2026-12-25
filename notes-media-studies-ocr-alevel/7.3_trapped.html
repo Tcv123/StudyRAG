@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 7.3 — Trapped</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.3 Trapped</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: European drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Trapped" (in Icelandic "Ófærð", which means "impassable") is one of the four <strong>European</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>First shown</strong></td><td>RÚV, Iceland, December 2015</td></tr>
+    <tr><td><strong>Created by</strong></td><td>Baltasar Kormákur</td></tr>
+    <tr><td><strong>Made by</strong></td><td>RVK Studios, with several European partners</td></tr>
+    <tr><td><strong>In the UK</strong></td><td>BBC Four, from 13 February 2016</td></tr>
+    <tr><td><strong>Star</strong></td><td>Ólafur Darri Ólafsson as Andri</td></tr>
+    <tr><td><strong>Budget</strong></td><td>About €6.5 million for the season, a record for Iceland</td></tr>
+</table>
+
+<h2>1. Episode 1 in brief</h2>
+
+<p><strong>Seven years ago:</strong> a young couple, <strong>Hjörtur and Dagný</strong>, are in an empty factory when a fire breaks out. Dagný dies. Hjörtur survives with burns, and people blame him.</p>
+
+<p><strong>Now:</strong> the weekly ferry from Denmark arrives at a small town in the east of Iceland. On the same morning fishermen pull a <strong>torso</strong> out of the sea. The police chief is <strong>Andri Ólafsson</strong>. His officers are <strong>Hinrika</strong> and <strong>Ásgeir</strong>. The captain, <strong>Carlsen</strong>, won't let them search the ship.</p>
+
+<p>Andri's private life is difficult. He was sent here from the capital. He lives with his daughters in the house of his wife's parents, and his wife <strong>Agnes</strong> has just arrived on the ferry with her <strong>new partner</strong>.</p>
+
+<p>A <strong>snowstorm</strong> closes the road and the airport. The experts from Reykjavík can't come, so the body is stored in the <strong>fish factory</strong>. A Lithuanian passenger, <strong>Jonas</strong>, escapes in a camper van, and Andri finds two young <strong>trafficked</strong> women. Meanwhile the mayor and other leading men hope to sell land for a huge new <strong>port</strong>. Nobody can leave. The murderer may still be in the town.</p>
+
+<h2>2. Media language</h2>
+
+<ul>
+    <li><strong>Landscape:</strong> wide shots of mountains, sea and snow make people look <strong>tiny</strong>. Nature has the power.</li>
+    <li><strong>Colour and light:</strong> blue, grey and white. Short winter days. Warm light only inside homes.</li>
+    <li><strong>Pace:</strong> slow, with long looks and few words. This builds <strong>atmosphere</strong>.</li>
+    <li><strong>Sound:</strong> wind, low music, silence. Several languages show the meeting of locals and outsiders.</li>
+    <li><strong>Enigmas:</strong> who is the dead man? What caused the fire? What is the captain hiding?</li>
+    <li><strong>Symbol:</strong> being "trapped" by snow, but also by debt, guilt, marriage and the past.</li>
+    <li><strong>Genre:</strong> <strong>Nordic noir</strong>, with a <strong>closed circle</strong> of suspects, as in an old-fashioned detective story.</li>
+</ul>
+
+<h2>3. Representation</h2>
+
+<ul>
+    <li><strong>Masculinity:</strong> Andri is big, bearded, tired and gentle. He cares for his children and makes mistakes. This is far from a glamorous hero.</li>
+    <li><strong>Women:</strong> <strong>Hinrika</strong> is one of the best officers and is shown in uniform, as a worker and not as decoration. The trafficked women are victims, and we learn little about them.</li>
+    <li><strong>Foreigners:</strong> the captain and Jonas are suspects. The drama shows a town's <strong>fear of outsiders</strong> and then asks whether the danger comes from inside.</li>
+    <li><strong>Iceland:</strong> beautiful, close-knit, but greedy and full of secrets.</li>
+    <li><strong>Power:</strong> local politicians and businessmen protect one another.</li>
+</ul>
+
+<div class="answer">
+    <p>The wide shot of the ferry entering the fjord turns a normal arrival into a threat. The ship is huge beside the small wooden houses, and it moves in silence. It connotes trade, tourists and contact with the world, but also the crime that this contact may bring. Lévi-Strauss would see an opposition of inside and outside. The mayor's plans complicate it, because the town has invited the outside in for money.</p>
+</div>
+
+<h2>4. Contexts</h2>
+
+<ul>
+    <li><strong>Economic:</strong> in <strong>2008</strong> all three of Iceland's biggest banks collapsed. Many people lost savings, homes and trust. The port scheme repeats the dream of easy foreign money.</li>
+    <li><strong>Political:</strong> small-town corruption, arguments over land.</li>
+    <li><strong>Social:</strong> migration, trafficking in Europe, separated families.</li>
+    <li><strong>Cultural:</strong> the worldwide fashion for Nordic noir after "The Killing" and "The Bridge".</li>
+</ul>
+
+<h2>5. Industry and audience</h2>
+
+<ul>
+    <li>Iceland has fewer than 400,000 people. A drama of this size can be made only with <strong>co-production</strong>: public broadcasters from Scandinavia, Germany and other countries, plus European Union funds.</li>
+    <li><strong>RÚV</strong> is a public service broadcaster. In Iceland a very large share of the population watched.</li>
+    <li><strong>Kormákur</strong> was already known as a film director ("Everest", 2015). His name lowered the <strong>risk</strong> and helped to sell the series.</li>
+    <li>Before the broadcast it was shown at the <strong>Toronto</strong> film festival. Rights were sold to many countries.</li>
+    <li><strong>BBC Four</strong> showed two episodes each Saturday night to around one million viewers. This is high for a subtitled series on a small channel.</li>
+    <li>Audience: educated, mostly older viewers who enjoy subtitles, crime and travel. Later, streaming brought new viewers. Netflix paid for a follow-up, "Entrapped", in 2022.</li>
+</ul>
+
+<h2>6. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>The fire</strong></td><td>Enigma, disturbed past</td></tr>
+    <tr><td><strong>The ferry and the nets</strong></td><td>Parallel arrival of people and death</td></tr>
+    <tr><td><strong>The fish factory</strong></td><td>Cold industrial setting, dark humour</td></tr>
+    <tr><td><strong>The captain's refusal</strong></td><td>Law, borders, power</td></tr>
+    <tr><td><strong>Breakfast at home</strong></td><td>Family, new masculinity</td></tr>
+    <tr><td><strong>The camper van</strong></td><td>Trafficking, a victim's viewpoint missing</td></tr>
+    <tr><td><strong>The closed road</strong></td><td>Title, isolation, suspense</td></tr>
+</table>
+
+<h2>7. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Neale</strong></td><td>Nordic noir repeated, with weather as difference</td><td>Doesn't explain national meaning</td></tr>
+    <tr><td><strong>Lévi-Strauss</strong></td><td>Inside and outside, nature and people</td><td>Oppositions break down</td></tr>
+    <tr><td><strong>Todorov</strong></td><td>The body disrupts the town</td><td>The fire came first</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Foreigners as suspects</td><td>The drama questions the stereotype</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Genre, director and partners lower risk</td><td>Public money has cultural aims too</td></tr>
+</table>
+
+<h2>8. Linking with an American drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Stranger Things</strong></td><td>A small town, a police chief, a danger from outside</td></tr>
+    <tr><td><strong>Mr Robot</strong></td><td>Corrupt power after the crash of 2008</td></tr>
+    <tr><td><strong>Killing Eve</strong></td><td>Crime across borders, the detective</td></tr>
+    <tr><td><strong>Atypical</strong></td><td>Families under pressure</td></tr>
+</table>
+
+<div class="exam-tip">Use the Icelandic setting as evidence, but don't write a travel report. Always link landscape with meaning.</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you explain four meanings of the title?</li>
+    <li>Can you compare Andri with a typical male hero?</li>
+    <li>Can you explain why several countries paid for one Icelandic drama?</li>
+</ul>
+
+</div>
+</body>
+</html>

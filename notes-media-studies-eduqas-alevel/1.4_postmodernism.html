@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Postmodernism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Postmodernism</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Both components: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Postmodernism is a way of thinking about a culture that is full of media. The named theorist is <strong>Jean Baudrillard</strong>. You need his ideas of <strong>simulacra</strong>, <strong>simulation</strong> and <strong>hyperreality</strong>, and terms such as pastiche, bricolage and intertextuality.</p>
+
+<h2>1. What is postmodernism?</h2>
+
+<div class="definition">
+    <strong>Postmodernism</strong> is a set of ideas that doubts single truths and sees modern culture as a mix of copies, references and images.
+</div>
+
+<p>It is easier to understand beside what came before:</p>
+
+<table>
+    <tr><th>Modern view</th><th>Postmodern view</th></tr>
+    <tr><td>History moves towards progress</td><td>Big stories such as progress can't be trusted</td></tr>
+    <tr><td>Great works are original</td><td>New works are made from pieces of old ones</td></tr>
+    <tr><td>Art and popular culture are separate</td><td>They can be mixed</td></tr>
+    <tr><td>The media show us reality</td><td>The media <strong>make</strong> what we call reality</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>grand narrative</strong> is a big story that claims to explain everything, such as science, religion or progress. Postmodernists treat these with doubt.
+</div>
+
+<h2>2. Baudrillard</h2>
+
+<h3>Signs without originals</h3>
+
+<p>Baudrillard started from semiotics. A sign is supposed to stand for something real. He argued that in a society full of images, signs mostly refer to <strong>other signs</strong>.</p>
+
+<div class="definition">
+    A <strong>simulacrum</strong> (plural <strong>simulacra</strong>) is a copy without a real original.
+</div>
+
+<div class="definition">
+    <strong>Simulation</strong> is the process by which imitations take the place of the real thing.
+</div>
+
+<p>Think of the "perfect Christmas" in adverts, with snow, a fire and a smiling family. Few people have ever had it. The advert copies other adverts, films and cards. Yet families may feel that their own Christmas is a failure because it isn't like the image.</p>
+
+<h3>Hyperreality</h3>
+
+<div class="definition">
+    <strong>Hyperreality</strong> is a state in which we can no longer separate reality from the media version, or in which the media version seems <strong>more</strong> real.
+</div>
+
+<p>Baudrillard's most famous example is <strong>Disneyland</strong>. It is a copy of an ideal town and castle that never existed. He also wrote that the Gulf War of 1991 "did not take place". He didn't mean that nobody died. He meant that most people in the West met it as a stream of images, planned and edited for television.</p>
+
+<h3>Implosion</h3>
+
+<div class="definition">
+    <strong>Implosion</strong> is the collapse of the line between the media and the real.
+</div>
+
+<p>Politicians plan events as photographs. People go to a place because it looks good on social media. The image comes first, and reality follows it.</p>
+
+<h2>3. Postmodern style</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Intertextuality</strong></td><td>One text refers to another</td><td>A video that recreates a famous film scene</td></tr>
+    <tr><td><strong>Pastiche</strong></td><td>Imitates an earlier style without mocking it</td><td>A modern drama that looks like a 1980s film</td></tr>
+    <tr><td><strong>Parody</strong></td><td>Imitates in order to make fun of something</td><td>A fake advert in a comedy show</td></tr>
+    <tr><td><strong>Bricolage</strong></td><td>Builds something new from existing pieces</td><td>Punk clothes made with safety pins and tartan</td></tr>
+    <tr><td><strong>Self-reflexivity</strong></td><td>A product shows that it knows it is a product</td><td>A character who talks to the camera</td></tr>
+    <tr><td><strong>Fragmentation</strong></td><td>A story is broken into pieces</td><td>A video that jumps between places and times</td></tr>
+    <tr><td><strong>Irony</strong></td><td>Says one thing but means another</td><td>An advert that complains about adverts</td></tr>
+</table>
+
+<div class="exam-tip">Finding a reference is only a first step. Explain which <strong>meanings</strong> it brings with it and which <strong>audience</strong> would recognise it.</div>
+
+<h2>4. Style and theory are not the same</h2>
+
+<p>A product can have a postmodern <strong>style</strong> without proving Baudrillard's <strong>theory</strong>. A music video that copies an old film is intertextual. To use Baudrillard, you need to go further and ask whether the line between image and reality has been lost.</p>
+
+<div class="answer">
+    <p>The game lets players buy furniture, change jobs and design a perfect body. This isn't a copy of any real life. It's an ideal version with its own rules, where money solves most problems. Baudrillard would call it a simulacrum. A player who spends an evening improving a virtual kitchen may find the simulation more satisfying than the real thing.</p>
+</div>
+
+<h2>5. Why producers like postmodern style</h2>
+
+<ul>
+    <li><strong>Lower risk:</strong> known images, songs and brands already have fans.</li>
+    <li><strong>Two audiences at once:</strong> older people enjoy nostalgia, and younger people enjoy the story.</li>
+    <li><strong>Flattery:</strong> people who spot the reference feel clever and share it online.</li>
+    <li><strong>Cost:</strong> samples, archive clips and remixes can be cheap, though rights may have to be paid for.</li>
+</ul>
+
+<h2>6. Where the theory works well</h2>
+
+<ul>
+    <li><strong>Social media:</strong> profiles are selected, filtered and planned. Followers compare their own lives with them.</li>
+    <li><strong>Reality television:</strong> it claims to be real but is cast, staged and edited.</li>
+    <li><strong>Games:</strong> they create worlds with their own rules and economies.</li>
+    <li><strong>Celebrity:</strong> a star's image can matter more than the person.</li>
+    <li><strong>News about news:</strong> reports often cover what was posted, not what happened.</li>
+</ul>
+
+<h2>7. Where it works less well</h2>
+
+<ul>
+    <li><strong>Social realist</strong> products try to show the real effects of poverty or prejudice.</li>
+    <li><strong>News</strong> still depends on facts that can be checked. If we say that only signs exist, how can we challenge a lie?</li>
+    <li><strong>Audiences</strong> often know that images are edited and joke about it.</li>
+</ul>
+
+<h2>8. Evaluating the theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>Describes a world of screens and edited images very well</td><td>Very general and hard to prove or test</td></tr>
+    <tr><td>Explains why intertextual products are so common</td><td>Can seem to say that real suffering doesn't matter</td></tr>
+    <tr><td>Useful across online media, games, adverts and television</td><td>Treats audiences as if they were easily fooled</td></tr>
+    <tr><td>Seems to have predicted social media</td><td>Says little about ownership, funding or regulation</td></tr>
+</table>
+
+<p><strong>Feminist</strong> and <strong>postcolonial</strong> critics add an important point. Images of women or of ethnic groups have real effects on real people, so it isn't enough to say that everything is a sign.</p>
+
+<div class="exam-tip">In an 15-mark "evaluate" question, a strong judgement often depends on the product: "Baudrillard explains the edited world of the vlog well, but he is less helpful for the newspaper, which still claims to report facts."</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Using "postmodern" to mean "modern" or "new". A product from the 1960s can be postmodern in style.</li>
+    <li>Calling every reference a parody. If there is no mockery, use pastiche or intertextuality.</li>
+    <li>Saying that hyperreal means "very realistic". It means that the copy replaces or beats reality.</li>
+    <li>Forgetting to give an example of the older text that is being used.</li>
+</ul>
+
+<h2>10. Quick check</h2>
+
+<ul>
+    <li>Can you explain simulacrum, simulation and hyperreality in one sentence each?</li>
+    <li>Can you give an example of pastiche and one of parody?</li>
+    <li>Can you name one product that you have studied that fits Baudrillard and one that doesn't?</li>
+</ul>
+
+</div>
+</body>
+</html>

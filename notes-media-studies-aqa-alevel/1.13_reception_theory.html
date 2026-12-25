@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.13 — Reception Theory</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.13 Reception Theory</h1>
+<p class="spec-ref">AQA A-level Media Studies (7572) &mdash; Media One and Media Two: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Reception theory asks how audiences make sense of media products. The named theorist is <strong>Stuart Hall</strong>. This is the second of his theories in your course. The first was about <strong>representation</strong>.</p>
+
+<h2>1. Encoding and decoding</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 94" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Encoding and decoding" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="coding" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9d174d"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Producers</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Encode a meaning</text><rect x="186.5" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Media product</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Carries the codes</text><line x1="162.5" y1="47" x2="183.5" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#coding)"/><rect x="363" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Audience</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Decodes the meaning</text><line x1="339" y1="47" x2="360" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#coding)"/><rect x="539.5" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Reading</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">One of three positions</text><line x1="515.5" y1="47" x2="536.5" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#coding)"/>
+</svg></div>
+
+<div class="definition">
+    <strong>Encoding</strong> is the process by which producers put meaning into a product through codes. <strong>Decoding</strong> is the process by which audiences interpret it.
+</div>
+
+<p>Hall published this idea in 1973, in work on <strong>television</strong>. He rejected the simple model in which a message travels from sender to receiver without change. The meaning that is sent and the meaning that is received may not match, since each side brings its own knowledge, values and position in society.</p>
+
+<p>Even so, audiences are not completely free. Producers and audiences share many codes, and dominant ideas in society shape what seems normal. So a product <strong>prefers</strong> one meaning.</p>
+
+<h2>2. The three positions</h2>
+
+<table>
+    <tr><th>Position</th><th>What the audience does</th><th>Example: an advert for a fast car</th></tr>
+    <tr><td><strong>Dominant-hegemonic (preferred)</strong></td><td>Accepts the intended meaning</td><td>"That car would make me feel successful."</td></tr>
+    <tr><td><strong>Negotiated</strong></td><td>Accepts part, and changes it to fit own experience</td><td>"It's a lovely car, but I could never justify the price."</td></tr>
+    <tr><td><strong>Oppositional</strong></td><td>Understands the message and rejects it</td><td>"This sells pollution as freedom."</td></tr>
+</table>
+
+<div class="exam-tip">"Preferred" doesn't mean the reading that the audience likes best. It means the reading that the <strong>product</strong> encourages.</div>
+
+<div class="definition">
+    An <strong>aberrant</strong> reading is one that the producer didn't foresee, often because the audience doesn't share the codes.
+</div>
+
+<p>An oppositional reader isn't confused. They know exactly what they are meant to think and refuse it.</p>
+
+<h2>3. What shapes a reading?</h2>
+
+<ul>
+    <li><strong>Social position:</strong> class, gender, age, ethnicity, sexuality.</li>
+    <li><strong>Beliefs:</strong> politics, religion.</li>
+    <li><strong>Experience:</strong> a nurse will read a hospital drama in a different way from a patient.</li>
+    <li><strong>Knowledge:</strong> of genre, history or other texts.</li>
+    <li><strong>Situation:</strong> alone or with friends, on a phone or in a cinema.</li>
+    <li><strong>Time:</strong> attitudes change, so older products are read in new ways.</li>
+</ul>
+
+<p>In the 1970s, David Morley played episodes of the BBC programme <strong>Nationwide</strong> to different groups. Class and occupation affected how people read it, but did not decide it completely. Groups from the same class could disagree. This supports Hall in part and shows that real audiences are more complicated than three boxes.</p>
+
+<h2>4. How producers encourage the preferred reading</h2>
+
+<ul>
+    <li><strong>Anchorage:</strong> headlines, captions, slogans.</li>
+    <li><strong>Positioning:</strong> we see events through one person's eyes.</li>
+    <li><strong>Music and lighting:</strong> they tell us how to feel.</li>
+    <li><strong>Selection:</strong> some voices are left out.</li>
+    <li><strong>Mode of address:</strong> "we" and "you" invite us to agree.</li>
+</ul>
+
+<h3>Agenda setting and framing</h3>
+
+<div class="definition">
+    <strong>Agenda setting</strong> is the power of the media to decide which issues people think about.
+</div>
+
+<div class="definition">
+    <strong>Framing</strong> is presenting an issue from a certain angle.
+</div>
+
+<p>If each front page is about crime, crime seems to be the main problem of the country. If a report on a strike shows only angry passengers, the strike is framed as a nuisance and not as a fight for fair pay.</p>
+
+<div class="answer">
+    <p>The headline "Hands off our countryside" uses "our" to place readers inside a group that is under attack. The preferred reading is that new houses are a threat. A young couple who can't afford a home might take an oppositional position and see the paper as protecting people who already own property. Their age and economic situation shape the decoding.</p>
+</div>
+
+<h2>5. Reading older products</h2>
+
+<p>Take a 1950s advert that says a new cooker is what every wife wants for Christmas.</p>
+
+<table>
+    <tr><th>Audience</th><th>Likely response</th></tr>
+    <tr><td>Many readers at the time</td><td>Preferred: a modern kitchen is something to dream of</td></tr>
+    <tr><td>Some women at the time</td><td>Negotiated: useful, but not my only wish</td></tr>
+    <tr><td>Many readers today</td><td>Oppositional: it assumes that a woman's place is in the kitchen</td></tr>
+</table>
+
+<p>Be careful. We can't be sure how people of the time responded, and not all of them agreed. Use words such as "may" and "is likely to".</p>
+
+<h2>6. Hall and other theories</h2>
+
+<table>
+    <tr><th>Theory</th><th>Compared with Hall</th></tr>
+    <tr><td><strong>Hypodermic model, Bandura</strong></td><td>See audiences as more passive. Hall says that messages are interpreted</td></tr>
+    <tr><td><strong>Gerbner</strong></td><td>Looks at slow, shared effects. Hall explains why people differ</td></tr>
+    <tr><td><strong>Uses and gratifications</strong></td><td>Looks at why people choose media. Hall keeps <strong>power</strong> and ideology in view</td></tr>
+    <tr><td><strong>Jenkins</strong></td><td>Goes further: fans don't only read, they make new texts</td></tr>
+    <tr><td><strong>Curran and Seaton</strong></td><td>Remind us that audiences choose how to read but not what is made</td></tr>
+</table>
+
+<h2>7. Evaluating reception theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>Fits every media form</td><td>Assumes that there is one dominant meaning</td></tr>
+    <tr><td>Balances the power of producers with the activity of audiences</td><td>Works badly for irony or products that are meant to be open</td></tr>
+    <tr><td>Takes account of class, race, gender and context</td><td>Three positions may be too simple</td></tr>
+    <tr><td>Explains arguments about the same product</td><td>Hard to prove without asking real audiences</td></tr>
+    <tr><td></td><td>Says little about pleasure</td></tr>
+</table>
+
+<div class="exam-tip">In a question on audience, don't invent three readings in one line. Choose one detail, say what it encodes, and explain <strong>who</strong> might read it differently and <strong>why</strong>.</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Writing "some people will like it and some won't". That's opinion, not decoding.</li>
+    <li>Linking a whole group with one reading, such as "women will be offended".</li>
+    <li>Confusing Hall's two theories. Representation is about how meaning is <strong>made</strong> in the text and linked with power. Reception is about how it is <strong>received</strong>.</li>
+</ul>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you explain why encoding and decoding may not match?</li>
+    <li>Can you give preferred, negotiated and oppositional readings of one product that you have studied?</li>
+    <li>Can you explain one situation in which the three positions don't work well?</li>
+</ul>
+
+</div>
+</body>
+</html>

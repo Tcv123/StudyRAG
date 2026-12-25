@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.12 — Media Effects and Cultivation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.12 Media Effects and Cultivation</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Both papers: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Do the media change what we do and what we believe? Two theorists are named in this topic. <strong>Albert Bandura</strong> looked at <strong>behaviour</strong> and imitation. <strong>George Gerbner</strong> looked at <strong>beliefs</strong> that develop over a long time.</p>
+
+<h2>1. The hypodermic needle model</h2>
+
+<div class="definition">
+    The <strong>hypodermic needle</strong> model says that the media inject messages into a passive audience, which reacts directly and in the same way.
+</div>
+
+<p>It grew out of worries about propaganda and advertising in the early twentieth century. Few researchers accept it now, but you still meet it in headlines that blame a film or a game for a crime.</p>
+
+<h2>2. Bandura: media effects and social learning</h2>
+
+<div class="definition">
+    <strong>Social learning theory</strong> says that people, and above all children, can learn behaviour by watching and <strong>imitating</strong> others.
+</div>
+
+<h3>The Bobo doll studies (1961 and 1963)</h3>
+
+<p>Children watched an adult attack a large inflatable doll. Later, many of the children copied the actions and even the words. In the 1963 study, filmed violence had a similar effect. Bandura also found that children were:</p>
+
+<ul>
+    <li><strong>more</strong> likely to copy a model who was rewarded or not punished</li>
+    <li><strong>less</strong> likely to copy a model who was punished</li>
+</ul>
+
+<p>For media study, this gives three claims:</p>
+
+<ol>
+    <li>The media can put ideas straight into people's minds.</li>
+    <li>Audiences learn attitudes and behaviour from <strong>models</strong> in the media.</li>
+    <li>Violent or risky content can lead to imitation.</li>
+</ol>
+
+<h3>Problems</h3>
+
+<ul>
+    <li>The setting was <strong>artificial</strong>. The doll is made to be hit.</li>
+    <li>The effect was measured soon afterwards, not over years.</li>
+    <li>Children may have thought that they were <strong>supposed</strong> to copy.</li>
+    <li>It doesn't ask what the children thought the scene <strong>meant</strong>.</li>
+</ul>
+
+<h2>3. Gerbner: cultivation theory</h2>
+
+<div class="definition">
+    <strong>Cultivation theory</strong> says that repeated exposure to television, over a long time, shapes how people see the world.
+</div>
+
+<p>Gerbner and his colleagues studied American television from the late 1960s. They compared the beliefs of light and heavy viewers.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Cultivation differential</strong></td><td>The gap in beliefs between light and heavy viewers</td></tr>
+    <tr><td><strong>Mean world syndrome</strong></td><td>Heavy viewers think that the world is more violent and less trustworthy than it is</td></tr>
+    <tr><td><strong>Mainstreaming</strong></td><td>Heavy viewers from different backgrounds come to share similar views</td></tr>
+    <tr><td><strong>Resonance</strong></td><td>The effect is stronger when television matches a person's own life</td></tr>
+</table>
+
+<p>Notice that Gerbner did <strong>not</strong> say that heavy viewers become violent. He said that they become more <strong>afraid</strong>. Frightened people may support harsher laws and trust others less, so this has political effects.</p>
+
+<p>Television had become society's main storyteller. This is linked with the idea of its <strong>bardic function</strong>: like the poets of the past, it tells a society stories about itself and its values.</p>
+
+<div class="exam-tip">Bandura is about <strong>doing</strong>, and Gerbner is about <strong>believing</strong>. Mixing them up is the most common mistake in this topic.</div>
+
+<h2>4. Moral panics</h2>
+
+<div class="definition">
+    A <strong>moral panic</strong> is a wave of exaggerated public fear about a group or product that seems to threaten society's values.
+</div>
+
+<p>Stanley Cohen (1972) studied how newspapers reported fights between mods and rockers at seaside towns in 1964. The groups became <strong>folk devils</strong>. Later panics have been about horror videos, rap music, computer games and social media challenges.</p>
+
+<p>A panic often follows a pattern:</p>
+
+<ol>
+    <li>An event is reported in dramatic language.</li>
+    <li>A group or product is blamed.</li>
+    <li>Experts and politicians demand action.</li>
+    <li>New rules may follow, and interest then fades.</li>
+</ol>
+
+<p>A panic doesn't mean that there is no problem at all. It means that the reaction is out of proportion.</p>
+
+<h2>5. Effects and regulation</h2>
+
+<p>Effects theories are behind many rules: the 9 pm <strong>watershed</strong>, <strong>age ratings</strong> from the BBFC and PEGI, and warnings before upsetting scenes. The question for essays is whether these rules protect people or treat them as if they couldn't think.</p>
+
+<h2>6. Active or passive?</h2>
+
+<table>
+    <tr><th>Passive audience</th><th>Active audience</th></tr>
+    <tr><td>Hypodermic needle, Bandura, Gerbner</td><td>Hall, Jenkins, uses and gratifications</td></tr>
+    <tr><td>Media act <strong>on</strong> people</td><td>People act <strong>on</strong> media</td></tr>
+    <tr><td>Leads to calls for control</td><td>Leads to calls for media literacy</td></tr>
+</table>
+
+<p>It isn't necessary to choose one side for ever. Someone may laugh at one advert and still, after years of adverts, believe that thin is beautiful.</p>
+
+<div class="answer">
+    <p>The front page uses the word "terror" three times and prints a photo of a burning car across the full width. One such page is unlikely to change behaviour. But Gerbner would argue that readers who see similar pages every day may come to believe that their city is far more dangerous than crime figures show. The effect is slow, and it also helps the paper, since worried readers come back for news.</p>
+</div>
+
+<h2>7. Do the theories fit modern media?</h2>
+
+<table>
+    <tr><th>Media</th><th>Bandura</th><th>Gerbner</th></tr>
+    <tr><td><strong>News</strong></td><td>Weak: few people copy the news</td><td>Strong: constant bad news</td></tr>
+    <tr><td><strong>Streaming drama</strong></td><td>Some worry about imitation</td><td>Box sets give long exposure</td></tr>
+    <tr><td><strong>Games</strong></td><td>Often used in debates, as players act</td><td>Players may take in a view of the world</td></tr>
+    <tr><td><strong>Social media</strong></td><td>Trends and challenges are copied</td><td>Repeated ideal images. But each feed is different</td></tr>
+</table>
+
+<p>Gerbner's work belongs to a time when most homes watched the same few channels. Today people see very different content, so there's less of a single <strong>mainstream</strong>. On the other hand, algorithms may show one person the same kind of image hundreds of times.</p>
+
+<h2>8. Evaluating the theories</h2>
+
+<table>
+    <tr><th></th><th>Strengths</th><th>Limits</th></tr>
+    <tr><td><strong>Bandura</strong></td><td>Evidence from experiments. Explains concern for children and the use of role models</td><td>Artificial. Ignores interpretation and social background</td></tr>
+    <tr><td><strong>Gerbner</strong></td><td>Looks at the long term. Explains fear of crime</td><td>Correlation, not proof: fearful people may stay at home and watch more. Dated</td></tr>
+</table>
+
+<p>Two useful arguments against both:</p>
+
+<ul>
+    <li><strong>Hall:</strong> audiences decode messages in different ways, so effects can't be the same for all.</li>
+    <li><strong>Other causes:</strong> family, school, poverty and friends matter too.</li>
+</ul>
+
+<div class="exam-tip">A phrase such as "may contribute to" is safer and more accurate than "causes".</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you explain the Bobo doll study and give two criticisms?</li>
+    <li>Can you define mainstreaming and resonance?</li>
+    <li>Can you explain which theory fits a crime drama better, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

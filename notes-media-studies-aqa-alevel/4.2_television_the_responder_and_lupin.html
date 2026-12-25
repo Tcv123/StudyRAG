@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.2 — Television: The Responder and Lupin</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 Television: The Responder and Lupin</h1>
+<p class="spec-ref">AQA A-level Media Studies (7572) &mdash; Media Two: television (choose one pair)</p>
+
+<h2>What this topic covers</h2>
+
+<p>These two dramas are one of the three television pairs for Media Two. You study <strong>episode 1</strong> of each and need all four framework areas, with contexts.</p>
+
+<table>
+    <tr><th></th><th>The Responder</th><th>Lupin</th></tr>
+    <tr><td><strong>Released</strong></td><td>BBC One, January 2022, five episodes</td><td>Netflix, January 2021, five episodes in part 1</td></tr>
+    <tr><td><strong>Made by</strong></td><td>Dancing Ledge Productions (Fremantle)</td><td>Gaumont</td></tr>
+    <tr><td><strong>Created by</strong></td><td>Tony Schumacher</td><td>George Kay with François Uzan</td></tr>
+    <tr><td><strong>Setting</strong></td><td>Liverpool at night</td><td>Paris</td></tr>
+    <tr><td><strong>Genre</strong></td><td>Police drama without a murder case</td><td>Heist, mystery, family drama</td></tr>
+    <tr><td><strong>Main character</strong></td><td>Chris Carson, a police officer close to breakdown</td><td>Assane Diop, a gentleman thief</td></tr>
+</table>
+
+<h2>1. The Responder</h2>
+
+<h3>Episode 1 in brief</h3>
+
+<p><strong>Chris Carson</strong> answers emergency calls on the night shift. He tells a <strong>therapist</strong> that he feels he will crack. <strong>Carl Sweeney</strong>, a drug dealer whom he has known for years, asks him to find <strong>Casey</strong>, a young addict. Chris learns that she has stolen a large amount of <strong>cocaine</strong> and that Carl may kill her. He lets her escape and lies to Carl. At home he struggles with his wife <strong>Kate</strong> and daughter <strong>Tilly</strong>, and he visits his dying mother. The episode ends with Carl's threat.</p>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Low-key lighting and night streets</strong> show danger and tiredness.</li>
+    <li><strong>Close-ups</strong> keep us inside Chris's anxiety. The car is both shelter and trap.</li>
+    <li><strong>Therapy scenes</strong> break the action and reveal what he hides.</li>
+    <li><strong>Sound:</strong> the constant police radio is a demand that never ends.</li>
+    <li><strong>Genre:</strong> the uniform, the dealer and the chase are familiar. The lack of a mystery to solve is different. Neale's <strong>repetition and difference</strong> fits well.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Police:</strong> Chris breaks rules, threatens people and lies, but he also shows care. He is an <strong>anti-hero</strong>.</li>
+    <li><strong>Masculinity:</strong> he can't admit weakness at home or at work. The drama shows the cost of this.</li>
+    <li><strong>Class and place:</strong> Liverpool is shown through poverty, humour and strong accents and not through tourist sights.</li>
+    <li><strong>Women:</strong> Casey is vulnerable but quick-witted. Bell hooks would look at her gender, class and addiction together. Kate and the young officer <strong>Rachel</strong> judge Chris, although we see them mostly from his side.</li>
+</ul>
+
+<div class="answer">
+    <p>"The Responder" begins with a man who is already broken. Todorov's equilibrium is therefore missing: there is no peaceful world to return to. This supports the social message, as the disruption isn't one crime but the everyday work of a badly supported public servant.</p>
+</div>
+
+<h3>Industry, audience and contexts</h3>
+
+<ul>
+    <li><strong>Tony Schumacher</strong> was a police officer in Liverpool. His story was used in publicity as proof of <strong>authenticity</strong>.</li>
+    <li><strong>Martin Freeman</strong> is known for "The Office", "Sherlock" and "The Hobbit". A star in an unexpected role creates interest and lowers risk.</li>
+    <li>The <strong>BBC</strong> remit covers the nations and regions and serious subjects. A bleak drama is a risk that public funding makes easier.</li>
+    <li>It was shown at <strong>9 pm</strong>, after the watershed, with the box set on <strong>iPlayer</strong>. It is rated <strong>15</strong> on disc. A second series followed in 2024.</li>
+    <li><strong>Contexts:</strong> cuts to services, the strain on police and health workers, and more open talk about men's mental health.</li>
+</ul>
+
+<h2>2. Lupin</h2>
+
+<h3>Episode 1 in brief</h3>
+
+<p><strong>Assane Diop</strong> works as a cleaner at the <strong>Louvre</strong>. He seems to be a poor man in debt, separated from <strong>Claire</strong> and unreliable with their son <strong>Raoul</strong>. He persuades some criminals to help him steal <strong>Marie-Antoinette's necklace</strong> at an auction. He attends as the rich buyer <strong>Paul Sernine</strong>. The robbery appears to go wrong, and a Ferrari crashes at the museum, but the failure was part of his plan.</p>
+
+<p><strong>Flashbacks</strong> explain why. His father <strong>Babakar</strong>, a migrant from Senegal, was a driver for the rich <strong>Pellegrini</strong> family. They accused him of stealing the necklace, and he died in prison. He had given his son a book about <strong>Arsène Lupin</strong>, the gentleman thief.</p>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Contrast of spaces:</strong> golden halls above, grey corridors below for the workers.</li>
+    <li><strong>Costume:</strong> blue overalls make Assane invisible, and a suit gives him power. Identity looks like a <strong>disguise</strong>.</li>
+    <li><strong>Heist conventions:</strong> the plan, the team, the clock, the twist. Fast cross-cutting and surveillance images build tension.</li>
+    <li><strong>Restricted narration:</strong> we learn the full plan only afterwards.</li>
+    <li><strong>Intertextuality:</strong> Leblanc's books. "Paul Sernine" is an anagram of Arsène Lupin.</li>
+    <li><strong>Music:</strong> classical sounds meet hip hop beats, as old France meets new.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Ethnicity:</strong> Assane is watched, underestimated or insulted by rich white characters. He turns their prejudice into a weapon. <strong>Gilroy</strong> helps here: the power relations of empire live on in the museum, the mansion and the police station.</li>
+    <li><strong>The limit:</strong> the hero is still a thief, and one exceptional man beats a system that crushed his father.</li>
+    <li><strong>Class:</strong> cleaners and drivers see everything, but nobody sees them.</li>
+    <li><strong>Masculinity:</strong> he is clever and charming and prefers tricks to violence. He is a loving but unreliable father.</li>
+    <li><strong>Paris:</strong> tourist beauty and poor suburbs in the same story.</li>
+</ul>
+
+<div class="answer">
+    <p>When Assane walks into the auction in a perfect suit, the auctioneer admits that he had not expected such a buyer. The line exposes a dominant ideology in which wealth is imagined as white. For Hall, stereotypes work by fixing what is "normal". The drama lets the audience enjoy the joke against those who believe the stereotype.</p>
+</div>
+
+<h3>Industry, audience and contexts</h3>
+
+<ul>
+    <li><strong>Netflix</strong> released the first five episodes on <strong>8 January 2021</strong>. <strong>Gaumont</strong>, one of the oldest film companies in the world, produced it.</li>
+    <li><strong>George Kay</strong>, a British writer, created it with <strong>François Uzan</strong>.</li>
+    <li><strong>Omar Sy</strong> is one of the most popular stars in France, known abroad for "The Intouchables" (2011).</li>
+    <li>Netflix estimated that <strong>70 million households</strong> would watch it in four weeks. It was the first French series to reach the top ten in the USA.</li>
+    <li>It was offered with <strong>dubbing and subtitles</strong> in many languages.</li>
+    <li>The EU expects streaming services to offer at least <strong>30% European works</strong>. Local productions help to meet this and win subscribers.</li>
+    <li>Lockdowns in early 2021 kept large audiences at home.</li>
+</ul>
+
+<h2>3. Comparing the pair</h2>
+
+<table>
+    <tr><th></th><th>The Responder</th><th>Lupin</th></tr>
+    <tr><td><strong>Tone</strong></td><td>Bleak, realistic, with dark humour</td><td>Stylish, playful, with serious themes</td></tr>
+    <tr><td><strong>Law</strong></td><td>An officer who breaks it</td><td>A thief who seeks justice</td></tr>
+    <tr><td><strong>Men</strong></td><td>Falling apart</td><td>In control, but alone</td></tr>
+    <tr><td><strong>Funding</strong></td><td>Licence fee</td><td>Subscriptions</td></tr>
+    <tr><td><strong>Reach</strong></td><td>National first, then sold abroad</td><td>Global on day one</td></tr>
+    <tr><td><strong>Regulation</strong></td><td>Ofcom and the BBC Charter</td><td>Netflix is regulated in the Netherlands for its UK viewers, though UK law is changing this</td></tr>
+</table>
+
+<div class="exam-tip">A strong comparison goes beyond "one is British and one is French". Ask who paid for each drama and what they needed from it.</div>
+
+<h2>4. Quick check</h2>
+
+<ul>
+    <li>Can you describe two key scenes from each episode?</li>
+    <li>Can you apply Gilroy, Neale and Hesmondhalgh to this pair?</li>
+    <li>Can you explain how funding shapes tone and audience?</li>
+</ul>
+
+</div>
+</body>
+</html>

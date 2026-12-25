@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.2 — Killing Eve</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.2 Killing Eve</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: US drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Killing Eve" is one of the four <strong>US</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts. Choose one US drama and one European drama.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Episode</strong></td><td>"Nice Face", written by Phoebe Waller-Bridge</td></tr>
+    <tr><td><strong>First shown</strong></td><td>BBC America, April 2018. BBC One and iPlayer, September 2018</td></tr>
+    <tr><td><strong>Made by</strong></td><td>Sid Gentle Films</td></tr>
+    <tr><td><strong>Based on</strong></td><td>Stories by Luke Jennings</td></tr>
+    <tr><td><strong>Stars</strong></td><td>Sandra Oh, Jodie Comer, Fiona Shaw</td></tr>
+</table>
+
+<h2>1. The drama</h2>
+
+<h3>Episode 1 in brief ("Nice Face")</h3>
+
+<p>In a café in <strong>Vienna</strong> a young woman watches a girl eat ice cream. She studies the girl's smile, copies it and, as she leaves, tips the ice cream into her lap. This is <strong>Villanelle</strong>, a paid killer.</p>
+
+<p><strong>Eve Polastri</strong> works at a desk at <strong>MI5</strong> in London. She suspects that a murdered politician was killed by a <strong>woman</strong>. Her boss <strong>Frank</strong> dismisses the idea. Eve is told to protect a witness and secretly follows her own theory. In a hospital bathroom she meets a nurse, who tells her to wear her hair down. The nurse is Villanelle. The witness and the guards are killed, and Eve loses her job. <strong>Carolyn Martens</strong> of MI6 then offers her secret work: find the killer.</p>
+
+<p>Between these scenes Villanelle lives in a beautiful flat in <strong>Paris</strong>, teases her handler <strong>Konstantin</strong>, and kills a crime boss in <strong>Tuscany</strong> with a poisoned hairpin.</p>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Opening scene:</strong> almost no dialogue. A smile is learnt like a trick. The final gesture is childish, cruel and funny, so the <strong>tone</strong> is set in two minutes.</li>
+    <li><strong>Parallel editing:</strong> the hunter and the hunted are compared again and again.</li>
+    <li><strong>Eve's first shot:</strong> she screams in bed. We expect horror. She has only slept on her arms. This is comedy at the cost of the genre.</li>
+    <li><strong>Titles:</strong> huge place names fill the screen. Europe looks like a fashion magazine.</li>
+    <li><strong>Music:</strong> cool songs, some in other languages, make violence feel stylish and strange.</li>
+    <li><strong>Genre:</strong> spy thriller mixed with <strong>black comedy</strong> and a story of <strong>obsession</strong>.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Women</strong> are the agent, the killer and the boss. Men are often slow, vain or victims.</li>
+    <li><strong>Villanelle</strong> uses what others expect of a pretty young woman. In <strong>Butler's</strong> terms, her femininity is a <strong>performance</strong>. For <strong>van Zoonen</strong>, she turns the look of others into a weapon.</li>
+    <li><strong>Eve</strong> is clever, untidy, hungry and in her forties. Few thrillers put such a woman at the centre.</li>
+    <li><strong>Ethnicity:</strong> <strong>Sandra Oh</strong>, a Canadian actor of Korean heritage, plays the lead. The script hardly mentions it. Some see this as progress, others as a missed chance.</li>
+    <li><strong>Sexuality:</strong> the attraction between the two women is suggested from the first meeting.</li>
+</ul>
+
+<div class="answer">
+    <p>When Frank laughs at the idea of a female assassin, the audience has already watched Villanelle at work. The dramatic irony makes his sexism look foolish. The drama doesn't need a speech on equality, since the plot itself proves him wrong. Yet a critic may ask whether a woman who kills with charm is a liberation or only a new fantasy.</p>
+</div>
+
+<h3>Industry, audience and contexts</h3>
+
+<ul>
+    <li><strong>Sid Gentle Films</strong>, a British company, made it for <strong>BBC America</strong>, a cable channel run by AMC Networks and part-owned by the BBC at the time. The BBC then showed it in Britain.</li>
+    <li><strong>Phoebe Waller-Bridge</strong>, known for "Fleabag", was the lead writer. Each later season had a different woman in charge.</li>
+    <li><strong>Risk</strong> was lowered by the genre, by Oh's fame in the USA from "Grey's Anatomy" and by Jennings's stories.</li>
+    <li>In the USA its audience grew week by week, which is unusual. In Britain it became one of the most requested box sets on <strong>iPlayer</strong>.</li>
+    <li><strong>Jodie Comer</strong> won an Emmy and a BAFTA. Oh won a Golden Globe.</li>
+    <li><strong>Context:</strong> the drama came out during the <strong>#MeToo</strong> movement, when demand for complex women on screen and behind the camera was strong.</li>
+</ul>
+
+<h2>2. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Todorov</strong></td><td>Eve's dull routine is broken, and she likes it</td><td>No clear resolution. The end opens a larger story</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Spy thriller with comedy and female leads</td><td>Tone matters as much as genre</td></tr>
+    <tr><td><strong>Butler</strong></td><td>Costumes, copied smiles, nurse's uniform</td><td>Says less about class and nationality</td></tr>
+    <tr><td><strong>van Zoonen</strong></td><td>Villanelle uses being looked at</td><td>The drama still enjoys fashion and beauty</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Reversal of stereotypes</td><td>Some national types remain, though used as jokes</td></tr>
+    <tr><td><strong>Gerbner, Bandura</strong></td><td>Debate on stylish violence</td><td>Viewers know the codes of fantasy</td></tr>
+</table>
+
+<h2>3. Contexts to use in the essay</h2>
+
+<ul>
+    <li><strong>Social:</strong> sexism at work, #MeToo, visibility of same-sex desire.</li>
+    <li><strong>Cultural:</strong> taste for anti-heroes, female writers such as Waller-Bridge, love of fashion and travel.</li>
+    <li><strong>Economic:</strong> many channels compete, so a cable channel needs something distinctive.</li>
+    <li><strong>Political:</strong> distrust of secret organisations and old tension between Russia and the West.</li>
+</ul>
+
+<h2>4. Linking with a European drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Lupin</strong></td><td>Disguise, charm and crime. Gender in one, race and class in the other</td></tr>
+    <tr><td><strong>Deutschland 83</strong></td><td>Spies: a skilled woman and a frightened young man</td></tr>
+    <tr><td><strong>Money Heist</strong></td><td>Women with weapons and strong style</td></tr>
+    <tr><td><strong>Trapped</strong></td><td>Glamorous travel against a closed, cold town</td></tr>
+</table>
+
+<div class="exam-tip">Plan at least three comparisons before the exam, each with <strong>one scene</strong> from each drama.</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Using events from later episodes.</li>
+    <li>Calling it a purely British drama. It was <strong>commissioned in the USA</strong>.</li>
+    <li>Praising "strong women" without analysing <strong>how</strong> the media language creates them.</li>
+</ul>
+
+<h2>6. Quick check</h2>
+
+<ul>
+    <li>Can you describe the café, the hospital bathroom and the Tuscany scenes in detail?</li>
+    <li>Can you evaluate Butler's theory with two examples and one limit?</li>
+    <li>Can you explain three industry facts and their effect on the drama?</li>
+</ul>
+
+</div>
+</body>
+</html>

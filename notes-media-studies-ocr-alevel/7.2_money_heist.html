@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 7.2 — Money Heist</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.2 Money Heist</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: European drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Money Heist" (in Spanish "La Casa de Papel", "the house of paper") is one of the four <strong>European</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>First shown</strong></td><td>Antena 3, Spain, 2 May 2017</td></tr>
+    <tr><td><strong>Created by</strong></td><td>Álex Pina</td></tr>
+    <tr><td><strong>Made by</strong></td><td>Vancouver Media, for the group Atresmedia</td></tr>
+    <tr><td><strong>Worldwide</strong></td><td>Netflix, from December 2017</td></tr>
+    <tr><td><strong>Language</strong></td><td>Spanish</td></tr>
+    <tr><td><strong>Award</strong></td><td>International Emmy for best drama series, 2018</td></tr>
+</table>
+
+<h2>1. Episode 1 in brief</h2>
+
+<p><strong>Tokyo</strong> is on the run after a robbery in which her partner was killed. A stranger, <strong>the Professor</strong>, stops her just before she walks into a police trap. He offers her a part in the biggest robbery in Spanish history.</p>
+
+<p>Eight people meet in a country house near <strong>Toledo</strong> and study the plan for <strong>five months</strong>. There are three rules: no names, no personal questions, <strong>no relationships</strong>. So each takes the name of a <strong>city</strong>: Tokyo, Rio, Berlin, Nairobi, Moscow, Denver, Helsinki and Oslo.</p>
+
+<p>They enter the <strong>Royal Mint</strong> in Madrid with a delivery of paper. They wear <strong>red overalls and masks of Salvador Dalí</strong>. Among the hostages are a school group with <strong>Alison Parker</strong>, the daughter of the British ambassador, the director <strong>Arturo Román</strong>, and his secretary <strong>Mónica</strong>, who is expecting his child.</p>
+
+<p>They don't want to leave quickly. They want to stay and <strong>print</strong> their own money. But when they pretend to escape, <strong>Rio</strong> is grazed by a bullet. Tokyo loves him in secret, and she shoots at the police. The rule of "no blood" is broken. Outside, inspector <strong>Raquel Murillo</strong> takes charge of the negotiation.</p>
+
+<h2>2. Media language</h2>
+
+<ul>
+    <li><strong>Narration:</strong> Tokyo speaks from a later time. She hints that all will go wrong. This is <strong>prolepsis</strong>, and it builds suspense.</li>
+    <li><strong>Structure:</strong> the story cuts between the <strong>robbery</strong> and the <strong>lessons</strong>. We learn the plan just before or just after we see it work.</li>
+    <li><strong>Colour:</strong> <strong>red</strong> dominates. It connotes danger, love and revolution. Other strong colours are kept out of the picture so that red stands out.</li>
+    <li><strong>Mask:</strong> Dalí is a famous Spanish artist, eccentric and rebellious. The mask is comic and frightening.</li>
+    <li><strong>Costume:</strong> overalls make the robbers look like <strong>workers</strong>, all equal.</li>
+    <li><strong>Setting:</strong> the Mint stands for the state and its wealth. The country house looks like a school or a family home.</li>
+    <li><strong>Sound:</strong> a title song in English for a wide audience. <strong>"Bella ciao"</strong>, an Italian song of resistance against fascism, becomes the anthem of the series.</li>
+    <li><strong>Genre:</strong> a <strong>heist</strong> story (mastermind, team, plan, mistake) mixed with <strong>siege thriller</strong> and <strong>melodrama</strong>.</li>
+</ul>
+
+<h2>3. Representation</h2>
+
+<ul>
+    <li><strong>Women:</strong> Tokyo is brave, impulsive and tells the story, which is rare in this genre. But the camera also shows her as an object of desire. <strong>Raquel</strong> is a skilled negotiator who faces sexist remarks from male colleagues.</li>
+    <li><strong>Men:</strong> the <strong>Professor</strong> is shy and wins by thinking. <strong>Berlin</strong> is elegant and cruel. <strong>Arturo</strong> is selfish and cowardly.</li>
+    <li><strong>Class:</strong> the robbers have failed or been failed. The enemy is the state and the financial system.</li>
+    <li><strong>Spain:</strong> art, passion, anger at the crisis. Some of this is used as a <strong>brand</strong> for foreign viewers.</li>
+    <li><strong>Police:</strong> divided, slow, under political pressure.</li>
+</ul>
+
+<div class="answer">
+    <p>The overalls make the robbers look like factory workers, and the building in which they work prints money. The image reverses normal power: people who usually serve the system now run its machine. Red adds a memory of revolution. However, the hostages wear the same clothes later, and this reminds us that ordinary workers pay the price of the plan. The drama therefore offers rebellion as a pleasure while quietly asking who gets hurt.</p>
+</div>
+
+<h2>4. Contexts</h2>
+
+<ul>
+    <li><strong>Economic:</strong> Spain was hit very hard by the crash of <strong>2008</strong>. Many people lost jobs and homes, while banks were rescued.</li>
+    <li><strong>Political:</strong> in <strong>2011</strong> thousands filled the squares of Spain in a protest movement against cuts and corruption.</li>
+    <li><strong>Cultural:</strong> Dalí, the Spanish love of melodrama, the Italian protest song.</li>
+    <li><strong>Social:</strong> debates on equality at work and violence against women.</li>
+</ul>
+
+<h2>5. Industry and audience</h2>
+
+<ul>
+    <li><strong>Antena 3</strong> is a commercial channel paid for by adverts. Over four million people watched the first episode. Then the audience <strong>fell</strong>.</li>
+    <li>At the end of 2017 <strong>Netflix</strong> bought the rights and re-cut the 15 long episodes into <strong>22 shorter ones</strong>. It did almost no promotion.</li>
+    <li><strong>Recommendations</strong> and word of mouth made it the most-watched Netflix series not in English in early <strong>2018</strong>.</li>
+    <li>Netflix then paid for <strong>new seasons</strong> with a much larger budget. A spin-off about Berlin and a Korean version followed.</li>
+    <li>Fans wore the costume at parties, and <strong>protesters</strong> wore it in real marches. Jenkins would call this participation.</li>
+    <li><strong>Hesmondhalgh:</strong> a proven success lowers risk, so a series that had ended was started again.</li>
+</ul>
+
+<h2>6. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>Tokyo wakes and phones her mother</strong></td><td>Narrator, sympathy, enigma</td></tr>
+    <tr><td><strong>The Professor's car</strong></td><td>Meeting, control, the "donor" of a quest</td></tr>
+    <tr><td><strong>The first lesson</strong></td><td>Rules, names, school setting</td></tr>
+    <tr><td><strong>The lorry and the masks</strong></td><td>Costume, colour, action editing</td></tr>
+    <tr><td><strong>The hostages</strong></td><td>Power, class, Alison and Arturo</td></tr>
+    <tr><td><strong>Raquel in the tent</strong></td><td>Sexism, a professional woman</td></tr>
+    <tr><td><strong>The shooting</strong></td><td>Broken rule, cliffhanger</td></tr>
+</table>
+
+<h2>7. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Lévi-Strauss</strong></td><td>Outsiders and the system, rules and love</td><td>The gang itself is divided</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Heist genre repeated and changed</td><td>Politics and colour matter too</td></tr>
+    <tr><td><strong>Barthes</strong></td><td>Mask, red, song. Many enigmas</td><td>Some signs are clear only in Spain</td></tr>
+    <tr><td><strong>van Zoonen, hooks</strong></td><td>Tokyo as subject and as display</td><td>Raquel isn't shown in that way</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Outsiders given a voice</td><td>Hostages have less voice</td></tr>
+</table>
+
+<h2>8. Linking with an American drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Mr Robot</strong></td><td>An attack on the financial system, a narrator with secrets</td></tr>
+    <tr><td><strong>Killing Eve</strong></td><td>Attractive criminals, clever policewomen</td></tr>
+    <tr><td><strong>Stranger Things</strong></td><td>A Netflix hit with strong visual symbols</td></tr>
+    <tr><td><strong>Atypical</strong></td><td>Voice-over and point of view</td></tr>
+</table>
+
+<div class="exam-tip">Learn the episode as OCR sets it: season 1, episode 1. The Netflix version is cut differently from the Spanish one, so check with your teacher which version you have watched.</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you explain five meanings of the costume and masks?</li>
+    <li>Can you describe two scenes that show Raquel's position at work?</li>
+    <li>Can you explain how the drama moved from falling ratings in Spain to a global audience?</li>
+</ul>
+
+</div>
+</body>
+</html>

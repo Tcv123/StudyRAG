@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.2 — Online News and Social Media</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Online News and Social Media</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 01 Section A: News</p>
+
+<h2>What this topic covers</h2>
+
+<p>In Component 01, Section A, you study the <strong>Daily Mail</strong> and <strong>The Guardian</strong> as brands: the printed papers, the <strong>websites</strong>, and the <strong>Facebook and Instagram</strong> feeds. The topic on newspapers covers ownership, politics and print. This one covers what changes <strong>online</strong>.</p>
+
+<div class="exam-tip">The exam gives you unseen front pages or online extracts, and it also asks an essay about news in general. Collect your own examples: two web pages and two posts from each brand, with dates.</div>
+
+<h2>1. From newspaper to news brand</h2>
+
+<div class="definition">
+    <strong>Convergence</strong> means that content which was once separate (print, video, sound, comment) now comes together on the same devices and under the same brand.
+</div>
+
+<table>
+    <tr><th></th><th>Print</th><th>Online</th></tr>
+    <tr><td><strong>Time</strong></td><td>Once a day</td><td>All the time</td></tr>
+    <tr><td><strong>Space</strong></td><td>Limited</td><td>Almost unlimited</td></tr>
+    <tr><td><strong>Form</strong></td><td>Text and image</td><td>Video, sound, galleries, live blogs</td></tr>
+    <tr><td><strong>Audience</strong></td><td>National, mostly older</td><td>Global, often younger</td></tr>
+    <tr><td><strong>Feedback</strong></td><td>Letters</td><td>Comments, shares, data</td></tr>
+    <tr><td><strong>Income</strong></td><td>Sales and adverts</td><td>Adverts, subscriptions, support</td></tr>
+</table>
+
+<h2>2. The Daily Mail online</h2>
+
+<p>The site was known as <strong>MailOnline</strong> until July 2025. It is now simply <strong>Daily Mail</strong> in every country.</p>
+
+<ul>
+    <li><strong>Layout:</strong> long, crowded pages with large pictures. A column of celebrity stories on the right became famous as the "sidebar of shame".</li>
+    <li><strong>Headlines:</strong> long and detailed. They tell most of the story, then tempt you with photographs.</li>
+    <li><strong>Content:</strong> crime, politics, health, royal family, celebrities. It is less political overall than the printed paper because its audience is wider.</li>
+    <li><strong>Funding:</strong> mainly <strong>adverts</strong>, which need huge traffic. Since 2024 some articles are only for <strong>DailyMail+</strong> subscribers. The aim is one million subscribers by 2028.</li>
+    <li><strong>Feeds:</strong> surprising, emotional or funny stories that people share.</li>
+</ul>
+
+<h2>3. The Guardian online</h2>
+
+<ul>
+    <li><strong>Layout:</strong> clear sections (News, Opinion, Sport, Culture, Lifestyle), colour codes and space between items.</li>
+    <li><strong>Headlines:</strong> shorter and more formal, though some ask questions or use quotations.</li>
+    <li><strong>Content:</strong> politics, climate, social justice, culture. It is famous for <strong>live blogs</strong>, podcasts and long investigations.</li>
+    <li><strong>Funding:</strong> no full paywall. Messages explain that journalism needs help. By 2026 it had about <strong>1.4 million</strong> recurring digital supporters, and more than a third of these were in the USA.</li>
+    <li><strong>Feeds:</strong> explainers in several slides, quotations, striking photographs. In November 2024 it stopped posting on <strong>X</strong>, which it called toxic.</li>
+</ul>
+
+<div class="answer">
+    <p>The support message at the end of a Guardian article is a piece of brand identity as well as a request. It names independence as a value and makes the reader a partner. This fits an audience that is educated, liberal and willing to pay for a principle. The Daily Mail's reward for staying on the page is different: another picture, another star, another advert.</p>
+</div>
+
+<h2>4. What the platforms do</h2>
+
+<p>Newspapers don't control <strong>Facebook</strong> or <strong>Instagram</strong>. <strong>Algorithms</strong> decide who sees a post. This creates three problems:</p>
+
+<ol>
+    <li><strong>Dependence.</strong> If the rules change, traffic falls.</li>
+    <li><strong>Advertising.</strong> Most online advertising money goes to <strong>Google and Meta</strong>.</li>
+    <li><strong>"Zero click".</strong> Search pages and artificial intelligence tools now answer questions without sending the user to the paper's site.</li>
+</ol>
+
+<p>Posts also lose <strong>context</strong>. A serious report appears between a friend's holiday and a cooking video.</p>
+
+<h2>5. Audiences online</h2>
+
+<ul>
+    <li>They <strong>choose</strong> and mix sources, often without noticing which brand a story comes from.</li>
+    <li>They <strong>respond</strong> with comments, shares and jokes.</li>
+    <li>They may live in an <strong>echo chamber</strong>, where most posts agree with them.</li>
+    <li>They are <strong>measured</strong>. Clicks and time on the page influence what editors do next.</li>
+</ul>
+
+<h2>6. Theory</h2>
+
+<table>
+    <tr><th>Theorist</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Shirky</strong></td><td>Audiences speak back and spread news</td><td>Editors still filter before publishing. Most users stay silent</td></tr>
+    <tr><td><strong>Hall (reception)</strong></td><td>Comments show preferred, negotiated and oppositional readings</td><td>We can't see how silent readers decode</td></tr>
+    <tr><td><strong>Curran and Seaton</strong></td><td>A few owners and platforms dominate</td><td>The Scott Trust and small sites show other models</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Companies spread a brand over many platforms to manage risk</td><td>News also has a public purpose</td></tr>
+    <tr><td><strong>Gerbner</strong></td><td>A daily feed of fear may shape a view of the world</td><td>His evidence came from television</td></tr>
+    <tr><td><strong>Livingstone and Lunt</strong></td><td>Global media are hard to regulate</td><td>They wrote about broadcasting</td></tr>
+</table>
+
+<h2>7. Contexts</h2>
+
+<ul>
+    <li><strong>Political:</strong> elections, arguments over migration, pressure to control platforms.</li>
+    <li><strong>Economic:</strong> falling print income, competition for attention.</li>
+    <li><strong>Social and cultural:</strong> celebrity culture, trust in news, debates on identity.</li>
+    <li><strong>Technological:</strong> smartphones, video, artificial intelligence.</li>
+</ul>
+
+<h2>8. Regulation</h2>
+
+<p>The Mail's journalism falls under <strong>IPSO</strong>, in print and online. The Guardian uses its own <strong>readers' editor</strong>. The <strong>ASA</strong> covers adverts. The <strong>Online Safety Act 2023</strong> places duties on platforms and not on recognised news publishers in the same way. A page can be read all over the world, so national rules have limits.</p>
+
+<h2>9. Comparing the two brands</h2>
+
+<table>
+    <tr><th></th><th>Daily Mail</th><th>The Guardian</th></tr>
+    <tr><td><strong>Page</strong></td><td>Crowded, picture-led</td><td>Ordered, with white space</td></tr>
+    <tr><td><strong>Typical pleasure</strong></td><td>Gossip, surprise, outrage</td><td>Understanding, shared values</td></tr>
+    <tr><td><strong>Voice</strong></td><td>Speaks for "ordinary people" against an elite</td><td>Speaks for equality and for global causes</td></tr>
+    <tr><td><strong>Representation online</strong></td><td>Women's bodies and celebrities get much space</td><td>More space for minority voices and for activists</td></tr>
+    <tr><td><strong>Risk</strong></td><td>Loss of traffic</td><td>Loss of supporters</td></tr>
+</table>
+
+<p><strong>Van Zoonen</strong> would question the Mail's picture galleries, where famous women are judged by their looks. A fair answer adds that many of the readers who click on them are women, who may read them with pleasure, irony or anger.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Treating the website as a copy of the paper.</li>
+    <li>Describing a post without naming its <strong>codes</strong>: image, words, layout, tone.</li>
+    <li>Writing that "everyone can now be a journalist". Some can publish. Few are heard.</li>
+</ul>
+
+<h2>11. Quick check</h2>
+
+<ul>
+    <li>Can you compare how the two brands would post the same story?</li>
+    <li>Can you explain three ways in which money shapes online media language?</li>
+    <li>Can you argue for and against the idea that online audiences have power?</li>
+</ul>
+
+</div>
+</body>
+</html>

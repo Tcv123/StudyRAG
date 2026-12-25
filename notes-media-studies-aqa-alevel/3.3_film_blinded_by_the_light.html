@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3 — Film: Blinded by the Light</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Film: Blinded by the Light</h1>
+<p class="spec-ref">AQA A-level Media Studies (7572) &mdash; Media One Section B</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Blinded by the Light" is your <strong>film</strong> product for Media One, Section B. It is studied for <strong>media industries only</strong>. You don't need to analyse scenes or characters. You need to know how the film was funded, made, marketed, distributed and regulated.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Director</strong></td><td>Gurinder Chadha</td></tr>
+    <tr><td><strong>Released</strong></td><td>August 2019 in the UK and USA</td></tr>
+    <tr><td><strong>Based on</strong></td><td>"Greetings from Bury Park", a memoir by Sarfraz Manzoor</td></tr>
+    <tr><td><strong>Story in one line</strong></td><td>In Luton in 1987, a British Pakistani teenager finds his voice through the songs of Bruce Springsteen</td></tr>
+    <tr><td><strong>Budget</strong></td><td>About $15 million (low to medium)</td></tr>
+    <tr><td><strong>Production companies</strong></td><td>Bend It Films, Levantine Films, Ingenious Media and others, with New Line Cinema</td></tr>
+    <tr><td><strong>Distributor</strong></td><td>Warner Bros.</td></tr>
+    <tr><td><strong>UK rating</strong></td><td>12A</td></tr>
+    <tr><td><strong>Worldwide box office</strong></td><td>Just under $20 million</td></tr>
+</table>
+
+<div class="exam-tip">Keep the story to one sentence in the exam. Marks come from industry knowledge.</div>
+
+<h2>1. Production</h2>
+
+<h3>An independent start</h3>
+
+<p>The film was developed outside Hollywood by a British director with her own company, <strong>Bend It Films</strong>. Chadha was known for <strong>Bend It Like Beckham</strong> (2002), a comedy drama about a British Asian girl who plays football. Her name suggests warmth, humour and cultural identity. This helped to win the trust of funders.</p>
+
+<h3>Shared funding</h3>
+
+<p>Several companies put in money. This <strong>shares the risk</strong>: if the film fails, no single company loses everything.</p>
+
+<div class="definition">
+    A <strong>low to medium budget</strong> film can't compete with a franchise film on effects or stars, so it needs other ways of attracting attention.
+</div>
+
+<h3>The music</h3>
+
+<p>Songs by a star like <strong>Bruce Springsteen</strong> would normally cost a great deal. He read the script and gave his support. His approval gave the film something that money can't easily buy: <strong>authenticity</strong> and a link to his fans.</p>
+
+<h2>2. Distribution</h2>
+
+<ol>
+    <li><strong>Festival:</strong> the film was first shown at <strong>Sundance</strong> in January 2019 and was received with enthusiasm.</li>
+    <li><strong>The deal:</strong> <strong>New Line Cinema</strong>, a label of <strong>Warner Bros.</strong>, bought the rights for a reported <strong>$15 million</strong>.</li>
+    <li><strong>Cinemas:</strong> it opened in the UK on 9 August 2019 and in more than 2,300 American cinemas a week later.</li>
+    <li><strong>After cinema:</strong> disc, download, television and streaming.</li>
+</ol>
+
+<div class="definition">
+    A <strong>distributor</strong> pays for marketing and gets the film into cinemas and on to platforms.
+</div>
+
+<p>This shows a common pattern: <strong>independent production, major distribution</strong>. The small company gains reach. The large company gains a new film without the risk of developing it.</p>
+
+<h3>Results</h3>
+
+<p>The film earned about <strong>$12 million in North America</strong> and <strong>$4 million in the UK</strong>. Its critics were mostly positive, but Warner Bros. had hoped for more. Remember that cinemas keep a share of ticket sales and that marketing costs extra. A film which earns a little more than its budget may still lose money.</p>
+
+<p>Why was it modest? Possible reasons are strong competition in August, no major film star, and a release that was perhaps too wide for a film that needed time and word of mouth.</p>
+
+<h2>3. Marketing</h2>
+
+<table>
+    <tr><th>Method</th><th>How it reduced risk</th></tr>
+    <tr><td><strong>Springsteen's songs and title</strong></td><td>A ready-made global audience</td></tr>
+    <tr><td><strong>"Based on a true story"</strong></td><td>Emotion and authenticity</td></tr>
+    <tr><td><strong>Genre: feel-good musical drama</strong></td><td>Clear expectations, after hits such as "Bohemian Rhapsody" (2018)</td></tr>
+    <tr><td><strong>1980s nostalgia</strong></td><td>Attracts people who remember the period</td></tr>
+    <tr><td><strong>Director's name</strong></td><td>Promise of a certain style</td></tr>
+    <tr><td><strong>Posters and trailer</strong></td><td>Bright, joyful images. Less about racism and unemployment</td></tr>
+    <tr><td><strong>Social media</strong></td><td>Cheap, and fans share it</td></tr>
+</table>
+
+<div class="answer">
+    <p>The marketing placed Springsteen's music at its centre because the leading actor was not yet known. Hesmondhalgh argues that companies use familiar elements to deal with uncertain demand. Here a famous song title, a popular genre and a true story do the work that a star would do in a more expensive film. The modest box office shows that such methods lower the risk but don't remove it.</p>
+</div>
+
+<h2>4. Regulation</h2>
+
+<p>The <strong>BBFC</strong> gave the film a <strong>12A</strong>. Children under 12 could see it with an adult, so families and teenagers were included. The film has racist language and some violence, but shows them critically.</p>
+
+<p><strong>Livingstone and Lunt</strong> would note that such ratings work in cinemas. On streaming services, much of the responsibility moves to platforms and parents.</p>
+
+<h2>5. Contexts</h2>
+
+<ul>
+    <li><strong>Economic:</strong> big franchises take most screens and marketing attention. Smaller films need festivals, niches or streaming.</li>
+    <li><strong>Cultural:</strong> music films and 1980s nostalgia were popular.</li>
+    <li><strong>Social and political:</strong> the story of racism and belonging in Thatcher's Britain was easy to link with arguments about identity after the Brexit vote of 2016. This gave journalists something to write about.</li>
+    <li><strong>Industry:</strong> there was growing demand for diverse stories and directors.</li>
+</ul>
+
+<h2>6. Applying theory</h2>
+
+<table>
+    <tr><th>Theory</th><th>Supports</th><th>Challenges</th></tr>
+    <tr><td><strong>Curran and Seaton</strong></td><td>A major company controls access to mass audiences</td><td>A diverse, personal story was still made</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Known music, genre, director, shared cost</td><td>It isn't a franchise, and the makers had cultural aims</td></tr>
+    <tr><td><strong>Livingstone and Lunt</strong></td><td>Ratings protect, and streaming weakens them</td><td>Their work is about broadcasting</td></tr>
+</table>
+
+<div class="exam-tip">A good answer to "driven by profit" uses this film on <strong>both</strong> sides. Warner wanted a hit, but Chadha and Manzoor also wanted to tell a story about their community.</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Analysing camera work, costume or character.</li>
+    <li>Calling it "a Hollywood film" or "a purely independent film". It is a mixture.</li>
+    <li>Saying that it was a complete failure or a huge success. Use the figures.</li>
+    <li>Mixing up <strong>budget</strong>, <strong>the price of the deal</strong> and <strong>box office</strong>.</li>
+</ul>
+
+<h2>8. Quick check</h2>
+
+<ul>
+    <li>Can you explain each step from script to audience?</li>
+    <li>Can you name four marketing methods and say how each one reduced risk?</li>
+    <li>Can you argue for and against the power of large companies, using this film?</li>
+</ul>
+
+</div>
+</body>
+</html>

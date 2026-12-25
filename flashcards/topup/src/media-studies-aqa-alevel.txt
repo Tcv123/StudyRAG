@@ -1,0 +1,835 @@
+deck: Media Studies|AQA|alevel
+# AQA A-level Media Studies (7572).
+# Made by scripts/build-course.js from scripts/courses/media-studies-aqa-alevel/.
+
+## 1.1
+What are Barthes's two levels of meaning? ~~ Denotation (literal) and connotation (associated). Repeated connotations can become myth.
+What are Barthes's five narrative codes? ~~ Enigma (hermeneutic), action (proairetic), semantic, symbolic and cultural (referential).
+Icon, index, symbol: how do you tell them apart? ~~ An icon looks like the thing, an index is caused by it, and a symbol is learned.
+Semiotics: one strength and one limit? ~~ Strength: precise analysis of any product. Limit: ignores ownership and how real audiences respond.
+What is a commutation test? ~~ Imagine swapping one sign for another and see how the meaning changes.
+What makes a sign ideological? ~~ It carries values, and through repetition it can make them seem natural.
+What is semiotics? ~~ The study of signs and their meanings.
+Which theorist is linked with semiotics in all three specifications? ~~ Roland Barthes.
+What is a "sign"? ~~ Anything that carries meaning.
+What is a "signifier"? ~~ The form a sign takes, such as a word or image.
+What is the "signified"? ~~ The idea or concept a sign brings to mind.
+What is "denotation"? ~~ The literal meaning of a sign.
+What is "connotation"? ~~ The associated meanings of a sign.
+What is an "icon" in semiotics? ~~ A sign that looks like what it stands for.
+What is an "index" in semiotics? ~~ A sign linked to its meaning by cause or evidence.
+What is a "symbol" in semiotics? ~~ A sign whose meaning is learned by agreement.
+What is "anchorage"? ~~ Words that fix the meaning of an image.
+What did Barthes call connotations that seem natural and true? ~~ Myths.
+What is a "code" in media? ~~ A system of signs that creates meaning.
+What is "ideology"? ~~ A set of ideas and beliefs about society.
+What is a "paradigm"? ~~ A set of signs from which one is chosen.
+What is a "syntagm"? ~~ Signs combined in a sequence or arrangement.
+What does "polysemic" mean? ~~ Open to several meanings.
+Which is a connotation of a low-angle shot of a politician? ~~ Power and authority.
+Which is a denotation of a magazine cover? ~~ A woman in a white shirt looks at the camera.
+Why do two viewers sometimes read one sign in different ways? ~~ Connotations depend on culture and experience.
+Which statement shows the difference between signifier and signified? ~~ The word "lion", and the idea of a lion.
+What does a commutation test do? ~~ Swaps one sign for another to see how meaning changes.
+Why might a charity use a black and white photograph? ~~ It connotes seriousness and truth.
+Which feature belongs to the technical codes of a print product? ~~ Lighting and camera angle.
+
+## 1.2
+What are Todorov's five stages? ~~ Equilibrium, disruption, recognition, repair, new equilibrium.
+What question should follow each binary opposition you spot? ~~ Which side does the product favour, and what does that show about its ideology?
+Where does Todorov's model fit badly? ~~ Long serials, open endings, multi-strand stories and games in which players choose.
+Give four common binary oppositions. ~~ Good and evil, male and female, rich and poor, nature and technology.
+What is the difference between restricted and unrestricted narration? ~~ Restricted: we know only what one character knows. Unrestricted: we know more than the characters.
+What is Propp known for? ~~ Finding repeated character types in folk tales, such as hero, villain, donor and helper.
+What is a "narrative"? ~~ The way a story is organised and told.
+Which theorist said that narratives move from equilibrium to a new equilibrium? ~~ Tzvetan Todorov.
+What is "equilibrium" in Todorov's theory? ~~ A state of balance at the start.
+What is the "disruption"? ~~ An event that upsets the balance.
+What comes at the end of Todorov's model? ~~ A new equilibrium.
+Which theorist is linked with structuralism and binary oppositions? ~~ Claude Lévi-Strauss.
+What is a "binary opposition"? ~~ A pair of contrasting ideas.
+What is "diegesis"? ~~ The world of the story.
+What is non-diegetic sound? ~~ Sound that the characters can't hear.
+What is "causality" in a narrative? ~~ One event leads to another.
+What is a "linear" narrative? ~~ Events are told in time order.
+What is an "enigma"? ~~ A question that hooks the audience.
+What is a "flashback"? ~~ A scene set earlier in time.
+What is a "cliffhanger"? ~~ An ending that leaves suspense.
+What is a "quest narrative"? ~~ A story in which someone seeks a goal.
+What is a "masterplot"? ~~ A story pattern that a culture keeps repeating.
+What is an "open ending"? ~~ One that leaves questions unanswered.
+What is a "multi-strand" narrative? ~~ One with several storylines.
+What is "narration"? ~~ The act of telling a story.
+Why is the last stage called a "new" equilibrium? ~~ Life is balanced again, but something has changed.
+What did Lévi-Strauss study before his ideas were used in media? ~~ Myths from different cultures.
+How do binary oppositions carry ideology? ~~ One side is usually valued above the other.
+Why does Todorov's model fit some long television series badly? ~~ The ending may be delayed for many episodes.
+How can Todorov's theory be applied to a news story? ~~ The event is a disruption, and the report hopes for order.
+
+## 1.3
+Neale in one sentence? ~~ Genres need repetition to be recognised and difference to stay interesting.
+Name three hybrids. ~~ Science fiction western, crime comedy, horror romance.
+What are Neale's genres of order and integration? ~~ Order: conflict settled by force (western, crime). Integration: conflict settled by coming together (musical, romance).
+Give one limit of Neale's theory. ~~ It was developed from film, so it fits newspapers and online news less well.
+Why do streaming services care about genre? ~~ Labels help them to recommend programmes and keep subscribers.
+What does iconography include? ~~ Settings, props, costumes, colours and typical images.
+What is a "genre"? ~~ A category of products with shared conventions.
+Which theorist is linked with genre in the specification? ~~ Steve Neale.
+What are "conventions"? ~~ Features we expect in a genre.
+What did Neale say genres depend on? ~~ Repetition and difference.
+What is a "hybrid" genre? ~~ A mix of two or more genres.
+What is a "sub-genre"? ~~ A smaller category inside a genre.
+Which is a convention of horror? ~~ Dark settings and suspense.
+Which is a convention of a crime drama? ~~ An investigation.
+Which is a sub-genre of horror? ~~ Slasher.
+What does "iconography" mean? ~~ Typical objects, settings and images of a genre.
+Which object is iconography of the western? ~~ A cowboy hat.
+Why do audiences like genre? ~~ They know what to expect.
+Why do producers like genre? ~~ It reduces financial risk.
+What is a "genre cycle"? ~~ A period when one type of product is very popular.
+What is a "parody"? ~~ A product that makes fun of a genre.
+What does "dynamic" mean when we describe genre? ~~ It changes over time.
+What helps to tell audiences the genre of a film before they see it? ~~ Posters and trailers.
+Which is a convention of a lifestyle magazine cover? ~~ A masthead and cover lines.
+What does Neale mean by "difference"? ~~ Something new that keeps a genre fresh.
+Why is pure repetition a problem for producers? ~~ Audiences become bored.
+Why is too much difference a risk? ~~ Audiences may not know what they are getting.
+What did Neale call the shared set of expectations that audiences and industry have about genre? ~~ The generic regime or expectations.
+Which part of Neale's idea does a poster for a "zombie romance" show best? ~~ Hybridity.
+How does a trailer use genre to sell a film? ~~ It shows familiar conventions quickly.
+
+## 1.4
+Pastiche or parody? ~~ Both imitate. Parody makes fun of the source, and pastiche simply copies its style.
+Give three signs that a product is postmodern. ~~ Intertextuality, self-reflexive jokes, and a mix of genres or of high and popular culture.
+Baudrillard's main idea in one sentence? ~~ Media signs now refer to each other, so we live in hyperreality, where copies replace the real.
+Give one limit of Baudrillard's theory. ~~ It is very general, hard to test, and seems to ignore real inequality and audience judgement.
+What did Baudrillard say about the Gulf War? ~~ That for most people it was a media event made of images, so it "did not take place" as they imagined it.
+Why is Disneyland an example? ~~ It is a perfect copy of a world that never existed, and so a simulacrum.
+Which theorist is linked with postmodernism in the specification? ~~ Jean Baudrillard.
+What is "hyperreality"? ~~ When the copy seems more real than reality.
+What is a "simulacrum"? ~~ A copy without a real original.
+What is "simulation" in Baudrillard's theory? ~~ Imitation that replaces the real thing.
+What is "pastiche"? ~~ Imitating an earlier style.
+What is "bricolage"? ~~ Making something new from existing pieces.
+What is "intertextuality"? ~~ One text refers to another.
+What is a "parody"? ~~ An imitation that mocks its source.
+What does "self-reflexive" mean? ~~ A product draws attention to itself as media.
+What is a "metanarrative" or grand narrative? ~~ A big story that claims to explain the world.
+How do postmodernists see grand narratives such as progress? ~~ With doubt.
+What does "implosion" mean for Baudrillard? ~~ The line between media and reality collapses.
+Which example best shows hyperreality? ~~ A filtered selfie that looks better than the person.
+Which place did Baudrillard use as an example of hyperreality? ~~ Disneyland.
+What does "breaking the fourth wall" mean? ~~ A character speaks to the audience.
+What is "irony"? ~~ A gap between what is said and what is meant.
+Which mix is typical of postmodern style? ~~ High culture and popular culture.
+What is "nostalgia"? ~~ A longing for the past.
+Which product is most clearly self-reflexive? ~~ A sitcom about people making a sitcom.
+What is a "remix"? ~~ A new version made from parts of an old work.
+Why might Baudrillard call a theme park castle a simulacrum? ~~ It copies a fairy tale castle that never existed.
+Why can social media profiles be called hyperreal? ~~ An edited life can seem better than real life.
+What does Baudrillard say about signs in a media-filled world? ~~ They refer to other signs and not to reality.
+What is the difference between pastiche and parody? ~~ Parody mocks its source, but pastiche doesn't have to.
+
+## 1.5
+What are Hall's key points on representation? ~~ Representation constructs meaning; stereotypes fix it and reduce people; this is linked with power, but meanings can be contested.
+Give three steps in the process of representation. ~~ Selection, combination, and positioning of the audience.
+Name four things to check in any representation. ~~ Who is shown, who is missing, who made it, and whose interests it serves.
+Stereotype, countertype, token: how do they differ? ~~ A stereotype repeats a fixed idea, a countertype challenges it, and a token is included only for show.
+Why does Hall link stereotypes with inequality? ~~ They are most common where power is unequal, and they are used against the group with less of it.
+What is "representation"? ~~ How the media present people, places and ideas.
+Which theorist is linked with theories of representation? ~~ Stuart Hall.
+What is a "stereotype"? ~~ A simple, fixed idea about a group.
+What is a "countertype"? ~~ An image that challenges a stereotype.
+What is "selection" in media? ~~ Choosing what to include.
+What is "combination"? ~~ Putting chosen elements together.
+What does "misrepresentation" mean? ~~ Showing a group in a false or unfair way.
+What is "dominant ideology"? ~~ The beliefs of those with the most power.
+What is "hegemony"? ~~ Power kept by making ideas seem like common sense.
+What does "constructed reality" mean? ~~ The media build a version of the world.
+What is "audience positioning"? ~~ Placing viewers so they see things in a certain way.
+What is "tokenism"? ~~ Including one person from a group just for show.
+What is "under-representation"? ~~ A group appears less than it should.
+What is "mediation"? ~~ The process by which the media shape events before we see them.
+What did Hall say stereotypes do to people? ~~ Reduce them to a few simple features.
+What does "the Other" mean? ~~ A group shown as different from "us".
+Which is a representation of place? ~~ A city shown as dirty and dangerous.
+Who constructs representations? ~~ Producers, through their choices.
+Which question helps you to analyse a representation? ~~ Who is shown, and who is left out?.
+What does Hall mean when he says that representation is "constitutive"? ~~ It helps to create the meaning of things.
+How are stereotypes linked with power? ~~ Those with power are more able to define others.
+Why do producers use stereotypes? ~~ They communicate quickly to a wide audience.
+Which is an example of a positive stereotype? ~~ All Asian students are good at maths.
+Why can a positive stereotype still be harmful? ~~ It treats a whole group as if they were the same.
+What does hegemony explain about representation? ~~ Why unequal ideas can seem normal.
+
+## 1.6
+Gauntlett in three words? ~~ Fluid, constructed, negotiated.
+Butler's best-known idea? ~~ Gender is a performance: a "stylised repetition of acts" that comes to look natural.
+How are Gauntlett and Butler different? ~~ Gauntlett looks at how audiences use media to build identity. Butler looks at how gender itself is produced.
+Give one criticism of Gauntlett. ~~ He may overestimate choice and underestimate the power of media companies.
+What makes an act subversive for Butler? ~~ It breaks the usual pattern and shows that gender was never natural.
+What is meant by a contradictory representation? ~~ One product offers ideas that don't agree, such as "love your body" next to a diet plan.
+Which theorist wrote about media and identity? ~~ David Gauntlett.
+Which theorist is linked with gender performativity? ~~ Judith Butler.
+What is "identity"? ~~ Our sense of who we are.
+What does it mean that identity is "fluid"? ~~ It can change over time.
+What does it mean that identity is "constructed"? ~~ We build it, using things around us.
+What does "negotiated identity" mean? ~~ Identity worked out between ourselves and others.
+What is "collective identity"? ~~ A shared sense of belonging to a group.
+What is a "role model"? ~~ A person whose behaviour others may copy.
+What is the difference between sex and gender in this topic? ~~ Sex is about biology, gender is about social roles.
+What does Butler mean by "performativity"? ~~ Gender is created through repeated acts.
+What is "gender trouble"? ~~ Actions that disturb the usual ideas of gender.
+What does "masculinity" mean? ~~ Qualities that society links with men.
+What does "femininity" mean? ~~ Qualities that society links with women.
+What does "binary" mean when used of gender? ~~ Divided into two categories only.
+What did Gauntlett say about older media images of men and women? ~~ They were more traditional and simple.
+What does Gauntlett say audiences do with media images? ~~ Pick and mix ideas to build identities.
+What is "heteronormativity"? ~~ Treating heterosexuality as the normal state.
+Which phrase is linked with Gauntlett? ~~ Pick and mix.
+How would Gauntlett describe a magazine reader who uses some advice and ignores the rest? ~~ As an active user building an identity.
+Which product best supports Gauntlett's view of modern media? ~~ A magazine showing varied ways to be a man.
+How does Butler's view differ from the idea that boys are "naturally" tough? ~~ Toughness is learned and repeated, not natural.
+Why does Butler stress repetition? ~~ Repeated acts make gender look natural.
+What might happen to people who don't perform gender as expected? ~~ They may be criticised or excluded.
+How do social media fit Gauntlett's ideas? ~~ People make and share their own identities.
+
+## 1.7
+van Zoonen: three key ideas? ~~ Gender is constructed through discourse; women's bodies are displayed as spectacle; the media are shaped by patriarchy.
+bell hooks: three key ideas? ~~ Feminism is a struggle to end oppression; race, class and gender combine; representation should be challenged from the margins.
+Who first used the term "intersectionality"? ~~ The legal scholar Kimberlé Crenshaw, in 1989.
+Who introduced the male gaze and when? ~~ Laura Mulvey, in 1975, writing about Hollywood cinema.
+Give a limit of each feminist theorist. ~~ van Zoonen says less about race and class. hooks is general and not focused on one media form.
+Empowered or objectified: which questions help you decide? ~~ Who controls the image? Whose view does the camera take? Who profits?
+Which two feminist theorists are named in the specification? ~~ Liesbet van Zoonen and bell hooks.
+What is "patriarchy"? ~~ A society in which men hold most power.
+What is the "male gaze"? ~~ Showing women as objects for men to look at.
+Which film theorist introduced the term "male gaze"? ~~ Laura Mulvey.
+What is "objectification"? ~~ Treating a person as a thing.
+What is "voyeurism"? ~~ Pleasure in watching people without their knowledge.
+What does "sexualisation" mean? ~~ Presenting someone mainly in terms of sexual appeal.
+What is "intersectionality"? ~~ The way race, class and gender combine in inequality.
+Which theorist is most linked with race, class and gender together? ~~ bell hooks.
+Why did bell hooks write her name in lower case? ~~ To put her ideas before herself.
+What is feminism, according to bell hooks? ~~ A struggle to end sexist oppression.
+What does van Zoonen say about women's bodies in Western media? ~~ They are displayed as a spectacle to be looked at.
+What does "gender as discourse" mean? ~~ Gender's meaning depends on culture and language.
+What is "post-feminism"? ~~ The idea that feminism has done its job.
+What is the "female gaze"? ~~ A way of looking that takes a woman's point of view.
+What does "domestic" mean in "domestic role"? ~~ To do with home and family.
+What is "raunch culture"? ~~ Treating sexual display as if it were freedom.
+What is "sexism"? ~~ Unfair treatment because of sex or gender.
+What is meant by "emphasised femininity"? ~~ Femininity that fits what men are thought to want.
+What does "empowerment" mean? ~~ Gaining control and confidence.
+Which question is typical of bell hooks's approach? ~~ How does this image treat black working-class women?.
+What did bell hooks criticise in some feminism? ~~ It centred on white, middle-class women.
+How does van Zoonen link media work and gender? ~~ Male-dominated media organisations affect what is shown.
+Why might a "strong female character" still disappoint a feminist critic? ~~ She may still be there mainly to be looked at.
+
+## 1.8
+Gilroy: three key ideas? ~~ The Black Atlantic, double consciousness and postcolonial melancholia.
+What is the title and date of Gilroy's best-known book? ~~ "The Black Atlantic: Modernity and Double Consciousness", 1993.
+Who wrote "Orientalism"? ~~ Edward Said, in 1978.
+Who wrote about nations as "imagined communities"? ~~ Benedict Anderson, in 1983.
+Why does Gilroy use the image of a ship? ~~ Ships crossed the Atlantic with slaves, goods, ideas and music, so they stand for movement and mixing.
+Give one limit of Gilroy's theory. ~~ It puts race first, so it may say less about class, gender or shared experience.
+Which theorist is linked with postcolonial theory in the specification? ~~ Paul Gilroy.
+What is "ethnicity"? ~~ A shared culture, history or origin.
+What does "postcolonial" mean? ~~ Relating to the effects of empire after it ended.
+What is a "diaspora"? ~~ A people spread across the world from one origin.
+What is the "Black Atlantic"? ~~ Gilroy's name for a shared culture across Africa, the Americas and Europe.
+What is "double consciousness"? ~~ Seeing yourself through your own eyes and those of a white society.
+Who first used the phrase "double consciousness" for black Americans? ~~ W.E.B. Du Bois.
+What is "racism"? ~~ Prejudice or unequal treatment based on race.
+What is "Orientalism"? ~~ The West's view of the East as strange and inferior.
+Which writer is linked with Orientalism? ~~ Edward Said.
+What is "the Other"? ~~ A group shown as different and inferior.
+What is "multiculturalism"? ~~ Many cultures living together in one society.
+What does "marginalisation" mean? ~~ Pushing a group to the edge of society.
+What is "cultural imperialism"? ~~ One culture spreading and dominating others.
+What is an "imagined community"? ~~ A nation whose members feel linked though most never meet.
+What is "exoticism"? ~~ Showing a culture as strange and exciting.
+What is "assimilation"? ~~ Being expected to fit into the main culture.
+Which Atlantic event is central to Gilroy's work? ~~ The slave trade.
+What does "whiteness as the norm" mean? ~~ White people are treated as the standard, without being named.
+What does Gilroy reject? ~~ The idea that racial or national cultures are pure.
+What does Gilroy mean by "postcolonial melancholia"? ~~ Britain has not come to terms with the loss of its empire.
+Why is music important in Gilroy's Black Atlantic? ~~ It mixes and carries culture across countries.
+How does "diaspora" challenge ideas of nation? ~~ Identity can link people across borders.
+Which is an example of double consciousness? ~~ A black student thinks about how white classmates may judge his accent.
+
+## 1.9
+Curran and Seaton in one sentence? ~~ A few companies, driven by profit and power, control the media, and this limits variety, creativity and quality.
+Hesmondhalgh in one sentence? ~~ Cultural industries face high risk, so they use integration, stars, genres and series to reduce it.
+Vertical or horizontal: how do you remember? ~~ Vertical goes down the chain from making to selling. Horizontal spreads across companies at the same level.
+Give four sources of media funding. ~~ Advertising, subscriptions, licence fee, and direct sales. Also grants and donations.
+Name three ways to reduce risk. ~~ Stars, established genres, and series or franchises.
+What is the title of Curran and Seaton's book? ~~ "Power Without Responsibility", first published in 1981.
+Which theorists are linked with power and media industries? ~~ James Curran and Jean Seaton.
+Which theorist is linked with cultural industries? ~~ David Hesmondhalgh.
+What is a "conglomerate"? ~~ A large company that owns many others.
+What is "vertical integration"? ~~ Owning different stages, such as production and distribution.
+What is "horizontal integration"? ~~ Buying companies at the same stage or in similar fields.
+What is "diversification"? ~~ Moving into different types of business.
+What is "media concentration"? ~~ Few companies own most of the media.
+What is "production"? ~~ Making a media product.
+What is "distribution"? ~~ Getting a product to audiences and marketing it.
+What is "circulation"? ~~ How a product reaches and moves among audiences.
+What is an "independent" company? ~~ One not owned by a major conglomerate.
+What is "public service broadcasting"? ~~ Broadcasting that aims to serve the public, not only make profit.
+How is the BBC mainly funded in the UK? ~~ By the licence fee.
+What is a "subscription"? ~~ A regular payment for access.
+What is "synergy"? ~~ Parts of a company promoting each other's products.
+What is a "franchise"? ~~ A series of linked products under one brand.
+What is "convergence"? ~~ Different media technologies coming together.
+What is meant by "commodification"? ~~ Turning culture into something to be sold.
+What is a "press baron"? ~~ A powerful owner of newspapers.
+What is "globalisation"? ~~ Growing links between countries and markets.
+What is Curran and Seaton's main argument about ownership? ~~ Media are controlled by a few companies driven by profit and power.
+What do they say would help the media to be more adventurous? ~~ Varied patterns of ownership.
+What does Hesmondhalgh say about risk? ~~ Cultural industries are risky, so companies try to reduce it.
+How do companies reduce risk, according to Hesmondhalgh? ~~ They use stars, genres and series.
+
+## 1.10
+Livingstone and Lunt: what is the central tension? ~~ Protecting citizens from harm and serving society, against giving consumers choice and value.
+Match the regulators: film, games, press, broadcasting, adverts. ~~ BBFC, PEGI, IPSO, Ofcom, ASA.
+What makes regulation harder today? ~~ Globalisation, convergence, on-demand viewing and content made by users.
+What is the title of Livingstone and Lunt's book? ~~ "Media Regulation", published in 2012.
+Give one limit of their theory. ~~ It is based on UK broadcasting and Ofcom, so it fits print and global online media less well.
+What is "regulation" of the media? ~~ Rules and bodies that control what media may do.
+Which theorists are linked with regulation? ~~ Sonia Livingstone and Peter Lunt.
+Which body regulates broadcasting in the UK? ~~ Ofcom.
+Which body gives films their age ratings in the UK? ~~ BBFC.
+Which body regulates most national newspapers in the UK? ~~ IPSO.
+Which body deals with complaints about adverts in the UK? ~~ ASA.
+Which system gives age ratings to video games in the UK? ~~ PEGI.
+What is the "watershed" on UK television? ~~ 9 pm, after which adult content can be shown.
+What is a "citizen" in Livingstone and Lunt's work? ~~ A member of society with rights and needs.
+What is a "consumer" in their work? ~~ A person who buys and chooses products.
+What does "self-regulation" mean? ~~ An industry sets and applies its own rules.
+What is "censorship"? ~~ Stopping or cutting content.
+What is the "public interest"? ~~ What benefits society as a whole.
+What is "impartiality" in news? ~~ Not taking sides.
+What is the "public sphere"? ~~ A space where citizens can discuss public issues.
+What does "media literacy" mean? ~~ The ability to understand and judge media.
+What does "deregulation" mean? ~~ Reducing the rules.
+Which act gave Ofcom new duties over online safety? ~~ Online Safety Act 2023.
+What does "transnational" mean? ~~ Crossing national borders.
+Which body preceded IPSO as the press regulator? ~~ Press Complaints Commission.
+What do Livingstone and Lunt see as the tension in UK media regulation? ~~ Protecting citizens, or giving consumers choice.
+What do they think has happened to the interests of citizens? ~~ They have lost ground to the interests of consumers.
+Why is online content hard to regulate? ~~ It crosses borders and appears in huge amounts.
+Why is press regulation in the UK debated? ~~ Free speech must be balanced with privacy and accuracy.
+What led to the Leveson Inquiry in 2011? ~~ Phone hacking by journalists.
+
+## 1.11
+What are the four main gratifications? ~~ Information, personal identity, social interaction, and entertainment or escapism.
+Demographic or psychographic: "single, adventurous, loves design"? ~~ Mostly psychographic, as it describes lifestyle and interests.
+What are the social grades? ~~ A, B: professional and managerial. C1: junior office staff. C2: skilled manual. D: semi-skilled and unskilled. E: casual workers, pensioners and people without work.
+How are UK television and radio audiences measured? ~~ BARB measures television, and RAJAR measures radio.
+Why does niche media need loyal audiences? ~~ The audience is small, so each reader, listener or donation matters more.
+What is a "target audience"? ~~ The group a product is made for.
+What are "demographics"? ~~ Facts such as age, gender and social class.
+What are "psychographics"? ~~ Grouping people by values, attitudes and lifestyle.
+What is a "mass audience"? ~~ A very large and mixed audience.
+What is a "niche audience"? ~~ A small group with a special interest.
+What do the letters ABC1C2DE describe? ~~ Social grades based on occupation.
+Which demographic group is usually called "millennials"? ~~ People born from about 1981 to 1996.
+What is "mode of address"? ~~ How a product speaks to its audience.
+What does "aspirational" mean? ~~ Appealing to what people would like to be.
+What is a "gatekeeper"? ~~ A person who decides what reaches the public.
+Which theory asks what people do with the media? ~~ Uses and gratifications.
+Which theorists are linked with uses and gratifications? ~~ Blumler and Katz.
+What does "personal identity" mean as a gratification? ~~ Finding yourself reflected in media.
+What is BARB? ~~ The body that measures UK television audiences.
+What is RAJAR? ~~ The body that measures UK radio audiences.
+What is "viral marketing"? ~~ Marketing that spreads as people share it.
+What is a "teaser"? ~~ A short advert that raises interest.
+What is "cultural capital"? ~~ Knowledge and taste that give a person status.
+Who developed the idea of cultural capital? ~~ Pierre Bourdieu.
+Which cover line uses direct address? ~~ "You deserve better".
+What do advertisers pay a magazine for? ~~ Access to its readers.
+Why is a niche audience valuable to some advertisers? ~~ It is precisely the group they want to reach.
+How do algorithms help producers to reach audiences? ~~ They recommend content based on past behaviour.
+Which gratification fits talking about last night's episode at school? ~~ Social interaction.
+Which gratification fits checking a news app for travel problems? ~~ Information.
+
+## 1.12
+Bandura and Gerbner: what is the difference? ~~ Bandura: direct imitation of behaviour. Gerbner: slow change in beliefs through heavy viewing.
+Name Cohen's two key terms. ~~ Moral panic and folk devils.
+When did Bandura carry out the Bobo doll studies? ~~ In 1961 and 1963.
+Two limits of effects theories? ~~ They underestimate active interpretation, and it's hard to separate media from other causes.
+What is the Mean World Index? ~~ Gerbner's set of questions that measured how far people see others as selfish and dangerous.
+Which theorist is linked with social learning and imitation? ~~ Albert Bandura.
+Which theorist is linked with cultivation theory? ~~ George Gerbner.
+What did children copy in Bandura's experiment? ~~ Aggression towards a Bobo doll.
+What does the "hypodermic needle" model claim? ~~ Media inject messages into passive audiences.
+What is "cultivation"? ~~ Slow shaping of beliefs by repeated media messages.
+Which medium did Gerbner mainly study? ~~ Television.
+What is "mean world syndrome"? ~~ Believing the world is more dangerous than it is.
+What is a "heavy viewer"? ~~ Someone who watches a lot of television.
+What is "mainstreaming"? ~~ Heavy viewers from different groups come to share similar views.
+What is "resonance"? ~~ Media messages feel stronger when they match real life.
+What is a "moral panic"? ~~ Exaggerated public fear about a threat to society.
+Who is linked with moral panics about mods and rockers? ~~ Stanley Cohen.
+What does "desensitisation" mean? ~~ Becoming less shocked by repeated content.
+What is a "copycat" crime? ~~ A crime said to be based on a media story.
+What is a "passive" audience? ~~ One that accepts messages without question.
+What is "imitation"? ~~ Copying what we see.
+What is "socialisation"? ~~ Learning the values of a society.
+What does "enculturation" mean? ~~ Taking in the values of a culture over time.
+What is a "short-term" effect? ~~ A direct reaction soon after viewing.
+Which body might use effects research to protect children? ~~ A media regulator.
+What was shown to be important in Bandura's studies besides seeing violence? ~~ Whether the model was rewarded or punished.
+How is Gerbner's view different from Bandura's? ~~ It's about long-term beliefs, not direct copying.
+Why was the Bobo doll study criticised? ~~ It was an artificial situation with a toy made to be hit.
+What is the "cultivation differential"? ~~ The gap in beliefs between light and heavy viewers.
+Which regulation could be supported by Bandura's work? ~~ The 9 pm watershed.
+
+## 1.13
+Hall's three positions? ~~ Dominant-hegemonic (preferred), negotiated and oppositional.
+Agenda setting or framing? ~~ Agenda setting is about which issues we think about. Framing is about how we think about them.
+When did Hall write about encoding and decoding? ~~ In 1973, about television.
+Oppositional or aberrant? ~~ An oppositional reader understands and rejects. An aberrant reader decodes in a way that wasn't foreseen.
+One strength and one limit of reception theory? ~~ Strength: explains different responses and keeps power in view. Limit: assumes that there is one preferred meaning.
+Whose study of "Nationwide" tested Hall's model? ~~ David Morley's, published in 1980.
+Which theorist is linked with reception theory? ~~ Stuart Hall.
+What is "encoding"? ~~ Producers putting meanings into a product.
+What is "decoding"? ~~ Audiences making sense of a product.
+What is the "dominant" or "preferred" reading? ~~ The meaning that the producer intended.
+What is a "negotiated" reading? ~~ Accepting some of the message but not all of it.
+What is an "oppositional" reading? ~~ Understanding the message but rejecting it.
+How many main positions did Hall describe? ~~ Three.
+What is an "aberrant" reading? ~~ A reading the producer didn't expect or intend.
+What do reception theorists think about audiences? ~~ They are active in making meaning.
+What is "agenda setting"? ~~ Media tell people which issues matter.
+What is "framing"? ~~ Presenting an issue from a certain angle.
+Which factor can affect how a person decodes a text? ~~ Their cultural background.
+What does "context of consumption" mean? ~~ Where, when and how we use a product.
+What does "polysemic" mean? ~~ Having several possible meanings.
+Which word does Hall use for the ruling view that most messages carry? ~~ Hegemonic.
+What helps to encourage a preferred reading in print? ~~ Headlines and captions.
+What does Hall mean by saying that there's no "necessary correspondence" between encoding and decoding? ~~ The meaning sent and the meaning received may differ.
+How is Hall's theory different from the hypodermic model? ~~ It sees audiences as interpreting, not only receiving.
+Why does Hall think that preferred readings are common? ~~ Codes and dominant ideas are widely shared.
+Which feature of an old advert might bring an oppositional reading today? ~~ Sexist language.
+How can comments under an online article support Hall's theory? ~~ They show readers accepting, questioning and rejecting it.
+Why might satire often be decoded in unexpected ways? ~~ Some people miss the irony.
+What could a producer do to reduce oppositional readings? ~~ Use clear anchorage and familiar codes.
+Who might make an oppositional reading of a beauty magazine? ~~ A feminist who sees it as creating insecurity.
+
+## 1.14
+Jenkins: three key terms? ~~ Fandom, participatory culture and textual poaching.
+Shirky: three key terms? ~~ Mass amateurisation, cognitive surplus, and "publish, then filter".
+What is Jenkins's best-known book on fans? ~~ "Textual Poachers", 1992.
+What is Shirky's best-known book? ~~ "Here Comes Everybody", 2008.
+Who would disagree with Shirky and why? ~~ Curran and Seaton, and Hesmondhalgh: a few large companies still have most power online.
+How did media work before "publish, then filter"? ~~ Editors filtered first and then published.
+Which theorist is linked with fandom? ~~ Henry Jenkins.
+Which theorist is linked with "end of audience" ideas? ~~ Clay Shirky.
+What is a "fan"? ~~ Someone with a strong, active interest in a product.
+What is "fan fiction"? ~~ Stories written by fans using existing characters.
+What is "participatory culture"? ~~ People create and share, not only consume.
+What is "textual poaching"? ~~ Fans taking parts of a text and making new meanings.
+What is a "prosumer"? ~~ A person who both produces and consumes.
+What is "Web 2.0"? ~~ The interactive web, on which users create content.
+What is a "digital native"? ~~ Someone who has grown up with digital technology.
+What does "interactivity" mean? ~~ Users can respond to and affect media.
+What is "user-generated content"? ~~ Material made by ordinary users.
+What is "convergence"? ~~ Media technologies and forms coming together.
+What is "mass amateurisation"? ~~ Ordinary people can now do what only professionals could.
+What is "cognitive surplus"? ~~ Spare time and talent that people can share online.
+What does "publish, then filter" mean? ~~ Content is put online first and judged later.
+What does "crowdsourcing" mean? ~~ Getting ideas or work from many people.
+What is "citizen journalism"? ~~ News gathered by ordinary people.
+What is a "spreadable" product, in Jenkins's words? ~~ One that people want to share.
+What is a "convention" in fan culture? ~~ An event at which fans meet.
+What is "cosplay"? ~~ Dressing up as a character.
+How does Jenkins see fans? ~~ As active, creative and social.
+How does Shirky say the relation between media and audience has changed? ~~ From one-way broadcast to conversation between many.
+Which is the best example of cognitive surplus? ~~ Volunteers writing an online encyclopaedia.
+How did traditional media filter content? ~~ Editors chose before publication.
+
+## 1.15
+Name the five contexts. ~~ Social, cultural, historical, political and economic.
+What is a good structure for each point on an unseen source? ~~ Detail, media term, connotation, then link to audience, ideology or context.
+Serif or sans serif: what do they often suggest? ~~ Serif: tradition, authority. Sans serif: modern, clean, informal.
+What do these angles suggest: low, high, tilted? ~~ Low: power. High: weakness. Tilted: unease.
+What must a comparison have? ~~ Similarities, differences, evidence from both products, and reasons from context.
+How do you find ideology in an unseen product? ~~ Ask what it shows as normal, good or desirable, and who is missing.
+What is an "unseen" source in the exam? ~~ A product you haven't studied before.
+What does the "social context" of a product mean? ~~ How people lived and thought in its society.
+What does the "economic context" mean? ~~ Money, funding and markets.
+What does the "political context" mean? ~~ Power, government and debate.
+What does the "cultural context" mean? ~~ Arts, tastes, beliefs and customs.
+What should you do first with an unseen source? ~~ Look carefully and note key details.
+What does "layout" mean in print? ~~ How items are arranged on the page.
+What is a "masthead"? ~~ The title of a newspaper or magazine.
+What is a "strapline"? ~~ A short slogan, often under a title.
+What is a "long shot"? ~~ It shows a whole person and the setting.
+What is a "close-up"? ~~ A shot that fills the frame with a face or object.
+What is "mise-en-scène"? ~~ Everything placed in the frame.
+What is a "sans serif" font? ~~ One without small strokes on the letters.
+What does "white space" do on a page? ~~ Gives a clean and often expensive look.
+What is a "cut" in editing? ~~ An instant change from one shot to another.
+What does a "high angle" shot often suggest? ~~ The subject is weak or small.
+What is "chiaroscuro" lighting? ~~ Strong contrast of light and dark.
+What does a "logo" do? ~~ Makes a brand easy to recognise.
+Which word means "to suggest a meaning"? ~~ Connote.
+Which point is analysis and not description? ~~ The cracked font suggests a society breaking apart.
+Which phrase links a detail to context? ~~ "This reflects growing worry about climate change".
+Why should you use the information printed above an unseen source? ~~ It gives the date, producer or purpose.
+What does a jump cut often create? ~~ A sense of time missing or unease.
+Which feature shows intertextuality in an unseen poster? ~~ It copies the pose from a famous painting.
+
+## 2.1
+Score: key facts? ~~ Print advert for men's hair cream, 1967. Jungle setting, a man carried by women, rifle, animal skin.
+Sephora film: key facts? ~~ "Black Beauty is Beauty", 2021, directed by Garrett Bradley, made with the agency R/GA. About one minute long.
+Name two UK laws of 1967 that help with context for Score. ~~ The Sexual Offences Act (partly decriminalised homosexuality) and the Abortion Act.
+Who was Lyda Newman? ~~ A Black American inventor who patented an improved hairbrush in 1898.
+What do both adverts have in common? ~~ They sell an identity, show little product detail and support consumerism.
+Which theories suit each advert best? ~~ Score: van Zoonen, Butler, Barthes. Sephora: hooks, Gilroy, Hall.
+What kind of product was Score? ~~ A hair cream for men.
+What is the setting of the Score advert? ~~ A jungle.
+How is the man in the Score advert shown? ~~ Carried on a platform by women.
+What does the man in the Score advert hold? ~~ A rifle.
+What is the slogan of the Score advert about? ~~ Getting what you have always wanted.
+Which media form is the Score advert? ~~ A print advert.
+What does Sephora sell? ~~ Cosmetics and beauty products.
+What is the title of the Sephora film? ~~ Black Beauty is Beauty.
+Who directed "Black Beauty is Beauty"? ~~ Garrett Bradley.
+How long is the main Sephora film? ~~ About one minute.
+What does the Sephora film celebrate? ~~ Black culture's influence on beauty.
+What did Lyda Newman, who is mentioned in the Sephora film, patent? ~~ An improved hairbrush.
+Which framework areas does AQA set for these two adverts? ~~ Media language and representation.
+Which law was passed in England and Wales in 1967? ~~ One that partly decriminalised homosexuality.
+Which political movement grew in strength in the late 1960s? ~~ Second-wave feminism.
+What does the animal skin in the Score advert suggest? ~~ Hunting and conquest.
+Which type of film is the Sephora advert most like? ~~ A documentary montage.
+What is the "15 Percent Pledge", which Sephora joined? ~~ A promise to give shelf space to Black-owned brands.
+How does the composition of the Score advert show power? ~~ The man is above the women, who look up at him.
+Which theory fits the way in which the women in Score are arranged? ~~ The male gaze.
+Why might a hair cream for men need such exaggerated masculine signs? ~~ To reassure men that grooming is manly.
+How could Butler explain the Score advert? ~~ Masculinity is performed through costume, pose and props.
+What might the jungle setting connote in the context of 1967? ~~ Britain's colonial past.
+What does one woman in Score do that differs from the others? ~~ She looks out at the reader.
+
+## 2.2
+"Old Town Road": what are the key facts? ~~ Official film May 2019, directed by Calmatic. Lil Nas X with Billy Ray Cyrus. A record 19 weeks at number one in the USA.
+"Ghost Town": what are the key facts? ~~ Released June 1981 on the 2 Tone label. Written by Jerry Dammers, video by Barney Bubbles. Three weeks at number one in the UK.
+What car is used in "Ghost Town"? ~~ A Vauxhall Cresta from the early 1960s.
+Which places saw riots in 1981? ~~ Brixton in London, Toxteth in Liverpool, Handsworth in Birmingham, Moss Side in Manchester, and others.
+Why was "Old Town Road" removed from the country chart? ~~ Billboard said that it did not have enough elements of today's country music. Critics saw racial bias.
+What does each journey mean? ~~ Lil Nas X travels towards acceptance and success. The Specials drive in circles through a dead city.
+Who performs "Old Town Road" with Billy Ray Cyrus? ~~ Lil Nas X.
+Who directed the official "Old Town Road" film? ~~ Calmatic.
+Who performs "Ghost Town"? ~~ The Specials.
+Who directed the "Ghost Town" video? ~~ Barney Bubbles.
+Which film genre does "Old Town Road" mainly use? ~~ The western.
+How do the band travel in the "Ghost Town" video? ~~ In a car.
+What is the main setting of "Ghost Town"? ~~ Empty city streets at night and dawn.
+Which style of music is "Ghost Town"? ~~ Ska, with reggae influences.
+Which two genres does "Old Town Road" mix? ~~ Country and hip-hop.
+What did the American magazine Billboard do to "Old Town Road" in March 2019? ~~ Removed it from its country chart.
+What was happening in English cities when "Ghost Town" was number one? ~~ Riots.
+Who was the British prime minister in 1981? ~~ Margaret Thatcher.
+Which city did The Specials come from? ~~ Coventry.
+What was the 2 Tone movement known for? ~~ Black and white musicians playing together.
+Where does the "Ghost Town" video end? ~~ By the River Thames.
+Which famous comedian appears as a lawman in "Old Town Road"? ~~ Chris Rock.
+Where does Lil Nas X find himself after he escapes through a tunnel? ~~ In a modern neighbourhood.
+What does the tunnel in "Old Town Road" do in the narrative? ~~ It moves the hero from the past to the present.
+Why is a Black cowboy an important representation? ~~ Black cowboys existed but were left out of most westerns.
+What did the chart argument about "Old Town Road" raise? ~~ Whether race affects how music is put into genres.
+How does Neale's theory fit "Old Town Road"? ~~ It repeats western conventions and adds difference through hip-hop.
+What do the empty streets in "Ghost Town" connote? ~~ Decay and lost hope.
+Why is the car in "Ghost Town" often seen to swerve? ~~ It suggests a loss of control.
+What does the band's mix of members suggest in the context of 1981? ~~ Unity across race.
+
+## 3.1
+Daily Mail: four key facts? ~~ Founded 1896, middle-market tabloid, right-wing, owned by DMGT under Lord Rothermere.
+The Guardian: four key facts? ~~ Founded 1821 in Manchester, centre-left, owned by the Scott Trust, no paywall on its website.
+How many recurring supporters did The Guardian report in 2026? ~~ About 1.4 million.
+How big was the Daily Mail's print circulation in late 2025? ~~ A little over 600,000 copies a day.
+How is the Guardian different from the Mail in regulation? ~~ The Mail is a member of IPSO. The Guardian uses its own readers' editor and review panel.
+What formats has The Guardian used? ~~ Broadsheet until 2005, Berliner until 2018, and compact since then.
+Who owns the Daily Mail? ~~ DMGT, controlled by Lord Rothermere.
+Who owns The Guardian? ~~ The Scott Trust.
+What is the political position of the Daily Mail? ~~ Right-wing.
+What is the political position of The Guardian? ~~ Centre-left.
+Which format is the Daily Mail? ~~ A middle-market tabloid.
+What size is the printed Guardian now? ~~ Compact (tabloid size).
+Which organisation regulates the Daily Mail? ~~ IPSO.
+How does The Guardian deal with complaints? ~~ Through its own readers' editor and review panel.
+What is the name of the Daily Mail's website business outside print? ~~ MailOnline, now at dailymail.com.
+What does "readership" mean? ~~ The people who read a paper.
+What is "circulation"? ~~ The number of copies distributed.
+What is a "press baron"? ~~ A powerful newspaper owner.
+What has happened to print newspaper sales in the UK since 2000? ~~ They have fallen sharply.
+What is the main purpose of the Scott Trust? ~~ To protect The Guardian's independence.
+What is a "soft news" story? ~~ A story about lifestyle, celebrity or human interest.
+What are "news values"? ~~ Factors that make a story worth reporting.
+Who is the editor-in-chief of The Guardian? ~~ Katharine Viner.
+Why can The Guardian put money back into journalism more easily than some rivals? ~~ It has no shareholders who expect profits.
+How does the Daily Mail earn money from digital content? ~~ Adverts and a Mail+ subscription for some articles.
+What do Curran and Seaton say about a paper such as the Daily Mail? ~~ Ownership by a rich family is linked with power and politics.
+What does The Guardian's request for readers' support show? ~~ A funding model that depends on loyalty and shared values.
+Which reader is typical of The Guardian's target audience? ~~ A well-educated, liberal reader who is interested in social issues.
+Which reader is typical of the printed Daily Mail's target audience? ~~ An older, conservative reader from the lower middle or middle class.
+Why does the Daily Mail include so much health and lifestyle content? ~~ It has long aimed to attract women as well as men.
+
+## 3.2
+"War of the Worlds": when, where and by whom? ~~ 30 October 1938, on CBS in the USA, by Orson Welles and the Mercury Theatre on the Air.
+Who adapted the script in 1938? ~~ Howard Koch, from the novel by H.G. Wells (1898).
+What did Cantril's 1940 study claim? ~~ About 6 million people heard the play and at least 1 million were frightened. Later writers doubt these figures.
+Newsbeat: when are its main programmes? ~~ 12.45 and 17.45 on weekdays, for 15 minutes each.
+What was the effect of the 1938 play on its programme? ~~ It gained a sponsor and became "The Campbell Playhouse".
+What is BBC Sounds? ~~ The BBC's app and website for live and on-demand audio.
+Who directed and starred in the 1938 "War of the Worlds" broadcast? ~~ Orson Welles.
+Who wrote the novel on which the 1938 broadcast was based? ~~ H.G. Wells.
+Which American network broadcast "War of the Worlds"? ~~ CBS.
+What is the story of "War of the Worlds" about? ~~ An invasion from Mars.
+How does much of the 1938 programme sound? ~~ Like a series of news reports.
+What is Newsbeat? ~~ A BBC news programme for young people.
+How long are the main Newsbeat programmes? ~~ 15 minutes.
+How is Newsbeat funded? ~~ By the licence fee.
+Which body regulates BBC radio today? ~~ Ofcom.
+Which American body dealt with complaints about the 1938 broadcast? ~~ FCC.
+Where is Newsbeat now based? ~~ Birmingham.
+What age group is Radio 1 mainly aimed at? ~~ 15 to 29.
+Which other stations carry Newsbeat? ~~ 1Xtra and Asian Network.
+Which framework areas does AQA set for the radio products? ~~ Industries and audiences.
+What does "public service broadcasting" aim to do? ~~ Inform, educate and entertain.
+How many times did CBS announce that the play was fiction? ~~ Four.
+Why did some listeners in 1938 think that the invasion was real? ~~ They tuned in late and missed the introduction.
+Why might 1938 audiences have been especially nervous? ~~ Europe seemed close to war.
+Why did newspapers perhaps exaggerate the panic? ~~ Radio was a rival for news and advertising.
+Which theory seems at first to be supported by the 1938 panic? ~~ The hypodermic needle model.
+How can Hall's theory explain the audience of 1938? ~~ Some listeners decoded it as drama and others as news.
+Which conventions of news did the 1938 play use? ~~ Interruptions, eyewitnesses and expert interviews.
+How did the broadcast affect Orson Welles's career? ~~ It made him famous and helped to bring him a film contract.
+How does Newsbeat make news suitable for its audience? ~~ Short items, clear language and music in the background.
+
+## 3.3
+"Blinded by the Light": who made it? ~~ Directed by Gurinder Chadha. Companies include Bend It Films, Levantine Films and Ingenious Media.
+How did the film reach cinemas? ~~ It was shown at Sundance in January 2019. New Line (Warner Bros.) bought the rights for a reported $15 million.
+How much did it earn? ~~ Just under $20 million worldwide, of which about $12 million came from the USA and Canada.
+Which framework area must you write about for this film? ~~ Media industries only. You don't need to analyse scenes.
+What is the memoir called? ~~ "Greetings from Bury Park" by Sarfraz Manzoor (2007).
+Name three ways in which the film reduced risk. ~~ Famous songs, a known director, and shared funding. Also a popular genre.
+Who directed "Blinded by the Light"? ~~ Gurinder Chadha.
+Whose songs are used in the film? ~~ Bruce Springsteen.
+What is the background of the main character's family? ~~ British Pakistani.
+What was the film's budget, roughly? ~~ $15 million.
+Which major company bought the film's distribution rights? ~~ New Line Cinema, part of Warner Bros..
+What is New Line Cinema? ~~ A label owned by Warner Bros..
+Which framework area is assessed for this film? ~~ Media industries.
+Which film made Gurinder Chadha famous in 2002? ~~ Bend It Like Beckham.
+Which body gives UK age ratings to films? ~~ BBFC.
+What rating did the film get in UK cinemas? ~~ 12A.
+What is a "distributor"? ~~ A company that markets a film and gets it into cinemas.
+What does "exhibition" mean in film? ~~ Showing films to audiences.
+What is an "independent film"? ~~ A film made mainly outside the major studios.
+What is "theatrical release"? ~~ When a film is shown in cinemas.
+What is the "true story" value of the film for marketing? ~~ It gives the film emotion and authenticity.
+Why did the producers take the finished film to a festival? ~~ To attract publicity and a distributor.
+Why did the film have several production companies? ~~ To share the cost and the risk.
+Why was permission from Bruce Springsteen important? ~~ His songs are central to the film and its marketing.
+How did the film's songs help to sell it? ~~ Springsteen's fans were a ready-made audience.
+Which phrase describes the film's budget compared with a superhero film? ~~ Low to medium.
+Why was a deal with a major distributor valuable? ~~ It paid for wide marketing and many cinemas.
+What do box office figures suggest about the film? ~~ It earned less than $20 million worldwide, a modest result.
+Why is worldwide box office not the same as profit? ~~ Cinemas keep a share, and marketing costs money.
+Why might a film like this do well on streaming and disc? ~~ People can find it later through word of mouth.
+
+## 4.1
+"Capital": main facts? ~~ BBC One, 2015, three episodes. Made by Kudos from John Lanchester's novel. Written for television by Peter Bowker.
+Who lives on Pepys Road? ~~ Roger and Arabella (rich), Petunia (elderly), the Kamals (shop owners). Bogdan and Quentina work there.
+What message appears on the postcards in "Capital"? ~~ "We want what you have."
+Which actors help to sell "Capital"? ~~ Toby Jones, Rachael Stirling, Gemma Jones and Adeel Akhtar.
+Two theories for "Capital"? ~~ Lévi-Strauss (rich and poor) and Gilroy (living with difference).
+"Deutschland 83": main facts? ~~ Eight episodes, 2015. Made by UFA Fiction for RTL (Germany). Created by Anna and Jörg Winger.
+When did Channel 4 show "Deutschland 83"? ~~ From January 2016. It became the UK's highest-rated foreign-language drama launch at the time.
+What was Able Archer 83? ~~ A NATO exercise in November 1983, which Soviet leaders feared might be cover for a real nuclear attack.
+What is the HVA in "Deutschland 83"? ~~ East Germany's foreign intelligence service, part of the Stasi.
+Two theories for "Deutschland 83"? ~~ Lévi-Strauss (East and West) and Gauntlett or Butler (identity as something made or performed).
+Who wrote the novel "Capital", on which the BBC drama is based? ~~ John Lanchester.
+What do the postcards sent to the residents of Pepys Road say? ~~ We want what you have.
+Who is Roger in "Capital"? ~~ A banker who expects a huge bonus.
+Which company made "Capital" for the BBC? ~~ Kudos.
+What is the job of Quentina in "Capital"? ~~ Traffic warden.
+What work does Bogdan do in "Capital"? ~~ Building work.
+What does the Kamal family run in "Capital"? ~~ A corner shop.
+Who is Petunia in "Capital"? ~~ An elderly resident who has lived there for decades.
+Who is the main character in "Deutschland 83"? ~~ Martin Rauch.
+What false name does Martin use in the West in "Deutschland 83"? ~~ Moritz Stamm.
+What is Martin's job at the start of "Deutschland 83"? ~~ Border guard in East Germany.
+Who persuades the East German secret service to use Martin in "Deutschland 83"? ~~ His aunt Lenora.
+Who does Martin work for undercover in "Deutschland 83"? ~~ General Edel.
+What real conflict is the setting of "Deutschland 83"? ~~ The Cold War.
+Which British channel showed "Deutschland 83"? ~~ Channel 4.
+What does Martin photograph in "Deutschland 83"? ~~ Secret NATO documents.
+Which part of Channel 4 brought "Deutschland 83" to British viewers? ~~ Walter Presents.
+What does the double meaning of the title "Capital" suggest? ~~ London and money.
+Which enigma drives the story of "Capital"? ~~ Who is sending the postcards.
+Why is "Capital" called a "state of the nation" drama? ~~ One street stands for the problems of the whole country.
+
+## 4.2
+"The Responder": main facts? ~~ BBC One, January 2022, five episodes. Written by Tony Schumacher, made by Dancing Ledge Productions, part of Fremantle.
+Which people put pressure on Chris in "The Responder"? ~~ Carl (dealer), Casey, his wife Kate, his sick mother and an officer who investigates him.
+What makes "The Responder" different from most police dramas? ~~ No central murder. The question is whether Chris will survive his job.
+Two theories for "The Responder"? ~~ Neale (repetition and difference) and Gauntlett (masculine identity).
+How did "The Responder" reach its audience? ~~ At 9 pm on BBC One, after the watershed, and as a box set on iPlayer.
+"Lupin": main facts? ~~ Netflix, 8 January 2021. Made by Gaumont in France. Created by George Kay with François Uzan. The director of chapter 1 was Louis Leterrier.
+How popular was "Lupin"? ~~ Netflix estimated that 70 million households would watch it in its first four weeks. It entered the top ten in many countries.
+Who are the Pellegrinis in "Lupin"? ~~ The rich family that employed Assane's father and accused him of the theft.
+What did Babakar give his son in "Lupin"? ~~ A book about Arsène Lupin, which becomes his guide.
+Two theories for "Lupin"? ~~ Gilroy (postcolonial theory) and Hesmondhalgh (star, genre and a known title).
+Who plays Chris Carson in "The Responder"? ~~ Martin Freeman.
+What is Chris's job in "The Responder"? ~~ Night-shift police response officer.
+What was the earlier job of Tony Schumacher, writer of "The Responder"? ~~ Police officer.
+What has Casey stolen in "The Responder"? ~~ Cocaine.
+Who is looking for Casey in "The Responder"? ~~ Carl, a drug dealer.
+What was the BBFC rating of "The Responder" on disc? ~~ 15.
+Who plays Assane Diop in "Lupin"? ~~ Omar Sy.
+What is stolen in the first chapter of "Lupin"? ~~ A necklace that belonged to Marie-Antoinette.
+What job does Assane take at the Louvre in "Lupin"? ~~ Cleaner.
+Who wrote the original Arsène Lupin stories? ~~ Maurice Leblanc.
+What sort of character is Arsène Lupin in the original books? ~~ A gentleman thief.
+Which service released "Lupin"? ~~ Netflix.
+Which French company produced "Lupin"? ~~ Gaumont.
+What was Assane's father accused of in "Lupin"? ~~ Stealing the necklace.
+Which false name does Assane use at the auction in "Lupin"? ~~ Paul Sernine.
+What does the wide use of night scenes and low-key lighting suggest in "The Responder"? ~~ Danger, exhaustion and a mind in crisis.
+Which character type best describes Chris in "The Responder"? ~~ An anti-hero, who does wrong but gains our sympathy.
+What does the first therapy scene do in "The Responder"? ~~ It reveals the inner life of a man who hides it at work.
+Which convention of police drama does "The Responder" change? ~~ It has no single murder case for the hero to solve.
+How is masculinity represented in "The Responder"? ~~ As a burden, since Chris finds it hard to ask for help.
+
+## 4.3
+"No Offence": main facts? ~~ Channel 4, from 5 May 2015. Three series, to 2018. Made by Paul Abbott's company, AbbottVision.
+Audience for "No Offence"? ~~ The first episode had about 2.5 million viewers in the UK. In France the launch had more than 5 million.
+Who are the three main women in "No Offence"? ~~ DI Viv Deering, Dinah Kowalska and Joy Freers.
+Who is Cathy in "No Offence"? ~~ A young woman with Down's syndrome who may be the killer's next victim. Dinah takes her in.
+Two theories for "No Offence"? ~~ Neale (hybrid genre) and van Zoonen (how women's bodies are shown).
+"The Killing": main facts? ~~ DR1, Denmark, January 2007. Created by Søren Sveistrup. The first series has 20 episodes.
+When was "The Killing" shown in the UK? ~~ From January 2011 on BBC Four, with subtitles. It won a BAFTA for best international programme.
+Who are Nanna's parents in "The Killing"? ~~ Theis and Pernille Birk Larsen, who run a removals company.
+What does "20 days, 20 episodes" mean for "The Killing"? ~~ Each episode of the first series covers about one day of the investigation.
+Two theories for "The Killing"? ~~ Barthes (enigma) and van Zoonen (a heroine who isn't displayed).
+Which city is the setting of "No Offence"? ~~ Manchester.
+Who created "No Offence"? ~~ Paul Abbott.
+Which channel showed "No Offence"? ~~ Channel 4.
+Who is Viv Deering in "No Offence"? ~~ The detective inspector in charge.
+Which actor plays Viv Deering in "No Offence"? ~~ Joanna Scanlan.
+What does Dinah do in the opening sequence of "No Offence"? ~~ She chases a suspect on foot.
+What happens to the suspect in the opening of "No Offence"? ~~ He is hit by a bus.
+What links the victims in the first series of "No Offence"? ~~ They have Down's syndrome.
+Who gets the promotion that Dinah had wanted in "No Offence"? ~~ Joy.
+What type of company made "No Offence"? ~~ An independent production company.
+What is the Danish title of "The Killing"? ~~ Forbrydelsen.
+Who is the main detective in "The Killing"? ~~ Sarah Lund.
+Which broadcaster made "The Killing"? ~~ DR.
+Which British channel showed "The Killing"? ~~ BBC Four.
+What is the name of the murdered girl in "The Killing"? ~~ Nanna.
+Which country does Lund plan to move to at the start of "The Killing"? ~~ Sweden.
+Who is due to replace Lund in "The Killing"? ~~ Jan Meyer.
+What is Troels Hartmann's job in "The Killing"? ~~ Politician who hopes to become mayor.
+Where is the girl's body found in "The Killing"? ~~ In a car under water.
+Which mixture of genres does "No Offence" use? ~~ Police procedural and dark comedy.
+
+## 5.1
+GQ, March 2022: main cover details? ~~ Robert Pattinson as a punk: white vest, chains, spiked hair, metal-capped teeth, broken nose, blue background.
+The Gentlewoman, issue 23: main cover details? ~~ Close-up of Scarlett Johansson, orange border, plain lower-case masthead, no cover lines.
+Who founded The Gentlewoman? ~~ Gert Jonkers and Jop van Bennekom in 2010, as a sister of "Fantastic Man".
+Reader profile of The Gentlewoman? ~~ Median age about 32, about three quarters ABC1, high average income.
+Reader profile of GQ? ~~ Mostly men, a majority ABC1, with money to spend on fashion, cars, travel and technology.
+Two theories for the magazines? ~~ Butler or Gauntlett on GQ, and van Zoonen or hooks on The Gentlewoman.
+Who is on the cover of the set edition of GQ, March 2022? ~~ Robert Pattinson.
+Who is on the cover of The Gentlewoman, issue 23? ~~ Scarlett Johansson.
+Which company publishes GQ? ~~ Condé Nast.
+What does GQ stand for? ~~ Gentlemen's Quarterly.
+How often is The Gentlewoman published? ~~ Twice a year.
+What is the masthead of a magazine? ~~ Its title, in a fixed style.
+What are cover lines? ~~ Short phrases on a cover that advertise the contents.
+Which body regulates The Gentlewoman's journalism? ~~ IPSO.
+What is the largest source of money for GQ? ~~ Advertising.
+Who is the editor linked with The Gentlewoman since its launch? ~~ Penny Martin.
+Which sport is Ramla Ali, featured in The Gentlewoman, known for? ~~ Boxing.
+Which subject is Isabella Tree, featured in The Gentlewoman, known for? ~~ Rewilding a farm.
+Which designer known for avoiding leather is featured in The Gentlewoman? ~~ Stella McCartney.
+Which film was Robert Pattinson promoting at the time of the GQ cover? ~~ The Batman.
+What does ABC measure? ~~ The circulation of newspapers and magazines.
+What is a "lifestyle magazine"? ~~ One about how to live, dress and spend.
+What is a "house style"? ~~ The consistent look and tone of a publication.
+What colour is the border of the set Gentlewoman cover? ~~ Orange.
+What does Pattinson's punk look on the GQ cover suggest? ~~ A rebellious, playful performance of masculinity.
+How does the GQ cover differ from a traditional image of a gentleman? ~~ It uses damage and disorder, such as a broken nose and metal teeth.
+What is the effect of a cover without cover lines, as on The Gentlewoman? ~~ It looks like an art object and trusts the reader's interest.
+How does The Gentlewoman represent women? ~~ As accomplished people, valued for their work and ideas.
+What is the effect of the close-up of Johansson on The Gentlewoman? ~~ It is intimate and serious and doesn't display her body.
+Why does GQ feature Jonathan Bailey, an openly gay actor? ~~ It suggests a broader and more modern idea of masculinity.
+
+## 5.2
+The Voice: main facts? ~~ Founded in 1982 by Val McCalla in London. Black British newspaper and website, now monthly in print.
+Taylor Swift online: which products? ~~ Her official website and her social media accounts, such as Instagram, X, Tumblr, Facebook and TikTok.
+What is an "Easter egg" in fan culture? ~~ A hidden clue in a post, video or outfit that fans try to find.
+What happened with Taylor Swift's master recordings? ~~ They were sold in 2019 without her agreement. She re-recorded albums as "Taylor's Version" and bought the originals back in 2025.
+Two theories for The Voice? ~~ Gilroy (diaspora) and Curran and Seaton (diversity of ownership).
+Two theories for Taylor Swift? ~~ Jenkins (fandom) and Hesmondhalgh (star as brand).
+What are fans of Taylor Swift called? ~~ Swifties.
+What is The Voice in this course? ~~ A Black British news brand.
+Who founded The Voice? ~~ Val McCalla.
+What is the web address of The Voice? ~~ voice-online.co.uk.
+Which community is The Voice mainly aimed at? ~~ Black British people.
+Which event in 1981 came shortly before the launch of The Voice? ~~ The Brixton riots.
+What did Taylor Swift do with several of her early albums? ~~ She recorded them again.
+What is the main function of Taylor Swift's official website? ~~ To promote her music, tours and merchandise.
+What is "merchandise"? ~~ Branded goods such as clothes and mugs.
+What is a "social media platform"? ~~ A service on which users share and react to content.
+What is a "homepage"? ~~ The main or first page of a website.
+What does "bi-media" mean for The Voice? ~~ It exists in print and online.
+What is "user-generated content"? ~~ Material made by the audience.
+What is a "hyperlink"? ~~ A link that takes the user to another page.
+What is a "hashtag" used for? ~~ To group posts on the same subject.
+Which magazine named Taylor Swift Person of the Year in 2023? ~~ Time.
+Which framework areas must you study for the online products? ~~ All four areas.
+Why does Taylor Swift hide clues in her posts and videos? ~~ Fans enjoy solving them together, which builds excitement.
+How does Jenkins's theory apply to Swifties? ~~ They create meanings, crafts and communities from her work.
+How does Taylor Swift's website create a sense of closeness? ~~ It uses personal messages, handwriting and photographs.
+Why was The Voice needed in the 1980s? ~~ Mainstream media often ignored or stereotyped Black people.
+Which type of story is typical of The Voice's website? ~~ Community, culture, sport, justice and Black achievement.
+How does Gilroy's work help us to understand The Voice? ~~ It links Black British people with a wider diaspora.
+How is The Voice's online site paid for? ~~ Mainly by advertising and sponsored content.
+
+## 5.3
+"Horizon Forbidden West": main facts? ~~ February 2022, PS4 and PS5, PC in 2024. Guerrilla Games for Sony. PEGI 16.
+How many copies did "Horizon Forbidden West" sell? ~~ More than 8.4 million by April 2023. The series had passed 32 million.
+What is "Burning Shores"? ~~ A 2023 expansion of "Horizon Forbidden West". Aloy can begin a romance with a woman, Seyka.
+"The Sims FreePlay": main facts? ~~ 2011, phones and tablets. Developed by Firemonkeys in Australia for Electronic Arts. PEGI 12.
+Who created The Sims? ~~ Will Wright. The first game was released in 2000.
+Two theories for the games? ~~ van Zoonen or Gilroy for Horizon, and Baudrillard or Gauntlett for The Sims.
+Who is the main character of "Horizon Forbidden West"? ~~ Aloy.
+Which studio developed "Horizon Forbidden West"? ~~ Guerrilla Games.
+Which company owns Guerrilla Games? ~~ Sony.
+What is "Horizon Forbidden West" a sequel to? ~~ Horizon Zero Dawn.
+Which PEGI rating does "Horizon Forbidden West" have? ~~ 16.
+What are many of the enemies in "Horizon Forbidden West"? ~~ Animal-like machines.
+Which company publishes "The Sims FreePlay"? ~~ Electronic Arts.
+What type of game is "The Sims FreePlay"? ~~ Life simulation.
+What is a "freemium" game? ~~ Free to play, with optional purchases.
+What are Simoleons? ~~ Money in The Sims.
+What does PEGI give to games? ~~ Age ratings.
+What does "open world" mean? ~~ Players can explore a large map freely.
+What does "RPG" stand for? ~~ Role-playing game.
+Which country is Guerrilla Games based in? ~~ The Netherlands.
+What is a "microtransaction"? ~~ A small payment made inside a game.
+What is "DLC"? ~~ Extra content that can be downloaded.
+What is an "avatar"? ~~ A figure that represents the player.
+How does Aloy challenge older images of women in games? ~~ She is practical, skilled and not dressed for display.
+Which genres are combined in "Horizon Forbidden West"? ~~ Action, role-playing and science fiction.
+Which binary opposition is central to "Horizon Forbidden West"? ~~ Nature and technology.
+What criticism has been made of the tribes in "Horizon Forbidden West"? ~~ Their design borrows from Indigenous cultures without enough care.
+Why did Sony make "Horizon Forbidden West" for its own console first? ~~ An exclusive title helps to sell PlayStation hardware.
+How does "The Sims FreePlay" encourage players to spend? ~~ Waiting times can be shortened with bought currency.
+How does Baudrillard's work apply to "The Sims FreePlay"? ~~ It simulates a perfect suburban life that has no original.

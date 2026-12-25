@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.2 — Radio: Woman’s Hour and George’s Podcast</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Radio: Woman’s Hour and George’s Podcast</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Component 1 Section B: Media industries and audiences</p>
+
+<h2>What this topic covers</h2>
+
+<p>You study <strong>one</strong> radio product for <strong>Component 1, Section B</strong>, as an industry and for its audience:</p>
+
+<ul>
+    <li><strong>"Woman's Hour"</strong> (BBC Radio 4), <strong>or</strong></li>
+    <li><strong>"Have You Heard George's Podcast?"</strong> (BBC Sounds)</li>
+</ul>
+
+<p>You aren't asked for a close analysis of language or representation. Read the shared part on the <strong>BBC</strong>, then the section on your own product.</p>
+
+<h2>1. The BBC as an institution</h2>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th></tr>
+    <tr><td><strong>Funding</strong></td><td>The <strong>licence fee</strong>, paid by households. No adverts in Britain</td></tr>
+    <tr><td><strong>Remit</strong></td><td>"Inform, educate and entertain"</td></tr>
+    <tr><td><strong>Royal Charter</strong></td><td>Sets the mission. The present one ends in <strong>December 2027</strong></td></tr>
+    <tr><td><strong>Regulator</strong></td><td><strong>Ofcom</strong> from outside, and the BBC's own Editorial Guidelines</td></tr>
+    <tr><td><strong>Digital</strong></td><td><strong>BBC Sounds</strong> (since 2018): live radio, podcasts, music</td></tr>
+</table>
+
+<p>Because it isn't driven by profit, the BBC can support <strong>specialised</strong> programmes. But it must prove that it offers something to <strong>everyone</strong> who pays.</p>
+
+<p>Pressures today:</p>
+
+<ul>
+    <li>Young people spend less time with <strong>live radio</strong>. They use music streaming, podcasts and video.</li>
+    <li>Competitors: Global and Bauer in commercial radio, Spotify, YouTube.</li>
+    <li>Political debate on the size, the <strong>impartiality</strong> and the funding of the BBC.</li>
+</ul>
+
+<div class="definition">
+    <strong>Curran and Seaton:</strong> media that are led only by profit tend to lack variety. A public service can widen the range of voices.
+</div>
+
+<h2>2. Woman's Hour</h2>
+
+<h3>Fact file</h3>
+
+<table>
+    <tr><th></th><th></th></tr>
+    <tr><td><strong>Began</strong></td><td>7 October 1946, on the Light Programme</td></tr>
+    <tr><td><strong>Now</strong></td><td>Radio 4, weekdays at <strong>10 am</strong>. A selection on Saturday afternoon</td></tr>
+    <tr><td><strong>Presenters</strong></td><td><strong>Nuala McGovern</strong> and <strong>Anita Rani</strong></td></tr>
+    <tr><td><strong>Audience</strong></td><td>Three to four million a week. Many are over 50, and around 40 per cent are men</td></tr>
+    <tr><td><strong>Form</strong></td><td>Live interviews, discussion, listeners' messages</td></tr>
+</table>
+
+<h3>History and contexts</h3>
+
+<p>The first presenter was a <strong>man</strong>, and early topics included housework and child care. Women who had worked in the war were returning to the home. But the programme soon spoke about subjects that others avoided, such as the menopause. With <strong>second-wave feminism</strong> it moved towards equality, violence, health and politics. In <strong>2026</strong> it celebrated its <strong>80th</strong> birthday.</p>
+
+<h3>Reaching the audience</h3>
+
+<ul>
+    <li><strong>Schedule:</strong> mid-morning suits people at home, retired or working flexibly.</li>
+    <li><strong>On demand:</strong> the podcast reaches commuters and younger women.</li>
+    <li><strong>Interaction:</strong> emails, texts and social media shape the discussion. Special programmes let listeners choose all the topics.</li>
+    <li><strong>Trust:</strong> serious guests, from prime ministers to unknown women with a story.</li>
+</ul>
+
+<h3>Issues</h3>
+
+<ul>
+    <li><strong>Impartiality:</strong> a programme for women isn't allowed to campaign. In 2018 the BBC agreed that one item had been unbalanced.</li>
+    <li><strong>Is a separate hour still needed?</strong> Some call it old-fashioned. Others answer that women's experience still gets less space.</li>
+</ul>
+
+<h2>3. Have You Heard George's Podcast?</h2>
+
+<h3>Fact file</h3>
+
+<table>
+    <tr><th></th><th></th></tr>
+    <tr><td><strong>Makers</strong></td><td><strong>George the Poet</strong> (George Mpanga) and the producer <strong>Benbrick</strong></td></tr>
+    <tr><td><strong>Began</strong></td><td>2018, <strong>independently</strong>. On BBC Sounds from 2019</td></tr>
+    <tr><td><strong>Structure</strong></td><td>"<strong>Chapters</strong>", each with several episodes</td></tr>
+    <tr><td><strong>Awards</strong></td><td>Five British Podcast Awards in 2019, then a <strong>Peabody</strong></td></tr>
+    <tr><td><strong>Form</strong></td><td>Spoken word in rhyme, drama, music, interviews</td></tr>
+</table>
+
+<h3>Content and contexts</h3>
+
+<p>George grew up on an estate in <strong>north-west London</strong>. His parents came from <strong>Uganda</strong>. He speaks about <strong>Grenfell</strong>, crime, schools, the music business, and the history of African countries after independence. The podcast reflects the time of <strong>Black Lives Matter</strong> and asks why some stories are never told in mainstream media.</p>
+
+<h3>Reaching the audience</h3>
+
+<ul>
+    <li><strong>Target:</strong> younger, urban listeners, many from Black communities, and curious listeners of all backgrounds.</li>
+    <li><strong>Style:</strong> 3D-like <strong>sound design</strong> for headphones. Scenes change like a film.</li>
+    <li><strong>Platforms:</strong> first on BBC Sounds, later on other podcast apps. Clips on social media.</li>
+    <li><strong>Interaction:</strong> listeners discussed the episodes on a site called <strong>Common Ground</strong>.</li>
+</ul>
+
+<h3>Why does the BBC want it?</h3>
+
+<ul>
+    <li>It reaches people who seldom use the BBC and brings <strong>prestige</strong>.</li>
+    <li>It meets the duty to represent the <strong>diversity</strong> of Britain.</li>
+    <li><strong>Low risk:</strong> it had an audience and awards already.</li>
+</ul>
+
+<p>And George? He gets money, music rights, the <strong>BBC Concert Orchestra</strong> and a large platform. He must follow BBC standards, but he keeps his own voice.</p>
+
+<div class="answer">
+    <p>The BBC's support for "Have You Heard George's Podcast?" shows how public service and self-interest can meet. The corporation fulfils its remit to represent less-heard communities, and at the same time it attracts young listeners whom it needs for its future. Hesmondhalgh would add that the risk had already been taken by George himself, who built an audience before the BBC arrived.</p>
+</div>
+
+<h2>4. A model plan</h2>
+
+<p>Question: how does your radio product try to keep its audience in the digital age?</p>
+
+<ul>
+    <li><strong>Name the audience:</strong> age, interests and reasons for listening.</li>
+    <li><strong>Live and on demand:</strong> the fixed slot or first release, then the podcast and clips.</li>
+    <li><strong>Interaction:</strong> messages, forums, social media. Say what listeners really change.</li>
+    <li><strong>Content:</strong> one recent topic and why it matters to this audience.</li>
+    <li><strong>Limit:</strong> young people have many other choices, and the app must compete with global services.</li>
+    <li><strong>Judgement:</strong> which of these methods matters most, and why?</li>
+</ul>
+
+<h2>5. Theory</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Livingstone and Lunt</strong></td><td>Listeners as citizens</td><td>Global platforms escape national rules</td></tr>
+    <tr><td><strong>Shirky</strong></td><td>Listeners take part, anyone can publish</td><td>Professionals still decide</td></tr>
+    <tr><td><strong>Uses and gratifications</strong></td><td>Company, identity, information</td><td>Doesn't explain power</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Different readings of debates</td><td>Little data on how people listen</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Brands and proven talent lower risk</td><td>Public service aims differ</td></tr>
+</table>
+
+<div class="exam-tip">Always use <strong>exact</strong> examples: a topic, a time, a platform, a figure. General sentences on "the BBC" get few marks.</div>
+
+<h2>6. Quick check</h2>
+
+<ul>
+    <li>Can you explain how your product is funded, regulated and distributed?</li>
+    <li>Can you describe two groups of listeners and what they gain?</li>
+    <li>Can you argue for and against the statement that radio is dying?</li>
+</ul>
+
+</div>
+</body>
+</html>

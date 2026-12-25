@@ -64,6 +64,7 @@ const SPECS = [
   aqa('Sociology',           'AQA', 'alevel', [['Paper 1 — Education with Theory and Methods', '7192/1'], ['Paper 2 — Topics in Sociology', '7192/2'], ['Paper 3 — Crime and Deviance with Theory and Methods', '7192/3']]),
   aqa('Law',                 'AQA', 'alevel', [['Paper 1 — Legal System and Criminal Law', '7162/1'], ['Paper 2 — Legal System and Law of Tort', '7162/2'], ['Paper 3 — Legal System and Contract or Human Rights', '7162/3A', '7162/3B']]),
   aqa('Physical Education',  'AQA', 'alevel', [['Paper 1 — Factors Affecting Participation in Physical Activity and Sport', '7582/1'], ['Paper 2 — Factors Affecting Optimal Performance in Physical Activity and Sport', '7582/2']]),
+  aqa('Media Studies',       'AQA', 'alevel', [['Media One', '7572/1'], ['Media Two', '7572/2']]),
   aqa('Religious Studies',   'AQA', 'alevel', [['Component 1 — Philosophy of Religion and Ethics', '7062/1'], ['Component 2 — Study of Religion and Dialogues', '7062/2A', '7062/2B', '7062/2C', '7062/2D', '7062/2E']]),
   aqa('History',             'AQA', 'alevel', [['Component 1 — Breadth Study', '7042/1A', '7042/1B', '7042/1C', '7042/1D', '7042/1E', '7042/1F', '7042/1G', '7042/1H', '7042/1J', '7042/1K', '7042/1L'],
                                                ['Component 2 — Depth Study', '7042/2A', '7042/2B', '7042/2C', '7042/2D', '7042/2E', '7042/2F', '7042/2G', '7042/2H', '7042/2J', '7042/2K', '7042/2L', '7042/2M', '7042/2N', '7042/2O', '7042/2P', '7042/2Q', '7042/2R', '7042/2S', '7042/2T']]),
@@ -108,6 +109,7 @@ const SPECS = [
   ocr('Physical Education',  'OCR', 'gcse',   [['Paper 1 — Physical Factors Affecting Performance', 'J587/01'], ['Paper 2 — Socio-cultural Issues and Sports Psychology', 'J587/02']]),
   ocr('Law',                 'OCR', 'alevel', [['Component 1 — The Legal System and Criminal Law', 'H418/01'], ['Component 2 — Law Making and the Law of Tort', 'H418/02'], ['Component 3 or 4 — The Nature of Law, with Human Rights or Contract', 'H418/03', 'H418/04']]),
   ocr('Physical Education',  'OCR', 'alevel', [['Component 01 — Physiological Factors Affecting Performance', 'H555/01'], ['Component 02 — Psychological Factors Affecting Performance', 'H555/02'], ['Component 03 — Socio-cultural Issues in Physical Activity and Sport', 'H555/03']]),
+  ocr('Media Studies',       'OCR', 'alevel', [['Component 01 — Media Messages', 'H409/01'], ['Component 02 — Evolving Media', 'H409/02']]),
   ocr('Religious Studies',   'OCR', 'alevel', [['Component 1 — Philosophy of Religion', 'H573/01'], ['Component 2 — Religion and Ethics', 'H573/02'], ['Component 3 — Developments in Religious Thought', 'H573/03', 'H573/04', 'H573/05', 'H573/06', 'H573/07']]),
   /* OCR prints A-level History's units as one range per sitting. */
   ocr('History',             'OCR', 'alevel', [['Unit 1 — British Period Study and Enquiry', 'Y101-Y113'], ['Unit 2 — Non-British Period Study', 'Y201-Y224'], ['Unit 3 — Thematic Study and Historical Interpretations', 'Y301-Y321']]),
@@ -172,6 +174,7 @@ const SPECS = [
   eduqas('Sociology',        'Eduqas', 'alevel', [['Component 1 — Socialisation and Culture', 'A200U10-1'], ['Component 2 — Methods of Sociological Enquiry', 'A200U20-1'], ['Component 3 — Power and Stratification', 'A200U30-1']]),
   eduqas('Law',              'Eduqas', 'alevel', [['Component 1 — The Nature of Law and the Legal System', 'A150U10-1'], ['Component 2 — Substantive Law in Practice', 'A150U20-1'], ['Component 3 — Perspectives on Substantive Law', 'A150U30-1']]),
   eduqas('Physical Education', 'Eduqas', 'alevel', [['Component 1 — Exploring Physical Education', 'A550U10-1'], ['Component 2 — Evaluating Physical Education', 'A550U20-1']]),
+  eduqas('Media Studies',    'Eduqas', 'alevel', [['Component 1 — Media Products, Industries and Audiences', 'A680U10-1'], ['Component 2 — Media Forms and Products in Depth', 'A680U20-1']]),
   eduqas('Religious Studies', 'Eduqas', 'alevel', [['Component 1 — A Study of Religion', 'A120U10-1', 'A120UA0-1', 'A120UB0-1', 'A120UC0-1', 'A120UD0-1', 'A120UE0-1', 'A120UF0-1'], ['Component 2 — Philosophy of Religion', 'A120U20-1'], ['Component 3 — Religion and Ethics', 'A120U30-1']]),
   eduqas('Geography',        'Eduqas', 'alevel', [['Component 1 — Changing Landscapes & Changing Places', 'A110U10-1'], ['Component 2 — Global Systems & Global Governance', 'A110U20-1'], ['Component 3 — Contemporary Themes', 'A110U30-1']]),
   eduqas('Biology',          'Eduqas', 'alevel', [['Component 1 — Energy for Life', 'A400U10-1'], ['Component 2 — Continuity of Life', 'A400U20-1'], ['Component 3 — Requirements for Life', 'A400U30-1']]),

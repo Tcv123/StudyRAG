@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 7.4 — Deutschland 83</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.4 Deutschland 83</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: European drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Deutschland 83" is one of the four <strong>European</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Episode</strong></td><td>"Quantum Jump", directed by Edward Berger</td></tr>
+    <tr><td><strong>First shown</strong></td><td>SundanceTV (USA) June 2015, RTL (Germany) November 2015, Channel 4 January 2016</td></tr>
+    <tr><td><strong>Made by</strong></td><td>UFA Fiction, sold by Fremantle</td></tr>
+    <tr><td><strong>Created by</strong></td><td>Anna and Jörg Winger</td></tr>
+    <tr><td><strong>Stars</strong></td><td>Jonas Nay, Maria Schrader</td></tr>
+</table>
+
+<h2>1. The drama</h2>
+
+<h3>Episode 1 in brief</h3>
+
+<p><strong>Martin Rauch</strong>, 24, is an East German border guard. His aunt <strong>Lenora</strong> works for the <strong>HVA</strong>, the foreign spy service. She and her superiors send him to the West against his will. In return, his sick mother <strong>Ingrid</strong> will move up the list for a kidney transplant. He takes the name <strong>Moritz Stamm</strong> and becomes assistant to <strong>General Edel</strong> of the West German army. He leaves behind his girlfriend, <strong>Annett</strong>. He has to photograph secret NATO papers.</p>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Colour:</strong> muted browns and greys in the East, brighter colours in the West.</li>
+    <li><strong>The supermarket:</strong> Martin stops, amazed by the full shelves, as a Western pop song plays. The West appears as pleasure and as shock.</li>
+    <li><strong>Music and archive footage:</strong> songs of the time and clips of <strong>Reagan</strong> fix the period.</li>
+    <li><strong>Action codes and suspense:</strong> chases, near discoveries and secret photographs.</li>
+    <li><strong>Opening titles:</strong> in the UK version, the 1983 hit "Major Tom" plays over ominous historical images. Pop pleasure meets nuclear fear.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Nation:</strong> the East limits freedom but has close family ties. The West is rich but anxious and unequal. Both use Martin.</li>
+    <li><strong>Masculinity:</strong> he is not James Bond. He is frightened, makes mistakes and misses his mother.</li>
+    <li><strong>Femininity:</strong> Lenora is powerful and cold. This reverses the usual roles in spy stories.</li>
+    <li><strong>Identity:</strong> learning to be "Moritz" shows identity as something <strong>performed</strong>.</li>
+</ul>
+
+<h3>Contexts, industry and audience</h3>
+
+<p>In 1983 the two German states stood on the front line of the <strong>Cold War</strong>. The Soviet Union feared that a NATO exercise, <strong>Able Archer</strong>, was cover for an attack. The drama was made 25 years after reunification, so it looks back with both criticism and nostalgia.</p>
+
+<ul>
+    <li>It was shown on <strong>RTL</strong>, a commercial channel, where the audience fell by about half, from 3.2 million to 1.6 million.</li>
+    <li><strong>SundanceTV</strong> showed it in the USA with subtitles, a first for a drama in German.</li>
+    <li>In Britain it was the first big title for <strong>Walter Presents</strong>, Channel 4's foreign drama service, and reached about 2.5 million viewers, a record for a foreign-language drama at the time.</li>
+</ul>
+
+<div class="exam-tip">Use this in answers on globalisation: a <strong>local</strong> story travelled because its <strong>genre, style and music</strong> were familiar.</div>
+
+<p>The audience abroad is likely to be educated and used to subtitles, after the success of Nordic noir. <strong>Cultural capital</strong> is part of the pleasure.</p>
+
+<div class="answer">
+    <p>The supermarket scene shows how ideology works through media language. The camera moves past bright shelves while a pop song plays, and we feel the pull of the West together with Martin. But he is there because he has been drugged, threatened and renamed. So the scene presents freedom of choice to a man who has none. The binary opposition of East and West is used, and at the same moment it is questioned.</p>
+</div>
+
+<h2>2. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>Reagan's speech, heard in the East</strong></td><td>Context, viewpoint, "us" and "them"</td></tr>
+    <tr><td><strong>Martin at the border with two students</strong></td><td>Power of the state, his sense of humour</td></tr>
+    <tr><td><strong>Party at his mother's house</strong></td><td>Family life, warmth, equilibrium</td></tr>
+    <tr><td><strong>Waking up in the West</strong></td><td>Disruption, loss of control</td></tr>
+    <tr><td><strong>Learning to be Moritz</strong></td><td>Performance of identity, comedy</td></tr>
+    <tr><td><strong>Phone call to Annett</strong></td><td>Love against duty, risk</td></tr>
+    <tr><td><strong>Photographing the plans</strong></td><td>Thriller conventions, suspense</td></tr>
+</table>
+
+<h2>3. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Todorov</strong></td><td>Family life, mission, attempts to repair</td><td>A serial delays the new equilibrium</td></tr>
+    <tr><td><strong>Lévi-Strauss</strong></td><td>East and West, duty and freedom</td><td>Both sides lie, so the opposition blurs</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Spy story with youth and comedy</td><td>National history matters too</td></tr>
+    <tr><td><strong>Butler, Gauntlett</strong></td><td>Martin learns to perform "Moritz"</td><td>He is forced, not free to choose</td></tr>
+    <tr><td><strong>Baudrillard</strong></td><td>A stylish 1983 made of songs and clips</td><td>Real fear of war stood behind the images</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Genre and partners reduce risk</td><td>It still failed on RTL</td></tr>
+</table>
+
+<h2>4. Contexts to use in the essay</h2>
+
+<ul>
+    <li><strong>Historical:</strong> the Berlin Wall (1961 to 1989), nuclear weapons in West Germany, Able Archer.</li>
+    <li><strong>Political:</strong> the state's control of private life. In 2015 viewers also thought of modern surveillance.</li>
+    <li><strong>Social:</strong> the peace movement and conflict between generations.</li>
+    <li><strong>Economic:</strong> a commercial channel, foreign sales and the boom in international drama.</li>
+</ul>
+
+<h2>5. Linking with a US drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Stranger Things</strong></td><td>Both rebuild 1983 through music and objects, with secret state projects</td></tr>
+    <tr><td><strong>Mr Robot</strong></td><td>Surveillance, divided identity, powerful organisations</td></tr>
+    <tr><td><strong>Killing Eve</strong></td><td>Spies, disguise, women in control</td></tr>
+    <tr><td><strong>Atypical</strong></td><td>A young man who has to learn the rules of an unfamiliar world</td></tr>
+</table>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Treating the drama as a documentary.</li>
+    <li>Saying that it simply shows "good West, bad East".</li>
+    <li>Forgetting that ratings at home <strong>fell</strong>, while critics abroad loved it.</li>
+</ul>
+
+<h2>7. Quick check</h2>
+
+<ul>
+    <li>Can you describe the opening, the supermarket and the photograph scenes in detail?</li>
+    <li>Can you evaluate Baudrillard with this drama?</li>
+    <li>Can you explain how funding shaped its style?</li>
+</ul>
+
+</div>
+</body>
+</html>

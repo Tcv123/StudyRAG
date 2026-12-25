@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.4 — Stranger Things</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.4 Stranger Things</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: US drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Stranger Things" is one of the four <strong>US</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Episode</strong></td><td>"Chapter One: The Vanishing of Will Byers"</td></tr>
+    <tr><td><strong>Released</strong></td><td>Netflix, 15 July 2016</td></tr>
+    <tr><td><strong>Created by</strong></td><td>Matt and Ross Duffer (the Duffer Brothers)</td></tr>
+    <tr><td><strong>Made by</strong></td><td>21 Laps Entertainment for Netflix</td></tr>
+    <tr><td><strong>Stars</strong></td><td>Winona Ryder, David Harbour, Millie Bobby Brown</td></tr>
+    <tr><td><strong>Setting</strong></td><td>Hawkins, Indiana, November 1983</td></tr>
+</table>
+
+<h2>1. Episode 1 in brief</h2>
+
+<p>In a secret <strong>laboratory</strong> a scientist flees from something that we can't see. In a warm basement four boys, <strong>Mike, Will, Lucas and Dustin</strong>, finish a game of <strong>Dungeons &amp; Dragons</strong>. On his way home <strong>Will</strong> meets the creature and vanishes.</p>
+
+<p>His mother <strong>Joyce</strong> begs the police chief, <strong>Jim Hopper</strong>, to take her seriously. A strange girl with a shaved head enters a burger restaurant. <strong>Benny</strong>, the owner, feeds her and calls for help, but the woman who arrives shoots him. The girl escapes. Joyce hears breathing on the phone, which then burns out. In the rain and dark the three boys search the woods and find not Will but the girl: <strong>Eleven</strong>.</p>
+
+<h2>2. Media language</h2>
+
+<ul>
+    <li><strong>Horror conventions:</strong> flickering lights, unseen monster, silence and then a loud sound. Fear comes from what is <strong>not shown</strong>.</li>
+    <li><strong>Title sequence:</strong> red glowing letters like the covers of <strong>Stephen King</strong> novels, with pulsing <strong>synthesiser</strong> music.</li>
+    <li><strong>Mise-en-scène:</strong> bicycles, walkie-talkies, wood-panelled walls, film posters. Each object says "1983".</li>
+    <li><strong>Intertextuality:</strong> "E.T.", "The Goonies", "Alien", "Poltergeist", "Stand By Me".</li>
+    <li><strong>Foreshadowing:</strong> the monster in the boys' game returns as the monster in their lives.</li>
+    <li><strong>Lighting:</strong> warm homes, cold laboratory, blue woods.</li>
+    <li><strong>Cross-cutting:</strong> boys, teenagers, adults and scientists are linked, so tension grows on four levels.</li>
+</ul>
+
+<div class="definition">
+    <strong>Pastiche</strong> is an imitation of earlier styles, usually with affection.
+</div>
+
+<h2>3. Representation</h2>
+
+<ul>
+    <li><strong>Childhood:</strong> loyal, imaginative, brave. Adults often fail to listen. The boys are "nerds", yet they are the heroes.</li>
+    <li><strong>Joyce</strong> is poor, single and working too much. Others think that she is <strong>hysterical</strong>, but the audience knows that she is right.</li>
+    <li><strong>Eleven</strong> has a shaved head, a hospital gown and very few words. She is victim and weapon at once.</li>
+    <li><strong>Nancy</strong> has to choose between study and being popular.</li>
+    <li><strong>Hopper</strong> drinks and jokes to hide a loss. He is a flawed hero.</li>
+    <li><strong>Ethnicity:</strong> Lucas is Black and a full member of the group, but his family and experience get little time.</li>
+    <li><strong>Class:</strong> compare the Byers' small house with the Wheelers' full table.</li>
+    <li><strong>The state:</strong> men in protective suits, lies and murder.</li>
+</ul>
+
+<div class="answer">
+    <p>The basement scene does several jobs at once. It creates an equilibrium of friendship and safety, it signals the period and it warns us through the game that something is coming. Todorov helps us with the structure, but Baudrillard explains the feeling. This isn't 1983 as a boy in Indiana lived it. It is 1983 as cinema has taught us to remember it.</p>
+</div>
+
+<h2>4. Contexts</h2>
+
+<ul>
+    <li><strong>Historical and political:</strong> the <strong>Cold War</strong>. The CIA really had carried out secret experiments on people, in a project called <strong>MKUltra</strong>. Trust in government had fallen.</li>
+    <li><strong>Social:</strong> in the 1980s American media were full of stories of <strong>missing children</strong>. Families were changing, with more divorce.</li>
+    <li><strong>Cultural:</strong> in 2016 many adults who had been children in the 1980s were ready to enjoy <strong>nostalgia</strong>.</li>
+    <li><strong>Economic:</strong> Netflix needed original hits of its own instead of rented programmes.</li>
+</ul>
+
+<h2>5. Industry and audience</h2>
+
+<ul>
+    <li>About 15 broadcasters are said to have rejected the idea, partly because it had children as heroes but wasn't for children. <strong>Netflix</strong> accepted it.</li>
+    <li><strong>Release:</strong> all eight episodes at once, with little advertising at first. <strong>Word of mouth</strong> did the rest.</li>
+    <li><strong>Audience:</strong> two generations. Older viewers enjoy recognition. Younger ones enjoy the characters and a "retro" world.</li>
+    <li><strong>Franchise:</strong> clothes, toys, games, food brands, live experiences and a stage play in London and New York. This is <strong>synergy</strong> in the age of streaming.</li>
+    <li>Costs grew from about $6 million an episode to several times that figure. The story ended with season 5 at the end of <strong>2025</strong>.</li>
+</ul>
+
+<h2>6. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>The laboratory corridor</strong></td><td>Horror codes, enigma, the state as a threat</td></tr>
+    <tr><td><strong>The game in the basement</strong></td><td>Friendship, a game that predicts the plot</td></tr>
+    <tr><td><strong>Will on the dark road</strong></td><td>Suspense, light and sound as signs of danger</td></tr>
+    <tr><td><strong>Eleven in the diner</strong></td><td>Mystery, an adult who is kind and is punished</td></tr>
+    <tr><td><strong>Joyce and the telephone</strong></td><td>A mother who isn't believed, sound as evidence</td></tr>
+    <tr><td><strong>The boys in the rain</strong></td><td>Cliffhanger, meeting of two plots</td></tr>
+</table>
+
+<h2>7. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Baudrillard</strong></td><td>A copy of media images</td><td>Grief and fear feel real</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Science fiction, horror, teen drama</td><td>Doesn't explain nostalgia fully</td></tr>
+    <tr><td><strong>Todorov</strong></td><td>Disappearance as disruption</td><td>Several plots, long delay</td></tr>
+    <tr><td><strong>van Zoonen</strong></td><td>Joyce and Eleven aren't displayed</td><td>Women are still doubted or studied</td></tr>
+    <tr><td><strong>Jenkins</strong></td><td>Costumes, theories, art</td><td>Many simply watch</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Known style and star lower risk</td><td>Many experts misjudged it</td></tr>
+</table>
+
+<h2>8. Linking with a European drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Deutschland 83</strong></td><td>The same year from the other side of the Cold War</td></tr>
+    <tr><td><strong>Trapped</strong></td><td>A small town, a body or a missing child, a police chief</td></tr>
+    <tr><td><strong>Lupin</strong></td><td>References to loved stories</td></tr>
+    <tr><td><strong>Money Heist</strong></td><td>A Netflix hit with strong visual symbols</td></tr>
+</table>
+
+<div class="exam-tip">Don't use later seasons for evidence. Use them only in one sentence on the brand.</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you describe the opening, the basement and the phone call in detail?</li>
+    <li>Can you list five references and explain their <strong>effect</strong>?</li>
+    <li>Can you evaluate Baudrillard with this drama?</li>
+</ul>
+
+</div>
+</body>
+</html>

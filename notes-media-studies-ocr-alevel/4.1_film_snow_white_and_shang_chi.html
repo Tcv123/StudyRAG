@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 4.1 — Film: Snow White and Shang-Chi</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Film: Snow White and Shang-Chi</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section A: Media industries and audiences</p>
+
+<h2>What this topic covers</h2>
+
+<p>In Component 02, Section A, you compare <strong>two Disney films</strong> made more than 80 years apart. They are studied for <strong>media industries only</strong>, with their contexts. You don't need to analyse scenes or characters.</p>
+
+<table>
+    <tr><th></th><th>Snow White and the Seven Dwarfs</th><th>Shang-Chi and the Legend of the Ten Rings</th></tr>
+    <tr><td><strong>Release</strong></td><td>Premiere December 1937, general release 1938</td><td>September 2021</td></tr>
+    <tr><td><strong>Produced by</strong></td><td>Walt Disney Productions, an independent studio</td><td>Marvel Studios, part of the Walt Disney Company</td></tr>
+    <tr><td><strong>Distributed by</strong></td><td>RKO</td><td>Walt Disney Studios Motion Pictures</td></tr>
+    <tr><td><strong>Budget</strong></td><td>About $1.5 million</td><td>At least $150 million</td></tr>
+    <tr><td><strong>First release</strong></td><td>About $8 million</td><td>About $432 million worldwide</td></tr>
+    <tr><td><strong>Technology</strong></td><td>Hand drawing, Technicolor, multiplane camera</td><td>Digital cameras, visual effects</td></tr>
+    <tr><td><strong>After cinema</strong></td><td>Re-released in cinemas for decades</td><td>Disney+ after 45 days</td></tr>
+</table>
+
+<h2>1. Snow White: a huge risk</h2>
+
+<h3>Production</h3>
+
+<p>In the early 1930s Disney made <strong>short cartoons</strong>. A cartoon of over 80 minutes was thought impossible: too expensive, and too tiring to watch. The press called it <strong>"Disney's Folly"</strong>.</p>
+
+<ul>
+    <li>The cost rose to about <strong>$1.5 million</strong>, several times the first plan.</li>
+    <li>Walt Disney risked his house and needed a <strong>bank loan</strong> to finish.</li>
+    <li>Hundreds of artists worked for about three years.</li>
+    <li>The <strong>multiplane camera</strong> filmed layers of painted glass, so that forests seemed to have depth.</li>
+</ul>
+
+<h3>Distribution and marketing</h3>
+
+<p>The big studios of the time owned cinemas. This is <strong>vertical integration</strong>. Disney was an outsider and needed <strong>RKO</strong> to bring the film to the public.</p>
+
+<ul>
+    <li>a star-filled premiere in Los Angeles</li>
+    <li>newspaper stories about the cost and the magic</li>
+    <li>songs on radio and records</li>
+    <li><strong>toys, books, clothes</strong>, ready for the release</li>
+</ul>
+
+<div class="definition">
+    <strong>Synergy</strong> means that different products from one company promote each other. The word is modern, but the practice is old.
+</div>
+
+<p>The film became one of the most successful of its time. It paid for a new studio in Burbank. It returned to cinemas again and again, then to video, disc and streaming, and was <strong>remade</strong> in 2025.</p>
+
+<h3>Regulation</h3>
+
+<p>In Britain the censors worried that the witch and the forest would scare children, so many places allowed under-16s only with an adult. It is now rated <strong>U</strong>. Standards change with society.</p>
+
+<h2>2. Shang-Chi: a new hero in a giant system</h2>
+
+<h3>Production</h3>
+
+<p>By 2021 Disney was a <strong>conglomerate</strong>. It had bought <strong>Pixar, Marvel, Lucasfilm</strong> and most of <strong>21st Century Fox</strong>. This is <strong>horizontal integration</strong>. It also owned television channels, parks and <strong>Disney+</strong>.</p>
+
+<ul>
+    <li>The hero was little known, but the <strong>MCU</strong> brand was trusted.</li>
+    <li>It was Marvel's first film with an <strong>Asian lead</strong> and a mostly Asian cast. The director, <strong>Destin Daniel Cretton</strong>, came from independent film.</li>
+    <li>Famous names such as <strong>Tony Leung</strong> and <strong>Michelle Yeoh</strong> attracted audiences in Asia and beyond.</li>
+    <li>Filming in Australia stopped for months because of <strong>COVID-19</strong>.</li>
+</ul>
+
+<h3>Marketing</h3>
+
+<p>Trailers broke through on social media. <strong>Brand partners</strong> included BMW and Microsoft. Links with other Marvel stories gave fans a reason not to miss it. The film's importance for <strong>representation</strong> was itself a selling point.</p>
+
+<h3>Distribution</h3>
+
+<p>In 2021 some films went to cinemas and streaming on the same day. Disney kept this one <strong>only in cinemas for 45 days</strong>. Its chief executive called this an experiment. The film set a record for the Labor Day weekend in the USA, which gave the industry confidence. It came to <strong>Disney+</strong> in November.</p>
+
+<p>It was never released in cinemas in <strong>China</strong>. This shows that a global company still depends on <strong>politics</strong>.</p>
+
+<div class="answer">
+    <p>The two releases show the same company on opposite sides of power. In 1937 Disney needed RKO to reach the public. In 2021 it could decide by itself how long cinemas would have the film before its own service received it. That is the advantage of vertical integration, and Curran and Seaton would see in it a danger of concentration.</p>
+</div>
+
+<h2>3. Contexts side by side</h2>
+
+<table>
+    <tr><th>Context</th><th>1937</th><th>2021</th></tr>
+    <tr><td><strong>Economic</strong></td><td>Great Depression. Cinema was cheap escape</td><td>Pandemic. Cinemas had been closed for months</td></tr>
+    <tr><td><strong>Social</strong></td><td>Whole families went to the cinema every week</td><td>People had grown used to films at home</td></tr>
+    <tr><td><strong>Political</strong></td><td>Trouble in Europe later cut off foreign markets</td><td>Tension between China and the USA</td></tr>
+    <tr><td><strong>Cultural</strong></td><td>Cartoons were seen as short jokes before the main film</td><td>Demand for heroes from different backgrounds after "Black Panther" and the Stop Asian Hate campaign</td></tr>
+    <tr><td><strong>Technological</strong></td><td>Sound and colour were still new</td><td>Digital effects and streaming</td></tr>
+</table>
+
+<div class="exam-tip">Name the context, give the evidence, and then explain its <strong>effect</strong> on production, marketing or distribution.</div>
+
+<h2>4. What changed and what stayed the same</h2>
+
+<table>
+    <tr><th>Changed</th><th>Stayed the same</th></tr>
+    <tr><td>Size and ownership</td><td>High financial risk</td></tr>
+    <tr><td>Distribution by its own companies</td><td>Use of the newest technology</td></tr>
+    <tr><td>Global release in days</td><td>Known stories with a ready audience</td></tr>
+    <tr><td>Digital and streaming</td><td>Merchandise and music</td></tr>
+    <tr><td>Expectations on diversity</td><td>Family audience as the key market</td></tr>
+</table>
+
+<h2>5. Theory</h2>
+
+<ul>
+    <li><strong>Curran and Seaton:</strong> concentration of power can narrow choice. "Shang-Chi" may show that a giant can also widen representation.</li>
+    <li><strong>Hesmondhalgh:</strong> series, genre and stars deal with <strong>risk</strong>. Big companies integrate and control circulation.</li>
+    <li><strong>Livingstone and Lunt:</strong> ratings protect cinema audiences. Streaming moves the choice to families and to the company itself.</li>
+</ul>
+
+<div class="exam-tip">For the 15-mark question, use <strong>both films</strong>, at least two <strong>contexts</strong> and a clear judgement.</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Retelling the plots.</li>
+    <li>Calling Disney a conglomerate <strong>in 1937</strong>.</li>
+    <li>Quoting box office figures without saying what they show.</li>
+</ul>
+
+<h2>7. Quick check</h2>
+
+<ul>
+    <li>Can you give three facts each about finance, marketing and distribution?</li>
+    <li>Can you explain two contexts for each film?</li>
+    <li>Can you argue whether the industry has changed more than it has stayed the same?</li>
+</ul>
+
+</div>
+</body>
+</html>

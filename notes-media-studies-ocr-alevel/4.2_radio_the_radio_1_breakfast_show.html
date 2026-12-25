@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 4.2 — Radio: The Radio 1 Breakfast Show</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 Radio: The Radio 1 Breakfast Show</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section A: Media industries and audiences</p>
+
+<h2>What this topic covers</h2>
+
+<p>In Component 02, Section A, you study <strong>The Radio 1 Breakfast Show</strong> for <strong>media industries</strong> and <strong>audiences</strong>, with contexts and theory. You should listen to at least one full programme shortly before the exam and note examples.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Station</strong></td><td>BBC Radio 1, since 30 September 1967</td></tr>
+    <tr><td><strong>Presenter</strong></td><td>Greg James, since August 2018</td></tr>
+    <tr><td><strong>When</strong></td><td>Weekdays from 7 am, normally until 10.30 am</td></tr>
+    <tr><td><strong>Target</strong></td><td>People aged 15 to 29</td></tr>
+    <tr><td><strong>Funding</strong></td><td>Licence fee, no adverts</td></tr>
+    <tr><td><strong>Regulator</strong></td><td>Ofcom, with the BBC's Royal Charter</td></tr>
+    <tr><td><strong>Weekly audience, spring 2026</strong></td><td>About 3.8 million for the show and 6.9 million for the station</td></tr>
+</table>
+
+<h2>1. Industry</h2>
+
+<h3>Why Radio 1 exists</h3>
+
+<p>In the 1960s young people listened to <strong>pirate stations</strong> on ships. The government closed them down, and the BBC opened <strong>Radio 1</strong> to fill the gap. So the station began as a public answer to popular demand.</p>
+
+<h3>Public service</h3>
+
+<p>The BBC must <strong>inform, educate and entertain</strong>, and it must serve <strong>all</strong> audiences. For the breakfast show this means:</p>
+
+<ul>
+    <li><strong>Newsbeat</strong> bulletins made for young people</li>
+    <li>new and <strong>British</strong> music, not only the biggest hits</li>
+    <li>campaigns, for example on exam stress and mental health</li>
+    <li>voices from different regions and backgrounds</li>
+    <li>content that is <strong>distinctive</strong>, or different from commercial radio</li>
+</ul>
+
+<h3>Funding</h3>
+
+<p>The <strong>licence fee</strong> pays for everything. There are no adverts and no sponsors. This gives freedom from advertisers, but there is other pressure:</p>
+
+<ul>
+    <li>politicians and newspapers question the cost</li>
+    <li>fewer households pay</li>
+    <li>the present <strong>Charter ends in December 2027</strong>, and its review will decide how the BBC is funded</li>
+</ul>
+
+<p>The BBC has to prove that young people use it. If they don't, why should they pay for it later?</p>
+
+<h3>Regulation</h3>
+
+<p><strong>Ofcom</strong> sets conditions, for example on news and on new music. Presenters must be <strong>impartial</strong> and avoid promoting products. Swearing in the morning is a serious mistake, as children may be listening.</p>
+
+<h3>Competition</h3>
+
+<table>
+    <tr><th>Rival</th><th>Strength</th></tr>
+    <tr><td><strong>Capital, Kiss, Heart</strong></td><td>Hit music, prizes, several linked stations</td></tr>
+    <tr><td><strong>Spotify, YouTube</strong></td><td>Any song at any time</td></tr>
+    <tr><td><strong>Podcasts</strong></td><td>Closeness to a chosen subject</td></tr>
+    <tr><td><strong>TikTok</strong></td><td>Where many young people discover music</td></tr>
+</table>
+
+<p>The BBC has answered with <strong>BBC Sounds</strong>, video clips and extra stations, <strong>Radio 1 Anthems</strong> and <strong>Radio 1 Dance</strong>, which went on digital radio in 2025.</p>
+
+<h2>2. Audiences</h2>
+
+<h3>How the show attracts listeners</h3>
+
+<ul>
+    <li><strong>Presenter:</strong> playful, self-mocking, curious. He seems like a friend.</li>
+    <li><strong>Regular features:</strong> "Yesterday's Quiz", "Unpopular Opinions" and others create habit.</li>
+    <li><strong>Interaction:</strong> calls, messages, voice notes. Listeners' jokes become part of the show.</li>
+    <li><strong>Guests:</strong> pop and film stars bring their fans.</li>
+    <li><strong>Stunts and challenges:</strong> these create news and online video.</li>
+</ul>
+
+<div class="definition">
+    A <strong>parasocial relationship</strong> is a one-sided feeling of friendship with someone in the media.
+</div>
+
+<h3>Uses and gratifications</h3>
+
+<table>
+    <tr><th>Need</th><th>Example</th></tr>
+    <tr><td><strong>Diversion</strong></td><td>Games, humour, music</td></tr>
+    <tr><td><strong>Personal relationships</strong></td><td>Company in the morning</td></tr>
+    <tr><td><strong>Identity</strong></td><td>Taste in music, stories from people like me</td></tr>
+    <tr><td><strong>Surveillance</strong></td><td>News, weather, new releases</td></tr>
+</table>
+
+<h3>Are they still listening?</h3>
+
+<p>Under Chris Moyles the show had more than 7 million listeners. Now it has under 4 million. But live figures don't tell the full story. Many people meet the show through <strong>clips</strong> on social media. And the BBC wants <strong>young</strong> listeners, not simply more listeners.</p>
+
+<div class="answer">
+    <p>Falling reach is often used as proof that Radio 1 is failing. A better argument compares it with its remit. A show that reaches 4 million people of whom many are under 30 may serve the public more than one that reaches 6 million of whom most are over 40. The real danger is that clips on TikTok build the platform's business and not the BBC's own service.</p>
+</div>
+
+<h2>3. Compare with a commercial breakfast show</h2>
+
+<table>
+    <tr><th></th><th>Radio 1</th><th>Capital</th></tr>
+    <tr><td><strong>Owner</strong></td><td>BBC, a public corporation</td><td>Global, a private company</td></tr>
+    <tr><td><strong>Income</strong></td><td>Licence fee</td><td>Adverts, sponsors</td></tr>
+    <tr><td><strong>Music</strong></td><td>More new and British music</td><td>Mostly current hits</td></tr>
+    <tr><td><strong>News</strong></td><td>Newsbeat, with a clear remit</td><td>Shorter bulletins</td></tr>
+    <tr><td><strong>Prizes</strong></td><td>Small and playful</td><td>Large cash prizes attract listeners</td></tr>
+    <tr><td><strong>Success means</strong></td><td>Reach among the young, distinctive content, public value</td><td>Large audience for advertisers</td></tr>
+</table>
+
+<p>The two sound alike at first: cheerful hosts, pop songs, jokes. The differences appear when you ask <strong>why</strong> each item is there. A new artist on Radio 1 may lose some listeners but supports the remit. On Capital the same choice would be a commercial risk.</p>
+
+<h2>4. Theory</h2>
+
+<ul>
+    <li><strong>Curran and Seaton:</strong> media that aren't driven by profit can support variety. Radio 1's new music and news are evidence.</li>
+    <li><strong>Hesmondhalgh:</strong> the BBC also uses stars and formats to manage risk, though profit isn't its aim.</li>
+    <li><strong>Livingstone and Lunt:</strong> listeners are both <strong>citizens</strong> (news, campaigns) and <strong>consumers</strong> (choice, fun).</li>
+    <li><strong>Shirky:</strong> the audience speaks back. But producers choose who gets on air, and most people just listen while they brush their teeth.</li>
+    <li><strong>Hall:</strong> a listener who dislikes the BBC may take an oppositional position.</li>
+</ul>
+
+<h2>5. Contexts</h2>
+
+<ul>
+    <li><strong>Social:</strong> mental health, diversity, youth unemployment, changing habits.</li>
+    <li><strong>Economic:</strong> licence fee, cuts, rivals.</li>
+    <li><strong>Political:</strong> Charter review, claims of bias.</li>
+    <li><strong>Technological:</strong> smart speakers, apps, video.</li>
+</ul>
+
+<div class="exam-tip">Use <strong>recent</strong> figures with a date. "In spring 2026" is stronger than "a lot of people".</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Saying that the show has adverts.</li>
+    <li>Describing what is funny without linking it to <strong>audience</strong> or <strong>remit</strong>.</li>
+    <li>Forgetting to compare with commercial radio.</li>
+</ul>
+
+<h2>7. Quick check</h2>
+
+<ul>
+    <li>Can you give five examples from one edition of the show?</li>
+    <li>Can you explain how funding, regulation and technology each shape it?</li>
+    <li>Can you argue whether it still deserves public money?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — Genre Theory</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Genre Theory</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Both components: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Genre is a way of sorting media products into types. The named theorist is <strong>Steve Neale</strong>. You need to know how genre conventions work, how they change, and why both producers and audiences need them.</p>
+
+<h2>1. Genre and conventions</h2>
+
+<div class="definition">
+    A <strong>genre</strong> is a category of products that share conventions. <strong>Conventions</strong> are the features that audiences expect.
+</div>
+
+<table>
+    <tr><th>Convention</th><th>Crime drama</th><th>Horror film</th><th>Tabloid newspaper</th></tr>
+    <tr><td><strong>Iconography</strong></td><td>Badges, crime scene tape, interview rooms</td><td>Masks, knives, empty houses</td><td>Huge headline, celebrity photo</td></tr>
+    <tr><td><strong>Characters</strong></td><td>Detective with problems at home</td><td>A victim, a monster</td><td>Heroes and villains in the news</td></tr>
+    <tr><td><strong>Narrative</strong></td><td>A crime is investigated</td><td>People are hunted</td><td>A scandal is revealed</td></tr>
+    <tr><td><strong>Style</strong></td><td>Night, rain, blue light</td><td>Shadows, sudden sound</td><td>Puns, short words, capital letters</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Iconography</strong> is the set of typical objects, settings and images that belong to a genre.
+</div>
+
+<p>Genre isn't only for film. Newspapers, magazines, radio programmes, games and vlogs all have conventions. A vlogger who speaks directly to the camera in a bedroom is using a convention, just as a cowboy film does with its hat and horse.</p>
+
+<h2>2. Neale: repetition and difference</h2>
+
+<div class="definition">
+    <strong>Neale</strong> argued that genres depend on <strong>repetition and difference</strong>. A product must repeat enough to be recognised and change enough to be interesting.
+</div>
+
+<table>
+    <tr><th>Too much repetition</th><th>A balance</th><th>Too much difference</th></tr>
+    <tr><td>Boring, predictable</td><td>Familiar but fresh</td><td>Confusing, hard to sell</td></tr>
+</table>
+
+<p>Neale's other key ideas:</p>
+
+<ul>
+    <li><strong>Genre is a process.</strong> It is <strong>dynamic</strong>. Conventions change as audiences, technology and society change.</li>
+    <li><strong>Genre is shared.</strong> Studios, critics and audiences all help to define it. It is a <strong>cultural category</strong>, not a scientific one.</li>
+    <li><strong>Genre is economic.</strong> It lets companies repeat a success and so reduce risk.</li>
+    <li><strong>Genres overlap.</strong> They borrow from each other and form hybrids.</li>
+</ul>
+
+<p>He also pointed out that every genre has its own idea of what is believable. We accept that people sing their feelings in a musical, but we would laugh if they did so in a police drama.</p>
+
+<h3>Order and integration</h3>
+
+<p>Neale looked at the ways in which genres deal with conflict.</p>
+
+<table>
+    <tr><th></th><th>How conflict ends</th><th>Examples</th></tr>
+    <tr><td><strong>Genres of order</strong></td><td>Through force: someone is beaten, caught or killed</td><td>Westerns, gangster films, crime drama</td></tr>
+    <tr><td><strong>Genres of integration</strong></td><td>Through coming together: love, family, community</td><td>Musicals, romantic comedies</td></tr>
+</table>
+
+<h2>3. Sub-genres and hybrids</h2>
+
+<div class="definition">
+    A <strong>sub-genre</strong> is a smaller group inside a genre, such as the slasher film inside horror.
+</div>
+
+<div class="definition">
+    A <strong>hybrid</strong> mixes the conventions of two or more genres.
+</div>
+
+<p>Hybrids are very common now. Reasons include:</p>
+
+<ul>
+    <li>They can <strong>attract several audiences</strong> at once.</li>
+    <li>They offer <strong>difference</strong> in a crowded market.</li>
+    <li>Streaming services need a lot of content that stands out.</li>
+    <li>Audiences know genres well and enjoy seeing them mixed.</li>
+</ul>
+
+<p>A hybrid still depends on genre. We can only enjoy a "zombie romance" because we already know what zombies and romances are like.</p>
+
+<h2>4. How genres change</h2>
+
+<ol>
+    <li><strong>Early stage:</strong> conventions are set.</li>
+    <li><strong>Classic stage:</strong> conventions are well known and are repeated.</li>
+    <li><strong>Later stage:</strong> producers mix, question or <strong>parody</strong> them.</li>
+</ol>
+
+<p>Real genres don't always follow this order, but the pattern is useful when you compare an older product with a newer one.</p>
+
+<table>
+    <tr><th>Cause of change</th><th>Example</th></tr>
+    <tr><td><strong>Social attitudes</strong></td><td>More women lead crime dramas and action games</td></tr>
+    <tr><td><strong>Political events</strong></td><td>Spy stories about the Cold War, then about terrorism</td></tr>
+    <tr><td><strong>Technology</strong></td><td>Computer effects changed science fiction and fantasy</td></tr>
+    <tr><td><strong>Industry</strong></td><td>Box-set streaming has made long, complex stories more common</td></tr>
+</table>
+
+<div class="exam-tip">If a product breaks a convention, explain <strong>why it matters</strong>. "The hero is a woman" is a description. "The genre has usually made women victims, so the change questions that role" is analysis.</div>
+
+<h2>5. Why genre matters to producers</h2>
+
+<ul>
+    <li><strong>Marketing:</strong> a poster or trailer can show the genre in seconds.</li>
+    <li><strong>Risk:</strong> a known type with a known audience is a safer investment.</li>
+    <li><strong>Franchises:</strong> success can be repeated in sequels and spin-offs.</li>
+    <li><strong>Scheduling and recommendations:</strong> channels and streaming services group programmes by genre.</li>
+</ul>
+
+<p>This links with <strong>Hesmondhalgh</strong>, who says that cultural industries use genres, stars and series to cope with the high risk of failure.</p>
+
+<h2>6. Why genre matters to audiences</h2>
+
+<ul>
+    <li>It helps them to <strong>choose</strong>.</li>
+    <li>It sets <strong>expectations</strong>, so they can predict events and enjoy being surprised.</li>
+    <li>It gives <strong>shared pleasure</strong>. Fans talk about conventions and notice small changes.</li>
+    <li>It can be part of an <strong>identity</strong>, as with fans of a music genre.</li>
+</ul>
+
+<h2>7. Applying the theory</h2>
+
+<div class="answer">
+    <p>The opening repeats the iconography of crime drama, with police tape, a body and heavy rain. The detective, however, is a grandmother who arrives on a bicycle. Neale's idea of repetition and difference explains the appeal: the crime scene promises a familiar mystery, and the unusual detective makes this drama stand out from its rivals.</p>
+</div>
+
+<p>Notice the pattern: <strong>convention</strong>, then <strong>change</strong>, then <strong>theory</strong>, then <strong>effect on the audience</strong>.</p>
+
+<h2>8. Evaluating the theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>It links the text, the industry and the audience</td><td>It was developed mostly from Hollywood film</td></tr>
+    <tr><td>It explains hybrids and change over time</td><td>It fits print and online news less well</td></tr>
+    <tr><td>It can be used to compare old and new products</td><td>Labels are not stable. People disagree about them</td></tr>
+    <tr><td>It helps to explain marketing</td><td>It says less about ideology than Barthes or Lévi-Strauss</td></tr>
+</table>
+
+<p>A sensible judgement might be that the theory explains the <strong>appeal and marketing</strong> of a drama very well, but that representation theory is needed to explain its <strong>values</strong>.</p>
+
+<div class="exam-tip">In an 15-mark "evaluate" question, name one product that repeats many conventions and one that mixes them. Then ask how far Neale explains both.</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you list five conventions of a genre that you have studied?</li>
+    <li>Can you give one example of repetition and one of difference in the same product?</li>
+    <li>Can you explain why genre reduces risk?</li>
+    <li>Can you say why the theory may be less useful for a newspaper?</li>
+</ul>
+
+</div>
+</body>
+</html>

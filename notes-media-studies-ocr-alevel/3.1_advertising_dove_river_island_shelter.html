@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.1 — Advertising: Dove, River Island, Shelter</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Advertising: Dove, River Island, Shelter</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 01 Section B: Media language and representation</p>
+
+<h2>What this topic covers</h2>
+
+<p>In Component 01, Section B, you study three print adverts for <strong>media language and representation</strong>. You also need their <strong>contexts</strong> and theory. You don't need industry or audience details for their own sake.</p>
+
+<table>
+    <tr><th></th><th>Dove</th><th>River Island</th><th>Shelter</th></tr>
+    <tr><td><strong>Year</strong></td><td>2017</td><td>2018</td><td>2011</td></tr>
+    <tr><td><strong>Campaign</strong></td><td>Beautifully Real Moms, for Baby Dove</td><td>Labels Are For Clothes</td><td>Housing advice posters</td></tr>
+    <tr><td><strong>Type</strong></td><td>Commercial</td><td>Commercial, with a charity partner</td><td>Charity</td></tr>
+    <tr><td><strong>People</strong></td><td>A mother and three children</td><td>Jordan Luce, wheelchair basketball player</td><td>Three ordinary adults</td></tr>
+    <tr><td><strong>Key words</strong></td><td>"Real life. Real beauty."</td><td>"Smooth moves only"</td><td>"We can help"</td></tr>
+</table>
+
+<div class="exam-tip">In the exam, the adverts may be compared with an <strong>unseen</strong> advert. Practise with one new advert each week.</div>
+
+<h2>1. Dove: "Too Many Cooks"</h2>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Setting:</strong> a family kitchen full of mess. The fridge door is open. A boy throws food in the air, a girl mixes something in bowls and a baby watches.</li>
+    <li><strong>Expression:</strong> the mother reaches out with a look of alarm.</li>
+    <li><strong>Shot:</strong> a wide shot without one clear centre, so the eye jumps about, as hers must.</li>
+    <li><strong>Costume:</strong> loose, everyday clothes.</li>
+    <li><strong>Style:</strong> the photographer, <strong>Ami Vitale</strong>, is known for documentary work. The image seems caught and not posed.</li>
+    <li><strong>Text:</strong> "Real life. Real beauty." <strong>anchors</strong> the meaning. Without it, the picture might show failure. With it, mess becomes love.</li>
+    <li><strong>No product:</strong> this is a <strong>soft sell</strong>. The brand sells an attitude.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<p>The advert opposes the idealised mother of older advertising. The brand's own survey had found that most young mothers felt pressure to be perfect. The mother is <strong>East Asian</strong> and stands for the ordinary modern family, not for a special case.</p>
+
+<p>But she is still alone with the children in the <strong>kitchen</strong>. <strong>Van Zoonen</strong> would see progress, as she isn't a spectacle, and also a limit.</p>
+
+<h2>2. River Island: "Smooth moves only"</h2>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Background:</strong> a plain, dark red studio. Nothing competes with the model.</li>
+    <li><strong>Costume:</strong> a <strong>gold bomber jacket</strong> and flat cap. Side lighting makes the fabric shine.</li>
+    <li><strong>Look:</strong> he faces the camera with calm confidence.</li>
+    <li><strong>Headline:</strong> "Smooth moves only" may refer to dance, sport, charm or style. It is playful, like most fashion advertising.</li>
+    <li><strong>Hashtag:</strong> #LabelsAreForClothes has two meanings. Clothes have labels. People shouldn't.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<p><strong>Jordan Luce</strong> is a French wheelchair basketball player. Disabled people have often been shown as objects of <strong>pity</strong>, as <strong>villains</strong>, or as heroes who "overcome" their bodies. Here he is a <strong>model</strong>. The advert sells style.</p>
+
+<p>The campaign also included people with Down's syndrome, a limb difference and a skin condition. Part of the money from some clothes went to <strong>Ditch the Label</strong>, a charity against bullying.</p>
+
+<div class="answer">
+    <p>The River Island advert challenges a stereotype by refusing to explain. No text tells us about an accident, an illness or a medal. In Hall's terms, the campaign answers a narrow regime of representation with an image of confidence. A critic may still say that diversity is being used as a fashion. Both points can be true.</p>
+</div>
+
+<h2>3. Shelter: three posters</h2>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Close-ups</strong> fill the frame. We can't look away.</li>
+    <li><strong>Dark background and plain light:</strong> serious, almost like identity photographs.</li>
+    <li><strong>Red capitals across the face:</strong> danger, the charity's colour, and thoughts that press on the mind.</li>
+    <li><strong>First-person or direct speech:</strong> "But where will we live?", "He can't do that", "I can't face it". Each is an <strong>enigma</strong>. Who is "he"? What can't she face?</li>
+    <li><strong>"We can help":</strong> the answer. The mood moves from fear to hope.</li>
+    <li><strong>Call to action:</strong> website and contact details.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<p>The stereotype of homelessness is an old man asleep in a doorway. These people have homes. They are about to lose them, through a landlord, a job or a debt. They are ordinary and middle-aged, and of different backgrounds. The message is: this could be you.</p>
+
+<h3>Contexts</h3>
+
+<p>In 2011 Britain was coming out of a <strong>recession</strong>. Spending on social housing had been cut, rents were rising, and many people feared <strong>eviction or repossession</strong>.</p>
+
+<h2>4. Comparing the three</h2>
+
+<table>
+    <tr><th>Question</th><th>Dove</th><th>River Island</th><th>Shelter</th></tr>
+    <tr><td><strong>What does it sell?</strong></td><td>A caring brand</td><td>Clothes and attitude</td><td>Advice and support</td></tr>
+    <tr><td><strong>Mood</strong></td><td>Warm chaos</td><td>Cool confidence</td><td>Fear, then hope</td></tr>
+    <tr><td><strong>Stereotype</strong></td><td>Perfect mother</td><td>Pitiful disabled person</td><td>Rough sleeper</td></tr>
+    <tr><td><strong>Colour</strong></td><td>Natural</td><td>Dark red and gold</td><td>Black and red</td></tr>
+</table>
+
+<p>All three use the idea of <strong>the real</strong>. All three are also carefully made. <strong>Baudrillard</strong> would enjoy the thought that "real life" has become an advertising style.</p>
+
+<h2>5. Theory</h2>
+
+<ul>
+    <li><strong>Barthes:</strong> denotation, connotation, anchorage, myth.</li>
+    <li><strong>Hall:</strong> stereotypes and the power to define what is normal.</li>
+    <li><strong>Gauntlett:</strong> a wider range of role models.</li>
+    <li><strong>van Zoonen, bell hooks:</strong> gender, race and work in the Dove advert.</li>
+    <li><strong>Gilroy:</strong> little use for Shelter, more for questions about who stands for "the family" or "the nation".</li>
+</ul>
+
+<h2>6. How to analyse an unseen advert beside a set advert</h2>
+
+<ol>
+    <li><strong>Denote</strong> three details in each: image, text, colour.</li>
+    <li><strong>Connote:</strong> what does each detail suggest?</li>
+    <li><strong>Name the representation:</strong> who is shown, and is a stereotype used or challenged?</li>
+    <li><strong>Link to context:</strong> what was happening in society?</li>
+    <li><strong>Compare</strong> in every paragraph with words such as "whereas" and "in contrast".</li>
+</ol>
+
+<div class="exam-tip">A comparison isn't two separate essays. Put both adverts into the same paragraph.</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing about sales, owners and target groups when the question is on <strong>representation</strong>.</li>
+    <li>Saying that Shelter shows homeless people.</li>
+    <li>Listing features without <strong>connotation</strong>.</li>
+</ul>
+
+<h2>8. Quick check</h2>
+
+<ul>
+    <li>Can you name five details from each advert and say what they connote?</li>
+    <li>Can you explain the context of each one?</li>
+    <li>Can you argue that each advert challenges a stereotype, and then find its limit?</li>
+</ul>
+
+</div>
+</body>
+</html>

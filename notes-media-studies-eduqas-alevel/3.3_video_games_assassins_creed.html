@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.3 — Video Games: Assassin’s Creed</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Video Games: Assassin’s Creed</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Component 1 Section B: Media industries and audiences</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>"Assassin's Creed" franchise</strong> is the video game product for <strong>Component 1, Section B</strong>. You study it for <strong>industries and audiences</strong>, with economic, social and cultural contexts. You don't have to analyse one single game. Use examples from <strong>several</strong> products of the brand.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Publisher</strong></td><td><strong>Ubisoft</strong>, France, founded in 1986 by the Guillemot family</td></tr>
+    <tr><td><strong>First game</strong></td><td>2007</td></tr>
+    <tr><td><strong>Idea</strong></td><td>A secret war between <strong>Assassins</strong> and <strong>Templars</strong> through history</td></tr>
+    <tr><td><strong>Sales</strong></td><td>More than <strong>200 million</strong> games</td></tr>
+    <tr><td><strong>Rating</strong></td><td><strong>PEGI 18</strong> for the main games</td></tr>
+    <tr><td><strong>Newest</strong></td><td>"Shadows" (March 2025), "Black Flag Resynced" (July 2026)</td></tr>
+</table>
+
+<h2>1. The franchise</h2>
+
+<table>
+    <tr><th>Game</th><th>Place and time</th></tr>
+    <tr><td><strong>Assassin's Creed II</strong> (2009)</td><td>Italy in the Renaissance</td></tr>
+    <tr><td><strong>Black Flag</strong> (2013)</td><td>Pirates in the Caribbean</td></tr>
+    <tr><td><strong>Syndicate</strong> (2015)</td><td>London, 1868</td></tr>
+    <tr><td><strong>Origins</strong> (2017)</td><td>Ancient Egypt</td></tr>
+    <tr><td><strong>Odyssey</strong> (2018)</td><td>Ancient Greece</td></tr>
+    <tr><td><strong>Valhalla</strong> (2020)</td><td>Vikings in England</td></tr>
+    <tr><td><strong>Mirage</strong> (2023)</td><td>Baghdad in the 9th century</td></tr>
+    <tr><td><strong>Shadows</strong> (2025)</td><td>Japan in the 16th century</td></tr>
+</table>
+
+<p>Each game repeats the <strong>formula</strong>: climbing, hiding, a hood and a hidden blade. Each game changes the <strong>setting</strong>. Fans get something familiar and something new.</p>
+
+<p>Other products: a <strong>film</strong> (2016) with Michael Fassbender, novels, comics, clothes, toys, mobile games, escape rooms, a <strong>Discovery Tour</strong> for museums and schools, and a <strong>Netflix series</strong> in production.</p>
+
+<div class="definition">
+    <strong>Diversification:</strong> a company spreads a brand over many kinds of product, so that one failure hurts less.
+</div>
+
+<h2>2. Industry</h2>
+
+<h3>Production</h3>
+
+<ul>
+    <li>"<strong>Triple-A</strong>" games are made by hundreds or thousands of people over several years, in <strong>studios around the world</strong> (Montreal and Quebec are important).</li>
+    <li>Budgets are as high as those of big films. So publishers rely on <strong>known brands</strong>.</li>
+    <li>The film earned about <strong>$240 million</strong> but had poor reviews. A strong brand doesn't guarantee success in every form.</li>
+</ul>
+
+<h3>Economic context</h3>
+
+<ul>
+    <li>Ubisoft had several weak years. After technical problems and criticism of other games it <strong>delayed</strong> "Shadows" twice to improve it.</li>
+    <li>In 2025 it formed <strong>Vantage Studios</strong> for its three most important brands. The Chinese company <strong>Tencent</strong> paid <strong>1.16 billion euros</strong> for about a quarter of it. Ubisoft keeps control.</li>
+    <li>There were many <strong>job cuts</strong> in 2025 and 2026.</li>
+    <li>The remake of "<strong>Black Flag</strong>" sold <strong>3.5 million</strong> copies in two weeks in July 2026. <strong>Nostalgia</strong> is a safe investment.</li>
+</ul>
+
+<h3>Making money</h3>
+
+<ul>
+    <li>Full-price games, <strong>special editions</strong>, extra content (<strong>DLC</strong>), items for real money, and a <strong>subscription</strong> service.</li>
+    <li>Publication on <strong>PC and consoles</strong>, some on Nintendo and on Apple devices. This widens the market.</li>
+</ul>
+
+<h3>Regulation</h3>
+
+<ul>
+    <li>In the UK the <strong>Games Rating Authority</strong> gives <strong>PEGI</strong> ratings: 3, 7, 12, 16, 18. For 12 and above they have legal force in shops.</li>
+    <li><strong>Descriptors</strong> show the type of content: violence, bad language, purchases.</li>
+    <li>Online it is easy to give a <strong>false age</strong>. <strong>Livingstone and Lunt</strong> show how digital, global media weaken national rules.</li>
+</ul>
+
+<h2>3. Audience</h2>
+
+<h3>Who plays?</h3>
+
+<ul>
+    <li>Adults, mostly 18 to 40. In the past the brand was aimed at young men. But around <strong>half</strong> of all players in Britain are <strong>women</strong>, and the series now offers female heroes, such as <strong>Kassandra</strong> and <strong>Naoe</strong>.</li>
+    <li>Fans of action, of <strong>history</strong> and of beautiful virtual places.</li>
+    <li><strong>Hardcore</strong> fans who know each detail, and <strong>casual</strong> players who come for one setting.</li>
+</ul>
+
+<h3>Pleasures</h3>
+
+<ul>
+    <li><strong>Escape</strong> and exploration, <strong>achievement</strong>, story, learning, talk with others.</li>
+    <li><strong>Interactivity:</strong> the player acts. Choices in dialogue and style of play make each experience a little different.</li>
+</ul>
+
+<h3>Reaching them</h3>
+
+<p>Trailers with a cinema look, gameplay videos, <strong>influencers</strong> and streams, conventions, <strong>pre-order</strong> offers and social media. The logo and the hood are recognised at once.</p>
+
+<h3>Active audiences</h3>
+
+<ul>
+    <li><strong>Jenkins:</strong> costumes, fan fiction, guides, photo mode pictures, theories. The company <strong>uses</strong> this creativity as free publicity.</li>
+    <li><strong>Debate on "Shadows":</strong> its two leads are <strong>Naoe</strong>, a female ninja, and <strong>Yasuke</strong>, a Black samurai based on a real person. Some players praised this. Others attacked it, and developers were harassed. So participation can be generous or hostile.</li>
+    <li><strong>Influence:</strong> criticism led to delays, patches, and with "Mirage" a return to an older style of play.</li>
+</ul>
+
+<div class="answer">
+    <p>When fans complained that the games had become too long, Ubisoft made "Mirage", a shorter story with more stealth. This suggests real influence. However, the company listened because the brand was losing value, and it alone decided what to change. Shirky's idea of audiences who are equal to producers is therefore too simple. Players can speak, but Ubisoft owns the world in which they play.</p>
+</div>
+
+<h3>Effects</h3>
+
+<ul>
+    <li><strong>Bandura:</strong> interactive violence might teach aggression. Research finds only <strong>small or disputed</strong> effects.</li>
+    <li><strong>Gerbner:</strong> long play could shape views of the past or of danger. This is hard to prove.</li>
+    <li><strong>Gauntlett:</strong> avatars let players try out other <strong>identities</strong>.</li>
+</ul>
+
+<h2>4. Theory</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Brand, sequels, formats</td><td>Failures still happen</td></tr>
+    <tr><td><strong>Curran and Seaton</strong></td><td>Few giant publishers</td><td>A lively independent scene</td></tr>
+    <tr><td><strong>Jenkins</strong></td><td>Creative fans</td><td>Most only play</td></tr>
+    <tr><td><strong>Livingstone and Lunt</strong></td><td>Ratings and global platforms</td><td>Doesn't cover design</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Different readings of heroes and history</td><td>Players act as well as decode</td></tr>
+</table>
+
+<div class="exam-tip">Keep your figures up to date and say what they measure. "Five million <strong>players</strong>" isn't the same as five million <strong>sales</strong>.</div>
+
+<h2>5. Quick check</h2>
+
+<ul>
+    <li>Can you explain five ways in which the franchise reduces risk?</li>
+    <li>Can you describe three groups of players and how each is reached?</li>
+    <li>Can you evaluate whether PEGI ratings work?</li>
+</ul>
+
+</div>
+</body>
+</html>

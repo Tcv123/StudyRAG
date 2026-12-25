@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — Newspapers: Daily Mirror and The Times</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Newspapers: Daily Mirror and The Times</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Component 1 Section A: Media language and representation</p>
+
+<h2>What this topic covers</h2>
+
+<p>You study the <strong>Daily Mirror</strong> and <strong>The Times</strong> in both sections of Component 1:</p>
+
+<ul>
+    <li><strong>Section A:</strong> the set pages of <strong>1 February 2022</strong>. For the Mirror these are the <strong>front page and an article on Partygate</strong>. For The Times it is the <strong>front page</strong>. Areas: media language, representation, contexts.</li>
+    <li><strong>Section B:</strong> both papers as <strong>industries</strong> and for their <strong>audiences</strong>, in print and online.</li>
+</ul>
+
+<div class="exam-tip">Eduqas has chosen newer editions for exams from <strong>2028</strong>. For summer <strong>2027</strong> use the pages of 2022.</div>
+
+<h2>1. The story: Partygate</h2>
+
+<p>During the Covid lockdowns of 2020 and 2021 people weren't allowed to meet, visit the sick or hold normal funerals. In late <strong>2021</strong> the <strong>Daily Mirror</strong> reported that there had been <strong>parties in Downing Street</strong>. A senior civil servant, <strong>Sue Gray</strong>, investigated. On <strong>31 January 2022</strong> a short first version of her report criticised leadership and a drinking culture. The police were already looking into twelve events and had about 300 photographs. <strong>Boris Johnson</strong> apologised in Parliament but refused to resign. He left office later that year.</p>
+
+<p>The next morning every paper had to decide how to show this.</p>
+
+<h2>2. Daily Mirror: the set pages</h2>
+
+<h3>Front page</h3>
+
+<ul>
+    <li><strong>Headline:</strong> a list of numbers (parties, photos, police) leads to two giant words, <strong>"ZERO SHAME"</strong>. The numbers look like evidence, and the last line is the verdict.</li>
+    <li><strong>Main image:</strong> Johnson with untidy hair and a half-smile. The headline <strong>anchors</strong> the smile as arrogance.</li>
+    <li><strong>Keir Starmer</strong>, then leader of the opposition, looks serious in a small box.</li>
+    <li><strong>Top strip:</strong> a royal picture for the Queen's <strong>Platinum Jubilee</strong>. It adds warmth and patriotism.</li>
+    <li><strong>Design:</strong> red masthead, capital letters, little text. Typical of a <strong>red top</strong>.</li>
+</ul>
+
+<h3>The inside article</h3>
+
+<ul>
+    <li>A title about a man without shame, with a photo of <strong>nurses in protective clothing</strong> beside one of <strong>Johnson with a drink</strong>.</li>
+    <li><strong>Binary opposition:</strong> sacrifice and selfishness, ordinary people and the powerful.</li>
+    <li>Emotive words and voices of people who had lost relatives. Labour's message to the reader.</li>
+    <li>The reader is part of "<strong>we</strong>", the people who kept the rules.</li>
+</ul>
+
+<div class="answer">
+    <p>The nurse's mask has left marks on her face, while Johnson holds a glass and smiles. Neither picture explains the other, but the layout forces a comparison. The reader completes the meaning: they suffered, he celebrated. Barthes would say that the page builds a myth of the honest worker betrayed by the elite. It fits the Mirror's Labour tradition and its working-class readers.</p>
+</div>
+
+<h2>3. The Times: the set page</h2>
+
+<ul>
+    <li><strong>Headline:</strong> a formal, informative sentence on the police investigation into four parties linked to the prime minister.</li>
+    <li><strong>Main image:</strong> a tight, dark close-up of Johnson on his way to Parliament. He looks worried and doesn't look at us.</li>
+    <li><strong>Pull quotes:</strong> Sue Gray's words in <strong>white on black</strong>. The paper lets the <strong>report</strong> make the accusation.</li>
+    <li><strong>Masthead:</strong> serif letters and the royal <strong>coat of arms</strong>. Tradition and authority.</li>
+    <li><strong>Strip at the top:</strong> bright pictures for <strong>Times2</strong>, about fitness and lifestyle.</li>
+    <li><strong>Other news:</strong> short items on foreign affairs and the economy. The world is larger than one scandal.</li>
+</ul>
+
+<p>The tone is calm. But the choice of photo, quotes and position still <strong>criticises</strong>. A right-leaning paper which turns on a Conservative leader is a serious sign.</p>
+
+<h2>4. Comparing the two</h2>
+
+<table>
+    <tr><th></th><th>Daily Mirror</th><th>The Times</th></tr>
+    <tr><td><strong>Type</strong></td><td>Red-top tabloid</td><td>Quality ("broadsheet") paper in compact size</td></tr>
+    <tr><td><strong>Politics</strong></td><td>Labour</td><td>Centre-right, often Conservative</td></tr>
+    <tr><td><strong>Headline</strong></td><td>Moral judgement</td><td>Information</td></tr>
+    <tr><td><strong>Johnson</strong></td><td>Shameless</td><td>Under pressure</td></tr>
+    <tr><td><strong>Evidence</strong></td><td>Numbers, photos, emotion</td><td>Official quotations</td></tr>
+    <tr><td><strong>Reader</strong></td><td>"One of us"</td><td>An informed citizen</td></tr>
+</table>
+
+<h2>5. Industry</h2>
+
+<table>
+    <tr><th></th><th>Daily Mirror</th><th>The Times</th></tr>
+    <tr><td><strong>Founded</strong></td><td>1903</td><td>1785</td></tr>
+    <tr><td><strong>Owner</strong></td><td><strong>Reach plc</strong> (also Express, Star and many local papers)</td><td><strong>News UK</strong>, part of Rupert Murdoch's News Corp (also The Sun)</td></tr>
+    <tr><td><strong>Online</strong></td><td>Free, paid for by <strong>adverts</strong></td><td><strong>Paywall</strong>, paid for by <strong>subscribers</strong></td></tr>
+    <tr><td><strong>Print sales</strong></td><td>About 166,000 single copies (December 2025)</td><td>No longer published regularly</td></tr>
+    <tr><td><strong>Digital</strong></td><td>About 20 million UK visitors a month</td><td>About 676,000 digital subscribers (June 2026)</td></tr>
+</table>
+
+<ul>
+    <li><strong>Reach</strong> needs large numbers of page views. When searches and social media send fewer readers, income falls. There have been many <strong>job cuts</strong>.</li>
+    <li><strong>News UK</strong> sells <strong>trust</strong> and depth. It has added <strong>Times Radio</strong>, podcasts and video.</li>
+    <li><strong>Curran and Seaton:</strong> ownership is <strong>concentrated</strong>. A few companies produce most national papers.</li>
+    <li><strong>Hesmondhalgh:</strong> large groups share journalists and content across titles to lower cost and risk.</li>
+</ul>
+
+<h3>Regulation</h3>
+
+<p>Both papers belong to <strong>IPSO</strong>, which was set up in 2014 after the Leveson Inquiry. It is <strong>voluntary</strong>, is paid for by the industry and follows the <strong>Editors' Code</strong>. Critics say it is too weak. Supporters say that state control would threaten a <strong>free press</strong>. <strong>Livingstone and Lunt</strong> help to explain the tension between protecting citizens and offering choice to consumers.</p>
+
+<h2>6. Audience</h2>
+
+<ul>
+    <li><strong>Mirror:</strong> mostly <strong>C2DE</strong>, over 35, Labour voters. Gratifications: news in clear language, shared values, celebrity, sport.</li>
+    <li><strong>Times:</strong> mostly <strong>ABC1</strong>, older, educated, higher income. Gratifications: detailed information, status, culture, opinion.</li>
+    <li>Both reach younger people through <strong>social media, apps and podcasts</strong>.</li>
+    <li><strong>Hall:</strong> a Labour voter may take the Mirror's <strong>preferred</strong> reading. A Conservative may answer with an <strong>oppositional</strong> one ("a campaign against him") but accept The Times's calmer criticism.</li>
+    <li><strong>Shirky:</strong> readers can comment and share, but editors still choose the front page.</li>
+</ul>
+
+<h2>7. Quick check</h2>
+
+<ul>
+    <li>Can you draw both front pages from memory and label ten details?</li>
+    <li>Can you explain how ownership and politics may shape the pages?</li>
+    <li>Can you compare how the two companies earn money online?</li>
+</ul>
+
+</div>
+</body>
+</html>

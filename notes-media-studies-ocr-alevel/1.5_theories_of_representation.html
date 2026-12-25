@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.5 — Theories of Representation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Theories of Representation</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Both papers: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Representation is how the media present people, events, places and ideas. The named theorist is <strong>Stuart Hall</strong>. This topic gives you the general theory. Later topics look at identity, gender and ethnicity.</p>
+
+<h2>1. Representation is constructed</h2>
+
+<div class="definition">
+    <strong>Representation</strong> is the way in which the media re-present the world to us through signs.
+</div>
+
+<p>Hall compared three ideas:</p>
+
+<table>
+    <tr><th>View</th><th>What it says</th></tr>
+    <tr><td><strong>Reflective</strong></td><td>The media are a mirror and simply show reality</td></tr>
+    <tr><td><strong>Intentional</strong></td><td>A product means what its maker wants it to mean</td></tr>
+    <tr><td><strong>Constructionist</strong></td><td>Meaning is built through signs and shared codes</td></tr>
+</table>
+
+<p>He supported the third. An event has no single meaning until it is represented. This doesn't mean that events aren't real. It means that a strike, a storm or a wedding is given meaning by words and images.</p>
+
+<h3>Selection and combination</h3>
+
+<div class="definition">
+    <strong>Selection</strong> is choosing what to include. <strong>Combination</strong> is putting the choices together.
+</div>
+
+<table>
+    <tr><th>Choice</th><th>Question to ask</th></tr>
+    <tr><td><strong>People</strong></td><td>Who is shown? Who speaks? Who is missing?</td></tr>
+    <tr><td><strong>Images</strong></td><td>Which moment, angle and distance?</td></tr>
+    <tr><td><strong>Words</strong></td><td>Which labels? "Protester" or "thug"?</td></tr>
+    <tr><td><strong>Order</strong></td><td>What comes first? What is hidden at the end?</td></tr>
+    <tr><td><strong>Sound</strong></td><td>Which music or voices guide our feelings?</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Mediation</strong> is the process by which events are shaped before they reach us.
+</div>
+
+<div class="exam-tip">What is <strong>left out</strong> is evidence too. If nobody from a group is quoted in a story about them, say so.</div>
+
+<h2>2. Stereotypes</h2>
+
+<div class="definition">
+    A <strong>stereotype</strong> reduces a group to a few simple, fixed features.
+</div>
+
+<p>Hall said that stereotyping does three things:</p>
+
+<ol>
+    <li>It <strong>reduces</strong> people to a few features and exaggerates them.</li>
+    <li>It <strong>splits</strong> the normal from the abnormal, "us" from "them".</li>
+    <li>It appears most where there is <strong>inequality of power</strong>. The more powerful group defines the other.</li>
+</ol>
+
+<p>People who are pushed to the outside in this way are often called <strong>the Other</strong>.</p>
+
+<p>Producers use stereotypes because they are quick. A thirty-second advert has no time to develop a character. Genre also depends on types. But repeated stereotypes can make unfair ideas feel like facts.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Positive stereotype</strong></td><td>Sounds like praise, but still treats a group as all the same</td></tr>
+    <tr><td><strong>Countertype</strong></td><td>Challenges a stereotype</td></tr>
+    <tr><td><strong>Tokenism</strong></td><td>Includes one person from a group for show</td></tr>
+    <tr><td><strong>Under-representation</strong></td><td>A group appears less often than it should</td></tr>
+    <tr><td><strong>Misrepresentation</strong></td><td>A group is shown in a false or unfair way</td></tr>
+</table>
+
+<h2>3. Power, ideology and hegemony</h2>
+
+<div class="definition">
+    <strong>Dominant ideology</strong> is the set of beliefs held by those with the most power in society.
+</div>
+
+<div class="definition">
+    <strong>Hegemony</strong> is power kept through consent. The ideas of the powerful seem like common sense, so people accept them.
+</div>
+
+<p>The term comes from the Italian thinker Antonio Gramsci. The media can support hegemony by repeating some ideas and ignoring others. But hegemony is never complete. People argue back, and new products offer other views.</p>
+
+<p>This is why Hall says that meaning can be <strong>contested</strong>. A group can try to:</p>
+
+<ul>
+    <li><strong>Reverse</strong> a stereotype, for example with a powerful hero from a group that is usually shown as weak.</li>
+    <li>Use <strong>positive</strong> images to balance negative ones.</li>
+    <li><strong>Question</strong> the stereotype from the inside, by playing with it or exposing it.</li>
+</ul>
+
+<p>Hall warned that the first two don't fully solve the problem. They may leave the old contrast in place. Meaning can't be fixed for ever, so the struggle goes on.</p>
+
+<h2>4. Positioning the audience</h2>
+
+<div class="definition">
+    <strong>Audience positioning</strong> is the way in which a product places us so that we see events from a certain point of view.
+</div>
+
+<p>Camera angles, narration, headlines and music can all make us side with one person. If we see a robbery only through the victim's eyes, we won't feel much sympathy for the robber. Hall's other theory, on <strong>reception</strong>, reminds us that audiences may refuse the position they are offered.</p>
+
+<h2>5. Representation and industry</h2>
+
+<p>Who makes a product affects what it shows. Ask:</p>
+
+<ul>
+    <li>Who <strong>owns</strong> the company, and what do they want?</li>
+    <li>Who is in the <strong>writing and editing</strong> team?</li>
+    <li>Which <strong>audience</strong> is being sold to? Advertisers may want a certain group.</li>
+    <li>Is it a <strong>public service</strong> product that has to reflect all of the UK?</li>
+</ul>
+
+<h2>6. Representation and context</h2>
+
+<p>Compare an advert from the 1950s or 1960s with one from today. The older advert may show women only at home. Its audience may have seen nothing strange in it. This tells us about the <strong>social and historical context</strong>. But don't assume that progress is complete. A modern product can have a diverse cast and still repeat old ideas about class or age.</p>
+
+<div class="answer">
+    <p>The poster shows an older man asleep in a chair with his mouth open. It selects one feature, tiredness, to stand for a whole age group, which is what Hall means by reducing people to a type. The younger characters stand in bright light and seem active. The contrast supports a dominant idea that youth has value and age is a burden.</p>
+</div>
+
+<h2>7. Evaluating Hall's theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>It can be used for any product</td><td>It says nothing particular about one form, such as newspapers</td></tr>
+    <tr><td>It links close detail with power in society</td><td>It gives less help with budgets, ownership or technology</td></tr>
+    <tr><td>It explains how meanings can be challenged</td><td>It is hard to prove what effect a representation has</td></tr>
+    <tr><td>It covers race, class, gender and more</td><td>Other theorists go deeper into each one, such as hooks or Gilroy</td></tr>
+</table>
+
+<div class="exam-tip">A good judgement compares. For example, Hall explains <strong>why</strong> a stereotype has power, while van Zoonen or Butler explains more about <strong>gender</strong> in particular.</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Calling a representation "good" or "bad" without saying what is constructed and how.</li>
+    <li>Writing "positive" and "negative" as if they were the only two choices. Many products are mixed.</li>
+    <li>Forgetting <strong>places</strong>, <strong>events</strong> and <strong>issues</strong>. Representation is not only about people.</li>
+    <li>Ignoring the time in which the product was made.</li>
+</ul>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you explain why Hall rejects the idea that the media are a mirror?</li>
+    <li>Can you give a stereotype, a countertype and a token character?</li>
+    <li>Can you name one voice that is missing from a product that you have studied?</li>
+</ul>
+
+</div>
+</body>
+</html>

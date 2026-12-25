@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.2 — Magazines: The Big Issue</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Magazines: The Big Issue</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 01 Section B: Media language and representation</p>
+
+<h2>What this topic covers</h2>
+
+<p>In Component 01, Section B, you study <strong>two front covers</strong> of <strong>The Big Issue</strong> for <strong>media language and representation</strong>, with contexts. Your school or college chooses the covers. OCR asks for covers that offer an <strong>alternative</strong> to mainstream representations. Only the covers are needed, not the articles.</p>
+
+<div class="exam-tip">Write a one-page fact sheet for each of your two covers. Use the list at the end of these notes.</div>
+
+<h2>1. The magazine</h2>
+
+<div class="definition">
+    A <strong>social enterprise</strong> is a business with a social aim. The Big Issue describes its aim as "a hand up, not a handout".
+</div>
+
+<ul>
+    <li>Founded in <strong>1991</strong> by <strong>John Bird</strong> and <strong>Gordon Roddick</strong>, when many people were sleeping on London's streets.</li>
+    <li><strong>Vendors</strong> buy each copy and sell it for twice the price. In 2026 they pay £2.50 and charge £5. They are running a small business, not begging.</li>
+    <li>It appears <strong>weekly</strong> and sells about <strong>41,500</strong> copies on average, with many more in December.</li>
+    <li>Sales in the street have fallen. People carry less cash. During the <strong>pandemic</strong> of 2020 vendors had to stop, so it went into shops and offered subscriptions.</li>
+    <li>It also earns money from adverts, often with brands that want to look responsible.</li>
+</ul>
+
+<p>You won't be asked about industry in this section, but this background explains the <strong>media language</strong>.</p>
+
+<h2>2. Why the covers look as they do</h2>
+
+<p>A person walks past a vendor in about <strong>three seconds</strong>. The cover must stop them. So most covers have:</p>
+
+<ul>
+    <li><strong>one strong image</strong></li>
+    <li>few words</li>
+    <li><strong>bright or contrasting colour</strong></li>
+    <li>a clear idea, joke or question</li>
+</ul>
+
+<table>
+    <tr><th>Technique</th><th>What it can do</th></tr>
+    <tr><td><strong>Illustration</strong></td><td>Exaggerate, use symbols, show what a camera can't</td></tr>
+    <tr><td><strong>Celebrity portrait</strong></td><td>Attract attention and lend a voice to a cause</td></tr>
+    <tr><td><strong>Parody or intertextuality</strong></td><td>Create humour and criticism fast</td></tr>
+    <tr><td><strong>Ordinary person</strong></td><td>Give dignity to someone whom other magazines ignore</td></tr>
+    <tr><td><strong>Text-only or minimal design</strong></td><td>Suggest urgency or silence</td></tr>
+</table>
+
+<h2>3. Representation</h2>
+
+<h3>Homelessness and poverty</h3>
+
+<p>Mainstream media often show homeless people as <strong>victims</strong> or as a <strong>threat</strong>. The Big Issue shows <strong>workers</strong> with names, skills and opinions. For <strong>Hall</strong>, this is a struggle over stereotypes: the magazine tries to put complexity in place of a simple label.</p>
+
+<p>A critic could reply that inspiring stories about individuals may hide the <strong>causes</strong>, such as rents and low wages.</p>
+
+<h3>Politics and power</h3>
+
+<p>Covers often mock politicians of different parties. <strong>Satire</strong> and <strong>caricature</strong> bring powerful people down to size. The viewpoint is generally on the side of social justice.</p>
+
+<h3>Celebrities</h3>
+
+<p>Stars appear as people with experience of poverty, or as supporters of a cause. The magazine benefits from their fame. The star benefits from its <strong>values</strong>.</p>
+
+<h3>Nation and identity</h3>
+
+<p>Some covers ask who belongs to Britain. <strong>Gilroy</strong> helps here. Others show older people, disabled people or activists, who rarely appear on covers.</p>
+
+<div class="answer">
+    <p>Imagine a cover that places a film star in a vendor's red tabard. The star is a sign of success, and the tabard is a sign of poverty. Together they break a binary opposition that keeps "us" and "them" apart. The cover line can then anchor the meaning: is this a joke, a protest or a tribute? An analysis like this moves from sign, to connotation, to ideology.</p>
+</div>
+
+<h2>4. Is it really "alternative"?</h2>
+
+<table>
+    <tr><th>Alternative</th><th>Mainstream</th></tr>
+    <tr><td>Sold by vendors in the street</td><td>Also sold in shops and online</td></tr>
+    <tr><td>Social justice before consumption</td><td>Uses adverts and brand partners</td></tr>
+    <tr><td>Voices from outside power</td><td>Uses stars and film releases</td></tr>
+    <tr><td>Willing to criticise</td><td>Must please enough buyers</td></tr>
+</table>
+
+<p>A strong answer says that its <strong>values and distribution</strong> are alternative, while many of its <strong>techniques</strong> are mainstream.</p>
+
+<h2>5. Contexts to consider</h2>
+
+<ul>
+    <li><strong>Economic:</strong> recession, cost of living, housing shortage.</li>
+    <li><strong>Political:</strong> elections, leaders, protest, monarchy.</li>
+    <li><strong>Social:</strong> pandemic, mental health, migration, inequality.</li>
+    <li><strong>Cultural:</strong> films, music, art and street art that the cover refers to.</li>
+</ul>
+
+<h2>6. Theory</h2>
+
+<ul>
+    <li><strong>Barthes:</strong> signs, anchorage, myth. Covers may <strong>expose</strong> a myth.</li>
+    <li><strong>Lévi-Strauss:</strong> rich and poor, power and people, inside and outside.</li>
+    <li><strong>Hall:</strong> stereotypes and counter-types.</li>
+    <li><strong>Gauntlett:</strong> magazines as a source of role models and of a caring identity for the buyer.</li>
+    <li><strong>van Zoonen and bell hooks:</strong> how women appear, and how class and race are involved.</li>
+    <li><strong>Neale:</strong> what we expect of a magazine cover, and what is changed.</li>
+</ul>
+
+<h2>7. Fact sheet for your covers</h2>
+
+<ol>
+    <li>Date and event behind the cover.</li>
+    <li>Main image: photograph or illustration, pose, costume, props.</li>
+    <li>Colours and their connotations.</li>
+    <li>Main cover line and tone.</li>
+    <li>References to other media.</li>
+    <li>Who is represented, and how.</li>
+    <li>Stereotypes used or challenged.</li>
+    <li>One theory that fits and one limit.</li>
+</ol>
+
+<h2>8. Two example covers to practise with</h2>
+
+<p>These two issues are often used in schools. Look up the images and test the fact sheet on them.</p>
+
+<ul>
+    <li><strong>"Ghost Towns" (2021):</strong> the line refers to the 1981 song "Ghost Town" by <strong>The Specials</strong>, a hit about unemployment and empty streets. In a pandemic the same words describe closed shops and fear of job losses. Older readers bring their memories of the 1980s. Younger ones see their own high street.</li>
+    <li><strong>"If I Were Queen for a Day" (2022):</strong> published for the Platinum Jubilee. Most magazines celebrated the monarch. This title asks what <strong>you</strong> would change with that power, so it turns a royal event into a conversation about society.</li>
+</ul>
+
+<p>Both use <strong>intertextuality</strong> and history to talk about the present.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Writing the history of the magazine instead of analysing the covers.</li>
+    <li>Describing a cover from memory in vague words. Learn exact details.</li>
+    <li>Calling the vendors beggars.</li>
+</ul>
+
+<h2>10. Quick check</h2>
+
+<ul>
+    <li>Can you describe both covers so precisely that someone could draw them?</li>
+    <li>Can you explain what each cover says about power?</li>
+    <li>Can you compare them in a paragraph with one theory?</li>
+</ul>
+
+</div>
+</body>
+</html>

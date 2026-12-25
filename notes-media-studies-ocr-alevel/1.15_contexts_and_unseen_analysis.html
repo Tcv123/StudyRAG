@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.15 — Contexts and Unseen Analysis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.15 Contexts and Unseen Analysis</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Both papers: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Every paper asks you to connect products with their <strong>contexts</strong>, and you will meet <strong>unseen</strong> sources that you haven't studied. This topic gives you a method for both.</p>
+
+<h2>1. The contexts of the media</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 174" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The contexts of the media" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="contexts" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9d174d"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Social</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How groups live and are treated</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Cultural</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Tastes, arts, beliefs</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Historical</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">When it was made</text><rect x="10" y="92" width="217.33333333333334" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="118.66666666666667" y="122.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Political</text><text x="118.66666666666667" y="139.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Power, parties, laws</text><rect x="241.33333333333334" y="92" width="217.33333333333334" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="350" y="122.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Economic</text><text x="350" y="139.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Money, funding, risk</text>
+</svg></div>
+
+<table>
+    <tr><th>Context</th><th>Questions to ask</th></tr>
+    <tr><td><strong>Social</strong></td><td>How were groups such as women, workers or migrants seen and treated?</td></tr>
+    <tr><td><strong>Cultural</strong></td><td>Which arts, styles, beliefs and celebrities mattered?</td></tr>
+    <tr><td><strong>Historical</strong></td><td>When was it made? What had just happened? Which technology existed?</td></tr>
+    <tr><td><strong>Political</strong></td><td>Who had power? Which laws, parties or conflicts are relevant?</td></tr>
+    <tr><td><strong>Economic</strong></td><td>Who paid for it? How does it make money? Was the economy strong or weak?</td></tr>
+</table>
+
+<p>A product doesn't only <strong>reflect</strong> its context. It may also <strong>challenge</strong> it, or try to <strong>change</strong> it.</p>
+
+<div class="exam-tip">Context should explain something in the product. A paragraph of history with no link to a detail earns very little.</div>
+
+<h3>Example</h3>
+
+<p>An advert from 1965 says that a new washing powder will "keep him smiling".</p>
+
+<ul>
+    <li><strong>Detail:</strong> the woman is the cleaner, and the man is the judge.</li>
+    <li><strong>Context:</strong> many married women in Britain did not have paid work outside the home, and equal pay laws did not yet exist.</li>
+    <li><strong>Link:</strong> the advert makes this arrangement look natural and happy, although it was beginning to be questioned.</li>
+</ul>
+
+<h2>2. A method for unseen sources</h2>
+
+<h3>Step 1: Read the question and the information</h3>
+
+<p>The lines above the source may give the <strong>date, producer, purpose and place</strong>. They are there to help you.</p>
+
+<h3>Step 2: Look before you write</h3>
+
+<p>Spend two or three minutes on notes. For moving images, use the first viewing for the whole impression and the next for details.</p>
+
+<table>
+    <tr><th>Print</th><th>Moving image</th></tr>
+    <tr><td>Main image, pose, eye contact</td><td>Camera: shot, angle, movement</td></tr>
+    <tr><td>Headlines, slogans, fonts</td><td>Editing: pace, order, transitions</td></tr>
+    <tr><td>Colour, white space, layout</td><td>Sound: music, voice, silence</td></tr>
+    <tr><td>Logos, links, small print</td><td>Mise-en-scène: setting, costume, light</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Mise-en-scène</strong> is everything that is placed in the frame.
+</div>
+
+<h3>Step 3: Choose, don't list</h3>
+
+<p>Choose the four or five details that say most about the question. The <strong>dominant signifier</strong> should be one of them.</p>
+
+<h3>Step 4: Build each point</h3>
+
+<p><strong>Detail → media term → connotation → effect or ideology → context or theory</strong></p>
+
+<div class="answer">
+    <p>The poster places a tiny figure at the bottom of a huge, blank wall. This long shot and the empty space connote how powerless one person is against an institution. The low light adds to a feeling of threat. The audience is placed at a distance and can only watch, and this supports the campaign's message that nobody is listening.</p>
+</div>
+
+<h3>Step 5: Judge</h3>
+
+<p>If the question asks "how effective" or "how far", say which technique does most and why.</p>
+
+<h2>3. Media language toolkit</h2>
+
+<table>
+    <tr><th>Feature</th><th>Often suggests</th><th>But check</th></tr>
+    <tr><td><strong>Low angle</strong></td><td>Power</td><td>Is it mocking the person?</td></tr>
+    <tr><td><strong>High angle</strong></td><td>Weakness</td><td>Or a clear overview?</td></tr>
+    <tr><td><strong>Tilted frame</strong></td><td>Unease</td><td>Or energy and fun?</td></tr>
+    <tr><td><strong>Fast cuts</strong></td><td>Excitement, panic</td><td>What is the music doing?</td></tr>
+    <tr><td><strong>Long take</strong></td><td>Realism, tension</td><td>Or calm?</td></tr>
+    <tr><td><strong>Serif font</strong></td><td>Tradition, authority</td><td>Is it used with irony?</td></tr>
+    <tr><td><strong>Sans serif font</strong></td><td>Modern, clean</td><td>Many old posters use it too</td></tr>
+    <tr><td><strong>White space</strong></td><td>Luxury, confidence</td><td>Or loneliness?</td></tr>
+    <tr><td><strong>Black and white</strong></td><td>Past, truth, art</td><td>In an older product it was simply cheaper</td></tr>
+    <tr><td><strong>Direct gaze</strong></td><td>Confidence, relationship</td><td>Is it a challenge or an invitation?</td></tr>
+</table>
+
+<p>The third column matters. No sign has one fixed meaning.</p>
+
+<h2>4. Comparing products</h2>
+
+<p>You may have to compare an unseen product with one that you have studied.</p>
+
+<table>
+    <tr><th>Weak</th><th>Strong</th></tr>
+    <tr><td>All about A, then all about B</td><td>Each paragraph covers A <strong>and</strong> B</td></tr>
+    <tr><td>"A is old and B is new"</td><td>"Both sell through family, but A gives the woman a servant's role, and B lets the father care for the children"</td></tr>
+    <tr><td>Only differences</td><td>Similarities, differences and <strong>reasons</strong></td></tr>
+</table>
+
+<p>Useful phrases: <strong>by contrast</strong>, <strong>both</strong>, <strong>whereas</strong>, <strong>in a similar way</strong>, <strong>this may be because</strong>.</p>
+
+<div class="exam-tip">Prepare a few key facts for each studied product: date, producer, two or three close details, and one context. Then you can compare it with anything.</div>
+
+<h2>5. Choosing a theory</h2>
+
+<table>
+    <tr><th>If the question is about</th><th>Think of</th></tr>
+    <tr><td>Meaning of details</td><td>Barthes, Lévi-Strauss</td></tr>
+    <tr><td>Story</td><td>Todorov</td></tr>
+    <tr><td>Type of product</td><td>Neale</td></tr>
+    <tr><td>Copies and references</td><td>Baudrillard</td></tr>
+    <tr><td>Groups and power</td><td>Hall, van Zoonen, hooks, Gilroy, Butler</td></tr>
+    <tr><td>Identity</td><td>Gauntlett</td></tr>
+    <tr><td>Owners and money</td><td>Curran and Seaton, Hesmondhalgh</td></tr>
+    <tr><td>Rules</td><td>Livingstone and Lunt</td></tr>
+    <tr><td>Responses</td><td>Hall, Bandura, Gerbner, Jenkins, Shirky</td></tr>
+</table>
+
+<p>One theory used well is better than five names in a row.</p>
+
+<h2>6. Command words</h2>
+
+<ul>
+    <li><strong>Explain:</strong> show how or why, with examples.</li>
+    <li><strong>Analyse:</strong> break the product into details and show how they create meaning.</li>
+    <li><strong>Compare:</strong> look at both products throughout.</li>
+    <li><strong>Evaluate:</strong> weigh up strengths and limits, then judge.</li>
+    <li><strong>To what extent / how far:</strong> argue both sides and reach a judgement.</li>
+</ul>
+
+<div class="exam-tip">Give each question time in proportion to its marks. A 25 or 30-mark essay needs planning, and a short question needs only a few exact points.</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Describing the source for a whole page.</li>
+    <li>Writing "this makes the reader want to read on" with no reason.</li>
+    <li>Forcing a theory on to a source that doesn't need it.</li>
+    <li>Forgetting the audience: who is it for, and how does it speak to them?</li>
+</ul>
+
+<h2>8. Quick check</h2>
+
+<ul>
+    <li>Can you name the five contexts and give a question for each?</li>
+    <li>Can you take any advert that you see today and write one full point about it?</li>
+    <li>Can you compare two products in one sentence that contains a reason?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.11 — Targeting and Reaching Audiences</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.11 Targeting and Reaching Audiences</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Both components: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Producers need audiences, and audiences choose products. This topic is about how audiences are grouped, targeted and reached, and what they gain from the media.</p>
+
+<h2>1. Grouping audiences</h2>
+
+<div class="definition">
+    <strong>Demographics</strong> group people by measurable facts: age, gender, social class, ethnicity, region, income.
+</div>
+
+<div class="definition">
+    <strong>Psychographics</strong> group people by values, attitudes, interests and lifestyle.
+</div>
+
+<table>
+    <tr><th></th><th>Demographics</th><th>Psychographics</th></tr>
+    <tr><td><strong>Asks</strong></td><td>Who are you?</td><td>What do you care about?</td></tr>
+    <tr><td><strong>Example</strong></td><td>Women aged 25 to 34, ABC1</td><td>People who love design and travel</td></tr>
+    <tr><td><strong>Strength</strong></td><td>Easy to measure</td><td>Explains why people choose</td></tr>
+    <tr><td><strong>Weakness</strong></td><td>People of the same age differ a lot</td><td>Harder to collect. May be stereotyped</td></tr>
+</table>
+
+<h3>Social grades</h3>
+
+<table>
+    <tr><th>Grade</th><th>Occupation</th></tr>
+    <tr><td><strong>A, B</strong></td><td>Higher and middle managers and professionals</td></tr>
+    <tr><td><strong>C1</strong></td><td>Junior managers, office staff</td></tr>
+    <tr><td><strong>C2</strong></td><td>Skilled manual workers</td></tr>
+    <tr><td><strong>D</strong></td><td>Semi-skilled and unskilled workers</td></tr>
+    <tr><td><strong>E</strong></td><td>Casual workers, pensioners, people without work</td></tr>
+</table>
+
+<p>Advertisers often speak of <strong>ABC1</strong> and <strong>C2DE</strong> audiences. These groups are old-fashioned, but the industry still uses them.</p>
+
+<h2>2. Mass, niche and specialised</h2>
+
+<div class="definition">
+    A <strong>mass audience</strong> is very large and mixed. A <strong>niche audience</strong> is small and shares a particular interest.
+</div>
+
+<table>
+    <tr><th>Mass</th><th>Niche</th></tr>
+    <tr><td>Broad content, familiar genres, stars</td><td>Specialist content, unusual design</td></tr>
+    <tr><td>Income from numbers</td><td>Income from loyalty, higher prices or grants</td></tr>
+    <tr><td>Big marketing campaigns</td><td>Word of mouth, social media</td></tr>
+</table>
+
+<p>Digital distribution has helped niche products. A small magazine can now sell to readers in fifty countries. Together they're a real market, even if there are only a few in each town.</p>
+
+<div class="exam-tip">Don't write that a product is "for everyone". Name a main audience, a second audience, and the evidence for both.</div>
+
+<h2>3. Targeting: how products speak to audiences</h2>
+
+<div class="definition">
+    <strong>Mode of address</strong> is the way in which a product speaks to its audience: formal or friendly, direct or distant.
+</div>
+
+<table>
+    <tr><th>Technique</th><th>Effect</th></tr>
+    <tr><td><strong>Direct address</strong> ("you", eye contact)</td><td>Feels personal</td></tr>
+    <tr><td><strong>Vocabulary and tone</strong></td><td>Shows age, class or shared interests</td></tr>
+    <tr><td><strong>Stars and influencers</strong></td><td>Bring their own fans</td></tr>
+    <tr><td><strong>Aspirational images</strong></td><td>Show a life that the audience would like to have</td></tr>
+    <tr><td><strong>Cultural references</strong></td><td>Flatter people who understand them</td></tr>
+    <tr><td><strong>Enigmas</strong></td><td>Make people want more</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Cultural capital</strong> (Pierre Bourdieu) is knowledge and taste that give a person status. Some products reward it, and may shut out people who don't have it.
+</div>
+
+<h2>4. Reaching audiences</h2>
+
+<ul>
+    <li><strong>Marketing:</strong> trailers, posters, interviews, premieres, social media.</li>
+    <li><strong>Scheduling:</strong> the right programme at the right time.</li>
+    <li><strong>Placement:</strong> an advert beside the right article, or on the right bus route.</li>
+    <li><strong>Data and algorithms:</strong> platforms record what people watch, read and buy, then recommend more.</li>
+    <li><strong>Viral marketing:</strong> fans share it, and so do the work for free.</li>
+</ul>
+
+<p>Technology has changed the relationship. Audiences can comment, share, vote, complain and create. This gives producers loyalty and data, but also less control.</p>
+
+<h2>5. What audiences gain</h2>
+
+<div class="definition">
+    <strong>Uses and gratifications</strong> theory says that audiences are active. They choose media to meet their needs.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 174" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Uses and gratifications" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="gratify" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9d174d"/></marker></defs>
+<rect x="10" y="10" width="333" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="176.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Information</text><text x="176.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Finding out about the world</text><rect x="357" y="10" width="333" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="523.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Personal identity</text><text x="523.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Seeing yourself, finding role models</text><rect x="10" y="92" width="333" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="176.5" y="122.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Social interaction</text><text x="176.5" y="139.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Talking about it, feeling part of a group</text><rect x="357" y="92" width="333" height="68" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="523.5" y="122.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Entertainment</text><text x="523.5" y="139.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Relaxing and escaping</text>
+</svg></div>
+
+<p>It is linked with <strong>Jay Blumler and Elihu Katz</strong>. It asks a different question from effects theories: not "what do the media do to people?" but "what do people do with the media?"</p>
+
+<div class="answer">
+    <p>The programme offers two kinds of gratification. Interviews with experts give information, and the presenter's jokes and first names create a feeling of friendship, which is a form of social interaction for people who listen alone. This helps to explain why its audience stays loyal although the subjects change each day.</p>
+</div>
+
+<h2>6. Measuring audiences</h2>
+
+<table>
+    <tr><th>Medium</th><th>Measure</th></tr>
+    <tr><td><strong>Television</strong></td><td>BARB</td></tr>
+    <tr><td><strong>Radio</strong></td><td>RAJAR</td></tr>
+    <tr><td><strong>Newspapers and magazines</strong></td><td>Copies sold, readers, website visits</td></tr>
+    <tr><td><strong>Online</strong></td><td>Views, clicks, time spent, followers</td></tr>
+    <tr><td><strong>Film</strong></td><td>Box office and streams</td></tr>
+</table>
+
+<p>Figures decide the price of adverts and the future of programmes. But they don't tell us <strong>why</strong> people watched or what they thought.</p>
+
+<h2>7. Are audiences products?</h2>
+
+<p>For commercial media, the real customer is often the advertiser. The magazine sells its <strong>readers' attention</strong>. Free websites do the same with data. This makes some critics doubt that audiences are as free as uses and gratifications suggests. Adverts may even <strong>create</strong> the needs that products then satisfy.</p>
+
+<p>Two more problems of targeting:</p>
+
+<ul>
+    <li><strong>Filter bubbles:</strong> people see mostly what they already like or believe.</li>
+    <li><strong>Exclusion:</strong> groups that advertisers don't value may be ignored. Public service media are meant to serve them too.</li>
+</ul>
+
+<h2>8. Evaluating uses and gratifications</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>Treats people as active</td><td>Ignores the power of media companies</td></tr>
+    <tr><td>Explains different reasons for one choice</td><td>People may not know their own reasons</td></tr>
+    <tr><td>Fits interactive and on-demand media</td><td>Choice is limited to what is available</td></tr>
+</table>
+
+<div class="exam-tip">The named theories of the audience in your specification are by Bandura, Gerbner, Hall, Jenkins and Shirky. Uses and gratifications supports them, so use it <strong>with</strong> one of these in an evaluation question.</div>
+
+<h2>9. Writing about audience</h2>
+
+<p>A good answer uses this chain:</p>
+
+<ol>
+    <li><strong>Choice</strong> made by the producer (a cover line, a presenter, a platform).</li>
+    <li><strong>Audience</strong> it is meant to reach, described exactly.</li>
+    <li><strong>Why</strong> it appeals to them.</li>
+    <li><strong>Why</strong> the producer wants them: money, remit or influence.</li>
+</ol>
+
+<h2>10. Quick check</h2>
+
+<ul>
+    <li>Can you describe the target audience of one product in demographic and psychographic terms?</li>
+    <li>Can you match four gratifications with examples?</li>
+    <li>Can you explain why an advertiser might prefer a niche magazine to a mass one?</li>
+</ul>
+
+</div>
+</body>
+</html>

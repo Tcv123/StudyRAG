@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.6 — Identity and Gender Performativity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Identity and Gender Performativity</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Both papers: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Two theorists help us to think about who we are and how the media take part in it. <strong>David Gauntlett</strong> writes about <strong>identity</strong> in general. <strong>Judith Butler</strong> writes about <strong>gender performativity</strong>. Both reject the idea that identity is simply given by nature.</p>
+
+<h2>1. Identity: key terms</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Fluid</strong></td><td>It can change over time and from place to place</td></tr>
+    <tr><td><strong>Constructed</strong></td><td>We build it. It isn't just something that we are born with</td></tr>
+    <tr><td><strong>Negotiated</strong></td><td>We work it out with other people, who accept or question it</td></tr>
+    <tr><td><strong>Collective</strong></td><td>It is shared with a group, such as fans, a nation or a generation</td></tr>
+</table>
+
+<h2>2. Gauntlett</h2>
+
+<div class="definition">
+    <strong>Gauntlett</strong> argues that the media provide tools or resources that people use to construct their identities.
+</div>
+
+<p>His main points:</p>
+
+<ol>
+    <li><strong>More variety.</strong> In the past, media offered simple, traditional images of men and women. Modern media offer more varied, complex and even contradictory ones.</li>
+    <li><strong>Pick and mix.</strong> Audiences don't swallow one message. They take what they find useful and leave the rest.</li>
+    <li><strong>Identity as a project.</strong> People work on their identity all their lives. They ask, "Who do I want to be?"</li>
+    <li><strong>Role models.</strong> Stars and characters are points of comparison, not models to copy exactly.</li>
+    <li><strong>Making is connecting.</strong> In his later work he looked at how people make and share things, above all online, and so build identity and community.</li>
+</ol>
+
+<h3>Contradictory messages</h3>
+
+<p>One magazine may say "love the body you have" and, two pages later, sell a diet. Gauntlett sees this variety as a source of choice. A critic might say that it makes readers feel insecure, and that insecure readers buy more.</p>
+
+<h3>Where he is useful</h3>
+
+<table>
+    <tr><th>Product</th><th>How the theory helps</th></tr>
+    <tr><td><strong>Magazines</strong></td><td>They sell identities and lifestyles as well as facts</td></tr>
+    <tr><td><strong>Social media</strong></td><td>Users create and edit their own image and get a response</td></tr>
+    <tr><td><strong>Music</strong></td><td>Fans build collective identity around an artist</td></tr>
+    <tr><td><strong>Television</strong></td><td>Complex characters give several points of identification</td></tr>
+    <tr><td><strong>Newspapers</strong></td><td>Readers join an "us" with shared values, though few build a whole identity this way</td></tr>
+</table>
+
+<h2>3. Butler</h2>
+
+<div class="definition">
+    <strong>Gender performativity</strong> is the idea that gender is something that we <strong>do</strong>, through repeated acts, and not something that we <strong>are</strong>.
+</div>
+
+<p>Butler calls gender a "stylised repetition of acts". Think of the way in which people sit, walk, speak and dress. We learn these acts, repeat them and see others repeat them, until they look natural.</p>
+
+<table>
+    <tr><th>Everyday view</th><th>Butler's view</th></tr>
+    <tr><td>People act in a feminine way <strong>because</strong> they are women</td><td>The acts <strong>create</strong> the idea of being a woman</td></tr>
+    <tr><td>Gender comes from inside</td><td>Gender is produced by society and repeated by us</td></tr>
+    <tr><td>Two genders are natural</td><td>The two-part system is a norm that has to be kept up</td></tr>
+</table>
+
+<p>Performative doesn't mean fake, or that we can choose a new gender each morning as we choose a hat. <strong>Norms</strong> limit us. People who break them may be laughed at, punished or left out.</p>
+
+<h3>Subversion and gender trouble</h3>
+
+<div class="definition">
+    <strong>Gender trouble</strong> is what happens when acts don't follow the pattern and show that gender was never natural.
+</div>
+
+<p>Butler's example is <strong>drag</strong>. A drag performance copies femininity so clearly that we notice how much of it is made of costume, gesture and voice. But it isn't always subversive. It can also repeat stereotypes.</p>
+
+<p>In media products, look for:</p>
+
+<ul>
+    <li><strong>Costume</strong> that mixes masculine and feminine codes</li>
+    <li><strong>Body language</strong> that breaks or exaggerates the norm</li>
+    <li><strong>Roles</strong> that are swapped, such as a male carer or a female killer</li>
+    <li><strong>Reactions</strong> of other characters, which show the norm at work</li>
+</ul>
+
+<div class="exam-tip">Don't write only that "the woman is strong, so she subverts gender". Say which <strong>act</strong> is unusual and how the product makes us notice it.</div>
+
+<h2>4. Using the two together</h2>
+
+<div class="answer">
+    <p>In the advert, a young man practises a tough face in the mirror, fails and laughs. The practice shows masculinity as a set of acts, which supports Butler. The laughter offers viewers a more relaxed way to be a man, and Gauntlett would see this as one more image that they can use. The brand gains as well, since it seems honest and modern.</p>
+</div>
+
+<h2>5. Context matters</h2>
+
+<p>Products made before 1970 often show very fixed roles: men act, and women admire them or keep house. Laws and attitudes changed during the 1960s and 1970s, including the partial decriminalisation of homosexuality in England and Wales in 1967 and the growth of the women's movement. Some older adverts seem to be <strong>anxious</strong> about gender. They work hard to reassure men that hair cream is still manly. That effort suggests that masculinity has to be performed.</p>
+
+<h2>6. Evaluating the theories</h2>
+
+<table>
+    <tr><th></th><th>Strengths</th><th>Limits</th></tr>
+    <tr><td><strong>Gauntlett</strong></td><td>Shows active audiences. Fits magazines and online media</td><td>May be too optimistic. Underestimates companies, algorithms and beauty ideals</td></tr>
+    <tr><td><strong>Butler</strong></td><td>Explains how gender is built. Excellent for close analysis of acts</td><td>Very abstract. Not written about the media. Says less about race, class or industry</td></tr>
+</table>
+
+<p>Useful comparisons:</p>
+
+<ul>
+    <li><strong>van Zoonen</strong> gives more on how the media display women's bodies.</li>
+    <li><strong>bell hooks</strong> adds race and class.</li>
+    <li><strong>Bandura</strong> would worry more about direct imitation than Gauntlett does.</li>
+</ul>
+
+<div class="exam-tip">In an 10-mark "evaluate" question, choose a product that challenges the theory as well as one that fits. A newspaper's sports page may repeat masculinity with no sign of gender trouble at all.</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Butler thinks gender is "just an act" that can be dropped at any time.</li>
+    <li>Saying that Gauntlett thinks the media control identity. He says almost the opposite.</li>
+    <li>Forgetting <strong>collective</strong> identity, such as national identity in news or fan identity in music.</li>
+    <li>Writing about sex and gender as if they were the same word.</li>
+</ul>
+
+<h2>8. Quick check</h2>
+
+<ul>
+    <li>Can you explain fluid, constructed, negotiated and collective identity?</li>
+    <li>Can you give one act from a product that performs gender in an expected way and one that doesn't?</li>
+    <li>Can you explain one thing that Gauntlett and Butler agree about?</li>
+</ul>
+
+</div>
+</body>
+</html>

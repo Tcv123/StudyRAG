@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.3 — Music Videos: Lists A and B</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Music Videos: Lists A and B</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 01 Section B: Media language and representation</p>
+
+<h2>What this topic covers</h2>
+
+<p>In Component 01, Section B, you study <strong>two music videos</strong>: one from <strong>List A</strong> and one from <strong>List B</strong>. The focus is <strong>media language and representation</strong>, with contexts and theory.</p>
+
+<table>
+    <tr><th>List A: artist present, authentic</th><th>List B: artist absent, story or concept</th></tr>
+    <tr><td>Corinne Bailey Rae, <strong>Stop Where You Are</strong> (2016)</td><td>Radiohead, <strong>Burn the Witch</strong> (2016)</td></tr>
+    <tr><td>Emeli Sandé, <strong>Heaven</strong> (2011)</td><td>David Guetta, <strong>Titanium</strong> (2011)</td></tr>
+    <tr><td>Lil Nas X, <strong>Sun Goes Down</strong> (2021)</td><td>Sufjan Stevens, <strong>Sugar</strong> (2020)</td></tr>
+</table>
+
+<div class="exam-tip">Read the general sections and then <strong>your own two</strong> videos. You can use the others as practice for unseen analysis.</div>
+
+<h2>1. How music videos make meaning</h2>
+
+<p>Most videos mix three types: <strong>performance</strong> (the artist sings), <strong>narrative</strong> (a story) and <strong>concept</strong> (an idea or mood).</p>
+
+<p><strong>Andrew Goodwin</strong> noticed common features. Videos show links between <strong>lyrics and visuals</strong> and between <strong>music and visuals</strong>. They show off the <strong>star</strong>, follow the conventions of a <strong>genre</strong> and use <strong>intertextual</strong> references. The link with lyrics can be:</p>
+
+<ul>
+    <li><strong>illustrated:</strong> the images show what the words say</li>
+    <li><strong>amplified:</strong> the images add new meaning</li>
+    <li><strong>disjointed:</strong> the images seem to ignore the words</li>
+</ul>
+
+<h2>2. List A</h2>
+
+<h3>Stop Where You Are</h3>
+
+<ul>
+    <li><strong>Media language:</strong> slow motion, low angles, grey concrete places and a <strong>red dress</strong> that stands out. Backlight sometimes gives the singer a halo. The final shot moves towards a bright sky.</li>
+    <li><strong>Small stories:</strong> a girl faced by other girls, a street dancer, and a <strong>man in a suit</strong> who returns to sit with a <strong>homeless person</strong>.</li>
+    <li><strong>Representation:</strong> Bailey Rae is calm and strong, a guide and not a sexual display. Class is shown through a clear <strong>opposition</strong>, which is then crossed by a small act of kindness.</li>
+    <li><strong>Theme:</strong> stop, notice, connect.</li>
+</ul>
+
+<h3>Heaven</h3>
+
+<ul>
+    <li><strong>Media language:</strong> short street scenes from <strong>East London</strong>, fast skies, grain and overexposed light, like old film. The singer speaks to the camera in close-up.</li>
+    <li><strong>Religious images:</strong> a church, a statue of Mary. The sacred is found in the ordinary street.</li>
+    <li><strong>Representation:</strong> older people, poor people and people of different ethnic groups pass before us with <strong>dignity</strong>. But they don't speak.</li>
+    <li><strong>Star image:</strong> plain, serious, authentic. Sandé trained as a doctor, and the image fits a caring artist.</li>
+</ul>
+
+<h3>Sun Goes Down</h3>
+
+<ul>
+    <li><strong>Story:</strong> the adult <strong>Lil Nas X</strong> returns to his teenage years. The boy works in a fast-food restaurant, prays for his feelings for boys to go away and cries at the <strong>prom</strong>. His older self appears in the mirror and leads him back to dance.</li>
+    <li><strong>Media language:</strong> dreamy opening above a lake, then warm, realistic scenes. Mirrors stand for identity.</li>
+    <li><strong>Representation:</strong> Black, gay, young and religious. <strong>Bell hooks's</strong> idea that identities combine fits well. Masculinity is <strong>tender</strong>, which challenges images from much rap video.</li>
+    <li><strong>Context:</strong> debate on mental health and on LGBTQ+ acceptance. The singer came out in 2019.</li>
+</ul>
+
+<h2>3. List B</h2>
+
+<h3>Burn the Witch</h3>
+
+<ul>
+    <li><strong>Media language:</strong> <strong>stop-motion</strong> figures in the style of the 1960s children's series <strong>"Trumpton"</strong>. The plot copies <strong>"The Wicker Man"</strong> (1973). An inspector visits a cheerful village, sees disturbing customs and is led into a giant wooden figure, which is set on fire.</li>
+    <li><strong>Contrast:</strong> innocent style, cruel events.</li>
+    <li><strong>Representation:</strong> a small community that hates <strong>outsiders</strong> and enjoys obeying.</li>
+    <li><strong>Context:</strong> in 2016, the year of the Brexit vote, it was read as a comment on <strong>fear of migrants</strong> and on blame.</li>
+    <li><strong>Theory:</strong> <strong>Baudrillard</strong> and pastiche, <strong>Todorov</strong> with a frightening "equilibrium". At the very end we can glimpse the inspector as he escapes.</li>
+</ul>
+
+<h3>Titanium</h3>
+
+<ul>
+    <li><strong>Story:</strong> a boy wakes in a wrecked school. Teachers and police fear him. He rides home, packs and flees into the woods, where armed police surround him. He releases a wave of power.</li>
+    <li><strong>Media language:</strong> suburbs, bicycle, bedroom and torches in the trees recall <strong>1980s films</strong> about children and strange powers. Low light builds threat.</li>
+    <li><strong>Representation:</strong> a vulnerable <strong>child</strong> against <strong>adult authority</strong>. His difference may stand for bullying, mental health or simply growing up.</li>
+    <li><strong>Lyrics:</strong> "titanium" suggests strength under attack, and the images amplify this.</li>
+</ul>
+
+<h3>Sugar</h3>
+
+<ul>
+    <li><strong>Media language:</strong> a square <strong>4:3</strong> frame, faded colours and a period home suggest <strong>nostalgia</strong>. The family's movements turn into <strong>dance</strong>. Order collapses, and the house itself seems to break.</li>
+    <li><strong>Representation:</strong> a <strong>Black family</strong> in a comfortable home. This is still a rarer image than it should be. Beneath the calm there is pain that nobody can say aloud.</li>
+    <li><strong>Theory:</strong> <strong>Lévi-Strauss</strong> (order and chaos), <strong>Hall</strong> and <strong>Gilroy</strong> (who is shown, and by whom). The meaning stays <strong>open</strong>.</li>
+</ul>
+
+<div class="answer">
+    <p>Compare an artist who looks at us with an artist who is absent. In a List A video the star's face promises honesty, and we read the story through them. In a List B video nobody guides us. "Burn the Witch" makes us work out for ourselves that the friendly village is the monster. So the absence of the artist gives more power to intertextuality and to the audience.</p>
+</div>
+
+<h2>4. Theory at a glance</h2>
+
+<table>
+    <tr><th>Theory</th><th>Good for</th></tr>
+    <tr><td><strong>Hall</strong></td><td>Stereotypes and counter-types in all six</td></tr>
+    <tr><td><strong>Gilroy</strong></td><td>"Stop Where You Are", "Heaven", "Sun Goes Down", "Sugar"</td></tr>
+    <tr><td><strong>Butler, hooks</strong></td><td>"Sun Goes Down", gender in List A</td></tr>
+    <tr><td><strong>Todorov, Lévi-Strauss</strong></td><td>List B stories</td></tr>
+    <tr><td><strong>Baudrillard, postmodernism</strong></td><td>"Burn the Witch", "Titanium"</td></tr>
+</table>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Retelling the story without <strong>codes</strong> (shot, colour, costume, editing).</li>
+    <li>Quoting many lyrics. A word or two is enough.</li>
+    <li>Writing about sales or the target audience when the question is on representation.</li>
+</ul>
+
+<h2>6. Quick check</h2>
+
+<ul>
+    <li>Can you describe six exact shots from each of your two videos?</li>
+    <li>Can you explain a context for each one?</li>
+    <li>Can you compare them with two theories?</li>
+</ul>
+
+</div>
+</body>
+</html>

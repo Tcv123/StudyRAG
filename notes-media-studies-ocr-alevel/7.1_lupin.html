@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 7.1 — Lupin</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.1 Lupin</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: European drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Lupin" is one of the four <strong>European</strong> dramas for Component 02, Section B. You study <strong>season 1, chapter 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Released</strong></td><td>Netflix, 8 January 2021</td></tr>
+    <tr><td><strong>Made by</strong></td><td>Gaumont, France</td></tr>
+    <tr><td><strong>Created by</strong></td><td>George Kay with François Uzan</td></tr>
+    <tr><td><strong>Director of chapter 1</strong></td><td>Louis Leterrier</td></tr>
+    <tr><td><strong>Star</strong></td><td>Omar Sy</td></tr>
+</table>
+
+<h2>1. The drama</h2>
+
+<h3>Episode 1 in brief</h3>
+
+<p><strong>Assane Diop</strong> works as a cleaner at the <strong>Louvre</strong>. He seems to be a poor man in debt, separated from <strong>Claire</strong> and unreliable with their son <strong>Raoul</strong>. He persuades some criminals to help him steal <strong>Marie-Antoinette's necklace</strong> at an auction. He attends as the rich buyer <strong>Paul Sernine</strong>. The robbery appears to go wrong, and a Ferrari crashes at the museum, but the failure was part of his plan.</p>
+
+<p><strong>Flashbacks</strong> explain why. His father <strong>Babakar</strong>, a migrant from Senegal, was a driver for the rich <strong>Pellegrini</strong> family. They accused him of stealing the necklace, and he died in prison. He had given his son a book about <strong>Arsène Lupin</strong>, the gentleman thief.</p>
+
+<h3>Media language</h3>
+
+<ul>
+    <li><strong>Contrast of spaces:</strong> golden halls above, grey corridors below for the workers.</li>
+    <li><strong>Costume:</strong> blue overalls make Assane invisible, and a suit gives him power. Identity looks like a <strong>disguise</strong>.</li>
+    <li><strong>Heist conventions:</strong> the plan, the team, the clock, the twist. Fast cross-cutting and surveillance images build tension.</li>
+    <li><strong>Restricted narration:</strong> we learn the full plan only afterwards.</li>
+    <li><strong>Intertextuality:</strong> Leblanc's books. "Paul Sernine" is an anagram of Arsène Lupin.</li>
+    <li><strong>Music:</strong> classical sounds meet hip hop beats, as old France meets new.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Ethnicity:</strong> Assane is watched, underestimated or insulted by rich white characters. He turns their prejudice into a weapon. <strong>Gilroy</strong> helps here: the power relations of empire live on in the museum, the mansion and the police station.</li>
+    <li><strong>The limit:</strong> the hero is still a thief, and one exceptional man beats a system that crushed his father.</li>
+    <li><strong>Class:</strong> cleaners and drivers see everything, but nobody sees them.</li>
+    <li><strong>Masculinity:</strong> he is clever and charming and prefers tricks to violence. He is a loving but unreliable father.</li>
+    <li><strong>Paris:</strong> tourist beauty and poor suburbs in the same story.</li>
+</ul>
+
+<div class="answer">
+    <p>When Assane walks into the auction in a perfect suit, the auctioneer admits that he had not expected such a buyer. The line exposes a dominant ideology in which wealth is imagined as white. For Hall, stereotypes work by fixing what is "normal". The drama lets the audience enjoy the joke against those who believe the stereotype.</p>
+</div>
+
+<h3>Industry, audience and contexts</h3>
+
+<ul>
+    <li><strong>Netflix</strong> released the first five episodes on <strong>8 January 2021</strong>. <strong>Gaumont</strong>, one of the oldest film companies in the world, produced it.</li>
+    <li><strong>George Kay</strong>, a British writer, created it with <strong>François Uzan</strong>.</li>
+    <li><strong>Omar Sy</strong> is one of the most popular stars in France, known abroad for "The Intouchables" (2011).</li>
+    <li>Netflix estimated that <strong>70 million households</strong> would watch it in four weeks. It was the first French series to reach the top ten in the USA.</li>
+    <li>It was offered with <strong>dubbing and subtitles</strong> in many languages.</li>
+    <li>The EU expects streaming services to offer at least <strong>30% European works</strong>. Local productions help to meet this and win subscribers.</li>
+    <li>Lockdowns in early 2021 kept large audiences at home.</li>
+</ul>
+
+<h2>2. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>Workers enter the Louvre from below</strong></td><td>Class, opposition of high and low</td></tr>
+    <tr><td><strong>Meeting with the criminals</strong></td><td>Being "unseen", control of the plan</td></tr>
+    <tr><td><strong>Flashback: Mrs Pellegrini and the car</strong></td><td>Prejudice, power, sympathy</td></tr>
+    <tr><td><strong>The auction</strong></td><td>Costume, performance, ethnicity</td></tr>
+    <tr><td><strong>The robbery and the car chase</strong></td><td>Heist conventions, editing</td></tr>
+    <tr><td><strong>The explanation of the plan</strong></td><td>Restricted narration, pleasure</td></tr>
+    <tr><td><strong>Assane and Raoul with the book</strong></td><td>Fatherhood, intertextuality</td></tr>
+</table>
+
+<h2>3. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Gilroy</strong></td><td>Power relations of empire in modern Paris</td><td>He wrote mainly about Britain and the Atlantic</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Stereotypes are exposed and used by the hero</td><td>The hero is still a criminal</td></tr>
+    <tr><td><strong>Todorov</strong></td><td>The false accusation is the first disruption</td><td>Flashbacks change the order</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Heist and mystery with a social theme</td><td>Star appeal matters too</td></tr>
+    <tr><td><strong>Butler, Gauntlett</strong></td><td>Identity as disguise, book as a guide</td><td>Disguise is a skill of the genre</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Star, title, genre</td><td>Creative and social aims</td></tr>
+</table>
+
+<h2>4. Contexts to use in the essay</h2>
+
+<ul>
+    <li><strong>Social:</strong> racism and class in modern France, low-paid workers whom nobody notices.</li>
+    <li><strong>Historical:</strong> Senegal was a French colony until 1960. The Louvre holds treasures of kings and of empire.</li>
+    <li><strong>Cultural:</strong> every French child knows Arsène Lupin.</li>
+    <li><strong>Economic:</strong> Netflix competes for subscribers and needs European productions.</li>
+</ul>
+
+<h2>5. Linking with a US drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Killing Eve</strong></td><td>Charm, disguise and European glamour</td></tr>
+    <tr><td><strong>Mr Robot</strong></td><td>One gifted outsider against the rich</td></tr>
+    <tr><td><strong>Stranger Things</strong></td><td>Fathers, mothers and sons. References to older culture</td></tr>
+    <tr><td><strong>Atypical</strong></td><td>Characters who are misjudged by others</td></tr>
+</table>
+
+<div class="exam-tip">Netflix also made "Stranger Things" and "Atypical". If you pair one of them with "Lupin", explain what the company gains from <strong>local</strong> and <strong>global</strong> stories.</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Retelling the robbery step by step.</li>
+    <li>Writing that the drama "is about race" without a scene, a code and a context.</li>
+    <li>Confusing Assane with Arsène.</li>
+</ul>
+
+<h2>7. Quick check</h2>
+
+<ul>
+    <li>Can you describe the opening, the auction and the escape in detail?</li>
+    <li>Can you evaluate Gilroy with this drama?</li>
+    <li>Can you explain why a French story became a global hit?</li>
+</ul>
+
+</div>
+</body>
+</html>

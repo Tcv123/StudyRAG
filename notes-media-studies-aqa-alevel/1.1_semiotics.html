@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.1 — Semiotics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Semiotics</h1>
+<p class="spec-ref">AQA A-level Media Studies (7572) &mdash; Media One and Media Two: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Semiotics is the study of signs. It is the main tool for close analysis in Media Studies, because every product, from a front page to a game cover, is built from signs. The named theorist is <strong>Roland Barthes</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 94" style="width:100%;max-width:700px;height:auto" role="img" aria-label="From sign to myth" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="sign" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9d174d"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Signifier</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What we see or hear</text><rect x="186.5" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Denotation</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Its literal meaning</text><line x1="162.5" y1="47" x2="183.5" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#sign)"/><rect x="363" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Connotation</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ideas we link to it</text><line x1="339" y1="47" x2="360" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#sign)"/><rect x="539.5" y="10" width="150.5" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Myth</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">It seems natural</text><line x1="515.5" y1="47" x2="536.5" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#sign)"/>
+</svg></div>
+
+<h2>1. Signs</h2>
+
+<div class="definition">
+    A <strong>sign</strong> is anything that carries meaning: a word, an image, a colour, a sound, a gesture.
+</div>
+
+<p>A sign has two parts. These terms come from the linguist Ferdinand de Saussure.</p>
+
+<table>
+    <tr><th>Part</th><th>What it is</th><th>Example</th></tr>
+    <tr><td><strong>Signifier</strong></td><td>The form of the sign</td><td>The word "rose", or a photo of a rose</td></tr>
+    <tr><td><strong>Signified</strong></td><td>The idea it brings to mind</td><td>A flower, or love</td></tr>
+</table>
+
+<p>Signs can work in three ways:</p>
+
+<table>
+    <tr><th>Type</th><th>How it is linked to its meaning</th><th>Example</th></tr>
+    <tr><td><strong>Icon</strong></td><td>It looks like the thing</td><td>A photograph or a drawing</td></tr>
+    <tr><td><strong>Index</strong></td><td>It is caused by the thing or is evidence of it</td><td>Smoke for fire, sweat for effort</td></tr>
+    <tr><td><strong>Symbol</strong></td><td>The link has been learned</td><td>Words, flags, a dove for peace</td></tr>
+</table>
+
+<p>One image can do all three. A photo of a crying child is an icon of the child, an index of sadness, and perhaps a symbol of the cost of war.</p>
+
+<h2>2. Denotation, connotation and myth</h2>
+
+<div class="definition">
+    <strong>Denotation</strong> is the literal meaning of a sign. <strong>Connotation</strong> is the set of ideas and feelings linked to it.
+</div>
+
+<p>Barthes said that meaning works on levels:</p>
+
+<ol>
+    <li><strong>Denotation:</strong> a woman in a white dress stands in a field.</li>
+    <li><strong>Connotation:</strong> the white suggests purity, and the field suggests freedom and nature.</li>
+    <li><strong>Myth:</strong> the idea that women are naturally pure and gentle.</li>
+</ol>
+
+<div class="definition">
+    A <strong>myth</strong> is a connotation that has been repeated so often that it seems natural and obvious.
+</div>
+
+<p>Myth is the most important part of the theory for essays. Barthes argued that myths hide the fact that ideas have a history. They make the values of powerful groups look like common sense. In this way signs carry <strong>ideology</strong>, a set of beliefs about how society is or should be.</p>
+
+<div class="exam-tip">Don't stop at "red connotes danger". Say what the red is doing <strong>in this product</strong>, for <strong>this audience</strong>, and which value it supports.</div>
+
+<h2>3. Codes</h2>
+
+<div class="definition">
+    A <strong>code</strong> is a system of signs that an audience has learned to read.
+</div>
+
+<table>
+    <tr><th>Codes</th><th>What to look for</th></tr>
+    <tr><td><strong>Technical</strong></td><td>Camera angle, shot size, lighting, editing, layout</td></tr>
+    <tr><td><strong>Symbolic</strong></td><td>Costume, props, setting, colour, body language</td></tr>
+    <tr><td><strong>Written</strong></td><td>Headlines, captions, slogans, fonts, word choice</td></tr>
+    <tr><td><strong>Audio</strong></td><td>Dialogue, music, sound effects, silence</td></tr>
+</table>
+
+<p>The sign that attracts the most attention is the <strong>dominant signifier</strong>. On a magazine cover, it is usually the main image.</p>
+
+<p>Barthes also described five codes that work in stories:</p>
+
+<ul>
+    <li><strong>Enigma (hermeneutic):</strong> sets a question that we want answered. Who is behind the door?</li>
+    <li><strong>Action (proairetic):</strong> tells us that something is about to happen, such as a hand reaching for a knife.</li>
+    <li><strong>Semantic:</strong> gives extra meaning to people or things through connotation.</li>
+    <li><strong>Symbolic:</strong> organises meaning through contrasts, such as light and dark.</li>
+    <li><strong>Cultural (referential):</strong> depends on knowledge that the audience shares, such as history or science.</li>
+</ul>
+
+<h2>4. Choosing and combining signs</h2>
+
+<div class="definition">
+    A <strong>paradigm</strong> is a set of signs from which one is chosen. A <strong>syntagm</strong> is the way in which the chosen signs are combined.
+</div>
+
+<p>Think of getting dressed. All your shoes are a paradigm. The whole outfit is a syntagm. A designer chooses one font from many and one photo from hundreds, then arranges them on a page.</p>
+
+<p>This gives you a useful test. In a <strong>commutation test</strong>, you imagine swapping one sign for another. If the model on a perfume poster wore overalls and not silk, how would the meaning change? The answer shows what the silk was doing.</p>
+
+<h2>5. Anchorage</h2>
+
+<p>Images are <strong>polysemic</strong>: they have several possible meanings. Producers often want to narrow them down.</p>
+
+<div class="definition">
+    <strong>Anchorage</strong> is the use of words, or other signs, to fix the meaning of an image.
+</div>
+
+<table>
+    <tr><th>Image</th><th>Words</th><th>Meaning</th></tr>
+    <tr><td>A crowd in a city street</td><td>"People demand change"</td><td>Democracy at work</td></tr>
+    <tr><td>The same crowd</td><td>"Mob brings city to a halt"</td><td>A threat to order</td></tr>
+</table>
+
+<p>The photograph has not changed. The caption has told us how to read it.</p>
+
+<h2>6. Intertextuality</h2>
+
+<div class="definition">
+    <strong>Intertextuality</strong> is when one product refers to another.
+</div>
+
+<p>A reference borrows the connotations of the older product. An advert that copies a famous film scene also borrows its glamour. Audiences enjoy the reference if they recognise it. If they don't, part of the meaning is lost, and this shows that decoding depends on cultural knowledge.</p>
+
+<h2>7. How to write a semiotic analysis</h2>
+
+<p>Work through four steps for each point:</p>
+
+<ol>
+    <li><strong>Name</strong> the sign exactly, with a media term.</li>
+    <li>Say what it <strong>denotes</strong>, briefly.</li>
+    <li>Explain what it <strong>connotes</strong> here, together with the other signs.</li>
+    <li>Link it to <strong>audience, genre, ideology or context</strong>.</li>
+</ol>
+
+<div class="answer">
+    <p>The headline "BETRAYED" is set in white capitals on black. The capitals connote urgency, and the black background suggests mourning, as if something has died. Together they anchor the photograph of the minister, who becomes a guilty figure. The paper presents its own political view as the natural reaction of its readers, which is what Barthes calls a myth.</p>
+</div>
+
+<h2>8. Evaluating the theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limits</th></tr>
+    <tr><td>It can be used on any product, old or new</td><td>It was not designed for media in particular, so it says nothing special about a form</td></tr>
+    <tr><td>It gives a precise way to analyse small details</td><td>It is weaker on large structures, such as a whole series</td></tr>
+    <tr><td>Myth connects detail with ideology and power</td><td>It says nothing about ownership, budgets or regulation</td></tr>
+    <tr><td>It explains how word choice in news carries values</td><td>It can assume that audiences all read a sign in the same way</td></tr>
+</table>
+
+<p>Other theories fill the gaps. <strong>Stuart Hall</strong> explains why audiences decode one sign differently. <strong>Curran and Seaton</strong> explain who has the power to choose the signs.</p>
+
+<div class="exam-tip">20-mark "evaluate" questions reward a judgement. "Useful for ... but less useful for ... because ..." is better than a list of strengths and then a list of limits.</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Writing that a sign "connotates" something. The verb is <strong>connotes</strong>.</li>
+    <li>Listing connotations that don't fit the product. Blue may be calm, cold or sad, so use the other signs to decide.</li>
+    <li>Describing the whole image before making a point.</li>
+    <li>Forgetting sound in audio-visual products.</li>
+</ul>
+
+<h2>10. Quick check</h2>
+
+<ul>
+    <li>Can you give your own example of an icon, an index and a symbol?</li>
+    <li>Can you take one image from a product that you have studied and move from denotation to connotation to myth?</li>
+    <li>Can you say what would change if one sign were swapped?</li>
+</ul>
+
+</div>
+</body>
+</html>

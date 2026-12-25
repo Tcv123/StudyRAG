@@ -52958,6 +52958,43 @@ window.SUBJECTS = [
         ] },
     ],
   },
+  {
+    name: 'Media Studies', icon: '🎬',
+    boards: [
+      // ── Eduqas A-level Media Studies A680. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'A680', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/media-studies-asa-level/',
+        papers: [
+          {"id": "media-studies-eduqas-alevel-2025-p1", "year": "June 2025", "paperName": "Component 1 — Media Products, Industries and Audiences", "paperCode": "A680U10-1", "totalMarks": 90, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A680U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A680U10-1-ms.pdf"},
+          {"id": "media-studies-eduqas-alevel-2025-p2", "year": "June 2025", "paperName": "Component 2 — Media Forms and Products in Depth", "paperCode": "A680U20-1", "totalMarks": 90, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A680U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A680U20-1-ms.pdf"},
+          {"id": "media-studies-eduqas-alevel-2024-p1", "year": "June 2024", "paperName": "Component 1 — Media Products, Industries and Audiences", "paperCode": "A680U10-1", "totalMarks": 90, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A680U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A680U10-1-ms.pdf"},
+          {"id": "media-studies-eduqas-alevel-2024-p2", "year": "June 2024", "paperName": "Component 2 — Media Forms and Products in Depth", "paperCode": "A680U20-1", "totalMarks": 90, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A680U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A680U20-1-ms.pdf"},
+          {"id": "media-studies-eduqas-alevel-2023-p2", "year": "June 2023", "paperName": "Component 2 — Media Forms and Products in Depth", "paperCode": "A680U20-1", "totalMarks": 90, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a680u20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a680u20-1-ms.pdf"},
+        ] },
+      // ── OCR A-level Media Studies H409. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'OCR', specCode: 'H409', level: 'alevel',
+        officialPageUrl: 'https://www.ocr.org.uk/qualifications/as-and-a-level/media-studies-h009-h409-from-2023/assessment/',
+        papers: [
+          {"id": "media-studies-ocr-alevel-2025-p1", "year": "June 2025", "paperName": "Component 01 — Media Messages", "paperCode": "H409/01", "totalMarks": 70, "durationMins": 120, "qpUrl": "https://www.ocr.org.uk/Images/752343-question-paper-media-messages.pdf", "msUrl": "https://www.ocr.org.uk/Images/752475-mark-scheme-media-messages.pdf"},
+          {"id": "media-studies-ocr-alevel-2025-p2", "year": "June 2025", "paperName": "Component 02 — Evolving Media", "paperCode": "H409/02", "totalMarks": 70, "durationMins": 120, "qpUrl": "https://www.ocr.org.uk/Images/752344-question-paper-evolving-media.pdf", "msUrl": "https://www.ocr.org.uk/Images/752476-mark-scheme-evolving-media.pdf"},
+          {"id": "media-studies-ocr-alevel-2024-p1", "year": "June 2024", "paperName": "Component 01 — Media Messages", "paperCode": "H409/01", "totalMarks": 70, "durationMins": 120, "qpUrl": "https://www.ocr.org.uk/Images/726668-question-paper-media-messages.pdf", "msUrl": "https://www.ocr.org.uk/Images/726801-mark-scheme-media-messages.pdf"},
+          {"id": "media-studies-ocr-alevel-2024-p2", "year": "June 2024", "paperName": "Component 02 — Evolving Media", "paperCode": "H409/02", "totalMarks": 70, "durationMins": 120, "qpUrl": "https://www.ocr.org.uk/Images/726669-question-paper-evolving-media.pdf", "msUrl": "https://www.ocr.org.uk/Images/726802-mark-scheme-evolving-media.pdf"},
+          {"id": "media-studies-ocr-alevel-2023-p1", "year": "June 2023", "paperName": "Component 01 — Media Messages", "paperCode": "H409/01", "totalMarks": 70, "durationMins": 120, "qpUrl": "https://www.ocr.org.uk/Images/703880-question-paper-media-messages.pdf", "msUrl": "https://www.ocr.org.uk/Images/704014-mark-scheme-media-messages.pdf"},
+          {"id": "media-studies-ocr-alevel-2023-p2", "year": "June 2023", "paperName": "Component 02 — Evolving Media", "paperCode": "H409/02", "totalMarks": 70, "durationMins": 120, "qpUrl": "https://www.ocr.org.uk/Images/703881-question-paper-evolving-media.pdf", "msUrl": "https://www.ocr.org.uk/Images/704015-mark-scheme-evolving-media.pdf"},
+        ] },
+      // ── AQA A-level Media Studies 7572. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'AQA', specCode: '7572', level: 'alevel',
+        officialPageUrl: 'https://www.aqa.org.uk/subjects/media-studies/a-level/media-studies-7572/assessment-resources',
+        papers: [
+          {"id": "media-studies-aqa-alevel-2025-p1", "year": "June 2025", "paperName": "Media One", "paperCode": "7572/1", "totalMarks": 84, "durationMins": 120, "qpUrl": "https://www.aqa.org.uk/files/2vT3LmcUzNO62qpl9Hwofr/aa92fdc11eaed3d37e1c8b56039d15ba5b81cf9c.pdf", "msUrl": "https://www.aqa.org.uk/files/fHDU1dLPgDwvQhfFoKmdkC/6d4ec680f18f27fae62f598f26abc174908f111f.pdf"},
+          {"id": "media-studies-aqa-alevel-2025-p2", "year": "June 2025", "paperName": "Media Two", "paperCode": "7572/2", "totalMarks": 84, "durationMins": 120, "qpUrl": "https://www.aqa.org.uk/files/2vT3LmcUzNO62qpl9Hwycn/b9550ca01429e8406b02c04b675af5a6402f10e9.pdf", "msUrl": "https://www.aqa.org.uk/files/2vT3LmcUzNO62qpl9Hwvl7/30fdfe53ddd4f5248972144601d1ae47393217f1.pdf"},
+          {"id": "media-studies-aqa-alevel-2024-p1", "year": "June 2024", "paperName": "Media One", "paperCode": "7572/1", "totalMarks": 84, "durationMins": 120, "qpUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-75721-QP-JUN24-CR_PDF/e2a738d99f7c522e8473f2cf57665f67c38421ac.pdf", "msUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-75721-MS-JUN24_PDF/64a20c3d0bb46974bb7ca749feb176cd7e27fd07.pdf"},
+          {"id": "media-studies-aqa-alevel-2024-p2", "year": "June 2024", "paperName": "Media Two", "paperCode": "7572/2", "totalMarks": 84, "durationMins": 120, "qpUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-75722-QP-JUN24-CR_PDF/e78c4714fbab3960713a9bf675cef6715879bf96.pdf", "msUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-75722-MS-JUN24_PDF/0ede31932390a0b8229376c6ceb69838519124c4.pdf"},
+          {"id": "media-studies-aqa-alevel-2023-p1", "year": "June 2023", "paperName": "Media One", "paperCode": "7572/1", "totalMarks": 84, "durationMins": 120, "qpUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-75721-QP-JUN23-CR_PDF/c4c6a7112ee3ba2026ed6dae6ceea4bcb78f03b8.pdf", "msUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-75721-MS-JUN23_PDF/a631e84f734597e25ca709bbc758964a1b333164.pdf"},
+          {"id": "media-studies-aqa-alevel-2023-p2", "year": "June 2023", "paperName": "Media Two", "paperCode": "7572/2", "totalMarks": 84, "durationMins": 120, "qpUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-75722-QP-JUN23-CR_PDF/b9dcf62086bacc75a6f31c7ed06ec89fc831801f.pdf", "msUrl": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-75722-MS-JUN23_PDF/1f6c5a5b56704c9b75fd125ba4f51dfc76477277.pdf"},
+        ] },
+    ],
+  },
 ];
 
 // Flatten every direct paper across subjects/boards for paper-attempt.html lookups.

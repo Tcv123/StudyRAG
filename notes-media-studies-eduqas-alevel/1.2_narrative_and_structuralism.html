@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — Narrative and Structuralism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Narrative and Structuralism</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Both components: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>Narrative is how a story is organised and told. Two theorists are named in your specification: <strong>Tzvetan Todorov</strong> (narratology) and <strong>Claude Lévi-Strauss</strong> (structuralism). Both looked for patterns that lie under many different stories.</p>
+
+<h2>1. Key terms</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Story</strong></td><td>All the events, in time order</td></tr>
+    <tr><td><strong>Plot</strong></td><td>The events as they are selected and arranged for us</td></tr>
+    <tr><td><strong>Diegesis</strong></td><td>The world of the story. Diegetic sound can be heard by the characters</td></tr>
+    <tr><td><strong>Causality</strong></td><td>One event leads to the next</td></tr>
+    <tr><td><strong>Linear</strong></td><td>Told in time order. Non-linear stories use flashbacks or jumps</td></tr>
+    <tr><td><strong>Enigma</strong></td><td>A question that makes the audience want to know more</td></tr>
+    <tr><td><strong>Quest narrative</strong></td><td>A character sets out to reach a goal</td></tr>
+    <tr><td><strong>Masterplot</strong></td><td>A story pattern that a culture repeats, such as "from rags to riches"</td></tr>
+    <tr><td><strong>Ellipsis</strong></td><td>A gap in time, left out by the editing</td></tr>
+</table>
+
+<h2>2. Todorov: narratology</h2>
+
+<div class="definition">
+    <strong>Todorov</strong> argued that narratives move from an <strong>equilibrium</strong>, through a <strong>disruption</strong>, to a <strong>new equilibrium</strong>.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 94" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Todorov: how a narrative moves" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="todorov" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9d174d"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Equilibrium</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Life in balance</text><rect x="151.2" y="10" width="115.2" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="208.79999999999998" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Disruption</text><text x="208.79999999999998" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">A force breaks it</text><line x1="127.19999999999999" y1="47" x2="148.2" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#todorov)"/><rect x="292.4" y="10" width="115.2" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Recognition</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Someone sees it</text><line x1="268.4" y1="47" x2="289.4" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#todorov)"/><rect x="433.59999999999997" y="10" width="115.2" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Repair</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">They try to fix it</text><line x1="409.59999999999997" y1="47" x2="430.59999999999997" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#todorov)"/><rect x="574.8" y="10" width="115.2" height="74" rx="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">New equilibrium</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Changed balance</text><line x1="550.8" y1="47" x2="571.8" y2="47" stroke="#9d174d" stroke-width="2" marker-end="url(#todorov)"/>
+</svg></div>
+
+<p>The point is not only that stories have a beginning, a middle and an end. The interesting question is <strong>what has changed</strong>. The new equilibrium shows which values the story rewards. If a crime drama ends with the criminal in prison, it tells us that the law works. If the criminal goes free, it tells us something very different.</p>
+
+<h3>Applying it</h3>
+
+<table>
+    <tr><th>Product type</th><th>Equilibrium</th><th>Disruption</th><th>New equilibrium</th></tr>
+    <tr><td><strong>Crime drama</strong></td><td>A quiet town</td><td>A murder</td><td>The case is solved, but people are changed</td></tr>
+    <tr><td><strong>Advert</strong></td><td>A happy home</td><td>A stain, a cold, a bad day</td><td>The product puts things right</td></tr>
+    <tr><td><strong>News story</strong></td><td>Normal life</td><td>A disaster or scandal</td><td>Often missing, as the news moves on</td></tr>
+    <tr><td><strong>Horror film poster</strong></td><td>Suggested by a safe setting</td><td>Shown by a threat</td><td>Left as a question</td></tr>
+</table>
+
+<div class="exam-tip">Adverts are often tiny narratives. The product is the hero that repairs the disruption.</div>
+
+<h3>Limits of the model</h3>
+
+<ul>
+    <li><strong>Serial drama</strong> delays its resolution for hours, or never gives one.</li>
+    <li><strong>Multi-strand</strong> stories have several disruptions at different stages.</li>
+    <li>Some products begin <strong>after</strong> the disruption and show the balance only in flashback.</li>
+    <li><strong>News</strong> has many disruptions but few endings.</li>
+    <li>In <strong>games</strong>, the player's choices can change the order and the outcome.</li>
+</ul>
+
+<p>So the model fits a single film better than a box set. It is still useful for a storyline <strong>inside</strong> an episode.</p>
+
+<h2>3. Lévi-Strauss: structuralism</h2>
+
+<div class="definition">
+    <strong>Structuralism</strong> is the view that meaning comes from the structures under a text and, above all, from the relationships between its parts.
+</div>
+
+<p>Lévi-Strauss was an anthropologist. He studied myths from many cultures and found that they were built from the same basic units, which he called <strong>mythemes</strong>, and from the same contrasts.</p>
+
+<div class="definition">
+    <strong>Binary oppositions</strong> are pairs of contrasting ideas, such as good and evil. The conflict between them drives stories and gives them meaning.
+</div>
+
+<table>
+    <tr><th>Opposition</th><th>Where you might see it</th></tr>
+    <tr><td><strong>Law and crime</strong></td><td>Police drama</td></tr>
+    <tr><td><strong>Us and them</strong></td><td>Tabloid headlines about politics or migration</td></tr>
+    <tr><td><strong>Human and machine</strong></td><td>Science fiction</td></tr>
+    <tr><td><strong>Rich and poor</strong></td><td>Social realist drama, charity campaigns</td></tr>
+    <tr><td><strong>Past and future</strong></td><td>Adverts for technology</td></tr>
+    <tr><td><strong>Masculine and feminine</strong></td><td>Magazines, music videos</td></tr>
+</table>
+
+<h3>From opposition to ideology</h3>
+
+<p>The two sides are hardly ever equal. One is linked with light, warmth and attractive people, and the other with darkness and threat. Ask three questions:</p>
+
+<ol>
+    <li>What are the two sides?</li>
+    <li>Which signs belong to each one?</li>
+    <li>Which side does the product <strong>favour</strong>?</li>
+</ol>
+
+<p>The answer to the third question is the ideology of the product.</p>
+
+<div class="answer">
+    <p>The headline sets "taxpayers" against "bosses". The taxpayers are represented by a photo of a smiling nurse, but the bosses are only a number in a red box. Lévi-Strauss's binary opposition gives readers a side to join, and the paper presents itself as the voice of ordinary people.</p>
+</div>
+
+<h3>Blurred oppositions</h3>
+
+<p>Many modern dramas mix the sides on purpose. The detective breaks the law, or the criminal is a loving father. This makes characters more complex and asks the audience to judge for itself. Questioning an opposition and showing that it is unstable is called <strong>deconstruction</strong>.</p>
+
+<h2>4. How narratives hold an audience</h2>
+
+<ul>
+    <li><strong>Enigma codes</strong> set questions, and <strong>action codes</strong> promise events. These terms come from Barthes.</li>
+    <li><strong>Restricted narration</strong> lets us know only what one character knows. It creates mystery.</li>
+    <li><strong>Unrestricted narration</strong> lets us know more than the characters. It creates suspense.</li>
+    <li><strong>Cliffhangers</strong> bring audiences back for the next episode, or make them press "next".</li>
+    <li><strong>Flexi-narratives</strong> mix a story that ends in each episode with longer storylines. New viewers and loyal fans are both rewarded.</li>
+</ul>
+
+<p>Narrative is also linked to <strong>industry</strong>. Streaming services release box sets and want viewers to keep watching, so episodes often end on a question. A channel that shows one episode a week needs people to talk about it for seven days.</p>
+
+<h2>5. Evaluating the theories</h2>
+
+<table>
+    <tr><th></th><th>Strengths</th><th>Limits</th></tr>
+    <tr><td><strong>Todorov</strong></td><td>Simple and flexible. Shows which values win at the end</td><td>Made for stories that end. Weak on serials, news and games</td></tr>
+    <tr><td><strong>Lévi-Strauss</strong></td><td>Works for almost any product, including print and news. Links to ideology</td><td>Very general. Can force complex texts into two sides. Says nothing about owners or real audiences</td></tr>
+</table>
+
+<div class="exam-tip">In an 15-mark "evaluate" question, test the theory against one product that fits and one that doesn't. That gives you a judgement that is based on evidence.</div>
+
+<h2>6. Writing about narrative</h2>
+
+<p>A weak answer retells the story. A strong answer explains how the <strong>way it is told</strong> creates meaning.</p>
+
+<table>
+    <tr><th>Weak</th><th>Strong</th></tr>
+    <tr><td>"First the woman is at home, and then her son goes missing."</td><td>"The disruption comes within two minutes, so the audience shares the mother's shock before it knows her name."</td></tr>
+    <tr><td>"There is good and evil."</td><td>"The opposition of family and institution makes the hospital seem cold, which supports the drama's criticism of the state."</td></tr>
+</table>
+
+<p>Always finish a point with <strong>why</strong>: what does the pattern say about genre, audience, values or context?</p>
+
+<h2>7. Quick check</h2>
+
+<ul>
+    <li>Can you apply Todorov to one product and explain where it doesn't fit?</li>
+    <li>Can you name two binary oppositions in a product and say which side is favoured?</li>
+    <li>Can you explain the difference between story and plot with an example?</li>
+</ul>
+
+</div>
+</body>
+</html>

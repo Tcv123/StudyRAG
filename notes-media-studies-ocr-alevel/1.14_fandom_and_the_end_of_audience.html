@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.14 — Fandom and the End of Audience</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.14 Fandom and the End of Audience</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Both papers: theoretical framework</p>
+
+<h2>What this topic covers</h2>
+
+<p>These theories see audiences as <strong>active</strong>, even as <strong>producers</strong>. <strong>Henry Jenkins</strong> writes about <strong>fandom</strong> and participatory culture. <strong>Clay Shirky</strong> writes about the <strong>"end of audience"</strong> in the digital age.</p>
+
+<h2>1. Key terms</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Prosumer</strong></td><td>A person who both produces and consumes media</td></tr>
+    <tr><td><strong>Web 2.0</strong></td><td>The interactive web, on which users create and share content</td></tr>
+    <tr><td><strong>User-generated content</strong></td><td>Material made by ordinary users</td></tr>
+    <tr><td><strong>Digital native</strong></td><td>A person who has grown up with digital technology</td></tr>
+    <tr><td><strong>Convergence</strong></td><td>Technologies, companies and media forms coming together</td></tr>
+    <tr><td><strong>Citizen journalism</strong></td><td>News gathered and shared by ordinary people</td></tr>
+</table>
+
+<h2>2. Jenkins: fandom</h2>
+
+<div class="definition">
+    A <strong>fan</strong> has a strong and active relationship with a product. For Jenkins, fans are creative and social, not strange or passive.
+</div>
+
+<h3>Textual poaching</h3>
+
+<div class="definition">
+    <strong>Textual poaching</strong> is taking parts of a media text and using them to make new meanings that the producers may not have planned.
+</div>
+
+<p>Jenkins borrowed the word "poaching" from the idea of taking animals from a rich owner's land. Fans don't own the characters, but they use them. Examples are fan fiction, art, edited videos, theories and cosplay. Fans may add what is missing, for example a love story between two characters of the same sex.</p>
+
+<h3>Participatory culture</h3>
+
+<div class="definition">
+    <strong>Participatory culture</strong> is a culture in which people take part by creating, sharing and discussing, and not only by watching.
+</div>
+
+<p>It has:</p>
+
+<ul>
+    <li>few barriers to taking part</li>
+    <li>support for creating and sharing</li>
+    <li>experienced members who help beginners</li>
+    <li>a feeling that each person's contribution matters</li>
+</ul>
+
+<p>Fans build <strong>identity</strong> and <strong>community</strong> by borrowing images and ideas from the media. Jenkins also uses the word <strong>spreadable</strong> for content that people want to pass on.</p>
+
+<h3>Fans and producers</h3>
+
+<table>
+    <tr><th>Fans give</th><th>Fans may also</th></tr>
+    <tr><td>Free publicity</td><td>Attack a new actor or storyline</td></tr>
+    <tr><td>Loyalty over many years</td><td>Demand changes</td></tr>
+    <tr><td>Ideas and data</td><td>Share content without permission</td></tr>
+    <tr><td>Sales of extra products</td><td>Turn against a star</td></tr>
+</table>
+
+<h2>3. Shirky: end of audience</h2>
+
+<div class="definition">
+    Shirky argues that the idea of a separate, silent <strong>audience</strong> is over, since people can now speak back, create and share.
+</div>
+
+<table>
+    <tr><th>Old media</th><th>New media</th></tr>
+    <tr><td>One speaks to many</td><td>Many speak to many</td></tr>
+    <tr><td>Professionals produce</td><td>Amateurs can produce too</td></tr>
+    <tr><td><strong>Filter, then publish</strong></td><td><strong>Publish, then filter</strong></td></tr>
+    <tr><td>Audience as consumers</td><td>Audience as users and creators</td></tr>
+</table>
+
+<p>His key ideas:</p>
+
+<ul>
+    <li><strong>Mass amateurisation:</strong> tools for publishing, filming and recording are cheap and open to almost everyone.</li>
+    <li><strong>Publish, then filter:</strong> instead of editors choosing first, everything goes online, and users decide what is worth attention through links, likes and shares.</li>
+    <li><strong>Cognitive surplus:</strong> people have spare time and talent. If they share it, they can create something of great value, such as a free encyclopaedia.</li>
+</ul>
+
+<div class="exam-tip">Learn "publish, then filter" as a comparison. It lets you contrast a newspaper's editor with a social media feed in one sentence.</div>
+
+<h2>4. Applying the theories</h2>
+
+<div class="answer">
+    <p>The artist's account doesn't only announce new songs. She hides clues in photos, and fans work together to solve them. This is participatory culture: the fans build knowledge as a group and enjoy their status as experts. But the clues also lead to album sales. The participation is real, and so is the profit.</p>
+</div>
+
+<h3>Where they fit</h3>
+
+<table>
+    <tr><th>Product</th><th>Jenkins</th><th>Shirky</th></tr>
+    <tr><td><strong>Cult or fantasy drama</strong></td><td>Strong: fan communities and creations</td><td>Weaker: viewers don't make the drama</td></tr>
+    <tr><td><strong>Vlogs and social media</strong></td><td>Strong</td><td>Strong: amateurs became producers</td></tr>
+    <tr><td><strong>Games</strong></td><td>Strong: mods, streams, fan art</td><td>Quite strong, but companies set the rules</td></tr>
+    <tr><td><strong>Printed newspapers</strong></td><td>Weak: central production</td><td>Useful as a contrast. Sites take readers' photos and comments</td></tr>
+    <tr><td><strong>Older products</strong></td><td>Some: letters, clubs, collecting</td><td>Weak</td></tr>
+</table>
+
+<h2>5. How far has the audience ended?</h2>
+
+<p><strong>Arguments for:</strong></p>
+
+<ul>
+    <li>A teenager with a phone can reach the world.</li>
+    <li>Protest movements organise and report online.</li>
+    <li>News channels depend on the public's videos.</li>
+</ul>
+
+<p><strong>Arguments against:</strong></p>
+
+<ul>
+    <li>Most people <strong>watch</strong> far more than they create.</li>
+    <li>A few platforms control what is seen, through <strong>algorithms</strong>.</li>
+    <li>The largest online stars have teams, sponsors and mass audiences, much like old media stars.</li>
+    <li>Professional news, drama and sport still attract huge audiences.</li>
+    <li>False stories and abuse spread quickly if nobody filters first.</li>
+    <li>Fans who promote a product may be doing <strong>free labour</strong>.</li>
+</ul>
+
+<h2>6. Evaluating the theories</h2>
+
+<table>
+    <tr><th></th><th>Strengths</th><th>Limits</th></tr>
+    <tr><td><strong>Jenkins</strong></td><td>Takes fans seriously. Explains communities, creativity and long-lasting success</td><td>Optimistic. Most viewers aren't such active fans. Underplays companies' power</td></tr>
+    <tr><td><strong>Shirky</strong></td><td>Describes a real change in who can publish. Useful for news and social media</td><td>Optimistic. Written before the full power of a few platforms was clear. Doesn't fit broadcast or print well</td></tr>
+</table>
+
+<p>Theorists who disagree or add balance:</p>
+
+<ul>
+    <li><strong>Hesmondhalgh:</strong> large companies are powerful online too.</li>
+    <li><strong>Curran and Seaton:</strong> the internet has not ended the concentration of power.</li>
+    <li><strong>Hall:</strong> audiences decode, but dominant ideas still have weight.</li>
+</ul>
+
+<div class="exam-tip">A good judgement separates <strong>can</strong> from <strong>do</strong>. People <strong>can</strong> create and answer back, but how many of them <strong>do</strong>, and who earns the money?</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Calling every viewer a fan.</li>
+    <li>Saying that Shirky thinks people have stopped watching. He means that the <strong>role</strong> of the audience has changed.</li>
+    <li>Confusing "prosumer" with "professional consumer".</li>
+    <li>Forgetting negative fandom, such as attacks on performers.</li>
+</ul>
+
+<h2>8. Quick check</h2>
+
+<ul>
+    <li>Can you explain textual poaching with an example?</li>
+    <li>Can you explain mass amateurisation, cognitive surplus and "publish, then filter"?</li>
+    <li>Can you give one product that supports Shirky and one that challenges him?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -23,6 +23,7 @@
     { name: 'Psychology',          emoji: '🧠' },
     { name: 'Sociology',           emoji: '👥' },
     { name: 'Law',                 emoji: '⚖️' },
+    { name: 'Media Studies',       emoji: '🎬' },
     { name: 'Statistics',          emoji: '📊' },
     { name: 'Physical Education',  emoji: '🏃' },
     { name: 'Religious Studies',   emoji: '🕊️' },
@@ -58,6 +59,8 @@
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
     // A-level only: AQA is 7162, OCR is H418, Eduqas is A150.
     'Law':                 ['AQA', 'OCR', 'Eduqas'],
+    // A-level only: AQA is 7572, OCR is H409, Eduqas is A680. The set products are the ones for summer 2027.
+    'Media Studies':       ['AQA', 'OCR', 'Eduqas'],
     // GCSE only: AQA is 8382, Edexcel is 1ST0.
     'Statistics':          ['AQA', 'Edexcel'],
     // GCSE: AQA is 8582, Edexcel is 1PE0, OCR is J587, Eduqas is C550.

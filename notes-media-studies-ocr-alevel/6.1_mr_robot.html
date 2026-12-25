@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.1 — Mr Robot</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Mr Robot</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 02 Section B: US drama (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Mr Robot" is one of the four <strong>US</strong> dramas for Component 02, Section B. You study <strong>season 1, episode 1</strong> in all areas: media language, representation, industries, audiences and contexts.</p>
+
+<table>
+    <tr><th>Fact file</th><th></th></tr>
+    <tr><td><strong>Episode</strong></td><td>"eps1.0_hellofriend.mov"</td></tr>
+    <tr><td><strong>First shown</strong></td><td>USA Network, 24 June 2015</td></tr>
+    <tr><td><strong>Created and written by</strong></td><td>Sam Esmail</td></tr>
+    <tr><td><strong>Director of episode 1</strong></td><td>Niels Arden Oplev</td></tr>
+    <tr><td><strong>Stars</strong></td><td>Rami Malek, Christian Slater</td></tr>
+    <tr><td><strong>In the UK</strong></td><td>Amazon's streaming service</td></tr>
+</table>
+
+<h2>1. Episode 1 in brief</h2>
+
+<p><strong>Elliot Alderson</strong> speaks to an imaginary friend: us. He confronts the owner of a chain of coffee shops, whose computer he has hacked and whose crimes he has reported to the police.</p>
+
+<p>By day Elliot works for <strong>Allsafe</strong>, a security company. Its biggest client is <strong>E Corp</strong>, which he calls <strong>"Evil Corp"</strong>. He blames it for his father's death. His friend <strong>Angela</strong> works there too. He suffers from <strong>social anxiety</strong>, uses <strong>morphine</strong> and hacks everybody, his therapist <strong>Krista</strong> included.</p>
+
+<p>One night E Corp is attacked. Elliot stops the attack and finds a file that tells him to leave it alone. A stranger with the words <strong>"Mr Robot"</strong> on his jacket takes him to an old arcade at <strong>Coney Island</strong>, the base of <strong>fsociety</strong>. Their plan is to delete the data of E Corp and so free millions of people from <strong>debt</strong>.</p>
+
+<p>Elliot has the choice to report them. Instead he changes the evidence so that <strong>Terry Colby</strong>, a manager of E Corp, is arrested. At the end men in dark suits lead him to a room at the top of a tower.</p>
+
+<h2>2. Media language</h2>
+
+<ul>
+    <li><strong>Voice-over:</strong> intimate, funny, frightened. It places us <strong>inside his mind</strong>.</li>
+    <li><strong>Unreliable narrator:</strong> he takes drugs, sees men in black and admits that he may be inventing things. After he has renamed E Corp, we <strong>hear and see</strong> "Evil Corp" everywhere.</li>
+    <li><strong>Framing:</strong> faces are placed low or at the edge, with too much empty space above. It looks "wrong", and it feels lonely.</li>
+    <li><strong>Lighting:</strong> dark rooms lit by screens. Cold greens and blues.</li>
+    <li><strong>Costume:</strong> the <strong>black hoodie</strong> hides him. The suits of the managers are another uniform.</li>
+    <li><strong>Realistic hacking:</strong> real commands and methods, not flashing graphics.</li>
+    <li><strong>Intertextuality:</strong> "Fight Club", "Taxi Driver", superhero stories. The company's logo recalls <strong>Enron</strong>, a firm that collapsed after a huge fraud.</li>
+</ul>
+
+<h2>3. Representation</h2>
+
+<ul>
+    <li><strong>Mental health:</strong> shown with seriousness from the inside. The risk is the old link between mental illness and danger.</li>
+    <li><strong>Masculinity:</strong> Elliot is thin, quiet and gentle, not a typical action hero. But he also <strong>controls</strong> people by knowing their secrets.</li>
+    <li><strong>Women:</strong> Angela and Krista have professional jobs. <strong>Darlene</strong> is an expert hacker. We see them mainly through Elliot, who "protects" them by spying on them.</li>
+    <li><strong>Ethnicity:</strong> <strong>Rami Malek</strong>, an American of Egyptian heritage, plays a hero whose background isn't the subject. After 2001 many actors of Arab heritage were offered parts as terrorists.</li>
+    <li><strong>Big business:</strong> faceless, dark, all-powerful.</li>
+</ul>
+
+<div class="answer">
+    <p>Elliot's hacking is presented as justice in the first scene, where he brings down a criminal. The audience enjoys his power. Later he uses the same power on his therapist, and our comfort weakens. The drama allows a preferred reading of a digital hero and prepares a negotiated one: perhaps the man who watches everybody is not so different from the company that he hates.</p>
+</div>
+
+<h2>4. Contexts</h2>
+
+<ul>
+    <li><strong>Economic:</strong> the crash of <strong>2008</strong>, student loans, the rich "1 per cent".</li>
+    <li><strong>Political:</strong> the <strong>Occupy</strong> protests of 2011, and <strong>Edward Snowden's</strong> revelations on state surveillance in 2013.</li>
+    <li><strong>Social:</strong> loneliness in a connected world.</li>
+    <li><strong>Technological:</strong> data theft and hacker groups such as <strong>Anonymous</strong>, whose mask inspired that of fsociety.</li>
+</ul>
+
+<h2>5. Industry and audience</h2>
+
+<ul>
+    <li><strong>USA Network</strong> was known for light, sunny crime shows. This was a move towards darker "quality" drama for <strong>younger, educated viewers</strong>.</li>
+    <li>It belonged to <strong>NBCUniversal</strong>, part of <strong>Comcast</strong>. So a drama against corporations came from a corporation. Curran and Seaton would find that interesting.</li>
+    <li>The pilot won an award at a festival and was put <strong>online four weeks early</strong>. This created word of mouth at low cost.</li>
+    <li>About <strong>1.75 million</strong> watched the first broadcast. That is modest, but critics and awards gave it <strong>prestige</strong>. It ran for four seasons, until 2019.</li>
+    <li><strong>Fans</strong> solved puzzles hidden in the show and on websites.</li>
+</ul>
+
+<h2>6. Scenes to learn</h2>
+
+<table>
+    <tr><th>Scene</th><th>What to use it for</th></tr>
+    <tr><td><strong>The coffee shop</strong></td><td>Hero or villain, power of knowledge</td></tr>
+    <tr><td><strong>The underground train</strong></td><td>First meeting, paranoia</td></tr>
+    <tr><td><strong>Therapy with Krista</strong></td><td>Mental health, what he says and what he thinks</td></tr>
+    <tr><td><strong>Angela and the client</strong></td><td>Sexism at work, Elliot's gaze</td></tr>
+    <tr><td><strong>The night of the attack</strong></td><td>Suspense, choice</td></tr>
+    <tr><td><strong>The arcade and the big wheel</strong></td><td>The plan, speech on debt</td></tr>
+    <tr><td><strong>The final room</strong></td><td>Cliffhanger, corporate power</td></tr>
+</table>
+
+<h2>7. Theory for this drama</h2>
+
+<table>
+    <tr><th>Theory</th><th>Use</th><th>Limit</th></tr>
+    <tr><td><strong>Baudrillard</strong></td><td>Screens, masks, uncertain reality</td><td>Debt and poverty are real</td></tr>
+    <tr><td><strong>Todorov</strong></td><td>The attack disrupts Elliot's routine</td><td>He is already in crisis</td></tr>
+    <tr><td><strong>Hall</strong></td><td>Hackers and mental illness</td><td>We see only his viewpoint</td></tr>
+    <tr><td><strong>Neale</strong></td><td>Thriller with a new inner voice</td><td>Style is as important as genre</td></tr>
+    <tr><td><strong>van Zoonen, hooks</strong></td><td>Women under a male gaze</td><td>He isn't a typical powerful man</td></tr>
+</table>
+
+<h2>8. Linking with a European drama</h2>
+
+<table>
+    <tr><th>With</th><th>Compare</th></tr>
+    <tr><td><strong>Money Heist</strong></td><td>An attack on the financial system</td></tr>
+    <tr><td><strong>Lupin</strong></td><td>A gifted outsider and the rich</td></tr>
+    <tr><td><strong>Deutschland 83</strong></td><td>Surveillance and double identity</td></tr>
+    <tr><td><strong>Trapped</strong></td><td>Corrupt business and politics</td></tr>
+</table>
+
+<div class="exam-tip">Don't reveal or discuss later twists. The exam is about <strong>episode 1</strong>.</div>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you describe the coffee shop, the arcade and the final scene in detail?</li>
+    <li>Can you explain three ways in which we share Elliot's mind?</li>
+    <li>Can you evaluate Baudrillard with two scenes and one limit?</li>
+</ul>
+
+</div>
+</body>
+</html>

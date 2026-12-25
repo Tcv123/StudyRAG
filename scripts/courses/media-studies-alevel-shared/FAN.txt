@@ -1,0 +1,96 @@
+# Fandom (Jenkins) and the end of audience (Shirky)
+## green
+Which theorist is linked with fandom? | Henry Jenkins | Clay Shirky | George Gerbner | Steve Neale
+Which theorist is linked with "end of audience" ideas? | Clay Shirky | Henry Jenkins | Roland Barthes | Paul Gilroy
+What is a "fan"? | Someone with a strong, active interest in a product | Someone who watches by accident | Someone who is paid to give reviews | Someone who dislikes a genre
+What is "fan fiction"? | Stories written by fans using existing characters | A novel about an electric fan | A long review written by a paid journalist | A script written by the studio
+What is "participatory culture"? | People create and share, not only consume | People watch in complete silence | People pay to join a political party | People collect old newspapers
+What is "textual poaching"? | Fans taking parts of a text and making new meanings | Stealing a rare book from a shop or a library | Copying an exam answer | Cooking with a recipe
+What is a "prosumer"? | A person who both produces and consumes | A professional consumer of food | A producer who never uses media | A person against all media
+What is "Web 2.0"? | The interactive web, on which users create content | The second computer network that was ever made | A web page with two images | A web only for companies
+What is a "digital native"? | Someone who has grown up with digital technology | Someone who was born abroad | Material made by a film studio for its users | Someone who avoids phones
+What does "interactivity" mean? | Users can respond to and affect media | Actors talk to each other | Images move on a screen | Companies meet each month
+What is "user-generated content"? | Material made by ordinary users | Material made by a film studio | Adverts made by an agency | Programmes made by the BBC
+What is "convergence"? | Media technologies and forms coming together | Fans moving apart | Companies closing down | Channels showing repeats of their older programmes
+What is "mass amateurisation"? | Ordinary people can now do what only professionals could | Professionals lose all of the skills that they once had | Sports become more popular | Many people act badly in films
+What is "cognitive surplus"? | Spare time and talent that people can share online | Too many facts and figures given in one short lesson | A large amount of money | A type of brain scan
+What does "publish, then filter" mean? | Content is put online first and judged later | Content is checked before it is printed | Content is never seen by anybody | Content is sold and then given back
+What does "crowdsourcing" mean? | Getting ideas or work from many people | Filming a scene with many extras | Counting people at a concert | Paying one expert
+What is "citizen journalism"? | News gathered by ordinary people | News about citizens of one city | News written by the government | News that is always false
+What is a "spreadable" product, in Jenkins's words? | One that people want to share | One with a long title | One that is printed on large paper | One that nobody passes on
+What is a "convention" in fan culture? | An event at which fans meet | A rule in a contract | A normal feature of a genre | A type of clothing
+What is "cosplay"? | Dressing up as a character | Playing a game at a low cost | Writing the music for a play | Casting an actor in a role
+## amber
+How does Jenkins see fans? | As active, creative and social | As passive, lonely and strange | As a danger to producers | As a group with no influence
+A fan edits scenes from a drama to suggest a love story that isn't in the script. What is this? | Textual poaching | Cultivation | Regulation | Vertical integration
+How does Shirky say the relation between media and audience has changed? | From one-way broadcast to conversation between many | From conversation between many to one-way broadcast | From local newspapers to one national newspaper | From free content to content that must be paid for
+In Shirky's view, why is "audience" no longer the right word? | People can now speak back and create | People have stopped using any media | People watch in larger cinemas | People are counted by machines
+Which is the best example of cognitive surplus? | Volunteers writing an online encyclopaedia | A company paying staff to write a manual | A viewer watching ten episodes in a row | A studio making a third sequel
+How did traditional media filter content? | Editors chose before publication | Readers voted after publication | Computers chose at random | Nobody made a choice
+How can fandom help a producer? | It gives free publicity and loyal audiences | It replaces the need to make a product | It stops rivals from using the same genre | It removes the cost of production
+How can fandom cause problems for a producer? | Fans may attack changes that they dislike | Fans buy too many products | Fans never talk about the product | Fans always obey the producer
+What is "transmedia storytelling"? | A story told across several media forms | A story translated into many languages | A story about public transport | A story read aloud on the radio
+Which fan activity challenges the preferred reading most? | Rewriting the hero as the villain | Buying the official poster | Watching the first episode twice | Sharing the official trailer
+How does a "like" button fit Shirky's ideas? | It lets users filter content after it is published | It lets editors check content before it is published | It lets companies block all amateur content | It lets the state choose what is seen
+Why might a news site ask readers to send in photos? | Citizen journalists may be there first | Readers' photos are always better in quality | Journalists are not allowed to take photos | Readers must pay to send their photos
+What does "We the Media" describe? | Ordinary people making news and media together | A royal family that owns a channel | A company that makes games consoles | A group of professional editors
+Why can Jenkins's theory explain cult television well? | Fans form communities and create new content | Its viewers watch only once and then forget it | Its producers don't allow fans to meet | It has a mass audience with no strong interest
+Which is a limit of applying Jenkins to a printed newspaper? | Readers have little chance to change or create the content | Readers of newspapers don't have any opinions | Newspapers have no brand or identity | Newspapers are made only by fans
+What does Jenkins mean by "convergence culture"? | Old and new media, producers and users, meet and interact | All countries have the same culture and media | All media companies are owned by one person | Old media have disappeared completely
+How do fans build identity, in Jenkins's view? | By borrowing from media and sharing with a community | By avoiding any contact with other fans | By accepting only the producer's ideas | By hiding their interests from others
+Which of these supports Shirky's optimism? | Protesters organise and share news by phone | A platform sells users' data to advertisers | A false story spreads faster than a true one | A troll attacks a young artist
+Which of these challenges Shirky's optimism? | A few companies control most of what people see | A group of volunteers builds a free map | A teenager's song is heard around the world | A charity raises money in one day
+What does "horizontal" communication mean? | People share with each other and not only through a company | A company sends one message down to a mass audience | People lie down when they watch television | A government speaks to all of its citizens
+## red
+Which is the best evaluation of Jenkins? | He shows how creative fans are, but may underplay the power of companies | He shows how powerful companies are, but may underplay creative fans | He explains regulation in detail, but doesn't discuss audiences | He proves that fans are a danger to children and other viewers
+Which is the best evaluation of Shirky? | He describes real change, but professional media still reach the largest audiences | He describes a change that has never happened, as nobody posts online | He describes the past well, but he never wrote about the internet | He describes fans of television but not any other type of audience
+Is fan work a form of free labour? | It can be, as companies gain publicity and content that they don't pay for | It can't be, as fans are always paid by the hour for each thing they make | It can't be, as companies gain nothing when fans talk about their products | It can be, but only when fans meet in person at an official event
+Why is "end of audience" an exaggeration for streaming drama? | It is made by professionals and mostly watched, not changed, by viewers | It is made by amateurs and mostly changed, not watched, by viewers | It is made by viewers and paid for by volunteers around the world | It is not watched by anybody after its first day on the platform
+How do Hesmondhalgh and Shirky disagree? | Hesmondhalgh sees large companies as still dominant online | Hesmondhalgh sees amateurs as the new owners of the industry | Shirky sees large companies as still dominant online | Shirky sees no difference between television and the internet
+A studio takes legal action against fan films. What does this show? | Participation has limits set by ownership | Fans own the characters that they love | Studios have no rights over their products | Fan films are always more popular
+Why might "publish, then filter" harm the public sphere? | False or hateful content can spread before anybody checks it | True and careful content is always seen first by the largest group | Editors read each post before it goes online, which takes time | Users are not able to publish anything without a licence
+What is the most accurate way to compare Jenkins and Shirky? | Jenkins focuses on fan communities, and Shirky on what networks let everyone do | Jenkins focuses on ownership of networks, and Shirky on readers of print | Jenkins focuses on children and violence, and Shirky on crime and fear | Jenkins focuses on laws and codes, and Shirky on genre and narrative
+An influencer has five million followers who mostly just watch. What does this suggest? | Online media can still have a few producers and a mass audience | Online media have removed the difference between star and audience | Online media can't be studied with any theory about audiences | Online media have made each user equally famous and powerful
+Which claim about digital natives needs most care? | All young people are skilled and critical users of technology | Many young people have used screens from an early age | Some older people are confident users of new technology | Access to technology is linked with income and place
+## w-green
+K | what is meant by textual poaching | From Henry Jenkins; Fans take parts of a text and use them in new ways; Fan fiction, videos, art; Meanings may differ from the producer's; Often shared in communities; Example
+K | what is meant by participatory culture | Audiences create, share and discuss; Low barriers to taking part; Social connection and support; Contrast with passive spectators; Example online
+K | Shirky's view that the audience has ended | Consumers are now producers; Many-to-many communication; Mass amateurisation; Publish, then filter; Value created by sharing, cognitive surplus
+N | A band posts a song without a video and asks fans to film themselves dancing to it. The best clips become the official video. ~ how the campaign uses its audience | Fans as prosumers; Participatory culture; Free content and publicity; Community and identity; Band keeps control by choosing; Jenkins, and question of free labour
+## w-amber
+N | During a storm, a national news channel shows shaky phone clips sent by residents, with a small label, "Not checked". ~ how the example relates to theories of the audience | Citizen journalism; Speed and closeness; Mass amateurisation; "Not checked": publish, then filter; Professional channel still selects; Trust and accuracy
+K | how fans can influence media producers | Campaigns to save or change products; Social media reactions; Sales and views; Fan ideas may be used; Limits: owners decide
+V | the usefulness of Jenkins's theory of fandom in understanding audiences | Strength: active and creative fans, communities; Strength: explains cult and online success; Limit: most people are not such active fans; Limit: companies profit; Judgement
+V | the usefulness of Shirky's ideas about the "end of audience" | Strength: users create, share, organise; Strength: change in news; Limit: professional media still dominate; Limit: platforms have power; Judgement
+## w-red
+L | How far have audiences become producers of media? Refer to at least two products. | Jenkins and Shirky; Interactive features and fan work for product one; Product two; Limits: ownership, editing, passive viewing; Older products as comparison; Judgement
+V | the view that Jenkins and Shirky are too optimistic about digital media | For: platform power, data, abuse, false news; For: free labour; Against: new voices, communities, activism; Curran and Seaton, Hesmondhalgh as contrast; Judgement
+## practice
+K | what is meant by a prosumer | Producer and consumer in one; Example: a vlogger who also watches; Made possible by cheap tools; Blurs the line with professionals
+K | what is meant by cognitive surplus | From Shirky; Free time, talent and goodwill; Used online to create shared things; Examples: encyclopaedias, fan sites; Critics: much is trivial
+K | what is meant by mass amateurisation | Tools once used only by professionals are open to all; Publishing, photography, music; More voices; Quality and income problems
+K | what is meant by convergence | Technologies on one device; Companies across media; Content across platforms; Audience can interact
+K | how fan communities work | Shared interest; Online groups and events; Fan art, theories; Rules and status inside the group; Identity
+K | what is meant by citizen journalism | Public report news with phones; Fast, on the spot; Lacks checks; Used by professional outlets
+K | the difference between a fan and a casual viewer | Fan: strong emotion, knowledge, creation; Casual: occasional, less involved; Producers need both; Fan as promoter
+K | why producers use transmedia storytelling | Story on several platforms; Rewards fans; More ways to earn; Builds a world; New viewers can enter at different points
+N | A game company invites players to design a new character. The winning design is added, and the player's name appears in the credits. ~ how the company builds a relationship with its players | Players as co-creators; Participation; Name in credits: status; Loyalty; Company owns the character; Marketing at low cost
+N | Fans of a cancelled drama send 20,000 plastic spoons, a joke from the series, to the channel. ~ how the campaign shows the power and limits of fandom | Shared joke: community; Organised online; Press attention; Fans active; Channel may still refuse; Economic decision; Jenkins
+N | A vlogger reads out comments, answers questions and asks viewers to vote on her next video. ~ how the vlogger creates a sense of participation | Conversation; Named viewers; Voting: influence; Feels like friendship; She keeps final control; Algorithm rewards engagement
+N | A newspaper's website closes its comment section "because of abuse". ~ what the decision shows about audience participation | Publish, then filter fails; Cost of checking; Loss of public debate; Protection of staff and groups; Control returns to the editor; Shirky too optimistic
+N | A fan's drawing of two male heroes in love is shared more often than the film's official poster. ~ how the drawing relates to theory | Textual poaching; Queer reading; Oppositional or negotiated meaning; Community; Representation missing in the film; Free publicity but not controlled
+N | A public service radio show opens with voice notes from listeners who describe their morning. ~ how the show involves its audience | User-generated content; Voices from many places; Identity and community; Cheap content; Selection by producers; Public service aim of access
+V | the claim that fans have real power over producers | For: campaigns, reviews, sales; Against: ownership, budgets; Producers may use fans; Judgement
+V | the usefulness of "end of audience" theories for news media | Strength: citizen journalism, comments, sharing; Limit: trusted brands, editors; Limit: false news; Judgement
+V | the claim that online participation is mostly positive | For: creativity, support, activism; Against: abuse, addiction, data; Judgement
+V | the usefulness of Jenkins's theory for older products | Strength: old series and stars still have fans; Letters and clubs existed before the web; Limit: less evidence, less interaction; Judgement
+L | To what extent do fans add value to media products? Refer to products that you have studied. | Publicity, content, meaning, income; Negative fandom; Products with little fan culture; Judgement
+L | "Digital media have made audiences more powerful than ever." How far do you agree? Refer to products that you have studied. | Shirky, Jenkins; Platforms, algorithms; Hesmondhalgh; Compare broadcast or print; Judgement
+L | How far do interactive products change the way in which meaning is made? Refer to products that you have studied. | Choices, comments, remix; Hall's encoding and decoding; Rules set by designers; Judgement
+## cards
+Jenkins: three key terms? ~~ Fandom, participatory culture and textual poaching.
+Shirky: three key terms? ~~ Mass amateurisation, cognitive surplus, and "publish, then filter".
+What is Jenkins's best-known book on fans? ~~ "Textual Poachers", 1992.
+What is Shirky's best-known book? ~~ "Here Comes Everybody", 2008.
+Who would disagree with Shirky and why? ~~ Curran and Seaton, and Hesmondhalgh: a few large companies still have most power online.
+How did media work before "publish, then filter"? ~~ Editors filtered first and then published.

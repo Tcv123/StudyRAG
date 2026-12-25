@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 5.1 — Magazines: Woman and Adbusters</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.1 Magazines: Woman and Adbusters</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Component 2 Section B: Magazines (choose one pair)</p>
+
+<h2>1. How this pair is examined</h2>
+
+<p>This is one of the three pairs for <strong>Component 2, Section B: Magazines: Mainstream and Alternative Media</strong>. You study only <strong>one</strong> pair, so choose the one that your class uses. There is one question worth 30 marks, or two parts of 15. It can ask about <strong>media language, representation, industries, audiences or contexts</strong>, and about how useful a <strong>theory</strong> is.</p>
+
+<p>"<strong>Woman</strong>" (1964) is the historical, mainstream magazine. "<strong>Adbusters</strong>" (2016) is the modern, alternative one.</p>
+
+<h2>2. Woman</h2>
+
+<h3>Fact file</h3>
+
+<table>
+    <tr><th></th><th></th></tr>
+    <tr><td><strong>Set edition</strong></td><td>23 to 29 August <strong>1964</strong></td></tr>
+    <tr><td><strong>Publisher</strong></td><td>Odhams, part of the group that became <strong>IPC</strong></td></tr>
+    <tr><td><strong>Form</strong></td><td>Weekly, 7d (seven old pence)</td></tr>
+    <tr><td><strong>Sales</strong></td><td>Up to about three million a week in the 1960s</td></tr>
+</table>
+
+<h3>The set pages</h3>
+
+<ul>
+    <li><strong>Cover:</strong> a smiling woman in a <strong>floral dress</strong> on a <strong>lilac</strong> background. A curly, handwritten-looking title. Lines on <strong>Hitchcock</strong>, lingerie and the kitchen. The slogan calls it the world's greatest weekly for women.</li>
+    <li><strong>Hitchcock article:</strong> the famous director explains "British women". He is the expert, and they are the mystery. Pictures of <strong>Grace Kelly</strong> show his ideal.</li>
+    <li><strong>"Are you an A-level beauty?":</strong> a quiz with points. Readers mark their own faces. A term from school is moved to looks.</li>
+    <li><strong>"Extra Special on Men":</strong> funny advice on how to understand and handle men.</li>
+    <li><strong>"A Present for Your Kitchen":</strong> new shelves and tools.</li>
+    <li><strong>Adverts:</strong> <strong>Crème Puff</strong> (a woman in an office powders her face, and a man looks on), <strong>Breeze</strong> soap (a naked woman covered with foam), <strong>Women's Royal Army Corps</strong> (a career and travel).</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li>The ideal woman is <strong>pretty, white, kind and domestic</strong>. She pleases a husband and runs a home.</li>
+    <li>Beauty is a <strong>duty</strong>, also at work.</li>
+    <li>Yet the army advert and the office picture show that women were <strong>moving</strong> into new roles.</li>
+    <li>Women of colour, lesbian women and poorer women are <strong>missing</strong>.</li>
+</ul>
+
+<div class="answer">
+    <p>In the Crème Puff advert the woman has a job, which seems modern. But the caption and the man's look turn attention from her work to her skin. Van Zoonen would say that she is shown as a spectacle even in the workplace. The advert therefore accepts one social change, women in offices, and limits another, equality.</p>
+</div>
+
+<h3>Industry, audience, contexts</h3>
+
+<ul>
+    <li>The post-war <strong>consumer boom</strong> and <strong>full employment</strong>. Advertisers needed housewives, who controlled daily spending.</li>
+    <li><strong>IPC</strong> owned most women's titles. This lowered costs and gave great <strong>power over the market</strong>.</li>
+    <li><strong>Audience:</strong> women of about 25 to 50 from the working and lower middle classes. They wanted advice, relaxation and company.</li>
+    <li>"<strong>The Feminine Mystique</strong>" by Betty Friedan (1963) had just criticised magazines like this one. The women's movement would grow at the end of the decade.</li>
+</ul>
+
+<h2>3. Adbusters</h2>
+
+<h3>Fact file</h3>
+
+<table>
+    <tr><th></th><th></th></tr>
+    <tr><td><strong>Set edition</strong></td><td>May/June <strong>2016</strong>, "Post-West"</td></tr>
+    <tr><td><strong>Publisher</strong></td><td><strong>Adbusters Media Foundation</strong>, Vancouver. Non-profit</td></tr>
+    <tr><td><strong>Form</strong></td><td>Every two months, high price, <strong>no commercial adverts</strong></td></tr>
+    <tr><td><strong>Founded</strong></td><td>1989, by Kalle Lasn and Bill Schmalz</td></tr>
+</table>
+
+<h3>The set pages</h3>
+
+<ul>
+    <li><strong>Cover:</strong> dark and scratched, with an angry figure. The title and the words on the West suggest <strong>decline and danger</strong>. No friendly smile, no offers.</li>
+    <li><strong>Louboutin page:</strong> a slogan like that of a luxury shoe is placed with a picture of <strong>bare, cracked feet</strong>. The red sole now recalls blood and dust.</li>
+    <li><strong>Water and bathroom page:</strong> a designer tap with its high price next to a desperate gesture about water.</li>
+    <li><strong>"Save the planet, kill yourself":</strong> a black, bitter text on consumption. The title is bitter <strong>sarcasm</strong> about how people consume, and not advice. If this page upsets you, talk to your teacher or call Samaritans on 116 123 (free, day and night).</li>
+    <li><strong>Texts on phones and attention:</strong> short lines, drawings, empty space.</li>
+</ul>
+
+<div class="definition">
+    <strong>Culture jamming</strong> (or détournement) means turning the signs of advertising against itself. The result is a <strong>subvertisement</strong>.
+</div>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Consumers</strong> are asleep, addicted or guilty.</li>
+    <li><strong>Brands</strong> are powerful liars.</li>
+    <li><strong>Poor people</strong> appear as witnesses against luxury. A critic might say that they are used to shock and don't speak for themselves.</li>
+    <li><strong>Women</strong> in fashion images are both criticised as objects and displayed again.</li>
+</ul>
+
+<div class="answer">
+    <p>The Louboutin page works because the reader first believes it. The layout, the logo and the slogan are those of a real advert. Then the feet break the spell. Baudrillard argues that brand images have become more real to us than production. The page forces the missing reality back into the picture. Its elegance is its strength and its weakness, since it can be enjoyed as clever design.</p>
+</div>
+
+<h3>Industry, audience, contexts</h3>
+
+<ul>
+    <li>Money comes from <strong>sales, subscriptions and donations</strong>. So no advertiser can influence it. Its <strong>reach</strong> is small.</li>
+    <li><strong>Audience:</strong> educated, left-wing, environmentally aware readers in many countries. They like to decode difficult pages.</li>
+    <li><strong>Action:</strong> Buy Nothing Day, and the call which led to <strong>Occupy Wall Street</strong> in 2011.</li>
+    <li><strong>Contexts:</strong> climate change, the crash of 2008, global brands, the power of phones and data.</li>
+</ul>
+
+<h2>4. Comparing the pair</h2>
+
+<table>
+    <tr><th></th><th>Woman</th><th>Adbusters</th></tr>
+    <tr><td><strong>Aim</strong></td><td>To please, advise and sell</td><td>To disturb and change</td></tr>
+    <tr><td><strong>Adverts</strong></td><td>Real, on many pages</td><td>Fake, as criticism</td></tr>
+    <tr><td><strong>Reader</strong></td><td>"You could be prettier"</td><td>"You are part of the problem"</td></tr>
+    <tr><td><strong>Woman's body</strong></td><td>An ideal to work for</td><td>A sign to be questioned</td></tr>
+    <tr><td><strong>Owner</strong></td><td>Large commercial group</td><td>Non-profit foundation</td></tr>
+</table>
+
+<h2>5. Theory for this pair</h2>
+
+<ul>
+    <li><strong>van Zoonen:</strong> display of women, and its criticism.</li>
+    <li><strong>Baudrillard:</strong> brands and images without reality.</li>
+    <li><strong>Gerbner:</strong> weekly repetition of roles.</li>
+    <li><strong>Curran and Seaton:</strong> commercial and alternative ownership.</li>
+</ul>
+
+<div class="exam-tip">Compare <strong>conventions</strong> first: cover, title, adverts, layout, address. Then explain them with ownership and context.</div>
+
+<h2>6. Quick check</h2>
+
+<ul>
+    <li>Can you describe five set pages of each magazine?</li>
+    <li>Can you explain why one has adverts and the other hasn't?</li>
+    <li>Can you evaluate one feminist theory with both?</li>
+</ul>
+
+</div>
+</body>
+</html>

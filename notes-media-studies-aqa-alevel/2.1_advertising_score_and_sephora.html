@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.1 — Advertising: Score and Sephora</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Advertising: Score and Sephora</h1>
+<p class="spec-ref">AQA A-level Media Studies (7572) &mdash; Media One Section A</p>
+
+<h2>What this topic covers</h2>
+
+<p>These are your two <strong>advertising and marketing</strong> products for Media One, Section A. You need them for <strong>media language</strong> and <strong>representation</strong>, with their social, cultural and historical contexts.</p>
+
+<table>
+    <tr><th></th><th>Score</th><th>Sephora: Black Beauty is Beauty</th></tr>
+    <tr><td><strong>Year</strong></td><td>1967</td><td>2021</td></tr>
+    <tr><td><strong>Form</strong></td><td>Print advert</td><td>Online and television film, about one minute</td></tr>
+    <tr><td><strong>Product</strong></td><td>Men's liquid hair cream</td><td>A cosmetics retailer</td></tr>
+    <tr><td><strong>Main issue</strong></td><td>Gender</td><td>Race and gender</td></tr>
+</table>
+
+<div class="exam-tip">Look at both products on your course's official list while you use these notes. In the exam you need exact details.</div>
+
+<h2>1. Score: media language</h2>
+
+<h3>What we see</h3>
+
+<ul>
+    <li>A smiling, well-groomed man sits on a platform that is <strong>carried by women</strong> through a jungle.</li>
+    <li>He holds a <strong>rifle</strong>. An <strong>animal skin</strong> lies near him.</li>
+    <li>The women wear short skirts and tied shirts in a safari style. Most of them look up at him, and one reaches towards him. One looks at the reader.</li>
+    <li>Below the picture, the text promises that a man can <strong>get what he has always wanted</strong>. It speaks of a greaseless look and a masculine scent.</li>
+</ul>
+
+<h3>What it connotes</h3>
+
+<table>
+    <tr><th>Sign</th><th>Connotation</th></tr>
+    <tr><td><strong>Height in the frame</strong></td><td>Power, like a king</td></tr>
+    <tr><td><strong>Rifle, animal skin</strong></td><td>The hunter and his conquest. The women may be another trophy</td></tr>
+    <tr><td><strong>Jungle</strong></td><td>Adventure, danger, a world without rules</td></tr>
+    <tr><td><strong>Women's gaze</strong></td><td>Desire. The reader is invited to imagine himself in his place</td></tr>
+    <tr><td><strong>The name "Score"</strong></td><td>Winning, in sport and with women</td></tr>
+</table>
+
+<p>The <strong>narrative</strong> is simple: the product brings success, and success means women. Barthes would call this a <strong>myth</strong>: male power and female service look natural and fun.</p>
+
+<h2>2. Score: representation</h2>
+
+<div class="definition">
+    The advert shows men as active and powerful, and women as decoration and reward.
+</div>
+
+<ul>
+    <li><strong>van Zoonen / male gaze:</strong> the women are a spectacle for the hero and for the male reader.</li>
+    <li><strong>Butler:</strong> the masculinity is a performance. Rifle, pose and costume work hard to make it look natural.</li>
+    <li><strong>Hall:</strong> the women are reduced to one type, with almost the same clothes.</li>
+</ul>
+
+<p>Why so much effort? In the 1960s, some men saw hair products as unmanly. The hunter's rifle <strong>reassures</strong> them that they can use the cream and still be "real men".</p>
+
+<h2>3. Score: context</h2>
+
+<ul>
+    <li><strong>The women's movement</strong> was growing, and traditional roles were being questioned.</li>
+    <li>In 1967 the <strong>Sexual Offences Act</strong> partly decriminalised homosexuality in England and Wales, and the <strong>Abortion Act</strong> was passed.</li>
+    <li><strong>The British Empire</strong> had mostly ended. A white man ruling a jungle recalls colonial stories. A postcolonial reading would notice that local people are missing.</li>
+</ul>
+
+<p>So the advert can be read as a <strong>reaction</strong>. It offers a fantasy of control when that control seemed less certain. Its tone is also playful, but a joke can still carry an ideology.</p>
+
+<h2>4. Sephora: media language</h2>
+
+<p>The film was directed by <strong>Garrett Bradley</strong>, a documentary film-maker, with the agency <strong>R/GA</strong>.</p>
+
+<ul>
+    <li>It is a <strong>montage</strong> of everyday and festive scenes: a salon, a mother doing her daughter's hair, young women getting ready, carnival dancers and drag performers.</li>
+    <li><strong>Close-ups</strong> of hands, hair and faces make it feel intimate.</li>
+    <li>A <strong>voice-over</strong> names the influence of Black culture and inventors on beauty. One of these is <strong>Lyda Newman</strong>, who patented a hairbrush.</li>
+    <li>The shops and products are hardly seen. The brand sells a <strong>value</strong>.</li>
+</ul>
+
+<p>The documentary style connotes truth. The settings connote family and community.</p>
+
+<h2>5. Sephora: representation</h2>
+
+<p>The title says that Black beauty isn't a separate category. It <strong>is</strong> beauty.</p>
+
+<ul>
+    <li><strong>Hall:</strong> the film contests older meanings in which beauty was white and Black people were left out.</li>
+    <li><strong>bell hooks:</strong> race and gender are shown together. Women are makers of culture and not objects.</li>
+    <li><strong>Gilroy:</strong> hair, music and carnival show a culture that has been shared and developed by the African diaspora.</li>
+    <li><strong>Butler:</strong> drag performers putting on make-up show gender as something that is made.</li>
+</ul>
+
+<h2>6. Sephora: context</h2>
+
+<ul>
+    <li>In 2019 the singer <strong>SZA</strong> said that she had been racially profiled in a Sephora shop. The company closed its American stores for staff training.</li>
+    <li>In 2020 the <strong>Black Lives Matter</strong> protests led many brands to examine themselves.</li>
+    <li>Sephora joined the <strong>15 Percent Pledge</strong>, which asks shops to give 15 per cent of shelf space to Black-owned brands.</li>
+</ul>
+
+<p>A critical question: is this change, or marketing? A strong answer says that it can be <strong>both</strong>. The brand answers real criticism and reaches new customers.</p>
+
+<h2>7. Comparing the two</h2>
+
+<table>
+    <tr><th></th><th>Score</th><th>Sephora</th></tr>
+    <tr><td><strong>Point of view</strong></td><td>A male fantasy</td><td>A community's experience</td></tr>
+    <tr><td><strong>Women</strong></td><td>Similar, passive, looking up</td><td>Varied, active, at the centre</td></tr>
+    <tr><td><strong>Style</strong></td><td>Staged and exaggerated</td><td>Close to documentary</td></tr>
+    <tr><td><strong>Race</strong></td><td>A white hero. Others are missing</td><td>Black culture at the centre</td></tr>
+    <tr><td><strong>Ideology</strong></td><td>Patriarchal, with colonial echoes</td><td>Inclusive</td></tr>
+    <tr><td><strong>Shared</strong></td><td>Sells an identity. Says little about the product. Supports consumerism</td><td>The same</td></tr>
+</table>
+
+<div class="answer">
+    <p>Both adverts sell an image of who the buyer could be. In Score, the reward is power over women, shown by the man's raised position. In the Sephora film, the reward is belonging, shown by shared scenes of care. van Zoonen explains the first very well, since the women are a spectacle, but she is less helpful for the second, in which race matters as much as gender.</p>
+</div>
+
+<h2>8. In the exam</h2>
+
+<p>These products can appear in an 9-mark "analyse" question, a longer question on context, or a 20-mark "evaluate" question. In an evaluation question, use <strong>both</strong> adverts, or your mark will be limited.</p>
+
+<div class="exam-tip">Good evaluation asks whether a theory works <strong>as well</strong> for 2021 as for 1967.</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Score "is sexist" and stopping there. Show how the signs do it, and why at that time.</li>
+    <li>Describing the Sephora film as if it had no commercial aim.</li>
+    <li>Forgetting that the women in Score do the physical work of carrying the man.</li>
+</ul>
+
+<h2>10. Quick check</h2>
+
+<ul>
+    <li>Can you describe five signs in Score and give a connotation for each?</li>
+    <li>Can you name three scenes from the Sephora film and say what they represent?</li>
+    <li>Can you explain one way in which each advert reflects its context?</li>
+</ul>
+
+</div>
+</body>
+</html>

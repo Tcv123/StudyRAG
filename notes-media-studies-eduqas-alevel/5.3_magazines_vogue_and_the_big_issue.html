@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 5.3 — Magazines: Vogue and The Big Issue</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.3 Magazines: Vogue and The Big Issue</h1>
+<p class="spec-ref">Eduqas A-level Media Studies (A680) &mdash; Component 2 Section B: Magazines (choose one pair)</p>
+
+<h2>1. How this pair is examined</h2>
+
+<p>This is one of the three pairs for <strong>Component 2, Section B: Magazines: Mainstream and Alternative Media</strong>. You study only <strong>one</strong> pair, so choose the one that your class uses. There is one question worth 30 marks, or two parts of 15. It can ask about <strong>media language, representation, industries, audiences or contexts</strong>, and about how useful a <strong>theory</strong> is.</p>
+
+<p>"<strong>Vogue</strong>" (1965) is the historical, mainstream magazine. "<strong>The Big Issue</strong>" (2016) is the modern, alternative one.</p>
+
+<h2>2. Vogue</h2>
+
+<h3>Fact file</h3>
+
+<table>
+    <tr><th></th><th></th></tr>
+    <tr><td><strong>Set edition</strong></td><td>British "Vogue", <strong>July 1965</strong></td></tr>
+    <tr><td><strong>Publisher</strong></td><td><strong>Condé Nast</strong></td></tr>
+    <tr><td><strong>Editor</strong></td><td>Beatrix Miller</td></tr>
+    <tr><td><strong>Form</strong></td><td>Sixteen issues a year at that time, expensive, large pictures</td></tr>
+    <tr><td><strong>Began</strong></td><td>USA 1892, Britain <strong>1916</strong></td></tr>
+</table>
+
+<h3>The set pages</h3>
+
+<ul>
+    <li><strong>Cover:</strong> <strong>Sophia Loren</strong>, an Italian Oscar winner, photographed by <strong>David Bailey</strong>. Turquoise costume with jewels and feathers in an invented "Eastern" style. A proud look. The lines are small and written in <strong>lower case</strong>, about sun, sea and midsummer.</li>
+    <li><strong>"Money":</strong> the journalist Sheila Black answers questions on loans, houses and insurance.</li>
+    <li><strong>"Picnics: Probable and Improbable":</strong> a witty article by Antonia Fraser on elegant meals outdoors, with scenes like old paintings.</li>
+    <li><strong>"Heatwave Holiday":</strong> light clothes, sun, travel.</li>
+    <li><strong>Adverts:</strong> <strong>Revlon</strong> (eye make-up as an art), <strong>Cutex</strong> (pale, "bare" colours), <strong>Imperial Leather</strong> (soap with an air of royalty).</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Women</strong> are glamorous, travelled and confident. They may have their own <strong>money</strong>.</li>
+    <li>But they must be <strong>slim, beautiful and rich</strong>. Beauty is still work.</li>
+    <li><strong>Class:</strong> country houses, silver and servants appear as normal.</li>
+    <li><strong>Ethnicity:</strong> other cultures are used as <strong>decoration</strong>. In a photo from abroad, a local man is part of the scenery. This is <strong>orientalism</strong>.</li>
+</ul>
+
+<div class="answer">
+    <p>The cover offers neither a smile nor advice. Loren's raised chin and heavy jewels keep us at a distance, and this distance is what the magazine sells. The costume mixes signs of the East without naming a real place. For hooks the picture would show whose beauty counts and whose culture is only borrowed. For many readers in 1965 it was simply a dream of travel in a grey English summer.</p>
+</div>
+
+<h3>Industry, audience, contexts</h3>
+
+<ul>
+    <li><strong>Condé Nast</strong> specialised in rich readers and <strong>luxury adverts</strong>. A small, wealthy audience can be worth more than a large one.</li>
+    <li><strong>Audience:</strong> upper and upper middle class women, and many others who wished to belong. <strong>Aspirational</strong>.</li>
+    <li><strong>Contexts:</strong> the "<strong>Swinging Sixties</strong>", young designers, pop art, cheaper flights, more women at university. Until <strong>1975</strong> a woman could still be refused a loan without a man's signature, so advice on money was important.</li>
+</ul>
+
+<h2>3. The Big Issue</h2>
+
+<h3>Fact file</h3>
+
+<table>
+    <tr><th></th><th></th></tr>
+    <tr><td><strong>Set edition</strong></td><td>Number 1227, 17 to 23 October <strong>2016</strong></td></tr>
+    <tr><td><strong>Founders</strong></td><td><strong>John Bird</strong> and Gordon Roddick, 1991</td></tr>
+    <tr><td><strong>Type</strong></td><td>A <strong>social enterprise</strong>. Weekly</td></tr>
+    <tr><td><strong>Price</strong></td><td>£2.50 in 2016. Sellers paid <strong>£1.25</strong></td></tr>
+    <tr><td><strong>Motto</strong></td><td>"A hand up, not a handout"</td></tr>
+</table>
+
+<h3>The set pages</h3>
+
+<ul>
+    <li><strong>Cover:</strong> a big "<strong>25</strong>" in lights, like the sign of a theatre, on a dark background. Famous names and the names of <strong>sellers</strong> stand together.</li>
+    <li><strong>Editor's letter:</strong> the magazine calls itself a rebel voice.</li>
+    <li><strong>"Letter to My Younger Self":</strong> the artist <strong>Grayson Perry</strong> speaks about a hard childhood, an angry stepfather, wearing dresses in secret, art and being a father.</li>
+    <li><strong>"Moving On":</strong> sellers who have found work, homes and confidence.</li>
+    <li><strong>Homeless bakers:</strong> people learn a trade and sell bread. The title is a joke on a famous television contest.</li>
+</ul>
+
+<h3>Representation</h3>
+
+<ul>
+    <li><strong>Homeless people</strong> are named, photographed well and quoted. They are <strong>workers and experts on their own lives</strong>.</li>
+    <li><strong>Masculinity:</strong> Perry attacks the rule that men mustn't show feelings. His example shows that an identity can change.</li>
+    <li><strong>Celebrities</strong> are treated as human beings with doubts and mistakes.</li>
+    <li><strong>Politicians</strong> are questioned on housing and poverty.</li>
+</ul>
+
+<div class="answer">
+    <p>On the cover the names of sellers have the same size and light as those of stars. The theatre sign normally says who is important. Here the code is used to give importance to people whom others walk past. Hall describes how a stereotype can be contested from within its own forms. The Big Issue does this with the forms of show business. Yet it also depends on them, because without the stars fewer people would buy a copy.</p>
+</div>
+
+<h3>Industry, audience, contexts</h3>
+
+<ul>
+    <li><strong>Distribution</strong> is the mission. Sellers buy copies, sell them and keep the difference. They run a small business.</li>
+    <li>Other income: adverts, <strong>subscriptions</strong>, digital copies, an investment arm.</li>
+    <li>Sales have fallen to about <strong>41,500</strong> a week (2025), and fewer people carry cash. Many sellers now take <strong>cards</strong>.</li>
+    <li><strong>Audience:</strong> mostly educated adults with an interest in politics and culture. Buying is also an <strong>act of support</strong>.</li>
+    <li><strong>Contexts:</strong> more people slept on the streets after 2010, high rents, cuts to services, the vote on the EU in 2016.</li>
+</ul>
+
+<h2>4. Comparing the pair</h2>
+
+<table>
+    <tr><th></th><th>Vogue</th><th>The Big Issue</th></tr>
+    <tr><td><strong>World</strong></td><td>Wealth, travel, beauty</td><td>Street, work, politics</td></tr>
+    <tr><td><strong>Star</strong></td><td>Distant goddess</td><td>Human being with doubts</td></tr>
+    <tr><td><strong>Poor people</strong></td><td>Absent or background</td><td>At the centre</td></tr>
+    <tr><td><strong>Money</strong></td><td>Luxury adverts</td><td>Street sales and support</td></tr>
+    <tr><td><strong>Aim</strong></td><td>Profit through taste</td><td>Income for sellers</td></tr>
+</table>
+
+<h2>5. Theory for this pair</h2>
+
+<ul>
+    <li><strong>hooks:</strong> race, class and gender in "Vogue".</li>
+    <li><strong>Hall:</strong> who has the power to represent?</li>
+    <li><strong>Gauntlett:</strong> Grayson Perry and the sellers as role models.</li>
+    <li><strong>Curran and Seaton:</strong> profit and social purpose.</li>
+</ul>
+
+<div class="exam-tip">Both magazines use celebrity. Compare <strong>how</strong> each uses it, and what it wants the reader to feel.</div>
+
+<h2>6. Quick check</h2>
+
+<ul>
+    <li>Can you describe five set pages of each magazine?</li>
+    <li>Can you explain why "The Big Issue" is mainstream in some ways?</li>
+    <li>Can you evaluate one theory with both?</li>
+</ul>
+
+</div>
+</body>
+</html>

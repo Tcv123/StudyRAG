@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.1 — Newspapers: Daily Mail and The Guardian</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Newspapers: Daily Mail and The Guardian</h1>
+<p class="spec-ref">OCR A-level Media Studies (H409) &mdash; Component 01 Section A: News</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>Daily Mail</strong> and <strong>The Guardian</strong> are your two set newspapers. For OCR, they are studied for <strong>all four areas</strong> of the framework (Component 01, Section A). You will also meet front pages that you haven't seen before.</p>
+
+<div class="exam-tip">Your teacher will choose exact editions. Add dates, headlines and page details from those editions to the ideas on this page.</div>
+
+<table>
+    <tr><th></th><th>Daily Mail</th><th>The Guardian</th></tr>
+    <tr><td><strong>Founded</strong></td><td>1896</td><td>1821, as The Manchester Guardian</td></tr>
+    <tr><td><strong>Owner</strong></td><td>DMGT, controlled by Lord Rothermere</td><td>The Scott Trust</td></tr>
+    <tr><td><strong>Politics</strong></td><td>Right-wing, usually Conservative</td><td>Centre-left, liberal</td></tr>
+    <tr><td><strong>Format</strong></td><td>Middle-market tabloid</td><td>Compact since 2018. Before that Berliner, and broadsheet until 2005</td></tr>
+    <tr><td><strong>Editor</strong></td><td>Ted Verity</td><td>Katharine Viner (editor-in-chief)</td></tr>
+    <tr><td><strong>Regulation</strong></td><td>IPSO</td><td>Its own readers' editor and review panel</td></tr>
+    <tr><td><strong>Online</strong></td><td>Website at dailymail.com, plus Mail+ subscription</td><td>Free website that asks for support</td></tr>
+</table>
+
+<p>(Editors and figures were checked in December 2026. Look them up again before the exam.)</p>
+
+<h2>1. Ownership</h2>
+
+<h3>Daily Mail</h3>
+
+<p>The paper was started by the Harmsworth brothers, and the same family still controls it. The present <strong>Lord Rothermere</strong> took the company, <strong>DMGT</strong>, out of public share ownership at the start of 2022. The group also owns the Metro and The i Paper, so it is a clear example of <strong>horizontal integration</strong> and <strong>media concentration</strong>. In November 2025 it announced a deal to buy <strong>The Telegraph</strong> for £500 million. The government asked Ofcom and the competition regulator to examine the effect on the variety of views, and by October 2026 the deal was no longer going ahead.</p>
+
+<div class="definition">
+    <strong>Curran and Seaton</strong> would point to a wealthy family with political influence and to the danger of fewer voices.
+</div>
+
+<h3>The Guardian</h3>
+
+<p>The <strong>Scott Trust</strong> was set up in <strong>1936</strong> to protect the paper's independence and liberal values. There are <strong>no shareholders</strong> who take a profit. An endowment fund of about <strong>£1.35 billion</strong> supports the paper.</p>
+
+<p>This is a challenge to Curran and Seaton. Here ownership is designed to <strong>limit</strong> the power of owners and of profit. But The Guardian must still earn money and sometimes cuts jobs. In 2024 to 2025 it sold The Observer to Tortoise Media, although many staff objected.</p>
+
+<h2>2. Funding</h2>
+
+<table>
+    <tr><th>Source</th><th>Daily Mail</th><th>The Guardian</th></tr>
+    <tr><td><strong>Print sales</strong></td><td>Still very important. Just over 600,000 copies a day in late 2025</td><td>Small. The paper no longer publishes its sales figures</td></tr>
+    <tr><td><strong>Advertising</strong></td><td>Print and online, linked with huge website traffic</td><td>Falling as a share</td></tr>
+    <tr><td><strong>Digital payment</strong></td><td>Mail+ hides some articles behind a paywall</td><td>About 1.4 million regular supporters and subscribers. The site stays free</td></tr>
+    <tr><td><strong>Other</strong></td><td>Events and other businesses</td><td>The Scott Trust fund</td></tr>
+</table>
+
+<p>Print sales and print adverts have fallen for years, since readers and advertisers have moved online. Large platforms such as Google and Meta now take much of the advertising money. <strong>Hesmondhalgh</strong> helps to explain the answer: companies spread their risk across platforms and countries.</p>
+
+<h2>3. Audiences</h2>
+
+<table>
+    <tr><th></th><th>Daily Mail</th><th>The Guardian</th></tr>
+    <tr><td><strong>Demographic</strong></td><td>Older on average, lower middle and middle class, many women</td><td>Well-educated, often ABC1, more urban</td></tr>
+    <tr><td><strong>Values</strong></td><td>Family, nation, tradition, lower taxes</td><td>Equality, environment, human rights</td></tr>
+    <tr><td><strong>Address</strong></td><td>Emotional, urgent, "your family"</td><td>Thoughtful, ironic, "support us"</td></tr>
+    <tr><td><strong>Online</strong></td><td>Mass, global, celebrity content</td><td>Global. About 40 per cent of income comes from outside the UK</td></tr>
+</table>
+
+<p>The Daily Mail was one of the first papers to aim at <strong>women</strong>, and its health and lifestyle pages still do.</p>
+
+<p>How active are these audiences?</p>
+
+<ul>
+    <li><strong>Gauntlett:</strong> a paper gives readers a shared identity, an "us".</li>
+    <li><strong>Hall:</strong> loyal readers often accept the <strong>preferred</strong> reading. Others share a front page online in order to attack it, which is an <strong>oppositional</strong> use.</li>
+    <li><strong>Shirky:</strong> readers comment and send photos, but editors still choose. This is mostly "filter, then publish".</li>
+    <li><strong>Gerbner:</strong> repeated stories about crime may build fear, though he studied television.</li>
+</ul>
+
+<h2>4. Regulation</h2>
+
+<p>Newspapers are <strong>not</strong> required to be impartial. After phone hacking, the <strong>Leveson Inquiry</strong> (2011 to 2012) looked at press ethics. <strong>IPSO</strong> began in 2014. The Daily Mail is a member. The Guardian isn't, as it wanted a more independent system and uses its own.</p>
+
+<p><strong>Livingstone and Lunt</strong> wrote about broadcasting, so use them carefully. Their point about global online media is still helpful: a website can be read in countries with other laws.</p>
+
+<h2>5. Digital production and distribution</h2>
+
+<ul>
+    <li>News is updated all day, and editors can see which stories are read.</li>
+    <li>Audio, video and live blogs are combined with text: <strong>convergence</strong>.</li>
+    <li>Headlines are written for search and social media, which may lead to <strong>clickbait</strong>.</li>
+    <li>The website of the Daily Mail became world famous for celebrity stories, with a tone that differs from the printed paper.</li>
+</ul>
+
+<div class="answer">
+    <p>The Guardian's request, "support us", turns a reader into a partner. It uses the paper's ownership as a selling point, since there is no rich owner to please. This suits an educated, liberal audience that wants to act on its values. The method is commercial as well, because each regular payment makes the paper less dependent on adverts.</p>
+</div>
+
+<h2>6. Media language and representation</h2>
+
+<p>Look at each front page as a set of choices.</p>
+
+<table>
+    <tr><th>Feature</th><th>Daily Mail</th><th>The Guardian</th></tr>
+    <tr><td><strong>Headline</strong></td><td>Large capitals, emotion, questions, puns</td><td>Sentence case, more neutral in tone, but still selective</td></tr>
+    <tr><td><strong>Images</strong></td><td>Celebrity, royal family, strong faces</td><td>Documentary style, symbolic or ironic images</td></tr>
+    <tr><td><strong>Layout</strong></td><td>One splash, big type, offers</td><td>Several stories, clear columns, blue and other colour accents</td></tr>
+</table>
+
+<ul>
+    <li><strong>Barthes:</strong> capitals, colours and faces connote anger, pride or danger. Repeated ideas such as "hard-working families" become <strong>myths</strong>.</li>
+    <li><strong>Lévi-Strauss:</strong> look for "us" and "them": taxpayers and migrants, people and elites, workers and bosses.</li>
+    <li><strong>Hall:</strong> who is given a name and a voice? Who is only a number?</li>
+    <li><strong>van Zoonen and hooks:</strong> are women described by looks or family?</li>
+    <li><strong>Gilroy:</strong> is there nostalgia for a lost Britain?</li>
+</ul>
+
+<h3>Contexts</h3>
+
+<p>The <strong>political</strong> context is the most direct: elections, party leaders, taxes, wars. The <strong>social and cultural</strong> contexts include migration, gender and royal events. The same event can be a "victory" in one paper and a "crisis" in the other.</p>
+
+<div class="exam-tip">For OCR, practise with two front pages from the same day. Compare the lead story, the image and the words.</div>
+
+<h2>7. Evaluating theories</h2>
+
+<table>
+    <tr><th>Theory</th><th>Works well for</th><th>Less useful for</th></tr>
+    <tr><td><strong>Curran and Seaton</strong></td><td>The Mail's family ownership and political power</td><td>The Guardian's trust. It also underplays readers' choice</td></tr>
+    <tr><td><strong>Hesmondhalgh</strong></td><td>Digital growth and brand extension</td><td>Political aims</td></tr>
+    <tr><td><strong>Shirky</strong></td><td>Comments and sharing</td><td>Professional control of the news</td></tr>
+    <tr><td><strong>Hall (reception)</strong></td><td>Different political readings</td><td>It assumes one clear message</td></tr>
+</table>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that newspapers must be neutral.</li>
+    <li>Saying that the Scott Trust makes The Guardian free from money worries.</li>
+    <li>Describing readers with insults or stereotypes. Use evidence and careful words.</li>
+    <li>Using print and online as if they had the same audience.</li>
+</ul>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you explain two differences in ownership and why they matter?</li>
+    <li>Can you explain how each paper earns money online?</li>
+    <li>Can you give one way in which each paper builds an identity for its readers?</li>
+</ul>
+
+</div>
+</body>
+</html>

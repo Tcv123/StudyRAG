@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.2 — Music Video: Old Town Road and Ghost Town</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #be185d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9d174d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fce7f3; }
+        h3 { font-size: 1.15rem; color: #831843; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fdf2f8; border-left: 4px solid #be185d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Music Video: Old Town Road and Ghost Town</h1>
+<p class="spec-ref">AQA A-level Media Studies (7572) &mdash; Media One Section A</p>
+
+<h2>What this topic covers</h2>
+
+<p>These are your two <strong>music video</strong> products for Media One, Section A. You study <strong>media language</strong> and <strong>representation</strong>, together with context.</p>
+
+<table>
+    <tr><th></th><th>Old Town Road (official film)</th><th>Ghost Town</th></tr>
+    <tr><td><strong>Artist</strong></td><td>Lil Nas X featuring Billy Ray Cyrus</td><td>The Specials</td></tr>
+    <tr><td><strong>Year</strong></td><td>2019</td><td>1981</td></tr>
+    <tr><td><strong>Director</strong></td><td>Calmatic</td><td>Barney Bubbles</td></tr>
+    <tr><td><strong>Music</strong></td><td>Country and hip-hop</td><td>Ska with reggae and jazz influences</td></tr>
+    <tr><td><strong>Main issues</strong></td><td>Race, genre, identity</td><td>Unemployment, decay, racial tension</td></tr>
+</table>
+
+<h2>1. Old Town Road: narrative</h2>
+
+<ol>
+    <li><strong>1889:</strong> Lil Nas X and Billy Ray Cyrus ride away from a posse with a bag of gold. The comedian <strong>Chris Rock</strong> plays one of the lawmen.</li>
+    <li>They shelter near a farm. The owner shoots at the stranger, who escapes down a <strong>tunnel</strong>.</li>
+    <li>He comes out in a <strong>modern neighbourhood</strong>. People stare at the man on the horse.</li>
+    <li>He <strong>races</strong> a car on his horse and wins money, then buys a bright, decorated cowboy suit.</li>
+    <li>He and Cyrus walk into a <strong>bingo hall</strong>. The older audience is unsure at first, then starts to dance.</li>
+</ol>
+
+<p>It follows a classic western pattern: a stranger arrives, proves himself and is accepted.</p>
+
+<h2>2. Old Town Road: media language</h2>
+
+<ul>
+    <li><strong>Genre:</strong> hats, horses, wide landscapes, a chase. Neale's <strong>repetition</strong> is clear, and the modern street and trap beat give <strong>difference</strong>.</li>
+    <li><strong>Intertextuality:</strong> western films, rhinestone country stars and video games. An early online version of the song used clips from the game <strong>Red Dead Redemption 2</strong>.</li>
+    <li><strong>Postmodern style:</strong> two periods are mixed. This West is copied from films, not from history, so Baudrillard's <strong>simulacrum</strong> is useful.</li>
+    <li><strong>Humour:</strong> the surprise of a cowboy in a city street.</li>
+</ul>
+
+<h2>3. Old Town Road: representation and context</h2>
+
+<p>In reality, a good many cowboys were Black. Historians often suggest about one in four. Hollywood mostly left them out. A Black hero in a western therefore <strong>contests</strong> a familiar image (Hall).</p>
+
+<p>In March 2019, <strong>Billboard</strong> removed the song from its <strong>country</strong> chart, saying that it didn't have enough elements of today's country music. Many people asked whether the artist's <strong>race</strong> was the real reason. The version with Billy Ray Cyrus, a white country star, was partly an answer.</p>
+
+<ul>
+    <li><strong>Gilroy:</strong> culture is mixed. Country music itself has African American roots. The banjo came from Africa.</li>
+    <li><strong>Butler:</strong> the cowboy is a performance of masculinity. In a sparkling suit, it becomes playful. Lil Nas X came out as gay in the summer of 2019.</li>
+    <li><strong>Double consciousness:</strong> the farmer sees only a threat in him.</li>
+</ul>
+
+<div class="exam-tip">The key idea is <strong>who gets to belong</strong> in a genre, a history and a nation.</div>
+
+<h2>4. Ghost Town: media language</h2>
+
+<ul>
+    <li>The band drives through <strong>empty London streets</strong> in an old Vauxhall Cresta. The camera was fixed to the car, so we feel that we're travelling with them.</li>
+    <li><strong>Lighting</strong> is low, with faces in shadow or lit from below, as in a horror film.</li>
+    <li><strong>Sound:</strong> a slow beat, eerie voices and a wind effect. A sudden wild section comes in the middle of the drive.</li>
+    <li><strong>Setting:</strong> the East End, tunnels and the financial district. The buildings are huge and nobody is there.</li>
+    <li><strong>Ending:</strong> the band stands by the Thames at low tide, throwing stones. There is no solution.</li>
+</ul>
+
+<p>There's hardly any story. <strong>Todorov's</strong> model fits badly, because the disruption has already happened. The drifting car is the message: nobody knows where they're going.</p>
+
+<h2>5. Ghost Town: representation and context</h2>
+
+<ul>
+    <li><strong>Economy:</strong> Britain was in recession, and unemployment was passing 2.5 million in 1981. Factories closed, and city centres suffered.</li>
+    <li><strong>Politics:</strong> Margaret Thatcher's government believed in free markets and lower public spending.</li>
+    <li><strong>Riots:</strong> there was unrest in Brixton in April 1981. In July, when the song was number one, it spread to Toxteth, Handsworth, Moss Side and other places. Causes included unemployment, poor housing and anger at policing, above all the treatment of young Black people.</li>
+    <li><strong>2 Tone:</strong> the record label of Jerry Dammers. Black and white musicians played together and opposed racism, at a time when the National Front was active.</li>
+</ul>
+
+<p>The video represents <strong>young men</strong> as bored, trapped and ignored. The mixed band represents <strong>unity</strong>, and Gilroy would hear the Jamaican and British sources in the music.</p>
+
+<h2>6. Comparing the two</h2>
+
+<table>
+    <tr><th></th><th>Old Town Road</th><th>Ghost Town</th></tr>
+    <tr><td><strong>Journey</strong></td><td>Towards success and acceptance</td><td>Round in circles</td></tr>
+    <tr><td><strong>Mood</strong></td><td>Comic, confident</td><td>Bleak, uneasy</td></tr>
+    <tr><td><strong>Use of genre</strong></td><td>Western, openly copied</td><td>Horror codes for a real crisis</td></tr>
+    <tr><td><strong>View of society</strong></td><td>Prejudice can be charmed away</td><td>Society has failed the young</td></tr>
+    <tr><td><strong>Race</strong></td><td>One hero enters a white tradition</td><td>A multiracial group shares one car</td></tr>
+    <tr><td><strong>Shared</strong></td><td>Mixed music, outsiders, a vehicle or horse moving through an unfriendly place</td><td>The same</td></tr>
+</table>
+
+<div class="answer">
+    <p>Both videos use a journey to show outsiders. Lil Nas X rides into places in which he isn't expected, and each scene ends with him winning. The Specials drive through a city in which nobody is left to watch them. The first treats exclusion with comedy, but the second offers no escape, and this reflects the recession of 1981.</p>
+</div>
+
+<h2>7. Evaluating theories with these products</h2>
+
+<table>
+    <tr><th>Theory</th><th>Old Town Road</th><th>Ghost Town</th></tr>
+    <tr><td><strong>Neale</strong></td><td>Excellent: a hybrid</td><td>Some use: ska and horror</td></tr>
+    <tr><td><strong>Baudrillard</strong></td><td>Strong</td><td>Weak: it points to a real crisis</td></tr>
+    <tr><td><strong>Gilroy</strong></td><td>Strong</td><td>Strong</td></tr>
+    <tr><td><strong>van Zoonen</strong></td><td>Useful for asking where the women are</td><td>The same question</td></tr>
+</table>
+
+<div class="exam-tip">In both videos women have small roles or none. Absence is worth a sentence.</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Retelling the story of Old Town Road for a page.</li>
+    <li>Giving general facts about the 1980s without a link to an image or sound.</li>
+    <li>Saying that Ghost Town was written <strong>about</strong> the July riots. It was released before them, and then seemed to describe them.</li>
+</ul>
+
+<h2>9. Quick check</h2>
+
+<ul>
+    <li>Can you give five western conventions in Old Town Road and one change to each?</li>
+    <li>Can you explain how three images in Ghost Town link with 1981?</li>
+    <li>Can you compare how the two videos represent race?</li>
+</ul>
+
+</div>
+</body>
+</html>
