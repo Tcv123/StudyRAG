@@ -20,7 +20,7 @@ module.exports = {
     [/Paper 2 asks about the UK for all three resources, then you answer[^<]*/g, 'Be ready to describe supply and demand in the UK for each resource, and to say why they do not match.'],
     [/, before studying coasts \(4A\) and rivers \(4B\) in detail/g, ''], [/Edexcel B Topic 7 asks you/g, 'You need'], [/(Edexcel|OCR)( B)? (asks|expects) you to/g, 'You need to'],
     [/ Understanding that difference is the point of this part of the specification\./g, ''],
-    [/^Section [A-D] — [^\n]*\n+/, ''],
+    [/^Section [A-D] — (?:(?!Fig)[^\n])*\n+|^Section [A-D] — Fieldwork\. (?=Fig)/, ''],
     [/an LIDC\/EDC/g, 'an LIDC or EDC'], [/\bNEEs\b/g, 'EDCs'], [/\bNEE\b/g, 'EDC'], [/\ban NIC\b/g, 'an EDC'], [/\bNICs\b/g, 'EDCs'],
     [/\bHICs\b/g, 'ACs'], [/\bLICs\b/g, 'LIDCs'], [/\bHIC\b/g, 'AC'], [/\bLIC\b/g, 'LIDC'],
     [/\ba developed country/g, 'an advanced country'], [/\bA developed country/g, 'An advanced country'], [/\bdeveloped countr(y|ies)/g, 'advanced countr$1'], [/\bDeveloped countr(y|ies)/g, 'Advanced countr$1'],

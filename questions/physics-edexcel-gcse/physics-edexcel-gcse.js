@@ -688,7 +688,7 @@ const PHYSICS_EDEXCEL_GCSE_QUESTIONS = {
       { q: 'A gas has pressure 100 kPa and volume 0.5 m³. At constant temperature it is compressed to 0.25 m³. New pressure =', options: ['200 kPa','400 kPa','50 kPa','100 kPa'], answer: 0, explanation: 'Boyle\'s law: P₁V₁ = P₂V₂ → P₂ = 100×0.5/0.25 = 200 kPa.' },
       { q: 'Sublimation is…', options: ['solid to liquid','solid directly to gas','liquid to gas','gas directly to solid (deposition)'], answer: 1 },
       { q: 'Condensation is…', options: ['liquid to gas','solid to gas','gas to liquid','liquid to solid'], answer: 2 },
-      { q: 'Latent heat of vaporisation is usually…', options: ['less than','always equal','undefined','greater than latent heat of fusion'], answer: 3 },
+      { q: 'Latent heat of vaporisation is usually…', options: ['less than latent heat of fusion','equal to latent heat of fusion','half of latent heat of fusion','greater than latent heat of fusion'], answer: 3 },
       { q: 'Temperature in Kelvin = temperature in °C +', options: ['273','373','0','100'], answer: 0 },
       { q: '25 °C in kelvin =', options: ['273 K','298 K','25 K','248 K'], answer: 1 },
       { q: 'Doubling the absolute (K) temperature of a fixed-volume gas gives…', options: ['same pressure','four times pressure','double pressure','half pressure'], answer: 2 },

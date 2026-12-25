@@ -2398,7 +2398,7 @@ const GEOGRAPHY_EDEXCEL_A_GCSE_PRACTICE = {
     "markScheme": "0.4 m/s (1).\n(Mean time = 75.0 ÷ 3 = 25.0 s; 10 ÷ 25.0 = 0.4.) Accept 0.40."
    },
    {
-    "q": "Using Figure 14, identify the site at which river width does not fit the general trend.",
+    "q": "Figure 14 (data written for this practice question): river data from six sites along a river in the Lake District. Distance downstream (km): 0.5, 1.5, 2.5, 3.5, 4.5, 5.5. Width (m): 1.2, 1.9, 2.4, 2.2, 3.6, 4.1.\n\nUsing Figure 14, identify the site at which river width does not fit the general trend.",
     "marks": 1,
     "command": "Identify",
     "markScheme": "Site 4 / 3.5 km downstream (width 2.2 m is narrower than at site 3) (1 mark)."

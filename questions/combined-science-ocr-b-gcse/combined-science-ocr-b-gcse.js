@@ -931,7 +931,7 @@ const COMBINED_SCIENCE_OCR_B_GCSE_QUESTIONS = {
     "options": [
      "Air pollution alone is responsible, since smoking rates and cancer are unrelated",
      "Smoking does not cause lung cancer",
-     "Smoking causes lung cancer &mdash; effects appear after long exposure",
+     "Smoking causes lung cancer — effects appear after long exposure",
      "Lung cancer causes smoking"
     ],
     "answer": 2

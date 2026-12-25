@@ -2898,13 +2898,7 @@ const GEOGRAPHY_EDUQAS_A_GCSE_PRACTICE = {
     "markScheme": "0.4 m/s (1).\n(Mean time = 75.0 ÷ 3 = 25.0 s; 10 ÷ 25.0 = 0.4.) Accept 0.40."
    },
    {
-    "q": "Using Figure 14, identify the site at which river width does not fit the general trend.",
-    "marks": 1,
-    "command": "Identify",
-    "markScheme": "Site 4 / 3.5 km downstream (width 2.2 m is narrower than at site 3) (1 mark)."
-   },
-   {
-    "q": "Using Figure 14, identify the site at which river width does not fit the general trend.",
+    "q": "Figure 14 (data written for this practice question): river data from six sites along a river in the Lake District. Distance downstream (km): 0.5, 1.5, 2.5, 3.5, 4.5, 5.5. Width (m): 1.2, 1.9, 2.4, 2.2, 3.6, 4.1.\n\nUsing Figure 14, identify the site at which river width does not fit the general trend.",
     "marks": 1,
     "command": "Identify",
     "markScheme": "Site 4 / 3.5 km downstream (width 2.2 m is narrower than at site 3) (1 mark)."
@@ -2938,12 +2932,6 @@ const GEOGRAPHY_EDUQAS_A_GCSE_PRACTICE = {
     "marks": 2,
     "command": "Explain",
     "markScheme": "1 mark for a reason why it was suitable, +1 for development, e.g.:\n• It could be answered using measurable data such as width, depth and velocity (1), which allowed results to be compared with the Bradshaw model (1).\n• The river was close to school and shallow enough to be safe (1), so data could be collected at several sites in one day (1).\nThe enquiry question itself is not credited on its own."
-   },
-   {
-    "q": "Suggest one limitation of the method you used to collect primary data in your human geography enquiry.",
-    "marks": 2,
-    "command": "Suggest",
-    "markScheme": "1 mark for a simple point; 2 marks for a developed point linked to the method used.\n• Pedestrian counts were taken for only 5 minutes at each site (1), so a short-term event such as a bus arriving could make the count unrepresentative (1).\n• Questionnaires were completed only by people willing to stop (1), so the sample may be biased, e.g. towards older people (1).\n• Environmental quality scores are subjective (1), so different students might give the same site different scores (1).\n• Data were collected on one weekday (1), so they may not reflect weekends or other seasons (1)."
    },
    {
     "q": "Suggest one limitation of the method you used to collect primary data in your human geography enquiry.",

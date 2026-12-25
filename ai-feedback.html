@@ -663,16 +663,24 @@
     const topics = topicsForSelected() || [];
     const topic = topics.find(t => t.name === state.topic);
     const topicId = topic?.id;
+    // Written answers only: the marker cannot see a drawing, and a one-word
+    // answer is not worth a marking. The mark scheme is what it marks against.
+    const markable = list => list
+      .filter(q => !q.diagram && q.marks >= 3)
+      .map(q => ({ ...q, modelAnswer: q.modelAnswer || q.marks_scheme || q.markScheme || '' }));
+    const usesEssayBank = (window.levelLookup(window.AI_FEEDBACK_BUNDLE_MAP || {}, subjectKey) || [])
+      .some(src => /-ai-feedback\.js$/.test(src));
     let aiQs = isPro && window.getAiFeedbackTopicQuestions
       ? window.getAiFeedbackTopicQuestions(subjectKey, topicId)
       : [];
-    if (!aiQs.length) {
+    // Courses without an essay bank of their own use their written diagnostic
+    // questions, with the practice questions after them for variety.
+    if (!usesEssayBank || !aiQs.length) {
+      aiQs = markable(aiQs);
       try { await window.loadPracticeBundle(subjectKey); } catch (e) { console.warn('Practice bundle load failed:', e); }
-      // Written answers only: the marker cannot see a drawing, and a one-word
-      // answer is not worth a marking. The mark scheme is what it marks against.
-      aiQs = window.getPracticeTopicQuestions(subjectKey, topicId)
-        .filter(q => !q.diagram && q.marks >= 3)
-        .map(q => ({ ...q, modelAnswer: q.modelAnswer || q.markScheme || '' }));
+      const seen = new Set(aiQs.map(q => String(q.q).trim()));
+      aiQs = aiQs.concat(markable(window.getPracticeTopicQuestions(subjectKey, topicId))
+        .filter(q => !seen.has(String(q.q).trim())));
     }
     topicQuestions = bankQuestionsWithMaterial(aiQs, subjectKey, topicId);
   }

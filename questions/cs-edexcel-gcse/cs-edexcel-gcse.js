@@ -5315,7 +5315,7 @@ const CS_EDEXCEL_GCSE_QUESTIONS = {
      "It always returns 4, because casting rounds to the nearest integer",
      "It always returns 3.9, because casting keeps the decimal part",
      "It always returns \"3\", because casting gives a string as its result",
-     "Depends on language &mdash; many languages error on non-integer text"
+     "Depends on language — many languages error on non-integer text"
     ],
     "answer": 3
    }

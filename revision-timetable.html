@@ -600,6 +600,7 @@ function patchSupabaseForDemo() {
     select: () => fakeChain(rows),
     eq: () => fakeChain(rows),
     single: () => Promise.resolve({ data: rows[0] || null, error: null }),
+    maybeSingle: () => Promise.resolve({ data: rows[0] || null, error: null }),
     then: (cb) => cb({ data: rows, error: null }),
   });
   supabaseClient.from = () => ({

@@ -2515,7 +2515,7 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "options": [
      "Air pollution alone is responsible, since smoking rates and cancer are unrelated",
      "Smoking does not cause lung cancer",
-     "Smoking causes lung cancer &mdash; effects appear after long exposure",
+     "Smoking causes lung cancer — effects appear after long exposure",
      "Lung cancer causes smoking"
     ],
     "answer": 2
@@ -2534,7 +2534,7 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "A farmer finds trees with dark bark lesions and crown dieback spreading mainly from the downwind edge of the wood. The best diagnosis is:",
     "options": [
      "Malaria",
-     "Chalara ash dieback &mdash; windborne fungal spores",
+     "Chalara ash dieback — windborne fungal spores",
      "Stomach ulcer",
      "Cholera bacteria carried through contaminated groundwater in the wood"
     ],
@@ -14266,9 +14266,9 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "Latent heat of vaporisation is usually…",
     "options": [
-     "less than",
-     "always equal",
-     "undefined",
+     "less than latent heat of fusion",
+     "equal to latent heat of fusion",
+     "half of latent heat of fusion",
      "greater than latent heat of fusion"
     ],
     "answer": 3

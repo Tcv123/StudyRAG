@@ -20,7 +20,7 @@ module.exports = {
     [/an Advanced Country \(Australia\)/g, 'a developed country (Australia)'], [/an LIDC\/EDC/g, 'an emerging country'], [/\bNEEs\b/g, 'emerging countries'], [/\ban NEE\b/g, 'an emerging country'], [/\bNEE\b/g, 'emerging country'],
     [/Paper 2 asks about the UK for all three resources, then you answer[^<]*/g, 'Be ready to describe supply and demand in the UK for each resource, and to say why they do not match.'],
     [/Component 3 questions often ask/g, 'Questions often ask'],
-    [/^Section [A-D] — [^\n]*\n+/, ''],
+    [/^Section [A-D] — (?:(?!Fig)[^\n])*\n+|^Section [A-D] — Fieldwork\. (?=Fig)/, ''],
     [/an advanced country \(AC\)/g, 'a developed country'], [/\bACs\b/g, 'developed countries'], [/\bHICs\b/g, 'developed countries'], [/\bLICs\b/g, 'developing countries'],
     [/\ban HIC\b/g, 'a developed country'], [/\ban LIC\b/g, 'a developing country'], [/\bHIC\b/g, 'developed country'], [/\bLIC\b/g, 'developing country'],
   ],

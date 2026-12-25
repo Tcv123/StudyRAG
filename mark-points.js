@@ -19,6 +19,11 @@
   const LEVELS = /\blevel guide\b|\blevel [1-5]\b|\bindicative content\b|\bband [1-6]\b|\blevels? of response\b/i;
   const PREFIX = /^[\s•\-–*]*(?:\([a-z]+\)\s*)*(?:\(?([MABCEG])([1-9])\b\)?|(\d) marks?\s*(?::|for\b|-|–))/;
 
+  // A "(3)" that belongs to the maths, not a mark: inside \( … \), or the
+  // bracket of a function such as f(3), P(2) or ln(5).
+  const inMaths = (line, at) => line.lastIndexOf('\\(', at - 1) > line.lastIndexOf('\\)', at - 1) || line[at - 1] === '\\';
+  const FUNCTION = /(?:(?:^|[^A-Za-z])(?:[A-Za-z]|ln|log|sin|cos|tan|gcd|mod)|[′'⁻¹²³ₙ₀-₉])$/;
+
   // Splits a line after every "(1)" or "✓", so each earns its own box.
   function explicitParts(line) {
     const parts = [];
@@ -26,6 +31,7 @@
     const re = /\((\d)(?: marks?)?\)|\[(\d)(?: marks?)?\]|✓+/g;
     let m;
     while ((m = re.exec(line))) {
+      if (m[0][0] !== '✓' && (inMaths(line, m.index) || (m[1] && !/mark/.test(m[0]) && FUNCTION.test(line.slice(0, m.index))))) continue;
       parts.push({ text: line.slice(from, re.lastIndex), marks: m[0][0] === '✓' ? m[0].length : Number(m[1] || m[2]) });
       from = re.lastIndex;
     }

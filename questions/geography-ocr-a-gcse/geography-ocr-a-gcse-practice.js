@@ -2022,7 +2022,7 @@ const GEOGRAPHY_OCR_A_GCSE_PRACTICE = {
     "markScheme": "0.4 m/s (1).\n(Mean time = 75.0 ÷ 3 = 25.0 s; 10 ÷ 25.0 = 0.4.) Accept 0.40."
    },
    {
-    "q": "Using Figure 14, identify the site at which river width does not fit the general trend.",
+    "q": "Figure 14 (data written for this practice question): river data from six sites along a river in the Lake District. Distance downstream (km): 0.5, 1.5, 2.5, 3.5, 4.5, 5.5. Width (m): 1.2, 1.9, 2.4, 2.2, 3.6, 4.1.\n\nUsing Figure 14, identify the site at which river width does not fit the general trend.",
     "marks": 1,
     "command": "Identify",
     "markScheme": "Site 4 / 3.5 km downstream (width 2.2 m is narrower than at site 3) (1 mark)."
@@ -2058,12 +2058,6 @@ const GEOGRAPHY_OCR_A_GCSE_PRACTICE = {
     "markScheme": "1 mark for a simple point; 2 marks for a developed point linked to the method used.\n• Pedestrian counts were taken for only 5 minutes at each site (1), so a short-term event such as a bus arriving could make the count unrepresentative (1).\n• Questionnaires were completed only by people willing to stop (1), so the sample may be biased, e.g. towards older people (1).\n• Environmental quality scores are subjective (1), so different students might give the same site different scores (1).\n• Data were collected on one weekday (1), so they may not reflect weekends or other seasons (1)."
    },
    {
-    "q": "Suggest one limitation of the method you used to collect primary data in your human geography enquiry.",
-    "marks": 2,
-    "command": "Suggest",
-    "markScheme": "1 mark for a simple point; 2 marks for a developed point linked to the method used.\n• Pedestrian counts were taken for only 5 minutes at each site (1), so a short-term event such as a bus arriving could make the count unrepresentative (1).\n• Questionnaires were completed only by people willing to stop (1), so the sample may be biased, e.g. towards older people (1).\n• Environmental quality scores are subjective (1), so different students might give the same site different scores (1).\n• Data were collected on one weekday (1), so they may not reflect weekends or other seasons (1)."
-   },
-   {
     "q": "Calculate the discharge of the river at site 6. Give your answer in m³/s to two decimal places. Show your working.",
     "marks": 2,
     "command": "Calculate",
@@ -2082,7 +2076,7 @@ const GEOGRAPHY_OCR_A_GCSE_PRACTICE = {
     "markScheme": "1 mark for both quartiles correctly identified: lower quartile = 25 (3rd value), upper quartile = 45 (9th value) (1)\n1 mark for answer: 45 − 25 = 20 mm (1)"
    },
    {
-    "q": "Draw a scatter graph of mean depth against distance downstream and add a line of best fit.",
+    "q": "Figure 14 (data written for this practice question): river data from six sites along a river in the Lake District. Distance downstream (km): 0.5, 1.5, 2.5, 3.5, 4.5, 5.5. Mean depth (cm): 8, 12, 15, 21, 19, 27.\n\nDraw a scatter graph of mean depth against distance downstream and add a line of best fit.",
     "marks": 2,
     "command": "Draw",
     "diagram": true,
@@ -2119,12 +2113,6 @@ const GEOGRAPHY_OCR_A_GCSE_PRACTICE = {
     "markScheme": "Level 3 (Detailed) 5–6 marks: Detailed evaluation of strengths and weaknesses across sampling, data collection, safety and presentation, with well-justified improvements and an overall judgement.\nLevel 2 (Clear) 3–4 marks: Clear identification of strengths and weaknesses with some improvements.\nLevel 1 (Basic) 1–2 marks: Basic comments on the plan.\n0 marks: No relevant content.\nIndicative content:\n• Strengths: a transect from the strandline inland matches the expected succession; quadrats and percentage cover are suitable methods; recording species allows diversity to be compared.\n• Weaknesses: choosing quadrats where vegetation 'looks interesting' is biased – use systematic sampling (e.g. every 10 m) or stratified sampling by dune zone; no measurement of other variables (e.g. soil pH, wind speed, sand depth) to help explain changes; single transect and one afternoon limit reliability; working alone is unsafe and makes recording harder; percentage cover estimates are subjective.\n• Presentation: pie charts for each quadrat make change inland hard to see – a kite diagram or line graph against distance would be better.\n• Also consider permission/trampling of a protected habitat."
    },
    {
-    "q": "Evaluate the effectiveness of your primary data collection methods in your human geography enquiry.",
-    "marks": 6,
-    "command": "Evaluate",
-    "markScheme": "Level 3 (Detailed) 5–6 marks: Detailed evaluation of named methods, with strengths and limitations explained in the context of the enquiry and a judgement on how effective the methods were in answering the question.\nLevel 2 (Clear) 3–4 marks: Clear discussion of strengths and/or limitations of methods used, with some reference to the enquiry.\nLevel 1 (Basic) 1–2 marks: Basic description of methods with little evaluation.\n0 marks: No relevant content.\nIndicative content:\n• Methods may include questionnaires, pedestrian or traffic counts, land-use mapping, environmental quality surveys, photographs, interviews.\n• Strengths: e.g. counts gave quantitative data that could be compared between sites; questionnaires gave views on the issue; field sketches/photos recorded evidence.\n• Limitations: sample size, timing and sampling strategy; subjectivity of EQS scores; group members recording differently; weather affecting counts.\n• Judgement on whether the data were accurate, reliable and enough to reach a valid conclusion, with suggested improvements."
-   },
-   {
     "q": "'The most important stage of a geographical enquiry is choosing a suitable question and location.' Using your physical geography enquiry, to what extent do you agree with this statement? [9 marks]",
     "marks": 9,
     "command": "To what extent",
@@ -2148,7 +2136,7 @@ const GEOGRAPHY_OCR_A_GCSE_PRACTICE = {
     "markScheme": "0.4 m/s (1).\n(Mean time = 75.0 ÷ 3 = 25.0 s; 10 ÷ 25.0 = 0.4.) Accept 0.40."
    },
    {
-    "q": "Using Figure 14, identify the site at which river width does not fit the general trend.",
+    "q": "Figure 14 (data written for this practice question): river data from six sites along a river in the Lake District. Distance downstream (km): 0.5, 1.5, 2.5, 3.5, 4.5, 5.5. Width (m): 1.2, 1.9, 2.4, 2.2, 3.6, 4.1.\n\nUsing Figure 14, identify the site at which river width does not fit the general trend.",
     "marks": 1,
     "command": "Identify",
     "markScheme": "Site 4 / 3.5 km downstream (width 2.2 m is narrower than at site 3) (1 mark)."

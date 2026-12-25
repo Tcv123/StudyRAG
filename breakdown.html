@@ -1840,7 +1840,9 @@ function renderPastPapersChecklist(subjects) {
     .map(subj => {
       const userBoards = userMap.get(subj.name);
       if (!userBoards) return null;
-      const boards = (subj.boards || [])
+      // GCSE and A-Level courses can share a board name (Geography OCR), so
+      // drop the other level's papers first, as past-papers.html does.
+      const boards = window.boardsForLevel(subj.boards)
         .filter(b => {
           const match = [...userBoards].some(ub => normBoard(ub, subj.name) === normBoard(b.board, subj.name));
           return match && Array.isArray(b.papers) && b.papers.length;
@@ -1884,8 +1886,8 @@ function renderPastPapersChecklist(subjects) {
       // Group papers by year, most recent first
       const MONTH_RANK = { 'June':3, 'Autumn':2, 'November':1, 'October':1, 'May':2 };
       const sortedPapers = [...board.papers].sort((a, b) => {
-        const yr = s => { const m = (s.year||'').match(/(\d{4})/); return m ? parseInt(m[1]) : 0; };
-        const mo = s => { const m = (s.year||'').match(/June|Autumn|November|October|May/); return m ? (MONTH_RANK[m[0]]||0) : 0; };
+        const yr = s => { const m = String(s.year||'').match(/(\d{4})/); return m ? parseInt(m[1]) : 0; };
+        const mo = s => { const m = String(s.year||'').match(/June|Autumn|November|October|May/); return m ? (MONTH_RANK[m[0]]||0) : 0; };
         return (yr(b) - yr(a)) || (mo(b) - mo(a));
       });
       const yearOrder = [];

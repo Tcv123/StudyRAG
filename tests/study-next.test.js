@@ -109,6 +109,8 @@ function load(files, level) {
   check('A0 earns nothing', parse('M1 a\nA0 b', 2) === null);
   check('one plain point per mark', boxes('Speech marks\nCapital letter', 2) === '1,1');
   check('plain points that do not match the total are not guessed', parse('one\ntwo\nthree', 2) === null);
+  check('a bracket in the maths is not a mark', boxes('M1: \\(V(0) = 50\\), \\(V(3) = 77\\)\nA1: \\(\\tfrac12(3)(2) = 3\\)', 2) === '1,1');
+  check('O(1) is not a mark', boxes('O(1), O(log n), O(n) (2)', 2) === '2');
   check('levels are never split', parse('Level 1 (1 mark): x (1)\nLevel 2: y (1)', 2) === null);
   check('marks that do not reach the total are not trusted', parse('one (1)\ntwo', 3) === null);
   check('levels', levelFor(3, 3) === 'full' && levelFor(1, 3) === 'partial' && levelFor(0, 3) === 'miss');

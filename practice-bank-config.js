@@ -712,7 +712,10 @@
     const files = lvLookup(AI_FEEDBACK_BUNDLE_MAP, subjectKey);
     if (!files) return Promise.resolve();
     _aiBundlePromises[subjectKey] = files.reduce(
-      (chain, src) => chain.then(() => window.loadProScript(src)), // Pro-only: served from /pro/
+      // Only the *-ai-feedback.js banks are Pro files served from /pro/ (see
+      // PRO_FILES in scripts/build-cloudflare.js). Most courses use their
+      // *-written.js bank, which the diagnostics load too, so it is public.
+      (chain, src) => chain.then(() => /-ai-feedback\.js$/.test(src) ? window.loadProScript(src) : loadScriptOnce(src)),
       Promise.resolve()
     ).catch(err => { delete _aiBundlePromises[subjectKey]; throw err; });
     return _aiBundlePromises[subjectKey];

@@ -18,7 +18,7 @@ module.exports = {
     [/AQA groups management into/g, 'Management can be grouped into'], [/, exactly the kind of study Component 3 assesses/g, ''],
     [/ This is the mechanism behind the damage described in 3\.2\./g, ''], [/ \((topic|see|Theme) \d\.\d\)| \(this topic\)/g, ''],
     [/, before studying coasts \(4A\) and rivers \(4B\) in detail/g, ''], [/(Edexcel|OCR|Eduqas)( B)? (asks|expects) you to/g, 'You need to'],
-    [/^Section [A-D] — [^\n]*\n+/, ''], [/OCR asks how an LIDC/g, 'You may be asked how a LIC'],
+    [/^Section [A-D] — (?:(?!Fig)[^\n])*\n+|^Section [A-D] — Fieldwork\. (?=Fig)/, ''], [/OCR asks how an LIDC/g, 'You may be asked how a LIC'],
     [/an LIDC\/EDC|an LIDC or EDC/g, 'a LIC or NIC'], [/\ban LIDC/g, 'a LIC'], [/\bLIDC(s?)\b/g, 'LIC$1'], [/\ban EDC\b/g, 'a NIC'], [/\bEDC(s?)\b/g, 'NIC$1'], [/\ban NEE\b/g, 'a NIC'], [/\bNEE(s?)\b/g, 'NIC$1'],
     [/\ban AC\b/g, 'an HIC'], [/\bAC(s?)\b(?!DC)/g, 'HIC$1'], [/\bTNC(s?)\b/g, 'MNC$1'], [/[Tt]ransnational corporation(s?)/g, 'multinational compan$1'], [/multinational compans\b/g, 'multinational companies'], [/multinational compan\b/g, 'multinational company'],
     [/\bemerging countr(y|ies)/g, 'newly industrialised countr$1'], [/\ban newly/g, 'a newly'],
