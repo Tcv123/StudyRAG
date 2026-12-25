@@ -202,6 +202,11 @@ module.exports = function language({ lang, board, code, topics, colours }) {
         '## Speaking: questions and model answers', '', 'Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.', '',
         ...ask.flatMap(a => [`### ${a[0]}`, `*${a[1]}*`, '', listen(a[2], 'Hear the answer'), '', `= ${a[2]}`, ''])].join('\n')}`;
     }
+    if (kind === 'grammar') {
+      const tr = cells(F, 'tr', 28, 2), inn = cells(F, 'in', 2, 2)[0];
+      md += `\n${['## Sentences that show the rules', '', 'Cover the first column and say each sentence before you look.', '', listen(tr.map(c => c[1]).join(' '), 'Hear the sentences'), '', `| ${NAME} | English |`, ...tr.map(([en, x]) => `| ${x} | ${en} |`), '',
+        '## Read, listen and translate', '', listen(inn[0], 'Hear this text'), '', `> ${inn[0]}`, '', `**In English:** ${inn[1]}`, ''].join('\n')}`;
+    }
     if (kind === 'work') md += `\n${['## Words for your essay', '', `| ${NAME} | English |`, ...cells(F, 'vocab', 16, 2).map(c => `| **${c[0]}** | ${c[1]} |`), '',
       '## Model paragraphs', '', ...cells(F, 'para', 4, 2).slice(0, 2).flatMap(c => [`**${c[0]}**`, '', `= ${c[1]}`, '']),
       '## Practice essay titles', '', ...cells(F, 'essays', 8, 3).map(e => `- ${e[0]} (${e[1]})`), '',

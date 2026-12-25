@@ -1,0 +1,198 @@
+# Exam skills: translation
+## green
+How many marks is each translation on Paper {1||1} worth? | {10||20} | {5||10} | {30||40} | {50||60}
+[A] Which translations do you do on Paper 1? | One into English and one into {NAME} | Two into English only | Two into {NAME} only | One into a third language
+[E] Where do you translate into {NAME}? | On Paper 2 | On Paper 1 | In the speaking exam | In your research project
+What does the examiner give credit for in a translation? | Each small section that is correct | The number of words that you write | How quickly you finish the passage | How original your ideas are
+How long is the passage for translation, roughly? | At least 100 words | About 20 words | About 500 words | A single sentence
+What should you do first with a passage? | Read all of it for the general meaning | Translate the first word straight away | Look for the longest word in the text | Count the number of full stops
+May you use a dictionary in the exam? | No | Yes, for ten minutes | Yes, but only an English one | Only if you ask the examiner
+What is a false friend? | A word that looks like an English word but means something else | A word that has the same meaning in both of the languages | A word that is never used in formal written language | A word that has been borrowed from Latin or Greek
+What is an idiom? | A phrase whose meaning is not the sum of its words | A verb that has no past tense in either language | A sentence that has no subject and no verb | A list of nouns that belong to the same topic
+Which is the best rule for tenses in translation? | Check what time each verb refers to | Put all the verbs into the present | Use the same tense all the way through | Leave the verbs until the very end
+What should you do with a word that you do not know? | Work it out from the context and write something | Leave a blank with a question mark | Copy it into English as it stands | Write three possible words side by side
+[fr] What does “actuellement” mean? | currently | actually | actively | accurately
+[es] What does “actualmente” mean? | currently | actually | actively | accurately
+[de] What does “aktuell” mean? | current | actual | active | accurate
+[fr] What does “une librairie” mean? | a bookshop | a library | freedom | a publisher
+[es] What does “una librería” mean? | a bookshop | a library | freedom | a publisher
+[de] What does “das Gymnasium” mean? | academic secondary school | sports hall | swimming pool | university building
+[fr] What does “assister à une réunion” mean? | to attend a meeting | to assist a meeting | to cancel a meeting | to assess a meeting
+[es] What does “asistir a una reunión” mean? | to attend a meeting | to assist a meeting | to cancel a meeting | to assess a meeting
+[de] What does “bekommen” mean? | to receive | to become | to welcome | to overcome
+[fr] What does “sensible” mean? | sensitive | sensible | sensational | senseless
+[es] What does “sensible” mean? | sensitive | sensible | sensational | senseless
+[de] What does “sensibel” mean? | sensitive | sensible | sensational | senseless
+[fr] What does “éventuellement” mean? | possibly | eventually | at every event | evenly
+[es] What does “eventualmente” usually mean? | possibly | finally | at every event | evenly
+[de] What does “eventuell” mean? | possibly | eventually | at every event | evenly
+[fr] Which is right for “I am hungry”? | J'ai faim. | Je suis faim. | Je fais faim. | Je suis affamé de.
+[es] Which is right for “I am hungry”? | Tengo hambre. | Soy hambre. | Estoy hambre. | Hago hambre.
+[de] Which is right for “I am hungry”? | Ich habe Hunger. | Ich bin Hunger. | Ich mache Hunger. | Ich werde Hunger.
+[fr] Which is right for “in 2020”? | en 2020 | dans 2020 | à 2020 | sur 2020
+[es] Which is right for “in 2020”? | en 2020 | dentro 2020 | a 2020 | por 2020
+[de] Which is right for “in 2020”, in careful written German? | 2020 | in 2020 | am 2020 | um 2020
+[fr] Which is right for “she is a doctor”? | Elle est médecin. | Elle est une médecin. | Elle est la médecin. | Elle a médecin.
+[es] Which is right for “she is a doctor”? | Es médica. | Está médica. | Es una médica de. | Tiene médica.
+[de] Which is right for “she is a doctor”? | Sie ist Ärztin. | Sie ist eine Arzt. | Sie wird die Arzt. | Sie ist Arztin.
+[fr] Which is right for “people say”? | on dit | gens dit | les gens dise | personne dit
+[es] Which is right for “people say”? | se dice | gente dicen | la gente dicen | personas dice
+[de] Which is right for “people say”? | man sagt | Leute sagt | man sagen | die Leute sagst
+Which English sentence sounds most natural? | Young people are increasingly worried about the future. | The young are each time more worried by the future. | The youths have more and more worry for the future. | The young people make themselves worries for the future.
+## amber
+[fr] What is the best English for “Il a beau travailler, il échoue”? | However hard he works, he fails. | He is handsome at work but he fails. | He has good work but he fails. | He works beautifully and then fails.
+[es] What is the best English for “Por mucho que trabaje, suspende”? | However hard he works, he fails. | For much work he suspends. | He works a lot because he fails. | He has too much work to fail.
+[de] What is the best English for “So fleißig er auch ist, er fällt durch”? | However hard he works, he fails. | He is so hard-working that he falls down. | He works hard and also falls. | So he is diligent and passes too.
+[fr] What is the best English for “Elle vient de partir”? | She has just left. | She is coming to leave. | She comes from leaving. | She is about to leave.
+[es] What is the best English for “Acaba de salir”? | She has just left. | She finishes leaving. | She ends up leaving. | She is about to leave.
+[de] What is the best English for “Sie ist gerade gegangen”? | She has just left. | She went straight on. | She is walking straight. | She is about to leave.
+[fr] What is the best English for “On lui a volé son vélo”? | His bike was stolen. | He stole a bike. | We flew on his bike. | His bike has flown away.
+[es] What is the best English for “Le robaron la bici”? | His bike was stolen. | He stole the bike. | They were robbed by bike. | He was robbing a bike.
+[de] What is the best English for “Ihm wurde das Rad gestohlen”? | His bike was stolen. | He stole the bike. | He will steal the bike. | He became a bike thief.
+[fr] What is the best English for “Il habite ici depuis deux ans”? | He has lived here for two years. | He lives here since two years. | He lived here two years ago. | He will live here for two years.
+[es] What is the best English for “Vive aquí desde hace dos años”? | He has lived here for two years. | He lives here since two years. | He lived here two years ago. | He will live here for two years.
+[de] What is the best English for “Er wohnt seit zwei Jahren hier”? | He has lived here for two years. | He lives here since two years. | He lived here two years ago. | He will live here for two years.
+[fr] What is the best English for “Le ministre aurait démissionné”? | The minister is reported to have resigned. | The minister would like to resign. | The minister should have resigned. | The minister will have resigned.
+[es] What is the best English for “El ministro habría dimitido, según la prensa”? | The minister is reported to have resigned. | The minister would like to resign. | The minister should have resigned. | The minister will have resigned.
+[de] What is the best English for “Der Minister soll zurückgetreten sein”? | The minister is said to have resigned. | The minister should resign now. | The minister must have resigned. | The minister wants to have resigned.
+[fr] What is the best English for “Elle s'est fait renvoyer”? | She got herself expelled. | She did the return. | She sent it back herself. | She made him leave.
+[es] What is the best English for “La gente se queja cada vez más”? | People complain more and more. | People complain each time again. | People complain once more. | People no longer complain.
+[de] What is the best English for “Er lässt sein Auto reparieren”? | He is having his car repaired. | He leaves his car to repair. | He lets his car go. | He is repairing his car.
+Why is a word-for-word translation often weak? | Word order and set phrases differ between languages | Word order and set phrases are the same everywhere | Dictionaries give only one meaning for each word | Examiners prefer a summary to a full translation
+What should you check after translating into English? | That it reads as if it had been written in English | That it has the same number of words as the source | That each sentence starts with the same word | That no word has more than three syllables
+What should you check first after translating into {NAME}? | Verb endings, genders and agreements | The length of the paragraphs | The style of your handwriting | The number of commas
+If a sentence in the source is very long, what may you do in English? | Split it, as long as nothing is lost | Leave out the part in the middle | Replace it with a short summary | Add a link to your own opinion
+“Government” is singular in {NAME}. What must match it? | The verb and any adjectives | The noun after the verb | The first word of the text | The date of the event
+What is the safest way to translate a name such as that of a French, Spanish or German newspaper? | Keep the name as it is | Find an English newspaper instead | Leave the name out | Translate each word of the name
+Why should you read your translation without looking at the source? | You notice phrases that do not make sense | You remember more facts about the topic | You can count the marks for each part | You have time to change the subject
+A passage uses “she” for the noun “society”. What should you write in English? | it | she | her | they
+Which mistake loses most in a translation into {NAME}? | A pattern of wrong verb endings all through | One missing accent in a long word | One word that is a little too formal | A full stop placed after a quotation mark
+How do you deal with “would” in “As a child, I would play outside”? | Use the past tense for habits | Use the conditional | Use the future | Use the command form
+How do you deal with “would” in “I would play if I had time”? | Use the conditional | Use the past tense for habits | Use the present | Use the pluperfect
+“The number of people who vote is falling.” Which word decides the verb “is falling”? | number | people | who | vote
+What do you do with “do” in “Do you like it?” when you translate into {NAME}? | Leave it out | Use the verb “to make” | Put it at the end | Use it twice
+What does “-ing” become in “Smoking is bad for you”? | A noun or an infinitive | A present participle | A past participle | A future tense
+## red
+Which English version is best for a text that says that a law “was welcomed with open arms by some and with raised fists by others”? | Some people welcomed the law warmly, while others were furious. | The law had open arms for some people and fists for others. | Some people opened their arms, and others hit the law hard. | The law was welcome, and people raised their arms and fists.
+[fr] Which translation of “Il n'est pas de liberté sans loi” is best? | There is no freedom without law. | He is not free without the law. | It is not freedom without a law. | He has no freedom from the law.
+[es] Which translation of “No hay libertad sin ley” is best? | There is no freedom without law. | He is not free without the law. | It is not freedom without a law. | He has no freedom from the law.
+[de] Which translation of “Ohne Gesetz gibt es keine Freiheit” is best? | There is no freedom without law. | Without law it gives no freedom. | He is not free without the law. | He has no freedom from the law.
+[fr] Which French is best for “I miss my friends”? | Mes amis me manquent. | Je manque mes amis. | Je manque à mes amis. | Mes amis manquent à moi-même eux.
+[es] Which Spanish is best for “I miss my friends”? | Echo de menos a mis amigos. | Pierdo mis amigos. | Falto a mis amigos. | Echo menos mis amigos a.
+[de] Which German is best for “I miss my friends”? | Ich vermisse meine Freunde. | Ich verpasse meine Freunde. | Ich fehle meinen Freunden. | Ich vermisse meinen Freunden.
+[fr] Which French is best for “She was not allowed to vote”? | Elle n'avait pas le droit de voter. | Elle n'était pas permise de voter. | Elle n'a pas été permis voter. | Elle ne laissait pas voter.
+[es] Which Spanish is best for “She was not allowed to vote”? | No le permitían votar. | No era permitida votar. | No estaba permitida a votar. | Ella no dejaba votar.
+[de] Which German is best for “She was not allowed to vote”? | Sie durfte nicht wählen. | Sie musste nicht wählen. | Sie war nicht erlaubt zu wählen. | Sie ließ nicht wählen.
+[fr] Which French is best for “the city he grew up in”? | la ville où il a grandi | la ville qu'il a grandi dans | la ville dont il a grandi | la ville que il grandissait
+[es] Which Spanish is best for “the city he grew up in”? | la ciudad en la que creció | la ciudad que creció en | la ciudad cual creció | la ciudad cuya creció
+[de] Which German is best for “the city he grew up in”? | die Stadt, in der er aufgewachsen ist | die Stadt, die er aufgewachsen ist in | die Stadt, in die er aufgewachsen ist | die Stadt, was er aufgewachsen hat
+[fr] Which French is best for “He made me laugh”? | Il m'a fait rire. | Il m'a rendu rire. | Il a me fait rire. | Il m'a fait riant.
+[es] Which Spanish is best for “He made me laugh”? | Me hizo reír. | Me hizo riendo. | Me volvió reír. | Hizo me reír.
+[de] Which German is best for “He made me laugh”? | Er hat mich zum Lachen gebracht. | Er hat mich lachen gemacht. | Er hat mir zu lachen gemacht. | Er brachte mich lachend.
+You can't remember the word for “nurse” in {NAME}. What is the best way out? | A short phrase, such as “a person who looks after the sick” | A blank space with the English word in brackets | The English word with an ending that sounds right | Another job, such as “teacher”, spelt correctly
+The source text is sarcastic. What should your translation do? | Keep the tone, so that the reader still hears the irony | Explain in brackets that the writer is not being serious | Make the statement neutral, so that it is easy to follow | Replace it with the opposite, so that the meaning is clear
+Which correction improves “He has 20 years and is searching a work since three months”? | He is 20 and has been looking for a job for three months. | He has 20 years and has searched a job for three months. | He is 20 years and is searching work since three months. | He was 20 and was looking for a job three months ago.
+Why do examiners divide a passage into short sections? | One mistake then costs you only the credit for that section | One mistake then removes all the credit for the passage | It allows you to choose which sections you will translate | It means that only the last section really has to be right
+## w-green
+4 | Give four steps for translating a passage well. | read the whole passage; work out who does what and when; translate phrase by phrase; read your version on its own and correct it
+4 | Name four things to check when you have translated into {NAME}. | verb endings and tenses; genders and articles; adjective or case endings; word order and accents or capital letters
+4 | Explain what a false friend is and give one example in {NAME}. | it looks like an English word; it has a different meaning; {NAME} example; the correct English for that example
+4 | What can you do when you do not know a word in the text? | look at the words around it; think of related words; decide whether it is a noun, verb or adjective; write a sensible guess and not a gap
+## w-amber
+4 | Explain why the tense in English is not always the tense in {NAME}. Use “I have lived here for two years”. | English uses the perfect tense; {NAME} uses the present; the action is still going on; correct {NAME} sentence
+4 | Explain how to translate the English passive into {NAME}. | {NAME} has a passive too; it often uses a sentence with “one” or “people” or a reflexive verb; example; check who or what the subject is
+4 | A student translates every word and the English sounds strange. What advice would you give? | think in phrases; change the order of words; choose the word that English speakers would use; read the result aloud in your head
+4 | Explain how to translate “-ing” forms from English into {NAME}. | “is working” is an ordinary present or past tense; “working hard” as a subject is an infinitive or a noun; “by working” needs its own structure; {NAME} example
+## w-red
+[fr] {10||20} | Translate the passage into French.\nMany people believe that machines will soon replace translators. My aunt, who has been doing this job for thirty years, is not worried. "A machine knows the words," she says, "but it does not know why they were chosen." Last year, she was asked to translate the letters of a young soldier. She had to stop several times because she was crying. If she had only looked for the right words, she would have missed what was not said. | Beaucoup de gens croient que des machines remplaceront bientôt les traducteurs. Ma tante, qui fait ce métier depuis trente ans, n'est pas inquiète. « Une machine connaît les mots, dit-elle, mais elle ne sait pas pourquoi on les a choisis. » L'année dernière, on lui a demandé de traduire les lettres d'un jeune soldat. Elle a dû s'arrêter plusieurs fois parce qu'elle pleurait. Si elle avait seulement cherché les mots justes, elle n'aurait pas vu ce qui n'était pas dit. @@ TOUT
+[es] {10||20} | Translate the passage into Spanish.\nMany people believe that machines will soon replace translators. My aunt, who has been doing this job for thirty years, is not worried. "A machine knows the words," she says, "but it does not know why they were chosen." Last year, she was asked to translate the letters of a young soldier. She had to stop several times because she was crying. If she had only looked for the right words, she would have missed what was not said. | Mucha gente cree que las máquinas pronto sustituirán a los traductores. Mi tía, que lleva treinta años haciendo este trabajo, no está preocupada. «Una máquina conoce las palabras», dice, «pero no sabe por qué se eligieron». El año pasado le pidieron que tradujera las cartas de un joven soldado. Tuvo que parar varias veces porque estaba llorando. Si solo hubiera buscado las palabras correctas, no habría visto lo que no se decía. @@ TOUT
+[de] {10||20} | Translate the passage into German.\nMany people believe that machines will soon replace translators. My aunt, who has been doing this job for thirty years, is not worried. "A machine knows the words," she says, "but it does not know why they were chosen." Last year, she was asked to translate the letters of a young soldier. She had to stop several times because she was crying. If she had only looked for the right words, she would have missed what was not said. | Viele Menschen glauben, dass Maschinen bald die Übersetzer ersetzen werden. Meine Tante, die diesen Beruf seit dreißig Jahren ausübt, macht sich keine Sorgen. „Eine Maschine kennt die Wörter“, sagt sie, „aber sie weiß nicht, warum sie gewählt wurden.“ Letztes Jahr wurde sie gebeten, die Briefe eines jungen Soldaten zu übersetzen. Sie musste mehrmals aufhören, weil sie weinte. Wenn sie nur nach den richtigen Wörtern gesucht hätte, hätte sie übersehen, was nicht gesagt wurde. @@ TOUT
+[fr] {10||20} | Translate the passage into English.\nTraduire, c'est accepter de perdre quelque chose. Il y a toujours un mot qui résiste, une plaisanterie qui ne fait plus rire, une chanson dont le rythme disparaît. Pourtant, sans ceux qui font ce travail discret, nous n'aurions jamais lu les romans russes ni les contes arabes. On oublie souvent leur nom, que l'on imprime en petits caractères. Il faudrait, au contraire, les remercier : ce sont eux qui nous ont ouvert les fenêtres du monde. | To translate is to accept losing something. There is always a word that resists, a joke that no longer makes people laugh, a song whose rhythm disappears. Yet without those who do this quiet work, we would never have read Russian novels or Arabic tales. People often forget their names, which are printed in small letters. On the contrary, we ought to thank them: they are the ones who have opened the windows of the world to us. @@ TIN
+[es] {10||20} | Translate the passage into English.\nTraducir es aceptar que se pierde algo. Siempre hay una palabra que se resiste, un chiste que ya no hace reír, una canción cuyo ritmo desaparece. Sin embargo, sin quienes hacen este trabajo discreto, nunca habríamos leído las novelas rusas ni los cuentos árabes. A menudo se olvida su nombre, que se imprime en letra pequeña. Habría que darles las gracias, al contrario: son ellos quienes nos han abierto las ventanas del mundo. | To translate is to accept that something is lost. There is always a word that resists, a joke that no longer makes people laugh, a song whose rhythm disappears. However, without those who do this quiet work, we would never have read Russian novels or Arabic tales. People often forget their names, which are printed in small letters. On the contrary, we ought to thank them: they are the ones who have opened the windows of the world to us. @@ TIN
+[de] {10||20} | Translate the passage into English.\nÜbersetzen heißt akzeptieren, dass etwas verloren geht. Es gibt immer ein Wort, das sich wehrt, einen Witz, über den niemand mehr lacht, ein Lied, dessen Rhythmus verschwindet. Doch ohne diejenigen, die diese stille Arbeit machen, hätten wir weder die russischen Romane noch die arabischen Märchen gelesen. Ihren Namen vergisst man oft, denn er wird klein gedruckt. Dabei sollte man ihnen danken: Sie haben uns die Fenster zur Welt geöffnet. | To translate is to accept that something is lost. There is always a word that resists, a joke that nobody laughs at any more, a song whose rhythm disappears. Yet without those who do this quiet work, we would have read neither the Russian novels nor the Arabic tales. People often forget their names, because they are printed in small letters. We ought to thank them, though: they have opened the windows to the world for us. @@ TIN
+## practice
+[fr] 5 | Translate into English | Translate these phrases. Each one is a trap.\n1. une journée de travail\n2. les parents éloignés\n3. il a passé l'examen\n4. une grande surface\n5. le lendemain matin | 1. a day's work or a working day (1); 2. distant relatives (1); 3. he took the exam (1); 4. a large supermarket (1); 5. the next morning (1)
+[es] 5 | Translate into English | Translate these phrases. Each one is a trap.\n1. una jornada de trabajo\n2. los parientes lejanos\n3. está embarazada\n4. realizar un proyecto\n5. a la mañana siguiente | 1. a working day (1); 2. distant relatives (1); 3. she is pregnant (1); 4. to carry out a project (1); 5. the next morning (1)
+[de] 5 | Translate into English | Translate these phrases. Each one is a trap.\n1. ein Arbeitstag\n2. der Chef\n3. eine Prüfung ablegen\n4. ich will gehen\n5. am nächsten Morgen | 1. a working day (1); 2. the boss (1); 3. to take an exam (1); 4. I want to go (1); 5. the next morning (1)
+[fr] 5 | Translate into French | Translate these sentences. Think of the structure, not the single words.\n1. I am twenty years old.\n2. She has been waiting for an hour.\n3. They like going out.\n4. He told me to stay.\n5. It is hot today. | 1. J'ai vingt ans. (1); 2. Elle attend depuis une heure. (1); 3. Ils aiment sortir. (1); 4. Il m'a dit de rester. (1); 5. Il fait chaud aujourd'hui. (1)
+[es] 5 | Translate into Spanish | Translate these sentences. Think of the structure, not the single words.\n1. I am twenty years old.\n2. She has been waiting for an hour.\n3. They like going out.\n4. He told me to stay.\n5. It is hot today. | 1. Tengo veinte años. (1); 2. Lleva una hora esperando. (1); 3. Les gusta salir. (1); 4. Me dijo que me quedara. (1); 5. Hoy hace calor. (1)
+[de] 5 | Translate into German | Translate these sentences. Think of the structure, not the single words.\n1. I am twenty years old.\n2. She has been waiting for an hour.\n3. They like going out.\n4. He told me to stay.\n5. It is hot today. | 1. Ich bin zwanzig Jahre alt. (1); 2. Sie wartet seit einer Stunde. (1); 3. Sie gehen gern aus. (1); 4. Er hat mir gesagt, dass ich bleiben soll. (1); 5. Heute ist es heiß. (1)
+[fr] 5 | Correct the translation | Correct the French.\n1. I know him for years: Je l'ai connu pour des années.\n2. She plays football: Elle joue football.\n3. the most important day: le plus important jour\n4. He listens to music: Il écoute à la musique.\n5. I saw a lot of people: J'ai vu beaucoup des gens. | 1. Je le connais depuis des années. (1); 2. Elle joue au football. (1); 3. le jour le plus important (1); 4. Il écoute de la musique. (1); 5. J'ai vu beaucoup de gens. (1)
+[es] 5 | Correct the translation | Correct the Spanish.\n1. I have known him for years: He conocido él por años.\n2. She plays football: Ella juega fútbol a.\n3. the most important day: el más importante día\n4. I like cats: Me gusta los gatos.\n5. I saw Ana: Vi Ana. | 1. Lo conozco desde hace años. (1); 2. Juega al fútbol. (1); 3. el día más importante (1); 4. Me gustan los gatos. (1); 5. Vi a Ana. (1)
+[de] 5 | Correct the translation | Correct the German.\n1. I have known him for years: Ich habe ihn für Jahre gekannt.\n2. She plays football: Sie spielt den Fußball.\n3. Today I am going home: Heute ich gehe nach Hause.\n4. He helps his brother: Er hilft seinen Bruder.\n5. because it is late: weil es ist spät | 1. Ich kenne ihn seit Jahren. (1); 2. Sie spielt Fußball. (1); 3. Heute gehe ich nach Hause. (1); 4. Er hilft seinem Bruder. (1); 5. weil es spät ist (1)
+4 | Improve the English | These translations are correct word for word but do not sound English. Improve them.\n1. It makes ten years that he works here.\n2. The youth is each time more engaged.\n3. One has to wait that the law changes.\n4. She has the habit to get up early. | 1. He has worked here for ten years. (1); 2. Young people are more and more politically active. (1); 3. We have to wait for the law to change. (1); 4. She usually gets up early. (1)
+3 | Explain | Why should you translate phrases and not single words? | one word can have many meanings; set phrases have their own translation; the grammar around a word decides its form
+2 | Explain | When may you add or leave out a small word in a translation? | when the other language needs it or does not use it, as with “the”; the meaning must stay the same
+3 | Explain | How do you choose between two English words for one word in {NAME}? | look at the topic; look at the words beside it; choose the one that sounds natural in that phrase
+4 | Explain | Describe how to divide up twenty minutes for a translation. | about three minutes to read and understand; about eleven minutes to translate; about three minutes to compare with the source; about three minutes to check the language
+3 | Explain | Why are names of institutions, laws and years useful in a passage? | they tell you the time and place; they help you to choose the right tense; they usually stay the same in your translation
+2 | Explain | What is wrong with giving two alternatives for one word? | the examiner cannot choose for you; if one of them is wrong, you may lose the credit
+4 | Find the trap | Say which tense you need in {NAME} for each English sentence.\n1. We used to live there.\n2. I have been learning it since 2021.\n3. If I had known…\n4. He said that he would come. | 1. the past tense for habits (1); 2. the present (1); 3. the pluperfect, in the form that {NAME} uses after “if” (1); 4. the conditional (1)
+4 | Reword before you translate | You do not know a word in {NAME}. Write a simpler English phrase that you could translate.\n1. unemployment\n2. to deteriorate\n3. a pensioner\n4. shortage | 1. not having a job (1); 2. to get worse (1); 3. a person who no longer works because of age (1); 4. there is not enough of something (1)
+[fr] {10||20} | Translate into English | Passage:\nDepuis que le village n'a plus de boulangerie, un distributeur de pain a été installé sur la place. Les touristes le photographient en riant. Les habitants, eux, rient moins. « On ne parle pas à une machine », soupire Odile, qui y a rencontré son mari il y a cinquante ans, à l'époque où l'on faisait la queue. Le maire cherche un jeune boulanger prêt à s'installer. Il offrirait même le logement. Trois candidats sont déjà venus. Aucun n'est resté plus d'un hiver.\n\nTranslate the passage into English. | Model answer: Since the village lost its bakery, a bread machine has been installed on the square. Tourists laugh as they photograph it. The locals laugh less. “You can't talk to a machine,” sighs Odile, who met her husband there fifty years ago, in the days when people used to queue. The mayor is looking for a young baker who is willing to settle there. He would even provide somewhere to live. Three candidates have already come. None of them stayed for more than one winter. @@ TIN
+[es] {10||20} | Translate into English | Passage:\nDesde que el pueblo se quedó sin panadería, hay una máquina de pan en la plaza. Los turistas le hacen fotos riéndose. A los vecinos les hace menos gracia. «Con una máquina no se habla», suspira Odilia, que conoció allí a su marido hace cincuenta años, cuando la gente hacía cola. El alcalde busca a un panadero joven que esté dispuesto a instalarse. Le daría incluso una casa. Ya han venido tres candidatos. Ninguno se ha quedado más de un invierno.\n\nTranslate the passage into English. | Model answer: Since the village lost its bakery, there has been a bread machine on the square. Tourists laugh as they take photos of it. The locals find it less funny. “You can't talk to a machine,” sighs Odilia, who met her husband there fifty years ago, when people used to queue. The mayor is looking for a young baker who is willing to settle there. He would even give them a house. Three candidates have already come. None of them has stayed for more than one winter. @@ TIN
+[de] {10||20} | Translate into English | Passage:\nSeitdem das Dorf keine Bäckerei mehr hat, steht auf dem Platz ein Brotautomat. Die Touristen fotografieren ihn und lachen. Die Bewohner lachen weniger. „Mit einem Automaten kann man nicht reden“, seufzt Ottilie, die dort vor fünfzig Jahren ihren Mann kennengelernt hat, als man noch Schlange stand. Der Bürgermeister sucht einen jungen Bäcker, der bereit ist, sich hier niederzulassen. Er würde ihm sogar eine Wohnung geben. Drei Bewerber sind schon gekommen. Keiner ist länger als einen Winter geblieben.\n\nTranslate the passage into English. | Model answer: Since the village lost its bakery, there has been a bread machine on the square. Tourists photograph it and laugh. The locals laugh less. “You can't talk to a machine,” sighs Ottilie, who met her husband there fifty years ago, when people still used to queue. The mayor is looking for a young baker who is willing to settle here. He would even give them a flat. Three applicants have already come. None of them has stayed longer than one winter. @@ TIN
+[fr] {10||20} | Translate into French | English passage:\nMy neighbour is eighty-four and has just learnt to swim. When she was young, girls in her village were not allowed to go to the river. "I would have been punished," she says. Last spring, her grandson gave her ten lessons. Although she was afraid of the water, she did not miss a single one. She now goes to the pool twice a week. She wants other people of her age to try it too.\n\nTranslate the passage into French. | Model answer: Ma voisine a quatre-vingt-quatre ans et vient d'apprendre à nager. Quand elle était jeune, les filles de son village n'avaient pas le droit d'aller à la rivière. « J'aurais été punie », dit-elle. Au printemps dernier, son petit-fils lui a offert dix leçons. Bien qu'elle ait peur de l'eau, elle n'en a pas manqué une seule. Elle va maintenant à la piscine deux fois par semaine. Elle veut que d'autres personnes de son âge essaient aussi. @@ TOUT
+[es] {10||20} | Translate into Spanish | English passage:\nMy neighbour is eighty-four and has just learnt to swim. When she was young, girls in her village were not allowed to go to the river. "I would have been punished," she says. Last spring, her grandson gave her ten lessons. Although she was afraid of the water, she did not miss a single one. She now goes to the pool twice a week. She wants other people of her age to try it too.\n\nTranslate the passage into Spanish. | Model answer: Mi vecina tiene ochenta y cuatro años y acaba de aprender a nadar. Cuando era joven, a las chicas de su pueblo no se les permitía ir al río. «Me habrían castigado», dice. La primavera pasada, su nieto le regaló diez clases. Aunque le daba miedo el agua, no faltó a ninguna. Ahora va a la piscina dos veces por semana. Quiere que otras personas de su edad lo prueben también. @@ TOUT
+[de] {10||20} | Translate into German | English passage:\nMy neighbour is eighty-four and has just learnt to swim. When she was young, girls in her village were not allowed to go to the river. "I would have been punished," she says. Last spring, her grandson gave her ten lessons. Although she was afraid of the water, she did not miss a single one. She now goes to the pool twice a week. She wants other people of her age to try it too.\n\nTranslate the passage into German. | Model answer: Meine Nachbarin ist vierundachtzig und hat gerade schwimmen gelernt. Als sie jung war, durften die Mädchen in ihrem Dorf nicht zum Fluss gehen. „Ich wäre bestraft worden“, sagt sie. Letzten Frühling hat ihr Enkel ihr zehn Stunden geschenkt. Obwohl sie Angst vor dem Wasser hatte, hat sie keine einzige verpasst. Jetzt geht sie zweimal in der Woche ins Schwimmbad. Sie möchte, dass andere Menschen in ihrem Alter es auch versuchen. @@ TOUT
+3 | Explain | How can reading aloud in your head help at the end? | your ear notices missing words; clumsy phrases stand out; you slow down and see endings
+2 | Explain | Why is it useful to underline all the verbs in a passage first? | you see how many actions there are; you can decide on each tense before you write
+3 | Explain | What are the most common mistakes in translations into English? | words left out; tenses that do not fit English; phrases copied from the order of the source
+4 | Plan | Name four topics whose vocabulary you should learn for translation and explain why. | family, work or immigration, for example; history or politics, for example; culture, for example; passages are based on the themes of the course
+2 | Explain | What should you do if you finish early? | cover the source and read your version; then compare the two sentence by sentence
+3 | Explain | How can your own mistakes help you to improve? | keep a list by type; look for these mistakes first when you check; practise the grammar point that comes up most
+## cards
+How should you begin a translation? ~~ Read the whole passage before you write anything
+How is a translation marked? ~~ The passage is divided into small sections and each correct section earns credit
+[A] Where are the translations in the AQA exam? ~~ Paper 1: one into English and one into {NAME}, 10 marks each
+[E] Where are the translations in the Edexcel exam? ~~ Into English on Paper 1 (20 marks) and into {NAME} on Paper 2 (20 marks)
+Should you leave a gap for an unknown word? ~~ No. A sensible guess can earn credit, a gap can't
+What do you check first in a translation into {NAME}? ~~ Verbs: person, tense and ending
+What do you check in a translation into English? ~~ That nothing is missing and that it sounds natural
+How do you translate “used to”? ~~ With the past tense for habits
+How do you translate “have been doing for…” when it still goes on? ~~ With the present tense in {NAME}
+What is the safest way to deal with an idiom? ~~ Translate its meaning, not its words
+What if the English word has several meanings? ~~ Decide what it means in this sentence before you look for the word in {NAME}
+How do you translate “people” when nobody in particular is meant? ~~ Often with the word for “one”, or with a reflexive verb
+What does “would” mean in translation? ~~ It may be conditional, a past habit or the future seen from the past
+What do you do with a very long sentence? ~~ Find the main verb first, then add the other parts
+How do you treat titles, names and years? ~~ Keep names and years exactly as they are
+How do you deal with “which” when it means a whole idea? ~~ Use the special form in {NAME}, not the ordinary relative pronoun
+How many versions should you write for one word? ~~ One. Two answers can cancel each other
+What is the danger of words that look English? ~~ They may be false friends
+[fr] actuellement ~~ currently, not “actually”
+[fr] une librairie ~~ a bookshop, not “a library”
+[fr] éventuellement ~~ possibly, not “eventually”
+[fr] assister à ~~ to attend, not “to assist”
+[fr] rester ~~ to stay, not “to rest”
+[fr] sensible ~~ sensitive, not “sensible”
+[fr] une déception ~~ a disappointment, not “a deception”
+[fr] prétendre ~~ to claim, not “to pretend”
+[fr] un préjudice ~~ harm, not “a prejudice”
+[fr] demander ~~ to ask, not “to demand”
+[fr] la formation ~~ training
+[fr] le chômage ~~ unemployment
+[es] actualmente ~~ currently, not “actually”
+[es] una librería ~~ a bookshop, not “a library”
+[es] embarazada ~~ pregnant, not “embarrassed”
+[es] asistir a ~~ to attend, not “to assist”
+[es] realizar ~~ to carry out, not “to realise”
+[es] sensible ~~ sensitive, not “sensible”
+[es] un éxito ~~ a success, not “an exit”
+[es] pretender ~~ to aim to, not “to pretend”
+[es] soportar ~~ to put up with, not “to support”
+[es] los parientes ~~ relatives, not “parents”
+[es] la carrera ~~ degree course, race or career
+[es] el paro ~~ unemployment
+[de] aktuell ~~ current, not “actual”
+[de] bekommen ~~ to receive, not “to become”
+[de] eventuell ~~ possibly, not “eventually”
+[de] das Gymnasium ~~ academic secondary school, not “gym”
+[de] der Chef ~~ the boss, not “the chef”
+[de] sensibel ~~ sensitive, not “sensible”
+[de] also ~~ so, therefore, not “also”
+[de] spenden ~~ to donate, not “to spend”
+[de] fast ~~ almost, not “fast”
+[de] die Meinung ~~ opinion, not “meaning”
+[de] die Ausbildung ~~ training
+[de] die Arbeitslosigkeit ~~ unemployment

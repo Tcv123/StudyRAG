@@ -176,7 +176,7 @@ for (const [id, name] of Object.entries(cfg.topics)) {
   const html = top.replace(/<title>.*?<\/title>/, `<title>RAG Learning — ${cfg.board} ${id} — ${name}</title>`) +
     `<h1>${id} ${name}</h1>\n<p class="spec-ref">${course.replace(/ \(/, ' (')} &mdash; ${cfg.paper ? cfg.paper(id) : paper.replace('paper: ', '')}</p>\n\n` +
     render(text, `${slug} ${id}`) + '\n\n</div>\n</body>\n</html>\n';
-  const out = `${id}_${name.toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/_$/, '')}.html`;
+  const out = `${id}_${name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/_$/, '')}.html`;
   fs.writeFileSync(path.join(NOTES, out), html.includes('class="listen"') ? html.replace('</style>', listenStyle) : html);
   const words = text.split(/\s+/).length;
   console.log(`${out}  ${words} words${words < 1100 ? '   <-- short' : ''}`);
