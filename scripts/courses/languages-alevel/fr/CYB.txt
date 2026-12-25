@@ -1,0 +1,159 @@
+# Cyber-society
+## vocab
+> Getting online
+l'internaute | internet user
+le réseau social | social network
+le mot de passe | password
+la tablette | tablet
+télécharger | to download
+être branché | to be connected; to be trendy
+> Everyday use
+effectuer des démarches en ligne | to do official paperwork online
+le télétravail | working from home
+faire des achats en ligne | to shop online
+la messagerie | messaging service
+l'appli | app
+le moteur de recherche | search engine
+> Dangers
+le cyberharcèlement | cyberbullying
+l'usurpation d'identité | identity theft
+le pirate informatique | hacker
+la dépendance | addiction
+l'arnaque | scam
+la vie privée | private life, privacy
+> Who is left out
+la fracture numérique | digital divide
+l'illectronisme | lack of digital skills
+la zone rurale | rural area
+le haut débit | broadband
+le troisième âge | senior citizens
+défavorisé | disadvantaged
+> Protection
+les données personnelles | personal data
+supprimer | to delete
+le signalement | report of harmful content
+interdire | to ban
+un contrôle parental | parental control
+la CNIL | French data protection authority
+> Opinions
+néfaste | harmful
+un outil | tool
+faciliter | to make easier
+rendre service | to be of help
+se déconnecter | to disconnect
+un fléau | scourge, plague
+## know
+What does the French word “internaute” mean? | A person who uses the internet | A company that sells phones | A person who writes code | A website for young people
+What is the job of the CNIL in France? | It protects people's personal data | It sells broadband to country areas | It trains teachers to use tablets | It makes films for online platforms
+What does “la fracture numérique” describe? | The gap between people with and without digital access | The time that children spend on their screens at home | The damage done to a phone when it is dropped | The number of accounts that hackers have stolen
+What has French law said since 2018 about phones in primary schools and collèges? | Pupils may not use them during the school day | Pupils must bring one to every lesson | Pupils may use them only in the canteen | Pupils must leave them with the police
+What does the number 3018 offer young people in France? | Help with online bullying | Cheap mobile phone deals | Lessons in computer coding | Advice on choosing a tablet
+What did the Minitel give French homes in the 1980s? | An early online service through the phone line | A free colour television with ten channels | A radio station run by teenagers | A games console made in Japan
+Which group in France is most likely never to use the internet? | People over seventy-five | Students at university | Parents of teenagers | Workers in large cities
+What is the “droit à la déconnexion” in French labour law? | A right not to answer work emails after hours | A right to free broadband in the workplace | A right to use a private phone at work | A right to refuse all computer training
+Which European rules have protected personal data since 2018? | The RGPD | The PACS | The SMIC | The BAC
+Which French system lets people use one login for many public services? | FranceConnect | France Travail | France Inter | France Bleu
+## know2
+Why can putting public services online be unfair? | People without a computer or skills are cut off from their rights | Civil servants refuse to answer messages sent by young people | The websites cost more than the offices that they replaced | Only people who work in Paris are allowed to open an account
+What does it mean to say that online bullying “ne s'arrête pas à la porte de l'école”? | It follows the victim home through the phone | It is always caused by people from outside | It only takes place during school holidays | It ends as soon as the lessons are over
+Which example best shows technology making daily life easier? | Seeing a doctor by video in a village with no surgery | Checking a phone more than a hundred times every day | Receiving adverts after searching for a pair of shoes | Losing a photo because nobody had made a copy of it
+What was the main aim of plans to set a minimum age for social networks? | To protect the mental health of children | To help French companies sell more apps | To reduce the electricity used by phones | To make teenagers read more newspapers
+## L1
+Je m'appelle Hugo et je travaille dans une médiathèque, à la campagne. Deux fois par semaine, j'anime un atelier numérique pour les retraités. Beaucoup viennent parce qu'ils ne savent pas remplir leur déclaration d'impôts en ligne ou prendre un rendez-vous médical. Au début, ils ont peur de se tromper. Je leur montre d'abord comment créer un bon mot de passe et comment reconnaître une arnaque. La semaine dernière, une dame de quatre-vingt-deux ans a parlé avec sa petite-fille au Canada pour la première fois en vidéo. Elle pleurait de joie. Pour moi, c'est la preuve que la technologie peut rapprocher les gens, à condition de n'oublier personne.
+? À qui s'adresse l'atelier de Hugo ? | Aux personnes à la retraite | Aux enfants du village | Aux médecins de la région | Aux employés des impôts
+? Pourquoi beaucoup de personnes viennent-elles ? | Elles ont du mal avec les démarches en ligne | Elles veulent acheter un nouvel ordinateur | Elles cherchent un emploi dans le numérique | Elles veulent emprunter des livres anciens
+? Que montre Hugo en premier ? | Comment se protéger sur Internet | Comment réparer un vieil ordinateur | Comment vendre des objets en ligne | Comment publier de belles photos
+? Quelle est la conclusion de Hugo ? | La technologie peut rapprocher les gens | La technologie est trop difficile pour tous | Les retraités préfèrent écrire des lettres | Les jeunes devraient quitter les réseaux
+* Où travaille Hugo ? | dans une médiathèque, à la campagne
+* Combien de fois par semaine a lieu l'atelier ? | deux fois
+* De quoi les participants ont-ils peur au début ? | de se tromper
+* Quel âge a la dame dont il parle ? | quatre-vingt-deux ans
+* Où habite la petite-fille de cette dame ? | au Canada
+## L2
+Le cyberharcèlement touche de nombreux adolescents français. Contrairement au harcèlement classique, il ne s'arrête jamais : les messages arrivent le soir, le week-end et même pendant les vacances. Souvent, les agresseurs se cachent derrière un faux nom et ne se rendent pas compte du mal qu'ils font. Les victimes perdent confiance en elles, dorment mal et parfois refusent d'aller en cours. Que faire ? Les spécialistes donnent trois conseils : ne pas répondre, garder des preuves, par exemple des captures d'écran, et en parler à un adulte. On peut aussi appeler le 3018, un numéro gratuit et anonyme. La loi est claire : un élève qui harcèle un camarade risque une peine de prison dans les cas les plus graves.
+? Quelle est la différence avec le harcèlement classique ? | Il continue à toute heure | Il touche surtout les adultes | Il est beaucoup moins grave | Il a lieu uniquement à l'école
+? Pourquoi les agresseurs se croient-ils protégés ? | Ils utilisent une fausse identité | Ils sont trop jeunes pour la loi | Ils effacent toujours leurs messages | Ils habitent dans un autre pays
+? Que ne faut-il pas faire ? | Répondre aux messages | Parler à un adulte | Garder les preuves | Appeler le 3018
+? Que dit la loi française ? | Le harcèlement peut mener en prison | Le harcèlement n'est puni qu'à l'école | Les parents paient toujours une amende | Les victimes doivent changer d'école
+* Citez un moment où les messages arrivent, à part le soir. | le week-end, pendant les vacances
+* Quelle conséquence le harcèlement a-t-il sur la nuit des victimes ? | elles dorment mal
+* Quel exemple de preuve est donné ? | des captures d'écran
+* Combien coûte un appel au 3018 ? | rien, il est gratuit
+* Que refusent parfois de faire les victimes ? | aller en cours
+## R1
+Peut-on vivre sans smartphone en 2026 ? Léa, étudiante à Nantes, a tenté l'expérience pendant un mois. « Les premiers jours, je cherchais mon téléphone dans ma poche toutes les cinq minutes », raconte-t-elle. Elle a dû acheter un plan de la ville, un réveil et même des timbres. Très vite, elle a remarqué qu'elle lisait davantage et qu'elle s'endormait plus facilement. En revanche, elle n'a pas pu s'inscrire à un cours de sport, parce qu'il fallait télécharger une appli. À la fin du mois, elle a repris son téléphone, mais elle a supprimé trois réseaux sociaux et le laisse désormais dans la cuisine la nuit.
+? Qu'est-ce que Léa a fait pendant un mois ? | Elle a vécu sans smartphone | Elle a travaillé dans une poste | Elle a voyagé avec un plan | Elle a testé une nouvelle appli
+? Quel effet positif a-t-elle remarqué ? | Elle dormait mieux | Elle dépensait moins | Elle sortait plus souvent | Elle avait plus d'amis
+? Quel problème a-t-elle rencontré ? | Elle n'a pas pu s'inscrire à un cours | Elle s'est souvent perdue dans la ville | Elle est arrivée en retard à un examen | Elle n'a pas reçu les lettres de ses amis
+? Que fait-elle maintenant la nuit ? | Elle laisse son téléphone dans la cuisine | Elle éteint son ordinateur à minuit | Elle lit des articles sur son écran | Elle envoie des messages à ses amis
+* Où Léa fait-elle ses études ? | à Nantes
+* Que cherchait-elle dans sa poche au début ? | son téléphone
+* Citez deux choses qu'elle a dû acheter. | un plan de la ville, un réveil ou des timbres
+* Que faisait-elle davantage pendant ce mois ? | elle lisait
+* Combien de réseaux sociaux a-t-elle supprimés ? | trois
+## R2
+Depuis la rentrée 2018, les élèves des écoles et des collèges français n'ont pas le droit d'utiliser leur téléphone portable pendant la journée scolaire. Le gouvernement voulait améliorer la concentration en classe, réduire le harcèlement et encourager les enfants à jouer ensemble pendant la récréation. Plusieurs collèges sont allés plus loin en demandant aux élèves de déposer leur appareil à l'entrée. Beaucoup de professeurs sont satisfaits : selon eux, la cour est redevenue un lieu de conversation. Certains parents, cependant, s'inquiètent de ne plus pouvoir joindre leur enfant en cas de problème. Quant aux élèves, ils trouvent souvent la règle injuste, puisque les adultes, eux, gardent leur téléphone à portée de main.
+? Quand la règle s'applique-t-elle ? | Pendant la journée à l'école | Seulement pendant les examens | Le soir et pendant le week-end | Uniquement dans les transports
+? Quel était un des buts du gouvernement ? | Réduire le harcèlement | Vendre moins de téléphones | Aider les parents à travailler | Raccourcir la récréation
+? Qu'est-ce que les professeurs ont remarqué ? | Les élèves se parlent davantage | Les élèves arrivent plus tôt | Les notes ont beaucoup baissé | La cour est devenue plus calme et vide
+? Pourquoi les élèves critiquent-ils cette règle ? | Elle ne concerne pas les adultes | Elle coûte trop cher aux familles | Elle a changé trop souvent | Elle est différente au lycée
+* Depuis quand cette règle existe-t-elle ? | depuis la rentrée 2018
+* Où les élèves de certains collèges déposent-ils leur téléphone ? | à l'entrée
+* Que voulait améliorer le gouvernement en classe ? | la concentration
+* Pourquoi certains parents s'inquiètent-ils ? | ils ne peuvent plus joindre leur enfant en cas de problème
+* Comment les élèves trouvent-ils la règle ? | injuste
+## sum
+pourquoi le cyberharcèlement est grave; les effets sur les victimes; les conseils des spécialistes | il ne s'arrête jamais, même pendant les vacances; les agresseurs restent anonymes; les victimes n'ont plus confiance en elles; elles dorment mal ou ne vont plus en classe; il faut garder des preuves sans répondre; il faut parler à un adulte ou téléphoner au 3018
+les raisons de l'interdiction; ce que pensent les professeurs; les critiques des parents et des élèves | les élèves se concentrent mieux; il y a moins de harcèlement; les professeurs sont contents car les enfants se parlent; les parents ne peuvent plus contacter leur enfant; les élèves pensent que la règle est injuste; les adultes continuent d'utiliser leur téléphone
+## red
+Which is the best French for “the network that I use most”? | le réseau que j'utilise le plus | le réseau dont j'utilise le plus | le réseau qui j'utilise le plus | le réseau que j'utilise la plupart
+Which is the best French for “without realising it”? | sans s'en rendre compte | sans se rendre compte le | sans en réaliser | sans rendre compte de ça
+Which is the best French for “you should never share your password”? | On ne devrait jamais partager son mot de passe. | On devrait ne partager jamais son mot de passe. | On ne doit jamais partageait son mot de passe. | On ne jamais devrait partager son mot de passe.
+Which is the best French for “before posting a photo”? | avant de publier une photo | avant publier une photo | avant publiant une photo | avant que publier une photo
+Which is the best French for “children spend too much time in front of screens”? | Les enfants passent trop de temps devant les écrans. | Les enfants dépensent trop de temps devant les écrans. | Les enfants passent trop du temps avant les écrans. | Les enfants passent beaucoup trop temps devant les écrans.
+Which statement gives the most balanced view of the internet? | It opens up services, but only if people have access and skills | It has improved life for every single person in France equally | It is a danger from which nothing useful has ever been gained | It matters to teenagers but has no effect on older people at all
+Which evidence best supports the idea of a digital divide? | Some older people in villages cannot book a doctor online | Many teenagers have accounts on several social networks | Some collèges ask pupils to hand in their phones each day | Hackers sometimes attack the websites of French hospitals
+Why did attacks on French hospitals by hackers cause such concern? | Patients' private records were stolen and care was delayed | Hospitals had to give a free computer to every patient | Doctors were asked to stop using the telephone for good | The hospitals had no computers at all before the attacks
+Why did the Conseil constitutionnel reject a ban on social networks for under-15s in August 2026? | A total ban went too far and did not protect privacy enough | Parliament had not been given any chance to vote on the ban | Doctors had proved that social networks were good for children | The rule should have applied to people of every age in France
+What makes “le droit à la déconnexion” hard to apply? | Many employees feel they must reply even in the evening | No French company uses email to contact its employees | The law only covers people who have already retired | Workers are forbidden to own a telephone of their own
+## in
+Internet a transformé notre façon de vivre, de travailler et même d'aimer. En quelques secondes, on peut réserver un billet de train, consulter un médecin ou retrouver un ancien camarade de classe. Pourtant, cette révolution ne profite pas à tout le monde. En France, des millions de personnes ne savent pas se servir d'un ordinateur ou n'y ont pas accès. Quand un service public ferme et que tout se fait en ligne, elles se sentent abandonnées. C'est pourquoi des associations proposent des cours gratuits, afin que personne ne soit laissé de côté. ~~ The internet has transformed the way we live, work and even love. In a few seconds, you can book a train ticket, consult a doctor or find an old classmate. However, this revolution does not benefit everyone. In France, millions of people do not know how to use a computer or do not have access to one. When a public service closes and everything is done online, they feel abandoned. That is why charities offer free lessons, so that nobody is left behind.
+## out
+Teenagers spend several hours a day on social networks. Most of them say that they could not live without their phone. Yet they know the risks: false information, insults and theft of personal data. Last year, my best friend received unpleasant messages for weeks. She did not dare to talk about it until a teacher noticed that she was sad. Since then, she has changed her passwords and deleted several accounts. ~~ Les adolescents passent plusieurs heures par jour sur les réseaux sociaux. La plupart d'entre eux disent qu'ils ne pourraient pas vivre sans leur téléphone. Pourtant, ils connaissent les risques : les fausses informations, les insultes et le vol de données personnelles. L'année dernière, ma meilleure amie a reçu des messages désagréables pendant des semaines. Elle n'a pas osé en parler jusqu'à ce qu'un professeur remarque qu'elle était triste. Depuis, elle a changé ses mots de passe et supprimé plusieurs comptes.
+Before the internet, people used to write letters and wait several days for a reply. Now, everything has to be immediate. If my grandfather had had a computer, he would have been able to keep in touch with his brother, who had left for Canada. He says that technology is wonderful, provided that we remain its masters. I agree with him, even though I sometimes find it hard to switch off my phone. ~~ Avant Internet, les gens écrivaient des lettres et attendaient plusieurs jours une réponse. Maintenant, tout doit être immédiat. Si mon grand-père avait eu un ordinateur, il aurait pu rester en contact avec son frère, qui était parti au Canada. Il dit que la technologie est merveilleuse, à condition que nous en restions les maîtres. Je suis d'accord avec lui, même si j'ai parfois du mal à éteindre mon téléphone.
+## sent
+Young people use social networks every day. | Les jeunes utilisent les réseaux sociaux tous les jours.
+Technology makes life easier. | La technologie facilite la vie.
+You must protect your personal data. | Il faut protéger ses données personnelles.
+I have deleted my account. | J'ai supprimé mon compte.
+He is addicted to his phone. | Il est dépendant de son téléphone.
+Some people do not have access to the internet. | Certaines personnes n'ont pas accès à Internet.
+More and more people work from home. | De plus en plus de gens font du télétravail.
+Cyberbullying can have serious consequences. | Le cyberharcèlement peut avoir de graves conséquences.
+Never give your password to strangers. | Ne donnez jamais votre mot de passe à des inconnus.
+Parents should talk to their children about it. | Les parents devraient en parler avec leurs enfants.
+It is an essential tool in our society. | C'est un outil essentiel dans notre société.
+She was a victim of a scam. | Elle a été victime d'une arnaque.
+I would like to spend less time on screens. | Je voudrais passer moins de temps devant les écrans.
+The government wants to protect the youngest. | Le gouvernement veut protéger les plus jeunes.
+Although it is useful, it is dangerous. | Bien que ce soit utile, c'est dangereux.
+Without the internet, I would feel isolated. | Sans Internet, je me sentirais isolé.
+## facts
+Qui utilise le moins Internet en France et pourquoi ? | surtout les personnes âgées; elles manquent de formation; certaines n'ont pas les moyens d'acheter du matériel
+Citez trois choses que l'on peut faire plus facilement grâce à Internet. | faire des démarches administratives; consulter un médecin à distance; travailler de chez soi
+Quels sont les dangers des réseaux sociaux ? | le cyberharcèlement; le vol de données personnelles; les fausses informations
+Que dit la loi française sur le téléphone à l'école ? | il est interdit dans les écoles et les collèges depuis 2018; l'interdiction concerne aussi les lycées depuis la rentrée 2026; elle veut améliorer la concentration
+Qu'est-ce que la fracture numérique ? | c'est une inégalité d'accès à Internet; elle touche les personnes âgées, pauvres ou rurales; elle empêche certains de faire valoir leurs droits
+Que peut faire un jeune qui est victime de cyberharcèlement ? | garder des preuves; parler à un adulte; appeler le 3018
+Quel est le rôle de la CNIL ? | elle protège les données personnelles; elle peut donner des amendes aux entreprises
+Quels sont les avantages du télétravail ? | on perd moins de temps dans les transports; on concilie mieux travail et famille; on peut habiter loin des grandes villes
+## card
+Tous connectés ? | En France, plus de neuf personnes sur dix utilisent Internet. Cependant, on estime que plusieurs millions d'adultes ont du mal à s'en servir. Ils ont besoin d'aide pour payer leurs impôts ou chercher un emploi. « Je me sens exclu », dit Marcel, 78 ans. | Que dit-on ici sur l'accès à Internet ? ~ Quelle est votre réaction à ces informations ? ~ Que fait-on en France pour aider ceux qui sont exclus du monde numérique ? | En France, on essaie de lutter contre la fracture numérique de plusieurs façons. D'abord, l'État a ouvert des maisons France services, où des agents aident les habitants à faire leurs démarches. Ensuite, beaucoup de médiathèques et d'associations proposent des ateliers gratuits pour les retraités. Enfin, on installe la fibre dans les zones rurales. À mon avis, c'est nécessaire, mais il faudrait aussi garder des guichets avec de vraies personnes, parce que certains ne seront jamais à l'aise devant un écran.
+Les enfants et les écrans | Beaucoup d'enfants français reçoivent leur premier smartphone vers dix ans. Des médecins recommandent d'attendre plus longtemps et d'interdire les réseaux sociaux avant quinze ans. Une mère témoigne : « Mon fils ne parle plus à table. » | Que dit-on ici sur les enfants et les smartphones ? ~ Que pensez-vous des conseils des médecins ? ~ À votre avis, faut-il interdire les réseaux sociaux aux plus jeunes ? | Je suis plutôt favorable à une limite d'âge, car les effets sur le sommeil et la confiance en soi sont inquiétants. En France, le Parlement a voté une interdiction avant quinze ans en 2026, mais le Conseil constitutionnel l'a rejetée, parce qu'elle limitait trop les libertés. De plus, elle serait difficile à appliquer, puisque les enfants mentent facilement sur leur âge. Il me semble donc que l'éducation est plus efficace. Il faudrait que les parents donnent l'exemple et que l'école apprenne aux élèves à reconnaître les dangers.
+## ask
+Internet rend-il les gens plus seuls ? | Does the internet make people lonelier? | Cela dépend de la manière dont on l'utilise. Si l'on passe toute la journée sur son écran, on risque de s'isoler. Mais pour les personnes âgées ou malades, Internet est parfois le seul lien avec les autres. En France, des bénévoles apprennent aux retraités à faire des appels vidéo. À mon avis, la technologie doit compléter les vraies rencontres, pas les remplacer.
+Les réseaux sociaux sont-ils dangereux pour les jeunes ? | Are social networks dangerous for young people? | Ils peuvent l'être, surtout à cause du cyberharcèlement et de l'image irréelle qu'ils donnent de la vie. C'est pourquoi la France a créé le numéro 3018 pour aider les victimes. Toutefois, ils permettent aussi de s'informer et de s'engager pour une cause. Je pense qu'il faut apprendre à s'en servir plutôt que d'en avoir peur.
+Pourriez-vous vivre sans téléphone portable ? | Could you live without a mobile phone? | Honnêtement, j'aurais beaucoup de mal, parce que j'en ai besoin pour mes études, mes billets de train et mes amis. Pourtant, j'ai essayé de m'en passer pendant un week-end et je me suis senti plus calme. Je crois que nous sommes devenus trop dépendants. Il serait bon que chacun se déconnecte de temps en temps.
+Nos données personnelles sont-elles assez protégées ? | Is our personal data protected well enough? | En Europe, elles sont mieux protégées qu'ailleurs grâce au RGPD, et en France, la CNIL peut punir les entreprises qui ne respectent pas les règles. Malgré cela, des pirates ont volé les données de plusieurs hôpitaux. En outre, nous acceptons souvent les conditions sans les lire. La loi ne suffit donc pas : il faut aussi être prudent.
+## research
+L'interdiction du téléphone portable au collège a-t-elle été une réussite en France ? | expliquez la loi de 2018 et ses objectifs; présentez les résultats des collèges qui gardent les téléphones à l'entrée; comparez l'avis des professeurs, des parents et des élèves; terminez par votre jugement
