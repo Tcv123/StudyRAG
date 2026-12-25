@@ -1,0 +1,97 @@
+# Levers, mechanical advantage, planes and axes (a p o e)
+## green
+What are the three parts of a lever besides the bar itself? | Fulcrum, load, effort | Fulcrum, muscle, bone | Load, plane, axis | Effort, speed, time
+What is the fulcrum of a lever in the body? | The joint | The muscle | The weight | The bone
+What is the effort in a body lever? | The force from the muscle | The weight that's moved | The joint that turns | The length of the bone
+What is the load in a body lever? | The weight that has to be moved | The force from the muscle | The joint that turns | The tendon that pulls
+What is the lever arm in the body? | A bone | A muscle | A joint | A nerve
+Which part is in the middle of a first-class lever? | Fulcrum | Load | Effort | Muscle
+Which part is in the middle of a second-class lever? | Load | Fulcrum | Effort | Joint
+Which part is in the middle of a third-class lever? | Effort | Load | Fulcrum | Joint
+Which class of lever is most common in the body? | Third class | First class | Second class | None of them
+Which class of lever works when you stand on tiptoe? | Second class | First class | Third class | None of them
+Which class of lever works at the elbow in a biceps curl? | Third class | Second class | First class | None of them
+How many planes of movement are there? | Three | Two | Four | Six
+Which plane divides the body into left and right? | Sagittal plane | Frontal plane | Transverse plane | Vertical axis
+Which plane divides the body into front and back? | Frontal plane | Sagittal plane | Transverse plane | Vertical axis
+Which plane divides the body into top and bottom? | Transverse plane | Frontal plane | Sagittal plane | Vertical axis
+What is an "axis"? | An imaginary line around which the body turns | An imaginary flat surface that cuts the body | A real bone in the middle of the leg | A force that a muscle produces
+In which plane does a cartwheel take place? | Frontal | Sagittal | Transverse | None
+In which plane does a forward roll take place? | Sagittal | Frontal | Transverse | None
+In which plane does an ice skater's spin take place? | Transverse | Sagittal | Frontal | None
+In which plane do running and cycling take place? | Sagittal | Frontal | Transverse | None
+## amber
+Which formula gives the mechanical advantage? | Effort arm ÷ load arm | Load arm ÷ effort arm | Effort arm + load arm | Load × fulcrum
+What does a high mechanical advantage mean? | A small effort can move a large load | A large effort is needed for a small load | The lever moves the load very fast | The fulcrum is outside the lever
+What's the mechanical disadvantage of a third-class lever? | A large effort is needed to move the load | It can move the load only very slowly | It can't produce any movement at speed | The load is always in the middle
+What's the advantage of a third-class lever in sport? | It moves the load quickly and over a large range | It moves a heavy load with hardly any effort | It keeps the joint completely still | It needs no muscle to work
+Which lever is used when a footballer heads the ball by nodding? | First class at the neck | Second class at the ankle | Third class at the elbow | Third class at the knee
+Which lever works at the ankle at take-off in a high jump? | Second class, with the ball of the foot as the fulcrum | Second class, with the heel as the fulcrum | Third class, with the knee as the fulcrum | First class, with the hip as the fulcrum
+Which class of lever works at the elbow when the triceps extends the arm in a throw-in? | First class | Second class | Third class | No lever works there
+Which class of lever works at the knee when a player kicks a ball? | Third class | First class | Second class | No lever works there
+Around which axis does the body turn in a somersault? | {p=Frontal}{!p=Transverse} axis | {ep=Vertical}{!ep=Longitudinal} axis | {o=Frontal}{!o=Sagittal} axis | No axis
+Around which axis does a dancer turn in a pirouette? | {ep=Vertical}{!ep=Longitudinal} axis | {p=Frontal}{!p=Transverse} axis | {o=Frontal}{!o=Sagittal} axis | No axis
+Which movements take place in the frontal plane? | Abduction and adduction | Flexion and extension | Rotation only | Plantar flexion and dorsiflexion
+Which movements take place in the sagittal plane? | Flexion and extension | Abduction and adduction | Rotation only | Circumduction only
+Which skill belongs to the transverse plane and {ep=vertical}{!ep=longitudinal} axis? | A full twist on a trampoline | A cartwheel in gymnastics | A front somersault from a board | A straight sprint along the track
+Which skill belongs to the frontal plane? | A star jump | A biceps curl | A discus turn | A squat
+Effort arm 12 cm, load arm 4 cm. What's the mechanical advantage? | 3 | 0.33 | 48 | 8
+Effort arm 4 cm, load arm 32 cm. What's the mechanical advantage? | 0.125 | 8 | 36 | 128
+Which rhyme or order helps with the middle part of levers 1, 2, 3? | F, L, E | L, E, F | E, F, L | F, E, L
+Why can the calf muscles lift the whole body weight with little trouble? | The effort arm is longer than the load arm | The load arm is longer than the effort arm | The fulcrum lies between effort and load | The effort lies between fulcrum and load
+A tennis player holds a racket. What does this do to the lever of the arm? | It makes it longer, so the ball is hit faster | It makes it shorter, so the ball is hit faster | It moves the fulcrum from the shoulder to the ball | It turns the arm into a second-class lever
+Which sentence about a sprint is right? | The legs move in the sagittal plane around a {p=frontal}{!p=transverse} axis | The legs move in the frontal plane around a {o=frontal}{!o=sagittal} axis | The legs move in the transverse plane around a {ep=vertical}{!ep=longitudinal} axis | The legs move in the sagittal plane around a {ep=vertical}{!ep=longitudinal} axis
+## red
+A biceps curl with a 5 kg dumb-bell: the effort arm is 4 cm, and the load arm is 32 cm. What does this mean for the biceps? | It has to produce about eight times the force of the load | It has to produce about an eighth of the force of the load | It has to produce exactly the same force as the load | It has to produce about 36 times the force of the load
+Why do tall bowlers often bowl faster? | A longer lever moves its end faster at the same turning speed | A shorter lever moves its end faster at the same turning speed | A longer lever has a higher mechanical advantage | A longer lever needs less effort from the shoulder
+In a press-up on the toes, the toes are the fulcrum, the body weight is in the middle, and the arms push. Which class is the whole body? | Second class | First class | Third class | No lever
+Why does a somersault turn faster in a tucked position? | The body mass is closer to the axis | The body mass is further from the axis | The plane changes from sagittal to frontal | The fulcrum moves to the feet
+A diver does a forward somersault with a full twist. Which planes are used? | Sagittal for the somersault, transverse for the twist | Frontal for the somersault, sagittal for the twist | Transverse for the somersault, frontal for the twist | Sagittal for both the somersault and the twist
+Which comparison between the ankle and the elbow in flexion is right? | The ankle gives more force, the elbow more speed and range | The ankle gives more speed, the elbow more force | Both have the same mechanical advantage | Both are second-class levers with a high effort
+A weightlifter bends the arms to bring a bar closer to the shoulder joint before pressing. Why does this help? | The load arm gets shorter, so less effort is needed | The load arm gets longer, so less effort is needed | The effort arm disappears, so no effort is needed | The fulcrum moves to the bar, so the bar gets lighter
+Why isn't a first-class lever always at a mechanical advantage? | It depends on whether the effort arm or the load arm is longer | It depends on whether the muscle is voluntary or involuntary | The fulcrum is always closer to the effort than to the load | The load is always in the middle of the lever
+A golf swing: the trunk turns, the arms swing down and through. Which plane and axis describe the turn of the trunk? | Transverse plane, {ep=vertical}{!ep=longitudinal} axis | Sagittal plane, {p=frontal}{!p=transverse} axis | Frontal plane, {o=frontal}{!o=sagittal} axis | Transverse plane, {o=frontal}{!o=sagittal} axis
+A coach films a runner from the front and sees that the arms cross the body. Which analysis is right? | Movement in the transverse plane wastes energy in a sagittal sport | Movement in the sagittal plane wastes energy in a frontal sport | Movement in the frontal plane makes the stride much longer | Movement around the {p=frontal}{!p=transverse} axis stops the legs from moving
+## w-green
+S | what is in the middle of a first-, a second- and a third-class lever. | First: fulcrum; Second: load; Third: effort
+S | the plane and the axis of a cartwheel. | Frontal plane; {o=Frontal}{!o=Sagittal} axis
+X | which class of lever works at the ankle when a basketball player takes off for a jump, and what its parts are. | Second class; The ball of the foot is the fulcrum, body weight the load, and the calf muscle gives the effort
+S | one sporting movement in the sagittal plane and one in the transverse plane. | Sagittal: for example running or a somersault; Transverse: for example a spin or a discus turn
+## w-amber
+C | A lever has an effort arm of 15 cm and a load arm of 5 cm. Work out the mechanical advantage, name a class of lever that always has a value above 1 and give one example in the body. | 15 ÷ 5 = 3; Second class; Ankle on tiptoe
+X | why most body levers are third class, although they need a large effort. | The muscle is attached close to the joint, so the effort arm is short; A small shortening of the muscle moves the end of the bone a long way; So limbs move fast, which is useful for throwing and kicking
+C | Name the plane and the axis for each skill: front somersault, star jump, pirouette. | Somersault: sagittal plane, {p=frontal}{!p=transverse} axis; Star jump: frontal plane, {o=frontal}{!o=sagittal} axis; Pirouette: transverse plane, {ep=vertical}{!ep=longitudinal} axis
+N | A footballer runs up, kicks the ball and later heads one into the goal. ~ the levers and planes in these actions. | Running and kicking take place in the sagittal plane; Around a {p=frontal}{!p=transverse} axis; At the knee, a third-class lever works: the quadriceps give the effort; It has a short effort arm but gives speed, so the ball flies fast; At the ankle, a second-class lever pushes the body off; The neck works as a first-class lever in the header, with the fulcrum between load and effort
+## w-red
+E | A student says, "Third-class levers are bad levers. It would be better for sport if all the levers in our body were second class." ~ this statement. | Second-class levers have a high mechanical advantage; So a small effort lifts a large load, as at the ankle; Third-class levers need a much larger effort; But they move the load quickly; They also have a large range of movement; Throwing, kicking and hitting depend on speed; Strength training can make up for the high effort; Conclusion: the statement is wrong, as both kinds are useful for different tasks
+E | A trampoline coach wants to explain planes and axes to young beginners before they learn new moves. ~ how useful this theory is for them. | Planes and axes describe the direction of a turn exactly; Somersault: sagittal plane, {p=frontal}{!p=transverse} axis; Twist: transverse plane, {ep=vertical}{!ep=longitudinal} axis; A coach can use them to correct mistakes, e.g. a somersault that tips sideways; A tuck brings the mass closer to the axis, so the turn is faster; But beginners learn better by watching and trying; Too much theory can confuse them; Conclusion: very useful for the coach, and in simple words for beginners
+## practice
+S | the names of the three planes. | Sagittal; Frontal; Transverse
+S | the fulcrum and the effort in a biceps curl. | Elbow joint; Biceps
+C | The effort arm is 20 cm, and the load arm is 8 cm. Work out the mechanical advantage. | 20 ÷ 8; 2.5
+C | The effort arm is 5 cm, and the load arm is 40 cm. Work out the mechanical advantage and say what the value means. | 0.125; A large effort is needed, so it's a mechanical disadvantage
+X | what a mechanical advantage is. | The effort arm is longer than the load arm; So a heavy load can be moved with a small effort
+C | Draw a second-class lever in words: name the parts from left to right if the fulcrum is on the left. | Fulcrum, load; Effort
+X | the role of the neck as a lever in heading a ball. | It's a first-class lever; The joint at the top of the spine is the fulcrum, with the head as the load and the neck muscles as the effort
+S | the plane and the axis for a squat. | Sagittal plane; {p=Frontal}{!p=Transverse} axis
+S | the plane and the axis for a discus thrower's turn. | Transverse plane; {ep=Vertical}{!ep=Longitudinal} axis
+X | why a gymnast tucks in a somersault. | The mass is closer to the axis; So the body turns faster
+X | why a hockey stick helps a player to hit the ball hard. | It makes the lever longer; So the end of the stick moves faster when it meets the ball
+C | Sort these skills by plane: side step in handball, cycling, a turn with the ball in netball. | Side step: frontal; Cycling: sagittal; Turn: transverse
+X | the difference between a plane and an axis. | A plane is an imaginary flat surface in which a movement takes place; An axis is an imaginary line around which the body turns
+N | Amy does a set of calf raises: she stands on the edge of a step and lifts her heels. ~ the lever at her ankle. | It's a second-class lever; The ball of the foot is the fulcrum; Her body weight is the load, in the middle; The gastrocnemius gives the effort through the tendon at the heel; The effort arm is longer than the load arm; So there's a mechanical advantage; She can lift her whole body many times, but only through a small distance
+N | A javelin thrower turns the hips, swings the arm forward and extends the elbow. ~ the levers and planes in this throw. | The turn of hips and trunk is in the transverse plane; Around the {ep=vertical}{!ep=longitudinal} axis; The arm swings forward in the sagittal plane; The elbow extends through the triceps as a first-class lever; Its effort arm is short, so the effort is high; But the hand moves very fast; A long arm gives even more speed to the javelin
+N | A figure skater jumps, turns three times in the air with arms close to the body and lands on one foot. ~ the movement. | The turn is in the transverse plane; Around the {ep=vertical}{!ep=longitudinal} axis; Arms close to the axis make the turn faster; Opening the arms before landing slows it down; At take-off, the ankle works as a second-class lever; It lifts the body weight with a mechanical advantage; On landing, hip, knee and ankle bend in the sagittal plane
+E | A short bowler wants to give up cricket, as "only tall people can bowl fast." ~ this view. | A longer arm is a longer lever; Its end moves faster at the same turning speed; So tall bowlers have an advantage, and the ball bounces higher; But speed also depends on power, run-up and technique; Shorter bowlers can turn the arm faster; Accuracy, swing and spin also win wickets; Conclusion: height helps, but it isn't a reason to give up
+E | A gym owner must choose between a leg press and calf raises for a group of high jumpers. ~ both exercises. | Calf raises train the gastrocnemius at the ankle, a second-class lever; It gives the last push at take-off; They need no machine; The leg press trains quadriceps and gluteals; These extend knee and hip and give most of the power; The movement is in the sagittal plane, as in the take-off; Sitting is less specific than jumping; Conclusion: both help, with squats or jumps as an even more specific choice
+X | why the load arm matters when you hold a heavy bag. | The further the load is from the joint, the longer the load arm; So the muscles need more effort, and it's easier to carry the bag close to the body
+C | A diagram shows the effort between the fulcrum and the load. Name the class of lever and one joint where it works. | Third class; Elbow in flexion, or knee or hip in a kick
+## cards
+What is in the middle of each class of lever? ~~ 1st: fulcrum, 2nd: load, 3rd: effort ("F, L, E").
+Where in the body is there a first-class lever? ~~ Neck when nodding; elbow in extension (triceps).
+Where in the body is there a second-class lever? ~~ Ankle when you rise onto your toes.
+Where in the body is there a third-class lever? ~~ Elbow in flexion; knee and hip in running and kicking.
+What is the formula for mechanical advantage? ~~ Effort arm ÷ load (resistance) arm.
+Which plane and axis belong to a somersault? ~~ Sagittal plane, {p=frontal}{!p=transverse} axis.
+Which plane and axis belong to a cartwheel? ~~ Frontal plane, {o=frontal}{!o=sagittal} axis.
+Which plane and axis belong to a spin? ~~ Transverse plane, {ep=vertical}{!ep=longitudinal} axis.

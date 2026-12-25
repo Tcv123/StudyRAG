@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.3 — Guidance, Feedback and Information Processing</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.3 Guidance, Feedback and Information Processing</h1>
+<p class="spec-ref">Edexcel GCSE Physical Education (1PE0) &mdash; Component 2: Sport psychology</p>
+
+<h2>What this topic covers</h2>
+
+<p>How do you teach somebody a handstand? You could <strong>show</strong> it, <strong>explain</strong> it, <strong>hold</strong> the person's legs or use a <strong>wall</strong>. This topic explains the four types of <strong>guidance</strong> and the different kinds of <strong>feedback</strong>, and shows which suit beginners and which suit experts.</p>
+
+<h2>1. Types of guidance</h2>
+
+<table>
+    <tr><th>Type</th><th>What happens</th><th>Example</th></tr>
+    <tr><td><strong>Visual</strong></td><td>The learner <strong>sees</strong> the skill</td><td>Demonstration, video, poster, cones on the floor</td></tr>
+    <tr><td><strong>Verbal</strong></td><td>The learner is <strong>told</strong> what to do</td><td>"Keep your elbow high"</td></tr>
+    <tr><td><strong>Manual</strong></td><td>The coach <strong>physically</strong> supports or moves the learner</td><td>Holding a gymnast's back in a handspring</td></tr>
+    <tr><td><strong>Mechanical</strong></td><td><strong>Equipment</strong> helps</td><td>Float in swimming, trampoline harness</td></tr>
+</table>
+
+<h3>Advantages and disadvantages</h3>
+
+<table>
+    <tr><th>Type</th><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Visual</strong></td><td>Easy to copy; good for beginners and groups</td><td>A poor demonstration is copied too; complex skills may be too fast to see</td></tr>
+    <tr><td><strong>Verbal</strong></td><td>Quick; possible during a match; gives experts details</td><td>Too many words <strong>confuse</strong> beginners</td></tr>
+    <tr><td><strong>Manual</strong></td><td>Safe; the learner gets the feeling of the movement</td><td>The learner may <strong>rely</strong> on it; only one person at a time</td></tr>
+    <tr><td><strong>Mechanical</strong></td><td>Reduces danger and <strong>fear</strong></td><td>Doesn't feel like the real movement; equipment may be expensive</td></tr>
+</table>
+
+<h3>Who needs what?</h3>
+
+<ul>
+    <li><strong>Beginners:</strong> mostly <strong>visual</strong> guidance with a few key words. They need a picture of the skill in their minds. <strong>Manual</strong> and <strong>mechanical</strong> guidance help if the skill is dangerous or frightening.</li>
+    <li><strong>Experts:</strong> detailed <strong>verbal</strong> guidance and video analysis. They already know what the skill looks like and can use small tips.</li>
+</ul>
+
+<div class="exam-tip">In an exam answer, always link the type of guidance to the <strong>person</strong> and the <strong>skill</strong>: "A beginner on a trampoline needs a harness, because a fall would be dangerous."</div>
+
+<p><em>How could a teacher help six-year-olds who are afraid of water?</em></p>
+
+<div class="answer">
+    <p>Floats and armbands (mechanical) give safety. The teacher holds the child under the back (manual) and shows the leg action (visual). Instructions are short and friendly (verbal). Later, the support is reduced step by step.</p>
+</div>
+
+<h2>2. Feedback</h2>
+
+<div class="definition">
+    <strong>Feedback</strong> is information that you get about a performance, during or after it.
+</div>
+
+<table>
+    <tr><th>Pair</th><th>First kind</th><th>Second kind</th></tr>
+    <tr><td><strong>Where from?</strong></td><td><strong>Intrinsic:</strong> your own <strong>feeling</strong> of the movement</td><td><strong>Extrinsic:</strong> from <strong>outside</strong>, e.g. a coach, a video</td></tr>
+    <tr><td><strong>About what?</strong></td><td><strong>Knowledge of results (KR):</strong> the outcome</td><td><strong>Knowledge of performance (KP):</strong> the quality of the movement</td></tr>
+    <tr><td><strong>Which tone?</strong></td><td><strong>Positive:</strong> what was good</td><td><strong>Negative:</strong> what was wrong</td></tr>
+</table>
+
+<p><strong>Examples:</strong></p>
+
+<ul>
+    <li>"You jumped 4.80 m." This is extrinsic and KR.</li>
+    <li>"Your take-off foot was flat." This is extrinsic, negative and KP.</li>
+    <li>"I felt that I was leaning too far back." This is intrinsic and KP.</li>
+</ul>
+
+<h3>When does it come?</h3>
+
+<table>
+    <tr><th><strong>Concurrent</strong></th><th><strong>Terminal</strong></th></tr>
+    <tr><td><strong>During</strong> the performance</td><td><strong>After</strong> the performance</td></tr>
+    <tr><td>A coach shouts "Faster!" in the last lap</td><td>A talk after the match</td></tr>
+    <tr><td>Can be used at once, but may distract</td><td>There's time to think, but the performance is over</td></tr>
+</table>
+
+<h3>Beginners and experts</h3>
+
+<table>
+    <tr><th></th><th><strong>Beginner</strong></th><th><strong>Expert</strong></th></tr>
+    <tr><td><strong>Source</strong></td><td>Mostly <strong>extrinsic</strong>: they can't feel mistakes yet</td><td>More <strong>intrinsic</strong>: they feel what went wrong</td></tr>
+    <tr><td><strong>Tone</strong></td><td>Mostly <strong>positive</strong>, to stay motivated</td><td>Also <strong>negative</strong>, to correct details</td></tr>
+    <tr><td><strong>Content</strong></td><td>Simple, one point at a time</td><td>Exact <strong>knowledge of performance</strong></td></tr>
+</table>
+
+<p><em>A coach tells a beginner in tennis only, "Out again!" What's wrong with this feedback?</em></p>
+
+<div class="answer">
+    <p>It's only knowledge of results, and the player has seen the result anyway. It's negative and doesn't say what to change. "Good toss. Now hit the ball at a higher point" would motivate and help.</p>
+</div>
+
+<h3>Good feedback is ...</h3>
+
+<ul>
+    <li><strong>specific:</strong> say what exactly was good or bad</li>
+    <li><strong>soon</strong> after the action, while the feeling is still fresh</li>
+    <li><strong>short:</strong> one or two points</li>
+    <li>suited to the <strong>level</strong> of the performer</li>
+</ul>
+
+<h2>3. Guidance and feedback together</h2>
+
+<p><em>A 14-year-old learns the long jump.</em></p>
+
+<table>
+    <tr><th>Session</th><th>Guidance</th><th>Feedback</th></tr>
+    <tr><td><strong>1</strong></td><td>Video of the whole jump in slow motion, then a demonstration</td><td>"Good speed in the run-up"</td></tr>
+    <tr><td><strong>2</strong></td><td>Marks on the track show where each step should land (visual and mechanical)</td><td>"Your last step was too long. Look at the mark"</td></tr>
+    <tr><td><strong>3</strong></td><td>Short key words: "tall, up, reach"</td><td>The jumper says first how it felt, and then the coach comments</td></tr>
+    <tr><td><strong>4</strong></td><td>Hardly any help</td><td>"4.12 metres, 20 cm further than in session 1"</td></tr>
+</table>
+
+<p>Notice how the help gets <strong>less</strong> from session to session. At the end, the jumper has to manage alone, as in a competition.</p>
+
+<h2>4. Worked example</h2>
+
+<p><em>Which guidance and feedback would you use to teach a beginner a tennis serve?</em></p>
+
+<div class="answer">
+    <p>First a <strong>demonstration</strong> from the side and from behind. Then two key words: "toss" and "reach". The beginner starts close to the net. After some attempts, I'd say what was <strong>good</strong> and give <strong>one tip</strong> on the movement. The coach could also film the serve, so that the learner can compare it with the demonstration.</p>
+</div>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain the difference between knowledge of results and knowledge of performance. (2 marks)</em></p>
+
+<div class="answer">
+    <p>Knowledge of results is about the outcome, for example "You came second". Knowledge of performance is about the movement, for example "Your stride was too short".</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>manual</strong> (hands) and <strong>mechanical</strong> (equipment).</li>
+    <li>Thinking that <strong>negative</strong> feedback is always bad.</li>
+    <li>Confusing <strong>guidance</strong> (how to do it) with <strong>feedback</strong> (how it went).</li>
+    <li>Forgetting the disadvantage that learners may <strong>rely</strong> on support.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two examples, an advantage and a disadvantage of each type of guidance?</li>
+    <li>Can you explain all pairs of feedback with examples?</li>
+    <li>Can you choose guidance and feedback for a beginner and for an expert and give reasons?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.4 — Training Methods</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Training Methods</h1>
+<p class="spec-ref">AQA GCSE Physical Education (8582) &mdash; Paper 1: Physical training</p>
+
+<h2>What this topic covers</h2>
+
+<p>A sprinter, a marathon runner and a gymnast all train hard, but they train differently. This topic explains the <strong>training methods</strong>, what each one improves, and its <strong>advantages and disadvantages</strong>, so that you can choose and justify the right one.</p>
+
+<h2>1. The methods at a glance</h2>
+
+<table>
+    <tr><th>Method</th><th>What you do</th><th>Main component</th><th>Suits</th></tr>
+    <tr><td><strong>Continuous</strong></td><td><strong>At least 20 minutes</strong> at a steady pace without a rest</td><td>Cardiovascular endurance</td><td>Marathon, triathlon</td></tr>
+    <tr><td><strong>Fartlek</strong></td><td>Change <strong>speed and ground</strong> as you go</td><td>Cardiovascular endurance, speed</td><td>Football, hockey</td></tr>
+    <tr><td><strong>Interval</strong> (and HIIT)</td><td><strong>Work and rest</strong> in turn</td><td>Speed, aerobic and anaerobic fitness</td><td>400 m, swimming, games</td></tr>
+    <tr><td><strong>Circuit</strong></td><td>A round of <strong>stations</strong> with different exercises</td><td>Muscular endurance, almost any component</td><td>Most sports</td></tr>
+    <tr><td><strong>Weight</strong></td><td>Lift a <strong>resistance</strong> in sets and repetitions</td><td>Strength, power, muscular endurance</td><td>Rugby, throwing, rowing</td></tr>
+    <tr><td><strong>Plyometric</strong></td><td><strong>Explosive</strong> jumps, hops and bounds</td><td>Power</td><td>Basketball, sprinting, high jump</td></tr>
+    <tr><td><strong>Static stretching</strong></td><td><strong>Hold</strong> a stretch for up to 30 seconds</td><td>Flexibility</td><td>Gymnastics, dance</td></tr>
+</table>
+
+<h2>2. Continuous training</h2>
+
+<p>You run, swim, cycle or row at a steady pace in the <strong>aerobic zone</strong> (60 to 80% of maximum heart rate).</p>
+
+<ul>
+    <li><strong>Advantages:</strong> no special equipment, easy to do, improves the heart and lungs</li>
+    <li><strong>Disadvantages:</strong> can be <strong>boring</strong>, not specific to games with changes of pace, overuse injuries possible</li>
+</ul>
+
+<h2>3. Fartlek training</h2>
+
+<p>"Fartlek" is Swedish for <strong>speed play</strong>. <em>Example: jog for 5 minutes, sprint to the next tree, walk up the hill, run hard for a minute, jog again.</em></p>
+
+<ul>
+    <li><strong>Advantages:</strong> varied, trains <strong>both</strong> energy systems, similar to a match</li>
+    <li><strong>Disadvantages:</strong> you need a good place, it's easy to <strong>skip the hard parts</strong>, and a coach can't easily see how hard you work</li>
+</ul>
+
+<h2>4. Interval training and HIIT</h2>
+
+<p><em>Example: 8 × 200 m with 90 seconds of rest.</em> The rest allows <strong>recovery</strong>, so that lactic acid is removed and the next run is fast again.</p>
+
+<table>
+    <tr><th>Aim</th><th>Work</th><th>Rest</th></tr>
+    <tr><td><strong>Maximal speed</strong></td><td>Very short, flat out</td><td><strong>Long</strong> (2 to 3 minutes)</td></tr>
+    <tr><td><strong>Endurance</strong></td><td>Longer, less intense</td><td><strong>Short</strong></td></tr>
+</table>
+
+<p><strong>High-intensity interval training (HIIT)</strong> has very hard work periods and short rests, for example 8 × 20 seconds with 10 seconds of rest.</p>
+
+<ul>
+    <li><strong>Advantages:</strong> trains both systems, takes little time, easy to measure and control</li>
+    <li><strong>Disadvantages:</strong> exhausting, needs planning and motivation, risky for untrained people</li>
+</ul>
+
+<h2>5. Circuit training</h2>
+
+<p>You go from <strong>station</strong> to station, for example 40 seconds of work and 20 seconds of rest.</p>
+
+<p><strong>Planning a circuit:</strong></p>
+
+<ol>
+    <li>Choose exercises that suit the <strong>sport</strong>.</li>
+    <li>Next to each other, put stations for <strong>different muscles</strong>, so that they can recover.</li>
+    <li>Set the <strong>work and rest</strong> times and the number of rounds.</li>
+    <li>Overload: longer work, shorter rests or one more round.</li>
+</ol>
+
+<ul>
+    <li><strong>Advantages:</strong> fits any sport, many people at once, varied, can include skills</li>
+    <li><strong>Disadvantages:</strong> takes time and space to set up; technique may get worse when you're tired</li>
+</ul>
+
+<h2>6. Weight training</h2>
+
+<div class="definition">
+    A <strong>repetition</strong> is one complete lift. A <strong>set</strong> is a group of repetitions without a break.
+</div>
+
+<table>
+    <tr><th>Aim</th><th>Weight</th><th>Example</th></tr>
+    <tr><td><strong>Strength, power</strong></td><td>Above 70% of 1RM</td><td>3 sets of 4 to 8</td></tr>
+    <tr><td><strong>Muscular endurance</strong></td><td>Below 70% of 1RM</td><td>3 sets of 12 to 15</td></tr>
+</table>
+
+<ul>
+    <li><strong>Advantages:</strong> trains <strong>exact</strong> muscle groups, easy to increase the load, suits almost every sport</li>
+    <li><strong>Disadvantages:</strong> needs equipment, risk of <strong>injury</strong> with poor technique, and a <strong>spotter</strong> is needed for heavy free weights</li>
+</ul>
+
+<p><em>A rower's 1RM is 90 kg. Suggest a set for muscular endurance.</em></p>
+
+<div class="answer">
+    <p>Below 70% of 90 kg is less than 63 kg. So for example 50 kg, 3 sets of 15 repetitions.</p>
+</div>
+
+<h2>7. Plyometric training</h2>
+
+<p>In a jump, the muscle first <strong>stretches</strong> (eccentric contraction) and then <strong>shortens</strong> quickly (concentric contraction). It stores energy like a spring. Examples are box jumps, hurdle hops and clap press-ups.</p>
+
+<ul>
+    <li><strong>Advantages:</strong> improves power, needs little equipment, very specific to jumping sports</li>
+    <li><strong>Disadvantages:</strong> <strong>high impact</strong> on joints, so not for beginners or injured athletes; needs rest days</li>
+</ul>
+
+<h2>8. Stretching</h2>
+
+<p><strong>Static stretching</strong> means that you stretch a warm muscle, hold the position for up to <strong>30 seconds</strong> and don't bounce. It's best after training.</p>
+
+<ul>
+    <li><strong>Advantages:</strong> safe, simple, no equipment</li>
+    <li><strong>Disadvantages:</strong> some muscles are hard to stretch; long static stretches just before a sprint can reduce power</li>
+</ul>
+
+<h2>9. Altitude training</h2>
+
+<p>At more than about <strong>2,000 m</strong> above sea level, there's <strong>less oxygen</strong> in each breath. After some weeks, the body makes more <strong>red blood cells</strong>, so more oxygen is carried when the athlete returns to sea level.</p>
+
+<ul>
+    <li><strong>Advantages:</strong> better endurance for some weeks after returning</li>
+    <li><strong>Disadvantages:</strong> expensive, training is harder at first, altitude sickness is possible, and the effect is <strong>lost</strong> after a few weeks</li>
+    <li>It doesn't help <strong>anaerobic</strong> athletes such as weightlifters very much.</li>
+</ul>
+
+<h2>10. Choosing and justifying</h2>
+
+<p>Ask three questions: Which <strong>component</strong> does the sport need? Which <strong>energy system</strong> does it use? Does the method suit the <strong>person</strong> (age, fitness, equipment)?</p>
+
+<div class="answer">
+    <p><em>A volleyball player wants to jump higher.</em> Plyometric training, because it improves power in the legs and the jumps are like those at the net. As the impact is high, two sessions a week with rest days in between are enough.</p>
+</div>
+
+<h2>11. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why fartlek training is suitable for a midfielder in football. (3 marks)</em></p>
+
+<div class="answer">
+    <p>The midfielder walks, jogs and sprints in a match, and fartlek has the same changes of pace. So it trains the aerobic and the anaerobic system. It can also be done on grass, which makes it specific.</p>
+</div>
+
+<h2>12. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>fartlek</strong> (no fixed rests) and <strong>interval</strong> training (planned rests).</li>
+    <li>Recommending plyometrics for <strong>beginners</strong> without mentioning the risk.</li>
+    <li>Writing "it makes you fitter" and not naming a <strong>component</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe each method with an example session?</li>
+    <li>Can you give two advantages and disadvantages of each?</li>
+    <li>Can you match methods with six different sports?</li>
+    <li>Can you apply overload to each method?</li>
+</ul>
+
+</div>
+</body>
+</html>

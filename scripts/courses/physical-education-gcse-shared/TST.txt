@@ -1,0 +1,101 @@
+# Fitness tests, protocols, reasons, limitations (a p o e)
+## green
+Which component does the sit and reach test measure? | Flexibility | Strength | Speed | Agility
+Which component does the vertical jump test measure? | Power | Balance | Flexibility | Muscular endurance
+Which component does the Illinois test measure? | Agility | Strength | Flexibility | Muscular endurance
+Which component does the grip dynamometer test measure? | Strength | Speed | Balance | Coordination
+Which component does the 30 m sprint test measure? | Speed | Strength | Flexibility | Cardiovascular endurance
+Which component does a sit-up test measure? | Muscular endurance | Reaction time | Agility | Speed
+[aoe] Which component does the multi-stage fitness test (bleep test) measure? | Cardiovascular endurance | Power | Flexibility | Reaction time
+[aoe] Which component does the stork stand test measure? | Balance | Speed | Strength | Agility
+[aoe] Which component does the ruler drop test measure? | Reaction time | Flexibility | Strength | Power
+[aoe] Which component does the wall toss (alternate hand throw) test measure? | Coordination | Flexibility | Speed | Muscular endurance
+[p] Which component does the Cooper 12-minute test measure? | Cardiovascular endurance | Power | Flexibility | Strength
+[p] What do you do in the Cooper 12-minute run? | Run as far as you can in 12 minutes | Run 12 kilometres as fast as you can without a stop | Step on and off a bench until you are tired | Run 12 short sprints with a break after each one
+[p] Which test uses a bench and a pulse count? | Harvard step test | Illinois agility run | Sit and reach test | Vertical jump test
+[p] Which component does the Harvard step test measure? | Cardiovascular endurance | Agility | Strength | Speed
+In which unit is the result of the 30 m sprint given? | Seconds | Centimetres | Kilograms | Levels
+In which unit is the result of the sit and reach test given? | Centimetres | Seconds | Kilograms | Beats a minute
+In which unit is the result of the vertical jump given? | Centimetres | Seconds | Kilograms | Repetitions
+Which equipment is needed for the Illinois test? | Cones and a stopwatch | A box and a long ruler | A hand dynamometer | A chair and a clear wall
+Why do people do fitness tests? | To find strengths and weaknesses | To replace their training | To avoid having to warm up | To raise their resting pulse
+What is "normative data"? | Average results of a large group | The best result ever reached in a test | The rules for carrying out a test | The results of one athlete over many years
+What should you do before a fitness test? | Warm up properly | Eat a large meal | Do a hard training session | Lie down for an hour
+When should a coach repeat a test to see progress? | After several weeks | After five minutes | Every hour of the session | Only once in a lifetime
+What does it mean if a test is "valid"? | It measures what it should measure | It gives the same result every time | It's quick and doesn't cost anything | It's used by professional athletes
+What does it mean if a test is "reliable"? | It gives the same result each time | It measures what it's supposed to measure | It's taken by a large number of people | It's fun and easy to understand
+## amber
+What do you do in the Illinois agility test? | Sprint around and between cones over a marked course | Run up and down between two lines in time with bleeps | Jump over a row of cones as often as possible | Run in a straight line for 30 metres
+How is the vertical jump measured? | Highest touch in the jump minus standing reach | Highest touch in the jump plus standing reach | Distance from the take-off line to the heels | Number of jumps in 30 seconds
+What makes the sit and reach result unfair to compare? | Arm and leg length affect it | The weather affects it | The heart rate affects it | The colour of the box affects it
+Why is the best of three attempts often used in tests? | One attempt may go wrong and not show the real ability | Three attempts make the muscles larger during the test | The average of three attempts can never be worked out | One attempt would take far too much time
+Why might a player do badly in a maximal test although he's fit? | He may lack motivation on the day | He may have rested too well before | The test may be too easy for everyone | The norms may be lower for his age
+Why is a sit-up test a limited measure of fitness for a cyclist? | It tests the stomach and not the legs | It tests the legs and not the stomach | It takes too long to carry out | It needs very expensive equipment
+Which test suits a long jumper best? | Vertical jump | Sit-up test | Grip dynamometer | Illinois run
+Which test suits a badminton player's movement on court best? | Illinois agility test | Grip dynamometer | Sit-up test | Vertical jump
+What does the grip dynamometer not tell you? | How strong the legs are | How hard the hand can squeeze | Which hand is stronger | How the result compares with norms
+Two weeks apart, the same runner does the 30 m sprint on grass and on a track. What's the problem? | The surface has changed, so the results can't be compared | The distance is too long to measure speed in a runner | The test measures agility and not speed on grass | The runner should have used two different stopwatches
+A boy aged 15 does 43 sit-ups in the test. Norms: poor under 30, average 30 to 39, good 40 to 47, excellent over 47. What's his rating? | Good | Average | Excellent | Poor
+Which is a limitation of most fitness tests? | They don't copy the conditions of a competition | They can never be repeated by the same person | They always improve the athlete's skill | They don't produce any numbers
+How can a test motivate an athlete? | The results give a target to beat next time | The results show that training isn't needed | The test replaces the next competition | The test makes the muscles grow at once
+Why should the same person measure the results before and after a programme? | So that the way of measuring stays the same | So that the athlete can't see the results | So that the second result is always better | So that no equipment is needed
+What is a "maximal" test? | A test in which you work as hard as you can | A test in which you work at an easy pace | A test that only top athletes may take | A test with the largest number of people
+Which safety rule belongs to a one rep max test? | Use a spotter and good technique | Do it alone and as fast as possible | Do it straight after a long run | Use a weight that you have never tried
+What should be done first when a player starts a new training programme? | Test the components that matter for the sport | Test only the components in which the player is best | Train for a year and then do the first test | Buy the equipment that the best team uses
+Sprint times: 5.2 s in January and 4.9 s in March. What has happened? | Speed has improved, as the time is shorter | Speed has got worse, as the number is smaller | Speed is the same, as 0.3 s is a mistake | Agility has improved, but speed hasn't
+Why can't a hockey team be chosen by fitness tests alone? | Tests don't measure skill and decisions in the game | Tests are only allowed for players over 18 | Tests measure teamwork, but not fitness | Tests show results that change every minute
+Which test result would a coach want to see go down? | Time in the Illinois test | Distance in the vertical jump | Number of sit-ups | Reach in the sit and reach test
+## red
+A dancer scores +18 cm in the sit and reach test. Norms: excellent over +14. What can't you conclude? | That her shoulders are flexible too | That her lower back and hamstrings are flexible | That she's above the average for her group | That her result is in the top category
+A 1,500 m runner improves her vertical jump by 6 cm, but her race time stays the same. Why? | Power isn't the main component in her event | Power is the only component in her event | The jump test measures her heart and lungs | The race time can't be measured reliably
+A coach tests agility at 9 a.m. in week 1 and after a hard session in week 8. The result is worse. What's the best conclusion? | Tiredness may have affected the second test, so repeat it fresh | The training has failed, so the programme should be stopped | The Illinois test isn't able to measure agility at all | Agility always falls after eight weeks of training
+Which improvement would make a speed test more specific to a cricketer? | Running 20 m between the wickets with bat and pads | Running 100 m on a track in spikes | Running 30 m on grass in trainers after lunch | Running around cones for as long as possible
+Player A: 30 m in 4.3 s, Illinois 17.2 s. Player B: 4.6 s and 15.4 s. Which statement is justified? | A is faster in a straight line, and B changes direction better | A is better in both tests, so A should be chosen | B is faster in a straight line, and A changes direction better | The two tests measure the same component of fitness
+Vertical jump: standing reach 221 cm, jumps to 268, 272 and 270 cm. What's the result? | 51 cm | 49 cm | 47 cm | 272 cm
+Why can the average of a group hide what a coach needs to know? | Some players may have improved, while others have got worse | The average is always the result of the best player | An average can't be worked out with fewer than 100 players | The average changes whenever the norms are changed
+The norms used by a club are from 1985. Why is this a problem? | The population's fitness may have changed since then | The tests can't be compared with any numbers | The players were not allowed to take the tests then | Old data always contain mistakes in the units
+A player's result rises from "poor" to "average" in one test. Another stays "excellent". Who has made more progress? | The first player, as there was more room to improve | The second player, as excellent is the better category | Neither, as categories say nothing about players | Both have made exactly the same progress
+Which change would make a grip strength test more reliable? | Always the same hand, arm position and number of attempts | A different dynamometer for every single attempt | Longer and longer rests before each of the attempts | A new person to read the scale each time
+## w-green
+S | the component of fitness measured by each test: sit and reach, vertical jump, Illinois test. | Flexibility; Power; Agility
+S | three reasons for fitness testing. | Find strengths and weaknesses; Measure progress; Motivate, set goals or compare with norms
+X | how the 30 m sprint test is carried out. | Mark 30 m on a flat surface and warm up; Sprint from a start line while a partner times it, and take the best result
+X | why tests should always be done under the same conditions. | Then only the performer's fitness has changed; So the results can be compared fairly
+## w-amber
+X | how the vertical jump test is carried out and measured. | Stand next to a wall and mark the standing reach with flat feet; Jump as high as you can from both feet and mark the wall; Measure the distance between the marks and take the best of three
+X | two limitations of fitness tests. | They're often not specific to a sport, so they don't copy the movements in a game; Results depend on motivation, so a tired or bored person does worse than they could
+C | Norms for the grip test for boys aged 16, in kg: under 36 poor, 36 to 44 average, 45 to 56 good, over 56 excellent. Ryan's results: week 1: 41, week 10: 47. Give his rating both times and work out the improvement in per cent. | Average; Good; 6 ÷ 41 = 14.6%
+N | A football coach tests a new winger with the 30 m sprint, the Illinois test and a grip dynamometer test. ~ how suitable the three tests are for this player. | A winger sprints past defenders, so speed matters; The 30 m distance is typical of a run in a match; The Illinois test measures changes of direction, which a winger needs to beat a player; But neither test uses a ball or an opponent; Grip strength is hardly needed in football; A test of cardiovascular endurance would be more useful; So the first two are suitable, the third isn't
+## w-red
+E | A PE department wants to test all students every month and put the results on the wall. ~ this plan. | Regular tests show progress and weaknesses; Results can motivate students to set goals; Teachers can plan lessons better; But monthly tests take time away from activity; Changes in four weeks are small; Public results can embarrass weaker students and put them off sport; Growth and motivation affect the results; Conclusion: test two or three times a year and keep the results private
+E | A netball club uses only the vertical jump and the sit-up test to select players. ~ this choice of tests. | The vertical jump shows leg power for catching and defending; Sit-ups show muscular endurance of the trunk; Both are cheap and quick; There are norms to compare with; But netball also needs agility, speed, coordination and endurance; The Illinois test and a run would be more specific; No test shows passing, shooting or decisions; Conclusion: add other tests and watch the players in a match
+## practice
+S | the equipment for the Illinois agility test. | Cones; Stopwatch
+S | the component of fitness for each test: grip dynamometer, sit-ups, 30 m sprint. | Strength; Muscular endurance; Speed
+X | how the sit and reach test is carried out. | Sit with straight legs and the feet flat against the box; Reach forward slowly and hold, and read the distance in centimetres
+X | how the Illinois agility test is carried out. | Start lying face down behind the line; On "go", run around and through the cones as fast as possible; The time in seconds is the result
+X | the difference between validity and reliability. | A valid test measures the component that it should measure; A reliable test gives the same result when it's repeated
+C | Standing reach 205 cm, best jump 251 cm. Work out the result and name the component. | 46 cm; Power
+C | Illinois test: week 1: 18.4 s, week 6: 17.5 s, week 12: 16.9 s. Describe the change and say which component has improved. | The time falls by 1.5 s in 12 weeks; Agility
+X | why normative data are useful for a 15-year-old athlete. | They show how the athlete compares with others of the same age and sex; So strengths and weaknesses become clear
+X | why a coach shouldn't compare a 13-year-old's result with norms for adults. | The body is still growing; So the comparison would be unfair and might demotivate the athlete
+S | two things that can make a test result unreliable. | Tiredness, lack of motivation or no warm-up; Mistakes in timing or measuring, or different surfaces
+X | why a performer should warm up before a sprint test. | Warm muscles work faster; The risk of a muscle strain is lower
+X | why the grip dynamometer test suits a judo player. | Judo players have to hold on to the opponent's jacket; So hand strength decides whether they can control a throw
+C | Sit-ups in one minute. Girls aged 15: under 25 poor, 25 to 33 average, 34 to 41 good, over 41 excellent. Mia: 32, Jo: 42. Give both ratings and say how many more Mia needs for the next category. | Average; Excellent; 2
+N | A 400 m runner is tested in September and again in December. Sprint: 4.6 s and 4.4 s. Sit-ups: 38 and 39. Sit and reach: +12 cm and +6 cm. ~ the results and what they mean for her training. | Speed has improved by 0.2 s; This is important for the 400 m; Muscular endurance of the trunk is almost the same; Flexibility has got worse by 6 cm; She may have left out stretching; Less flexibility can shorten the stride and lead to injuries; So she should go on with speed work and add stretching
+N | A rugby coach thinks about testing his forwards with a one rep max, a grip test and a 30 m sprint. ~ how useful these tests are. | Forwards need strength in the scrum and in tackles; The one rep max shows maximal strength; It must be done with a spotter and good technique; Grip strength helps to hold the ball and opponents; Speed matters over short distances, so 10 m would be more specific; Endurance for 80 minutes isn't tested; Results can be compared again after some weeks
+N | Two students do the same press-up test. One of them lowers the chest to the floor, and the other bends the arms only a little and reaches a higher score. ~ what this shows about fitness testing. | The students didn't follow the same protocol; So the scores can't be compared; The test isn't reliable; The higher score doesn't show better muscular endurance; Clear rules are needed, e.g. chest to a fist's height; A partner should count only correct ones; Norms are only useful if the same rules apply
+E | "Fitness tests are a waste of time. The only real test is the match." ~ this opinion. | A match shows skill, tactics and how fitness is used under pressure; Tests don't copy it; Motivation may be lower in a test; But a match doesn't show which component is weak; Tests give numbers that can be compared; They show progress after a programme; They help to set targets; Conclusion: tests and matches complete each other
+E | A runner wants to use a smartwatch that estimates fitness instead of doing fitness tests. ~ this idea. | The watch collects data all the time without any effort; It shows pulse, pace and trends; It's motivating; But its values are estimates and may be wrong; It doesn't test strength, flexibility or agility; A run test measures the real performance; Tests can be compared with norms; Conclusion: a useful addition but no full replacement
+X | why a vertical jump test is more useful for a volleyball player than a sit and reach test. | Players jump to spike and block, so leg power decides who's higher; Flexibility of the lower back is needed much less
+C | A group of ten has a mean Illinois time of 17.0 s. Nine of them have a mean of 16.8 s. Work out the time of the tenth person. | 170 − 151.2; 18.8 s
+## cards
+Which test measures agility, and how? ~~ Illinois agility test: run around cones, time in seconds.
+Which test measures flexibility, and how? ~~ Sit and reach: reach forward with straight legs, distance in cm.
+Which test measures power, and how? ~~ Vertical jump: jump height minus standing reach, in cm.
+Which test measures strength, and how? ~~ Grip dynamometer: squeeze as hard as you can, result in kg.
+Which test measures speed, and how? ~~ 30 m sprint, time in seconds.
+Why do coaches test fitness? ~~ Strengths, weaknesses, progress, starting level, motivation, comparison with norms.
+What are the limits of fitness tests? ~~ Not sport-specific, depend on motivation, may be unreliable, no pressure of competition.
+What is the difference between validity and reliability? ~~ Valid: measures the right thing. Reliable: gives the same result again.

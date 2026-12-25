@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.7 — Effects of Exercise on the Body</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.7 Effects of Exercise on the Body</h1>
+<p class="spec-ref">Edexcel GCSE Physical Education (1PE0) &mdash; Component 1: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Run up a flight of stairs, and you notice it at once: your heart beats faster and you breathe harder. Do it every day for months, and something else happens: it gets <strong>easier</strong>. This topic is about both: what exercise does to your body <strong>now</strong>, and how it <strong>changes</strong> it over time.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Effects of exercise over time" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_eff" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Immediate</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Hot, sweaty,</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">faster heart rate</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Short term</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Up to 36 hours:</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">tired, sore muscles</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pe_eff)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Long term</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Months and years:</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the body adapts</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pe_eff)"/>
+</svg></div>
+
+<h2>1. Immediate effects: during exercise</h2>
+
+<table>
+    <tr><th>System</th><th>Change</th><th>Reason</th></tr>
+    <tr><td><strong>Heart</strong></td><td><strong>Heart rate</strong>, stroke volume and cardiac output go <strong>up</strong></td><td>Muscles need more oxygen and glucose</td></tr>
+    <tr><td><strong>Breathing</strong></td><td><strong>Faster and deeper</strong></td><td>More oxygen in, more carbon dioxide out</td></tr>
+    <tr><td><strong>Blood</strong></td><td>More goes to the <strong>muscles</strong>, less to the gut</td><td>Vasodilation and vasoconstriction</td></tr>
+    <tr><td><strong>Muscles</strong></td><td><strong>Warmer</strong> and more elastic; lactic acid builds up in hard work</td><td>They release energy</td></tr>
+    <tr><td><strong>Skin</strong></td><td><strong>Red and sweaty</strong></td><td>The body loses heat</td></tr>
+</table>
+
+<p><em>Why do you sweat?</em></p>
+
+<div class="answer">
+    <p>Working muscles produce heat. When sweat evaporates from the skin, it takes heat away, so the body temperature doesn't rise too much. That's also why you have to drink enough.</p>
+</div>
+
+<h2>2. Short-term effects: the next 24 to 36 hours</h2>
+
+<ul>
+    <li><strong>Tiredness</strong></li>
+    <li><strong>Aching</strong> muscles (DOMS) and sometimes cramp</li>
+    <li><strong>Light-headedness</strong>, above all if you stop suddenly after a hard effort</li>
+    <li><strong>Nausea</strong> (feeling sick)</li>
+</ul>
+
+<p>These effects pass. A good cool-down, food, water and sleep make them weaker.</p>
+
+<h2>3. Long-term effects: months and years</h2>
+
+<p>The body <strong>adapts</strong> to regular training. It gets better at exactly the thing you train.</p>
+
+<h3>Heart and blood vessels</h3>
+
+<ul>
+    <li>The heart muscle becomes <strong>larger and stronger</strong>: <strong>cardiac hypertrophy</strong>.</li>
+    <li><strong>Stroke volume</strong> goes up, at rest and in exercise.</li>
+    <li>So the <strong>resting heart rate</strong> goes <strong>down</strong>. Below 60 beats a minute, it's called <strong>bradycardia</strong>. Top cyclists can have a pulse of 40.</li>
+    <li>The <strong>maximum cardiac output</strong> goes up.</li>
+    <li>More <strong>capillaries</strong> form around the muscles, and there are more <strong>red blood cells</strong>.</li>
+    <li><strong>Blood pressure</strong> at rest often falls, and arteries stay elastic.</li>
+</ul>
+
+<p><em>The cardiac output at rest is 5 litres. After training, the pulse has fallen from 70 to 50. What has happened to the stroke volume?</em></p>
+
+<div class="answer">
+    <p>Before: 5,000 ÷ 70 = 71 ml. After: 5,000 ÷ 50 = <strong>100 ml</strong>. The heart now does the same work with 20 fewer beats a minute.</p>
+</div>
+
+<h3>Breathing</h3>
+
+<p>The diaphragm and intercostals get <strong>stronger</strong>. So tidal volume and minute volume in hard exercise can rise, and more oxygen gets into the blood.</p>
+
+<h3>Muscles</h3>
+
+<ul>
+    <li><strong>Hypertrophy:</strong> muscles grow and become <strong>stronger</strong> (strength training).</li>
+    <li>Better <strong>muscular endurance:</strong> they resist tiredness for longer (aerobic training).</li>
+    <li>They can deal with more <strong>lactic acid</strong>.</li>
+</ul>
+
+<h3>Bones, ligaments and tendons</h3>
+
+<ul>
+    <li><strong>Bones</strong> become <strong>denser</strong> through weight-bearing exercise.</li>
+    <li><strong>Ligaments and tendons</strong> get stronger, so joints are more stable.</li>
+</ul>
+
+<p>This lowers the risk of injuries, and of <strong>osteoporosis</strong> in old age.</p>
+
+<h3>Body shape and fitness</h3>
+
+<p>Body fat may go down, and muscle mass may go up. Endurance, strength, speed and suppleness improve. This often gives people more confidence too.</p>
+
+<div class="exam-tip">Always connect the adaptation with the <strong>performance</strong>. "Her heart is larger" is only the start. Go on: "so it pumps more blood per beat, more oxygen reaches her muscles, and she can keep up a faster pace."</div>
+
+<h2>4. Different training, different adaptations</h2>
+
+<table>
+    <tr><th>Performer</th><th>Main training</th><th>Typical adaptations</th></tr>
+    <tr><td><strong>Marathon runner</strong></td><td>Long aerobic runs</td><td>Large heart, low resting pulse, many capillaries and red blood cells</td></tr>
+    <tr><td><strong>Weightlifter</strong></td><td>Heavy weights</td><td>Large muscles, strong tendons, dense bones</td></tr>
+    <tr><td><strong>Gymnast</strong></td><td>Strength and stretching</td><td>Strength without too much bulk, great flexibility</td></tr>
+</table>
+
+<h2>5. Rest is part of training</h2>
+
+<p>Adaptation doesn't happen during the session but <strong>afterwards</strong>, while you rest. Without enough recovery, you risk <strong>overtraining</strong>: constant tiredness, illness, injuries and worse results. A resting pulse that's clearly higher than normal on several mornings can be a warning sign.</p>
+
+<p>And if you stop training, the effects are lost again. This is called <strong>reversibility</strong>.</p>
+
+<h2>6. Why do people adapt differently?</h2>
+
+<p>Two friends follow the same programme, but one improves more. Possible reasons are <strong>age</strong>, <strong>genes</strong>, the fitness they started with, food, sleep and how hard they really trained. Beginners usually improve quickly, while a top athlete works for months for a tiny gain.</p>
+
+<h2>7. Using data</h2>
+
+<p><em>Resting pulse in a 12-week programme: 78, 74, 69, 66</em></p>
+
+<div class="answer">
+    <p>The pulse falls by 12 beats, from 78 to 66. The biggest fall, 5 beats, comes in weeks 4 to 8. The heart has become stronger and pumps more blood per beat. So cardiovascular fitness has improved.</p>
+</div>
+
+<p>Use <strong>figures</strong> from the table, describe the <strong>trend</strong> and then <strong>explain</strong> it.</p>
+
+<div class="answer">
+    <p><em>Model sentence for an adaptation:</em> "The heart muscle gets thicker, so more blood leaves the heart with every beat. At rest, fewer beats are enough."</p>
+</div>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how long-term aerobic training helps a distance runner. (4 marks)</em></p>
+
+<div class="answer">
+    <p>The heart becomes larger and stronger. So stroke volume and cardiac output rise. More oxygen reaches the working muscles. This means that the runner can keep up a faster pace before lactic acid builds up.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Giving a <strong>long-term</strong> effect when the question asks for an immediate one.</li>
+    <li>Saying that <strong>heart rate</strong> goes down "in exercise". It's the <strong>resting</strong> heart rate that falls through training.</li>
+    <li>Writing that fat "<strong>turns into</strong> muscle". They're different tissues.</li>
+    <li>Naming an effect without the benefit for the <strong>performer</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you sort effects into immediate, short term and long term?</li>
+    <li>Can you explain why the resting pulse of athletes is low?</li>
+    <li>Can you name adaptations for an endurance and a strength athlete?</li>
+    <li>Can you describe and explain a graph of training results?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.3 — The Muscular System</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 The Muscular System</h1>
+<p class="spec-ref">AQA GCSE Physical Education (8582) &mdash; Paper 1: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>You have more than 600 muscles, but you need to know only about a dozen. In this topic, you learn where they are, how they work in <strong>pairs</strong> and which <strong>type of contraction</strong> they use. Then you can analyse nearly any movement in sport.</p>
+
+<h2>1. The main muscles</h2>
+
+<table>
+    <tr><th>Muscle</th><th>Where?</th><th>Main action</th><th>Example in sport</th></tr>
+    <tr><td><strong>Deltoid</strong></td><td>Shoulder</td><td><strong>Abducts</strong> the arm (raises it sideways)</td><td>Blocking a shot in basketball</td></tr>
+    <tr><td><strong>Pectorals</strong></td><td>Chest</td><td><strong>Adduct</strong> the arm, bring it across the body</td><td>Forehand in tennis, press-up</td></tr>
+    <tr><td><strong>Latissimus dorsi</strong></td><td>Sides of the back</td><td><strong>Adducts</strong> and extends the arm</td><td>Pull in swimming, chin-up</td></tr>
+    <tr><td><strong>Biceps</strong></td><td>Front of the upper arm</td><td><strong>Flexes</strong> the elbow</td><td>Chin-up, biceps curl</td></tr>
+    <tr><td><strong>Triceps</strong></td><td>Back of the upper arm</td><td><strong>Extends</strong> the elbow</td><td>Throw-in, press-up</td></tr>
+    <tr><td><strong>Abdominals</strong></td><td>Stomach</td><td><strong>Flex</strong> the trunk</td><td>Sit-up</td></tr>
+    <tr><td><strong>Gluteals</strong></td><td>Buttocks</td><td><strong>Extend</strong> the hip</td><td>Push in sprinting</td></tr>
+    <tr><td><strong>Quadriceps</strong></td><td>Front of the thigh</td><td><strong>Extend</strong> the knee</td><td>Kicking, jumping</td></tr>
+    <tr><td><strong>Hamstrings</strong></td><td>Back of the thigh</td><td><strong>Flex</strong> the knee</td><td>Heel to buttocks in sprinting</td></tr>
+    <tr><td><strong>Gastrocnemius</strong></td><td>Calf</td><td><strong>Plantar flexes</strong> the ankle</td><td>Take-off in a jump</td></tr>
+    <tr><td><strong>Hip flexors</strong></td><td>Front of the hip</td><td><strong>Flex</strong> the hip</td><td>Lifting the knee in a sprint</td></tr>
+    <tr><td><strong>Tibialis anterior</strong></td><td>Shin</td><td><strong>Dorsiflexes</strong> the ankle</td><td>Landing on the heel</td></tr>
+    <tr><td><strong>Rotator cuffs</strong></td><td>Around the shoulder</td><td><strong>Rotate</strong> the arm and keep the shoulder stable</td><td>Bowling, throwing</td></tr>
+</table>
+
+<h2>2. Antagonistic pairs</h2>
+
+<p>A muscle can only <strong>pull</strong>. It can never push. So every movement needs a second muscle that can pull the bone <strong>back</strong>.</p>
+
+<div class="definition">
+    The <strong>agonist</strong> (prime mover) <strong>contracts</strong> and causes the movement. The <strong>antagonist</strong> <strong>relaxes</strong> and lengthens.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Four antagonistic pairs" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_pairs" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Elbow</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Biceps</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and triceps</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Knee</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Hamstrings</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and quadriceps</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Hip</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Hip flexors</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and gluteals</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Ankle</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Tibialis anterior</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and gastrocnemius</text>
+</svg></div>
+
+<table>
+    <tr><th>Joint</th><th>Movement</th><th>Agonist</th><th>Antagonist</th></tr>
+    <tr><td><strong>Elbow</strong></td><td>Flexion</td><td>Biceps</td><td>Triceps</td></tr>
+    <tr><td></td><td>Extension</td><td>Triceps</td><td>Biceps</td></tr>
+    <tr><td><strong>Knee</strong></td><td>Flexion</td><td>Hamstrings</td><td>Quadriceps</td></tr>
+    <tr><td></td><td>Extension</td><td>Quadriceps</td><td>Hamstrings</td></tr>
+    <tr><td><strong>Hip</strong></td><td>Flexion</td><td>Hip flexors</td><td>Gluteals</td></tr>
+    <tr><td></td><td>Extension</td><td>Gluteals</td><td>Hip flexors</td></tr>
+    <tr><td><strong>Ankle</strong></td><td>Plantar flexion</td><td>Gastrocnemius</td><td>Tibialis anterior</td></tr>
+    <tr><td></td><td>Dorsiflexion</td><td>Tibialis anterior</td><td>Gastrocnemius</td></tr>
+    <tr><td><strong>Shoulder</strong></td><td>Abduction</td><td>Deltoid</td><td>Latissimus dorsi</td></tr>
+</table>
+
+<p>If the movement changes direction, the two muscles <strong>swap</strong> their roles.</p>
+
+<div class="exam-tip">Name the <strong>joint</strong> first, then the <strong>movement</strong>, then the <strong>muscle</strong>. In a kick, the answer for the knee is "quadriceps", but for the hip it's "hip flexors".</div>
+
+<h2>3. Types of contraction</h2>
+
+<table>
+    <tr><th>Type</th><th>What happens to the muscle?</th><th>Example: biceps curl</th></tr>
+    <tr><td><strong>Concentric</strong></td><td>It <strong>shortens</strong></td><td>Lifting the weight</td></tr>
+    <tr><td><strong>Eccentric</strong></td><td>It <strong>lengthens</strong> under tension and controls the movement</td><td>Lowering the weight <strong>slowly</strong></td></tr>
+    <tr><td><strong>Isometric</strong></td><td>Its length <strong>doesn't change</strong>; no movement</td><td>Holding the weight still</td></tr>
+</table>
+
+<p>Concentric and eccentric contractions are both <strong>isotonic</strong>: the muscle changes its length and something moves.</p>
+
+<h3>The tricky case</h3>
+
+<p>In the <strong>downward</strong> phase of a biceps curl, the elbow <strong>extends</strong>. So is the triceps the agonist? No! Gravity pulls the weight down. The <strong>biceps</strong> works <strong>eccentrically</strong> to slow it down. In the same way, the triceps works in <strong>both</strong> phases of a press-up:</p>
+
+<table>
+    <tr><th>Press-up</th><th>Movement at the elbow</th><th>Agonist</th><th>Contraction</th></tr>
+    <tr><td><strong>Up</strong></td><td>Extension</td><td>Triceps</td><td>Concentric</td></tr>
+    <tr><td><strong>Down</strong></td><td>Flexion</td><td>Triceps</td><td>Eccentric</td></tr>
+</table>
+
+<p>Eccentric work also happens when you <strong>land</strong> (quadriceps), walk <strong>downhill</strong> or slow the leg down <strong>after a kick</strong> (hamstrings). It makes muscles especially sore the next day.</p>
+
+<p>Isometric examples: a handstand, a plank, a wall sit, a ski tuck, or a scrum in which nobody moves.</p>
+
+<h2>4. Analysing a movement</h2>
+
+<p><em>How do the leg muscles work in a vertical jump?</em></p>
+
+<div class="answer">
+    <p><strong>Down:</strong> hips and knees flex. The quadriceps work eccentrically to control this.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Up:</strong> the gluteals extend the hip, the quadriceps extend the knee, and the gastrocnemius plantar flexes the ankle. All three contract concentrically.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Effect:</strong> together they produce a lot of power, so the player jumps higher and can win the ball.</p>
+</div>
+
+<h2>5. Why balance matters</h2>
+
+<p>Muscles in a pair should be trained <strong>equally</strong>. Many footballers have very strong quadriceps from kicking. After the kick, the hamstrings have to slow the leg down. If they're much weaker, they can <strong>tear</strong>. That's why coaches add exercises for the hamstrings, and why a good training programme always includes <strong>both</strong> sides of a joint.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how an antagonistic pair works in a biceps curl. (2 marks)</em></p>
+
+<div class="answer">
+    <p>On the way up, the biceps contracts as the agonist and bends the elbow. The triceps is the antagonist and relaxes, so that the arm can bend.</p>
+</div>
+
+<p><em>Which muscles does a rower use to push the legs straight and to pull the oar in?</em></p>
+
+<div class="answer">
+    <p>The quadriceps extend the knees. Then the biceps flex the elbows and the latissimus dorsi pulls the arms back.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>hamstrings</strong> (back) and <strong>quadriceps</strong> (front).</li>
+    <li>Saying that the agonist is always the muscle that <strong>shortens</strong>. It can also work eccentrically.</li>
+    <li>Using names such as "abs", "pecs" or "calf" instead of the <strong>full</strong> names.</li>
+    <li>Writing that a muscle "pushes" a bone.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you point to each muscle on your own body and say what it does?</li>
+    <li>Can you name the pair at the elbow, knee, hip and ankle?</li>
+    <li>Can you explain the three types of contraction with one example each?</li>
+    <li>Can you analyse a kick, a press-up and a jump?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+# Using data (a p o e)
+## green
+What are "quantitative data"? | Information in numbers | Information in opinions | Information from pictures only | Information that is secret
+What are "qualitative data"? | Descriptions and opinions | Times and distances | Heart rates in numbers | Results of a sprint
+Which is an example of quantitative data? | A heart rate of 142 | "I felt tired at the end" | "The team played well" | A comment on style
+Which is an example of qualitative data? | "The pass was too slow" | 23 sit-ups | 4.6 seconds | 1.82 metres
+Which graph shows a change over time best? | A line graph | A pie chart | A single number | A list of names
+Which graph shows shares of a whole best? | A pie chart | A line graph | A scatter graph | A timetable
+Which graph compares separate groups best? | A bar chart | A line graph | A pulse curve | A map
+Which method collects quantitative data? | A questionnaire with tick-boxes | A long open interview | A diary of feelings | A free discussion
+Which method collects qualitative data? | An interview with open questions | A stopwatch | A heart rate monitor | A tape measure
+What belongs on each axis of a graph? | A name and a unit | The author's name | A picture | The highest score only
+What's the mean of 4, 6 and 8? | 6 | 4 | 8 | 18
+What's the range of 12, 15, 20 and 9? | 11 | 14 | 20 | 9
+What does a "trend" show? | The general direction of the data | One mistake in the data | The name of the graph | The first value only
+What's 20% of 150 members? | 30 | 20 | 15 | 45
+What's 45 out of 60 as a percentage? | 75% | 45% | 60% | 15%
+Resting pulse falls from 72 to 63. What's the change? | 9 beats a minute lower | 9 beats a minute higher | 135 beats a minute | No change
+On a line graph, the line goes up steeply. What does this mean? | The value rises quickly | The value falls quickly | The value stays the same | The value is zero
+On a line graph, the line is flat. What does this mean? | The value stays the same | The value rises quickly | The value falls quickly | The data are missing
+What's a "survey"? | Asking a number of people the same questions | Timing one person in several races | Watching one match on television | Reading the rules of a sport
+What does a questionnaire need to be fair? | Clear and neutral questions | Only questions with the answer "yes" | As many questions as possible | Questions that hint at the answer
+## amber
+A survey asks 20 people in a gym how often they exercise. Why isn't it typical of the town? | People in a gym are more active than others | People in a gym never answer honestly | Twenty people are too many for a survey | The town has no other sports places
+Participation: 2023 40%, 2024 44%, 2025 47%. What's the trend? | It rises every year | It falls every year | It stays the same | It rises and then falls
+40% of 250 boys and 50% of 180 girls play a sport. Which statement is true? | More boys play (100 against 90) | More girls play (100 against 90) | The numbers are the same | More girls play (125 against 72)
+A runner's times: 62, 60, 61, 59, 58 seconds. What's the mean? | 60 s | 59 s | 61 s | 58 s
+A pie chart shows football 50%, tennis 25%, swimming 25%. There are 80 students. How many play tennis? | 20 | 25 | 40 | 50
+A vertical jump improves from 40 cm to 46 cm. What's the improvement in per cent? | 15% | 6% | 13% | 46%
+What's an advantage of qualitative data? | They show why people think or feel something | They're easy to put into a graph | They can always be compared exactly | They need no words at all
+What's an advantage of quantitative data? | They're easy to compare and to show in graphs | They explain feelings in detail | They're never wrong | They can only be collected by experts
+A heart rate graph rises from 70 to 150 and then stays there for 25 minutes. What kind of training is this? | Continuous training | Sprint intervals | Weightlifting for strength | A test of reaction time
+A heart rate graph goes up and down six times. What kind of training is this? | Interval training | Continuous training | Static stretching | Sleep
+What should you do first when you see a graph in the exam? | Read the title, the axes and the units | Work out the mean of all the values | Copy the graph into the answer | Describe the first point only
+Which question would collect quantitative data? | "How many hours do you exercise a week?" | "Why do you like hockey?" | "How do you feel after a run?" | "What do you think of your coach?"
+Why should a survey have many participants? | The result is then more reliable | The result is then always 100% | The questions can then be unclear | The result can then be guessed
+At one club, 12 of 48 members are under 18. What fraction is that? | A quarter | A half | A third | A fifth
+Which statement describes a trend and not just a value? | "Participation falls as age rises" | "In 2024, it was 35%" | "The first bar is blue" | "The highest value is 61%"
+Sales of a shirt rise from 200 to 500. By what factor? | 2.5 | 3 | 1.5 | 300
+Which source of data gives a coach qualitative information? | Watching a match and noting how players move | Counting the shots on goal | Measuring the distance run | Timing the 30 m sprint
+What does "36% to 41%" mean for the change in participation? | It rises by 5 percentage points | It rises by 41% | It falls by 5 percentage points | It rises by 36%
+A girl's grip strength is 29 kg. Norms: average 25 to 30 kg. Which statement is right? | She's in the average category | She's in the good category | She's below average | She's the strongest in her group
+Which graph would you choose for the resting pulse of one person over 10 weeks? | A line graph | A pie chart | A bar chart with one bar | A table without numbers
+## red
+Ice cream sales and swimming visits both rise in July. What can you conclude? | Hot weather may cause both, and neither has to cause the other | Eating ice cream makes people swim more often than before | Swimming makes people buy ice cream every time they visit | The data must be wrong, as the two have nothing in common
+Club A: members up from 50 to 75. Club B: up from 400 to 440. Which statement is most precise? | A gains 25 (50%), B gains 40 (10%) | A gains 25 (25%), B gains 40 (40%) | A gains 75 (50%), B gains 440 (10%) | A gains 25 (33%), B gains 40 (9%)
+A bar chart's axis starts at 60 and not at 0. What's the effect? | Small differences look larger than they are | Large differences disappear completely | All the values become 60 units higher | The chart becomes easier to compare fairly
+Mean sprint time of a team: 4.8 s; one injured player ran 7.2 s. Which measure is more useful? | The median, as one extreme value has less effect | The range, as it leaves out the slowest player | The mean, as it leaves out extreme values | The total, as it includes the number of players
+Resting pulse: week 0: 74, week 4: 68, week 8: 65, week 12: 64. Which description is best? | It falls quickly at first and then more slowly | It falls by the same amount in every period | It rises slowly and then stays the same | It falls slowly at first and then quickly
+A company says that 9 out of 10 athletes prefer its drink. It asked 10 athletes it sponsors. What's the main problem? | The sample is small and biased | The percentage is too low to be useful | The data are qualitative and not in numbers | Athletes aren't allowed to answer surveys
+Participation by age: 16 to 24: 74%, 45 to 54: 62%, 75+: 41%. Which conclusion goes too far? | Older people don't like sport | Participation falls as age rises | The oldest group has the lowest value | Between the first and last group, there are 33 points
+Two coaches rate the same dive with 6 and 8 points. What does this show? | Judging depends partly on opinion | Points are never quantitative data | The dive was done twice | One of the coaches must be cheating
+Test results before and after a programme: group with training +12%, group without +3%. What's the best estimate of the effect? | About 9 percentage points | About 12 percentage points | About 15 percentage points | About 3 percentage points
+Goals: season 1: 30 in 20 matches; season 2: 33 in 24 matches. In which season was the attack better? | Season 1, with 1.5 goals per match | Season 2, with 33 goals in total | Season 2, with 1.6 goals per match | Both, with the same average
+## w-green
+D | quantitative data | Information that can be measured or counted in numbers
+D | qualitative data | Information about opinions, feelings or qualities, described in words
+C | Resting pulse of four players: 58, 64, 70, 60. Work out the mean and the range. | 63; 12
+S | one method of collecting quantitative data and one of collecting qualitative data. | A questionnaire with fixed answers, a survey or a fitness test; An interview or an observation
+## w-amber
+C | Participation in sport at a school: Year 7 80%, Year 8 74%, Year 9 65%, Year 10 52%, Year 11 45%. Describe the trend, work out the total fall and suggest one reason. | Participation falls from year to year; 35 percentage points; For example exams, other interests or less time
+X | why a line graph is suitable for heart rate during a match. | Heart rate changes all the time; The line shows rises, falls and steady periods; So the coach can see when the intensity was high
+C | Member numbers of a tennis club: 2022: 120, 2023: 138, 2024: 150, 2025: 180. Work out the increase from 2022 to 2025 in numbers and in per cent, and say in which year it was largest. | 60; 50%; 2025 (30 members)
+N | Survey of 200 students: barriers to sport. Boys: no time 35%, cost 20%, no interest 15%. Girls: no time 38%, body image 30%, no interest 22%. ~ what the data show and what the school could do. | Lack of time is the most common barrier for both; It's similar: 35% and 38%; Body image is named by 30% of the girls; Cost matters to a fifth of the boys; Sport in the lunch break would help with time; Girls-only sessions and free choice of clothes could help with body image; Free clubs would lower costs; The survey covers only one school
+## w-red
+E | A town council wants to know why few people use its new sports centre. It plans to ask the first 50 visitors on a Saturday. ~ this survey. | It's cheap and quick; Visitors can say what they like and dislike; But people who don't use the centre aren't asked; So the main question stays open; Saturday visitors may differ from weekday visitors; Fifty people are a small sample; Open questions would give reasons; A random survey of the whole town would be better; Conclusion: the plan doesn't fit its aim
+E | A coach relies only on numbers from GPS and heart rate monitors to choose the team. ~ this approach. | Numbers are objective and easy to compare; They show distance, speed and effort; They can reveal tiredness and prevent injuries; But they don't show skill, decisions or teamwork; Motivation and nerves aren't measured; Devices can fail or be misread; Observation and talks with players add qualitative data; Conclusion: data should support but not replace the coach's judgement
+## practice
+C | Work out the percentage: 18 of 72 players are injured. | 18 ÷ 72 = 0.25; 25%
+C | 30 m times in seconds: 4.8, 5.1, 4.9, 5.2, 5.0. Work out the mean and the range. | 5.0 s; 0.4 s
+C | Heart rate: rest 68, after 2 minutes 120, after 5 minutes 150, after 10 minutes 151, after 15 minutes 150. Describe the curve and suggest the kind of exercise. | It rises quickly and then stays level at about 150; Continuous, aerobic exercise
+C | A club has 240 members: 55% are male. Work out the number of female members. | 45% of 240; 108
+C | A pie chart: 90° of the circle stands for swimming. 160 people were asked. Work out how many chose swimming. | A quarter of the circle; 40
+S | two things that a good graph needs. | A title; Axes with names and units
+X | why a coach uses both quantitative and qualitative data. | Numbers show how much or how fast; Observation and talks explain why
+X | one weakness of a questionnaire. | People may not answer honestly or may misunderstand a question; So the results may be wrong
+X | why normative data need to be recent. | The fitness of the population can change; Old norms would give a wrong picture of a person's level
+C | Spending on sponsorship: football 60 million, tennis 15 million, others 25 million pounds. Work out football's share and suggest one reason for it. | 60%; More people watch it, so more people see the brand
+C | Smokers in a survey: 2015: 18%, 2020: 15%, 2025: 12%. Describe the trend and predict 2030 if it goes on. | It falls by 3 percentage points every five years; 9%
+X | why the results of one school can't be used for the whole country. | The sample is small and comes from one place; Other schools may have other sports, incomes or facilities
+C | Two players. Shots: A 40, B 25. Goals: A 8, B 7. Work out both success rates and say who shoots better. | A 20%, B 28%; B
+X | the difference between a value and a trend. | A value is one result at one point; A trend is the direction of several results over time
+N | Step count of a class: Monday to Friday between 7,500 and 8,200, Saturday 5,100, Sunday 4,300. ~ what the data show and how the class could respond. | On school days, the numbers are similar; At the weekend, they're much lower; Sunday is about 45% below a school day; The way to school and PE may explain weekday steps; At the weekend, students may sit more; Families could walk or cycle together; Clubs or competitions at weekends would help; Phones may not count all activity
+N | A runner's log: distance per week 20, 24, 29, 36, 44 km. Resting pulse 60, 59, 60, 66, 69. ~ what the data suggest. | The distance rises by over 20% a week; This is too fast; The resting pulse is stable at first; From week 4, it rises; This can be a sign of overtraining; The runner should rest and cut the distance; Later, increase in smaller steps; Other data such as sleep and mood would help
+N | Viewers of a women's cup final: 2021: 0.9 million, 2023: 2.1 million, 2025: 4.0 million. Girls in local clubs in the same years: 12,000, 15,000, 21,000. ~ the data. | Both rise over the years; Viewers more than quadruple; Club members rise by 75%; Role models on TV may encourage girls; But a rise at the same time doesn't prove a cause; New clubs or school projects may play a part; Media and sponsors profit from more viewers; A survey of new members could show the reason
+E | A student wants to prove that breakfast improves performance and tests two friends once each. ~ this investigation. | The idea can be tested with numbers; A sprint or a jump test is easy to measure; But two people are a very small sample; They differ in fitness anyway; One test may be affected by mood or sleep; The same people should be tested with and without breakfast; Conditions must be the same, and tests repeated; Conclusion: the result would prove nothing
+E | "Numbers don't lie." ~ this statement with examples from sport. | Times and distances are objective; They can be compared over years; But a graph can mislead if the axis doesn't start at zero; Samples can be too small or biased; Percentages without the total hide the size; Two things that rise together needn't be cause and effect; Mistakes in measuring happen; Conclusion: numbers are useful if we check where they come from and how they're shown
+X | why the answers in an interview are harder to analyse than those in a questionnaire. | Everyone answers in their own words; So the answers can't simply be counted or put into a graph
+## cards
+What is the difference between quantitative and qualitative data? ~~ Quantitative: numbers. Qualitative: words, opinions, feelings.
+How do you work out a percentage change? ~~ Change ÷ original value × 100.
+How do you work out the mean? ~~ Add all the values and divide by how many there are.
+Which graph is used for what? ~~ Line: change over time. Bar: compare groups. Pie: shares of a whole.
+How do you describe a graph? ~~ General trend, highest and lowest value with units, anything unusual.
+How do you analyse data in an exam? ~~ Say what they show, quote a number, explain why, apply it to the sport.
+Why might a survey be unreliable? ~~ Small sample, biased group, leading questions, dishonest answers.
+Why does cause need more than a link? ~~ Two things can rise together because of a third factor or by chance.

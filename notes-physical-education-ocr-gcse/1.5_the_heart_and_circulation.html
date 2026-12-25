@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.5 — The Heart and Circulation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 The Heart and Circulation</h1>
+<p class="spec-ref">OCR GCSE Physical Education (J587) &mdash; Component 01: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Your heart beats about 100,000 times a day. It drives the blood that brings <strong>oxygen</strong> and <strong>glucose</strong> to your muscles and takes waste away. In this topic, you follow the blood through the heart and find out what changes when you exercise.</p>
+
+<h2>1. The heart and the double circulation</h2>
+
+<p>The heart is a muscular pump with <strong>four chambers</strong>: two <strong>atria</strong> at the top and two <strong>ventricles</strong> below. The <strong>septum</strong> keeps the two sides apart, so blood with much and with little oxygen can't mix.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 620 340" style="width:100%;max-width:620px;height:auto" role="img" aria-label="The double circulation of blood" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="230" y="12" width="160" height="46" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="310" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Lungs</text><text x="310" y="49" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">gas exchange</text><rect x="230" y="282" width="160" height="46" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="310" y="302" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Body</text><text x="310" y="319" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">working muscles</text><rect x="190" y="112" width="112" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="246" y="140" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Right atrium</text><rect x="190" y="182" width="112" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="246" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Right ventricle</text><rect x="318" y="112" width="112" height="46" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><text x="374" y="140" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Left atrium</text><rect x="318" y="182" width="112" height="46" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><text x="374" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Left ventricle</text><path d="M246,158 V172" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M246,181 L252,172 L240,172 Z" fill="#2563eb"/><path d="M374,158 V172" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M374,181 L380,172 L368,172 Z" fill="#dc2626"/><line x1="310" y1="106" x2="310" y2="234" stroke="#1f2937" stroke-width="3"/><path d="M190,205 H140 V35 H216" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M226,35 L217,41 L217,29 Z" fill="#2563eb"/><path d="M390,35 H480 V135 H444" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M434,135 L443,129 L443,141 Z" fill="#dc2626"/><path d="M430,205 H480 V305 H404" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M394,305 L403,299 L403,311 Z" fill="#dc2626"/><path d="M230,305 H110 V135 H176" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M186,135 L177,141 L177,129 Z" fill="#2563eb"/><text x="132" y="80" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">Pulmonary artery</text><text x="488" y="80" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Pulmonary vein</text><text x="488" y="255" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Aorta</text><text x="102" y="230" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">Vena cava</text><text x="310" y="250" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">Septum</text><text x="110" y="332" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">Blue: little oxygen</text><text x="510" y="332" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">Red: rich in oxygen</text>
+</svg></div>
+
+<ol>
+    <li>Blood with little oxygen comes from the body through the <strong>vena cava</strong> into the <strong>right atrium</strong>.</li>
+    <li>It flows into the <strong>right ventricle</strong>.</li>
+    <li>The ventricle pumps it through the <strong>pulmonary artery</strong> to the <strong>lungs</strong>. There it takes up oxygen and gives off carbon dioxide.</li>
+    <li>It comes back through the <strong>pulmonary vein</strong> to the <strong>left atrium</strong>.</li>
+    <li>It flows into the <strong>left ventricle</strong>.</li>
+    <li>The ventricle pumps it through the <strong>aorta</strong> to the whole <strong>body</strong>.</li>
+</ol>
+
+<p>It's called a <strong>double</strong> circulation because the blood passes through the heart <strong>twice</strong>: once on the way to the lungs (<strong>pulmonary</strong> circuit) and once on the way to the body (<strong>systemic</strong> circuit).</p>
+
+<p><strong>Valves</strong> open to let the blood pass and close to stop it flowing <strong>backwards</strong>.</p>
+
+<p>The <strong>tricuspid</strong> valve is on the right and the <strong>bicuspid</strong> valve on the left, between atrium and ventricle. The <strong>semilunar</strong> valves are at the exits to the arteries.</p>
+
+<div class="exam-tip">In a diagram, the heart is drawn as if the person <strong>faces</strong> you. So the <strong>right</strong> side of the heart is on the left of the picture.</div>
+
+<h3>The cardiac cycle</h3>
+
+<p>One heartbeat has two phases. In <strong>diastole</strong>, the heart relaxes and the chambers <strong>fill</strong>. In <strong>systole</strong>, it contracts and pushes the blood <strong>out</strong>.</p>
+
+<h2>2. Blood vessels</h2>
+
+<table>
+    <tr><th></th><th>Arteries</th><th>Capillaries</th><th>Veins</th></tr>
+    <tr><td><strong>Direction</strong></td><td><strong>Away</strong> from the heart</td><td>Between arteries and veins</td><td><strong>Back</strong> to the heart</td></tr>
+    <tr><td><strong>Walls</strong></td><td><strong>Thick</strong>, muscular and elastic</td><td>Only <strong>one cell</strong> thick</td><td><strong>Thin</strong></td></tr>
+    <tr><td><strong>Pressure</strong></td><td><strong>High</strong></td><td>Low</td><td><strong>Low</strong></td></tr>
+    <tr><td><strong>Special feature</strong></td><td>Can widen and narrow</td><td><strong>Gas exchange</strong></td><td><strong>Valves</strong></td></tr>
+</table>
+
+<p>Arteries usually carry blood that's rich in oxygen. The <strong>pulmonary artery</strong> is the exception.</p>
+
+<h3>What the blood does</h3>
+
+<p><strong>Red blood cells</strong> contain <strong>haemoglobin</strong>, which binds oxygen (as <strong>oxyhaemoglobin</strong>) and also carries some carbon dioxide. <strong>White blood cells</strong> fight infection. <strong>Platelets</strong> help a cut to clot. <strong>Plasma</strong> is the liquid that carries everything: glucose, carbon dioxide, hormones and heat.</p>
+
+<h2>3. Heart rate, stroke volume, cardiac output</h2>
+
+<table>
+    <tr><th></th><th>Meaning</th><th>At rest</th><th>In hard exercise</th></tr>
+    <tr><td><strong>Heart rate</strong></td><td>Beats per <strong>minute</strong></td><td>About 70</td><td>Up to 200</td></tr>
+    <tr><td><strong>Stroke volume</strong></td><td>Blood pumped out of a ventricle in <strong>one beat</strong></td><td>About 70 ml</td><td>110 ml or more</td></tr>
+    <tr><td><strong>Cardiac output</strong></td><td>Blood pumped out in <strong>one minute</strong></td><td>About 5 litres</td><td>20 litres or more</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Cardiac output = heart rate × stroke volume</strong>
+</div>
+
+<p><em>A cyclist's heart rate is 140, and the stroke volume is 100 ml.</em></p>
+
+<div class="answer">
+    <p>140 × 100 = 14,000 ml = <strong>14 litres a minute</strong>.</p>
+</div>
+
+<p><em>The cardiac output is 18 litres a minute at 150 beats. What is the stroke volume?</em></p>
+
+<div class="answer">
+    <p>18,000 ÷ 150 = <strong>120 ml</strong>.</p>
+</div>
+
+<div class="exam-tip">Watch the units. 1 litre = 1,000 ml.</div>
+
+<h2>4. What happens in exercise?</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 580 270" style="width:100%;max-width:580px;height:auto" role="img" aria-label="Heart rate before, during and after exercise" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="220" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="220" x2="540" y2="220" stroke="#1f2937" stroke-width="1.5"/><text x="62" y="198" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">60</text><line x1="70" y1="194" x2="540" y2="194" stroke="#e5e7eb" stroke-width="1"/><text x="62" y="146" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">100</text><line x1="70" y1="142" x2="540" y2="142" stroke="#e5e7eb" stroke-width="1"/><text x="62" y="94" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">140</text><line x1="70" y1="90" x2="540" y2="90" stroke="#e5e7eb" stroke-width="1"/><text x="62" y="42" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">180</text><line x1="70" y1="38" x2="540" y2="38" stroke="#e5e7eb" stroke-width="1"/><path d="M70,185 L130,184 L160,166 C190,80 220,72 260,70 L390,66 C410,120 430,150 530,178" fill="none" stroke="#15803d" stroke-width="2.5"/><line x1="170" y1="20" x2="170" y2="220" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><line x1="390" y1="20" x2="390" y2="220" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><text x="120" y="212" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Rest</text><text x="280" y="212" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Exercise</text><text x="465" y="212" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Recovery</text><line x1="150" y1="170" x2="176" y2="170" stroke="#6b7280" stroke-width="1"/><text x="181" y="174" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">anticipatory rise</text><text x="300" y="58" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">steady state</text><text x="305" y="248" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Time</text><g transform="rotate(-90 22 120)"><text x="22" y="120" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Heart rate (beats per minute)</text></g>
+</svg></div>
+
+<ul>
+    <li><strong>Before</strong> the start, the heart rate goes up because of the hormone <strong>adrenaline</strong>. This is the <strong>anticipatory rise</strong>.</li>
+    <li>At the <strong>start</strong>, it climbs quickly, because the muscles need more oxygen.</li>
+    <li>At a <strong>steady</strong> pace, it levels off.</li>
+    <li><strong>Afterwards</strong>, it falls, first quickly and then slowly. The fitter you are, the <strong>faster</strong> it recovers.</li>
+</ul>
+
+<h3>Moving the blood to where it's needed</h3>
+
+<p>At rest, only about a fifth of the blood goes to the muscles. In hard exercise, it's more than four fifths. The body does this by changing the width of the vessels:</p>
+
+<div class="definition">
+    <strong>Vasodilation:</strong> vessels get <strong>wider</strong>, so more blood flows. <strong>Vasoconstriction:</strong> vessels get <strong>narrower</strong>, so less blood flows.
+</div>
+
+<p>Vessels to the <strong>working muscles</strong> dilate, and those to the <strong>stomach</strong> and kidneys constrict. This is called redistribution of blood, or <strong>vascular shunting</strong>. Vessels near the <strong>skin</strong> also dilate, so that you lose heat. That's why your face goes red.</p>
+
+<p><em>Why shouldn't you eat a large meal just before a match?</em></p>
+
+<div class="answer">
+    <p>The stomach would need a lot of blood to digest the food. But the muscles need it too, so you'd feel sick and your muscles would get less oxygen.</p>
+</div>
+
+<h3>The trained heart</h3>
+
+<p>Endurance training makes the heart muscle <strong>larger and stronger</strong>. It pumps more blood with each beat, so at rest it needs <strong>fewer</strong> beats for the same 5 litres.</p>
+
+<p><em>A trained cyclist has a resting heart rate of 50. What is the stroke volume if the cardiac output is 5 litres?</em></p>
+
+<div class="answer">
+    <p>5,000 ÷ 50 = <strong>100 ml</strong>. An untrained person with 72 beats needs only about 70 ml.</p>
+</div>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how blood is redistributed when a student starts to run. (3 marks)</em></p>
+
+<div class="answer">
+    <p>The blood vessels to the working muscles widen, which is vasodilation. Those to organs such as the stomach narrow, which is vasoconstriction. So more blood reaches the legs, and the muscles get more oxygen for energy.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>stroke volume</strong> (one beat) and <strong>cardiac output</strong> (one minute).</li>
+    <li>Writing that "<strong>veins</strong> dilate" when you mean the <strong>arteries</strong> to the muscles.</li>
+    <li>Forgetting the <strong>lungs</strong> on the way from the right to the left side.</li>
+    <li>Leaving the answer in ml when the question asks for <strong>litres</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the path of the blood in six steps?</li>
+    <li>Can you compare arteries, capillaries and veins?</li>
+    <li>Can you calculate cardiac output and stroke volume?</li>
+    <li>Can you explain a heart rate graph?</li>
+</ul>
+
+</div>
+</body>
+</html>

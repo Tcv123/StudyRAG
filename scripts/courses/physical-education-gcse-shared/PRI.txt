@@ -1,0 +1,97 @@
+# Principles of training, thresholds, seasons (a p o e)
+## green
+What does "specificity" mean in training? | Training matches the needs of the sport | Training gets a little harder over time | Training stops, so fitness is lost | Training is different every single day
+What does "progressive overload" mean? | Gradually making the body work harder | Doing the hardest session on the first day | Doing the same session again and again | Resting for longer and longer
+What does "reversibility" mean? | Fitness is lost when training stops | Fitness grows when training stops | Exercises are done in the reverse order | The training plan is changed every week
+What does "FITT" stand for? | Frequency, intensity, time, type | Fitness, interval, training, test | Frequency, injury, tedium, type | Force, intensity, time, target
+What does "frequency" mean in FITT? | How often you train | How hard you train | How long you train | What kind of training you do
+What does "intensity" mean in FITT? | How hard you train | How often you train | How long you train | What kind of training you do
+What does "time" mean in FITT? | How long each session lasts | How often you train | How hard you train | At what time of day you train
+What does "type" mean in FITT? | What kind of training you do | How often you train | How hard you train | How long you train
+How do you estimate a person's maximum heart rate? | 220 − age | 200 + age | 220 ÷ age | 180 − age
+What is the estimated maximum heart rate of a 20-year-old? | 200 | 220 | 180 | 240
+In which zone do you improve aerobic fitness? | 60 to 80% of maximum heart rate | 20 to 40% of maximum heart rate | 80 to 90% of maximum heart rate | 95 to 100% of maximum heart rate
+In which zone do you work anaerobically? | 80 to 90% of maximum heart rate | 60 to 80% of maximum heart rate | 40 to 60% of maximum heart rate | 10 to 20% of maximum heart rate
+A runner trains in a pool only. Which principle is ignored? | Specificity | Reversibility | Frequency | Time
+A swimmer goes from three sessions a week to four. Which part of FITT has changed? | Frequency | Intensity | Time | Type
+A cyclist rides for 50 minutes and no longer for 40. Which part of FITT has changed? | Time | Frequency | Intensity | Type
+A player lifts 45 kg and no longer 40 kg. Which part of FITT has changed? | Intensity | Frequency | Time | Type
+What can happen if you train too hard without rest? | Overtraining and injury | Faster and faster progress | No change at all | More flexible bones
+A broken leg stops a footballer from training for eight weeks. Which principle applies? | Reversibility | Specificity | Overload | Variance
+What is a "training threshold"? | The lowest and highest level at which training is effective | The first day of a new training programme | The maximum number of sessions in a week | The line at which a race starts
+Why should training be varied? | To prevent boredom | To lower the pulse to zero | To avoid any progress | To make tests unnecessary
+## amber
+What's the aerobic training zone of a 16-year-old? | About 122 to 163 beats a minute | About 163 to 184 beats a minute | About 82 to 122 beats a minute | About 184 to 204 beats a minute
+What's the anaerobic training zone of a 20-year-old? | 160 to 180 beats a minute | 120 to 160 beats a minute | 180 to 200 beats a minute | 100 to 120 beats a minute
+A 40-year-old jogs at 130 beats a minute. In which zone is this? | Aerobic, as it's about 72% of the maximum | Anaerobic, as it's about 90% of the maximum | Below the aerobic zone, as it's about 50% | Above every zone, as it's the maximum
+Which programme shows progressive overload for a runner? | 3 km, 3.5 km, 4 km, 4.5 km in four weeks | 10 km, 2 km, 8 km, 1 km in four weeks | 5 km, 5 km, 5 km, 5 km in four weeks | 6 km, 5 km, 4 km, 3 km in four weeks
+Why should overload be gradual? | The body needs time to adapt, or it may be injured | The muscles grow only when nothing changes at all | The heart can't beat faster until after a month | The coach needs time to measure each session
+Which session is most specific for a basketball player? | Short sprints with changes of direction and jumps | A slow swim of 1,000 metres without a break | A steady bike ride of two hours on a flat road | A long walk in the hills with a heavy bag
+How can a weightlifter increase the time in FITT terms? | By doing more sets or repetitions | By lifting on more days a week | By lifting a heavier weight | By changing to a new exercise
+A coach plans one light day after every two hard days. Why? | Muscles recover and adapt during rest | Muscles lose all their strength on hard days | Light days raise the pulse to the maximum | Players must never train two days in a row
+How do you use the principle of individual needs? | Plan the training for the person's age, level and aims | Give everybody in the team exactly the same session | Copy the training of the best athlete in the world | Let the weather decide what you do each day
+Why might a beginner improve faster than an elite athlete? | The beginner starts from a lower level | The beginner has better equipment | The elite athlete has no muscles left to train | The elite athlete isn't allowed to use overload
+What's the best way to use thresholds in a session? | Check the pulse and keep it within the zone | Check the pulse once a year and write it down | Run as fast as possible and ignore the pulse | Keep the pulse below 50% of the maximum
+Which change adds intensity to interval training? | Shorter rests between the sprints | One more session every week | A new place for the session | A longer warm-up beforehand
+How would you use specificity for a rower? | Train the legs, back and arms with rowing movements | Train only the calves by running up stairs | Train reaction time with a ruler drop | Train balance on a beam three times a week
+Why does the training zone of a 60-year-old have lower values than that of a 15-year-old? | The maximum heart rate falls with age | The maximum heart rate rises with age | Older people have larger lungs | Older people don't need aerobic fitness
+Which statement about reversibility is correct? | Endurance starts to fall after a few weeks without training | Fitness that has been gained is kept for a whole lifetime | Strength is lost completely after two days without training | Reversibility affects only people who are over the age of 50
+A tennis player does the same three drills for months and loses interest. Which principle should be considered? | Variation, to avoid tedium | Reversibility, to lose fitness | Overload, to cause an injury | Specificity, to leave out tennis
+In weight training, which plan suits maximal strength? | Heavy weights and few repetitions | Light weights and many repetitions | No weights and long rests | Light weights and no rests
+In weight training, which plan suits muscular endurance? | Light weights and many repetitions | Heavy weights and very few repetitions | The heaviest weight once a week | No weights and one repetition
+Which is a sign of overtraining? | Constant tiredness and a higher resting pulse | A lower resting pulse and better results | More motivation and deeper sleep | Faster recovery after each session
+What's a good way to increase intensity on an exercise bike? | Raise the resistance | Ride on one more day | Ride for ten more minutes | Read a book while riding
+## red
+Kofi is 15. In a run, his pulse is 143. What percentage of his estimated maximum is this, and what does it train? | About 70%, aerobic fitness | About 85%, anaerobic fitness | About 50%, no effect | About 95%, maximal speed
+A runner's pulse at 10 km/h has fallen from 165 to 150. How should the plan change? | Raise the speed, so that the pulse is back in the zone | Lower the speed, so that the pulse falls even more | Keep the speed, as the training goal has been reached | Stop training, as a falling pulse shows overtraining
+Which plan breaks two principles at once for a sprinter? | The same 10 km jog every day for three months | Sprint starts twice a week with longer rests | Weight training for the legs with rising loads | Hill sprints that get a little steeper each week
+The formula 220 − age is only an estimate. What's the practical risk? | The real maximum may be higher or lower, so zones may be wrong | The real maximum is always 220, so the zones are too low | The formula works only for athletes, so beginners have no zones | The formula gives the resting pulse, so the zones are too high
+After a knee injury, a player returns and starts with the same load as before. What's the best advice? | Start lower, because fitness has been lost, and build up again | Start higher, because the time without training must be made up | Start with the same load, because the body never forgets | Start with matches only, because they're the most specific
+Which week best applies FITT for a beginner who wants to improve endurance? | 3 runs, 65% of maximum pulse, 20 minutes, continuous | 7 runs, 95% of maximum pulse, 60 minutes, sprints | 1 run, 40% of maximum pulse, 5 minutes, walking | 3 sessions, heavy weights, 3 repetitions, lifting
+Two athletes both raise their distance by 10%. One gets injured. Which principle explains this best? | Individual differences | Reversibility | Tedium | Specificity
+A volleyball team trains only with the vertical jump for six weeks. The jump improves, but the players lose matches. What's the best analysis? | One component was trained, but skills and endurance were neglected | Power isn't used in volleyball, so the training wasn't specific | The team trained without overload, so no component improved | Matches can't be influenced by training in any way
+Why can a week with less training before a competition improve the result? | The body recovers fully, and fitness hardly falls in this short time | Fitness falls quickly, and the body has to work harder in the race | The muscles grow by a third, and speed rises in the same way | The pulse rises, so more oxygen is stored for the competition
+A 50-year-old wants to train aerobically. A friend aged 20 suggests a pulse of 155. What's right? | It's too high: 155 is over 90% of the 50-year-old's maximum | It's suitable: 155 is about 60% of everyone's maximum | It's too low: 155 is under 60% of the 50-year-old's maximum | It's suitable: age has no influence on the training zone
+## w-green
+S | what the four letters of FITT stand for. | Frequency; Intensity; Time; Type
+D | reversibility | Fitness is lost when training stops or is reduced
+C | Work out the estimated maximum heart rate and the aerobic training zone (60 to 80%) of a 25-year-old. | 220 − 25 = 195; 117 to 156 beats a minute
+X | why training should be specific. | The body adapts to what it practises; So training must use the muscles, skills and energy system of the sport
+## w-amber
+X | how a runner could apply progressive overload over six weeks. | Start with a distance that can be managed, e.g. three runs of 3 km; Increase one part of FITT a little each week, e.g. add half a kilometre; Give the body time to adapt so that injuries are avoided
+C | Lena is 18. Her pulse in a session was 125 in the first 10 minutes, 150 for 20 minutes and 175 for 5 minutes. Work out her aerobic zone (60 to 80%), and say in which zone she was in each part. | Maximum 202: aerobic zone 121 to 162; Parts 1 and 2: aerobic; Part 3: 87%, anaerobic
+X | the principle of reversibility with a sporting example. | Fitness is lost when training stops; For example, a player is injured for two months; Endurance and strength fall, so training must start again at a lower level
+N | Amir wants to improve his cardiovascular endurance for hockey in eight weeks. He now jogs once a week for 15 minutes. ~ how he should apply the principles of training. | Frequency: from one to three sessions a week; Intensity: 60 to 80% of his maximum heart rate; Time: from 15 to 30 minutes in small steps; Type: running, later with changes of pace as in hockey; Specificity: grass and changes of direction; Overload must be gradual with rest days; Variety keeps him motivated; If he stops, his fitness will fall again
+## w-red
+E | A coach plans, "Every week, everybody in the team will run 20% further than the week before." ~ this plan. | It uses overload, so the body has to adapt; The target is clear and measurable; But 20% a week is a very fast rise; In four weeks, the distance would double; The risk of injuries and overtraining is high; Players differ in age and fitness; Only time is changed, while intensity and type stay the same; Conclusion: use smaller steps, individual targets and rest weeks
+E | A friend says, "The principle of specificity is all that counts. Just play your sport, and you'll get fit for it." ~ this view. | Playing trains the right muscles, skills and energy systems; It's motivating; But a match doesn't overload one component in a controlled way; Weaknesses may never be trained; Progress needs overload with FITT; Playing all the time may lead to overuse injuries; Rest and variety are needed too; Conclusion: specificity is important but works only together with the other principles
+## practice
+C | Work out the estimated maximum heart rate of a 14-year-old and 80% of it. | 206; About 165 beats a minute
+C | A 30-year-old wants to train aerobically. Work out the zone (60 to 80%). | Maximum 190; 114 to 152 beats a minute
+C | A 17-year-old's pulse is 180 in a set of sprints. Work out the percentage of the estimated maximum and name the zone. | 180 ÷ 203 = 89%; Anaerobic zone
+S | the principle that each statement describes: "Do a little more each week"; "Use it or lose it". | Progressive overload; Reversibility
+X | how a cyclist can use the "I" in FITT to improve. | Ride with a higher resistance or faster; So the heart rate rises and the body has to adapt
+X | why rest days belong in a training plan. | The body repairs and strengthens the muscles during rest; Without rest, the performer risks overtraining
+X | why a swimmer shouldn't train only by running. | Running trains different muscles and movements; So the arms, shoulders and technique don't improve
+X | why training in the right heart rate zone matters. | Below the zone, the body doesn't adapt enough; Above it, the runner gets tired too early or trains another energy system
+S | two signs that an athlete may be overtraining. | Constant tiredness or poor sleep; Worse results, illness, injuries or a higher resting pulse
+C | Week 1: 3 × 20 minutes. Week 4: 4 × 25 minutes. Work out the increase in total training time in per cent and say which two parts of FITT have changed. | 60 to 100 minutes: 67%; Frequency and time
+X | how a coach can avoid boredom in training. | Vary the methods, places or partners; Then players stay motivated and keep coming
+X | how the principle of individual needs applies to a team with players of different ages. | Younger or less fit players get a lower load; So each player is challenged without being injured
+N | Isla is a 100 m runner. Her plan: Monday: sprint starts, Tuesday: rest, Wednesday: weights for the legs, Thursday: rest, Friday: 60 m sprints with long breaks. ~ how her plan uses the principles of training. | Sprints and starts are specific to her event; Weights for the legs improve power; Frequency is three sessions a week; Intensity is high, in the anaerobic zone; Long breaks let her work at full speed each time; Rest days allow recovery; To use overload, she must raise the weight or the number of sprints step by step; Different sessions prevent boredom
+N | After winning the league in May, a rugby player does no exercise until August. ~ the effects and how he should restart. | Reversibility: endurance and strength fall; He may gain body fat; Endurance is lost more quickly than strength; In August, his old load would be too much; The risk of injury is high; He should start with light aerobic work; Then he should increase FITT step by step; Light activity in the break would have reduced the loss
+N | A 16-year-old and her 50-year-old father train together and want to run at the same speed. ~ why this may not suit both of them. | Maximum heart rates: about 204 and 170; Aerobic zones: about 122 to 163 and 102 to 136; At the same speed, their pulses may be very different; If he runs at 160, he's in the anaerobic zone; He'd tire quickly; If she adapts to him, she may be below her zone; Each needs an individual intensity; They could do intervals and meet between them
+E | A fitness app gives every user the same eight-week programme. ~ this app. | It's cheap, easy to use and gives structure; It may include overload from week to week; It can motivate with reminders; But it ignores age, fitness and aims; For beginners, the load may be too high; For fit users, it's too low, so there's no overload; It isn't specific to a sport; Conclusion: useful for a healthy beginner with a general aim, but not for an athlete
+E | A swimmer trains twice a day, seven days a week, before the national championships. ~ this amount of training. | High frequency gives a lot of practice and aerobic work; Training in the water is specific; Swimming has low impact, so more training is possible than in running; But there's no full day of rest; Muscles adapt during recovery; Overtraining can cause illness and worse times; Shoulders may be overused; Less training in the last week would help; Conclusion: too much without rest and easier days
+C | Resting pulse on five mornings: 58, 57, 59, 68, 70. Say what the coach should suspect and what should be done. | Overtraining or illness; Rest or light training until the pulse is normal again
+S | one way to raise intensity in each of these: running, weight training. | Run faster or uphill; Lift a heavier weight
+X | why a warm muscle isn't enough for progress if the load never changes. | The body adapts only when it works harder than it's used to; So without overload, fitness stays the same
+## cards
+What are the main principles of training? ~~ Specificity, progressive overload, reversibility, plus variety and individual needs.
+What does FITT stand for? ~~ Frequency (how often), intensity (how hard), time (how long), type (what kind).
+How do you work out the aerobic zone? ~~ 60 to 80% of (220 − age).
+How do you work out the anaerobic zone? ~~ 80 to 90% of (220 − age).
+How can you apply overload? ~~ Raise frequency, intensity or time a little at a time.
+What is overtraining? ~~ Training too much without enough recovery, so that performance falls.
+What weights and repetitions do you use for strength and endurance? ~~ Strength: heavy (over 70% of 1RM), few reps. Endurance: light (under 70%), many reps.
+Why is rest part of training? ~~ The body adapts and repairs itself during recovery.

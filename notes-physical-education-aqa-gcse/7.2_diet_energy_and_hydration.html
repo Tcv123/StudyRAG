@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 7.2 — Diet, Energy and Hydration</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.2 Diet, Energy and Hydration</h1>
+<p class="spec-ref">AQA GCSE Physical Education (8582) &mdash; Paper 2: Health, fitness and well-being</p>
+
+<h2>What this topic covers</h2>
+
+<p>A racing car needs the right fuel, and so does your body. This topic explains what the <strong>nutrients</strong> do, how much <strong>energy</strong> you need, why <strong>water</strong> matters, and how athletes in different sports should eat.</p>
+
+<h2>1. A balanced diet</h2>
+
+<div class="definition">
+    A <strong>balanced diet</strong> contains the right <strong>types and amounts</strong> of food for a person's needs.
+</div>
+
+<table>
+    <tr><th>Nutrient</th><th>What it does</th><th>Good sources</th></tr>
+    <tr><td><strong>Carbohydrate</strong></td><td><strong>Main source of energy</strong>, above all in hard exercise</td><td>Pasta, rice, bread, potatoes, fruit</td></tr>
+    <tr><td><strong>Fat</strong></td><td><strong>Slow energy</strong> for long, light exercise; keeps you warm; carries some vitamins</td><td>Nuts, olive oil, avocado, oily fish</td></tr>
+    <tr><td><strong>Protein</strong></td><td><strong>Growth and repair</strong> of muscles</td><td>Fish, meat, eggs, beans, tofu, milk</td></tr>
+    <tr><td><strong>Vitamins</strong></td><td>Keep the body working; immune system</td><td>Fruit, vegetables; vitamin D from sunlight</td></tr>
+    <tr><td><strong>Minerals</strong></td><td><strong>Calcium:</strong> strong bones. <strong>Iron:</strong> red blood cells</td><td>Milk, green vegetables, lentils, meat</td></tr>
+    <tr><td><strong>Fibre</strong></td><td>Healthy <strong>digestion</strong></td><td>Wholemeal bread, vegetables, beans</td></tr>
+    <tr><td><strong>Water</strong></td><td>Carries nutrients, <strong>cools</strong> the body</td><td>Water, fruit, soups</td></tr>
+</table>
+
+<p>Carbohydrate, fat and protein are called <strong>macronutrients</strong>, because you need large amounts. Vitamins and minerals are <strong>micronutrients</strong>: small amounts, but essential.</p>
+
+<p>A balanced diet has about <strong>55 to 60%</strong> of its energy from carbohydrate, <strong>25 to 30%</strong> from fat (mainly unsaturated) and <strong>15 to 20%</strong> from protein.</p>
+
+<h2>2. Energy balance</h2>
+
+<table>
+    <tr><th>Situation</th><th>Result</th></tr>
+    <tr><td>Energy in <strong>&gt;</strong> energy out</td><td>Weight <strong>rises</strong></td></tr>
+    <tr><td>Energy in <strong>=</strong> energy out</td><td>Weight stays the <strong>same</strong></td></tr>
+    <tr><td>Energy in <strong>&lt;</strong> energy out</td><td>Weight <strong>falls</strong></td></tr>
+</table>
+
+<p>Energy is measured in <strong>kilocalories (kcal)</strong>. On average, a man needs about <strong>2,500 kcal</strong> and a woman about <strong>2,000 kcal</strong> a day. The real need depends on:</p>
+
+<ul>
+    <li><strong>Age:</strong> it falls in later life</li>
+    <li><strong>Sex:</strong> men are larger on average and have more muscle</li>
+    <li><strong>Height and body composition:</strong> muscle uses more energy</li>
+    <li><strong>Activity:</strong> a top cyclist can need over 6,000 kcal on a race day</li>
+</ul>
+
+<p><em>Noah takes in 2,900 kcal a day and uses 2,400 kcal. What will happen?</em></p>
+
+<div class="answer">
+    <p>He has a surplus of 500 kcal a day, or 3,500 kcal a week. If this continues, his weight will rise.</p>
+</div>
+
+<h2>3. Water</h2>
+
+<div class="definition">
+    <strong>Dehydration</strong> means that the body has lost <strong>more water</strong> than it has taken in.
+</div>
+
+<table>
+    <tr><th>Effect</th><th>Consequence</th></tr>
+    <tr><td><strong>Blood gets thicker</strong></td><td>The heart has to work harder, and the heart rate rises</td></tr>
+    <tr><td><strong>Less sweat</strong></td><td>Body temperature rises</td></tr>
+    <tr><td><strong>Muscles</strong> tire and cramp</td><td>Performance falls</td></tr>
+    <tr><td><strong>Brain</strong> gets less blood</td><td>Slower reactions, poor decisions, headache</td></tr>
+</table>
+
+<p>Drink <strong>before, during and after</strong> exercise, in small amounts and before you feel thirsty. For sessions under an hour, water is enough. In long or hot events, a sports drink also replaces <strong>sugar and salts</strong>.</p>
+
+<p><em>A runner weighs 62.0 kg before a run and 60.8 kg afterwards. She drank 0.5 litres. How much water did she lose?</em></p>
+
+<div class="answer">
+    <p>The body mass fell by 1.2 kg. With the 0.5 litres that she drank, the loss was about <strong>1.7 litres</strong>.</p>
+</div>
+
+<h2>4. Eating for sport</h2>
+
+<table>
+    <tr><th>When?</th><th>What?</th><th>Why?</th></tr>
+    <tr><td><strong>2 to 4 hours before</strong></td><td>A meal with carbohydrate, little fat</td><td>Fills the stores, and the stomach isn't full at the start</td></tr>
+    <tr><td><strong>Shortly before</strong></td><td>A small snack, such as a banana</td><td>A little extra energy</td></tr>
+    <tr><td><strong>During long events</strong></td><td>Water, sports drink, energy gel</td><td>Delays tiredness</td></tr>
+    <tr><td><strong>Within 1 to 2 hours after</strong></td><td>Carbohydrate <strong>and</strong> protein</td><td>Refills the stores and repairs muscle</td></tr>
+</table>
+
+<table>
+    <tr><th>Athlete</th><th>Special need</th><th>Reason</th></tr>
+    <tr><td><strong>Marathon runner</strong></td><td>Much <strong>carbohydrate</strong></td><td>Hours of aerobic work use up the stores</td></tr>
+    <tr><td><strong>Weightlifter</strong></td><td>More <strong>protein</strong>, spread over the day</td><td>Heavy training damages muscle fibres, which need repair</td></tr>
+    <tr><td><strong>Gymnast</strong></td><td>Enough <strong>calcium</strong> and total energy</td><td>Bones are under high load</td></tr>
+</table>
+
+<h3>Carbohydrate loading</h3>
+
+<p>Endurance athletes eat <strong>more carbohydrate</strong> in the last <strong>days</strong> before a long event and train <strong>less</strong>. So the muscles and liver store more <strong>glycogen</strong>, and tiredness comes later. It helps in events of more than about 90 minutes, but not in a sprint.</p>
+
+<div class="exam-tip">Extra protein alone <strong>doesn't</strong> build muscle. Training gives the signal to grow, and protein supplies the material.</div>
+
+<h2>5. Body types (somatotypes)</h2>
+
+<table>
+    <tr><th>Somatotype</th><th>Typical build</th><th>Suitable sports</th></tr>
+    <tr><td><strong>Ectomorph</strong></td><td>Tall, <strong>thin</strong>, narrow shoulders and hips, little muscle and fat</td><td>High jump, marathon</td></tr>
+    <tr><td><strong>Mesomorph</strong></td><td><strong>Muscular</strong>, broad shoulders, narrow hips</td><td>Sprinting, swimming, tennis</td></tr>
+    <tr><td><strong>Endomorph</strong></td><td>Pear-shaped, <strong>more fat</strong>, wide hips</td><td>Sumo, a prop in rugby</td></tr>
+</table>
+
+<p>Most people are a <strong>mixture</strong>. Give a reason for the sport: <em>An ectomorph suits the high jump, because there's little weight to lift over the bar, and long legs give a high centre of mass.</em></p>
+
+<p>A person's body type is a tendency and not a fixed limit. Training and diet can change a lot.</p>
+
+<h2>6. Worked example</h2>
+
+<p><em>Freya eats a burger between two hockey matches. Why isn't that ideal, and what would be better?</em></p>
+
+<div class="answer">
+    <p>A burger has a lot of fat and stays in the stomach for a long time. Blood is needed for digestion, so she may feel heavy. A banana or a cereal bar gives quick carbohydrate, and water keeps her hydrated.</p>
+</div>
+
+<p><em>Why isn't "2,500 kcal" enough to describe a good diet?</em></p>
+
+<div class="answer">
+    <p>The number shows only the <strong>amount</strong> of energy. 500 kcal of sweets give quick sugar, but hardly any protein, vitamins or fibre. 500 kcal of fish, rice and vegetables give energy <strong>and</strong> the material for repair and health.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain three effects of dehydration on performance. (3 marks)</em></p>
+
+<div class="answer">
+    <p>The blood gets thicker, so the heart has to beat faster. Less sweat is produced, so the body temperature rises. The brain gets less blood, so reactions and decisions get worse.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that <strong>protein</strong> is the main source of energy.</li>
+    <li>Thinking that <strong>fat</strong> should be avoided completely.</li>
+    <li>Giving a list of foods without saying <strong>what they do</strong>.</li>
+    <li>Mixing up carbohydrate loading (<strong>days</strong> before) with the last <strong>meal</strong> before the event.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name the job and a source of each nutrient?</li>
+    <li>Can you work out an energy balance?</li>
+    <li>Can you explain the effects of dehydration?</li>
+    <li>Can you plan food and drink for a competition day?</li>
+</ul>
+
+</div>
+</body>
+</html>

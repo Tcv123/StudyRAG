@@ -580,6 +580,25 @@ const EXAM_DATES = {
     { paper: 'Paper 1', date: '2027-06-07', time: 'PM', duration: '1h 30m' },
     { paper: 'Paper 2', date: '2027-06-16', time: 'AM', duration: '1h 30m' },
   ],
+  // AQA 8582, from the final summer 2027 timetable.
+  'Physical Education_AQA|gcse': [
+    { paper: 'Paper 1 — The Human Body and Movement in Physical Activity and Sport', date: '2027-05-13', time: 'PM', duration: '1h 15m' },
+    { paper: 'Paper 2 — Socio-cultural Influences and Well-being in Physical Activity and Sport', date: '2027-05-20', time: 'PM', duration: '1h 15m' },
+  ],
+  // Edexcel 1PE0, from the final summer 2027 timetable.
+  'Physical Education_Edexcel|gcse': [
+    { paper: 'Paper 1 — Fitness and Body Systems', date: '2027-05-13', time: 'PM', duration: '1h 30m' },
+    { paper: 'Paper 2 — Health and Performance', date: '2027-05-20', time: 'PM', duration: '1h 15m' },
+  ],
+  // OCR J587, from the final summer 2027 timetable.
+  'Physical Education_OCR|gcse': [
+    { paper: 'Paper 1 — Physical Factors Affecting Performance', date: '2027-05-13', time: 'PM', duration: '1h' },
+    { paper: 'Paper 2 — Socio-cultural Issues and Sports Psychology', date: '2027-05-20', time: 'PM', duration: '1h' },
+  ],
+  // Eduqas C550, from the final summer 2027 timetable.
+  'Physical Education_Eduqas|gcse': [
+    { paper: 'Component 1 — Introduction to Physical Education and Sport', date: '2027-05-13', time: 'PM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

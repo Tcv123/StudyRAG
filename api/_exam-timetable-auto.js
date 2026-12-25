@@ -76,6 +76,7 @@ const SPECS = [
   aqa('Mathematics',         'AQA', 'gcse', [['Paper 1 — Non-calculator', '8300/1F', '8300/1H'], ['Paper 2 — Calculator', '8300/2F', '8300/2H'], ['Paper 3 — Calculator', '8300/3F', '8300/3H']]),
   aqa('Computer Science',    'AQA', 'gcse', [['Paper 1 — Computational Thinking & Programming', '8525/1A', '8525/1B', '8525/1C'], ['Paper 2 — Computing Concepts', '8525/2']]),
   aqa('Statistics',          'AQA', 'gcse', [['Paper 1', '8382/1F', '8382/1H'], ['Paper 2', '8382/2F', '8382/2H']]),
+  aqa('Physical Education',  'AQA', 'gcse', [['Paper 1 — The Human Body and Movement in Physical Activity and Sport', '8582/1'], ['Paper 2 — Socio-cultural Influences and Well-being in Physical Activity and Sport', '8582/2']]),
   aqa('Economics',           'AQA', 'gcse', [['Paper 1 — How Markets Work', '8136/1'], ['Paper 2 — How the Economy Works', '8136/2']]),
   aqa('Geography',           'AQA', 'gcse', [['Paper 1 — Living with the Physical Environment', '8035/1'], ['Paper 2 — Challenges in the Human Environment', '8035/2'], ['Paper 3 — Geographical Applications', '8035/3']]),
   aqa('English Language',    'AQA', 'gcse', [['Paper 1 — Creative Reading and Writing', '8700/1'], ['Paper 2 — Viewpoints and Perspectives', '8700/2']]),
@@ -103,6 +104,7 @@ const SPECS = [
   /* ── OCR A-level ── */
   ocr('Psychology',          'OCR', 'alevel', [['Component 1 — Research Methods', 'H567/01'], ['Component 2 — Psychological Themes through Core Studies', 'H567/02'], ['Component 3 — Applied Psychology', 'H567/03']]),
   ocr('Sociology',           'OCR', 'alevel', [['Component 1 — Socialisation, Culture and Identity', 'H580/01'], ['Component 2 — Researching and Understanding Social Inequalities', 'H580/02'], ['Component 3 — Debates in Contemporary Society', 'H580/03']]),
+  ocr('Physical Education',  'OCR', 'gcse',   [['Paper 1 — Physical Factors Affecting Performance', 'J587/01'], ['Paper 2 — Socio-cultural Issues and Sports Psychology', 'J587/02']]),
   ocr('Law',                 'OCR', 'alevel', [['Component 1 — The Legal System and Criminal Law', 'H418/01'], ['Component 2 — Law Making and the Law of Tort', 'H418/02'], ['Component 3 or 4 — The Nature of Law, with Human Rights or Contract', 'H418/03', 'H418/04']]),
   ocr('Religious Studies',   'OCR', 'alevel', [['Component 1 — Philosophy of Religion', 'H573/01'], ['Component 2 — Religion and Ethics', 'H573/02'], ['Component 3 — Developments in Religious Thought', 'H573/03', 'H573/04', 'H573/05', 'H573/06', 'H573/07']]),
   /* OCR prints A-level History's units as one range per sitting. */
@@ -179,6 +181,7 @@ const SPECS = [
   eduqas('Computer Science', 'Eduqas', 'gcse',   [['Component 1 — Understanding Computer Science', 'C500U10-1'], ['Component 2 — Computer Programming (on screen)', 'C500U20-1']]),
   eduqas('Business Studies', 'Eduqas', 'gcse',   [['Component 1 — Business Dynamics', 'C510U10-1'], ['Component 2 — Business Considerations', 'C510U20-1']]),
   eduqas('Sociology',        'Eduqas', 'gcse',   [['Component 1 — Understanding Social Processes', 'C200U10-1'], ['Component 2 — Understanding Social Structures', 'C200U20-1']]),
+  eduqas('Physical Education', 'Eduqas', 'gcse', [['Component 1 — Introduction to Physical Education and Sport', 'C550U10-1']]),
   eduqas('Geography',        'Eduqas A', 'gcse', [['Component 1 — Changing Physical and Human Landscapes', 'C111U10-1'], ['Component 2 — Environmental and Development Issues', 'C111U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C111U30-1']]),
   eduqas('Geography',        'Eduqas', 'gcse',   [['Component 1 — Investigating Geographical Issues', 'C112U10-1'], ['Component 2 — Problem Solving Geography', 'C112U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C112U30-1']]),
   eduqas('English Literature', 'Eduqas', 'alevel', [['Component 1 — Poetry', 'A720U10-1'], ['Component 2 — Drama', 'A720U20-1'], ['Component 3 — Unseen Texts', 'A720U30-1']]),
@@ -244,6 +247,7 @@ const SPECS = [
   edexcel('Spanish',             'Edexcel',       'gcse', [['Paper 2 — Listening', '1SP1/2F', '1SP1/2H'], ['Paper 3 — Reading', '1SP1/3F', '1SP1/3H'], ['Paper 4 — Writing', '1SP1/4F', '1SP1/4H']]),
   edexcel('Business Studies',    'Edexcel',       'gcse', [['Paper 1 — Investigating Small Business', '1BS0/01'], ['Paper 2 — Building a Business', '1BS0/02']]),
   edexcel('Statistics',          'Edexcel',       'gcse', [['Paper 1', '1ST0/1F', '1ST0/1H'], ['Paper 2', '1ST0/2F', '1ST0/2H']]),
+  edexcel('Physical Education',  'Edexcel',       'gcse', [['Paper 1 — Fitness and Body Systems', '1PE0/01'], ['Paper 2 — Health and Performance', '1PE0/02']]),
   edexcel('Psychology',          'Edexcel',       'gcse', [['Paper 1 — Development, Memory, Problems, Brain, Social Influence', '1PS0/01'], ['Paper 2 — Options and Research Methods', '1PS0/02']]),
   edexcel('Biology',             'Edexcel IGCSE', 'gcse', [['Paper 1 (1B)', '4BI1/1B'], ['Paper 2 (2B)', '4BI1/2B']]),
   edexcel('Mathematics',         'Edexcel IGCSE', 'gcse', [['Paper 1 (1F or 1H)', '4MA1/1F', '4MA1/1H'], ['Paper 2 (2F or 2H)', '4MA1/2F', '4MA1/2H']]),

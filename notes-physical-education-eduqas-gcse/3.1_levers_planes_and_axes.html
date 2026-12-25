@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — Levers, Planes and Axes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Levers, Planes and Axes</h1>
+<p class="spec-ref">Eduqas GCSE Physical Education (C550) &mdash; Component 1: Movement analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>A crowbar lets you lift a stone that you could never move by hand. Your bones, joints and muscles work in the same way: as <strong>levers</strong>. This topic explains the three classes of lever and shows how to describe the <strong>direction</strong> of a movement with <strong>planes</strong> and <strong>axes</strong>.</p>
+
+<h2>1. The parts of a lever</h2>
+
+<table>
+    <tr><th>Part</th><th>In the body</th><th>In a diagram</th></tr>
+    <tr><td><strong>Lever arm</strong></td><td>The <strong>bone</strong></td><td>A bar</td></tr>
+    <tr><td><strong>Fulcrum</strong></td><td>The <strong>joint</strong>, where the bone turns</td><td>A triangle</td></tr>
+    <tr><td><strong>Effort</strong></td><td>The force from the <strong>muscle</strong></td><td>An arrow in the direction of the pull</td></tr>
+    <tr><td><strong>Load</strong> (resistance)</td><td>The <strong>weight</strong> that's moved: a body part, a ball, a dumb-bell</td><td>A box or an arrow down</td></tr>
+</table>
+
+<h2>2. The three classes of lever</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 660 225" style="width:100%;max-width:660px;height:auto" role="img" aria-label="The three classes of lever" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="105" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">First class: F in the middle</text><line x1="15" y1="110" x2="195" y2="110" stroke="#1f2937" stroke-width="6"/><path d="M105,114 l-13,24 h26 Z" fill="#15803d"/><text x="105" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#15803d">Fulcrum</text><line x1="30" y1="48" x2="30" y2="96" stroke="#dc2626" stroke-width="3"/><path d="M30,105 L36,96 L24,96 Z" fill="#dc2626"/><text x="30" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#dc2626">Load</text><line x1="180" y1="48" x2="180" y2="96" stroke="#2563eb" stroke-width="3"/><path d="M180,105 L186,96 L174,96 Z" fill="#2563eb"/><text x="180" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#2563eb">Effort</text><text x="105" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Nodding, throw-in (triceps)</text><text x="325" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">Second class: L in the middle</text><line x1="235" y1="110" x2="415" y2="110" stroke="#1f2937" stroke-width="6"/><path d="M250,114 l-13,24 h26 Z" fill="#15803d"/><text x="250" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#15803d">Fulcrum</text><line x1="325" y1="48" x2="325" y2="96" stroke="#dc2626" stroke-width="3"/><path d="M325,105 L331,96 L319,96 Z" fill="#dc2626"/><text x="325" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#dc2626">Load</text><line x1="400" y1="172" x2="400" y2="125" stroke="#2563eb" stroke-width="3"/><path d="M400,116 L394,125 L406,125 Z" fill="#2563eb"/><text x="400" y="188" text-anchor="middle" font-size="12.5" font-weight="400" fill="#2563eb">Effort</text><text x="325" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ankle when standing on tiptoe</text><text x="545" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">Third class: E in the middle</text><line x1="455" y1="110" x2="635" y2="110" stroke="#1f2937" stroke-width="6"/><path d="M470,114 l-13,24 h26 Z" fill="#15803d"/><text x="470" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#15803d">Fulcrum</text><line x1="620" y1="48" x2="620" y2="96" stroke="#dc2626" stroke-width="3"/><path d="M620,105 L626,96 L614,96 Z" fill="#dc2626"/><text x="620" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#dc2626">Load</text><line x1="545" y1="172" x2="545" y2="125" stroke="#2563eb" stroke-width="3"/><path d="M545,116 L539,125 L551,125 Z" fill="#2563eb"/><text x="545" y="188" text-anchor="middle" font-size="12.5" font-weight="400" fill="#2563eb">Effort</text><text x="545" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Elbow in a biceps curl</text>
+</svg></div>
+
+<p>Remember what's in the <strong>middle</strong>: <strong>1, 2, 3</strong> is <strong>F, L, E</strong>.</p>
+
+<table>
+    <tr><th>Class</th><th>In the middle</th><th>In the body</th><th>Example in sport</th></tr>
+    <tr><td><strong>First</strong></td><td><strong>F</strong>ulcrum</td><td><strong>Neck</strong> when nodding; <strong>elbow</strong> in extension with the triceps</td><td>Heading a ball; throw-in</td></tr>
+    <tr><td><strong>Second</strong></td><td><strong>L</strong>oad</td><td><strong>Ankle</strong> when you rise onto your toes</td><td>Take-off in a jump, sprint start</td></tr>
+    <tr><td><strong>Third</strong></td><td><strong>E</strong>ffort</td><td><strong>Elbow</strong> in flexion; <strong>knee</strong> and <strong>hip</strong> in most movements</td><td>Biceps curl; kicking and running</td></tr>
+</table>
+
+<p>Most levers in the body are <strong>third</strong> class.</p>
+
+<p><em>Describe the lever at the ankle in a jump.</em></p>
+
+<div class="answer">
+    <p>It's a second-class lever. The ball of the foot is the fulcrum, the body weight is the load in the middle, and the gastrocnemius gives the effort at the heel.</p>
+</div>
+
+<div class="exam-tip">The elbow can be <strong>two</strong> classes. When the <strong>biceps</strong> bends it, it's third class. When the <strong>triceps</strong> straightens it, it's first class, because the triceps pulls on the ulna <strong>behind</strong> the joint.</div>
+
+<h2>3. Mechanical advantage</h2>
+
+<ul>
+    <li>The <strong>effort arm</strong> is the distance from the <strong>fulcrum</strong> to the <strong>effort</strong>.</li>
+    <li>The <strong>load arm</strong> (resistance arm) is the distance from the <strong>fulcrum</strong> to the <strong>load</strong>.</li>
+</ul>
+
+<div class="definition">
+    <strong>Mechanical advantage = effort arm ÷ load arm</strong>
+</div>
+
+<p><em>Effort arm 12 cm, load arm 4 cm</em></p>
+
+<div class="answer">
+    <p>12 ÷ 4 = <strong>3</strong>. The lever can move a load that's three times as large as the effort.</p>
+</div>
+
+<table>
+    <tr><th>Class</th><th>Advantage</th><th>Disadvantage</th></tr>
+    <tr><td><strong>Second</strong></td><td>The effort arm is longer, so there's a <strong>high</strong> mechanical advantage: a <strong>small</strong> effort moves a <strong>large</strong> load</td><td>Small and slow movements</td></tr>
+    <tr><td><strong>Third</strong></td><td>The load moves <strong>fast</strong> and through a <strong>large</strong> range</td><td>The effort arm is short: a <strong>large</strong> effort is needed</td></tr>
+    <tr><td><strong>First</strong></td><td>Depends on where the fulcrum is</td><td>Depends on where the fulcrum is</td></tr>
+</table>
+
+<p><em>In a biceps curl, the effort arm is 4 cm and the load arm is 32 cm.</em></p>
+
+<div class="answer">
+    <p>4 ÷ 32 = 0.125. The biceps has to pull with <strong>eight times</strong> the force of the load. But if the muscle shortens by only 1 cm, the hand moves by 8 cm. That's why throws and kicks can be so fast.</p>
+</div>
+
+<h3>Longer levers</h3>
+
+<p>A racket, a bat or a golf club makes the arm <strong>longer</strong>. The end of a long lever moves <strong>faster</strong>, so the ball is hit harder. Tall bowlers and servers have the same advantage. On the other hand, a long lever is harder to control and needs more force.</p>
+
+<h2>4. Planes and axes</h2>
+
+<div class="definition">
+    A <strong>plane</strong> is an imaginary <strong>flat surface</strong> in which a movement takes place. An <strong>axis</strong> is an imaginary <strong>line</strong> around which the body or a limb turns.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 126" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Planes, axes and movements" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_pl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="102" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sagittal plane</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Axis: side to side</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Forwards, backwards:</text><text x="118.66666666666667" y="91.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">somersault, running</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="102" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Frontal plane</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Axis: front to back</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Side to side:</text><text x="350" y="91.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">cartwheel, star jump</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="102" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Transverse plane</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Axis: head to foot</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Turning:</text><text x="581.3333333333334" y="91.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">spin, pirouette</text>
+</svg></div>
+
+<table>
+    <tr><th>Plane</th><th>Divides the body into</th><th>Axis</th><th>Movements</th><th>Examples</th></tr>
+    <tr><td><strong>Sagittal</strong></td><td><strong>Left and right</strong></td><td><strong>Transverse</strong> (from side to side)</td><td>Flexion, extension</td><td>Running, cycling, somersault, forward roll, squat</td></tr>
+    <tr><td><strong>Frontal</strong></td><td><strong>Front and back</strong></td><td><strong>Sagittal</strong> (from front to back)</td><td>Abduction, adduction</td><td>Cartwheel, star jump, side step</td></tr>
+    <tr><td><strong>Transverse</strong></td><td><strong>Top and bottom</strong></td><td><strong>Vertical</strong> (from head to foot)</td><td>Rotation</td><td>Ice skating spin, pirouette, discus turn, full twist</td></tr>
+</table>
+
+<h3>How to find the right one</h3>
+
+<p>Imagine a <strong>skewer</strong> through the body and ask where it would have to go so that the body could turn around it:</p>
+
+<ul>
+    <li>Through the <strong>hips from side to side</strong>: transverse axis, as in a somersault.</li>
+    <li>Through the <strong>stomach from front to back</strong>: sagittal axis, as in a cartwheel.</li>
+    <li>Through the <strong>head down to the feet</strong>: vertical axis, as in a spin.</li>
+</ul>
+
+<p>The plane is always at a <strong>right angle</strong> to the axis.</p>
+
+<p><em>A trampolinist does a front somersault with a full twist. Which planes and axes are used?</em></p>
+
+<div class="answer">
+    <p>Somersault: <strong>sagittal</strong> plane, <strong>transverse</strong> axis. Twist: <strong>transverse</strong> plane, <strong>vertical</strong> axis.</p>
+</div>
+
+<p>A small body turns faster. In a <strong>tuck</strong>, the mass is close to the axis, so the somersault is quicker than in a straight position. A skater pulls in the arms for the same reason.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why most body levers are third class, although they need a large effort. (3 marks)</em></p>
+
+<div class="answer">
+    <p>The muscle is attached close to the joint, so the effort arm is short. But a small movement of the muscle moves the end of the limb a long way. This gives high speed, which is useful for kicking and throwing.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the <strong>transverse plane</strong> (spins) and the <strong>transverse axis</strong> (somersaults).</li>
+    <li>Dividing the wrong way round: it's <strong>effort arm ÷ load arm</strong>.</li>
+    <li>Drawing the <strong>effort</strong> arrow on the wrong side in a third-class lever.</li>
+    <li>Forgetting to label F, L and E in a diagram.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you draw and label all three classes?</li>
+    <li>Can you give one body example of each?</li>
+    <li>Can you calculate and interpret a mechanical advantage?</li>
+    <li>Can you name plane and axis for a somersault, a cartwheel and a spin?</li>
+</ul>
+
+</div>
+</body>
+</html>

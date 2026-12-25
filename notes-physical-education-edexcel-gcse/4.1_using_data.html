@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.1 — Using Data</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Using Data</h1>
+<p class="spec-ref">Edexcel GCSE Physical Education (1PE0) &mdash; Components 1 and 2: Use of data</p>
+
+<h2>What this topic covers</h2>
+
+<p>Heart rates, fitness tests, participation figures: PE is full of numbers. Exam questions often give you a <strong>table</strong> or a <strong>graph</strong> and ask what it shows. This topic trains you to <strong>read, calculate, describe and explain</strong> data.</p>
+
+<h2>1. Two kinds of data</h2>
+
+<div class="definition">
+    <strong>Quantitative data</strong> are <strong>numbers</strong>: things you can count or measure.
+</div>
+
+<div class="definition">
+    <strong>Qualitative data</strong> are <strong>descriptions</strong>: opinions, feelings and qualities in words.
+</div>
+
+<table>
+    <tr><th></th><th>Quantitative</th><th>Qualitative</th></tr>
+    <tr><td><strong>Example</strong></td><td>4.6 seconds, 142 beats a minute</td><td>"I felt nervous before the race"</td></tr>
+    <tr><td><strong>Collected by</strong></td><td>Questionnaires with tick-boxes, surveys, fitness tests</td><td>Interviews, observation</td></tr>
+    <tr><td><strong>Strength</strong></td><td>Easy to compare and to show in graphs</td><td>Shows <strong>why</strong> something happens</td></tr>
+    <tr><td><strong>Weakness</strong></td><td>Doesn't explain reasons</td><td>Hard to compare, depends on opinion</td></tr>
+</table>
+
+<div class="exam-tip">Remember: quan<strong>t</strong>i<strong>t</strong>y = numbers, qua<strong>l</strong>ity = words.</div>
+
+<h2>2. Collecting data well</h2>
+
+<ul>
+    <li>Ask <strong>enough</strong> people, and not only your friends.</li>
+    <li>Choose a <strong>typical</strong> group. People in a gym exercise more than the rest of the town.</li>
+    <li>Ask <strong>clear and neutral</strong> questions. "Don't you agree that swimming is great?" pushes people towards "yes".</li>
+    <li>Measure in the <strong>same way</strong> each time.</li>
+</ul>
+
+<h2>3. Choosing the right graph</h2>
+
+<table>
+    <tr><th>Graph</th><th>Best for</th><th>Example</th></tr>
+    <tr><td><strong>Line graph</strong></td><td><strong>Change over time</strong></td><td>Heart rate during a run</td></tr>
+    <tr><td><strong>Bar chart</strong></td><td><strong>Comparing groups</strong></td><td>Participation in five sports</td></tr>
+    <tr><td><strong>Pie chart</strong></td><td><strong>Shares of a whole</strong></td><td>How a club spends its money</td></tr>
+    <tr><td><strong>Table</strong></td><td>Exact values</td><td>Test results of a team</td></tr>
+</table>
+
+<p>Every graph needs a <strong>title</strong>, and the axes need <strong>names and units</strong>. Time usually goes on the <strong>horizontal</strong> axis.</p>
+
+<h2>4. Calculations</h2>
+
+<table>
+    <tr><th>What</th><th>How</th><th>Example</th></tr>
+    <tr><td><strong>Mean</strong></td><td>Add up and divide by the number</td><td>(62 + 60 + 61 + 59 + 58) ÷ 5 = <strong>60 s</strong></td></tr>
+    <tr><td><strong>Range</strong></td><td>Highest − lowest</td><td>62 − 58 = <strong>4 s</strong></td></tr>
+    <tr><td><strong>Percentage</strong></td><td>Part ÷ whole × 100</td><td>45 of 60: <strong>75%</strong></td></tr>
+    <tr><td><strong>Percentage change</strong></td><td>Change ÷ <strong>original</strong> × 100</td><td>40 cm to 46 cm: 6 ÷ 40 = <strong>15%</strong></td></tr>
+</table>
+
+<p><em>At a school, 40% of 250 boys and 50% of 180 girls play a sport. Do more boys or more girls play?</em></p>
+
+<div class="answer">
+    <p>Boys: 0.4 × 250 = 100. Girls: 0.5 × 180 = 90. So <strong>more boys</strong> play, although the <strong>percentage</strong> of girls is higher.</p>
+</div>
+
+<p><em>Participation rises from 36% to 41%. What is the change?</em></p>
+
+<div class="answer">
+    <p>It rises by <strong>5 percentage points</strong>.</p>
+</div>
+
+<h2>5. Reading a graph step by step</h2>
+
+<ol>
+    <li>Read the <strong>title</strong>, the <strong>axes</strong> and the <strong>units</strong>.</li>
+    <li>Describe the <strong>general trend</strong>: rises, falls, stays level.</li>
+    <li>Quote the <strong>highest and lowest</strong> value or a clear change.</li>
+    <li>Look for something <strong>unusual</strong>.</li>
+    <li><strong>Explain</strong> it with your PE knowledge.</li>
+</ol>
+
+<h3>Example: heart rate</h3>
+
+<p><em>Heart rate in beats a minute. Rest: 68. After 2 minutes: 120. After 5, 10 and 15 minutes: 150. Two minutes after stopping: 105.</em></p>
+
+<div class="answer">
+    <p><strong>Describe:</strong> The heart rate rises quickly from 68 to 150 in the first five minutes. It stays level until minute 15 and falls to 105 after the exercise.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Explain:</strong> At the start, the muscles need more oxygen. Then the supply matches the need, so this is steady aerobic exercise, probably continuous training. Afterwards, the heart rate falls only slowly, because the body still needs extra oxygen to recover.</p>
+</div>
+
+<p>If the curve goes <strong>up and down</strong> several times, it's probably <strong>interval training</strong>.</p>
+
+<h3>Example: participation</h3>
+
+<p><em>Year 7: 80%, Year 8: 74%, Year 9: 65%, Year 10: 52%, Year 11: 45%</em></p>
+
+<div class="answer">
+    <p>Participation falls from year to year, by 35 percentage points in total. The biggest fall, 13 points, is from Year 9 to Year 10. Possible reasons are exams, part-time jobs, other interests or worries about appearance.</p>
+</div>
+
+<h2>6. Comparing with norms</h2>
+
+<p><strong>Normative data</strong> are typical results for a certain age and sex.</p>
+
+<table>
+    <tr><th>Grip, girls 16, in kg</th><th>Poor</th><th>Average</th><th>Good</th><th>Excellent</th></tr>
+    <tr><td></td><td>Under 25</td><td>25–30</td><td>31–36</td><td>Over 36</td></tr>
+</table>
+
+<p><em>A girl improves from 29 kg to 32 kg.</em></p>
+
+<div class="answer">
+    <p>She moves from <strong>average</strong> to <strong>good</strong>, an improvement of about 10%.</p>
+</div>
+
+<h2>7. Thinking critically</h2>
+
+<table>
+    <tr><th>Trap</th><th>Example</th></tr>
+    <tr><td><strong>Small or biased sample</strong></td><td>"9 out of 10 athletes prefer our drink": the company asked ten people it sponsors</td></tr>
+    <tr><td><strong>Axis doesn't start at 0</strong></td><td>A small difference looks huge</td></tr>
+    <tr><td><strong>Only percentages</strong></td><td>"Members up by 50%" may mean two people more</td></tr>
+    <tr><td><strong>Cause or coincidence?</strong></td><td>Two things rise together, but a <strong>third</strong> factor may explain both</td></tr>
+    <tr><td><strong>One extreme value</strong></td><td>One injured player makes the team's mean worse</td></tr>
+</table>
+
+<p><em>More people watch women's football on TV, and more girls join clubs. Does TV cause this?</em></p>
+
+<div class="answer">
+    <p>It may play a part, because role models can inspire. But the data only show that both rise. New clubs or school projects may also be a reason.</p>
+</div>
+
+<h2>8. Where data appear in the course</h2>
+
+<table>
+    <tr><th>Topic</th><th>Typical data</th></tr>
+    <tr><td><strong>Heart and lungs</strong></td><td>Heart rate, cardiac output, spirometer trace</td></tr>
+    <tr><td><strong>Training</strong></td><td>Fitness tests, training zones, progress over weeks</td></tr>
+    <tr><td><strong>Participation</strong></td><td>Percentages by age, gender or disability</td></tr>
+    <tr><td><strong>Commercialisation</strong></td><td>Money from sponsors, numbers of viewers</td></tr>
+    <tr><td><strong>Health</strong></td><td>Obesity rates, activity levels, calories</td></tr>
+</table>
+
+<p>So practise reading graphs in <strong>every</strong> topic, and not only here.</p>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> question on data.</p>
+
+<p><em>Members of a club: 2022: 120, 2025: 180. Work out the increase in numbers and in per cent. (2 marks)</em></p>
+
+<div class="answer">
+    <p>180 − 120 = <strong>60 members</strong></p>
+</div>
+
+<div class="answer">
+    <p>60 ÷ 120 × 100 = <strong>50%</strong></p>
+</div>
+
+<p>Show your <strong>working</strong> and write the <strong>unit</strong>. For "analyse" questions, always quote at least one number <strong>and</strong> explain it.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Describing every single point and not the <strong>trend</strong>.</li>
+    <li>Dividing by the <strong>new</strong> value in a percentage change.</li>
+    <li>Forgetting units.</li>
+    <li>Claiming a <strong>cause</strong> that the data don't prove.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between quantitative and qualitative data?</li>
+    <li>Can you choose the right graph for three situations?</li>
+    <li>Can you work out a mean, a percentage and a percentage change?</li>
+    <li>Can you describe and explain a heart rate graph?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.7 — Aerobic and Anaerobic Exercise</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.7 Aerobic and Anaerobic Exercise</h1>
+<p class="spec-ref">OCR GCSE Physical Education (J587) &mdash; Component 01: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>A marathon runner keeps going for hours. A sprinter runs much faster but is finished after ten seconds. The reason lies in the way the muscles release <strong>energy</strong>. In this topic, you compare the two ways and learn how the body <strong>recovers</strong> afterwards.</p>
+
+<h2>1. Two ways to release energy</h2>
+
+<div class="definition">
+    <strong>Aerobic</strong> exercise uses <strong>oxygen</strong>. <strong>Anaerobic</strong> exercise takes place <strong>without enough</strong> oxygen.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Two ways to release energy" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_en" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="333" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="176.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Aerobic</text><text x="176.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Glucose + oxygen →</text><text x="176.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">energy + carbon dioxide + water</text><rect x="357" y="10" width="333" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="523.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Anaerobic</text><text x="523.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Glucose →</text><text x="523.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">energy + lactic acid</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Aerobic</th><th>Anaerobic</th></tr>
+    <tr><td><strong>Oxygen</strong></td><td>Enough</td><td>Not enough</td></tr>
+    <tr><td><strong>Intensity</strong></td><td>Low to moderate</td><td>High to maximal</td></tr>
+    <tr><td><strong>Duration</strong></td><td><strong>Long</strong>: minutes to hours</td><td><strong>Short</strong>: seconds up to a minute or two</td></tr>
+    <tr><td><strong>Fuel</strong></td><td>Glucose and fat</td><td>Glucose</td></tr>
+    <tr><td><strong>Waste</strong></td><td>Carbon dioxide and water</td><td><strong>Lactic acid</strong></td></tr>
+    <tr><td><strong>Examples</strong></td><td>Marathon, 10 km swim, long bike race</td><td>100 m, shot put, high jump</td></tr>
+</table>
+
+<div class="exam-tip">To decide which one it is, look at <strong>duration</strong> and <strong>intensity</strong>, and mention both. "A marathon is aerobic because it lasts for over two hours at a moderate intensity."</div>
+
+<h3>Most team sports use both</h3>
+
+<p><em>Is football aerobic or anaerobic?</em></p>
+
+<div class="answer">
+    <p><strong>Both.</strong> Players jog and walk for most of the 90 minutes, which is aerobic. Sprints, jumps, tackles and shots are short and intense, so they're anaerobic.</p>
+</div>
+
+<p>A good <strong>aerobic</strong> base is important even for players who win matches with sprints: it helps them to <strong>recover</strong> faster between the sprints.</p>
+
+<h2>2. Lactic acid</h2>
+
+<p>When the muscles don't get enough oxygen, <strong>lactic acid</strong> builds up. It causes:</p>
+
+<ul>
+    <li>a <strong>burning</strong> feeling and heavy legs</li>
+    <li><strong>weaker</strong> muscle contractions, so the performer slows down</li>
+    <li>poorer <strong>technique</strong></li>
+</ul>
+
+<p>That's why an 800 m runner often slows down in the last 100 m, and why it's a mistake to start a 5 km race too fast.</p>
+
+<h2>3. Oxygen debt (EPOC)</h2>
+
+<div class="definition">
+    <strong>EPOC</strong> means <strong>excess post-exercise oxygen consumption</strong>: the extra oxygen that you take in <strong>after</strong> hard exercise. It's also called the <strong>oxygen debt</strong>.
+</div>
+
+<p>After a sprint, you go on breathing fast and deeply. Your heart rate stays high too. The extra oxygen</p>
+
+<ul>
+    <li>breaks down the <strong>lactic acid</strong> into carbon dioxide and water</li>
+    <li>refills the energy stores and the oxygen in the muscles</li>
+    <li>helps the body to get back to its <strong>resting</strong> state.</li>
+</ul>
+
+<div class="exam-tip">Write "The performer repays the oxygen debt by breathing faster and deeper <strong>after</strong> exercise." The debt is built up <strong>during</strong> the exercise.</div>
+
+<h2>4. Recovering well</h2>
+
+<table>
+    <tr><th>Method</th><th>How it helps</th><th>Limits</th></tr>
+    <tr><td><strong>Cool-down</strong></td><td>Light jogging keeps the blood flowing. It brings oxygen and removes lactic acid. Stretching keeps muscles supple</td><td>Takes time; only a small effect on soreness</td></tr>
+    <tr><td><strong>Water</strong> (rehydration)</td><td>Replaces sweat, so the blood flows easily and the body stays cool</td><td>Too much at once is uncomfortable</td></tr>
+    <tr><td><strong>Carbohydrates</strong></td><td>Refill the stores of glucose (as glycogen)</td><td>Best in the first hours after exercise</td></tr>
+    <tr><td><strong>Ice bath</strong></td><td>Blood vessels narrow, which reduces swelling and may lessen soreness</td><td>Unpleasant; may slow down strength gains</td></tr>
+    <tr><td><strong>Massage</strong></td><td>May increase blood flow and reduce stiffness</td><td>Costs money and needs an expert</td></tr>
+    <tr><td><strong>Rest and sleep</strong></td><td>Muscles repair themselves and grow</td><td>Can't be replaced by the other methods</td></tr>
+</table>
+
+<div class="definition">
+    <strong>DOMS</strong> (delayed onset muscle soreness) is the pain you feel <strong>one to two days</strong> after hard or unusual exercise. The cause is tiny damage in the muscle fibres, <strong>not</strong> lactic acid, which has gone after an hour or so.
+</div>
+
+<h3>Which method for which performer?</h3>
+
+<p><em>A tennis player has another match tomorrow. What should come first?</em></p>
+
+<div class="answer">
+    <p>Carbohydrates and water, because the energy and fluid must be replaced overnight. A cool-down straight after the match and a good night's sleep complete the plan. An ice bath may help with sore legs.</p>
+</div>
+
+<p><em>A weightlifter wants to build muscle.</em></p>
+
+<div class="answer">
+    <p>Protein, rest days and sleep matter most. Regular ice baths could even get in the way.</p>
+</div>
+
+<h2>5. Aerobic or anaerobic? A quick test</h2>
+
+<p>Ask two questions about any activity:</p>
+
+<ol>
+    <li><strong>How long</strong> does it last? More than a few minutes without a break: mainly aerobic.</li>
+    <li><strong>How hard</strong> is it? If you can still talk while you do it, it's aerobic. If you're out of breath and your muscles burn, it's anaerobic.</li>
+</ol>
+
+<p><em>A 400 m hurdles race lasts about 55 seconds at close to full speed.</em></p>
+
+<div class="answer">
+    <p>Mainly <strong>anaerobic</strong>: short and very intense. Lactic acid builds up, so the last hurdles are the hardest.</p>
+</div>
+
+<h3>Reading a lactic acid graph</h3>
+
+<p><em>Lactic acid in the blood: 1 unit at rest, 1.5 at 10 km/h, 3 at 14 km/h and 9 at 18 km/h.</em></p>
+
+<div class="answer">
+    <p>At low speed, the value hardly changes, because the work is mainly aerobic. At high speed, it shoots up, because more and more energy is released anaerobically. After a training programme, the curve starts to rise <strong>later</strong>: the runner can go faster before lactic acid builds up.</p>
+</div>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why a sprinter breathes hard after a race has ended. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The sprinter has worked anaerobically, so an oxygen debt has built up. The extra oxygen taken in afterwards helps to break down the lactic acid.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing that anaerobic work happens "with <strong>no</strong> oxygen in the body". There just isn't <strong>enough</strong> in the muscles.</li>
+    <li>Leaving out <strong>water</strong> in the aerobic equation.</li>
+    <li>Calling a whole <strong>team game</strong> anaerobic.</li>
+    <li>Blaming <strong>lactic acid</strong> for soreness two days later.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you write both equations?</li>
+    <li>Can you classify any sport and give a reason with duration and intensity?</li>
+    <li>Can you explain EPOC?</li>
+    <li>Can you evaluate four recovery methods for a given performer?</li>
+</ul>
+
+</div>
+</body>
+</html>

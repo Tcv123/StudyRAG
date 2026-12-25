@@ -1,0 +1,97 @@
+# Muscles, antagonistic pairs, contractions, fibre types (a p o e)
+## green
+Which muscle is at the front of the upper arm? | Biceps | Triceps | Deltoid | Gluteals
+Which muscle is at the back of the upper arm? | Triceps | Biceps | Hamstrings | Pectorals
+Which muscles are at the front of the thigh? | Quadriceps | Hamstrings | Gluteals | Abdominals
+Which muscles are at the back of the thigh? | Hamstrings | Quadriceps | Triceps | Pectorals
+Which muscle is in the calf? | Gastrocnemius | Deltoid | Biceps | Latissimus dorsi
+Which muscles are in the chest? | Pectorals | Gluteals | Hamstrings | Quadriceps
+Which muscle covers the shoulder? | Deltoid | Triceps | Gastrocnemius | Abdominals
+Which muscles are in the buttocks? | Gluteals | Quadriceps | Deltoids | Pectorals
+Which large muscle is on the sides of the back? | Latissimus dorsi | Gastrocnemius | Triceps | Gluteals
+What do the abdominals help you to do? | Bend the trunk forwards | Straighten the knee | Point the toes | Raise the arm sideways
+What is an "agonist"? | The muscle that contracts to produce the movement | The muscle that relaxes to allow the movement | The tissue that joins two bones | The bone that moves at a joint
+What is an "antagonist"? | The muscle that relaxes while the other one works | The muscle that contracts to cause the movement | The tissue that covers the ends of bones | The nerve that sends the message
+Which muscle works in a pair with the biceps? | Triceps | Deltoid | Hamstrings | Gastrocnemius
+Which muscles work in a pair with the hamstrings? | Quadriceps | Pectorals | Triceps | Abdominals
+What happens to a muscle in a concentric contraction? | It shortens | It lengthens | It stays the same length | It relaxes completely
+What happens to a muscle in an eccentric contraction? | It lengthens under tension | It shortens under tension | It stays the same length | It has no tension
+What happens in an isometric contraction? | The muscle works, but its length doesn't change | The muscle shortens, and the joint moves fast | The muscle lengthens, and the joint moves slowly | The muscle rests, and the joint doesn't move
+What can muscles do to bones? | Only pull them | Only push them | Pull and push them | Neither pull nor push them
+Which muscle straightens the knee? | Quadriceps | Hamstrings | Gastrocnemius | Gluteals
+Which muscle bends the elbow? | Biceps | Triceps | Pectorals | Deltoid
+## amber
+Which muscle is the agonist when a footballer kicks a ball, at the knee? | Quadriceps | Hamstrings | Gluteals | Gastrocnemius
+Which muscle is the agonist in the upward phase of a press-up, at the elbow? | Triceps | Biceps | Deltoid | Abdominals
+Which muscle is the antagonist in the upward phase of a biceps curl? | Triceps | Biceps | Pectorals | Deltoid
+Which contraction does the biceps make in the upward phase of a biceps curl? | Concentric | Eccentric | Isometric | None
+Which contraction does the biceps make when the weight is lowered slowly? | Eccentric | Concentric | Isometric | None
+Which contraction do the quadriceps make in a wall sit? | Isometric | Concentric | Eccentric | None
+Which muscle points the toes when a dancer rises onto tiptoe? | Gastrocnemius | Quadriceps | Hamstrings | Deltoid
+Which muscle raises the arms sideways in a star jump? | Deltoid | Latissimus dorsi | Biceps | Gluteals
+Which muscle pulls the arms down in a chin-up at the shoulder? | Latissimus dorsi | Deltoid | Triceps | Quadriceps
+Which muscles extend the hip when a sprinter pushes off? | Gluteals | Abdominals | Pectorals | Triceps
+Which muscle controls the downward phase of a squat? | Quadriceps, by working eccentrically | Hamstrings, by working concentrically | Triceps, by working isometrically | Biceps, by working eccentrically
+Why do muscles work in pairs? | Because a muscle can pull a bone but not push it back | Because one muscle alone is too weak to move a bone | Because every joint has exactly two bones | Because one muscle has to rest for a whole day
+Which statement about "isotonic" contractions is right? | The muscle changes its length and movement takes place | The muscle keeps its length and nothing moves | The muscle has no tension and can't produce force | The muscle works only while the heart is beating
+Which part of a rugby scrum shows an isometric contraction? | Both packs push, but nobody moves | A player sprints away with the ball | A player jumps to catch a kick | The hooker heels the ball back
+Which muscle flexes the knee in a sprinter's recovery phase? | Hamstrings | Quadriceps | Gluteals | Pectorals
+Which muscles does a rower use most in the first part of the stroke to straighten the legs? | Quadriceps | Biceps | Hamstrings | Deltoids
+Which muscles bring the arm across the body in a forehand? | Pectorals | Triceps | Gluteals | Hamstrings
+Which muscle and movement belong together? | Triceps: extension at the elbow | Biceps: extension at the elbow | Hamstrings: extension at the knee | Quadriceps: flexion at the knee
+What is the heart made of? | Cardiac muscle that works without conscious control | Skeletal muscle that we control ourselves | Cartilage that contracts without any oxygen | Tendons that pull on the ribs
+What kind of muscle is the biceps? | Voluntary, as we decide when to use it | Involuntary, as it works by itself | Cardiac, as it never gets tired | Smooth, as it lines the blood vessels
+## red
+In the downward phase of a biceps curl, the elbow extends. Why is the biceps still the agonist? | It works eccentrically to control the weight | It works concentrically to pull the weight down | It relaxes so that the triceps can push the weight | It works isometrically to keep the elbow still
+In a vertical jump, which muscles work together at take-off? | Gluteals, quadriceps and gastrocnemius | Hamstrings, biceps and deltoids | Abdominals, triceps and pectorals | Hip flexors, hamstrings and biceps
+A player has a hamstring strain. Which action will hurt most? | Bending the knee in the recovery phase of a sprint | Straightening the elbow at the end of a throw | Raising the arms sideways to block a shot | Bending the trunk forwards in a sit-up
+Why do long downhill runs make the quadriceps very sore? | They work eccentrically with every step | They work concentrically with every step | They don't work at all in downhill running | They're the antagonist of the calf muscle
+A gymnast holds a crucifix on the rings. Which analysis is right? | The muscles work isometrically, as the joints don't move | The muscles work concentrically, as the arms go up | The muscles work eccentrically, as the arms go down | The muscles don't work, as there's no movement
+Which row about a chin-up (upward phase) is right? | Elbow flexion, biceps agonist, triceps antagonist | Elbow extension, triceps agonist, biceps antagonist | Elbow flexion, triceps agonist, biceps antagonist | Elbow extension, biceps agonist, triceps antagonist
+Which muscle pair works at the ankle when a sprinter pushes off? | Gastrocnemius as agonist, tibialis anterior as antagonist | Tibialis anterior as agonist, gastrocnemius as antagonist | Quadriceps as agonist, hamstrings as antagonist | Gluteals as agonist, hip flexors as antagonist
+In a press-up, what does the triceps do on the way down and on the way up? | Eccentric down, concentric up | Concentric down, eccentric up | Isometric down, concentric up | Eccentric down, isometric up
+A footballer has very strong quadriceps but weak hamstrings. What is the risk? | The hamstrings may tear when they slow the leg down | The quadriceps may stop working after a short time | The knee joint can no longer be straightened | The hamstrings become the agonist in every kick
+Why is the pull of the latissimus dorsi important for a swimmer? | It adducts and extends the arm, which drives the body forward | It flexes the knee, which makes the leg kick more powerful | It extends the elbow, which lifts the arm out of the water | It bends the trunk, which lets the swimmer breathe in
+## w-green
+S | the muscles at the front and at the back of the upper arm. | Biceps; Triceps
+S | the muscle pair at the knee. | Quadriceps; Hamstrings
+X | how an antagonistic pair works, with the example of a biceps curl. | The biceps contracts as the agonist and bends the elbow; The triceps relaxes as the antagonist
+X | the difference between a concentric and an eccentric contraction. | Concentric: the muscle shortens as it works; Eccentric: it lengthens while it controls the movement
+## w-amber
+X | how the muscles at the knee work together when a footballer kicks a ball. | The hamstrings contract first to bend the knee; Then the quadriceps contract as the agonist and straighten it; The hamstrings relax as the antagonist
+C | A student does a press-up. Name the movement at the elbow, the agonist and the type of contraction in the upward phase and in the downward phase. | Up: extension; Triceps, concentric; Down: flexion; Triceps, eccentric
+N | Lily performs a vertical jump to reach a ball in volleyball. ~ how her leg muscles produce the jump. | She first bends her hips and knees; The quadriceps work eccentrically to control this; At take-off, the gluteals extend the hip; The quadriceps contract concentrically and extend the knee; The gastrocnemius plantar flexes the ankle; All three together give power, so she jumps higher and reaches the ball
+X | isometric contraction, with a sporting example. | The muscle is under tension, but its length doesn't change; Nothing moves at the joint; For example, a gymnast holds a handstand
+## w-red
+E | A trainer tells a group of sprinters, "Only train your quadriceps. They're the muscles that make you fast." ~ this advice. | Quadriceps extend the knee and drive the sprinter forward, so they matter; But gluteals extend the hip and give most of the power; Hamstrings bend the knee and help to extend the hip; The gastrocnemius gives the last push; Muscles work in pairs, and a weak hamstring tears easily; Arms and abdominals keep the body stable; Conclusion: poor advice, as all these muscles should be trained in balance
+E | A PE class wants to improve its press-ups. Student A suggests holding the low position. Student B suggests lowering the body very slowly. Student C suggests full press-ups. ~ the three ideas. | Holding: isometric work of triceps and pectorals; It builds strength only at that angle; Lowering slowly: eccentric work, which allows a high load; It causes more soreness; Full press-ups: concentric and eccentric, exactly the movement needed; So they're the most specific; Conclusion: C is best, with B as a useful extra for beginners
+## practice
+S | the scientific names of the calf muscle and the muscles of the buttocks. | Gastrocnemius; Gluteals
+S | the agonist and the antagonist at the elbow in a throw-in. | Triceps; Biceps
+C | A sprinter's knee bends as the foot leaves the ground. Name the movement, the agonist and the antagonist. | Flexion; Hamstrings; Quadriceps
+X | the role of the gastrocnemius in running. | It plantar flexes the ankle; This pushes the runner forward off the toes
+X | why a muscle can't work alone. | It can only pull a bone; So another muscle has to pull the bone back
+X | the role of the deltoid in a basketball block. | It abducts the arm at the shoulder; So the player can reach up and out to stop the shot
+C | Look at a sit-up. Name the main muscles that bend the trunk and the type of contraction on the way up. | Abdominals; Concentric
+S | two sporting actions with an isometric contraction. | A handstand; A plank, wall sit or tug of war without movement
+X | the work of the quadriceps when a skier holds a tuck position. | They contract isometrically; This keeps the knees bent at the same angle
+X | the role of the pectorals in a chest pass or a press-up. | They bring the upper arms forward across the chest; This pushes the ball or the body away with force
+C | A weightlifter lowers a bar slowly to the chest in a bench press. Name the movement at the elbow, the working muscle and the type of contraction. | Flexion; Triceps; Eccentric
+X | why eccentric contractions are important when a gymnast lands. | The quadriceps lengthen under tension as the knees bend; So the landing is slowed down and the joints are protected
+N | Dan does chin-ups: he pulls his chin up to the bar and lowers himself slowly. ~ the work of his arm and back muscles. | Up: flexion at the elbow; The biceps is the agonist and contracts concentrically; The triceps is the antagonist; The latissimus dorsi pulls the upper arms down to the body; Down: the elbow extends; The biceps works eccentrically to control the speed
+N | A cyclist pushes down on the pedal and pulls the leg up again. ~ the work of the muscles at the hip and knee. | Down: the hip extends, and the gluteals are the agonist; The knee extends; The quadriceps are the agonist and the hamstrings the antagonist; Up: the knee flexes, and the hamstrings take over; The hip flexors lift the thigh; Changing roles again and again keeps the pedals moving
+N | A tennis player serves with a powerful extension of the arm. ~ how the muscles of the arm and shoulder produce the serve. | The elbow is first flexed by the biceps; Then the triceps contracts concentrically as the agonist; The biceps relaxes as the antagonist; The elbow extends just before the hit; The pectorals and latissimus dorsi pull the upper arm down and forward; The deltoid helps to lift the arm, so the ball is hit high
+E | A gym poster says, "Big biceps win throwing events." ~ this claim for a javelin thrower. | The biceps flexes the elbow in the preparation; But the throw itself is an extension; The triceps is the agonist; Pectorals and latissimus dorsi pull the arm forward; Power starts in the legs and passes through the abdominals; The biceps helps to slow the arm down afterwards; Conclusion: the claim is wrong, and whole-body power matters more
+E | A football team has had five hamstring injuries. The coach plans to add strength work for the hamstrings twice a week. ~ this plan. | Hamstrings slow the lower leg down after a kick, so they work eccentrically; If they're weaker than the quadriceps, they can tear; Strength work makes the pair more balanced; But injuries may also come from a poor warm-up or tiredness; Extra sessions without rest could make tiredness worse; Stretching and a dynamic warm-up are also needed; Conclusion: a good plan as part of a wider programme
+S | the muscle that raises the arm sideways and the one that pulls it back down. | Deltoid; Latissimus dorsi
+X | what "voluntary muscle" means, with an example. | We control it consciously; For example, the biceps
+C | A student holds a plank for 60 seconds. Say what happens to the length of the abdominals, name the type of contraction and give one reason why the student gets tired. | It stays the same; Isometric; The muscles work without a break, so lactic acid builds up
+## cards
+What is an antagonistic pair? ~~ Two muscles that work together: one contracts, and the other relaxes.
+What is the difference between agonist and antagonist? ~~ The agonist causes the movement, the antagonist relaxes.
+What are the three types of contraction? ~~ Concentric (shortens), eccentric (lengthens), isometric (same length).
+Which muscles work in a kick at the knee? ~~ Quadriceps as agonist, hamstrings as antagonist.
+Which muscles work at the elbow in a press-up? ~~ Triceps: concentric up, eccentric down.
+Which muscle points the toes? ~~ Gastrocnemius (plantar flexion).
+Which muscle lifts the arm sideways? ~~ Deltoid (abduction at the shoulder).
+Which muscles extend the hip? ~~ Gluteals.

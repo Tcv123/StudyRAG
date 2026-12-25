@@ -24,6 +24,7 @@
     { name: 'Sociology',           emoji: '👥' },
     { name: 'Law',                 emoji: '⚖️' },
     { name: 'Statistics',          emoji: '📊' },
+    { name: 'Physical Education',  emoji: '🏃' },
     { name: 'Religious Studies',   emoji: '🕊️' },
     { name: 'French',              emoji: '🇫🇷' },
     { name: 'German',              emoji: '🇩🇪' },
@@ -59,6 +60,8 @@
     'Law':                 ['AQA', 'OCR', 'Eduqas'],
     // GCSE only: AQA is 8382, Edexcel is 1ST0.
     'Statistics':          ['AQA', 'Edexcel'],
+    // GCSE: AQA is 8582, Edexcel is 1PE0, OCR is J587, Eduqas is C550.
+    'Physical Education':  ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     // AQA is 7138 and OCR is H436 (first exams 2028). AQA 2027 (7132) and OCR 2027
     // (H431) are the old courses, last sat in summer 2027: remove them after that.
     // GCSE: AQA is 8132, Edexcel is 1BS0, OCR is J204, Eduqas is C510.
@@ -121,7 +124,7 @@
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
   // Computer Science, English Language, English Literature, History,
   // Religious Studies, French, German, Spanish, Business Studies, Psychology, Sociology,
-  // Economics, Statistics.
+  // Economics, Statistics, Physical Education.
   const comingSoonGcse = [];
 
   // Despite the name (kept for existing callers), this checks the list for
@@ -154,6 +157,7 @@
     'Sociology',
     'Economics',
     'Statistics',
+    'Physical Education',
   ];
 
   // Subjects that only have GCSE content — hidden at AS / A-Level.
@@ -163,6 +167,7 @@
     'German',
     'Spanish',
     'Statistics',
+    'Physical Education',
   ];
 
   function getSubjectsFor(level) {

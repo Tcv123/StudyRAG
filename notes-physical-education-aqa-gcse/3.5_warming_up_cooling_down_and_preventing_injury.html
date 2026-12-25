@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.5 — Warming Up, Cooling Down and Preventing Injury</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5 Warming Up, Cooling Down and Preventing Injury</h1>
+<p class="spec-ref">AQA GCSE Physical Education (8582) &mdash; Paper 1: Physical training</p>
+
+<h2>What this topic covers</h2>
+
+<p>Injuries can end a season in one second. Many of them can be avoided. This topic shows how to <strong>warm up</strong> and <strong>cool down</strong> properly and how to <strong>reduce the risks</strong> in sport.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The parts of a warm-up" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_warm" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="85.25" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Raise the pulse</text><text x="85.25" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Jogging</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Stretch</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Dynamic, sport-</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">specific</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pe_warm)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Practise skills</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Passing,</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">shooting</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pe_warm)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Prepare mentally</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Focus on</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the game</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pe_warm)"/>
+</svg></div>
+
+<h2>1. The warm-up</h2>
+
+<p>A warm-up lasts about <strong>10 to 20 minutes</strong> and gets gradually harder.</p>
+
+<table>
+    <tr><th>Part</th><th>What you do</th><th>Example: netball</th></tr>
+    <tr><td><strong>1 Pulse raiser</strong></td><td>Light exercise that slowly raises the heart rate</td><td>Jogging and side steps around the court</td></tr>
+    <tr><td><strong>2 Stretching</strong></td><td>Stretch the muscles that you'll use</td><td>Leg swings, lunges, arm circles</td></tr>
+    <tr><td><strong>3 Skill practice</strong></td><td>Movements of the sport, slowly at first</td><td>Passing, turning, shooting</td></tr>
+</table>
+
+<h3>Why warm up?</h3>
+
+<ul>
+    <li><strong>Muscle temperature</strong> rises, so muscles, tendons and ligaments get more <strong>elastic</strong></li>
+    <li>The heart beats faster, so more <strong>oxygen</strong> reaches the muscles</li>
+    <li>The <strong>range of movement</strong> gets larger</li>
+    <li>The risk of <strong>injury</strong> falls</li>
+    <li>You <strong>focus</strong> on the match and practise the skills that you'll need</li>
+</ul>
+
+<p><strong>Dynamic</strong> stretches, such as leg swings, suit a warm-up well. Long <strong>static</strong> stretches just before a sprint can reduce power for a short time.</p>
+
+<h2>2. The cool-down</h2>
+
+<table>
+    <tr><th>Part</th><th>What you do</th></tr>
+    <tr><td><strong>1 Gentle exercise</strong></td><td>Slow jogging or walking, so that heart rate and breathing rate <strong>fall gradually</strong></td></tr>
+    <tr><td><strong>2 Stretching</strong></td><td>Hold stretches for the muscles that worked</td></tr>
+</table>
+
+<h3>Why cool down?</h3>
+
+<ul>
+    <li>Blood keeps flowing, so <strong>lactic acid</strong> and carbon dioxide are carried away faster</li>
+    <li>Oxygen reaches the muscles and helps <strong>recovery</strong></li>
+    <li>Blood doesn't stay in the legs, so you don't feel <strong>dizzy</strong></li>
+    <li>Body temperature falls slowly</li>
+</ul>
+
+<p><em>Lactic acid 20 minutes after a race: 3 units after jogging and 7 units after lying down. What does this show?</em></p>
+
+<div class="answer">
+    <p>The active cool-down removed lactic acid faster. Jogging kept the blood flow high, so more oxygen reached the muscles.</p>
+</div>
+
+<div class="exam-tip">Don't say that a cool-down "stops you from getting injured in the match". It takes place <strong>after</strong> the match. Its job is <strong>recovery</strong>.</div>
+
+<h2>3. Preventing injuries</h2>
+
+<table>
+    <tr><th>Measure</th><th>Why it helps</th><th>Example</th></tr>
+    <tr><td><strong>Protective equipment</strong></td><td>Absorbs or spreads the force</td><td>Shin pads, helmet, gum shield</td></tr>
+    <tr><td><strong>Clothing and footwear</strong></td><td>Grip and support; nothing gets caught</td><td>Studs on grass, no jewellery</td></tr>
+    <tr><td><strong>Technique</strong></td><td>Less stress on joints and spine</td><td>Head position in a rugby tackle</td></tr>
+    <tr><td><strong>Right level</strong></td><td>The load suits the body</td><td>Lighter weights for beginners</td></tr>
+    <tr><td><strong>Balanced competition</strong></td><td>Similar forces, fair contest</td><td>Weight classes in judo</td></tr>
+    <tr><td><strong>Rules</strong></td><td>Dangerous play is forbidden</td><td>No high tackles</td></tr>
+    <tr><td><strong>Checks</strong></td><td>Hazards are removed before the start</td><td>Look for glass, holes, wet floors</td></tr>
+    <tr><td><strong>Taping, bracing</strong></td><td>Supports a weak joint</td><td>A taped ankle</td></tr>
+    <tr><td><strong>Rest and water</strong></td><td>Tired players make mistakes</td><td>Rest days, drinks breaks</td></tr>
+</table>
+
+<p>Don't <strong>bounce</strong> when you stretch, and don't train through <strong>pain</strong>.</p>
+
+<h3>Special points for some training methods</h3>
+
+<table>
+    <tr><th>Method</th><th>How to stay safe</th></tr>
+    <tr><td><strong>Weight training</strong></td><td>Right weight, straight back, a <strong>spotter</strong> for free weights</td></tr>
+    <tr><td><strong>Plyometrics</strong></td><td>Good warm-up, soft surface, enough rest</td></tr>
+    <tr><td><strong>Stretching</strong></td><td>Warm muscles, hold the position, no bouncing</td></tr>
+    <tr><td><strong>All methods</strong></td><td>Drink enough, don't overtrain, wear suitable shoes</td></tr>
+</table>
+
+<h2>4. Two worked examples</h2>
+
+<h3>A warm-up for a 100 m sprinter</h3>
+
+<table>
+    <tr><th>Minutes</th><th>Activity</th><th>Why?</th></tr>
+    <tr><td>0–5</td><td>Easy jogging, slowly faster</td><td>Heart rate and muscle temperature rise</td></tr>
+    <tr><td>5–10</td><td>Leg swings, high knees, heel flicks</td><td>The hips move through their full range</td></tr>
+    <tr><td>10–14</td><td>Three runs of 40 m at 60, 80 and 90% speed</td><td>Muscles and nerves get ready for fast contractions</td></tr>
+    <tr><td>14–16</td><td>Two starts from the blocks</td><td>Practises the skill and sharpens the focus</td></tr>
+</table>
+
+<p>The sprinter should then keep warm in a tracksuit until the race. If the gap is too long, the effect is lost.</p>
+
+<h3>Making a game of hockey safer</h3>
+
+<div class="answer">
+    <p><strong>Before</strong> the game: check the pitch for stones and water, take off jewellery, put on shin pads and gum shields, and warm up.</p>
+</div>
+
+<div class="answer">
+    <p><strong>During</strong> the game: the umpire stops dangerous play, such as a stick raised near another player. Players drink in the breaks, and tired players are replaced.</p>
+</div>
+
+<div class="answer">
+    <p><strong>After</strong> the game: ten minutes of slow jogging and stretching. Small injuries are treated straight away and not ignored.</p>
+</div>
+
+<p>You can use this pattern of <strong>before, during and after</strong> for any sport. It helps you to find enough points in a long question.</p>
+
+<h2>5. Risk assessment in three steps</h2>
+
+<ol>
+    <li><strong>Spot</strong> the hazard: <em>the grass is wet.</em></li>
+    <li>Think about <strong>who</strong> could be harmed and how: <em>players may slip and twist a knee.</em></li>
+    <li><strong>Act</strong>: <em>studs, slower drills or a move to the hall.</em></li>
+</ol>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain three ways of reducing the risk of injury in rugby. (3 marks)</em></p>
+
+<div class="answer">
+    <p>A thorough warm-up makes the muscles more elastic, so strains are less likely.</p>
+</div>
+
+<div class="answer">
+    <p>A gum shield absorbs a blow to the face and protects the teeth.</p>
+</div>
+
+<div class="answer">
+    <p>Learning the right tackling technique keeps the head in a safe position.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Putting <strong>stretching</strong> before the pulse raiser.</li>
+    <li>Giving the same benefits for the <strong>warm-up</strong> and the <strong>cool-down</strong>.</li>
+    <li>Naming equipment but not explaining <strong>how</strong> it protects.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you plan a warm-up for your own sport?</li>
+    <li>Can you give three benefits of a warm-up and three of a cool-down?</li>
+    <li>Can you name five ways of preventing injuries, each with a reason?</li>
+    <li>Can you spot the hazards in a place where you play sport?</li>
+</ul>
+
+</div>
+</body>
+</html>

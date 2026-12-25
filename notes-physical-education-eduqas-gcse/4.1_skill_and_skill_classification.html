@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 4.1 — Skill and Skill Classification</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Skill and Skill Classification</h1>
+<p class="spec-ref">Eduqas GCSE Physical Education (C550) &mdash; Component 1: Psychology of sport and physical activity</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why does a professional's tennis serve look so easy, and yours doesn't? This topic explains what <strong>skill</strong> is, how skills are <strong>classified</strong> and how the type of skill decides how it should be <strong>practised</strong>.</p>
+
+<h2>1. What is a skill?</h2>
+
+<div class="definition">
+    A <strong>skill</strong> is a <strong>learned</strong> action that brings about the result you want with <strong>certainty</strong> and with little time or energy.
+</div>
+
+<p>Skill is not the same as <strong>ability</strong>. Abilities such as speed, balance or reaction time are mostly <strong>inherited</strong>. They help you to learn skills. <em>Example: fast reactions are an ability. Saving a penalty is a skill.</em></p>
+
+<h3>What a skilled performance looks like</h3>
+
+<table>
+    <tr><th>Feature</th><th>Meaning</th></tr>
+    <tr><td><strong>Fluent</strong></td><td>Smooth, without breaks</td></tr>
+    <tr><td><strong>Efficient</strong></td><td>No energy is wasted</td></tr>
+    <tr><td><strong>Coordinated</strong></td><td>All parts of the body work together</td></tr>
+    <tr><td><strong>Predetermined</strong></td><td>The performer knows beforehand what the result should be</td></tr>
+    <tr><td><strong>Consistent</strong></td><td>It works again and again</td></tr>
+    <tr><td><strong>Accurate</strong></td><td>It reaches the target</td></tr>
+    <tr><td><strong>Aesthetic</strong></td><td>It looks good</td></tr>
+</table>
+
+<p><em>How does a beginner's badminton smash differ from an expert's?</em></p>
+
+<div class="answer">
+    <p>The beginner's movement is jerky and late, and many shots miss. The expert moves fluently, uses little effort and hits close to the line nearly every time.</p>
+</div>
+
+<h2>2. Classifying skills</h2>
+
+<p>Skills are placed on a <strong>continuum</strong>: a line between two extremes. Most skills lie somewhere in between.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 92" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Skill continua" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_cont" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="68" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Basic ↔ complex</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How many decisions?</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="68" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Open ↔ closed</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Does the setting change?</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="68" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Self ↔ externally paced</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Who controls the timing?</text>
+</svg></div>
+
+<h3>Open and closed</h3>
+
+<table>
+    <tr><th></th><th><strong>Open</strong></th><th><strong>Closed</strong></th></tr>
+    <tr><td><strong>Environment</strong></td><td>Changes: opponents, teammates, weather</td><td>Stable, the same each time</td></tr>
+    <tr><td><strong>Performer</strong></td><td>Must <strong>adapt</strong></td><td>Can repeat the same movement</td></tr>
+    <tr><td><strong>Examples</strong></td><td>Tackle in rugby, pass in hockey, white-water kayaking</td><td>Gymnastics vault, discus throw, free throw</td></tr>
+</table>
+
+<p><em>Where would you place a penalty kick?</em></p>
+
+<div class="answer">
+    <p>Near the <strong>closed</strong> end. The ball doesn't move, the distance is always the same, and the player decides when to start. But the goalkeeper makes it a little open.</p>
+</div>
+
+<h3>Basic (simple) and complex</h3>
+
+<table>
+    <tr><th></th><th><strong>Basic / simple</strong></th><th><strong>Complex</strong></th></tr>
+    <tr><td><strong>Decisions</strong></td><td>Few</td><td>Many</td></tr>
+    <tr><td><strong>Attention</strong></td><td>Little</td><td>A lot</td></tr>
+    <tr><td><strong>Examples</strong></td><td>Running, walking, a chest pass standing still</td><td>Tennis serve, pole vault, dribbling past defenders</td></tr>
+</table>
+
+<h3>Self-paced and externally paced</h3>
+
+<table>
+    <tr><th><strong>Self-paced</strong></th><th><strong>Externally paced</strong></th></tr>
+    <tr><td>The <strong>performer</strong> decides when and how fast it starts</td><td>The start and speed are set by <strong>something else</strong></td></tr>
+    <tr><td>A serve, a javelin throw</td><td>Receiving a serve, a sprint start at the gun</td></tr>
+</table>
+
+<div class="exam-tip">Always give a <strong>reason</strong>. "A tackle is open" gets little credit. "A tackle is open because the opponent changes speed and direction, so the tackler must adapt" is a full answer. The position also depends on the <strong>situation</strong>: a shot without a defender is more closed than one in a match.</div>
+
+<h3>One skill, different positions</h3>
+
+<p>The position on a continuum depends on the situation. Compare these three basketball shots.</p>
+
+<table>
+    <tr><th>Shot</th><th>Open or closed?</th><th>Basic or complex?</th><th>Reason</th></tr>
+    <tr><td><strong>Free throw</strong></td><td>Closed</td><td>Fairly complex</td><td>Nobody interferes, the distance never changes, but timing must be exact</td></tr>
+    <tr><td><strong>Lay-up without a defender</strong></td><td>Quite closed</td><td>Fairly complex</td><td>The player chooses the speed, but dribble, steps and shot must fit together</td></tr>
+    <tr><td><strong>Jump shot against a defender</strong></td><td>Open</td><td>Complex</td><td>The defender moves, so the player has to choose the moment and the height</td></tr>
+</table>
+
+<p>The same is true for the <strong>level</strong> of the performer. Dribbling takes all of a beginner's attention. A professional does it without thinking and can look for a teammate at the same time.</p>
+
+<h2>3. From classification to practice</h2>
+
+<table>
+    <tr><th>Type of skill</th><th>How to practise it</th></tr>
+    <tr><td><strong>Closed</strong></td><td><strong>Repeat</strong> it in the same conditions until it's automatic</td></tr>
+    <tr><td><strong>Open</strong></td><td>Practise in <strong>changing</strong> situations with opponents</td></tr>
+    <tr><td><strong>Basic</strong></td><td>Practise the whole movement</td></tr>
+    <tr><td><strong>Complex</strong></td><td>Make it <strong>easier</strong> first: slow it down, or split it into parts</td></tr>
+</table>
+
+<p>Beginners often start an open skill in a <strong>closed</strong> way. <em>Example: a rugby tackle on a pad, then on a walking partner, then on a running one, and finally in a game.</em></p>
+
+<h3>Ways of practising</h3>
+
+<table>
+    <tr><th>Practice</th><th>What happens</th><th>Suits</th></tr>
+    <tr><td><strong>Whole</strong></td><td>The complete skill in one go</td><td>Skills that can't be split, such as a cartwheel</td></tr>
+    <tr><td><strong>Part</strong></td><td>The parts one after another, then together</td><td>Complex skills such as a triple jump</td></tr>
+    <tr><td><strong>Fixed</strong></td><td>The same movement in the same conditions</td><td>Closed skills</td></tr>
+    <tr><td><strong>Varied</strong></td><td>Changing conditions</td><td>Open skills</td></tr>
+</table>
+
+<h2>4. Three stages of learning</h2>
+
+<table>
+    <tr><th>Stage</th><th>What the learner is like</th><th>What helps</th></tr>
+    <tr><td><strong>Cognitive</strong></td><td>Tries to <strong>understand</strong> the skill; many mistakes</td><td>Demonstrations, short instructions</td></tr>
+    <tr><td><strong>Associative</strong></td><td><strong>Practises</strong>; fewer mistakes, starts to feel errors</td><td>Lots of practice, feedback</td></tr>
+    <tr><td><strong>Autonomous</strong></td><td>The skill is <strong>automatic</strong>; attention is free for tactics</td><td>Detailed feedback, pressure situations</td></tr>
+</table>
+
+<h2>5. Worked example: choosing a practice</h2>
+
+<p><em>A coach wants to improve a young hockey player's push pass.</em></p>
+
+<div class="answer">
+    <p>In a match, the push pass is an <strong>open</strong> skill, because teammates and defenders move. At first, the player should repeat it to a partner over 5 metres without pressure. Then both move. Finally, a defender tries to win the ball. So the player learns the technique <strong>and</strong> the decision when to pass.</p>
+</div>
+
+<p><em>Why is one hour of the same drill not ideal?</em></p>
+
+<div class="answer">
+    <p>The player gets tired and bored, and technique gets worse. And the player doesn't learn to adapt to a changing situation.</p>
+</div>
+
+<h3>Practice checklist for coaches</h3>
+
+<ol>
+    <li>Is the skill open or closed? This decides whether the conditions should <strong>change</strong> or stay the <strong>same</strong>.</li>
+    <li>Is it basic or complex? This decides whether it needs to be <strong>made easier</strong> first.</li>
+    <li>Is it dangerous? Then use mats, pads or support, and go in <strong>small steps</strong>.</li>
+    <li>How fit and motivated is the learner? Tired learners need <strong>breaks</strong>, because technique gets worse.</li>
+</ol>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why a pass in a football match is an open skill. (2 marks)</em></p>
+
+<div class="answer">
+    <p>Teammates and opponents move all the time. So the player has to adapt the direction and speed of the pass to the situation.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Thinking "open" means <strong>outdoors</strong>.</li>
+    <li>Mixing up <strong>skill</strong> and <strong>ability</strong>.</li>
+    <li>Classifying without a <strong>reason</strong>.</li>
+    <li>Using the same practice for every skill.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define skill and name five features of skilled performance?</li>
+    <li>Can you place six skills on each continuum and justify it?</li>
+    <li>Can you suggest a suitable practice for an open and a closed skill?</li>
+</ul>
+
+</div>
+</body>
+</html>

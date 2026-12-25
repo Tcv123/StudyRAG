@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.5 — Principles of Training</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Principles of Training</h1>
+<p class="spec-ref">Eduqas GCSE Physical Education (C550) &mdash; Component 1: Health, training and exercise</p>
+
+<h2>What this topic covers</h2>
+
+<p>Two friends train just as often. One gets fitter, and the other doesn't. The difference is usually the <strong>plan</strong>. This topic shows the rules that make training work, and how to find the right <strong>intensity</strong> with your heart rate.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The principles of training" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_sport" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Specificity</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Train what your</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">sport needs</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Overload</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Work harder</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">step by step</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Reversibility</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Stop training,</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">lose fitness</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">FITT</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Frequency, intensity,</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">time, type</text>
+</svg></div>
+
+<h2>1. The principles of training</h2>
+
+<table>
+    <tr><th>Principle</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Specificity</strong></td><td>Training <strong>matches</strong> the sport: same muscles, movements and energy system</td><td>A sprinter does sprint starts, not long swims</td></tr>
+    <tr><td><strong>Progressive overload</strong></td><td><strong>Gradually</strong> make the body work harder than it's used to</td><td>3 km, then 3.5 km, then 4 km</td></tr>
+    <tr><td><strong>Reversibility</strong></td><td>If you stop, fitness is <strong>lost</strong></td><td>After eight weeks with a broken leg, a player tires quickly</td></tr>
+    <tr><td><strong>Tedium / variance</strong></td><td>Avoid <strong>boredom</strong> by changing the training</td><td>Hills, forest, track</td></tr>
+</table>
+
+<h3>Why does overload have to be gradual?</h3>
+
+<p>The body adapts only if it does <strong>more</strong> than usual. But bones, tendons and muscles need time. If the load rises too fast, you get injured. A common rule of thumb for runners is no more than about <strong>10%</strong> more a week.</p>
+
+<p>And don't forget <strong>rest</strong>. The body repairs and strengthens itself <strong>after</strong> the session. Signs of <strong>overtraining</strong> are constant tiredness, a higher resting pulse, poor sleep, illness and worse results.</p>
+
+<h2>2. FITT</h2>
+
+<p><strong>FITT</strong> tells you <strong>how</strong> to apply overload.</p>
+
+<table>
+    <tr><th>Letter</th><th>Question</th><th>Example for a runner</th></tr>
+    <tr><td><strong>F</strong>requency</td><td>How <strong>often</strong>?</td><td>From 2 to 3 sessions a week</td></tr>
+    <tr><td><strong>I</strong>ntensity</td><td>How <strong>hard</strong>?</td><td>Faster, uphill, higher heart rate</td></tr>
+    <tr><td><strong>T</strong>ime</td><td>How <strong>long</strong>?</td><td>From 20 to 25 minutes</td></tr>
+    <tr><td><strong>T</strong>ype</td><td>What <strong>kind</strong>?</td><td>From continuous to interval training</td></tr>
+</table>
+
+<div class="exam-tip">Change only <strong>one</strong> part at a time, and only a little. "He should train harder" isn't enough. Say <strong>which</strong> part of FITT changes and by <strong>how much</strong>.</div>
+
+<p><em>Apply FITT to a hockey player who wants better endurance.</em></p>
+
+<div class="answer">
+    <p>She trains three times a week instead of twice (frequency), at 60 to 80% of her maximum heart rate (intensity). Each run lasts 30 minutes instead of 25 (time). She uses fartlek training, because hockey also has changes of pace (type).</p>
+</div>
+
+<h2>3. Training thresholds</h2>
+
+<p>How hard is hard enough? Your heart rate tells you.</p>
+
+<div class="definition">
+    <strong>Maximum heart rate = 220 − age</strong>
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 580 280" style="width:100%;max-width:580px;height:auto" role="img" aria-label="Training zones for different ages" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="230" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="230" x2="520" y2="230" stroke="#1f2937" stroke-width="1.5"/><text x="62" y="206" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">80</text><text x="62" y="150" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">120</text><text x="62" y="94" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">160</text><text x="62" y="38" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">200</text><path d="M70,137.60000000000002 L520,179.6 L520,134.8 L70,78.80000000000001 Z" fill="#86efac" opacity=".75"/><path d="M70,78.80000000000001 L520,134.8 L520,112.4 L70,49.400000000000006 Z" fill="#fdba74" opacity=".75"/><path d="M70,20 L520,90" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="304" y="134.8" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Aerobic zone: 60 to 80%</text><text x="304" y="98.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Anaerobic zone: 80 to 90%</text><text x="412" y="56.400000000000006" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">Maximum: 220 − age</text><text x="70" y="247" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">10</text><text x="160" y="247" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">20</text><text x="250" y="247" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">30</text><text x="340" y="247" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">40</text><text x="430" y="247" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">50</text><text x="520" y="247" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">60</text><text x="295" y="270" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Age in years</text><g transform="rotate(-90 20 125)"><text x="20" y="125" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Heart rate (bpm)</text></g>
+</svg></div>
+
+<table>
+    <tr><th>Zone</th><th>Per cent of the maximum</th><th>Trains</th></tr>
+    <tr><td><strong>Aerobic</strong></td><td><strong>60 to 80%</strong></td><td>Cardiovascular endurance</td></tr>
+    <tr><td><strong>Anaerobic</strong></td><td><strong>80 to 90%</strong></td><td>Speed, power, dealing with lactic acid</td></tr>
+</table>
+
+<p><em>What is the aerobic training zone of a 16-year-old?</em></p>
+
+<div class="answer">
+    <p>Maximum: 220 − 16 = 204. 60%: 0.6 × 204 = 122. 80%: 0.8 × 204 = 163. So the pulse should be between <strong>122 and 163</strong> beats a minute.</p>
+</div>
+
+<p><em>A 17-year-old has a pulse of 180 in a set of sprints. What does this train?</em></p>
+
+<div class="answer">
+    <p>Maximum: 203. 180 ÷ 203 × 100 = <strong>89%</strong>, so it's in the <strong>anaerobic</strong> zone.</p>
+</div>
+
+<p>Below the zone, the body hardly adapts. If you become fitter, your pulse at the same speed <strong>falls</strong>. Then you have to run faster to get back into the zone.</p>
+
+<p>The formula is only an <strong>estimate</strong>. The real maximum can be ten beats higher or lower.</p>
+
+<h3>Thresholds for weights</h3>
+
+<div class="definition">
+    <strong>One rep max (1RM)</strong> is the heaviest weight that you can lift <strong>once</strong> with good technique.
+</div>
+
+<table>
+    <tr><th>Aim</th><th>Weight</th><th>Repetitions</th></tr>
+    <tr><td><strong>Strength and power</strong></td><td><strong>Heavy</strong>: above 70% of 1RM</td><td><strong>Few</strong>: about 3 sets of 4 to 8</td></tr>
+    <tr><td><strong>Muscular endurance</strong></td><td><strong>Light</strong>: below 70% of 1RM</td><td><strong>Many</strong>: about 3 sets of 12 to 15</td></tr>
+</table>
+
+<p><em>Sam's one rep max in the squat is 80 kg. He wants to improve his strength.</em></p>
+
+<div class="answer">
+    <p>He should lift more than 0.7 × 80 = <strong>56 kg</strong>, in about 3 sets of 4 to 8 repetitions.</p>
+</div>
+
+<h2>4. Putting it together: a plan</h2>
+
+<p><em>A 15-year-old runs once a week for 15 minutes and wants to run 5 km in ten weeks.</em></p>
+
+<div class="answer">
+    <p><strong>Weeks 1 to 3:</strong> three runs a week of 15 minutes at a pulse of about 125 to 140.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Weeks 4 to 7:</strong> add two minutes a week. One of the runs is on hills for variety.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Weeks 8 and 9:</strong> 25 to 30 minutes, with some faster parts.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Week 10:</strong> two short, easy runs and rest before the race.</p>
+</div>
+
+<p>The plan is specific, builds up in small steps, has rest days and avoids boredom.</p>
+
+<h3>What if the plan isn't working?</h3>
+
+<table>
+    <tr><th>What you see</th><th>Possible reason</th><th>What to change</th></tr>
+    <tr><td>No progress for weeks</td><td>No overload</td><td>Raise one part of FITT a little</td></tr>
+    <tr><td>Tired, ill, higher resting pulse</td><td>Overtraining</td><td>Add rest days, lower the intensity</td></tr>
+    <tr><td>Faster in the pool, but not on the bike</td><td>Not specific</td><td>Train with the movements of the sport</td></tr>
+    <tr><td>Missed sessions</td><td>Boredom</td><td>New methods, places or partners</td></tr>
+    <tr><td>Out of breath after a holiday</td><td>Reversibility</td><td>Start lower and build up again</td></tr>
+</table>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain the principle of reversibility with a sporting example. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Fitness is lost when training stops. For example, a footballer is injured and can't train for two months. The endurance and strength fall, so the player has to start again at a lower level.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Writing "he should do more" without naming a part of <strong>FITT</strong>.</li>
+    <li>Mixing up the two T's: <strong>time</strong> is the length, <strong>type</strong> is the method.</li>
+    <li>Using 220 as <strong>everybody's</strong> maximum heart rate.</li>
+    <li>Forgetting <strong>rest</strong> in a training plan.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain each principle with an example?</li>
+    <li>Can you apply FITT to three different sports?</li>
+    <li>Can you calculate both training zones for any age?</li>
+    <li>Can you spot what's wrong in a training plan?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 7.1 — Health and Well-being</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.1 Health and Well-being</h1>
+<p class="spec-ref">AQA GCSE Physical Education (8582) &mdash; Paper 2: Health, fitness and well-being</p>
+
+<h2>What this topic covers</h2>
+
+<p>Exercise is good for you, as everybody knows. But <strong>why</strong> exactly? And what happens if you hardly move? This topic explains the physical, mental and social <strong>benefits</strong> of exercise, the risks of a <strong>sedentary lifestyle</strong> and the effect of everyday <strong>choices</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three kinds of benefit" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_ben" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Physical</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Heart, bones,</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">healthy weight</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Mental and emotional</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Less stress, more</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">confidence</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Social</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Friends, teamwork,</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">belonging</text>
+</svg></div>
+
+<h2>1. Three sides of health</h2>
+
+<div class="definition">
+    <strong>Health</strong> is complete <strong>physical, mental and social</strong> well-being, and not only the absence of illness.
+</div>
+
+<table>
+    <tr><th>Side</th><th>What it means</th></tr>
+    <tr><td><strong>Physical</strong></td><td>All the systems of the body work well; you can do everyday tasks</td></tr>
+    <tr><td><strong>Mental / emotional</strong></td><td>You feel good about yourself and can cope with normal <strong>stress</strong></td></tr>
+    <tr><td><strong>Social</strong></td><td>You have friends and support, and you feel valued</td></tr>
+</table>
+
+<h2>2. Benefits of exercise</h2>
+
+<table>
+    <tr><th>Side</th><th>Benefits</th><th>Why?</th></tr>
+    <tr><td><strong>Physical</strong></td><td>Stronger <strong>heart</strong>, lower blood pressure</td><td>The heart muscle is trained, and blood vessels stay healthy</td></tr>
+    <tr><td></td><td>Lower risk of <strong>type 2 diabetes</strong> and <strong>obesity</strong></td><td>Exercise uses energy, so less fat is stored</td></tr>
+    <tr><td></td><td>Stronger <strong>bones</strong> and muscles, better <strong>posture</strong></td><td>They adapt to the load</td></tr>
+    <tr><td><strong>Mental</strong></td><td>Less <strong>stress</strong>, better mood</td><td>You forget worries, and <strong>endorphins</strong> are released</td></tr>
+    <tr><td></td><td>More <strong>confidence</strong></td><td>You reach goals and get praise</td></tr>
+    <tr><td></td><td>Better <strong>sleep</strong> and concentration</td><td>The body is pleasantly tired</td></tr>
+    <tr><td><strong>Social</strong></td><td><strong>Friends</strong>, less loneliness</td><td>You meet people with the same interest</td></tr>
+    <tr><td></td><td><strong>Teamwork</strong> and cooperation</td><td>You have to trust each other</td></tr>
+</table>
+
+<p><em>How can joining a club help somebody who's new in town?</em></p>
+
+<div class="answer">
+    <p>The person meets people with the same interest, so there's less loneliness (social). Regular exercise trains the heart (physical). Success and support raise self-confidence (mental).</p>
+</div>
+
+<div class="exam-tip">Build a chain: <strong>activity → effect → result for health</strong>. <em>Swimming trains the heart muscle, so more blood is pumped with each beat, and the risk of heart disease falls.</em></div>
+
+<h2>3. How much is enough?</h2>
+
+<table>
+    <tr><th>Age</th><th>Recommendation in the UK</th></tr>
+    <tr><td><strong>5 to 18</strong></td><td>An average of <strong>60 minutes a day</strong>, and strength exercises on some days</td></tr>
+    <tr><td><strong>Adults</strong></td><td>At least <strong>150 minutes</strong> of moderate or 75 minutes of vigorous activity <strong>a week</strong>, plus strength twice a week</td></tr>
+</table>
+
+<p>"Moderate" means that you breathe faster but can still talk. A brisk walk, cycling to school or gardening count too.</p>
+
+<h2>4. A sedentary lifestyle</h2>
+
+<div class="definition">
+    A <strong>sedentary lifestyle</strong> is one with <strong>little or no</strong> regular physical activity.
+</div>
+
+<p>Typical causes are desk jobs, cars, screens and lack of time. The risks:</p>
+
+<ul>
+    <li><strong>Weight gain</strong> and <strong>obesity</strong></li>
+    <li><strong>Heart disease</strong>, high blood pressure, strokes</li>
+    <li><strong>Type 2 diabetes</strong></li>
+    <li>Weak bones and muscles, back pain</li>
+    <li>Poor sleep, low self-esteem, <strong>depression</strong></li>
+    <li>Fewer social contacts</li>
+</ul>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 92" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Energy balance" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_bal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="68" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Eat more than you use</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Weight goes up</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="68" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Eat what you use</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Weight stays the same</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="68" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Eat less than you use</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Weight goes down</text>
+</svg></div>
+
+<h3>Obesity</h3>
+
+<div class="definition">
+    <strong>Obesity</strong> is a condition in which so much body fat has been stored that it harms health. Adults with a body mass index (BMI) of <strong>30 or more</strong> are classed as obese.
+</div>
+
+<p>It develops when the body takes in <strong>more energy</strong> than it uses over a long time. Diet, activity, genes, income, stress and surroundings all play a part.</p>
+
+<p><strong>Effects on performance:</strong> less speed, endurance, agility and flexibility, and more stress on the joints.</p>
+
+<p>BMI has a weakness: it doesn't distinguish <strong>muscle</strong> from <strong>fat</strong>. A muscular rugby player can have a BMI over 30 without being unhealthy.</p>
+
+<h2>5. Lifestyle choices</h2>
+
+<table>
+    <tr><th>Choice</th><th>Effect on health</th><th>Effect on performance</th></tr>
+    <tr><td><strong>Diet</strong></td><td>Too much fat, sugar and salt: obesity, heart disease</td><td>Lack of energy</td></tr>
+    <tr><td><strong>Work, rest and sleep</strong></td><td>Too little sleep: stress, illness</td><td>Poor recovery and concentration</td></tr>
+    <tr><td><strong>Alcohol</strong></td><td>Liver damage, high blood pressure, weight gain</td><td>Slower reactions, poor coordination, dehydration</td></tr>
+    <tr><td><strong>Nicotine and smoking</strong></td><td>Lung cancer, heart disease, addiction</td><td>Less oxygen in the blood, less endurance</td></tr>
+    <tr><td><strong>Activity</strong></td><td>Too little: see above</td><td>Lower fitness</td></tr>
+</table>
+
+<p><em>Why does smoking lower endurance?</em></p>
+
+<div class="answer">
+    <p>Carbon monoxide from the smoke takes the place of oxygen in the red blood cells. So less oxygen reaches the muscles, and they get tired sooner.</p>
+</div>
+
+<h2>6. Can too much exercise be harmful?</h2>
+
+<p>Yes. <strong>Overtraining</strong> can lead to injuries, illness and exhaustion. Some people feel guilty if they miss a session, or neglect friends and school. Rest and a healthy balance are part of an active life.</p>
+
+<h2>7. Using data</h2>
+
+<p><em>A class of 30 students: 12 are active for at least 60 minutes a day.</em></p>
+
+<div class="answer">
+    <p>12 ÷ 30 = <strong>40%</strong>. So 60% of the class don't reach the recommended level. Lunchtime clubs, safe cycle racks and a wider choice in PE could help.</p>
+</div>
+
+<p><em>Before a six-month swimming programme, the resting pulse was 80. Afterwards, it was 68.</em></p>
+
+<div class="answer">
+    <p>The pulse has fallen by 15%. The heart pumps more blood with every beat, so it works more efficiently.</p>
+</div>
+
+<p><em>Two groups are compared after a year. The walkers have lower blood pressure than the others. Is walking the cause?</em></p>
+
+<div class="answer">
+    <p>Probably, but you should check whether the groups also differed in <strong>age, diet or smoking</strong>.</p>
+</div>
+
+<h2>8. Small steps count</h2>
+
+<table>
+    <tr><th>Instead of ...</th><th>Try ...</th></tr>
+    <tr><td>Lift</td><td>Stairs</td></tr>
+    <tr><td>A lift by car to school</td><td>Walking or cycling part of the way</td></tr>
+    <tr><td>Two hours on the sofa</td><td>A short walk between two episodes</td></tr>
+    <tr><td>Meeting friends to play games</td><td>Meeting them for table tennis in the park</td></tr>
+</table>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how regular exercise can improve physical health. (3 marks)</em></p>
+
+<div class="answer">
+    <p>The heart gets stronger, so blood pressure falls. Exercise uses energy, so body fat and the risk of type 2 diabetes fall. Bones adapt to the load and become denser, so fractures are less likely.</p>
+</div>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Giving a <strong>physical</strong> benefit when the question asks for a <strong>mental</strong> one.</li>
+    <li>Writing "you get healthier" without saying how.</li>
+    <li>Thinking that only competitive sport counts.</li>
+    <li>Mixing up type 1 and <strong>type 2</strong> diabetes: only type 2 is linked with lifestyle.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three benefits for each side of health, with reasons?</li>
+    <li>Can you explain five risks of a sedentary lifestyle?</li>
+    <li>Can you explain how smoking, alcohol and lack of sleep affect performance?</li>
+    <li>Can you suggest realistic changes for an inactive person?</li>
+</ul>
+
+</div>
+</body>
+</html>

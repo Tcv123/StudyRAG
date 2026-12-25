@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Fitness Testing</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Fitness Testing</h1>
+<p class="spec-ref">Eduqas GCSE Physical Education (C550) &mdash; Component 1: Health, training and exercise</p>
+
+<h2>What this topic covers</h2>
+
+<p>You can't improve what you don't measure. <strong>Fitness tests</strong> show how good each component of fitness is. In this topic, you learn the tests, how to carry them out, what the results mean and where the tests have their <strong>limits</strong>.</p>
+
+<h2>1. Why test fitness?</h2>
+
+<ul>
+    <li>To find <strong>strengths and weaknesses</strong></li>
+    <li>To know the <strong>starting level</strong> before a programme</li>
+    <li>To measure <strong>progress</strong></li>
+    <li>To <strong>motivate</strong> and set goals</li>
+    <li>To <strong>compare</strong> results with others and with national averages (<strong>normative data</strong>)</li>
+    <li>To add <strong>variety</strong> to training</li>
+</ul>
+
+<h2>2. The tests</h2>
+
+<table>
+    <tr><th>Component</th><th>Test</th><th>How it works</th><th>Result</th></tr>
+    <tr><td><strong>Cardiovascular endurance</strong></td><td><strong>Multi-stage fitness test</strong> (bleep test)</td><td>Run 20 m shuttles in time with bleeps that get faster. Stop when you miss them</td><td>Level</td></tr>
+    <tr><td><strong>Cardiovascular endurance</strong></td><td><strong>Cooper 12-minute</strong> run</td><td>Cover as much distance as you can in 12 minutes</td><td>Metres</td></tr>
+    <tr><td><strong>Muscular endurance</strong></td><td><strong>One-minute sit-up</strong> or <strong>press-up</strong> test</td><td>Do as many as you can in one minute with the correct technique</td><td>Number</td></tr>
+    <tr><td><strong>Strength</strong> (hand)</td><td><strong>Grip dynamometer</strong></td><td>Squeeze the handle as hard as you can, best of three</td><td>Kilograms</td></tr>
+    <tr><td><strong>Maximal strength</strong></td><td><strong>One rep max</strong> (1RM)</td><td>The heaviest weight you can lift <strong>once</strong> with good technique, with a spotter</td><td>Kilograms</td></tr>
+    <tr><td><strong>Speed</strong></td><td><strong>30 m sprint</strong></td><td>Sprint 30 m in a straight line</td><td>Seconds</td></tr>
+    <tr><td><strong>Power</strong></td><td><strong>Vertical jump</strong></td><td>Mark your standing reach. Jump and touch the wall. Measure the <strong>difference</strong></td><td>Centimetres</td></tr>
+    <tr><td><strong>Agility</strong></td><td><strong>Illinois</strong> agility test</td><td>Start face down, then run around and between cones</td><td>Seconds</td></tr>
+    <tr><td><strong>Flexibility</strong></td><td><strong>Sit and reach</strong></td><td>Sit with straight legs against a box and reach forward</td><td>Centimetres</td></tr>
+    <tr><td><strong>Balance</strong></td><td><strong>Stork stand</strong></td><td>Stand on the ball of one foot with the other foot at the knee and hands on hips</td><td>Seconds</td></tr>
+    <tr><td><strong>Coordination</strong></td><td><strong>Wall toss</strong> (alternate hand throw)</td><td>Stand 2 m from a wall. Throw a ball with one hand and catch it with the other for 30 seconds</td><td>Number of catches</td></tr>
+    <tr><td><strong>Reaction time</strong></td><td><strong>Ruler drop</strong></td><td>A partner drops a ruler between your finger and thumb. Catch it as soon as you can</td><td>Centimetres</td></tr>
+    <tr><td><strong>Body composition</strong></td><td><strong>Skinfold</strong> test</td><td>Measure folds of skin with callipers</td><td>Per cent body fat</td></tr>
+</table>
+
+<div class="exam-tip">In <strong>timed</strong> tests such as the sprint and the Illinois test, a <strong>lower</strong> result is better. Read the unit before you say that somebody has improved.</div>
+
+<p><em>Standing reach 221 cm, jumps to 268, 272 and 270 cm. What is the result of the vertical jump test?</em></p>
+
+<div class="answer">
+    <p>The best jump counts: 272 − 221 = <strong>51 cm</strong>.</p>
+</div>
+
+<h2>3. Doing a test properly</h2>
+
+<p>A <strong>protocol</strong> is the set of rules for a test. Everybody must follow it, or the results can't be compared.</p>
+
+<ol>
+    <li><strong>Warm up</strong>.</li>
+    <li>Use the same <strong>equipment</strong>, surface, time of day and rules each time.</li>
+    <li>Take the <strong>best of three</strong> attempts in short tests, with enough rest.</li>
+    <li>Write down the <strong>result with its unit</strong>.</li>
+    <li>Compare it with your <strong>earlier</strong> results and with the <strong>norms</strong>.</li>
+</ol>
+
+<div class="definition">
+    A test is <strong>valid</strong> if it measures what it's supposed to measure. It's <strong>reliable</strong> if you get the same result when you repeat it.
+</div>
+
+<p><em>A coach tests a player on grass in January and on a track in March. The time is better. Has the player improved?</em></p>
+
+<div class="answer">
+    <p>You can't be sure. The surface has changed, so the test isn't reliable. The better time may come from the track.</p>
+</div>
+
+<h2>4. Reading normative data</h2>
+
+<p><em>Grip test, boys aged 16, in kg</em></p>
+
+<table>
+    <tr><th>Poor</th><th>Average</th><th>Good</th><th>Excellent</th></tr>
+    <tr><td>Under 36</td><td>36–44</td><td>45–56</td><td>Over 56</td></tr>
+</table>
+
+<p><em>Ryan scores 41 kg in week 1 and 47 kg in week 10.</em></p>
+
+<div class="answer">
+    <p>He has gone from <strong>average</strong> to <strong>good</strong>. The improvement is 6 kg: 6 ÷ 41 × 100 = <strong>14.6%</strong>.</p>
+</div>
+
+<p>Norms are given for a certain <strong>age</strong> and <strong>sex</strong>. It would be unfair to compare a 13-year-old with adults.</p>
+
+<h2>5. The limits of fitness tests</h2>
+
+<table>
+    <tr><th>Limitation</th><th>Example</th></tr>
+    <tr><td><strong>Not specific</strong> to the sport</td><td>A sprint without a ball says little about dribbling</td></tr>
+    <tr><td><strong>No pressure</strong> of a competition</td><td>Opponents, spectators and nerves are missing</td></tr>
+    <tr><td>Depend on <strong>motivation</strong></td><td>A bored or tired person stops too early</td></tr>
+    <tr><td>Results may be <strong>unreliable</strong></td><td>Mistakes with the stopwatch, different surfaces</td></tr>
+    <tr><td>Some are only <strong>estimates</strong></td><td>A bleep test doesn't measure oxygen use directly</td></tr>
+    <tr><td><strong>Body shape</strong> matters</td><td>Long arms help in the sit and reach test</td></tr>
+</table>
+
+<p>And no fitness test shows <strong>skill</strong>, tactics or teamwork.</p>
+
+<h3>Choosing the right test</h3>
+
+<p>Ask which component the performer <strong>needs</strong> and whether the <strong>movement</strong> in the test is similar to the sport.</p>
+
+<p><em>Which test suits a volleyball player: vertical jump or sit and reach?</em></p>
+
+<div class="answer">
+    <p>The vertical jump. Players jump to spike and block, so power in the legs decides who's higher at the net. The movement is also very similar to the one in the game.</p>
+</div>
+
+<h3>Two tests in detail</h3>
+
+<p><strong>Illinois agility test.</strong> Mark a course 10 m long and 5 m wide, with four cones in a line down the middle. Lie face down behind the start line. On "go", get up, sprint to the far end and back, weave through the middle cones, then sprint up and down once more. A partner stops the time.</p>
+
+<p><strong>Vertical jump.</strong> Stand side-on to a wall with flat feet and mark how high you can reach. Bend the knees, jump and mark the wall at the highest point. The result is the distance between the two marks.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain two limitations of fitness tests. (4 marks)</em></p>
+
+<div class="answer">
+    <p>They're often not specific to a sport. A football player runs without a ball in the test, so it doesn't show how fast he is in a match.</p>
+</div>
+
+<div class="answer">
+    <p>They depend on motivation. If a player is tired or bored, the result is worse than it could be, so the coach gets a wrong picture.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the <strong>component</strong> and the <strong>test</strong>.</li>
+    <li>Describing a test so vaguely that nobody could carry it out. Include the <strong>distance</strong>, <strong>equipment</strong> and <strong>measurement</strong>.</li>
+    <li>Mixing up <strong>validity</strong> and <strong>reliability</strong>.</li>
+    <li>Forgetting that a <strong>shorter</strong> time is better.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name a test for every component?</li>
+    <li>Can you describe the protocol of each test in three steps?</li>
+    <li>Can you use a table of norms?</li>
+    <li>Can you say whether a test is suitable for a sport, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

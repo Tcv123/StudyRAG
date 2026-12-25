@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.2 — Joints and Movement</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Joints and Movement</h1>
+<p class="spec-ref">AQA GCSE Physical Education (8582) &mdash; Paper 1: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>A bone on its own can't bend. Movement happens where bones <strong>meet</strong>: at the joints. In this topic, you learn how a joint is built, which movements each type allows and how to describe a sporting action with the right words.</p>
+
+<h2>1. What is a synovial joint?</h2>
+
+<div class="definition">
+    A <strong>joint</strong> is a place where <strong>two or more bones</strong> meet. A <strong>synovial joint</strong> moves freely. It has a capsule filled with <strong>synovial fluid</strong>.
+</div>
+
+<p>Most of the joints that you use in sport are synovial: shoulder, elbow, hip, knee and ankle.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 560 290" style="width:100%;max-width:560px;height:auto" role="img" aria-label="A synovial joint" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<path d="M235,20 L235,95 Q225,128 280,130 Q335,128 325,95 L325,20 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="1.6"/><path d="M235,270 L235,190 Q225,158 280,156 Q335,158 325,190 L325,270 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="1.6"/><path d="M230,104 Q236,131 280,131 Q324,131 330,104" fill="none" stroke="#2563eb" stroke-width="7"/><path d="M230,182 Q236,155 280,155 Q324,155 330,182" fill="none" stroke="#2563eb" stroke-width="7"/><path d="M239,139 H321 V147 H239 Z" fill="#bae6fd"/><path d="M226,80 Q190,143 226,206" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M334,80 Q370,143 334,206" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M220,66 Q168,143 220,220" fill="none" stroke="#15803d" stroke-width="6"/><path d="M340,66 Q392,143 340,220" fill="none" stroke="#15803d" stroke-width="6"/><line x1="325" y1="40" x2="420" y2="40" stroke="#6b7280" stroke-width="1"/><text x="425" y="44" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Bone</text><line x1="326" y1="116" x2="420" y2="116" stroke="#6b7280" stroke-width="1"/><text x="425" y="120" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Cartilage</text><line x1="310" y1="143" x2="420" y2="143" stroke="#6b7280" stroke-width="1"/><text x="425" y="147" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Synovial fluid</text><line x1="350" y1="175" x2="420" y2="175" stroke="#6b7280" stroke-width="1"/><text x="425" y="179" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Synovial membrane</text><line x1="207" y1="100" x2="130" y2="100" stroke="#6b7280" stroke-width="1"/><text x="125" y="104" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">Joint capsule</text><line x1="203" y1="175" x2="130" y2="175" stroke="#6b7280" stroke-width="1"/><text x="125" y="179" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">and ligaments</text>
+</svg></div>
+
+<table>
+    <tr><th>Part</th><th>What it does</th><th>How it prevents injury</th></tr>
+    <tr><td><strong>Cartilage</strong></td><td>Smooth layer on the <strong>ends</strong> of the bones</td><td>Stops them rubbing together and absorbs <strong>shock</strong></td></tr>
+    <tr><td><strong>Synovial fluid</strong></td><td>Thick liquid in the joint</td><td><strong>Lubricates</strong>: the bones glide with little friction</td></tr>
+    <tr><td><strong>Synovial membrane</strong></td><td>Lines the capsule</td><td><strong>Makes</strong> the synovial fluid</td></tr>
+    <tr><td><strong>Joint capsule</strong></td><td>Tough bag around the joint</td><td>Holds it together and keeps the fluid in</td></tr>
+    <tr><td><strong>Ligaments</strong></td><td>Strong, slightly elastic bands from <strong>bone to bone</strong></td><td>Keep the joint <strong>stable</strong> and prevent dislocation</td></tr>
+    <tr><td><strong>Bursae</strong></td><td>Small bags of fluid</td><td>Reduce friction between tendons and bones</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Tendons</strong> aren't there to hold the joint together. They join <strong>muscle to bone</strong>. <strong>Ligaments</strong> join <strong>bone to bone</strong>.</div>
+
+<p>A warm-up brings more synovial fluid into the joints. This is one of the reasons why it lowers the risk of injury.</p>
+
+<h2>2. Types of joint</h2>
+
+<table>
+    <tr><th>Type</th><th>Movement</th><th>Where?</th><th>Bones</th></tr>
+    <tr><td><strong>Hinge</strong></td><td>In <strong>one</strong> direction, like a door</td><td><strong>Elbow</strong></td><td>Humerus, radius, ulna</td></tr>
+    <tr><td></td><td></td><td><strong>Knee</strong></td><td>Femur, tibia</td></tr>
+    <tr><td></td><td></td><td><strong>Ankle</strong></td><td>Tibia, fibula, talus</td></tr>
+    <tr><td><strong>Ball and socket</strong></td><td>In <strong>all</strong> directions</td><td><strong>Shoulder</strong></td><td>Humerus, scapula</td></tr>
+    <tr><td></td><td></td><td><strong>Hip</strong></td><td>Femur, pelvis</td></tr>
+</table>
+
+<p>The freer a joint is, the <strong>less stable</strong> it is. The shoulder has a very shallow socket. So you can throw, bowl and swim, but you can also dislocate it easily. The hip has a deeper socket and is more stable.</p>
+
+<h2>3. Joint actions</h2>
+
+<table>
+    <tr><th>Movement</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Flexion</strong></td><td><strong>Bending</strong>: the angle gets smaller</td><td>Elbow in the upward phase of a biceps curl</td></tr>
+    <tr><td><strong>Extension</strong></td><td><strong>Straightening</strong>: the angle gets larger</td><td>Knee when you kick a ball</td></tr>
+    <tr><td><strong>Abduction</strong></td><td><strong>Away</strong> from the midline of the body</td><td>Arms and legs open in a star jump</td></tr>
+    <tr><td><strong>Adduction</strong></td><td><strong>Towards</strong> the midline</td><td>Arms and legs close again</td></tr>
+    <tr><td><strong>Rotation</strong></td><td><strong>Turning</strong> around the long axis of a bone</td><td>Shoulder in a forehand with topspin</td></tr>
+    <tr><td><strong>Circumduction</strong></td><td>The end of the limb moves in a <strong>circle</strong></td><td>Shoulder in cricket bowling</td></tr>
+    <tr><td><strong>Plantar flexion</strong></td><td>Ankle: toes point <strong>down</strong></td><td>Take-off in a jump</td></tr>
+    <tr><td><strong>Dorsiflexion</strong></td><td>Ankle: toes come <strong>up</strong></td><td>Landing on the heel</td></tr>
+</table>
+
+<p>Which joint can do what?</p>
+
+<table>
+    <tr><th>Joint</th><th>Movements</th></tr>
+    <tr><td><strong>Shoulder, hip</strong></td><td>Flexion, extension, abduction, adduction, rotation, circumduction</td></tr>
+    <tr><td><strong>Elbow, knee</strong></td><td>Flexion, extension</td></tr>
+    <tr><td><strong>Ankle</strong></td><td>Plantar flexion, dorsiflexion</td></tr>
+</table>
+
+<p>A trick for two words that are easy to mix up: to <strong>abduct</strong> someone means to take them <strong>away</strong>. To <strong>add</strong> means to bring <strong>together</strong>.</p>
+
+<h2>4. Describing sporting movements</h2>
+
+<p>Split the action into <strong>phases</strong>. Then name the movement at <strong>each joint</strong>.</p>
+
+<table>
+    <tr><th>Action</th><th>Preparation</th><th>Execution</th></tr>
+    <tr><td><strong>Kick</strong></td><td>Knee flexion, hip extension</td><td>Knee <strong>extension</strong>, hip <strong>flexion</strong></td></tr>
+    <tr><td><strong>Press-up</strong></td><td>Down: elbow <strong>flexion</strong></td><td>Up: elbow <strong>extension</strong></td></tr>
+    <tr><td><strong>Squat</strong></td><td>Down: hip and knee <strong>flexion</strong></td><td>Up: hip and knee <strong>extension</strong></td></tr>
+    <tr><td><strong>Vertical jump</strong></td><td>Hip and knee flexion, dorsiflexion</td><td>Hip and knee <strong>extension</strong>, <strong>plantar flexion</strong></td></tr>
+    <tr><td><strong>Throw-in</strong></td><td>Elbow <strong>flexion</strong> behind the head</td><td>Elbow <strong>extension</strong></td></tr>
+    <tr><td><strong>Cricket bowl</strong></td><td></td><td>Shoulder <strong>circumduction</strong></td></tr>
+</table>
+
+<p><em>A basketball player takes a jump shot. Analyse the joint actions.</em></p>
+
+<div class="answer">
+    <p>In the preparation, the knees flex and the ankles dorsiflex, so the player can push off strongly.</p>
+</div>
+
+<div class="answer">
+    <p>At take-off, the knees extend, and the ankles plantar flex. This gives the player height, so the shot is harder to block.</p>
+</div>
+
+<div class="answer">
+    <p>The elbow extends and sends the ball towards the basket.</p>
+</div>
+
+<h2>5. Joint injuries</h2>
+
+<p>If a <strong>ligament</strong> is torn, the joint becomes <strong>unstable</strong>. A footballer with a damaged knee ligament can't stop and turn safely. If <strong>cartilage</strong> wears away, the bones rub together, which causes pain and swelling. Sports with less impact, such as swimming and cycling, are then kinder to the joints than running on the road.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why a cricketer can bowl with a full circle of the arm but can't move the knee in the same way. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The shoulder is a ball and socket joint, which allows movement in all directions, including circumduction. The knee is a hinge joint, so it can only flex and extend.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing "bending" or "straightening" without the words <strong>flexion</strong> and <strong>extension</strong>.</li>
+    <li>Mixing up the <strong>knee</strong> and the <strong>hip</strong> in a kick. The knee extends while the hip flexes.</li>
+    <li>Using "flexion" alone for the ankle: say <strong>plantar</strong> flexion or <strong>dorsi</strong>flexion.</li>
+    <li>Forgetting to name the <strong>joint</strong> where the movement happens.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you label a synovial joint and give the job of each part?</li>
+    <li>Can you name the type of joint and the bones at the elbow, knee, shoulder, hip and ankle?</li>
+    <li>Can you describe a kick, a throw and a jump with joint actions?</li>
+    <li>Can you explain why some joints are more stable than others?</li>
+</ul>
+
+</div>
+</body>
+</html>

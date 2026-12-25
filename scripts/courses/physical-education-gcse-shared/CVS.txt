@@ -1,0 +1,97 @@
+# Heart, blood vessels, cardiac output, blood shunting (a p o e)
+## green
+How many chambers does the heart have? | Four | Two | Three | Six
+What are the two upper chambers of the heart called? | Atria | Ventricles | Valves | Alveoli
+What are the two lower chambers of the heart called? | Ventricles | Atria | Arteries | Bronchi
+Which blood vessels carry blood away from the heart? | Arteries | Veins | Capillaries | Valves
+Which blood vessels carry blood back to the heart? | Veins | Arteries | Capillaries | Bronchioles
+Where does gas exchange between blood and muscles take place? | In the capillaries | In the arteries | In the veins | In the aorta
+Which blood vessels have valves? | Veins | Arteries | Capillaries | None of them
+What do valves do? | They stop blood from flowing backwards | They make the blood flow faster | They produce new red blood cells | They add oxygen to the blood
+What is "heart rate"? | The number of times the heart beats per minute | The amount of blood pumped out in one beat | The amount of blood pumped out in one minute | The pressure of the blood in the arteries
+What is "stroke volume"? | The amount of blood pumped out of a ventricle in one beat | The amount of blood pumped out of a ventricle in one minute | The number of times the heart beats per minute | The amount of air breathed in with one breath
+How do you work out cardiac output? | Heart rate × stroke volume | Heart rate + stroke volume | Stroke volume ÷ heart rate | Heart rate − stroke volume
+Which substance in red blood cells carries oxygen? | Haemoglobin | Glucose | Plasma | Lactic acid
+Which vessel carries blood from the left ventricle to the body? | Aorta | Vena cava | Pulmonary vein | Pulmonary artery
+Which vessel carries blood from the body to the right atrium? | Vena cava | Aorta | Pulmonary vein | Pulmonary artery
+Which side of the heart pumps blood to the lungs? | The right side | The left side | Both sides | Neither side
+What is a typical resting heart rate for an adult? | About 70 beats a minute | About 20 beats a minute | About 140 beats a minute | About 200 beats a minute
+What does "vasodilation" mean? | Blood vessels get wider | Blood vessels get narrower | The heart gets larger | The lungs fill with air
+What does "vasoconstriction" mean? | Blood vessels get narrower | Blood vessels get wider | The heart beats more slowly | The muscles get shorter
+Where does the blood collect oxygen? | In the lungs | In the heart | In the liver | In the muscles
+Which blood vessels have walls only one cell thick? | Capillaries | Arteries | Veins | All of them
+## amber
+Heart rate 60 beats a minute, stroke volume 80 ml. What is the cardiac output? | 4.8 litres a minute | 140 ml a minute | 48 litres a minute | 1.3 litres a minute
+Cardiac output is 20 litres a minute at 160 beats a minute. What's the stroke volume? | 125 ml | 8 ml | 180 ml | 3,200 ml
+Why do arteries have thick, elastic walls? | They carry blood under high pressure | They let oxygen pass through easily | They carry blood under low pressure | They store blood for exercise
+Which vessel carries blood that's low in oxygen, although it's an artery? | Pulmonary artery | Aorta | The artery to the brain | The artery to the leg
+What's the right order for blood coming back from the body? | Right atrium, right ventricle, lungs, left atrium | Left atrium, left ventricle, lungs, right atrium | Right ventricle, right atrium, lungs, left ventricle | Left ventricle, lungs, right atrium, right ventricle
+Why is the wall of the left ventricle thicker than that of the right one? | It has to pump blood around the whole body | It has to pump blood only to the lungs | It receives blood straight from the body | It has to hold more air than the right one
+Where does more blood go during a 5 km run? | To the working muscles | To the stomach and intestines | To the kidneys and liver | To the bones of the arms
+Why shouldn't you eat a large meal just before a match? | The stomach needs blood that the muscles also need | The stomach stops the heart from beating faster | The food makes all of the blood vessels narrower | The food lowers the amount of haemoglobin
+What happens to a runner's heart rate just before the race starts? | It rises because of adrenaline | It falls because the runner is resting | It stays the same until the first step | It stops rising until the finish
+Why are capillaries so thin? | So that gases can pass through quickly | So that blood can flow under high pressure | So that no blood can flow backwards | So that they can contract like muscles
+What helps blood to flow back to the heart from the legs? | Valves in the veins and working muscles | Valves in the arteries and the lungs | The high pressure in the veins | The thick elastic walls of the veins
+What happens to cardiac output during exercise? | It rises, as heart rate and stroke volume rise | It falls, as the heart has less time to fill | It stays the same, as only the pulse changes | It rises, although stroke volume falls to zero
+Two students run together. A's pulse is 130, B's 170. What's the most likely reason? | A is fitter, so A's heart pumps more blood per beat | A is less fit, so A's heart pumps less blood per beat | B is fitter, so B's heart needs more beats | B has a larger heart, so it has to beat faster
+Which component of blood fights infection? | White blood cells | Red blood cells | Platelets | Plasma
+What does the septum do? | It keeps the two sides of the heart apart | It opens and closes the way to the aorta | It sends the signal for each heartbeat | It carries the blood out to the lungs
+What do people measure when they press two fingers on the wrist? | Pulse | Stroke volume | Blood pressure | Tidal volume
+What does a training effect such as a resting heart rate of 45 show? | The heart is strong and pumps more blood per beat | The heart is weak and can't beat any faster | The blood vessels are narrow and blocked | The person has just finished a hard session
+Which change helps to cool the body in exercise? | Vessels near the skin widen | Vessels near the skin narrow | The heart beats more slowly | Less blood flows to the skin
+What happens to carbon dioxide produced in the muscles? | It passes into the blood and is carried to the lungs | It stays in the muscles until the next day | It's turned into oxygen in the heart | It's stored in the bones as calcium
+Which way of describing blood flow through the left side is right? | Pulmonary vein, left atrium, left ventricle, aorta | Aorta, left ventricle, left atrium, pulmonary vein | Pulmonary artery, left atrium, left ventricle, vena cava | Vena cava, left atrium, left ventricle, pulmonary vein
+## red
+Resting: 72 beats, 70 ml. Exercise: 150 beats, 110 ml. By how much does the cardiac output rise? | By about 11.5 litres a minute | By about 3.1 litres a minute | By about 16.5 litres a minute | By about 5 litres a minute
+At rest, an untrained and a trained person both pump 5 litres a minute. The trained person's heart rate is 50. What's the stroke volume? | 100 ml | 250 ml | 70 ml | 55 ml
+A runner's heart rate goes from 150 to 160 as she reaches a hill. Which explanation is best? | The muscles need more oxygen, so the cardiac output must rise | The muscles need less oxygen, so the heart fills for longer | The blood vessels in the legs narrow, so less blood flows | The stroke volume falls to zero, so the pulse has to rise
+Blood flow to muscles: 20% at rest and 85% in exercise. How does the body do this? | Vessels to the muscles widen, and vessels to the gut narrow | Vessels to the muscles narrow, and vessels to the gut widen | The heart sends blood only through the left ventricle | The veins in the legs open their valves in both directions
+A person has too little haemoglobin. What's the effect in a distance race? | Less oxygen reaches the muscles, so tiredness comes sooner | Less lactic acid is made, so tiredness comes later | More oxygen reaches the muscles, so the pace can rise | More blood is stored, so the heart can beat slowly
+A sprinter's stroke volume at rest is 90 ml and in a race 140 ml. Heart rates are 55 and 190. What's the ratio of the cardiac outputs, roughly? | Over five times as high in the race | Twice as high in the race | About three times as high in the race | About ten times as high in the race
+Why does the double circulation help an athlete? | Blood gets a second push, so it reaches the muscles at high pressure | Blood passes the lungs only once a minute, so it stays rich in oxygen | Blood with and without oxygen can mix, so none of it is wasted | Blood flows past the muscles twice before it reaches the lungs
+Why can't stroke volume go on rising as a runner gets faster and faster? | The ventricles can hold and empty only a limited amount | The heart rate must fall when a runner's speed increases | The arteries close when the blood pressure is too high | The lungs send back less blood in very fast running
+Which answer links the structure of a vein to its function? | The blood is under low pressure, so valves keep it moving to the heart | The blood is under high pressure, so valves keep it away from the heart | The wall is one cell thick, so gases pass easily into the muscles | The wall is thick and muscular, so it can pump blood to the brain
+Blood is taken from a cyclist before and after months of altitude training. What would you expect? | More red blood cells, so more oxygen can be carried | Fewer red blood cells, so the blood flows faster | More lactic acid, so the muscles have more energy | Less haemoglobin, so the heart can beat more slowly
+## w-green
+S | the names of the four chambers of the heart. | Right and left atrium; Right and left ventricle
+C | A cyclist's heart rate is 140 beats a minute, and the stroke volume is 100 ml. Work out the cardiac output in litres a minute. | 140 × 100 = 14,000 ml; 14 litres a minute
+X | two differences between arteries and veins. | Arteries carry blood away from the heart, and veins carry it back; Arteries have thick walls and high pressure, while veins have thinner walls and valves
+S | the two functions of the blood that help a runner most. | Carrying oxygen and glucose to the muscles; Removing carbon dioxide and heat
+## w-amber
+X | how blood is redistributed when a student starts to run. | Blood vessels to the working muscles widen (vasodilation); Vessels to organs such as the stomach narrow (vasoconstriction); So more blood and oxygen reach the leg muscles
+C | At rest, Sam has a heart rate of 68 and a stroke volume of 75 ml. In a race, the figures are 180 and 120 ml. Work out both cardiac outputs in litres a minute and say why the change is useful. | Rest: 5.1 litres; Race: 21.6 litres; More oxygen reaches the muscles, so he can work harder for longer
+X | the path of blood through the heart and lungs, starting in the right atrium. | Right atrium to right ventricle; Pulmonary artery to the lungs; Pulmonary vein to the left atrium; Left ventricle and aorta to the body
+N | Mo is a midfielder. In a match, his heart rate goes up and down between 120 and 185 beats a minute. ~ how his heart and blood vessels help him to play for 90 minutes. | Heart rate and stroke volume rise in sprints, so cardiac output rises; More oxygen and glucose reach the leg muscles; Vessels in the muscles widen, and those in the gut narrow; Capillaries have thin walls, so oxygen enters the muscles fast; Carbon dioxide and lactic acid are carried away; In quieter phases the heart rate falls, and he recovers for the next sprint
+## w-red
+E | A student claims, "A low resting heart rate always means that you're fit. Your pulse tells you everything about your heart." ~ this claim. | Endurance training makes the heart larger and stronger; Stroke volume rises, so fewer beats are needed at rest; So a low pulse often is a sign of fitness; But pulse also depends on age, genes, stress, illness, caffeine and temperature; A low pulse can also have medical causes; Stroke volume, blood pressure and recovery rate give more information; Conclusion: a useful sign, but not proof
+E | An 800 m runner and an archer both have strong hearts. ~ how important the cardiovascular system is for success in the two sports. | 800 m: high cardiac output brings oxygen to the leg muscles; Vessels to the muscles widen; Blood removes carbon dioxide and lactic acid; So the runner can hold the pace; Archery: little movement, so the demand for oxygen is low; But a low, steady pulse helps a calm aim between beats; A fit heart also helps in long competitions; Conclusion: decisive for the runner, helpful but not decisive for the archer
+## practice
+C | Heart rate 75 beats a minute, stroke volume 80 ml. Work out the cardiac output in litres a minute. | 6,000 ml; 6 litres a minute
+C | The cardiac output is 18 litres a minute, and the heart rate is 150. Work out the stroke volume in ml. | 18,000 ÷ 150; 120 ml
+S | the two vessels that carry blood between the heart and the lungs. | Pulmonary artery; Pulmonary vein
+X | why capillaries are suited to gas exchange. | Their walls are only one cell thick; There are very many of them, so the surface is large
+X | the role of valves in the heart. | They open to let blood pass; They close so that it can't flow back
+X | how red blood cells help a rower. | Haemoglobin picks up oxygen in the lungs; The oxygen is released in the working muscles for energy
+X | why a player's face goes red during a match. | Blood vessels near the skin widen; Heat is lost, so the body is cooled
+C | A table shows pulse rates: rest 64, just before the start 82, after 5 minutes 158. Name the reason for the rise before the start and describe the later change. | Adrenaline causes an anticipatory rise; The pulse goes up by 76 beats, as the muscles need more oxygen
+X | why the left ventricle has a thicker wall than the right one. | It pumps blood to the whole body and not only to the lungs; So it needs more force
+S | three things that the blood transports. | Oxygen; Carbon dioxide; Glucose, water, hormones or heat
+X | what happens in the ventricles when the heart beats and when it relaxes. | They contract and push the blood out into the arteries; They relax and fill with blood again
+C | After the same 3-minute step test, Ana's pulse is 122 and Ben's 156. One minute later, it's 80 and 130. Compare their fitness. | Ana's pulse is lower in exercise; It also falls faster, by 42 beats against 26; So Ana is probably fitter
+X | why the pulmonary artery is unusual. | It's an artery, so it carries blood away from the heart; But this blood is low in oxygen
+N | Ella is a swimmer. After six months of endurance training, her resting pulse has gone from 72 to 58. ~ what this change shows and how it helps her. | Her heart muscle is larger and stronger; Stroke volume has gone up; So fewer beats give the same cardiac output at rest; In a race, her maximum cardiac output is higher; More oxygen reaches the muscles; She can swim faster before lactic acid builds up; Her pulse also recovers faster between races
+N | A class runs 1,500 m straight after lunch. Several students get a stitch and feel sick. ~ why, using your knowledge of blood flow. | After a meal, much blood goes to the stomach and gut; In running, the leg muscles need more blood; Vessels to the gut narrow; So digestion slows down and students feel sick; The muscles get less blood than they could; Performance is worse; It's better to wait two hours or more after a meal
+N | A cyclist rides up a mountain in hot weather. ~ how the cardiovascular system deals with the demands. | Cardiac output rises, because heart rate and stroke volume rise; Vessels to the leg muscles widen; Vessels to the gut narrow; More oxygen and glucose are delivered; Vessels near the skin widen, so heat is lost; This competes with the muscles for blood; Sweating reduces the water in the blood, so the pulse rises even more
+E | A gym advertises, "Our 10-minute sprint class is all your heart needs." ~ this advert. | Hard sprints raise heart rate and stroke volume quickly; Regular intervals can strengthen the heart; Short classes suit busy people; But the heart also benefits from longer aerobic work of 20 minutes or more; Beginners or people with heart problems may be at risk; Adaptation needs regular training over months; Conclusion: better than nothing, but not all that the heart needs
+E | A coach wants to use only pulse watches to plan the training of a running club. ~ this idea. | Pulse shows intensity and whether a runner is in the right zone; It's easy to measure and compare over time; Recovery rate shows progress; But the maximum of 220 minus age is only an average; Heat, stress and tiredness change the pulse; It says nothing about technique, strength or how the runner feels; Conclusion: a useful tool that should be combined with times and feedback from the runners
+S | two changes in the heart when exercise begins. | Heart rate rises; Stroke volume rises
+C | Put these in the right order from the lungs: aorta, left atrium, left ventricle, pulmonary vein. | Pulmonary vein, left atrium; Left ventricle, aorta
+## cards
+What is the formula for cardiac output? ~~ Heart rate × stroke volume.
+What is the difference between arteries and veins? ~~ Arteries: away from the heart, thick walls, high pressure. Veins: back to the heart, valves, low pressure.
+What do capillaries do? ~~ Allow gas exchange between blood and tissue through walls one cell thick.
+What is the path of blood through the heart? ~~ Right atrium, right ventricle, lungs, left atrium, left ventricle, body.
+What is blood shunting? ~~ Vessels widen in the working muscles and narrow in organs such as the gut.
+What is an anticipatory rise? ~~ The heart rate goes up before exercise because of adrenaline.
+Why does a trained heart beat more slowly at rest? ~~ It pumps more blood with each beat (higher stroke volume).
+What does haemoglobin do? ~~ Carries oxygen in the red blood cells as oxyhaemoglobin.
