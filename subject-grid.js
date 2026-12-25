@@ -65,6 +65,14 @@
     return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   }
 
+  // Public course pages, built into /revise/ by scripts/build-course-pages.js.
+  // The address lives here so the tiles and the builder can't disagree.
+  function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function courseUrl(config, level, name, board) {
+    const base = '/revise/' + (level === 'gcse' ? 'gcse-' : 'a-level-') + slug((DISPLAY_BY_LEVEL.alevel[name]) || name);
+    return board ? base + '-' + slug(config.boardLabel(name, board, level)) : base;
+  }
+
   // Ordered [{ name, display, icon, boards, soon }] for the given level.
   function subjectsFor(config, level) {
     const order = ORDER_BY_LEVEL[level] || [];
@@ -80,6 +88,8 @@
       display: display[n] || n,
       icon: ICON_HTML[n] || config.emojiFor(n),
       boards: config.getBoardsFor(n, level).map(b => config.boardLabel(n, b, level)).join(' · '),
+      url: courseUrl(config, level, n),
+      boardLinks: config.getBoardsFor(n, level).map(b => ({ label: config.boardLabel(n, b, level), url: courseUrl(config, level, n, b) })),
       soon: config.isComingSoonAlevel(n, level),
     }));
   }
@@ -147,14 +157,16 @@
       .replace(/<(\w+)([^>]*?)\sdata-old-spec-note="([^"]+)"([^>]*)>/g, (m, t, pre, lv, post) => setHidden('<' + t + pre + ' data-old-spec-note="' + lv + '"' + post + '>', !hasOldSpec(config, lv.split(/\s+/))));
   }
 
+  const link = (url, text) => '<a href="' + url + '">' + esc(text) + '</a>';
+
   // The one template. Indented to sit inside <div class="grid-4"> in the page.
   function tilesHtml(config, level) {
     return subjectsFor(config, level).map(s =>
       '      <div class="subject-tile' + (s.soon ? ' soon' : '') + '">\n' +
       '        <div class="subject-icon" aria-hidden="true">' + s.icon + '</div>\n' +
-      '        <div class="subject-name">' + esc(s.display) +
+      '        <div class="subject-name">' + (s.soon ? esc(s.display) : link(s.url, s.display)) +
           (s.soon ? '<span class="soon-tag">Soon</span>' : '') + '</div>\n' +
-      '        <div class="subject-boards">' + esc(s.boards) + '</div>\n' +
+      '        <div class="subject-boards">' + (s.soon ? esc(s.boards) : s.boardLinks.map(b => link(b.url, b.label)).join(' · ')) + '</div>\n' +
       '      </div>'
     ).join('\n');
   }
@@ -189,6 +201,6 @@
     }
   }
 
-  return { DISPLAY_BY_LEVEL, ORDER_BY_LEVEL, ICON_HTML, subjectsFor, tilesHtml, render,
+  return { DISPLAY_BY_LEVEL, ORDER_BY_LEVEL, ICON_HTML, subjectsFor, courseUrl, tilesHtml, render,
            listText, countText, hasSoon, hasOldSpec, proseHtml };
 });

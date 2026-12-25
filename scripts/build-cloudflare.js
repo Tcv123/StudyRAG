@@ -23,6 +23,7 @@ const fs = require('fs');
 const path = require('path');
 const { splitPapersConfig } = require('./split-papers-config');
 const { fingerprintAssets } = require('./fingerprint-assets');
+const { buildCoursePages } = require('./build-course-pages');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'dist');
@@ -84,6 +85,8 @@ for (const file of files) {
 console.log(`build-cloudflare: moved ${moved} Pro-only files to dist/pro/`);
 
 splitPapersConfig(OUT);
+// Public page per course, for search engines, plus the full sitemap.
+buildCoursePages(OUT);
 // Last: it hashes files as they will ship, including the split papers-config.js.
 fingerprintAssets(OUT);
 

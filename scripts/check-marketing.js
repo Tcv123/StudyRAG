@@ -45,6 +45,8 @@ let problems = 0;
 let checked = 0;
 const fail = (msg) => { problems++; console.log('  ✗ ' + msg); };
 // Icons may be inline SVG spanning lines — compare on collapsed whitespace.
+// Names and boards link to the public course pages.
+const untag = (x) => x.replace(/<\/?a\b[^>]*>/g, '');
 const squash = (x) => String(x).replace(/\s+/g, ' ').trim();
 
 for (const page of PAGES) {
@@ -75,8 +77,8 @@ for (const page of PAGES) {
 
     const found = new Map();
     for (const m of block.matchAll(TILE_RE)) {
-      const name = m[3].replace(/<span class="soon-tag">.*?<\/span>/, '').trim();
-      found.set(name, { icon: squash(m[2]), boards: m[4].trim(), soon: Boolean(m[1]) });
+      const name = untag(m[3].replace(/<span class="soon-tag">.*?<\/span>/, '')).trim();
+      found.set(name, { icon: squash(m[2]), boards: untag(m[4]).trim(), soon: Boolean(m[1]) });
     }
 
     console.log(`\n${page} [${level}] — ${found.size} tiles`);

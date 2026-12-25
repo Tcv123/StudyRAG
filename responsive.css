@@ -29,6 +29,10 @@ pre { max-width: 100%; overflow-x: auto; }
   .nav-right { gap: 6px; }
   .nav-btn { padding: 8px 14px; font-size: 11.5px; letter-spacing: 0.05em; }
 }
+/* Subject tiles link to the public course pages under /revise/. */
+.subject-name a, .subject-boards a { color: inherit; text-decoration: none; }
+.subject-name a:hover, .subject-boards a:hover,
+.subject-name a:focus-visible, .subject-boards a:focus-visible { color: #2563EB; text-decoration: underline; }
 /* The logo never wraps onto two lines, and nothing in the bar may shrink below
    its content and push the ☰ button off the right edge. */
 .logo-name, .nav-btn { white-space: nowrap; }
