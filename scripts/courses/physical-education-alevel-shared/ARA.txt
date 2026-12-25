@@ -1,0 +1,99 @@
+# Arousal, anxiety and stress management (a p o e)
+## green
+What is "arousal"? | The level of physical and mental activation | A lasting feature of a person's personality | The skill level of an athlete | The size of the crowd
+What does drive theory say? | Performance rises with arousal | Performance falls with arousal | Performance is best at medium arousal | Performance has no link with arousal
+What does the inverted U theory say? | Performance is best at a medium level of arousal | Performance is best at the highest level of arousal | Performance is best without any arousal | Performance rises in a straight line
+What does catastrophe theory describe? | A sudden drop in performance after too much arousal | A slow rise in performance through practice | A sudden injury in contact sports | A fall in arousal before the match
+What is "somatic anxiety"? | Physical symptoms such as sweating | Negative thoughts and worry | A lasting personality feature | A lack of fitness
+What is "cognitive anxiety"? | Worry and negative thoughts | Sweating and a fast heartbeat | Muscle pain after training | Low body temperature
+What is "trait anxiety"? | A stable tendency to feel anxious in many situations | A short feeling of anxiety in one situation only | Fear caused by an injury | A physical reaction to cold
+What is "state anxiety"? | Temporary anxiety in a certain situation | Anxiety that's fixed for life | A calm feeling after a win | A type of muscle tension only
+Which of these is a somatic symptom? | Fast heartbeat | Fear of losing | Self-doubt | Poor concentration
+Which of these is a cognitive symptom? | Fear of failure | Shaking hands | Sweating | Dry mouth
+Which technique manages somatic anxiety? | Progressive muscular relaxation | Positive self-talk before the start | Thought stopping | Rational thinking
+Which technique manages cognitive anxiety? | Positive self-talk | Biofeedback | Breathing control | Progressive muscular relaxation
+What does "imagery" mean? | Creating pictures of success in the mind | Watching the opponent on video the day before | Tensing and relaxing muscles | Drawing a tactic on a board
+What is "peak flow"? | A state in which everything works almost by itself | The highest speed of air out of the lungs | The fastest pass in a match | The final of a tournament
+What does SCAT measure? | Trait anxiety in competition | Maximum strength of an athlete | Aerobic fitness | Team cohesion
+What does CSAI-2 measure? | State anxiety in competition | Reaction time | Personality type of a team captain | Leadership style
+What does the "dominant response" mean in drive theory? | The best-learned or most usual action | The strongest player's action | The action the coach wants | The first action in a match
+Which skill needs lower arousal? | A golf putt | A powerlifting squat | A rugby tackle | A sprint start
+Who can usually cope with higher arousal? | Experts | Beginners | People with high trait anxiety | People new to competition
+What does "centring" use? | Deep breathing with focus on the body's centre | Shouting before a throw | Counting the spectators | Running until exhaustion with eyes on the clock
+## amber
+Why does a beginner play worse under high drive? | The dominant response is likely to be wrong | The dominant response is always correct | The beginner has no dominant response | The beginner's habit strength is greatest
+Which formula belongs to drive theory? | P = f(H × D) | B = f(P × E) | F = m × a | AP = PP − FPL
+What is a weakness of drive theory? | Even experts fail at very high arousal | Beginners never improve with practice | It says that arousal doesn't matter | It explains only fine skills such as darts
+Why can a snooker player "over-arouse" easily? | Fine skills need steady hands and precision | Fine skills need maximum force and speed | Fine skills need no concentration at all | Fine skills depend on contact with opponents
+How does catastrophe theory differ from the inverted U? | The fall after the optimum is sudden, not gradual | The fall after the optimum is slow and smooth | The best performance comes with no arousal | It leaves out cognitive anxiety completely
+When does the "catastrophe" happen? | High somatic arousal meets high cognitive anxiety | High somatic arousal meets low cognitive anxiety | Low somatic arousal meets high cognitive anxiety | Low somatic arousal meets low cognitive anxiety
+What must an athlete do after a catastrophe to recover? | Lower arousal clearly, then build it up again | Raise arousal further, so the curve turns up | Think harder about each single mistake | Change to an easier opponent at once
+What does the zone of optimal functioning say? | Each athlete has an individual range of best anxiety | All athletes perform best at the same medium level | Anxiety should be as high as possible for everyone | Team players should have no anxiety in matches
+Which factor belongs to peak flow? | Clear goals and balance between skill and challenge | Fear of the result and thoughts of the crowd | A challenge far above the athlete's skill | Constant control of each small movement
+What is a disadvantage of questionnaires such as SCAT? | Athletes may not answer honestly | They need a laboratory with much equipment | They can be used with only one person at a time | They measure only heart rate
+What's a disadvantage of measuring heart rate or sweat to judge anxiety? | They also change through exercise and heat | They can't be measured by a machine | They depend on the coach's opinion | They show thoughts and not physical signs
+Why is observation of nail-biting or restlessness limited as a measure? | It's subjective, and people know they're watched | It needs a sample of blood from each athlete | It gives exact values that can't be compared | It can be done only after the match
+How does biofeedback work? | The athlete sees physical data and learns to control them | The coach tells the athlete to calm down before a race | The athlete eats food that lowers the heart rate | The athlete writes down fears after a match
+How does progressive muscular relaxation work? | Muscle groups are tensed and relaxed one after the other | Muscles are stretched as far as possible for a minute | All muscles are loaded with the maximum weight | Muscles are cooled one after the other
+What is "thought stopping"? | A cue such as "stop!" ends a negative thought | A long discussion ends a negative thought | A break of a week ends a negative thought | A new coach ends a negative thought
+Which technique suits a player who tells herself "I'll miss again"? | Positive self-talk and thought stopping | Progressive muscular relaxation only | Biofeedback of skin temperature | More caffeine before the match
+Which effect does high arousal have on attention? | Attention narrows, and important cues can be missed | Attention gets wider, and all cues are noticed | Attention isn't changed by arousal in any way | Attention moves from the ears to the eyes
+What helps a weightlifter who is too relaxed? | Loud music and energetic self-talk | Slow breathing and calm imagery | Progressive muscular relaxation | A long talk about risks
+How does state anxiety usually change before a match? | Cognitive rises days before, somatic just before the start | Somatic rises days before, cognitive falls just before | Both are highest a week before the match | Both begin only after the first mistake
+Why do experts have a wider range of best arousal? | Their skills are automatic and more stable | Their skills need more conscious control | Their heart rate doesn't change in a match | They don't care about the result
+## red
+A rugby kicker has scored 90% all season. In the final, the heart is racing and the player is worried about failing. The kick misses, and so do the next three. Which theory fits best? | Catastrophe theory | Drive theory | Trait theory | Hick's law
+Two archers have the same skill. X shoots best with a CSAI-2 score that's high, Y with a low one. Which idea explains this? | Zone of optimal functioning | Drive theory | Inverted U with one optimum for all | Peak flow at equal scores
+A coach shouts at a nervous novice gymnast before a beam routine. Why is this likely to harm performance? | Fine balance skill, novice and high anxiety: optimum is low | Gross skill, expert and low anxiety: optimum is high | Fine balance skill, novice and high anxiety: optimum is high | Gross skill, novice and low anxiety: optimum is low
+SCAT scores: A 28, B 14 (range 10 to 30). A final is near. What is the best use of this information? | Teach A coping techniques early and check state anxiety before the final | Leave A out, as a high score proves a bad performance in finals | Raise B's anxiety, as a low score proves a lack of interest in winning | Ignore both, as trait anxiety has no link with state anxiety
+A penalty taker tries hard to control each part of the movement and misses. Which cause is most likely? | Cognitive anxiety led to conscious control of an automatic skill | Somatic anxiety led to an increase in muscle strength | Low arousal led to a lack of interest in the result | The dominant response was changed by the referee
+Arousal level is medium, skill high, challenge high, goal clear, attention on the task. Which state is likely? | Flow | Boredom | Catastrophe | Learned helplessness
+Which plan fits a swimmer with shaking legs and tight shoulders but no worries before races? | Breathing control and progressive muscular relaxation | Rational thinking and thought stopping | New outcome goals and more pressure | Watching videos of rivals just before the start
+A study finds that performance rises with arousal in powerlifters but not in golfers. Which conclusion is best supported? | The best level of arousal depends on the skill | Arousal is harmful in all individual sports | Golfers don't experience any arousal | Powerlifters have no cognitive anxiety
+Imagery is used by two divers. One sees a perfect dive from outside, the other feels the take-off from inside. What are these called? | External and internal imagery | Internal and external feedback | Somatic and cognitive anxiety | Positive and negative transfer
+An athlete's heart rate is 95 before a race on Monday and 118 before a final. What's the most careful conclusion? | Activation was higher, but warm-up, caffeine or heat could also be reasons | Anxiety was exactly 24% higher, and this caused a poorer result | Cognitive anxiety was higher, as heart rate shows thoughts directly | Performance in the final must have been better, as drive was higher
+## w-green
+D | arousal | A state of physical and mental readiness; It ranges from deep sleep to intense excitement
+D | trait anxiety | A lasting tendency to see many situations as threatening; It's part of personality
+S | the main idea of drive theory and of the inverted U theory. | Drive theory: performance rises with arousal in a straight line; Inverted U: performance is best at a medium level and falls when arousal is too low or too high
+S | two cognitive and two somatic techniques of managing stress. | Cognitive: positive self-talk and imagery; Somatic: breathing control and progressive muscular relaxation
+## w-amber
+X | why the best level of arousal differs between a golfer who putts and a weightlifter. | Putting is a fine skill that needs precision; Tension and tunnel vision disturb it, so the optimum is low; Weightlifting is a gross, simple skill; High arousal helps to recruit more motor units, so the optimum is high
+X | how catastrophe theory explains a sudden collapse in performance. | Arousal rises and performance improves at first; If cognitive anxiety is also high, a point is reached at which performance falls suddenly; A small calming step isn't enough; Arousal must fall a lot before performance can recover
+C | Sort the signs into cognitive and somatic anxiety: sweaty hands, "I'll let the team down", tight muscles, poor concentration. | Somatic; Cognitive; Somatic; Cognitive
+N | An 18-year-old tennis player leads 5–2, thinks about winning, double-faults, and loses the set 5–7. ~ the changes in arousal, anxiety and performance. | At first close to flow: attention on the task; Then thoughts of the result: cognitive anxiety; State anxiety rises with the importance of the point; Somatic signs: tight arm, fast heartbeat; Conscious control disturbs the automatic serve; Sudden drop fits catastrophe theory; Attention narrows; Help: breathing, routine between points; Self-talk "one point at a time"
+## w-red
+G | "Anxiety is always bad for sports performance." ~ this statement. | Cognitive anxiety uses up attention; High anxiety can cause a catastrophe; But moderate arousal improves readiness; Zone of optimal functioning: some need high anxiety; Interpretation matters: "I'm excited"; Gross skills can profit, fine skills suffer; Experts cope better than novices; Beginners show the wrong dominant response; Management techniques can bring athletes to their optimum; Conclusion: too much or misread anxiety harms, but some can help
+G | A coach uses the same loud motivational speech before every match for all players. ~ this approach. | It can raise arousal and team spirit; Players in gross, contact roles may profit; Drive theory supports it for well-learned skills; But players differ: zone of optimal functioning; Novices and anxious players may pass their optimum; Fine skills such as goal kicking need calm; Introverts are aroused quickly; The effect wears off; Individual routines, music or relaxation are better; Conclusion: suitable for some, but not for all
+## practice
+D | state anxiety | A temporary feeling of anxiety in a certain situation; It can change from moment to moment
+D | cognitive anxiety | Worry, negative thoughts and self-doubt; It uses up attention
+D | the zone of optimal functioning | An individual range of anxiety in which an athlete performs best; It was described by Hanin
+S | three features of peak flow. | Total concentration on the task; Feeling of control and effortlessness; Clear goals with a balance between skill and challenge
+S | three ways to measure anxiety. | Questionnaires; Observation; Physiological measures, such as heart rate or sweating
+X | how positive self-talk reduces cognitive anxiety. | Negative thoughts are replaced; Attention goes back to the task, for example "smooth and long"
+X | how breathing control reduces somatic anxiety. | Slow, deep breathing lowers heart rate and muscle tension; Attention moves away from the threat
+X | why drive theory predicts that experts improve in front of high pressure. | Their dominant response is correct; High drive makes it more likely to appear
+X | why the inverted U is more realistic than drive theory. | Many athletes get worse when they're over-aroused; It shows that both too little and too much arousal harm performance
+X | why questionnaires should be given at the right time. | State anxiety changes quickly; A test the day before may not show the state just before the start
+X | how a pre-performance routine helps a free-throw shooter. | The fixed order of actions keeps attention on the task; It reduces worry and brings arousal to a familiar level
+X | why imagery can lower anxiety. | The athlete goes through success in the mind; The real situation feels familiar, so confidence rises
+C | A gymnast scores: arousal 3/10: 8.2, 5/10: 9.4, 7/10: 9.1, 9/10: 7.0. Name the theory that fits best and the best level. | Inverted U theory; About 5 out of 10
+C | An athlete's score before a match: cognitive 31, somatic 14, self-confidence 12 (each 9 to 36). Name the problem and one suitable technique. | High cognitive anxiety with low confidence; Positive self-talk, imagery or rational thinking
+X | why trait-anxious athletes often have high state anxiety. | They see competitions as a threat; So a certain situation leads to a stronger reaction
+X | how music can be used to control arousal. | Fast, loud music raises arousal; Slow, calm music lowers it, and headphones block out distractions
+N | A biathlete has to ski fast and then shoot. ~ how arousal must be controlled. | Skiing: gross, continuous skill; High arousal is useful; Shooting: fine, closed skill; Low arousal and steady breathing needed; Heart rate must fall within seconds; Slow down before the range; Breathing routine; Self-talk with one cue; Raise arousal again after shooting; Training must copy the change
+N | Before a regional final, a 14-year-old gymnast can't sleep, has stomach pain and says "everyone will watch me fall". ~ the anxiety and possible help. | Cognitive: worry and negative thoughts; Somatic: stomach pain, no sleep; State anxiety before an important event; Perhaps high trait anxiety; Novices are at greater risk; Coach should lower the importance of the result; Process goals; Imagery and breathing learned in training; Parents should avoid pressure
+N | A coach compares SCAT results with match statistics and finds no clear link. ~ possible reasons. | SCAT measures trait and not state anxiety; Situation and importance differ; Players may answer dishonestly; Some perform best with anxiety; Coping skills differ; Match statistics depend on team mates; Few players are a small sample; CSAI-2 just before the match and observation would add information
+G | "Relaxation techniques should be taught to all athletes from childhood." ~ this statement. | They need practice, so an early start helps; They lower somatic anxiety; Useful also in school and life; Children learn to know their own signals; But too much relaxation can lead to low arousal; Athletes differ, and some need activation; Time in training is limited; Children need fun first; Techniques must match the type of anxiety; Conclusion: simple forms for all, individual programmes later
+G | "The inverted U theory is too simple to be useful." ~ this statement. | It treats arousal as one thing; It doesn't separate cognitive and somatic anxiety; Drops are often sudden, as catastrophe theory shows; Individual differences are left out; But it's easy to understand; Coaches can see that too much is as bad as too little; It can be adapted for skill, experience and personality; Evidence supports a medium optimum for many; Conclusion: a useful basic model that needs additions
+S | two factors that shift the best level of arousal on the inverted U. | Type of skill: gross or fine, simple or complex; Experience or personality of the performer
+## cards
+What are the theories of arousal in short? ~~ Drive: straight line. Inverted U: medium best. Catastrophe: sudden drop. ZOF: individual range.
+What are the types of anxiety? ~~ Trait (stable) – state (temporary); cognitive (thoughts) – somatic (body).
+What are the ways to measure anxiety? ~~ Questionnaires (SCAT trait, CSAI-2 state), observation, physiological data.
+What are somatic techniques? ~~ Progressive muscular relaxation, breathing control, centring, biofeedback.
+What are cognitive techniques? ~~ Self-talk, thought stopping, imagery, rational thinking, goal setting, mindfulness.
+What factors change the optimum? ~~ Skill (fine or gross), experience, personality, importance of the event.
+What are the signs of flow? ~~ Clear goals, full focus, control, time feels different, effortless, challenge = skill.
+What are the strengths and weaknesses of questionnaires? ~~ Quick, cheap, many people; but dishonest answers, unclear questions, timing.

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3 — Sport, Society and Equal Opportunities</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Sport, Society and Equal Opportunities</h1>
+<p class="spec-ref">AQA A-level Physical Education (7582) &mdash; Paper 1: Sport and society</p>
+
+<h2>What this topic covers</h2>
+
+<p>Who plays, who doesn't, and why? Sport is a mirror of <strong>society</strong>: it can bring people together but also shows inequality. This topic explains key terms, <strong>barriers</strong> and ways to raise <strong>participation</strong>.</p>
+
+<h2>1. Key terms</h2>
+
+<div class="definition">
+    <strong>Society</strong> is a group of people who share organisation, culture and rules.
+</div>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example from sport</th></tr>
+    <tr><td><strong>Socialisation</strong></td><td>Learning the <strong>norms and values</strong> of a society</td><td>Learning fair play in a team</td></tr>
+    <tr><td><strong>Primary</strong></td><td>Early years, in the <strong>family</strong></td><td>Parents take a child swimming</td></tr>
+    <tr><td><strong>Secondary</strong></td><td>Later: school, friends, media, work</td><td>PE lessons, club</td></tr>
+    <tr><td><strong>Social control</strong></td><td>Influence that makes people follow norms</td><td>Rules, referees, bans</td></tr>
+    <tr><td><strong>Social change</strong></td><td>Lasting change of norms or structures</td><td>Women's professional football</td></tr>
+    <tr><td><strong>Social issue</strong></td><td>A problem that affects many</td><td>Racism, inactivity</td></tr>
+    <tr><td><strong>Social stratification</strong></td><td>Levels by wealth, status, power</td><td>Expensive golf clubs</td></tr>
+    <tr><td><strong>Social inequality</strong></td><td>Unequal chances</td><td>Few facilities in poor areas</td></tr>
+</table>
+
+<h3>Social action theory</h3>
+
+<p>Society influences people, but people also <strong>shape society</strong> through their actions and interactions. An example is the success of the England women's team. It didn't only reflect new attitudes. Its players also used their fame to demand equal access to football in schools. So sport and society change each other.</p>
+
+<h2>2. Discrimination</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Stereotype</strong></td><td>A fixed, simple idea of a whole group: "Girls don't like contact"</td></tr>
+    <tr><td><strong>Prejudice</strong></td><td>An <strong>opinion</strong> without good reasons</td></tr>
+    <tr><td><strong>Discrimination</strong></td><td>Unfair <strong>action</strong>: a person isn't chosen because of race</td></tr>
+</table>
+
+<p>It can be <strong>open</strong> (insults) or <strong>hidden</strong> (nobody from a minority is invited to interviews).</p>
+
+<p>The <strong>Equality Act 2010</strong> protects characteristics such as age, disability, race, religion, sex, gender reassignment and sexual orientation. But laws alone don't change attitudes.</p>
+
+<p><em>In an academy, 40% of the players are Black, but in the leagues only 4% of managers are. What does this show?</em></p>
+
+<div class="answer">
+    <p>Good chances as a player don't automatically lead to leadership. Networks and stereotypes may play a role. Open procedures, training and mentors could help.</p>
+</div>
+
+<h2>3. Barriers to participation</h2>
+
+<p>Think in three steps: <strong>opportunity</strong> (time, money, choice), <strong>provision</strong> (facilities, access, coaches) and <strong>esteem</strong> (confidence, respect).</p>
+
+<table>
+    <tr><th>Group</th><th>Barriers</th><th>Solutions</th></tr>
+    <tr><td><strong>Women and girls</strong></td><td>Stereotypes, little coverage, childcare, fear of being judged</td><td>Choice, women-only sessions, female coaches, <em>This Girl Can</em></td></tr>
+    <tr><td><strong>Disabled people</strong></td><td>Access, transport, few trained coaches, low expectations</td><td>Ramps and sports chairs, inclusive clubs, role models from the Paralympics</td></tr>
+    <tr><td><strong>Ethnic minorities</strong></td><td>Racism, few role models, dress rules, conflict with religious practice</td><td>Partnerships with communities, flexible kit, action against racism</td></tr>
+    <tr><td><strong>People on low incomes</strong></td><td>Cost, shift work, few facilities nearby</td><td>Cheap local offers, kit banks, free taster sessions</td></tr>
+    <tr><td><strong>Older people</strong></td><td>Health, fear of injury, loneliness</td><td>Walking football, daytime classes</td></tr>
+</table>
+
+<p>Some people face <strong>several</strong> barriers at the same time, such as a disabled woman on a low income.</p>
+
+<p><em>A pool offers one women-only hour on Tuesday at 10 am. Hardly anyone comes. Does this prove a lack of interest?</em></p>
+
+<div class="answer">
+    <p>No. There's <strong>provision</strong>, but the time doesn't suit women who work or look after children. The pool should ask the women concerned and offer evening sessions or childcare.</p>
+</div>
+
+<div class="exam-tip">Avoid treating a group as if all its members were the same. Write "some women" or "many people on low incomes".</div>
+
+<h2>4. Benefits of participation</h2>
+
+<table>
+    <tr><th>For the individual</th><th>For society</th></tr>
+    <tr><td>Fitness, healthy body mass, lower risk of disease</td><td>Less pressure on the <strong>NHS</strong></td></tr>
+    <tr><td>Less stress, better mood, confidence</td><td>A healthier workforce</td></tr>
+    <tr><td>Friends, new skills</td><td><strong>Integration</strong>, less loneliness</td></tr>
+    <tr><td>Chance of a career</td><td>Less antisocial behaviour, larger talent base</td></tr>
+</table>
+
+<h2>5. Who raises participation?</h2>
+
+<div class="definition">
+    <strong>Sport England</strong> uses money from the government and the <strong>National Lottery</strong> to get more people active, above all those who are least active.
+</div>
+
+<p><strong>Partners:</strong> local authorities, <strong>Active Partnerships</strong>, governing bodies, schools, charities and volunteers. <strong>Active Lives</strong> surveys show who's active and who isn't, so money can be aimed at certain groups.</p>
+
+<table>
+    <tr><th>Sector</th><th>Aim</th><th>Example</th></tr>
+    <tr><td><strong>Public</strong></td><td>Service for all</td><td>Council leisure centre</td></tr>
+    <tr><td><strong>Private</strong></td><td>Profit</td><td>Fitness chain</td></tr>
+    <tr><td><strong>Voluntary</strong></td><td>Members' interests</td><td>Local club</td></tr>
+</table>
+
+<h3>What works?</h3>
+
+<p><em>Participation rose by 4% in the year after a major event and fell back two years later. What can be learned?</em></p>
+
+<div class="answer">
+    <p>Inspiration isn't enough. People need a <strong>permanent</strong> local offer with coaches, suitable times and low prices. Campaigns should be linked with a first session nearby.</p>
+</div>
+
+<p>Good programmes are planned <strong>with</strong> the target group, start small, use role models from the community and <strong>measure</strong> their success.</p>
+
+<h2>6. Working with data</h2>
+
+<p><em>Active adults: 73% in higher managerial jobs, 53% in routine jobs or unemployed. What can you conclude?</em></p>
+
+<div class="answer">
+    <p>There's a clear link between social class and activity, with a gap of 20 percentage points. Money, time and facilities are likely reasons. But the data don't prove the cause, and not every individual fits the pattern.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how a leisure centre could raise participation among disabled people. (4 marks)</em></p>
+
+<div class="answer">
+    <p>It should make access possible with ramps, lifts and suitable changing rooms. Trained staff and equipment such as sports chairs allow real participation. Inclusive and specific sessions, shown with disabled role models, raise confidence. Partnerships with local disability groups help to reach people and to plan with them.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>prejudice</strong> (attitude) and <strong>discrimination</strong> (action).</li>
+    <li>Repeating stereotypes as if they were facts.</li>
+    <li>Naming solutions that don't fit the <strong>barrier</strong>.</li>
+    <li>Writing that Sport England trains Olympic athletes. That's the task of <strong>UK Sport</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define the key terms with sports examples?</li>
+    <li>Can you give barriers and matching solutions for four groups?</li>
+    <li>Can you explain benefits for individuals and society?</li>
+    <li>Can you evaluate whether sport reduces inequality?</li>
+</ul>
+
+</div>
+</body>
+</html>

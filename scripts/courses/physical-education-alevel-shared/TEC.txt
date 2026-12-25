@@ -1,0 +1,99 @@
+# Technology in sport (a o e)
+## green
+What does GPS measure in a match? | Distance, speed and position | Blood lactate | Mood of players | Muscle fibre type
+What does video analysis show? | Technique and tactics | Heart size | Blood oxygen | Body fat
+What does Hawk-Eye do? | Tracks the path of the ball | Measures heart rate | Counts spectators | Tests blood for drugs
+What does goal-line technology decide? | If the whole ball has crossed the line | If a player was offside before the shot | If a tackle was fair | If a player is injured
+What does VAR stand for? | Video assistant referee | Visual action replay | Very accurate result | Virtual audience room
+What does DRS stand for in cricket? | Decision Review System | Direct Run Score | Digital Racket Sensor | Daily Rest Schedule
+What does TMO stand for in rugby? | Television match official | Team medical officer | Total match output | Training management online
+What does a heart rate monitor show? | Beats per minute | Litres of oxygen used | Force on the ground | Body temperature only
+Which device is used for athletes who've lost a leg below the knee? | Prosthetic running blade | Wind tunnel | Goniometer | Dynamometer
+What is a "smart" watch often used for in training? | Pace, distance and heart rate | Blood tests at the hospital | Repair of torn muscles | Measuring the size of the pitch
+What are "objective data"? | Measured facts without personal opinion | Opinions of the coach | Feelings of the athlete after a race | Guesses by spectators
+What does "reliable" mean for a device? | It gives the same value again under the same conditions | It costs more than others and lasts for many years | It's light and colourful | It works only once
+Which surface allows play in nearly all weather? | Artificial turf | Natural grass | Sand | Clay
+What does a force plate measure? | Forces between foot and ground | Speed of the wind on the track | Oxygen in the air | Length of the leg
+What is one aim of better sports equipment? | Safety | Longer queues | Fewer participants | Higher body fat
+What is performance analysis software used for? | Tagging and counting actions in a match | Treating injuries during a match | Selling tickets | Writing the rules
+What is a benefit of technology for spectators? | Replays and more information | Longer journeys | Fewer camera angles | Less choice
+Which is a drawback of video reviews? | They interrupt the game | They're always wrong | They need no officials | They can't be recorded
+What does a metabolic cart analyse? | Air breathed in and out | Sweat on the skin | Movement of the ball | Muscle length
+What do wearable sensors do? | Collect data on the body | Protect from the rain | Replace training shoes | Change the score
+## amber
+Why does a coach combine GPS data with a video? | Data show how much, video shows how and why | Data show technique, video shows heart rate | Both show the same, so one of them is enough | Video measures distance better than GPS
+What does "data integrity" mean? | Data are accurate, complete and protected from change | Data are published as soon as possible | Data are collected by the most expensive device | Data are deleted after each match
+What threatens the integrity of performance data? | Wrong calibration, hacking or manipulation | Regular checks and backup copies | Passwords and limited access | Training for the staff
+How has technology made decisions fairer? | Officials can correct clear errors | Officials decide by the noise of the crowd | Captains decide on all goals | Each decision is made by a coin
+Which criticism of VAR do many fans make? | Long waits and unclear standards spoil the moment | It makes no use of cameras at all | It shows that referees never make mistakes | It gives the home team more goals by rule
+What is a benefit of modern running shoes with a carbon plate? | Better running economy | Greater body mass | More drag in the air | Higher lactate at the same speed
+Why did World Athletics limit the thickness of shoe soles? | To protect fairness and comparability of results | To make shoes more expensive | To raise the risk of injury | To support barefoot running in all long races
+Why were full-body polyurethane swimsuits banned in 2010? | They improved buoyancy and drag and led to many records | They were too heavy and slowed swimmers down | They were too cheap and could be bought by everyone | They absorbed water and caused skin problems
+What is an advantage of artificial turf for a community club? | Many hours of use in all weather | No costs for building | No risk of injuries | It feels exactly like grass
+What's a disadvantage of artificial turf? | Skin burns, high cost and different ball behaviour | It can't be used at night or in rain | It must be sown again each spring | It can be used by one team only
+How does adapted equipment support participation? | Sports chairs, audible balls and hoists make activities possible | Heavier rackets make activities harder for beginners | Higher prices make activities more attractive | Fewer facilities make activities more exclusive
+What is a drawback of technology for poorer nations? | They can't afford it, so the gap widens | They receive it free, so they win more medals | They're banned from using it by the IOC | They've less talent, so it's of no use
+How can too much data harm an athlete? | Pressure, loss of feeling and constant control | Better sleep, more rest and a clear mind | Higher self-confidence in all situations | More freedom to make decisions
+Which ethical question arises from collecting players' body data? | Who owns the data, and who may see them? | How many players are needed for a match? | Which colour should the sensor have? | How long is the warm-up?
+How does goal-line technology differ from VAR? | It gives an instant automatic signal; VAR needs a human judgement | It needs a human judgement; VAR gives an instant automatic signal | Both are used only for offside decisions | Neither uses cameras
+What do test dummies and sensors in helmets help with? | Better protection from head injuries | Faster ticket sales before a match | Greater lung volume | Longer matches
+Which benefit does technology have for coaches? | Exact planning of training load | Less need for communication | No more responsibility for players | Certain victory in each match
+Why might officials lose confidence through technology? | They rely on reviews and hesitate to decide | They never see their own mistakes | They no longer have to know the rules at all | They're replaced by players
+How has technology helped to fight doping? | More sensitive tests and biological passports | Faster shoes, lighter bikes and better suits | Better cameras for television | Electronic tickets for fans
+What is an advantage of virtual training such as indoor cycling platforms? | Safe training in all weather with others worldwide | Full replacement of handling skills on the road | No need for effort | Lower heart rate at each power
+## red
+GPS: player A covers 11.8 km with 420 m of sprinting, B 9.9 km with 910 m. The coach praises only A. What's the mistake? | Total distance says little about intensity and task | GPS can't measure distance, so both values are wrong | B's sprints show that B was injured | A ran faster, as A's distance was longer
+A system has an average error of 3.6 mm. A ball is shown as 2 mm in. What follows? | The decision lies within the margin of error, but it's the same rule for both sides | The system is worthless and should be switched off at once | The ball was certainly out, as the error of the system is greater than 2 mm | The error affects only one of the two players
+A record is broken with a new shoe that improves running economy by about 4%. Which question matters most for fairness? | Did all competitors have access, and was it within the rules? | Did the shoe look better than older ones? | Was the runner sponsored by a drinks company before the race? | Did the spectators know the brand?
+After VAR was introduced, correct key decisions rose from 82% to 96% in a league. Satisfaction of fans fell. Which conclusion is best? | Greater accuracy doesn't automatically mean a better experience | Fans want wrong decisions, so accuracy should fall again | The data on decisions must be false | VAR has no influence on satisfaction
+A club finds a high training load in one player's GPS data; the player reports good sleep and low RPE. What should be done? | Combine objective and subjective data, talk and watch | Stop training for six weeks, as only GPS counts | Ignore GPS, as feelings are always right | Raise the load, as both data are wrong
+What was the main debate about a sprinter with two prosthetic blades at the Olympics in 2012? | If blades give an advantage or only replace what's missing | If blades are too heavy to be used in a race on a track | If disabled athletes may use a track at all | If the sprinter had enough sponsors
+Which row matches device and purpose? | Force plate – sprint start; wind tunnel – cycling position; metabolic cart – VO₂ max | Force plate – VO₂ max; wind tunnel – sprint start; metabolic cart – cycling position | Force plate – cycling position; wind tunnel – VO₂ max; metabolic cart – sprint start | All three measure the same thing in different sports
+A school has £3,000: tablets for video feedback or a GPS system for the first team. What's the best argument for the tablets? | They can be used by all pupils and support learning in many sports | They measure VO₂ max exactly for each pupil | They're needed by law for all official matches in school leagues | They replace teachers and save on wages
+Which safeguard best protects the integrity of a national squad's data? | Access rights, encryption, calibration and clear responsibility | One shared password that's never changed | Publishing raw data after each session | Collecting as many values as possible without a plan
+"Technology has made sport less human." Which example speaks against this most? | A blind runner takes part with an audio guide system | A robot decides on each foul without explanation | A player is dropped because of an algorithm | A crowd waits four minutes for a decision
+## w-green
+D | performance analysis | The recording and evaluation of actions in training or competition; In order to improve technique and tactics
+D | data integrity | The accuracy, completeness and security of data; So that decisions based on them are sound
+S | four examples of technology that support officials. | VAR or TMO; Goal-line technology; Hawk-Eye or DRS; Microphones, or electronic timing
+S | the uses of GPS and video for a coach. | GPS: distance, speed and load; Plan training and recovery; Video: technique and tactics; Feedback to players
+## w-amber
+X | the positive and negative effects of video review on a match. | Clear mistakes can be corrected, so results are fairer; Players cheat less, as cameras see it; The flow is interrupted; Uncertainty and long waits annoy players and spectators
+X | how technology can increase participation of disabled people. | Sports wheelchairs and prostheses make movement possible; Audible balls or guide systems help blind people; Hoists and ramps give access; Success in the Paralympics creates role models
+C | A hockey player: 8.4 km in 60 minutes, 18 sprints with an average of 22 m. Work out the average speed in km/h, the sprint distance and its share of the total. | 8.4 km/h; 396 m; About 4.7%
+N | A county cricket club wants to buy a ball-tracking system, sensors for bowlers' backs and a new analysis post for £150,000. ~ the benefits and risks. | Objective data on technique and opponents; Load of bowlers can be controlled, so fewer stress fractures; Players see progress; Better recruitment decisions; But cost: coaches or youth work may lose money; Data need experts; Danger of overload and mistakes; Data protection for health data; Players may feel controlled; Start with a trial and clear questions
+## w-red
+G | "Technology has made sport fairer." ~ this statement. | Decisions are corrected by Hawk-Eye and goal-line systems; Doping tests are better; Electronic timing is exact; Adapted equipment includes more people; But rich teams and nations have better equipment; Shoes and suits have distorted records; Technology is missing in lower leagues; VAR standards remain a matter of judgement; Rules follow behind developments; Conclusion: fairer decisions, but new inequality, so access and rules matter
+G | "Coaches rely too much on data." ~ this statement. | Data are objective and find hidden patterns; Load control prevents injuries; Decisions can be justified; But numbers don't show motivation, fear or team spirit; Values without context mislead; Players may play for their statistics; Intuition and experience are valuable; Too many data cost time; Conversation gets lost; Conclusion: data should support and not replace coaching judgement
+## practice
+D | GPS tracking | Satellite-based measurement of position; It shows distance, speed and changes of direction
+D | Hawk-Eye | A system of several cameras that calculates the path of a ball; Used, for example, in tennis and cricket
+D | adapted equipment | Equipment changed to meet special needs; For example a sports wheelchair or a ball with a bell
+S | three benefits of technology for elite performers. | Exact feedback; Better equipment; Faster diagnosis and recovery
+S | three drawbacks of technology in sport. | High cost; Interruptions; Unequal access, or dependence on data
+X | why video feedback is useful in gymnastics. | Movements are too fast for the eye; Slow motion shows angles and errors, so feeling and reality can be compared
+X | how technology can prevent injuries. | Load data warn of overtraining; Helmets, shoes and surfaces absorb forces
+X | why technology must be calibrated. | Without checks, values may be systematically wrong; Training decisions would then be based on errors
+X | how technology influences the behaviour of players. | Cameras deter fouls and diving; Players ask for reviews and may use them as breaks
+X | why technology can raise interest among spectators. | Replays, statistics and graphics explain the sport; Fans can follow live anywhere
+X | how equipment makers and sport depend on each other. | Athletes test and advertise products; Makers finance teams, but may influence rules or choices
+C | Reviews in 40 matches: 128 checks with an average of 75 seconds. Work out the checks per match and the time lost per match in minutes. | 3.2; 4 minutes
+C | Two watches measure a 5.00 km course: A 4.99, 5.01, 5.00; B 5.21, 5.20, 5.21. Judge validity and reliability. | A: valid and reliable; B: reliable but not valid, as it's about 0.2 km too long
+X | why some traditional events limit technology. | The athlete and not the material should decide; Records stay comparable, and costs stay low
+X | how technology helps to teach PE in schools. | Tablets give pupils their own pictures; Apps record progress and let injured pupils take part as analysts
+X | the danger of using health data without rules. | Clubs, insurers or betting firms could misuse them; Athletes lose control over private information
+N | A tennis tour replaces all line judges with electronic calling. ~ the effects on players, officials and spectators. | Quick, uniform decisions; Fewer arguments; Lower staff costs in the long run; Players can't use challenges as breaks; Officials lose jobs and a pathway to umpiring; Human element and tradition disappear; Small tournaments can't afford it; System failures; Spectators lose the tension of reviews; Overall more accuracy
+N | An amateur runner trains with a watch, a power meter, a sleep app and an AI plan. Results stagnate, and joy is fading. ~ the possible reasons. | Too many data without priorities; Values have errors; Plan ignores stress at work; Pressure to meet numbers; Intrinsic motivation is falling; Feeling for pace is lost; Perhaps too little recovery; Reduce to two values; Runs without a watch; Coach or running group; Use RPE
+N | A country makes prosthetic blades of the latest type available only to its national squad. ~ this in terms of ethics and sport. | Advantage for own athletes; Research costs were paid by the state; National prestige; But fairness in the Paralympics suffers; Poorer nations fall behind; Rules may demand that equipment is on the market; Disabled people outside the squad would profit from access; Classification is more difficult; Sharing after the Games is a compromise
+G | "Every sport should use video review at all levels." ~ this statement. | Fewer wrong decisions; Same standards for all; Deterrent against foul play; Young referees could learn; But high cost for amateur clubs; Lack of staff and cameras; Interruptions; Mistakes are part of the game; Respect for referees could suffer; Some sports need it less; Conclusion: useful at elite level, simple solutions below
+G | "New equipment should be banned if it improves performance." ~ this statement. | Material shouldn't decide; Records must be comparable; Costs exclude people; But nearly all development improves performance, for example synthetic tracks; Safety and comfort profit; Innovation attracts spectators and sponsors; Hard to draw a line; Better criteria: safety, access for all, character of the sport; Clear rules before events; Conclusion: limits and not a general ban
+S | the effects of modern surfaces on sport. | More hours of use in all weather; Faster, more even games; Different injury risks; High cost, or concerns for the environment
+## cards
+Which technology measures what? ~~ GPS: distance, speed. Metabolic cart: VO₂, RER. Force plate: forces. Video: technique. Monitor: heart rate.
+Which technology helps officials? ~~ VAR, TMO, DRS, Hawk-Eye, goal-line technology, electronic timing.
+What are the effects on performers? ~~ + Feedback, recovery, safety. − Pressure, cost, data overload, dependence.
+What are the effects on officials? ~~ + Correct errors, less blame. − Authority, hesitation, constant review.
+What are the effects on spectators? ~~ + Information, replays, tension. − Interruptions, cost, loss of spontaneity.
+What are the criteria for judging new equipment? ~~ Safety, fairness, access, cost, character of the sport.
+What are the types of data? ~~ Quantitative or qualitative; objective or subjective; valid and reliable.
+How do you protect data? ~~ Consent, limited access, encryption, calibration, clear purpose, deletion after use.

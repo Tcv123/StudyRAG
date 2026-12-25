@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.6 — Projectile Motion and Fluid Mechanics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Projectile Motion and Fluid Mechanics</h1>
+<p class="spec-ref">Edexcel A-level Physical Education (9PE0) &mdash; Component 1: Exercise physiology and applied movement analysis</p>
+
+<h2>What this topic covers</h2>
+
+<p>A shot, a shuttlecock and a long jumper are all <strong>projectiles</strong>, but they fly in very different ways. This topic explains range, flight paths, <strong>drag</strong> and <strong>lift</strong>, and what <strong>spin</strong> does to a ball.</p>
+
+<h2>1. Projectiles</h2>
+
+<div class="definition">
+    A <strong>projectile</strong> is a body that moves through the air after it's released or takes off. In flight, only <strong>weight</strong>, <strong>air resistance</strong> and sometimes <strong>lift</strong> act on it.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 580 290" style="width:100%;max-width:580px;height:auto" role="img" aria-label="Flight paths" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="230" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="230" x2="540" y2="230" stroke="#1f2937" stroke-width="1.5"/><text x="305" y="276" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Horizontal distance</text><g transform="rotate(-90 24 125)"><text x="24" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Height</text></g>
+<path d="M75,215 C170,10 390,10 490,228" fill="none" stroke="#15803d" stroke-width="2.5"/><path d="M75,215 C180,40 260,15 300,70 C322,110 330,170 332,228" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="430" y="78" text-anchor="start" font-size="12.5" font-weight="700" fill="#15803d">Shot: a parabola</text><text x="292" y="200" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">Shuttle: not a parabola</text>
+</svg></div>
+
+<h3>Three factors for range</h3>
+
+<table>
+    <tr><th>Factor</th><th>Effect</th></tr>
+    <tr><td><strong>Speed of release</strong></td><td>The <strong>most important</strong>: range grows with about the square of speed</td></tr>
+    <tr><td><strong>Angle of release</strong></td><td>45° is best <strong>only</strong> if release and landing are at the same height and there's no air resistance</td></tr>
+    <tr><td><strong>Height of release</strong></td><td>A higher release means more time in the air</td></tr>
+</table>
+
+<table>
+    <tr><th>Event</th><th>Typical angle</th><th>Reason</th></tr>
+    <tr><td><strong>Shot</strong></td><td>37 to 42°</td><td>Released about 2 m above the ground</td></tr>
+    <tr><td><strong>Discus, javelin</strong></td><td>30 to 37°</td><td>Lift extends the flight</td></tr>
+    <tr><td><strong>Long jump</strong></td><td>18 to 25°</td><td>Horizontal speed would be lost at a steep take-off</td></tr>
+</table>
+
+<p><em>Why does a coach tell a shot putter to work on speed first?</em></p>
+
+<div class="answer">
+    <p>Range rises with about the square of speed. From 13 to 14 m/s, speed rises by 8% and range by about <strong>16%</strong>. Small changes of angle or height bring much less.</p>
+</div>
+
+<h3>Horizontal and vertical motion</h3>
+
+<p>Without air resistance, the two parts are independent:</p>
+
+<ul>
+    <li><strong>Horizontal:</strong> velocity stays <strong>constant</strong> (v × cos angle)</li>
+    <li><strong>Vertical:</strong> gravity slows the rise by 10 m/s each second; at the top, vertical velocity is <strong>zero</strong> (v × sin angle at the start)</li>
+</ul>
+
+<div class="answer">
+    <p><em>A ball is kicked at 25 m/s at 53° (sin 0.8, cos 0.6).</em> Horizontal: 15 m/s. Vertical: 20 m/s. Time to the top: 20 ÷ 10 = <strong>2 s</strong>.</p>
+</div>
+
+<h2>2. Parabolic or not?</h2>
+
+<div class="definition">
+    A <strong>parabola</strong> is a symmetrical curve. A body follows it if <strong>weight</strong> is much greater than air resistance.
+</div>
+
+<table>
+    <tr><th></th><th><strong>Shot</strong></th><th><strong>Shuttlecock</strong></th></tr>
+    <tr><td><strong>Mass</strong></td><td>Large</td><td>Very small</td></tr>
+    <tr><td><strong>Air resistance</strong></td><td>Small in relation to weight</td><td>Large in relation to weight, above all after a smash</td></tr>
+    <tr><td><strong>Path</strong></td><td>Almost <strong>parabolic</strong></td><td><strong>Non-parabolic</strong>: slows quickly and drops steeply</td></tr>
+</table>
+
+<p>In a free body diagram, draw <strong>weight</strong> down from the centre of mass and <strong>air resistance</strong> against the direction of motion. The longer arrow shows the greater force. The <strong>resultant</strong> of the two shows the direction of acceleration.</p>
+
+<h2>3. Drag: moving through air and water</h2>
+
+<div class="definition">
+    <strong>Drag</strong> is the resistance of a fluid (air or water) to a moving body. It acts against the direction of motion.
+</div>
+
+<table>
+    <tr><th>Factor</th><th>How athletes use it</th></tr>
+    <tr><td><strong>Velocity</strong></td><td>Drag grows with the <strong>square</strong> of speed: at twice the speed, it's four times as large</td></tr>
+    <tr><td><strong>Frontal area</strong></td><td>Low tuck in skiing, low position in cycling</td></tr>
+    <tr><td><strong>Shape</strong></td><td><strong>Streamlined</strong> helmets, body stretched in the glide</td></tr>
+    <tr><td><strong>Surface</strong></td><td>Smooth suits, caps, shaved legs</td></tr>
+    <tr><td><strong>Density of the fluid</strong></td><td>Water is about 800 times as dense as air; thin air at altitude has less drag</td></tr>
+</table>
+
+<p><em>Why do pursuit teams ride so close together?</em></p>
+
+<div class="answer">
+    <p>The front rider breaks the air. Behind, there's an area of low pressure, and drag is much smaller. The followers save up to a third of their power, recover a little and can lead again later.</p>
+</div>
+
+<h2>4. Lift: Bernoulli's principle</h2>
+
+<div class="definition">
+    <strong>Bernoulli's principle:</strong> where a fluid flows <strong>faster</strong>, its pressure is <strong>lower</strong>.
+</div>
+
+<p>A discus is thrown with a small tilt, the <strong>angle of attack</strong>.</p>
+
+<ol>
+    <li>The air <strong>above</strong> has a longer way and flows faster: <strong>lower</strong> pressure.</li>
+    <li>The air <strong>below</strong> flows more slowly: <strong>higher</strong> pressure.</li>
+    <li>The difference in pressure pushes the discus <strong>up</strong>.</li>
+    <li>It stays in the air for longer and flies further.</li>
+</ol>
+
+<p>The <strong>ski jumper</strong> leans forward over V-shaped skis and becomes a wing. If the angle of attack is too great, the flow breaks away: lift is lost and drag rises.</p>
+
+<h3>Downforce</h3>
+
+<p>An F1 wing is shaped <strong>upside down</strong>. The faster air flows below, so the pressure there is lower and the car is pushed <strong>down</strong>. The tyres get more grip in corners. The price is more drag on the straight. Sprint cyclists and speed skiers use the same idea with body position and helmet.</p>
+
+<h2>5. Spin and the Magnus effect</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 580 290" style="width:100%;max-width:580px;height:auto" role="img" aria-label="The effect of spin on a tennis ball" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="230" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="230" x2="540" y2="230" stroke="#1f2937" stroke-width="1.5"/><text x="305" y="276" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Distance</text><g transform="rotate(-90 24 125)"><text x="24" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Height</text></g>
+<path d="M75,150 C190,50 300,55 420,228" fill="none" stroke="#15803d" stroke-width="2.5"/><path d="M75,150 C170,45 240,50 320,228" fill="none" stroke="#dc2626" stroke-width="2.5"/><path d="M75,150 C210,75 380,80 520,228" fill="none" stroke="#2563eb" stroke-width="2.5"/><text x="372" y="205" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15803d">No spin</text><text x="248" y="205" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">Topspin: dips</text><text x="425" y="112" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">Backspin: floats</text>
+</svg></div>
+
+<p>Spin is created by an <strong>eccentric force</strong>: the ball is hit away from its centre of mass. A spinning ball drags a layer of air (the <strong>boundary layer</strong>) with it.</p>
+
+<ul>
+    <li>On the side that turns <strong>with</strong> the air flow, air is faster: <strong>low</strong> pressure.</li>
+    <li>On the side that turns <strong>against</strong> it, air is slower: <strong>high</strong> pressure.</li>
+    <li>The ball moves towards the low pressure: the <strong>Magnus force</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Spin</th><th>Hit</th><th>Path</th></tr>
+    <tr><td><strong>Topspin</strong></td><td>Brush up and over the ball</td><td><strong>Dips</strong>, shorter flight; bounces low and fast</td></tr>
+    <tr><td><strong>Backspin</strong></td><td>Hit below the centre</td><td><strong>Floats</strong>, longer flight; bounces up and slows</td></tr>
+    <tr><td><strong>Sidespin</strong> (hook, slice)</td><td>Hit on one side</td><td><strong>Curves</strong> to the side</td></tr>
+</table>
+
+<p><em>Why can a tennis player hit harder with topspin?</em></p>
+
+<div class="answer">
+    <p>The Magnus force acts down in addition to weight. So the ball dips into the court, although it was hit hard and high over the net.</p>
+</div>
+
+<h2>6. Worked example: comparing three jumps</h2>
+
+<table>
+    <tr><th>Jumper</th><th>Run-up speed</th><th>Take-off angle</th><th>Distance</th></tr>
+    <tr><td><strong>A</strong></td><td>9.6 m/s</td><td>18°</td><td>7.40 m</td></tr>
+    <tr><td><strong>B</strong></td><td>9.0 m/s</td><td>22°</td><td>7.25 m</td></tr>
+    <tr><td><strong>C</strong></td><td>9.6 m/s</td><td>24°</td><td>7.62 m</td></tr>
+</table>
+
+<div class="answer">
+    <p>A and C have the same speed, but C takes off at a steeper angle. So C has more vertical velocity and a longer flight, and jumps 22 cm further. B has a good angle but less speed, and speed counts most. So B should work on the run-up, and A on planting the foot to gain height <strong>without</strong> losing speed.</p>
+</div>
+
+<p>Notice how the answer uses the <strong>data</strong>, names the <strong>factor</strong> and ends with <strong>advice</strong>. That's what an analysis question wants.</p>
+
+<p><strong>Wind</strong> also matters. A headwind raises the speed of the air over the body, so drag grows. A tailwind lowers it, and records in sprints and jumps count only up to <strong>2.0 m/s</strong> of tailwind. Heavy implements such as the shot are hardly affected.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why a shot follows a near-parabolic path but a shuttlecock doesn't. (4 marks)</em></p>
+
+<div class="answer">
+    <p>A shot has a large mass and a small, smooth surface, so weight is much greater than air resistance, and the path is almost symmetrical. A shuttlecock is very light and has a large, rough surface. After a smash, air resistance is greater than weight. It loses speed quickly and drops steeply.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Giving <strong>45°</strong> as the best angle for every event.</li>
+    <li>Forgetting <strong>weight</strong> in the free body diagram of a projectile.</li>
+    <li>Drawing an arrow for the "force of the throw" in flight. It has ended at release.</li>
+    <li>Saying that faster air means <strong>higher</strong> pressure.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain speed, angle and height with examples?</li>
+    <li>Can you compare the paths and forces of a shot and a shuttlecock?</li>
+    <li>Can you name five factors that affect drag and how athletes use them?</li>
+    <li>Can you explain lift and downforce in steps?</li>
+    <li>Can you explain topspin and backspin with the Magnus effect?</li>
+</ul>
+
+</div>
+</body>
+</html>

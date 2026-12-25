@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.6 — Fatigue, Recovery and the Environment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Fatigue, Recovery and the Environment</h1>
+<p class="spec-ref">OCR A-level Physical Education (H555) &mdash; Component 01: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why are you still out of breath two minutes after a sprint? Why do your legs hurt two days after a hill run? This topic explains <strong>fatigue</strong>, what happens in <strong>recovery</strong> and how <strong>altitude</strong> and <strong>heat</strong> change performance.</p>
+
+<h2>1. Causes of fatigue</h2>
+
+<table>
+    <tr><th>Duration</th><th>Main cause</th></tr>
+    <tr><td><strong>Up to 10 s</strong></td><td><strong>PC</strong> falls</td></tr>
+    <tr><td><strong>30 s to 3 min</strong></td><td><strong>Hydrogen ions</strong> lower pH: enzymes and calcium binding are disturbed</td></tr>
+    <tr><td><strong>Over 90 min</strong></td><td><strong>Glycogen</strong> runs low, so energy from fat is released more slowly</td></tr>
+    <tr><td><strong>Long, hot events</strong></td><td><strong>Dehydration</strong>, loss of <strong>electrolytes</strong>, high <strong>core temperature</strong></td></tr>
+</table>
+
+<p>Mental fatigue and a lack of sleep add to all of these.</p>
+
+<h2>2. Oxygen deficit and EPOC</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 620 300" style="width:100%;max-width:620px;height:auto" role="img" aria-label="Oxygen deficit and EPOC" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="240" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="240" x2="580" y2="240" stroke="#1f2937" stroke-width="1.5"/><text x="325" y="286" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Time</text><g transform="rotate(-90 24 130)"><text x="24" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Oxygen consumption</text></g>
+<path d="M150,205 L150,70 L330,70 C200,72 180,110 150,205 Z" fill="#fecaca"/><path d="M370,70 C385,130 400,165 440,180 C480,193 530,200 560,204 L370,205 Z" fill="#bbf7d0"/><path d="M70,205 L150,205 C180,110 200,72 330,70 L370,70 C385,130 400,165 440,180 C480,193 530,200 580,204" fill="none" stroke="#15803d" stroke-width="2.5"/><line x1="150" y1="70" x2="330" y2="70" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><line x1="70" y1="205" x2="580" y2="205" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><line x1="150" y1="20" x2="150" y2="240" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><line x1="370" y1="20" x2="370" y2="240" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><line x1="425" y1="100" x2="425" y2="240" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><text x="171" y="90" text-anchor="start" font-size="11.5" font-weight="700" fill="#dc2626">Deficit</text><text x="110" y="256" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Rest</text><text x="260" y="256" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Exercise</text><text x="470" y="256" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Recovery</text><text x="290" y="60" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">steady state</text><text x="396" y="110" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2937">fast</text><text x="480" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2937">slow: hours</text><text x="470" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15803d">EPOC</text><text x="78" y="222" text-anchor="start" font-size="11.5" font-weight="400" fill="#6b7280">resting level</text>
+</svg></div>
+
+<div class="definition">
+    <strong>Oxygen deficit:</strong> at the start of exercise, more oxygen is needed than is taken up. The gap is filled <strong>anaerobically</strong>.
+</div>
+
+<div class="definition">
+    <strong>EPOC</strong> (excess post-exercise oxygen consumption): the oxygen used <strong>after</strong> exercise above the resting level, to bring the body back to its state before exercise.
+</div>
+
+<p>A <strong>warm-up</strong> and good <strong>aerobic fitness</strong> make the deficit smaller, because oxygen uptake reaches the steady state sooner.</p>
+
+<table>
+    <tr><th></th><th><strong>Fast</strong> (alactacid) component</th><th><strong>Slow</strong> (lactacid) component</th></tr>
+    <tr><td><strong>Time</strong></td><td>About <strong>2 to 3 minutes</strong></td><td>Up to an hour or <strong>longer</strong></td></tr>
+    <tr><td><strong>Oxygen</strong></td><td>Up to about 4 litres</td><td>About 5 to 8 litres</td></tr>
+    <tr><td><strong>Jobs</strong></td><td>Refill oxygen in <strong>myoglobin</strong> and haemoglobin; resynthesise <strong>ATP and PC</strong></td><td>Remove <strong>lactate</strong>; supply the raised <strong>heart rate and breathing</strong>; body <strong>temperature</strong> falls</td></tr>
+</table>
+
+<p><strong>What happens to lactate?</strong> Most of it (about 65%) is turned back into pyruvate and <strong>oxidised</strong> to CO₂ and water. Some becomes <strong>glycogen</strong> or <strong>glucose</strong>, partly in the liver (the <strong>Cori cycle</strong>), and a little becomes protein.</p>
+
+<h3>What this means for training</h3>
+
+<table>
+    <tr><th>PC restored after</th><th>30 s</th><th>60 s</th><th>3 min</th></tr>
+    <tr><td></td><td>about 50%</td><td>about 75%</td><td>nearly 100%</td></tr>
+</table>
+
+<ul>
+    <li><strong>Maximal speed:</strong> rest for about <strong>3 minutes</strong> between sprints.</li>
+    <li><strong>Tolerance of acidity:</strong> shorter rests, so that H⁺ builds up.</li>
+    <li><strong>Active recovery</strong> keeps blood flow high and removes lactate faster.</li>
+</ul>
+
+<p><em>A swimmer uses 14 litres of oxygen in 20 minutes after a race. At rest, it would be 0.3 l/min. How large is EPOC?</em></p>
+
+<div class="answer">
+    <p>Resting need: 20 × 0.3 = 6 litres. EPOC = 14 − 6 = <strong>8 litres</strong>.</p>
+</div>
+
+<p>EPOC is <strong>greater</strong> after <strong>intense</strong> exercise than after light exercise.</p>
+
+<h2>3. Muscle damage and DOMS</h2>
+
+<div class="definition">
+    <strong>DOMS</strong> (delayed onset of muscle soreness) is pain and stiffness <strong>24 to 72 hours</strong> after unusual exercise.
+</div>
+
+<p>It's caused by small <strong>tears</strong> in the muscle fibres, mostly after <strong>eccentric</strong> work, such as running downhill or plyometrics. It isn't caused by lactic acid, which has gone after about an hour.</p>
+
+<p><strong>Prevention:</strong> warm up, and increase the eccentric load step by step.</p>
+
+<h2>4. Recovery strategies</h2>
+
+<table>
+    <tr><th>Time</th><th>Strategy</th><th>Reason</th></tr>
+    <tr><td><strong>Minutes</strong></td><td>Active cool-down</td><td>Lactate removal, venous return</td></tr>
+    <tr><td><strong>First 2 hours</strong></td><td>Carbohydrate (about 1 g per kg per hour), 20 to 25 g of protein, drinks with sodium</td><td>Glycogen enzymes are most active; repair begins</td></tr>
+    <tr><td><strong>Night</strong></td><td>8 to 10 hours of <strong>sleep</strong></td><td>Growth hormone, repair, concentration</td></tr>
+    <tr><td><strong>Up to 48 hours</strong></td><td>Carbohydrate-rich food, light sessions</td><td>Full glycogen stores</td></tr>
+</table>
+
+<table>
+    <tr><th>Aid</th><th>Idea</th><th>Judgement</th></tr>
+    <tr><td><strong>Ice baths, cryotherapy</strong></td><td>Vasoconstriction, then fresh blood; less swelling and pain</td><td>May reduce soreness; regular use may <strong>dampen</strong> muscle growth</td></tr>
+    <tr><td><strong>Compression garments</strong></td><td>Better venous return</td><td>Small effects, comfortable</td></tr>
+    <tr><td><strong>Massage, foam rollers</strong></td><td>Relaxation, blood flow</td><td>Mainly less <strong>feeling</strong> of soreness</td></tr>
+</table>
+
+<div class="exam-tip">In an "evaluate" question, put the aids in order of evidence: sleep, food, fluid and planning come <strong>first</strong>.</div>
+
+<h2>5. Altitude</h2>
+
+<p>Above about <strong>2,000 to 2,400 m</strong>, the air still has 21% oxygen, but the <strong>partial pressure</strong> is lower. So the gradient in the lungs is smaller, haemoglobin is less saturated, and <strong>VO₂ max falls</strong>.</p>
+
+<table>
+    <tr><th>When?</th><th>Effects</th></tr>
+    <tr><td><strong>At once</strong></td><td>Breathing and heart rate rise; stroke volume and maximum cardiac output fall; plasma volume falls</td></tr>
+    <tr><td><strong>After 2 to 3 weeks</strong></td><td>More <strong>EPO</strong>, so more <strong>red blood cells and haemoglobin</strong>; more capillaries; better buffering</td></tr>
+    <tr><td><strong>After returning</strong></td><td>Better endurance for some weeks, then the effect fades</td></tr>
+</table>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>More oxygen is carried at sea level</td><td>Training <strong>intensity</strong> falls</td></tr>
+    <tr><td>Useful for endurance athletes</td><td>Altitude sickness, poor sleep, dehydration</td></tr>
+    <tr><td>Team spirit in a camp</td><td>Cost; individual differences</td></tr>
+</table>
+
+<p><strong>Live high, train low</strong> combines both: red blood cells grow at altitude, and hard sessions take place lower down.</p>
+
+<p><strong>Timing:</strong> for a competition at altitude, athletes should arrive either <strong>two weeks or more</strong> before, or only a <strong>few hours</strong> before the start. After two to four days, many feel worst.</p>
+
+<p>Sprinters, jumpers and throwers may even <strong>profit</strong>: air resistance is lower, and their events are anaerobic.</p>
+
+<h2>6. Heat</h2>
+
+<div class="definition">
+    <strong>Thermoregulation</strong> keeps core temperature close to <strong>37 °C</strong>. In exercise, most heat is lost through the <strong>evaporation</strong> of sweat.
+</div>
+
+<p>In <strong>humid</strong> air, less sweat evaporates, so the danger is greater than in dry heat.</p>
+
+<ol>
+    <li>More blood goes to the <strong>skin</strong>.</li>
+    <li>Sweating lowers <strong>plasma volume</strong> and <strong>stroke volume</strong>.</li>
+    <li><strong>Heart rate</strong> rises (cardiovascular drift).</li>
+    <li>Less oxygen reaches the muscles, and more glycogen is used.</li>
+    <li><strong>Core temperature</strong> rises: exhaustion, in the worst case heat stroke.</li>
+</ol>
+
+<table>
+    <tr><th>Before</th><th>During</th><th>After</th></tr>
+    <tr><td><strong>Acclimatise</strong> for 7 to 14 days; pre-cool with an ice vest; drink enough</td><td>Drink with electrolytes; light clothing; adapt the pace</td><td>Cool down, replace about 1.5 times the fluid lost</td></tr>
+</table>
+
+<p>After acclimatisation, plasma volume is higher, and sweating starts <strong>earlier</strong> and is more dilute.</p>
+
+<p><em>A player weighs 78.0 kg before a match and 76.1 kg after it. The player drank 0.9 litres. What does this mean?</em></p>
+
+<div class="answer">
+    <p>The sweat loss was about 1.9 + 0.9 = <strong>2.8 litres</strong>. The body mass fell by 2.4%. From about 2%, endurance and concentration get worse.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain three processes in the slow component of EPOC. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Lactate is oxidised or turned back into glucose or glycogen. Heart rate and breathing are still raised, and these muscles need oxygen. Body temperature is still high, so metabolism is faster than at rest.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>oxygen deficit</strong> (start) and <strong>EPOC</strong> (after exercise).</li>
+    <li>Blaming lactic acid for DOMS.</li>
+    <li>Saying that there's "less oxygen in the air" at altitude. It's the <strong>partial pressure</strong> that falls.</li>
+    <li>Suggesting altitude training for a <strong>weightlifter</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you draw and label the EPOC graph?</li>
+    <li>Can you choose rest intervals and justify them with PC and lactate?</li>
+    <li>Can you explain acute and long-term effects of altitude and heat?</li>
+    <li>Can you rank recovery strategies and give reasons?</li>
+</ul>
+
+</div>
+</body>
+</html>

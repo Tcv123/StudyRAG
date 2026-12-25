@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.2 — Linear and Angular Motion</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Linear and Angular Motion</h1>
+<p class="spec-ref">OCR A-level Physical Education (H555) &mdash; Component 01: Biomechanics</p>
+
+<h2>What this topic covers</h2>
+
+<p>How does a sprinter speed up, and why does a diver spin faster in a tuck? This topic covers <strong>linear motion</strong> with its graphs and <strong>angular motion</strong> with its most important law: the conservation of angular momentum.</p>
+
+<h2>1. Linear motion</h2>
+
+<div class="definition">
+    <strong>Linear motion</strong> is movement in a straight or curved line, with all parts moving in the same direction at the same speed. It's caused by a force <strong>through</strong> the centre of mass.
+</div>
+
+<table>
+    <tr><th>Scalar (size only)</th><th>Vector (size and direction)</th></tr>
+    <tr><td><strong>Distance</strong> (m): length of the path</td><td><strong>Displacement</strong> (m): straight line from start to finish</td></tr>
+    <tr><td><strong>Speed</strong> (m/s): distance ÷ time</td><td><strong>Velocity</strong> (m/s): displacement ÷ time</td></tr>
+    <tr><td><strong>Mass</strong> (kg)</td><td><strong>Acceleration</strong> (m/s²), <strong>force</strong> (N), momentum</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Acceleration = change in velocity ÷ time</strong>
+</div>
+
+<div class="answer">
+    <p><em>A cyclist goes from 6 to 14 m/s in 4 s:</em> (14 − 6) ÷ 4 = <strong>2 m/s²</strong>.</p>
+</div>
+
+<p><em>A swimmer does two lengths of a 25 m pool in 28 s. What are the average speed and velocity?</em></p>
+
+<div class="answer">
+    <p>Speed = 50 ÷ 28 = <strong>1.8 m/s</strong>. Displacement is zero, because the swimmer is back at the start. So the average velocity is <strong>0 m/s</strong>.</p>
+</div>
+
+<h2>2. Graphs of motion</h2>
+
+<table>
+    <tr><th></th><th><strong>Distance–time</strong></th><th><strong>Velocity–time</strong></th></tr>
+    <tr><td><strong>Gradient</strong></td><td>Speed</td><td><strong>Acceleration</strong></td></tr>
+    <tr><td><strong>Area</strong></td><td>–</td><td><strong>Displacement</strong></td></tr>
+    <tr><td><strong>Horizontal line</strong></td><td>At rest</td><td><strong>Constant velocity</strong></td></tr>
+    <tr><td><strong>Straight, rising</strong></td><td>Constant speed</td><td>Constant acceleration</td></tr>
+    <tr><td><strong>Falling</strong></td><td>–</td><td>Slowing down</td></tr>
+</table>
+
+<div class="exam-tip">Look at the <strong>label of the axis</strong> first. A horizontal line means <em>rest</em> in one graph and <em>constant velocity</em> in the other.</div>
+
+<p><em>Velocity in a 100 m final: 20 m 9.2, 40 m 11.1, 60 m 11.8, 80 m 11.6, 100 m 11.2 m/s. Describe the race.</em></p>
+
+<div class="answer">
+    <p>The athlete accelerates most at the start, reaches top speed at about 60 m and then slows by about 5%. PC stores fall, and coordination gets worse. Champions often win because they <strong>slow down less</strong>.</p>
+</div>
+
+<h2>3. Angular motion</h2>
+
+<div class="definition">
+    <strong>Angular motion</strong> is rotation around an axis. It's caused by an <strong>eccentric force</strong>, one that acts <strong>outside</strong> the centre of mass.
+</div>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Unit</th></tr>
+    <tr><td><strong>Angular displacement</strong></td><td>Angle turned</td><td>rad (180° = 3.14 rad)</td></tr>
+    <tr><td><strong>Angular velocity (ω)</strong></td><td>Angular displacement ÷ time</td><td>rad/s</td></tr>
+    <tr><td><strong>Angular acceleration</strong></td><td>Change in angular velocity ÷ time</td><td>rad/s²</td></tr>
+    <tr><td><strong>Moment of inertia (I)</strong></td><td>Resistance to rotation</td><td>kg m²</td></tr>
+    <tr><td><strong>Angular momentum</strong></td><td>I × ω</td><td>kg m²/s</td></tr>
+</table>
+
+<div class="answer">
+    <p><em>720° in 0.8 s:</em> 720 ÷ 57.3 = 12.57 rad; 12.57 ÷ 0.8 = <strong>15.7 rad/s</strong>.</p>
+</div>
+
+<h3>Moment of inertia</h3>
+
+<p>It depends on <strong>mass</strong> and above all on how far the mass is from the <strong>axis</strong>.</p>
+
+<ul>
+    <li><strong>Tuck:</strong> mass close to the axis, small I, <strong>fast</strong> rotation</li>
+    <li><strong>Straight:</strong> mass far away, large I, <strong>slow</strong> rotation</li>
+</ul>
+
+<p>That's why sprinters bend the knee of the recovery leg: the leg swings through faster.</p>
+
+<h3>Conservation of angular momentum</h3>
+
+<div class="definition">
+    In flight, there's no external turning force (air resistance is ignored). So <strong>angular momentum stays constant</strong>. If the moment of inertia falls, angular velocity rises, and the other way round.
+</div>
+
+<div class="answer">
+    <p><em>Angular momentum 40 kg m²/s. Straight (I = 16): 2.5 rad/s. Tucked (I = 4): 10 rad/s.</em> Four times as fast.</p>
+</div>
+
+<p><em>Describe the rotation of a tucked somersault.</em></p>
+
+<div class="answer">
+    <p><strong>Take-off:</strong> an eccentric force gives angular momentum. Legs and arms push hard for height. <strong>Flight:</strong> the tuck lowers the moment of inertia, so the gymnast spins fast. <strong>Landing:</strong> the gymnast opens out, the moment of inertia rises and rotation slows for a safe landing. Angular momentum is the same in all parts of the flight.</p>
+</div>
+
+<p>A performer who hasn't enough rotation at take-off <strong>can't gain more in the air</strong>.</p>
+
+<h3>From angular to linear speed</h3>
+
+<p><strong>Linear speed = angular velocity × radius.</strong> A long arm, racket or hammer gives a higher speed at the end. So throwers turn fast <strong>and</strong> release with an extended arm.</p>
+
+<h2>4. Worked example: reading a sprint from split times</h2>
+
+<p><em>Splits: 10 m 1.9 s, 20 m 2.9 s, 30 m 3.8 s, 40 m 4.65 s. What do they show?</em></p>
+
+<table>
+    <tr><th>Section</th><th>Time</th><th>Average velocity</th></tr>
+    <tr><td><strong>0 to 10 m</strong></td><td>1.90 s</td><td>5.3 m/s</td></tr>
+    <tr><td><strong>10 to 20 m</strong></td><td>1.00 s</td><td>10.0 m/s</td></tr>
+    <tr><td><strong>20 to 30 m</strong></td><td>0.90 s</td><td>11.1 m/s</td></tr>
+    <tr><td><strong>30 to 40 m</strong></td><td>0.85 s</td><td>11.8 m/s</td></tr>
+</table>
+
+<div class="answer">
+    <p>Velocity rises in each section, so the sprinter is still accelerating at 40 m. But the increases get smaller: +4.7, +1.1 and +0.7 m/s. The gradient of the velocity–time graph becomes flatter, because air resistance grows and less horizontal force can be applied at high speed.</p>
+</div>
+
+<p><strong>Work in three steps:</strong> find the time for each section, divide the distance by it, then compare the changes. A coach can now decide what to train: a slow first 10 m needs more starting strength, and an early flat curve needs more top speed.</p>
+
+<h2>5. Linear and angular motion together</h2>
+
+<p>Most sporting movements are <strong>general motion</strong>: a runner's body moves forward in a line while the arms and legs rotate around the joints.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how a skater increases and stops a spin. (4 marks)</em></p>
+
+<div class="answer">
+    <p>The skater pulls arms and free leg in. Mass is closer to the axis, so the moment of inertia falls. Angular momentum is almost constant, so angular velocity rises. To stop, the skater opens the arms, which raises the moment of inertia, and uses the friction of the blade.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that angular <strong>velocity</strong> is conserved in the air. It's angular <strong>momentum</strong>.</li>
+    <li>Forgetting <strong>direction</strong> when you describe a vector.</li>
+    <li>Mixing up gradient and area.</li>
+    <li>Working in degrees when the formula needs <strong>radians</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you calculate speed, velocity, acceleration and angular velocity?</li>
+    <li>Can you describe a race from a velocity–time graph?</li>
+    <li>Can you explain a dive or somersault with I, ω and angular momentum?</li>
+</ul>
+
+</div>
+</body>
+</html>

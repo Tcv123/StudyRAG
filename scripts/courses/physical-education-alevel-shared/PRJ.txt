@@ -1,0 +1,100 @@
+# Projectile and fluid mechanics (a p o e)
+## green
+What is a "projectile"? | A body in the air after it's released or takes off | A body that slides along the ground | A body that floats in water | A body that's held in the hand
+Which three factors decide the range of a projectile? | Speed, angle and height of release | Colour, mass and shape of release | Time, grip and weight of the hand | Wind, friction and heart rate
+Which angle gives the greatest range if release and landing height are equal? | 45° | 90° | 30° | 60°
+Which forces act on a projectile in flight? | Weight and air resistance | Weight and friction with the ground | Reaction and friction | Muscle force and reaction
+What shape is the flight path of a shot? | Almost a parabola | A straight line | A circle | A wave
+Which object has a very non-parabolic flight path? | A shuttlecock | A shot | A hammer | A hockey ball rolling
+What is "drag"? | A force that acts against motion in air or water | A force that acts with the motion of a body | A force that acts from the ground upwards | A force that acts only on spinning balls
+Which factor has the greatest effect on drag? | Velocity | Colour | Age | Height above sea level only
+What does "streamlining" mean? | Shaping a body so that fluid flows smoothly past it | Making a body as heavy as possible | Making a surface as rough as possible | Turning a body in the air
+What is "drafting" or "slipstreaming"? | Following closely behind another athlete to reduce drag | Overtaking another athlete on a bend | Leaning back to increase drag | Choosing a lighter bike for a climb
+Why do cyclists wear tight suits? | To reduce air resistance | To raise body temperature | To increase friction | To gain mass
+Which principle explains lift on a discus? | Bernoulli's principle | Hick's law | Newton's first law only | The Karvonen formula
+What does lift do to a javelin? | It keeps it in the air for longer | It pulls it down faster | It makes it heavier | It stops it spinning
+In which direction does the downforce on a racing car act? | Towards the ground | Towards the sky | Towards the back only | Towards the driver
+What does downforce improve? | Grip in corners | Top speed on the straight | Fuel use | Driver comfort
+Which body has the greatest air resistance in relation to its weight? | Shuttlecock | Shot | Hammer | Cricket ball
+Why does a shot putter release at an angle below 45°? | The release point is above the landing point | The shot is lighter than air | The arm is shorter than the leg | The shot spins in the air
+What happens to drag when speed doubles? | It becomes about four times as large | It halves | It stays the same | It becomes zero
+What is the vertical velocity of a ball at its highest point? | Zero | Maximum | Equal to its speed at release | 10 m/s
+Which position reduces the frontal area of a downhill skier? | Low tuck | Upright stance | Arms spread | Standing on one leg
+## amber
+Which factor is the most important for the distance of a shot put? | Release speed | Release height | Release angle | Mass of the thrower
+Why is 45° not the best angle for the long jump? | Jumpers can't keep their run-up speed at a steep take-off | Jumpers land above the point of take-off | Jumpers would fly outside the sandpit | Jumpers have no weight at a flat take-off
+How does the horizontal velocity of a shot change in flight, ignoring air resistance? | It stays the same | It falls to zero at the top | It rises all the time | It changes direction at the top
+Why does the hammer fly on an almost parabolic path? | Weight is far greater than air resistance | Air resistance is far greater than weight | It's thrown at an angle of 90° | It's spinning fast around its own axis
+How does Bernoulli's principle explain lift? | Faster flow above means lower pressure than below | Slower flow above means lower pressure than below | Faster flow below means higher pressure than above | Equal flow above and below means a push upwards
+What does the angle of attack of a discus describe? | The tilt of the discus against the air flow | The angle of the arm at the elbow | The angle of the foot in the circle | The turn of the discus around its axis
+What happens if the angle of attack is too great? | Lift is lost and drag rises | Lift and distance both rise without limit | Weight disappears during the flight | The discus speeds up in the air
+How does a ski jumper increase lift? | Leaning forward over the skis in a V position | Standing upright with the arms out | Tucking the knees up to the chest | Turning the skis across the direction of flight
+Why is the rear wing of an F1 car shaped like an upside-down aircraft wing? | To produce lower pressure under it and push the car down | To produce lower pressure over it and lift the car up | To reduce weight and the grip of the tyres | To cool down the engine and the brakes
+Which change lowers drag most for a track cyclist? | A lower position with narrow arms | A heavier bike with thicker tyres | An upright position with loose clothes | A higher saddle and a wider handlebar
+Why do swimmers shave or wear smooth caps? | To reduce friction between water and the surface of the body | To increase the area that faces the water | To raise the level of the body's centre of mass | To make the body heavier in the water
+How much energy can a cyclist save by riding closely behind others? | Up to about a third | About 1% at most | Around 90% | None, as it costs extra energy
+Why does a golf ball fly further with dimples? | A thin turbulent layer of air reduces the wake behind it | A thick smooth layer of air increases the wake behind it | The dimples make the ball lighter in flight | The dimples stop the ball from spinning
+A free kick is struck with much air resistance. How does its path differ from a parabola? | It falls more steeply at the end | It rises more steeply at the end | It turns into a straight line to the goal | It becomes a full circle in the air
+What's the effect of a higher release point? | A longer flight time and greater distance | A shorter flight time and greater distance | A longer flight time and smaller distance | No effect on the flight at all
+Which body position do speed skaters use on the straight? | Trunk almost horizontal, hands on the back | Trunk upright, arms swinging widely | Trunk leaning back, head raised | Trunk turned to the side, knees straight
+Which arrow is longest in a free body diagram of a shuttlecock just after the smash? | Air resistance | Weight | Reaction | Friction with the court
+Which arrow is longest for a shot in flight? | Weight | Air resistance | Friction | Lift
+What's the effect of cold, dense air on a sprinter? | Slightly more drag than in warm, thin air | Much less drag than in warm, thin air | No drag, as cold air doesn't move | Lift that raises the sprinter off the track
+Why does a ball that's thrown at 90° have no range? | It has no horizontal velocity | It has no vertical velocity | It has no weight | It has no height
+## red
+A ball leaves the hand at 20 m/s at 30°. What are its horizontal and vertical velocities? (sin 30° = 0.5; cos 30° = 0.87) | 17.4 and 10 m/s | 10 and 17.4 m/s | 20 and 20 m/s | 15 and 5 m/s
+A jumper leaves the ground with a vertical velocity of 4 m/s. How long until the highest point? (g = 10) | 0.4 s | 4 s | 0.8 s | 2.5 s
+Two shot putters release at the same angle and height. A at 13 m/s and B at 14 m/s. About how does the range change, if it grows with the square of speed? | B throws about 16% further | B throws about 8% further | B throws about 1% further | B throws twice as far
+Drag on a cyclist at 10 m/s is 20 N. How large is it at 15 m/s in the same position? | About 45 N | About 30 N | About 25 N | About 90 N
+Why did the change to the javelin's centre of mass in 1986 reduce distances? | The tip came down earlier, so there was less lift late in the flight | The tip came down later, so there was more lift late in the flight | The javelin became heavier, so its weight doubled | The javelin was made smoother, so its drag disappeared
+A golfer hits into a headwind. Why should the ball fly lower? | Air speed over the ball is greater, so drag and lift are greater | Air speed over the ball is smaller, so drag and lift are smaller | The ball has more weight in a headwind and falls earlier | The ball loses its spin at once in a headwind
+A sprint cyclist reduces frontal area by 10% at the same speed. What happens to drag, and why is it so important at 60 km/h? | It falls by 10%, and drag is by far the largest resistance | It falls by 100%, and rolling resistance is the largest | It rises by 10%, and weight is by far the largest force | It doesn't change, and drag is small at this speed
+In which event does a legal tailwind help least? | Shot put | 100 m | Long jump | Triple jump
+A free kick taker wants a dipping ball. Which condition is needed? | A force on the ball that acts down in addition to weight | A force on the ball that acts up against weight | A release angle of 90° with low speed | A ball without any contact with the air
+Why does a swimmer glide for a certain time after the push-off before starting to kick? | Speed is higher than in swimming, and a streamlined body has less drag | Speed is lower than in swimming, so the legs can have a rest | Drag is greatest in a streamlined body, so the swimmer slows gently | Weight pulls the swimmer forward until the first stroke
+## w-green
+D | a projectile | A body that moves through the air after release or take-off; Only weight and air resistance (and lift) act on it
+D | streamlining | Shaping a body so that air or water flows past it smoothly; This reduces drag
+S | the three factors that affect the range of a projectile. | Speed of release; Angle of release; Height of release
+S | three ways to reduce drag in cycling. | Low position with a small frontal area; Smooth, tight clothing or helmet; Riding in the slipstream
+## w-amber
+X | why a shot follows a near-parabolic path but a shuttlecock doesn't. | A shot has a large mass and small area; Weight is much greater than air resistance; A shuttlecock is light with a large, rough area; Air resistance is greater at high speed, so it slows and drops steeply
+X | how Bernoulli's principle creates lift on a discus. | The discus is tilted at an angle of attack; Air above has a longer path and flows faster, so pressure is lower; Below, the flow is slower and pressure is higher; The difference pushes the discus up and extends its flight
+C | A ball is kicked at 25 m/s at 53° (sin 0.8, cos 0.6). Work out the horizontal and vertical velocity, and the time to the highest point with g = 10 m/s². | 15 m/s; 20 m/s; 2 s
+N | A pursuit team in track cycling changes the front rider every half lap. The others ride a few centimetres behind. ~ the physics and physiology of this tactic. | The front rider breaks the air; Behind, pressure is lower and drag smaller; Up to a third less power is needed; Drag rises with the square of speed; So the effect is large at 60 km/h; The front rider works above the threshold; H⁺ builds up; Behind, lactate is partly removed and PC restored; Small distances need skill and trust
+## w-red
+E | "A 45° angle is the best angle for all throws and jumps." ~ this statement. | It's right if release and landing height are the same and there's no air resistance; Shot is released from about 2 m: best angle about 37 to 42°; A thrower produces less speed at a steep angle; Long jump: about 18 to 25°, as horizontal speed matters most; Discus and javelin: lift changes the best angle, about 30 to 37°; High jump needs a steeper path; Wind plays a role; Individual strength and technique matter; Conclusion: true only in theory, and not for most events
+E | A cycling federation spends £2 million on wind-tunnel tests for suits, helmets and positions. ~ this spending. | Drag makes up about 90% of the resistance at high speed; Small savings give tenths of a second; Medals are decided by such gaps; Data are objective; But the tunnel differs from the race with wind and other riders; An extreme position can reduce power and comfort; Rules may ban the equipment; Poorer nations can't compete, so fairness suffers; Money is missing in grassroots sport; Conclusion: worthwhile for elite track cycling, but fairness and balance need rules
+## practice
+D | drag | The resistance of a fluid (air or water) to a moving body; It acts against the direction of motion
+D | lift | A force at right angles to the direction of flow; It can keep a body in the air for longer
+D | release velocity | The speed and direction of a projectile at the moment it leaves the hand, foot or ground; It has a horizontal and a vertical part
+S | four factors that affect drag. | Velocity; Frontal area; Shape (streamlining); Surface
+S | three examples of sports in which Bernoulli's principle is used. | Discus or javelin; Ski jumping; Formula 1 or cycling downforce
+X | why release height matters in the shot put. | A higher release gives more time in the air; At the same speed, the shot travels further horizontally
+X | why drag matters more in cycling than in the marathon. | Drag rises with the square of speed; Cyclists ride at over 40 km/h and marathon runners at about 20 km/h
+X | why the angle of a ski jumper's body is so important. | Leaning forward makes a wing shape, so lift rises; Too much or too little raises drag or loses lift
+X | why a downhill skier stays in the tuck as long as possible. | Frontal area is small, and air flows smoothly; Drag is lower, so the skier keeps more speed
+X | how F1 teams balance downforce and drag. | More wing gives more grip in corners; But drag rises, so top speed on straights falls
+X | why a tennis player gets a longer flight time with a lob. | A steep angle gives a high vertical velocity; The ball rises higher and takes longer to come down
+C | A high diver takes 1.4 s from the highest point to the water. Work out the vertical speed at entry (g = 10) and the height fallen. | 14 m/s; 9.8 m
+C | A long jumper: horizontal velocity 9 m/s, time in the air 0.8 s. Work out the distance and the effect of 0.05 s more in the air. | 7.2 m; 0.45 m further
+C | Drag at 8 m/s is 16 N. Work out the drag at 16 m/s, and the percentage saved if area falls by 5%. | 64 N; 5%
+C | The release angle of a javelin is 35° and the javelin points up at 45°. Work out the angle of attack and say what's likely to happen. | 10°; Drag rises, and the javelin may stall if the angle grows
+X | why badminton indoors is sensitive to draughts. | The shuttle is very light; Even small air movements change its path clearly
+X | why spin-free balls such as "knuckle balls" move unpredictably. | Air separates from the ball unevenly; Side forces change, so the ball wobbles
+N | A coach films three long jumps: A 9.6 m/s run-up, 18° take-off, 7.40 m; B 9.0 m/s, 22°, 7.25 m; C 9.6 m/s, 24°, 7.62 m. ~ the results. | A and C have the same speed; C has the steeper take-off and jumps further; More vertical velocity means longer flight; B has a good angle but less speed; Speed is squared in its effect; Angles are far below 45°; Steeper take-off costs speed in most athletes; Training: keep speed while planting the foot; Landing technique also counts
+N | A goalkeeper kicks the ball long into the wind; it falls short. ~ the forces and give advice. | Weight acts down; Drag acts against the direction of the ball relative to the air; The headwind raises the relative speed; Drag rises with the square of it; Path becomes non-parabolic and steep at the end; A lower angle keeps the ball out of stronger wind; Less height means less time for the wind to act; Short passes are an alternative
+N | A swimmer's times are good, but the head is high and the hips are low. ~ the effects on speed and energy. | Frontal area is larger; Form drag rises; Waves add to drag; More power is needed for the same speed; Lactate builds up earlier; The fix: look to the bottom, tense the trunk; A better kick lifts the hips; Video under water gives feedback; Less drag is cheaper than more power
+E | "Sport should ban all equipment that reduces drag." ~ this statement. | Suits and helmets can decide medals; Costs exclude poorer athletes; Records can't be compared, as with swim suits in 2008 and 2009; But innovation is part of sport; Equipment can be safer and more comfortable; Fans enjoy speed; A ban is hard to define and control; Rules on materials and shapes are possible; Everyone should be able to buy it; Conclusion: limits and equal access rather than a total ban
+E | A school teaches the shot put with calculations of angle and velocity before pupils throw. ~ this approach. | Theory explains why speed matters; It links PE with physics; Older pupils may be motivated; But a skill is learned by doing; Beginners need simple cues; Too much information overloads working memory; Time for practice is lost; Video and tablets can combine both; Conclusion: throw first and explain in small steps
+S | the horizontal and vertical motion of a projectile without air resistance. | Horizontal: constant velocity; Vertical: constant acceleration downwards of about 10 m/s²
+## cards
+What is the order of importance for range? ~~ Speed of release first, then angle, then height.
+What angle suits which event? ~~ Shot 37 to 42°, discus 30 to 37°, long jump 18 to 25°, ideal without height difference 45°.
+How do parabolic and non-parabolic paths differ? ~~ Weight dominant: parabola (shot). Air resistance dominant: steep drop (shuttle).
+What does drag depend on? ~~ Velocity (squared), frontal area, shape, surface, fluid density.
+What is Bernoulli's principle? ~~ Where fluid flows faster, pressure is lower.
+Where is lift used and where downforce? ~~ Lift: discus, javelin, ski jump. Downforce: F1, sprint cycling, speed skiing.
+How can athletes reduce drag? ~~ Tuck, streamlined helmet, smooth suit, slipstream, shaved skin, long glide.
+What are the horizontal and vertical components? ~~ Horizontal = v × cos angle; vertical = v × sin angle.

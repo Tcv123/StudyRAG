@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — The Cardiovascular System</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 The Cardiovascular System</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Exercise physiology, performance analysis and training</p>
+
+<h2>What this topic covers</h2>
+
+<p>When you sprint up a hill, your heart may pump five times more blood than at rest, and most of it goes to your legs. This topic explains how the heart is <strong>controlled</strong>, how blood is <strong>redistributed</strong> and <strong>returned</strong>, and how <strong>oxygen</strong> gets from the blood to the muscle.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 620 340" style="width:100%;max-width:620px;height:auto" role="img" aria-label="The double circulation of blood" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="230" y="12" width="160" height="46" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="310" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Lungs</text><text x="310" y="49" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">gas exchange</text><rect x="230" y="282" width="160" height="46" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="310" y="302" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Body</text><text x="310" y="319" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">working muscles</text><rect x="190" y="112" width="112" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="246" y="140" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Right atrium</text><rect x="190" y="182" width="112" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="246" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Right ventricle</text><rect x="318" y="112" width="112" height="46" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><text x="374" y="140" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Left atrium</text><rect x="318" y="182" width="112" height="46" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><text x="374" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Left ventricle</text><path d="M246,158 V172" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M246,181 L252,172 L240,172 Z" fill="#2563eb"/><path d="M374,158 V172" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M374,181 L380,172 L368,172 Z" fill="#dc2626"/><line x1="310" y1="106" x2="310" y2="234" stroke="#1f2937" stroke-width="3"/><path d="M190,205 H140 V35 H216" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M226,35 L217,41 L217,29 Z" fill="#2563eb"/><path d="M390,35 H480 V135 H444" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M434,135 L443,129 L443,141 Z" fill="#dc2626"/><path d="M430,205 H480 V305 H404" fill="none" stroke="#dc2626" stroke-width="3"/><path d="M394,305 L403,299 L403,311 Z" fill="#dc2626"/><path d="M230,305 H110 V135 H176" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M186,135 L177,141 L177,129 Z" fill="#2563eb"/><text x="132" y="80" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">Pulmonary artery</text><text x="488" y="80" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Pulmonary vein</text><text x="488" y="255" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2937">Aorta</text><text x="102" y="230" text-anchor="end" font-size="12.5" font-weight="400" fill="#1f2937">Vena cava</text><text x="310" y="250" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">Septum</text><text x="110" y="332" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">Blue: little oxygen</text><text x="510" y="332" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">Red: rich in oxygen</text>
+</svg></div>
+
+<h2>1. The cardiac cycle and the conduction system</h2>
+
+<table>
+    <tr><th>Phase</th><th>What happens</th></tr>
+    <tr><td><strong>Diastole</strong></td><td>The heart relaxes and fills with blood</td></tr>
+    <tr><td><strong>Atrial systole</strong></td><td>The atria contract and push the remaining blood into the ventricles</td></tr>
+    <tr><td><strong>Ventricular systole</strong></td><td>AV valves close, semilunar valves open, blood is ejected into the aorta and pulmonary artery</td></tr>
+</table>
+
+<p>The heart is <strong>myogenic</strong>: it creates its own impulse.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The cardiac conduction system" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_cond" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">SA node</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Sends the</text><text x="67.6" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">impulse</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="208.79999999999998" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Atria</text><text x="208.79999999999998" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Contract:</text><text x="208.79999999999998" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">atrial systole</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_cond)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">AV node</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Delays about</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">0.1 s</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_cond)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Bundle of His</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Carries it to</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the apex</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_cond)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Purkinje fibres</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ventricles</text><text x="632.4" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">contract</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_cond)"/>
+</svg></div>
+
+<p>The <strong>delay</strong> at the AV node lets the atria empty before the ventricles contract.</p>
+
+<h2>2. Heart rate, stroke volume and cardiac output</h2>
+
+<div class="definition">
+    <strong>Cardiac output (Q)</strong> = heart rate (HR) × stroke volume (SV). It's the volume of blood that one ventricle ejects per minute.
+</div>
+
+<table>
+    <tr><th></th><th>Untrained</th><th>Trained endurance athlete</th></tr>
+    <tr><td><strong>Rest</strong></td><td>70 × 72 ml ≈ <strong>5 l/min</strong></td><td>50 × 100 ml = <strong>5 l/min</strong></td></tr>
+    <tr><td><strong>Maximal exercise</strong></td><td>195 × 110 ml ≈ <strong>21 l/min</strong></td><td>195 × 170 ml ≈ <strong>33 l/min</strong></td></tr>
+</table>
+
+<ul>
+    <li><strong>Resting</strong> cardiac output is about the same. The trained heart needs <strong>fewer beats</strong>, because <strong>cardiac hypertrophy</strong> raises stroke volume. A resting heart rate below 60 is called <strong>bradycardia</strong>.</li>
+    <li><strong>Maximum</strong> heart rate hardly changes with training. So the higher maximum cardiac output comes from <strong>stroke volume</strong>.</li>
+</ul>
+
+<h3>Response to exercise</h3>
+
+<p>Heart rate rises <strong>before</strong> the start (<strong>anticipatory rise</strong>, caused by adrenaline), then steeply, and levels off in <strong>steady state</strong> in submaximal work. In maximal work, it climbs to the maximum. Stroke volume rises up to about <strong>40 to 60%</strong> of maximum intensity and then levels off in most untrained people, because <strong>diastole gets shorter</strong> and there's less time to fill.</p>
+
+<h2>3. Regulating heart rate</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How the body raises heart rate" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_ctrl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Receptors</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Chemo-, baro-,</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">proprioceptors</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Medulla</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Cardiac control</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">centre</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_ctrl)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="438.25" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sympathetic nerve</text><text x="438.25" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">or vagus nerve</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_ctrl)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">SA node</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Fires faster</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">or more slowly</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_ctrl)"/>
+</svg></div>
+
+<table>
+    <tr><th>Control</th><th>How it works</th></tr>
+    <tr><td><strong>Neural</strong></td><td><strong>Proprioceptors</strong> detect movement. <strong>Chemoreceptors</strong> detect a rise in CO₂ and a fall in pH. <strong>Baroreceptors</strong> detect blood pressure: a rise slows the heart</td></tr>
+    <tr><td><strong>Hormonal</strong></td><td><strong>Adrenaline</strong> makes the SA node fire faster and the ventricles contract harder</td></tr>
+    <tr><td><strong>Intrinsic</strong></td><td>Warmer blood speeds up impulses; greater venous return stretches the heart</td></tr>
+</table>
+
+<p>The <strong>cardiac control centre</strong> in the medulla sends impulses through the <strong>sympathetic</strong> nerve (faster) or the <strong>vagus</strong> nerve, which is parasympathetic (slower).</p>
+
+<p><em>Explain how a rise in CO₂ increases heart rate.</em></p>
+
+<div class="answer">
+    <p>Chemoreceptors detect the rise in CO₂ and send impulses to the cardiac control centre. This increases sympathetic and reduces vagus activity, so the SA node fires more often.</p>
+</div>
+
+<div class="exam-tip">"The heart beats faster because the muscles need more oxygen" isn't an explanation at A-level. Name <strong>receptor, control centre, nerve and SA node</strong>.</div>
+
+<h2>4. Venous return and Starling's law</h2>
+
+<div class="definition">
+    <strong>Venous return</strong> is the flow of blood back to the right atrium.
+</div>
+
+<table>
+    <tr><th>Mechanism</th><th>How it helps</th></tr>
+    <tr><td><strong>Skeletal muscle pump</strong></td><td>Contracting muscles squeeze the veins</td></tr>
+    <tr><td><strong>Respiratory pump</strong></td><td>Pressure changes in the chest and abdomen squeeze the large veins</td></tr>
+    <tr><td><strong>Pocket valves</strong></td><td>Prevent backflow</td></tr>
+    <tr><td><strong>Venoconstriction</strong></td><td>Smooth muscle in the vein walls contracts</td></tr>
+    <tr><td><strong>Gravity</strong></td><td>Helps blood from above the heart</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Starling's law:</strong> the more blood returns, the more the ventricle is stretched in diastole and the <strong>harder</strong> it contracts. So stroke volume rises.
+</div>
+
+<p>This is why a <strong>cool-down</strong> matters. If you stop suddenly, the muscle pump stops, blood pools in the legs, and you may feel faint.</p>
+
+<h2>5. Redistribution: the vascular shunt</h2>
+
+<p>At rest, muscles get about 20% of the blood. In maximal exercise, it's over <strong>80%</strong>.</p>
+
+<ul>
+    <li><strong>To working muscles:</strong> arterioles <strong>vasodilate</strong>, pre-capillary sphincters <strong>open</strong></li>
+    <li><strong>To the gut and kidneys:</strong> arterioles <strong>vasoconstrict</strong>, sphincters <strong>close</strong></li>
+    <li><strong>To the brain:</strong> flow stays constant</li>
+    <li><strong>To the skin:</strong> flow rises for cooling, but falls in maximal effort</li>
+</ul>
+
+<p>The <strong>vasomotor centre</strong> in the medulla controls this by changing sympathetic stimulation.</p>
+
+<h2>6. Oxygen transport</h2>
+
+<p>About <strong>97%</strong> of the oxygen travels as <strong>oxyhaemoglobin</strong>, and the rest is dissolved in plasma. In the muscle, <strong>myoglobin</strong> has a higher affinity for oxygen. It takes it up and passes it to the mitochondria.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 580 310" style="width:100%;max-width:580px;height:auto" role="img" aria-label="The oxyhaemoglobin dissociation curve" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="250" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="250" x2="540" y2="250" stroke="#1f2937" stroke-width="1.5"/><text x="305" y="296" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Partial pressure of oxygen (kPa)</text><g transform="rotate(-90 24 135)"><text x="24" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Saturation of haemoglobin (%)</text></g>
+<path d="M70,250 C120,245 145,190 170,130 C195,70 240,42 330,36 L520,32" fill="none" stroke="#15803d" stroke-width="2.5"/><path d="M70,250 C145,248 180,205 212,140 C245,75 290,46 380,40 L520,34" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="205" y="62" text-anchor="end" font-size="12.5" font-weight="700" fill="#15803d">At rest</text><text x="300" y="130" text-anchor="start" font-size="12.5" font-weight="700" fill="#dc2626">In exercise: Bohr shift</text><text x="300" y="147" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2937">more CO₂, more heat, lower pH</text><text x="62" y="254" text-anchor="end" font-size="11.5" font-weight="400" fill="#1f2937">0</text><text x="62" y="144" text-anchor="end" font-size="11.5" font-weight="400" fill="#1f2937">50</text><text x="62" y="33.99999999999997" text-anchor="end" font-size="11.5" font-weight="400" fill="#1f2937">100</text><line x1="183" y1="101" x2="183" y2="250" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><text x="183" y="266" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">3.5</text><text x="490" y="266" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">13</text><text x="183" y="280" text-anchor="middle" font-size="11.5" font-weight="400" fill="#6b7280">muscle</text><text x="490" y="280" text-anchor="middle" font-size="11.5" font-weight="400" fill="#6b7280">lungs</text>
+</svg></div>
+
+<p>In the lungs, the partial pressure of oxygen is high, so haemoglobin is almost <strong>saturated</strong>. In the muscle, it's low, so oxygen is released.</p>
+
+<div class="definition">
+    <strong>Bohr shift:</strong> in exercise, more <strong>CO₂</strong>, more <strong>heat</strong> and lower <strong>pH</strong> move the curve to the <strong>right</strong>. At the same partial pressure, haemoglobin gives up <strong>more</strong> oxygen.
+</div>
+
+<h3>The a-VO₂ diff</h3>
+
+<p>The <strong>arteriovenous oxygen difference</strong> shows how much oxygen the tissues have taken. At rest, it's about <strong>5 ml</strong> per 100 ml of blood, and in hard exercise about <strong>15 ml</strong>. Trained performers reach higher values, because they have more <strong>capillaries, myoglobin and mitochondria</strong>.</p>
+
+<div class="answer">
+    <p><em>Oxygen uptake = cardiac output × a-VO₂ diff.</em> With 25 l/min and 15 ml per 100 ml: 25 × 150 ml = <strong>3.75 l/min</strong>.</p>
+</div>
+
+<h2>7. Blood pressure and health</h2>
+
+<div class="definition">
+    <strong>Blood pressure</strong> = blood flow × resistance. A normal value is about <strong>120/80 mmHg</strong> (systolic/diastolic).
+</div>
+
+<p>In endurance exercise, <strong>systolic</strong> pressure rises and <strong>diastolic</strong> pressure changes little. In heavy lifting, both rise sharply.</p>
+
+<table>
+    <tr><th>Condition</th><th>What it is</th><th>How exercise helps</th></tr>
+    <tr><td><strong>Coronary heart disease</strong></td><td>Atheroma narrows the coronary arteries; angina or a heart attack may follow</td><td>Lowers <strong>LDL</strong>, raises <strong>HDL</strong> cholesterol</td></tr>
+    <tr><td><strong>Hypertension</strong></td><td>Pressure is too high for a long time, 140/90 or above</td><td>Arteries stay elastic</td></tr>
+    <tr><td><strong>Stroke</strong></td><td>Blood supply to part of the brain is cut off</td><td>Lower blood pressure, fewer clots</td></tr>
+</table>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why a trained runner has a lower heart rate than an untrained person at the same speed. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Training causes cardiac hypertrophy, so the left ventricle fills more and contracts with more force. Stroke volume is greater. The same cardiac output is reached with fewer beats. A larger a-VO₂ diff also means that each litre of blood delivers more oxygen.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that <strong>resting cardiac output</strong> rises with training.</li>
+    <li>Mixing up <strong>baroreceptors</strong> (pressure) and <strong>chemoreceptors</strong> (CO₂, pH).</li>
+    <li>Writing that the Bohr shift moves the curve to the <strong>left</strong>.</li>
+    <li>Forgetting <strong>units</strong>: ml per beat and litres per minute.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the path of an impulse through the heart?</li>
+    <li>Can you explain neural, hormonal and intrinsic control?</li>
+    <li>Can you link venous return, Starling's law and stroke volume?</li>
+    <li>Can you explain the vascular shunt and the Bohr shift?</li>
+</ul>
+
+</div>
+</body>
+</html>

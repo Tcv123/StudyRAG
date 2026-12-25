@@ -1,0 +1,931 @@
+deck: Physical Education|OCR|alevel
+# OCR A-level Physical Education (H555).
+# Made by scripts/build-course.js from scripts/courses/physical-education-ocr-alevel/.
+
+## 1.1
+What are the agonists at the hip? ~~ Flexion: iliopsoas. Extension: gluteus maximus, hamstrings. Abduction: gluteus medius. Adduction: adductors.
+What are the agonists at the shoulder? ~~ Flexion: anterior deltoid. Extension: latissimus dorsi. Abduction: middle deltoid. Horizontal flexion: pectoralis major.
+What are the agonists at the ankle? ~~ Dorsiflexion: tibialis anterior. Plantar flexion: gastrocnemius, soleus.
+How do you decide between concentric and eccentric? ~~ Is the muscle getting shorter (concentric) or longer (eccentric) while it's under tension?
+What do you name in a movement analysis? ~~ Joint type, articulating bones, movement, agonist, antagonist, contraction, plane and axis.
+What does the stretch-shortening cycle do? ~~ An eccentric stretch stores elastic energy and strengthens the following concentric contraction.
+Which movements belong to which plane? ~~ Sagittal: flexion, extension. Frontal: abduction, adduction. Transverse: rotation, horizontal flexion and extension.
+Why is a muscle such as the rectus femoris special? ~~ It crosses two joints: it flexes the hip and extends the knee.
+What is meant by an eccentric contraction? ~~ A muscle lengthens under tension. It usually controls a movement against gravity.
+What is meant by a concentric contraction? ~~ A muscle shortens under tension. It causes movement, usually against gravity.
+What is meant by an isometric contraction? ~~ A muscle contracts under tension without changing its length. There's no visible movement at the joint.
+Which type of synovial joint is the hip? ~~ Ball and socket.
+Which type of synovial joint is the elbow? ~~ Hinge.
+Which bones articulate at the knee? ~~ Femur and tibia.
+Which bones articulate at the shoulder? ~~ Humerus and scapula.
+Which movement decreases the angle at a joint? ~~ Flexion.
+Which movement takes a limb away from the midline? ~~ Abduction.
+What is an "agonist"? ~~ The muscle that causes the movement.
+What is an "antagonist"? ~~ The muscle that works in opposition to the agonist.
+What is a "fixator"? ~~ A muscle that stabilises the origin of the agonist.
+Which muscle extends the elbow? ~~ Triceps brachii.
+Which muscle group extends the knee? ~~ Quadriceps.
+Which muscle group flexes the knee? ~~ Hamstrings.
+Which muscle causes dorsiflexion? ~~ Tibialis anterior.
+Which muscles cause plantar flexion? ~~ Gastrocnemius and soleus.
+Which muscle extends the hip? ~~ Gluteus maximus.
+Which muscle abducts the shoulder? ~~ Middle deltoid.
+Which plane divides the body into left and right? ~~ Sagittal.
+Which muscles act at the hip and knee as a sprinter drives off the blocks? ~~ Gluteus maximus and quadriceps.
+Which contraction holds a gymnast in a crucifix on the rings? ~~ Isometric.
+
+## 1.2
+How do type I, IIa and IIx fibres compare? ~~ I: slow, aerobic, resists fatigue. IIa: fast, both systems. IIx: fastest, anaerobic, tires quickly.
+What are the steps of the sliding filament theory? ~~ Calcium binds to troponin, tropomyosin moves, myosin binds to actin, power stroke, ATP lets go.
+What are the two ways to increase muscle force? ~~ Spatial summation (more units) and wave summation (more frequent impulses).
+What do muscle spindles and Golgi tendon organs do? ~~ Spindles detect stretch and cause contraction; Golgi tendon organs detect tension and cause relaxation.
+What are the steps of PNF? ~~ Stretch, isometric push for 6 to 10 s, relax, stretch further, repeat.
+What happens at the neuromuscular junction? ~~ The impulse releases acetylcholine, which crosses the cleft and starts an action potential in the fibre.
+Which neural adaptations follow strength training? ~~ More motor units, faster firing, better synchronisation, less inhibition.
+How do fibre types adapt to endurance training? ~~ More mitochondria, capillaries, myoglobin; IIx move towards IIa.
+What is a "motor unit"? ~~ One motor neuron and all the fibres it supplies.
+What does the "all-or-none law" state? ~~ All fibres of a motor unit contract fully or not at all.
+Which fibre type is slow oxidative? ~~ Type I.
+Which fibre type is fast glycolytic? ~~ Type IIx.
+Which fibre type is fast oxidative glycolytic? ~~ Type IIa.
+Which event depends most on type I fibres? ~~ Marathon.
+Which event depends most on type IIx fibres? ~~ 100 m sprint.
+What is the gap between a neuron and a muscle fibre called? ~~ Synaptic cleft.
+Which chemical carries the impulse across to the muscle fibre? ~~ Acetylcholine.
+What is a "sarcomere"? ~~ The smallest contractile unit of a muscle fibre.
+Which protein forms the thick filament? ~~ Myosin.
+Which protein forms the thin filament? ~~ Actin.
+Which ion is released to start a contraction? ~~ Calcium.
+What is an "action potential"? ~~ An electrical impulse along a neuron or fibre.
+What do muscle spindles detect? ~~ Changes in muscle length and the speed of stretch.
+What do Golgi tendon organs detect? ~~ Tension in the muscle.
+What does "PNF" stand for? ~~ Proprioceptive neuromuscular facilitation.
+Which fibres have the most mitochondria? ~~ Type I.
+Which fibres contract with the most force? ~~ Type IIx.
+Which property is typical of type I fibres? ~~ High resistance to fatigue.
+What is "wave summation"? ~~ Repeated impulses arrive before the fibre can relax, so force adds up.
+What is a "tetanic contraction"? ~~ A smooth, sustained maximal contraction.
+
+## 1.3
+What happens at the SA node, AV node, bundle of His and Purkinje fibres? ~~ Impulse starts, delay of about 0.1 s, down the septum, ventricles contract.
+How do the sympathetic and parasympathetic systems affect heart rate? ~~ Sympathetic: faster. Parasympathetic (vagus nerve): slower.
+What are the three kinds of receptor that regulate heart rate? ~~ Chemoreceptors (CO₂, pH), baroreceptors (pressure), proprioceptors (movement).
+How do heart rate, stroke volume and cardiac output change with training at rest? ~~ Heart rate falls, stroke volume rises, cardiac output stays about the same.
+What is Starling's law? ~~ More venous return stretches the ventricle, so it contracts harder and stroke volume rises.
+What is the Bohr shift? ~~ More CO₂, heat and acidity move the dissociation curve to the right, so more oxygen is released.
+What causes cardiovascular drift? ~~ Sweating lowers plasma volume, venous return and stroke volume; heart rate rises to compensate.
+How does the vascular shunt work? ~~ Vasodilation and open sphincters at the muscles, vasoconstriction and closed sphincters elsewhere.
+What is meant by cardiac output? ~~ The volume of blood ejected by one ventricle per minute. It equals heart rate × stroke volume.
+What is meant by the arteriovenous oxygen difference? ~~ The difference in oxygen content between arterial and venous blood. It shows how much oxygen the tissues have extracted.
+Which node starts each heartbeat? ~~ Sinoatrial node.
+What is "stroke volume"? ~~ The volume of blood ejected by one ventricle per beat.
+How is cardiac output worked out? ~~ Heart rate × stroke volume.
+What is "bradycardia"? ~~ A resting heart rate below 60 beats per minute.
+What happens during ventricular systole? ~~ The ventricles contract and eject blood.
+Why does the AV node delay the impulse? ~~ So that the atria can empty before the ventricles contract.
+What is the "vascular shunt"? ~~ Redistribution of blood to the working muscles.
+What happens to arterioles that lead to working muscles? ~~ They vasodilate.
+What do chemoreceptors detect? ~~ Changes in carbon dioxide, oxygen and pH.
+What do baroreceptors detect? ~~ Changes in blood pressure.
+What do proprioceptors detect? ~~ Movement in muscles, tendons and joints.
+Which nerve lowers heart rate? ~~ The vagus nerve.
+What does "venous return" mean? ~~ The flow of blood back to the right atrium.
+Which protein carries most of the oxygen in the blood? ~~ Haemoglobin.
+What stores oxygen in muscle cells? ~~ Myoglobin.
+Which effect causes heart rate to rise before exercise begins? ~~ Release of adrenaline.
+What does Starling's law state? ~~ The more the heart fills, the harder it contracts.
+What does the a-VO₂ diff compare? ~~ Oxygen content of arterial and venous blood.
+What is a normal resting blood pressure for an adult? ~~ About 120/80 mmHg.
+Which disease is caused by fatty deposits in coronary arteries? ~~ Coronary heart disease.
+
+## 1.4
+How do the main lung volumes change in exercise? ~~ TV rises, IRV falls, ERV falls slightly, RV stays about the same.
+What are the receptors in the control of breathing? ~~ Proprioceptors (movement), chemoreceptors (CO₂, pH), stretch receptors in the lungs, baroreceptors.
+Which muscles work in forced breathing? ~~ In: diaphragm, external intercostals, sternocleidomastoid, scalenes, pectoralis minor. Out: internal intercostals, abdominals.
+How does gas exchange at the muscles work? ~~ O₂ diffuses from blood (high pO₂) to muscle (low pO₂); CO₂ goes the other way.
+How does smoking affect gas exchange? ~~ Carbon monoxide blocks haemoglobin, mucus narrows airways, alveoli are damaged.
+What is a typical minute ventilation at rest and at maximum? ~~ Rest: about 6 litres. Maximum: 120 to 180 litres or more in trained athletes.
+Why isn't the lung usually the limit of VO₂ max? ~~ Arterial blood is already about 97% saturated in healthy people at sea level.
+How does breathing slow down after exercise? ~~ Proprioceptors stop, CO₂ falls, and parasympathetic activity rises.
+What is meant by minute ventilation? ~~ The volume of air breathed in or out per minute. It equals breathing frequency × tidal volume.
+What is "tidal volume"? ~~ The volume of air breathed in or out per breath.
+How is minute ventilation worked out? ~~ Breathing frequency × tidal volume.
+What is "residual volume"? ~~ Air left in the lungs after a maximal breath out.
+What is "vital capacity"? ~~ The most air that can be breathed out after a maximal breath in.
+Which muscle contracts in quiet breathing in? ~~ The diaphragm.
+What does the diaphragm do when it contracts? ~~ It flattens.
+Where does gas exchange take place in the lungs? ~~ At the alveoli.
+What is "diffusion"? ~~ Movement of a gas from high to low partial pressure.
+What is "partial pressure"? ~~ The pressure exerted by one gas in a mixture.
+Which gas moves from the blood into the alveoli? ~~ Carbon dioxide.
+Which part of the brain contains the respiratory control centre? ~~ The medulla oblongata.
+Which nerve goes to the diaphragm? ~~ The phrenic nerve.
+Which chemical change is the strongest stimulus to breathe more? ~~ A rise in carbon dioxide.
+What happens to tidal volume in exercise? ~~ It rises.
+What happens to residual volume in exercise? ~~ It hardly changes.
+What does smoking do to the cilia in the airways? ~~ It damages them.
+Which gas in smoke binds to haemoglobin more easily than oxygen does? ~~ Carbon monoxide.
+Which feature of alveoli helps gas exchange? ~~ Walls that are one cell thick.
+What does "inspiratory reserve volume" mean? ~~ Extra air that can be breathed in after a normal breath in.
+What is a typical minute ventilation at rest? ~~ About 6 litres.
+Which extra muscles help forced breathing in? ~~ Sternocleidomastoid and pectoralis minor.
+
+## 1.5
+How do the three systems compare in time and fuel? ~~ ATP-PC: to 10 s, PC. Glycolytic: 10 s to about 2 to 3 min, glycogen. Aerobic: longer, glycogen and fat.
+How do the three systems compare in yield? ~~ PC 1:1; glycolytic 2 ATP per glucose; aerobic up to 38 ATP per glucose, more from fat.
+What are the stages of aerobic respiration, their sites and yields? ~~ Glycolysis: sarcoplasm, 2. Krebs cycle: matrix, 2. Electron transport chain: cristae, 34.
+Why does H⁺ cause fatigue? ~~ It lowers pH, inhibits enzymes such as PFK and disturbs calcium binding.
+How does training shift the lactate threshold? ~~ More mitochondria and capillaries: OBLA is reached at a higher percentage of VO₂ max.
+What does the RER tell you? ~~ CO₂ produced ÷ O₂ used: 0.7 fat, 1.0 carbohydrate, over 1.0 anaerobic work.
+How much PC is restored after 30 s and 3 min? ~~ About 50% after 30 s and nearly 100% after 3 min.
+What factors affect VO₂ max? ~~ Genes, training, age, sex, body composition, altitude, lifestyle.
+What is meant by the lactate threshold? ~~ The intensity at which lactate begins to build up in the blood. Production is then faster than removal.
+What is meant by the respiratory exchange ratio? ~~ Carbon dioxide produced divided by oxygen consumed. It shows which fuel is being used.
+What is the only direct source of energy for muscle contraction? ~~ ATP.
+What is ATP broken down into to release energy? ~~ ADP and phosphate.
+Which enzyme breaks down ATP? ~~ ATPase.
+What is the fuel of the ATP-PC system? ~~ Phosphocreatine.
+What is the fuel of the anaerobic glycolytic system? ~~ Glycogen or glucose.
+Where does anaerobic glycolysis take place? ~~ In the sarcoplasm of the muscle cell.
+Where do the Krebs cycle and electron transport chain take place? ~~ In the mitochondria.
+How many ATP does one molecule of PC resynthesise? ~~ 1.
+How many ATP does anaerobic glycolysis yield from one glucose? ~~ 2.
+What is the approximate total yield of ATP from one glucose in the aerobic system? ~~ 38.
+What are the by-products of the aerobic system? ~~ Carbon dioxide and water.
+What is formed from pyruvate if there's too little oxygen? ~~ Lactic acid.
+What does the "energy continuum" show? ~~ How the energy systems share the work at different intensity and duration.
+Which system is dominant in a marathon? ~~ Aerobic.
+Which system is dominant in a 400 m race? ~~ Anaerobic glycolytic.
+Which system is dominant in a shot put? ~~ ATP-PC.
+What is "beta oxidation"? ~~ The breakdown of fatty acids into acetyl units.
+What does "VO₂ max" mean? ~~ The maximum volume of oxygen that can be taken up and used per minute.
+Which fuel yields the most ATP per molecule? ~~ Fatty acids.
+Which enzyme controls the ATP-PC system? ~~ Creatine kinase.
+
+## 1.6
+What are the two components of EPOC? ~~ Fast (alactacid): O₂ stores, ATP, PC; 2 to 3 min. Slow (lactacid): lactate, breathing, temperature; up to hours.
+What are the causes of fatigue by duration? ~~ Seconds: PC. Minutes: H⁺. Hours: glycogen, dehydration, heat, electrolytes.
+What happens to lactate after exercise? ~~ Oxidised to CO₂ and water, turned into glucose or glycogen (Cori cycle), a little into protein.
+How does altitude affect the body at once and after weeks? ~~ At once: higher heart rate and breathing, lower VO₂ max. Weeks: more EPO, red blood cells, haemoglobin.
+What are the drawbacks of altitude training? ~~ Lower intensity, sickness, cost, poor sleep; benefits fade in a few weeks.
+How does heat reduce endurance? ~~ Dehydration, cardiovascular drift, blood to the skin, high core temperature.
+What are the "windows" for recovery? ~~ About 2 hours for carbohydrate and protein; up to 48 hours for full glycogen stores.
+What is the difference between fatigue from lactate and DOMS? ~~ Lactate is gone after about an hour; DOMS comes from micro-tears 1 to 3 days later.
+What is meant by the Cori cycle? ~~ Lactate travels in the blood to the liver. There, it's turned into glucose, which can go back to the muscle.
+What does "EPOC" stand for? ~~ Excess post-exercise oxygen consumption.
+What is the "oxygen deficit"? ~~ The shortfall of oxygen at the start of exercise.
+Which component of EPOC comes first? ~~ The fast (alactacid) component.
+What is restored in the fast component of EPOC? ~~ ATP, PC and oxygen in myoglobin.
+What happens to lactate in the slow component? ~~ It's oxidised or turned into glucose.
+How long does the fast component last? ~~ About 2 to 3 minutes.
+What does "DOMS" stand for? ~~ Delayed onset of muscle soreness.
+What causes DOMS? ~~ Small tears in muscle fibres.
+When is DOMS usually worst? ~~ 24 to 72 hours after exercise.
+What happens to the partial pressure of oxygen at altitude? ~~ It falls.
+Which hormone is released at altitude to raise red blood cell production? ~~ Erythropoietin.
+What is "acclimatisation"? ~~ Gradual adaptation to an environment.
+What is the main way for the body to lose heat in exercise? ~~ Evaporation of sweat.
+What is "hyperthermia"? ~~ A core body temperature that's too high.
+Which weather makes sweating least effective? ~~ Hot and humid.
+What is a normal core body temperature? ~~ About 37 °C.
+What should be eaten in the first two hours after hard exercise? ~~ Carbohydrate and some protein.
+Which activity helps to remove lactate? ~~ Light exercise.
+What is fatigue caused by in a marathon above all? ~~ Low glycogen and dehydration.
+Which nutrient stores need up to 48 hours to refill? ~~ Muscle glycogen.
+Which chemical process is the main user of oxygen in the fast component of EPOC? ~~ Resynthesis of ATP and PC.
+
+## 2.1
+What are the main nutrients and their jobs? ~~ Carbohydrate: fuel for intensity. Fat: long, easy work, hormones. Protein: repair. Vitamins, minerals, fibre, water: regulation.
+Which legal supplements suit which event? ~~ Creatine: power. Bicarbonate: 1 to 7 min. Caffeine: alertness and endurance. Glycogen loading: over 90 min. Nitrate: endurance.
+What should an athlete eat before, during and after? ~~ Before: carbohydrate 3 to 4 h. During: 30 to 60 g/h over an hour. After: carbohydrate + 20 to 25 g protein.
+What do iron, calcium and sodium do? ~~ Iron: haemoglobin. Calcium: bones, contraction. Sodium: fluid balance, nerves.
+What do vitamins C, D, B-complex and B12 do? ~~ C: skin, tendons, immunity. D: calcium uptake. B-complex: energy release. B12: red blood cells, nerves.
+What are the drawbacks of creatine? ~~ Water retention, cramps, stomach upset, little use in endurance events.
+What does each gram supply? ~~ Carbohydrate 4 kcal, protein 4 kcal, fat 9 kcal.
+What are the signs that a supplement study is reliable? ~~ Control or placebo group, enough athletes, blind testing, repeated results.
+What is meant by basal metabolic rate? ~~ The energy that the body needs at rest. For functions such as breathing, heartbeat and temperature.
+What is meant by dehydration? ~~ A loss of more fluid than is taken in. It lowers plasma volume and performance.
+Which nutrient is the main fuel for high-intensity exercise? ~~ Carbohydrate.
+Which nutrient is mainly needed for growth and repair? ~~ Protein.
+Which nutrient yields the most energy per gram? ~~ Fat.
+Which mineral is needed for haemoglobin? ~~ Iron.
+Which mineral is needed for bones and muscle contraction? ~~ Calcium.
+Which vitamin helps the body to absorb calcium? ~~ Vitamin D.
+What does "energy balance" mean? ~~ Energy intake equals energy expenditure.
+What is "glycogen loading"? ~~ Raising glycogen stores before an endurance event.
+What is "creatine" taken for? ~~ To raise PC stores for explosive work.
+What does caffeine mainly do? ~~ It stimulates the nervous system.
+What does sodium bicarbonate do? ~~ It buffers hydrogen ions.
+Which drink has a similar concentration to blood? ~~ Isotonic.
+What is the effect of 2% loss of body mass through sweat? ~~ Endurance performance falls.
+Which food is rich in complex carbohydrates? ~~ Wholegrain pasta.
+Which fat should be limited most in the diet? ~~ Trans fat.
+What does fibre support? ~~ Digestion.
+What is an "ergogenic aid"? ~~ Something that's used to improve performance.
+What does "BMR" stand for? ~~ Basal metabolic rate.
+Which illness can follow a lack of iron? ~~ Anaemia.
+Which meal fits best 3 to 4 hours before a match? ~~ Pasta with tomato sauce and a little chicken.
+
+## 2.2
+What are the principles of training? ~~ Specificity, progression, overload, reversibility, recovery, variance, moderation.
+What is the Karvonen formula? ~~ Target HR = resting HR + % × (maximum HR − resting HR).
+Which test fits which component? ~~ Gas analysis, multi-stage, Cooper: aerobic. Wingate, RAST: anaerobic. 1RM, grip: strength. Sit and reach, goniometer: flexibility.
+How do load and repetitions match aims? ~~ Maximum strength 85% +, 1 to 5. Muscle growth 70 to 80%, 8 to 12. Endurance 50 to 60%, 15 to 20.
+What happens in each phase of the year? ~~ Preparation: base, then specific. Competition: maintain, sharpen, peak. Transition: active rest.
+How does a taper work? ~~ Volume down by about 40 to 60%, intensity kept, 1 to 3 weeks.
+What is the difference between validity and reliability? ~~ Validity: measures the right thing. Reliability: gives the same result again.
+How can intensity be measured? ~~ Heart rate, RPE (Borg), % of 1RM, % of VO₂ max, lactate, watts.
+What is meant by periodisation? ~~ Dividing training into planned blocks with specific aims. So that the athlete peaks at the right time and avoids overtraining.
+What is meant by specificity? ~~ Training must match the demands of the sport and the athlete. For example the muscles, energy system and movement.
+What does the "S" in SPORR stand for? ~~ Specificity.
+What does "progressive overload" mean? ~~ Gradually raising the demands.
+What is "reversibility"? ~~ Fitness is lost without training.
+What does FITT stand for? ~~ Frequency, intensity, time, type.
+What does the multi-stage fitness test estimate? ~~ VO₂ max.
+What does the Wingate test measure? ~~ Anaerobic power.
+What does the sit and reach test measure? ~~ Flexibility of the lower back and hamstrings.
+What does "1RM" mean? ~~ The greatest load that can be lifted once.
+What is a "macrocycle"? ~~ A long training period, often a year.
+What is a "microcycle"? ~~ A short period, often a week.
+What is a "mesocycle"? ~~ A block of about 4 to 12 weeks.
+What does "tapering" mean? ~~ Reducing training volume before a competition.
+What does the Borg scale record? ~~ How hard the exercise feels.
+What does "reliability" of a test mean? ~~ It gives consistent results.
+What does "validity" of a test mean? ~~ It measures what it's supposed to measure.
+Which data are quantitative? ~~ A sprint time of 11.4 seconds.
+Which device measures the angle at a joint? ~~ Goniometer.
+What does a hand grip dynamometer measure? ~~ Static strength.
+What is the main aim of the transition phase? ~~ Recovery with light activity.
+What load suits training for maximum strength? ~~ 85 to 95% of 1RM, 1 to 5 repetitions.
+
+## 2.3
+Which method fits which aim? ~~ Continuous, fartlek: aerobic. HIIT: aerobic + anaerobic. Weights: strength. Plyometrics: power. PNF, static: flexibility. SAQ: speed.
+What are the aerobic adaptations? ~~ Bigger stroke volume, more plasma and red cells, capillaries, myoglobin, mitochondria, enzymes, stronger breathing muscles.
+What are the adaptations to strength training? ~~ More motor units, faster recruitment, type II hypertrophy, PC stores, stronger tendons and bones.
+What are the types of strength? ~~ Maximum, explosive, strength endurance, static and dynamic.
+What are the types of stretching? ~~ Static (active, passive), ballistic, dynamic, PNF.
+How is PNF done? ~~ Stretch, isometric contraction 6 to 10 s, relax, stretch further.
+What do plyometrics need? ~~ A strength base, warm-up, good surface, few repetitions, full rest.
+Why is HIIT popular? ~~ Big gains in VO₂ max and buffering in little time; but tiring, and it needs motivation.
+What is meant by muscular hypertrophy? ~~ An increase in the size of muscle fibres. It follows strength training with enough load.
+What is meant by HIIT? ~~ Short periods of work at high intensity. Separated by periods of rest or light activity.
+What is meant by fartlek? ~~ "Speed play": continuous running with changes in speed and terrain. It trains aerobic and anaerobic systems.
+What is meant by dynamic stretching? ~~ Controlled movements through the full range of a joint. Mostly used in a warm-up.
+What is "continuous training"? ~~ Steady exercise without rests.
+What is "fartlek training"? ~~ Running with changes of speed and terrain.
+What is "interval training"? ~~ Periods of work alternating with rest.
+What is "plyometric training"? ~~ Explosive jumps and bounds.
+What does PNF stand for? ~~ Proprioceptive neuromuscular facilitation.
+Which method is best for maximum strength? ~~ Weight training with heavy loads.
+Which method is best for aerobic endurance? ~~ Continuous training.
+What is "static stretching"? ~~ Holding a stretch for some time.
+What is "ballistic stretching"? ~~ Using bouncing movements to stretch.
+What is "maximum strength"? ~~ The greatest force in one voluntary contraction.
+What is "strength endurance"? ~~ The ability to repeat contractions without tiring.
+What is "hypertrophy"? ~~ Growth in the size of muscle fibres.
+Which adaptation of the heart follows endurance training? ~~ Hypertrophy with a higher stroke volume.
+Which type of training is a series of stations? ~~ Circuit training.
+What does HIIT stand for? ~~ High-intensity interval training.
+What is a safety rule for weight training? ~~ Learn technique before raising the load.
+Which adaptation helps oxygen to reach the muscle? ~~ More capillaries.
+What is "active stretching"? ~~ Holding a position with one's own muscles.
+
+## 2.4
+What are examples of acute and chronic injuries? ~~ Acute: fracture, dislocation, strain, sprain, concussion. Chronic: tendonitis, stress fracture, shin splints, tennis elbow.
+What does SALTAPS stand for? ~~ Stop, Ask, Look, Touch, Active, Passive, Strength.
+What does PRICE stand for? ~~ Protection, Rest, Ice, Compression, Elevation.
+How does POLICE differ from PRICE? ~~ Rest is replaced by Optimal Loading.
+How are strain and sprain different? ~~ sTrain: muscle or Tendon. Sprain: ligament.
+What are the steps of rehab? ~~ Protect, move, strengthen, run, sport-specific drills, return after tests.
+What does a hyperbaric chamber do? ~~ Raises pressure and oxygen, so more O₂ dissolves in plasma for healing; costly, limited evidence.
+What do you do after a suspected concussion? ~~ Remove at once, no return that day, medical check, step-by-step return.
+What is meant by a chronic injury? ~~ An injury that develops slowly through repeated load. For example Achilles tendonitis or a stress fracture.
+What is meant by an extrinsic risk factor? ~~ A risk from outside the body. For example poor equipment, surface or weather.
+What is meant by an acute injury? ~~ A sudden injury caused by a single event. For example a fracture or dislocation.
+What is meant by an intrinsic risk factor? ~~ A risk from within the athlete. For example age, a previous injury or muscle imbalance.
+What is meant by proprioceptive training? ~~ Balance and control exercises, for example on a wobble board. They restore the sense of joint position.
+What is an "acute" injury? ~~ One that happens suddenly.
+What is a "chronic" injury? ~~ One that develops through overuse.
+What is a "sprain"? ~~ Damage to a ligament.
+What is a "strain"? ~~ Damage to a muscle or tendon.
+What is a "dislocation"? ~~ Bones are forced out of position at a joint.
+What does the "R" in PRICE stand for? ~~ Rest.
+What does the "C" in PRICE stand for? ~~ Compression.
+What should you do first if a player has a suspected concussion? ~~ Take the player off the field.
+What does SALTAPS begin with? ~~ Stop.
+Which is an intrinsic risk factor? ~~ Previous injury.
+Which is an extrinsic risk factor? ~~ Poor equipment.
+What is another name for tennis elbow? ~~ Lateral epicondylitis.
+What is the purpose of taping a joint? ~~ To support it and limit movement.
+What does ice do to blood vessels at first? ~~ It narrows them.
+Which treatment uses exercise in water? ~~ Hydrotherapy.
+Which treatment uses cold? ~~ Cryotherapy.
+What does "proprioception" mean? ~~ Awareness of the position of the body and joints.
+
+## 3.1
+What are Newton's three laws in short? ~~ 1: inertia. 2: F = ma. 3: action = reaction.
+What do 1-2-3 and F-L-E mean? ~~ The part in the middle: 1st class Fulcrum, 2nd Load, 3rd Effort.
+What makes a body stable? ~~ Low centre of mass, wide base, line of gravity in the middle, great mass.
+What is the formula for momentum? ~~ Momentum = mass × velocity (kg m/s).
+How do you show forces in a free body diagram? ~~ Arrows from the point of action; length = size: weight, reaction, friction, air resistance.
+How do you know the net force from a diagram? ~~ R > W: accelerates up. R = W: no vertical change. Friction > air resistance: speeds up.
+What is the advantage of each lever? ~~ 2nd class: force (mechanical advantage). 3rd class: speed and range.
+How does action differ from net force? ~~ Action and reaction act on different bodies; net force is the sum on one body.
+What is meant by Newton's second law? ~~ The acceleration of a body is proportional to the force and inversely proportional to its mass. F = ma.
+What is meant by Newton's first law? ~~ A body stays at rest or moves at constant velocity. Unless an external force acts on it.
+What is meant by Newton's third law? ~~ For every action force, there's an equal and opposite reaction force. The two forces act on different bodies.
+What is meant by mechanical advantage? ~~ The ability of a lever to move a large load with a small effort. Effort arm divided by load arm.
+What does Newton's first law describe? ~~ Inertia.
+What does Newton's second law state? ~~ Force equals mass times acceleration.
+What does Newton's third law state? ~~ Every action has an equal and opposite reaction.
+What is "momentum"? ~~ Mass times velocity.
+What is the unit of force? ~~ Newton.
+What is the unit of momentum? ~~ kg m/s.
+What is a person's weight if the mass is 60 kg? (g = 10 m/s²) ~~ 600 N.
+What is the "centre of mass"? ~~ The point at which body mass is balanced in all directions.
+Which position is most stable? ~~ Low and wide.
+What are the three parts of a lever? ~~ Fulcrum, load, effort.
+What is the fulcrum of a lever in the body? ~~ The joint.
+What supplies the effort in a body lever? ~~ The muscle.
+Which class of lever is found at the elbow in a biceps curl? ~~ Third.
+Which class of lever is found at the ankle when standing on tiptoe? ~~ Second.
+Which part is in the middle in a first-class lever? ~~ Fulcrum.
+Which part is in the middle in a third-class lever? ~~ Effort.
+Which force acts against motion between two surfaces in contact? ~~ Friction.
+What is the "line of gravity"? ~~ A vertical line down from the centre of mass.
+
+## 3.2
+What is the difference between scalars and vectors? ~~ Scalars: size only (distance, speed, mass). Vectors: size + direction (displacement, velocity, force).
+What do gradient and area show? ~~ Distance–time: gradient = speed. Velocity–time: gradient = acceleration, area = displacement.
+What are the angular terms? ~~ Angular displacement (rad), angular velocity (rad/s), angular acceleration (rad/s²).
+What is conserved in the air? ~~ Angular momentum = moment of inertia × angular velocity.
+How do you spin faster? ~~ Bring mass close to the axis: smaller moment of inertia, higher angular velocity.
+How do you change degrees into radians? ~~ Degrees ÷ 57.3 (180° = 3.14 rad).
+How does angular speed become linear speed? ~~ Linear speed = angular velocity × radius: long arms and rackets.
+What creates rotation? ~~ An eccentric force: one that acts outside the centre of mass.
+What is meant by velocity? ~~ The rate of change of displacement. It's a vector, measured in m/s.
+What is meant by acceleration? ~~ The rate of change of velocity. Measured in m/s².
+What is meant by an eccentric force? ~~ A force that acts outside the centre of mass. It causes rotation.
+Which quantity is a vector? ~~ Velocity.
+Which quantity is a scalar? ~~ Speed.
+What is "displacement"? ~~ The straight-line distance from start to finish with direction.
+What is the displacement after one lap of a 400 m track? ~~ 0 m.
+What is the formula for speed? ~~ Distance ÷ time.
+What is the unit of acceleration? ~~ m/s².
+What does the gradient of a distance–time graph show? ~~ Speed.
+What does the gradient of a velocity–time graph show? ~~ Acceleration.
+What does a horizontal line in a velocity–time graph show? ~~ Constant velocity.
+What causes linear motion? ~~ A force through the centre of mass.
+What causes angular motion? ~~ An eccentric force that acts outside the centre of mass.
+What is "moment of inertia"? ~~ The resistance of a body to rotation.
+What happens to the rate of spin if a skater pulls the arms in? ~~ It increases.
+What is conserved in flight, if air resistance is ignored? ~~ Angular momentum.
+What is the unit of angular velocity? ~~ rad/s.
+Which position has the smallest moment of inertia in a somersault? ~~ Tucked.
+How many radians are there in a full turn? ~~ About 6.28.
+What is the formula for angular momentum? ~~ Moment of inertia × angular velocity.
+What does a negative acceleration mean? ~~ The body slows down in the positive direction.
+
+## 3.3
+What is the order of importance for range? ~~ Speed of release first, then angle, then height.
+What angle suits which event? ~~ Shot 37 to 42°, discus 30 to 37°, long jump 18 to 25°, ideal without height difference 45°.
+How do parabolic and non-parabolic paths differ? ~~ Weight dominant: parabola (shot). Air resistance dominant: steep drop (shuttle).
+What does drag depend on? ~~ Velocity (squared), frontal area, shape, surface, fluid density.
+What is Bernoulli's principle? ~~ Where fluid flows faster, pressure is lower.
+Where is lift used and where downforce? ~~ Lift: discus, javelin, ski jump. Downforce: F1, sprint cycling, speed skiing.
+How can athletes reduce drag? ~~ Tuck, streamlined helmet, smooth suit, slipstream, shaved skin, long glide.
+What are the horizontal and vertical components? ~~ Horizontal = v × cos angle; vertical = v × sin angle.
+What is meant by lift? ~~ A force at right angles to the direction of flow. It can keep a body in the air for longer.
+What is meant by release velocity? ~~ The speed and direction of a projectile at the moment it leaves the hand, foot or ground. It has a horizontal and a vertical part.
+What is a "projectile"? ~~ A body in the air after it's released or takes off.
+Which three factors decide the range of a projectile? ~~ Speed, angle and height of release.
+Which angle gives the greatest range if release and landing height are equal? ~~ 45°.
+Which forces act on a projectile in flight? ~~ Weight and air resistance.
+What shape is the flight path of a shot? ~~ Almost a parabola.
+Which object has a very non-parabolic flight path? ~~ A shuttlecock.
+What is "drag"? ~~ A force that acts against motion in air or water.
+Which factor has the greatest effect on drag? ~~ Velocity.
+What does "streamlining" mean? ~~ Shaping a body so that fluid flows smoothly past it.
+What is "drafting" or "slipstreaming"? ~~ Following closely behind another athlete to reduce drag.
+Why do cyclists wear tight suits? ~~ To reduce air resistance.
+Which principle explains lift on a discus? ~~ Bernoulli's principle.
+What does lift do to a javelin? ~~ It keeps it in the air for longer.
+What does downforce improve? ~~ Grip in corners.
+Which body has the greatest air resistance in relation to its weight? ~~ Shuttlecock.
+Why does a shot putter release at an angle below 45°? ~~ The release point is above the landing point.
+What happens to drag when speed doubles? ~~ It becomes about four times as large.
+What is the vertical velocity of a ball at its highest point? ~~ Zero.
+Which position reduces the frontal area of a downhill skier? ~~ Low tuck.
+Which factor is the most important for the distance of a shot put? ~~ Release speed.
+
+## 4.1
+What are the continua for classifying skills? ~~ Open–closed, gross–fine, self–externally paced, discrete–serial–continuous, high–low organisation, simple–complex.
+What are the types of transfer? ~~ Positive, negative, zero, bilateral.
+What are the types of practice by part? ~~ Whole, part, progressive part, whole–part–whole.
+What are the types of practice by time and variety? ~~ Massed, distributed; fixed, varied; mental.
+When is whole practice best? ~~ Fast, simple, highly organised, continuous or cyclic skills.
+When is part practice best? ~~ Complex, dangerous, serial skills with low organisation; beginners.
+What makes mental practice effective? ~~ Correct picture, calm place, right speed, linked with physical practice.
+How do skill and ability differ? ~~ Skill: learned. Ability: inherited, lasting, the base for skills.
+What is meant by an open skill? ~~ A skill that's affected by the environment. Decisions must be made, for example a pass under pressure.
+What is meant by a closed skill? ~~ A skill that isn't affected by the environment. The performer can repeat the same movement, for example a gymnastics vault.
+What is a "skill"? ~~ A learned action with a planned result and little effort.
+What is an "ability"? ~~ An inherited, lasting quality such as reaction speed.
+What is a "continuous" skill? ~~ One without a clear beginning or end, such as cycling.
+What is a "serial" skill? ~~ Several discrete skills linked in order.
+What is "positive transfer"? ~~ One skill helps the learning of another.
+What is "negative transfer"? ~~ One skill hinders another.
+What is "bilateral transfer"? ~~ Learning passes from one side of the body to the other.
+What is "massed practice"? ~~ Practice with little or no rest.
+What is "distributed practice"? ~~ Practice with rest intervals.
+What is "varied practice"? ~~ Practice in changing situations.
+What is "whole practice"? ~~ The skill is practised without being broken down.
+What is "mental practice"? ~~ Going through a skill in the mind without moving.
+Which practice suits a closed skill such as a free throw? ~~ Fixed practice.
+What does "simple" mean on the complexity continuum? ~~ Few decisions are needed.
+Which row describes a badminton serve? ~~ Closed, self-paced, discrete.
+Which skill is high in organisation? ~~ A golf swing.
+Why should highly organised skills be taught as a whole? ~~ The parts can't easily be separated without losing the flow.
+Which practice suits a triple jump or a gymnastic routine? ~~ Progressive part practice.
+What happens in whole–part–whole practice? ~~ The skill is tried, one part is improved, then the skill is done again.
+Why does distributed practice suit beginners? ~~ Rests reduce fatigue and allow feedback.
+
+## 4.2
+What are the features of each stage? ~~ Cognitive: many errors, thinking. Associative: practice, fewer errors. Autonomous: automatic, attention free.
+What guidance suits each stage? ~~ Cognitive: visual, manual. Associative: visual + verbal. Autonomous: verbal, tactical detail.
+What causes plateaus? ~~ Boredom, fatigue, poor goals, lack of ability or fitness, poor coaching, technique at its limit.
+How do you get out of a plateau? ~~ New goals, varied practice, rest, new technique, better feedback, extra fitness.
+What are the types of reinforcement? ~~ Positive: add pleasant. Negative: remove unpleasant. Punishment: weakens a response.
+What are the strengths of insight learning? ~~ Understanding, creativity, adaptation to new situations.
+What makes a model effective? ~~ Correct, high status, similar to the learner, visible, repeated.
+What do critics say about operant conditioning? ~~ Works fast, but little understanding; depends on rewards.
+What is meant by the autonomous stage? ~~ The final stage of learning. Skills are performed automatically, with attention free for tactics.
+What is meant by operant conditioning? ~~ Learning through the consequences of behaviour. Correct responses are strengthened by reinforcement.
+What is meant by insight learning? ~~ Learning by understanding the whole problem. The learner finds a solution by thinking and experience.
+What are the three stages of learning (Fitts and Posner)? ~~ Cognitive, associative, autonomous.
+What is typical of the cognitive stage? ~~ Many mistakes and much thinking.
+What is typical of the autonomous stage? ~~ Skills are performed automatically.
+What is typical of the associative stage? ~~ Practice leads to fewer errors.
+What is a "learning plateau"? ~~ A period without improvement.
+What is "positive reinforcement"? ~~ Giving something pleasant after a correct action.
+What is "negative reinforcement"? ~~ Taking away something unpleasant after a correct action.
+What is "punishment" meant to do? ~~ Weaken an unwanted action.
+Who developed operant conditioning? ~~ Skinner.
+Who developed observational learning? ~~ Bandura.
+What are the four processes in Bandura's model? ~~ Attention, retention, motor reproduction, motivation.
+What does "retention" mean in Bandura's model? ~~ Remembering the demonstration.
+What does "motor reproduction" mean? ~~ Being physically able to copy the skill.
+What helps a learner to pay attention to a demonstration? ~~ A model with high status.
+What is "shaping" of behaviour? ~~ Rewarding steps that come closer to the target.
+What does Gestalt (insight) learning stress? ~~ Understanding the whole problem.
+Which feedback does a beginner need most? ~~ Simple feedback from the coach.
+What can cause a plateau? ~~ Boredom or fatigue.
+Which stage does an international gymnast belong to in a cartwheel? ~~ Autonomous.
+
+## 4.3
+Which guidance fits which stage? ~~ Cognitive: visual, manual, mechanical. Associative: visual + verbal. Autonomous: verbal.
+Which feedback fits which stage? ~~ Cognitive: positive, extrinsic, KR. Associative: more KP. Autonomous: intrinsic, negative, detailed KP.
+How do KR and KP differ? ~~ KR: outcome (in/out, time). KP: quality of the movement.
+What are the pros and cons of visual guidance? ~~ Clear picture, quick; needs a correct model, too much detail may confuse.
+What are the pros and cons of manual and mechanical guidance? ~~ Safe, builds confidence, gives feel; dependence, false feeling, one at a time.
+What makes feedback effective? ~~ Specific, soon, limited, understandable, individual, with a solution.
+Why reduce outside feedback? ~~ So that the performer learns to use intrinsic feedback and can self-correct in competition.
+What is the "sandwich" method? ~~ Positive point, correction with a solution, positive ending.
+What is "visual guidance"? ~~ Showing the learner what to do.
+What is "verbal guidance"? ~~ Telling the learner what to do.
+What is "manual guidance"? ~~ Physical support by the coach.
+What is "mechanical guidance"? ~~ Support by equipment.
+Which guidance is a demonstration? ~~ Visual.
+Which guidance suits beginners most? ~~ Visual.
+What is "intrinsic feedback"? ~~ Information from inside, how the movement feels.
+What is "extrinsic feedback"? ~~ Information from outside, such as the coach.
+What is "knowledge of results"? ~~ Information on the outcome.
+What is "knowledge of performance"? ~~ Information on the quality of the movement.
+Which feedback is "knowledge of results"? ~~ "The ball went in".
+What is "positive feedback"? ~~ Information on what was right.
+What is "negative feedback"? ~~ Information on what was wrong.
+Who gains most from negative feedback? ~~ Experienced performers.
+Which feedback motivates a beginner most? ~~ Positive.
+Which sense do performers use for intrinsic feedback? ~~ Kinaesthesis (feeling of movement).
+What is a risk of too much manual support? ~~ The learner depends on it.
+What is a risk of too much verbal guidance? ~~ Overload.
+What should a demonstration be? ~~ Clear and correct.
+Why can mechanical guidance build confidence? ~~ It makes a dangerous skill safe to try.
+Which is a disadvantage of a float in swimming? ~~ It changes the feel of the full stroke.
+Which guidance suits an elite tennis player who works on tactics? ~~ Verbal, with questions and details.
+
+## 4.4
+How do the three memory stores compare? ~~ Sensory: huge, under 1 s. Short-term: 5 to 9 items, up to 30 s. Long-term: unlimited, for life.
+What are the ways to improve memory? ~~ Chunking, chaining, rehearsal, mental practice, meaning, fun, uniqueness, reward.
+How do reaction, movement and response time differ? ~~ Reaction: stimulus to start. Movement: start to end. Response: both together.
+What factors affect reaction time? ~~ Age, sex, fatigue, number of choices, strength of the signal, experience, drugs.
+What is Hick's law? ~~ More choices, longer reaction time. Attackers vary; defenders limit options.
+How can you use the refractory period? ~~ Feint: a second stimulus while the opponent is still processing the first.
+What are the steps in decision making? ~~ Input, selective attention, comparison with memory, decision, motor programme, feedback.
+What can improve anticipation? ~~ Study of opponents, video, knowledge of cues, experience.
+What is the first step in information processing? ~~ Input from the senses.
+What are the three main stages in processing after input? ~~ Perception, decision, action.
+What is "selective attention"? ~~ Filtering relevant from irrelevant information.
+What is the capacity of short-term memory? ~~ About 5 to 9 items.
+How long does short-term memory hold information without rehearsal? ~~ Up to about 30 seconds.
+What is the capacity of long-term memory? ~~ Practically unlimited.
+What is "reaction time"? ~~ The time from the stimulus to the start of the movement.
+What is "movement time"? ~~ The time from the start to the end of the movement.
+What is "response time"? ~~ Reaction time plus movement time.
+What does Hick's law say? ~~ Reaction time rises with the number of choices.
+What is "chunking"? ~~ Grouping items into larger units.
+What does "rehearsal" help with? ~~ Moving information to long-term memory.
+What is a "motor programme"? ~~ A stored plan of a movement in long-term memory.
+What are "receptors"? ~~ Sense organs that take in information.
+What is a "choice reaction"? ~~ A reaction to one of several stimuli.
+Which start is a simple reaction? ~~ The gun in a 100 m race.
+What is "anticipation"? ~~ Predicting what's going to happen.
+Which age group usually has the fastest reactions? ~~ Young adults.
+Which sense gives information on body position? ~~ Proprioception.
+What does "feedback" do in the information processing model? ~~ It informs the next performance.
+Why does selective attention matter in a noisy stadium? ~~ It keeps short-term memory from being overloaded.
+How can a coach improve selective attention? ~~ Point out key cues and train with distractions.
+
+## 5.1
+What are the approaches to personality? ~~ Trait: born, stable. Social learning: copied. Interactionist: B = f(P × E).
+What are Eysenck's two dimensions? ~~ Extrovert–introvert; neurotic–stable.
+What is Hollander's structure? ~~ Core (stable) → typical responses → role-related behaviour (changes).
+What does the triadic model say? ~~ Attitude = cognitive (beliefs) + affective (feelings) + behavioural (actions).
+How do you change attitudes? ~~ Cognitive dissonance; persuasive communication; role models, success, reward.
+What are the criticisms of trait theory? ~~ Ignores situation and learning; behaviour isn't always predictable.
+What does the interactionist view mean for coaches? ~~ Know the person, look at the situation, adapt the environment.
+Why don't attitudes always lead to action? ~~ Barriers such as time, money, friends, fear; too general attitudes.
+What is meant by personality? ~~ The pattern of characteristics that makes a person unique. It influences thoughts, feelings and behaviour.
+What is meant by the trait approach? ~~ The view that personality is innate and stable. So behaviour can be predicted.
+What is meant by the interactionist approach? ~~ Behaviour is a function of personality and environment. Lewin: B = f(P × E).
+What do trait theories say about personality? ~~ It's innate and stable.
+What does social learning theory say about personality? ~~ It's copied from others.
+What does the interactionist approach say? ~~ Personality and environment both count.
+What is the formula of the interactionist approach? ~~ B = f(P × E).
+What is an "extrovert"? ~~ An outgoing, lively person.
+What is an "introvert"? ~~ A quiet, reserved person.
+What does "neurotic" mean in Eysenck's theory? ~~ Anxious and moody.
+What is a "Type A" person like? ~~ Competitive and impatient.
+What is a "Type B" person like? ~~ Relaxed and patient.
+What is an "attitude"? ~~ A learned way of thinking, feeling and acting.
+What are the three parts of the triadic model? ~~ Cognitive, affective, behavioural.
+What does the "cognitive" part describe? ~~ Beliefs and knowledge.
+What does the "affective" part describe? ~~ Feelings and emotions.
+What does the "behavioural" part describe? ~~ What a person does.
+What is "cognitive dissonance"? ~~ Discomfort caused by conflicting beliefs.
+Who developed the theory of cognitive dissonance? ~~ Festinger.
+What is "persuasive communication"? ~~ Changing attitudes by a message.
+Where do attitudes come from? ~~ Family, friends, media and experience.
+What is a "role model"? ~~ A person whose behaviour others copy.
+
+## 5.2
+What are the theories of arousal in short? ~~ Drive: straight line. Inverted U: medium best. Catastrophe: sudden drop. ZOF: individual range.
+What are the types of anxiety? ~~ Trait (stable) – state (temporary); cognitive (thoughts) – somatic (body).
+What are the ways to measure anxiety? ~~ Questionnaires (SCAT trait, CSAI-2 state), observation, physiological data.
+What are somatic techniques? ~~ Progressive muscular relaxation, breathing control, centring, biofeedback.
+What are cognitive techniques? ~~ Self-talk, thought stopping, imagery, rational thinking, goal setting, mindfulness.
+What factors change the optimum? ~~ Skill (fine or gross), experience, personality, importance of the event.
+What are the signs of flow? ~~ Clear goals, full focus, control, time feels different, effortless, challenge = skill.
+What are the strengths and weaknesses of questionnaires? ~~ Quick, cheap, many people; but dishonest answers, unclear questions, timing.
+What is meant by the zone of optimal functioning? ~~ An individual range of anxiety in which an athlete performs best. It was described by Hanin.
+What is "arousal"? ~~ The level of physical and mental activation.
+What does drive theory say? ~~ Performance rises with arousal.
+What does the inverted U theory say? ~~ Performance is best at a medium level of arousal.
+What does catastrophe theory describe? ~~ A sudden drop in performance after too much arousal.
+What is "somatic anxiety"? ~~ Physical symptoms such as sweating.
+What is "cognitive anxiety"? ~~ Worry and negative thoughts.
+What is "trait anxiety"? ~~ A stable tendency to feel anxious in many situations.
+What is "state anxiety"? ~~ Temporary anxiety in a certain situation.
+Which technique manages somatic anxiety? ~~ Progressive muscular relaxation.
+Which technique manages cognitive anxiety? ~~ Positive self-talk.
+What does "imagery" mean? ~~ Creating pictures of success in the mind.
+What is "peak flow"? ~~ A state in which everything works almost by itself.
+What does SCAT measure? ~~ Trait anxiety in competition.
+What does CSAI-2 measure? ~~ State anxiety in competition.
+What does the "dominant response" mean in drive theory? ~~ The best-learned or most usual action.
+Which skill needs lower arousal? ~~ A golf putt.
+Who can usually cope with higher arousal? ~~ Experts.
+What does "centring" use? ~~ Deep breathing with focus on the body's centre.
+Why does a beginner play worse under high drive? ~~ The dominant response is likely to be wrong.
+Which formula belongs to drive theory? ~~ P = f(H × D).
+What is a weakness of drive theory? ~~ Even experts fail at very high arousal.
+
+## 5.3
+How do aggression and assertion differ? ~~ Aggression: intent to harm, outside the rules. Assertion: forceful, fair, no intent to harm.
+What are hostile and instrumental aggression? ~~ Hostile: harm is the aim (anger). Instrumental: harm is a means to win.
+What are the four theories of aggression? ~~ Instinct (Lorenz), frustration–aggression (Dollard), aggressive cue (Berkowitz), social learning (Bandura).
+How can a player control aggression? ~~ Breathing, counting, self-talk, walking away, imagery.
+How can coaches and officials control it? ~~ Fair models, praise, substitution, clear rules, consistent penalties, bans.
+What does Zajonc's model say? ~~ Others present → arousal → dominant response → expert better, novice worse.
+What are the causes of home advantage? ~~ Crowd, familiarity, less travel, territory, influence on officials.
+What are ways to deal with social inhibition? ~~ Practise with crowds, routines, selective attention, relaxation, lower the importance.
+What is meant by aggression in sport? ~~ Behaviour with the intent to harm another person. It's outside the rules.
+What is "aggression" in sport? ~~ Intent to harm outside the rules.
+What is "assertion"? ~~ Forceful play within the rules without intent to harm.
+What does instinct theory say about aggression? ~~ It's inborn and must be released.
+What is "catharsis"? ~~ The release of built-up aggression.
+What does the frustration–aggression hypothesis say? ~~ Frustration always leads to aggression.
+What blocks a goal in the frustration–aggression hypothesis? ~~ A barrier such as a good opponent.
+What does Bandura say about aggression? ~~ It's learned by watching and copying.
+What does the aggressive cue hypothesis add? ~~ Cues in the situation trigger aggression.
+What is "social facilitation"? ~~ Better performance because others are present.
+What is "social inhibition"? ~~ Worse performance because others are present.
+Who developed the theory of social facilitation? ~~ Zajonc.
+What is an "audience"? ~~ People who watch.
+What are "co-actors"? ~~ People who do the same task at the same time without competing.
+What is "evaluation apprehension"? ~~ Fear of being judged.
+Who described evaluation apprehension? ~~ Cottrell.
+What does "home advantage" mean? ~~ Teams win more often at home.
+What does the "proximity effect" describe? ~~ How close the crowd is to the players.
+Which skill does a crowd most likely improve in an expert? ~~ A sprint.
+Which skill does a crowd most likely harm? ~~ A beginner's tennis serve.
+What's a weakness of instinct theory? ~~ Much aggression is learned and not spontaneous.
+What's a weakness of the frustration–aggression hypothesis? ~~ Not everyone who's frustrated becomes aggressive.
+
+## 5.4
+How do intrinsic and extrinsic motivation differ? ~~ Intrinsic: from within (fun, pride). Extrinsic: from outside; tangible (medal) or intangible (praise).
+What is achievement motivation in one line? ~~ Personality (NACH or NAF) + situation (chance and value of success).
+What is typical of NACH and NAF? ~~ NACH: challenge, feedback, persistence. NAF: avoids risk, gives up, protects self-esteem.
+What types of goals are there? ~~ Outcome (result), performance (own standard), process (technique).
+What are the task and ego orientations? ~~ Task: improve. Ego: be better than others.
+What does SMART mean? ~~ Specific, measurable, agreed or achievable, realistic, time-bound.
+What are the dangers of rewards? ~~ Pressure, control, loss of joy, cheating; effect ends with the reward.
+How does a coach develop NACH? ~~ Success, praise for effort, suitable challenges, changeable causes for failure, process goals.
+What is meant by the need to avoid failure? ~~ A personality tendency to protect self-esteem. By avoiding challenges and evaluation.
+What is "motivation"? ~~ The drive to act and keep going.
+What is "intrinsic motivation"? ~~ Drive from within, such as fun or pride.
+What is "extrinsic motivation"? ~~ Drive from outside, such as rewards.
+What does NACH mean? ~~ Need to achieve.
+What does NAF mean? ~~ Need to avoid failure.
+Which behaviour is typical of a person with a high need to achieve? ~~ Looks for challenges.
+Which behaviour is typical of a person with a need to avoid failure? ~~ Avoids challenges.
+What is an "outcome goal"? ~~ To win or reach a certain place.
+What is a "performance goal"? ~~ To reach your own standard, such as a personal best.
+What is a "process goal"? ~~ To improve a part of technique.
+What does the "S" in SMART stand for? ~~ Specific.
+What does the "M" in SMART stand for? ~~ Measurable.
+Which goal is time-bound? ~~ "Swim 100 m under 70 s by 1 June".
+Which goal is best for a beginner? ~~ A process goal such as a smooth turn.
+What can too many extrinsic rewards do? ~~ Reduce intrinsic motivation.
+Which situation do high achievers like best? ~~ A 50:50 chance of success.
+What is a "long-term goal"? ~~ An aim for months or years.
+Why can paying children for each goal be a problem? ~~ They may lose interest when the money stops.
+When does an extrinsic reward support intrinsic motivation? ~~ When it shows competence and isn't used for control.
+Which row fits an athlete with high NACH? ~~ Persists, seeks feedback, explains failure by lack of effort.
+Which task would a NAF person choose? ~~ A very easy or an impossible one.
+
+## 5.5
+What are Tuckman's stages? ~~ Forming (meet), storming (conflict), norming (agree), performing (work well).
+What are the two losses in Steiner's model? ~~ Coordination (timing, tactics) and motivation (social loafing).
+How do you reduce social loafing? ~~ Roles, individual goals and feedback, statistics, video, small groups, variety, responsibility.
+What are the leadership styles? ~~ Autocratic: decides alone. Democratic: shares. Laissez-faire: leaves it to the group.
+What are Chelladurai's three characteristics and behaviours? ~~ Situation, leader, group → required, actual, preferred behaviour → performance and satisfaction.
+What does Fiedler's model say? ~~ Task-oriented: very favourable or very unfavourable situations. Relationship-oriented: in between.
+How do prescribed and emergent leaders compare? ~~ Prescribed: new ideas, but must win trust. Emergent: respected, but may be biased.
+What are the theories of leadership? ~~ Trait (born), social learning (copied), interactionist (person + situation).
+What is meant by an autocratic leader? ~~ A leader who makes decisions alone. The focus is on the task.
+What is meant by a prescribed leader? ~~ A leader who's appointed from outside the group. For example by a governing body.
+What makes a number of people a "group"? ~~ Interaction and a common goal.
+What is the first stage in Tuckman's model? ~~ Forming.
+What happens in the "storming" stage? ~~ Conflict over roles and status.
+What happens in the "norming" stage? ~~ Rules and roles are agreed.
+What is the "performing" stage? ~~ The group works effectively towards its goal.
+What is "cohesion"? ~~ The forces that hold a group together.
+What is "task cohesion"? ~~ Working together for a common goal.
+What is "social cohesion"? ~~ Liking each other and getting on well.
+What does Steiner's model say? ~~ Actual = potential productivity − faulty processes.
+What is "social loafing"? ~~ Reduced effort in a group because it isn't noticed.
+What is the "Ringelmann effect"? ~~ Average individual effort falls as the group grows.
+What is a "prescribed" leader? ~~ One who's appointed from outside.
+What is an "emergent" leader? ~~ One who comes from within the group.
+What is an "autocratic" leader? ~~ One who makes decisions alone.
+What is a "democratic" leader? ~~ One who involves the group in decisions.
+What is a "laissez-faire" leader? ~~ One who leaves decisions to the group.
+Which leadership style suits dangerous situations? ~~ Autocratic.
+What does trait theory say about leaders? ~~ They're born with leadership qualities.
+What does social learning theory say about leaders? ~~ They learn by watching role models.
+What does "actual productivity" mean? ~~ The real performance of a team.
+
+## 5.6
+What is Weiner's model? ~~ Internal/external × stable/unstable: ability, effort, task difficulty, luck. Plus controllability.
+What are the best attributions after success and failure? ~~ Success: internal (ability, effort). Failure: unstable, controllable (effort, tactics).
+How do you treat learned helplessness? ~~ Attribution retraining, success, process goals, praise for effort, no comparison.
+What is the order of the sources of self-efficacy? ~~ Past performance, vicarious experience, verbal persuasion, emotional arousal.
+How do general and specific helplessness differ? ~~ General: all sports. Specific: one sport or skill.
+What does Vealey's model consist of? ~~ Situation + trait confidence + competitiveness orientation → state confidence → behaviour → outcome → feedback.
+What are the effects of high self-efficacy? ~~ Harder tasks, more effort, persistence, less anxiety.
+What is the danger of a self-serving bias? ~~ Own mistakes aren't seen, so nothing improves.
+What is an "attribution"? ~~ The reason we give for a result.
+Who developed the best-known model of attribution in sport? ~~ Weiner.
+Which attribution is internal and stable? ~~ Ability.
+Which attribution is internal and unstable? ~~ Effort.
+Which attribution is external and unstable? ~~ Luck.
+Which attribution is external and stable? ~~ Task difficulty.
+What does "locus of causality" mean? ~~ Whether the cause lies inside or outside the person.
+What does "stability" mean in Weiner's model? ~~ Whether a cause stays the same or can change.
+What is "learned helplessness"? ~~ The belief that failure can't be avoided.
+What is "mastery orientation"? ~~ The belief that effort leads to success.
+What is "attribution retraining"? ~~ Teaching athletes to change the reasons that they give.
+What is "self-efficacy"? ~~ Confidence in a specific situation or task.
+Who developed the theory of self-efficacy? ~~ Bandura.
+What is the strongest source of self-efficacy? ~~ Past performance.
+What does "vicarious experience" mean? ~~ Watching others succeed.
+What does "verbal persuasion" mean? ~~ Encouragement by others.
+What is "sport confidence"? ~~ The belief that one can succeed in sport.
+What is "self-esteem"? ~~ How much a person values himself or herself.
+What is the "self-serving bias"? ~~ Success is explained by oneself, failure by others.
+Which attribution protects a player after a defeat? ~~ "The referee was unfair".
+Why is effort a helpful attribution for failure? ~~ It can be changed and controlled.
+Why is low ability a harmful attribution for failure? ~~ It's seen as stable, so the athlete expects to fail again.
+
+## 6.1
+How does popular recreation compare with real tennis? ~~ Popular: rural, rough, local, occasional, lower class. Real tennis: exclusive, written rules, skilful, upper class.
+What social factors led to modern sport? ~~ Urbanisation, railways, free time, wages, literacy, church, middle class, public schools, governing bodies.
+What are the stages in public schools? ~~ Boy culture → social control (Arnold) → cult of athleticism.
+What are the key dates? ~~ 1850 Wenlock, 1863 FA, 1871 RFU, 1877 Wimbledon, 1885 professional football, 1888 League, 1895 rugby split.
+How did women's chances differ by class? ~~ Middle class: tennis, croquet in gardens. Working class: hardly any time, money or facilities.
+What did employers and the church gain? ~~ Healthy, loyal, sober workers; morality; publicity.
+How did old boys spread sport? ~~ As teachers, clergy, officers, factory owners, colonial officials.
+What were the arguments against professionals? ~~ Payment harms fair play; workers would win too often; loss of control by the middle class.
+What is meant by popular recreation? ~~ The sports and pastimes of ordinary people in pre-industrial Britain. They were local, occasional and rough.
+What is meant by an amateur in the 19th century? ~~ A person who played for the love of the game and not for money. Often from the middle or upper class, with fair play as an ideal.
+What was "mob football"? ~~ A rough game between villages with few rules.
+Who played real tennis in pre-industrial Britain? ~~ The upper class.
+How often were popular games such as mob football played? ~~ Occasionally, on feast days.
+Which word describes the rules of popular recreation? ~~ Local and unwritten.
+What does "urbanisation" mean? ~~ Growth of towns as people move there to work.
+What was the main effect of railways on sport? ~~ Teams and fans could travel to matches.
+What did the half-day on Saturday give workers? ~~ Time to watch and play sport.
+What is an "amateur"? ~~ A person who plays for the love of it, without pay.
+What is a "professional"? ~~ A person who's paid to play.
+What did national governing bodies do? ~~ Agree rules and organise competitions.
+When was the Football Association founded? ~~ 1863.
+What did the church do for sport in the 19th century? ~~ It founded clubs and offered space.
+What was "muscular Christianity"? ~~ The idea that sport builds character and faith.
+Who was Thomas Arnold? ~~ Headmaster of Rugby School.
+Which class brought order and rules to many sports? ~~ The middle class.
+Which sport did middle-class women play in suburban gardens? ~~ Lawn tennis.
+When was the first Wimbledon championship? ~~ 1877.
+Which organisation started in 1888 with 12 clubs? ~~ The Football League.
+What does "codification" mean? ~~ Writing down agreed rules.
+What was life like for most people in pre-industrial Britain? ~~ Rural, with hard work and little free time.
+
+## 6.2
+What are the key political Games? ~~ 1936 Berlin: propaganda. 1968 Mexico: Black Power protest. 1972 Munich: terror. 1980 Moscow and 1984 LA: boycotts.
+What did Coubertin draw on? ~~ Ancient Greece, English public schools, Much Wenlock.
+What are the benefits of hosting? ~~ Jobs, tourism, transport, venues, pride, volunteering, elite success, image.
+What are the drawbacks of hosting? ~~ Debts, unused venues, rents, traffic, security, politics, environment.
+What is the difference between a boycott and a protest? ~~ Boycott: stay away. Protest: take part and show a message.
+How did East and West support "amateurs"? ~~ East: state jobs in the army or as students. West: college scholarships, trust funds.
+What did LA 1984 change? ~~ Private money, exclusive sponsors, existing venues: a surplus, so more cities bid.
+How do you measure legacy? ~~ Compare venue use, participation, jobs, costs and housing before and years after.
+What is meant by a boycott in sport? ~~ A refusal to take part in an event. As a political protest, for example Moscow 1980.
+What is meant by Olympism? ~~ The philosophy of the Olympic movement. It links sport with education, friendship, respect and fair play.
+Who revived the Olympic Games? ~~ Pierre de Coubertin.
+Where were the first modern Summer Olympics held in 1896? ~~ Athens.
+Which organisation is responsible for the Olympic Games? ~~ International Olympic Committee.
+Which regime used the 1936 Games for propaganda? ~~ Nazi Germany.
+Who won four gold medals in Berlin in 1936? ~~ Jesse Owens.
+Where did two US sprinters raise their fists on the podium in 1968? ~~ Mexico City.
+What was the 1968 podium protest about? ~~ Racial discrimination in the USA.
+What happened at the Munich Games in 1972? ~~ Israeli team members were taken hostage and killed.
+Which Games did the USA boycott in 1980? ~~ Moscow.
+Which country led the boycott of Los Angeles in 1984? ~~ The Soviet Union.
+What is a "boycott"? ~~ Refusing to take part as a protest.
+What is "propaganda"? ~~ Information used to promote a political view.
+What does the Olympic motto begin with? ~~ Faster, Higher, Stronger.
+How often are the Summer Olympics planned to take place? ~~ Every four years.
+Which Games showed that a private, commercial model could make a profit? ~~ Los Angeles 1984.
+When did London last host the Summer Olympics? ~~ 2012.
+What is meant by "legacy"? ~~ Long-term effects after the event.
+Which is an economic benefit of hosting? ~~ Jobs and tourism.
+Which is a social benefit of hosting? ~~ National pride and volunteering.
+What is "shamateurism"? ~~ Officially amateur, but paid in secret.
+
+## 7.1
+How do sportsmanship, gamesmanship and cheating differ? ~~ Within the spirit of the rules – bending them – breaking them.
+What are the banned drugs, effects and dangers? ~~ Steroids: muscle; liver, heart. EPO: red cells; clots. Beta blockers: calm; low heart rate, tiredness.
+What are the reasons for doping? ~~ Physical: strength, recovery. Mental: confidence. Social: pressure, money, belief that all do it.
+What are the arguments against doping? ~~ Health, fairness, role models, law, spirit of sport, pressure on clean athletes.
+How is doping fought? ~~ Education, random tests, biological passport, investigations, bans, loss of funding.
+What are the causes and remedies of player violence? ~~ Win ethic, frustration, crowd, weak referees – sanctions, video, education, captains.
+What are the remedies against hooliganism? ~~ All-seater stadiums, segregation, CCTV, police spotters, banning orders, alcohol limits, family areas.
+How does the law touch sport? ~~ Consent within the rules; assault for extreme fouls; negligence and duty of care for coaches, clubs, officials.
+What is "sportsmanship"? ~~ Fair play and respect for rules and opponents.
+What is "gamesmanship"? ~~ Bending the rules to gain an advantage.
+What is the "win ethic"? ~~ Winning is what matters most.
+What is "deviance" in sport? ~~ Behaviour that goes against the norms.
+What is "negative deviance"? ~~ Breaking norms to gain or harm, such as doping.
+What is "positive deviance"? ~~ Over-conforming, such as playing while injured.
+What do anabolic steroids mainly do? ~~ Increase muscle mass and strength.
+What does EPO do? ~~ Raises the number of red blood cells.
+Which drugs reduce trembling in shooting? ~~ Beta blockers.
+What does WADA stand for? ~~ World Anti-Doping Agency.
+What is the Olympic Oath about? ~~ Fair competition by the rules.
+What is "match fixing"? ~~ Arranging a result in advance.
+What is "hooliganism"? ~~ Violence by spectators.
+What did the Taylor Report recommend after Hillsborough? ~~ All-seater stadiums.
+What is "simulation" in football? ~~ Pretending to be fouled.
+What does "duty of care" mean? ~~ Responsibility to keep others from harm.
+What is a "strict liability" rule in doping? ~~ Athletes are responsible for whatever is in their body.
+What does "amateurism" stand for? ~~ Playing for the love of sport and with fair play.
+Why might an athlete take EPO? ~~ To carry more oxygen in endurance events.
+What is a danger of EPO? ~~ Thicker blood, with a risk of clots and heart attack.
+What's a danger of anabolic steroids? ~~ Liver and heart damage and aggression.
+Which physiological and social reasons can lead to doping? ~~ Faster recovery, and pressure to win and earn money.
+
+## 7.2
+How does the golden triangle work? ~~ Sport: content. Media: exposure and rights fees. Sponsors: money for publicity.
+What are the effects on performers? ~~ + Income, full-time, support. − Pressure, privacy, overplaying, injury.
+What are the effects on spectators? ~~ + Quality, access, technology. − Prices, start times, lost tradition.
+What are the effects on the sport? ~~ + Money, growth, technology. − Rule changes, dependence, inequality.
+What are the key dates for professional sport? ~~ 1961 maximum wage ends, 1968 open tennis, 1992 Premier League, 1995 Bosman and rugby union, 2018 professional WSL.
+What are the features of Americanisation? ~~ Show, cheerleaders, music, franchise, play-offs, focus on winning.
+What are the signs of globalisation? ~~ Migration of players, foreign owners, world events, global media, spread of sports.
+What do sponsors look for? ~~ Large audience, positive image, target group, success, stars.
+What is meant by globalisation in sport? ~~ The process by which sport becomes more connected across the world. Players, media, money and events cross borders.
+What are the three sides of the "golden triangle"? ~~ Sport, media, sponsorship.
+What is "commercialisation"? ~~ Treating sport as a business to make money.
+What is "sponsorship"? ~~ Money or goods from a company in return for publicity.
+What do sponsors mainly want? ~~ A better image and more sales.
+What does the media pay sports for? ~~ Broadcasting rights.
+What is "pay-per-view"? ~~ Paying to watch a single event.
+What is "globalisation"? ~~ The growing connection of people, business and sport worldwide.
+What is "Americanisation" in sport? ~~ More show, entertainment and business in the US style.
+What is "merchandise"? ~~ Goods with a club's name, such as shirts.
+Which benefit do elite performers get from commercialisation? ~~ High income and full-time training.
+Which drawback can media attention have for performers? ~~ Loss of privacy.
+What does "professional" mean in sport? ~~ Paid to play and train.
+What is an "Open Era" in tennis? ~~ The time since amateurs and professionals play together.
+Which effect do big TV deals have on fixtures? ~~ Start times are changed for viewers.
+What is "endorsement"? ~~ A star is paid to promote a product.
+Which media form lets fans contact stars directly? ~~ Social media.
+Which sports attract most money? ~~ Popular ones with exciting television pictures.
+What does "hosting rights" mean? ~~ A city may stage an event.
+What is a "role model" in sport? ~~ A performer whom others admire and copy.
+How do the three sides of the golden triangle depend on each other? ~~ Sport gives content, media gives exposure, sponsors give money.
+How can the media change the rules of a sport? ~~ Shorter forms and breaks make it more exciting for viewers.
+
+## 7.3
+What are the levels of the pyramid? ~~ Foundation → participation → performance → excellence.
+Who does what in UK sport? ~~ UK Sport: elite funding. UK Sports Institute: science. Sport England: participation. Youth Sport Trust: schools. NGBs: each sport.
+What are the personal factors for excellence? ~~ Ability, commitment, resilience, self-confidence, willingness to sacrifice.
+What are the social and cultural factors? ~~ Family, coaching, facilities, funding, education, culture without discrimination, competition structure.
+What are the pros and cons of talent identification? ~~ + Wide reach, early support, efficient. − Late developers, pressure, cost, unsure predictions.
+How do PE, school sport, recreation and sport differ? ~~ PE: compulsory lessons. School sport: voluntary clubs. Recreation: leisure. Sport: rules and competition.
+What are the levels of World Class funding? ~~ Podium: medal chances at the next Games. Podium Potential: later Games.
+What is the relative age effect? ~~ Older children in a year group are more mature, so they're selected more often.
+What is meant by excellence? ~~ The highest level of the pyramid. Elite performers at national and international level.
+What is meant by grassroots sport? ~~ Sport at the basic, local level. In schools, clubs and communities, mainly run by volunteers.
+What is the base of the sports development pyramid? ~~ Foundation.
+What is the top of the sports development pyramid? ~~ Excellence.
+What happens at the foundation stage? ~~ Learning basic movement skills.
+What is the focus of the participation stage? ~~ Regular activity for fun, health and friends.
+What is "physical recreation"? ~~ Active leisure by choice, mainly for enjoyment.
+What is "physical education"? ~~ Compulsory learning through activity at school.
+What is "sport"? ~~ Competitive activity with rules.
+Which organisation funds elite athletes in the UK? ~~ UK Sport.
+Which organisation gives sports science and medical support to elite athletes? ~~ UK Sports Institute.
+Where does much of the funding for elite sport come from? ~~ National Lottery and government.
+What is "talent identification"? ~~ Finding people with the potential for elite sport.
+What is a "national governing body"? ~~ The organisation that runs a sport in a country.
+What does "World Class Programme" mean? ~~ UK Sport funding for athletes with medal potential.
+What is the "Podium" level of the World Class Programme? ~~ Athletes with realistic chances of medals at the next Games.
+What does the Gold Event Series do? ~~ Brings major events to the UK.
+Which personal quality helps an athlete to reach the top? ~~ Commitment.
+Which social factor helps young talents? ~~ Support by family.
+What is "grassroots" sport? ~~ Sport at local, basic level.
+Which organisation promotes school sport? ~~ Youth Sport Trust.
+What do scouts do? ~~ Watch performers and look for talent.
+
+## 7.4
+Which technology measures what? ~~ GPS: distance, speed. Metabolic cart: VO₂, RER. Force plate: forces. Video: technique. Monitor: heart rate.
+Which technology helps officials? ~~ VAR, TMO, DRS, Hawk-Eye, goal-line technology, electronic timing.
+What are the effects on performers? ~~ + Feedback, recovery, safety. − Pressure, cost, data overload, dependence.
+What are the effects on officials? ~~ + Correct errors, less blame. − Authority, hesitation, constant review.
+What are the effects on spectators? ~~ + Information, replays, tension. − Interruptions, cost, loss of spontaneity.
+What are the criteria for judging new equipment? ~~ Safety, fairness, access, cost, character of the sport.
+What are the types of data? ~~ Quantitative or qualitative; objective or subjective; valid and reliable.
+How do you protect data? ~~ Consent, limited access, encryption, calibration, clear purpose, deletion after use.
+What is meant by performance analysis? ~~ The recording and evaluation of actions in training or competition. In order to improve technique and tactics.
+What is meant by GPS tracking? ~~ Satellite-based measurement of position. It shows distance, speed and changes of direction.
+What is meant by Hawk-Eye? ~~ A system of several cameras that calculates the path of a ball. Used, for example, in tennis and cricket.
+What is meant by adapted equipment? ~~ Equipment changed to meet special needs. For example a sports wheelchair or a ball with a bell.
+What does GPS measure in a match? ~~ Distance, speed and position.
+What does video analysis show? ~~ Technique and tactics.
+What does Hawk-Eye do? ~~ Tracks the path of the ball.
+What does goal-line technology decide? ~~ If the whole ball has crossed the line.
+What does VAR stand for? ~~ Video assistant referee.
+What does DRS stand for in cricket? ~~ Decision Review System.
+What does TMO stand for in rugby? ~~ Television match official.
+What does a heart rate monitor show? ~~ Beats per minute.
+Which device is used for athletes who've lost a leg below the knee? ~~ Prosthetic running blade.
+What is a "smart" watch often used for in training? ~~ Pace, distance and heart rate.
+What are "objective data"? ~~ Measured facts without personal opinion.
+What does "reliable" mean for a device? ~~ It gives the same value again under the same conditions.
+Which surface allows play in nearly all weather? ~~ Artificial turf.
+What does a force plate measure? ~~ Forces between foot and ground.
+What is one aim of better sports equipment? ~~ Safety.
+What is performance analysis software used for? ~~ Tagging and counting actions in a match.
+What is a benefit of technology for spectators? ~~ Replays and more information.
+Which is a drawback of video reviews? ~~ They interrupt the game.

@@ -599,6 +599,27 @@ const EXAM_DATES = {
   'Physical Education_Eduqas|gcse': [
     { paper: 'Component 1 — Introduction to Physical Education and Sport', date: '2027-05-13', time: 'PM', duration: '2h' },
   ],
+  // AQA 7582, from the final summer 2027 timetable.
+  'Physical Education_AQA|alevel': [
+    { paper: 'Paper 1 — Factors Affecting Participation in Physical Activity and Sport', date: '2027-05-20', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 — Factors Affecting Optimal Performance in Physical Activity and Sport', date: '2027-05-27', time: 'PM', duration: '2h' },
+  ],
+  // Edexcel 9PE0, from the final summer 2027 timetable.
+  'Physical Education_Edexcel|alevel': [
+    { paper: 'Component 1 — Scientific Principles of Physical Education', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
+    { paper: 'Component 2 — Psychological and Social Principles of Physical Education', date: '2027-05-27', time: 'PM', duration: '2h' },
+  ],
+  // OCR H555, from the final summer 2027 timetable.
+  'Physical Education_OCR|alevel': [
+    { paper: 'Component 01 — Physiological Factors Affecting Performance', date: '2027-05-20', time: 'AM', duration: '2h' },
+    { paper: 'Component 02 — Psychological Factors Affecting Performance', date: '2027-05-27', time: 'PM', duration: '1h' },
+    { paper: 'Component 03 — Socio-cultural Issues in Physical Activity and Sport', date: '2027-06-11', time: 'AM', duration: '1h' },
+  ],
+  // Eduqas A550, from the final summer 2027 timetable.
+  'Physical Education_Eduqas|alevel': [
+    { paper: 'Component 1 — Exploring Physical Education', date: '2027-05-20', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Evaluating Physical Education', date: '2027-05-27', time: 'PM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

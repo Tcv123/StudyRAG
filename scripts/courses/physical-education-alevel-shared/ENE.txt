@@ -1,0 +1,100 @@
+# Energy systems (a p o e)
+## green
+What is the only direct source of energy for muscle contraction? | ATP | Glycogen | Lactate | Fat
+What is ATP broken down into to release energy? | ADP and phosphate | Glucose and water | Lactate and hydrogen | Creatine and oxygen
+Which enzyme breaks down ATP? | ATPase | Lipase | Creatine kinase | Phosphofructokinase
+For about how long does the ATP-PC system provide most of the energy at maximal intensity? | Up to about 10 seconds | About 2 to 3 minutes | About 10 minutes | Over an hour
+What is the fuel of the ATP-PC system? | Phosphocreatine | Fatty acids | Glucose | Protein
+What is the fuel of the anaerobic glycolytic system? | Glycogen or glucose | Phosphocreatine | Triglycerides | Amino acids
+Where does anaerobic glycolysis take place? | In the sarcoplasm of the muscle cell | In the mitochondria | In the blood plasma | In the liver only
+Where do the Krebs cycle and electron transport chain take place? | In the mitochondria | In the sarcoplasm | In the red blood cells | In the synaptic cleft
+How many ATP does one molecule of PC resynthesise? | 1 | 2 | 34 | 38
+How many ATP does anaerobic glycolysis yield from one glucose? | 2 | 1 | 34 | 38
+What is the approximate total yield of ATP from one glucose in the aerobic system? | 38 | 2 | 10 | 129
+What are the by-products of the aerobic system? | Carbon dioxide and water | Lactate and hydrogen ions | Creatine and phosphate | Oxygen and glucose
+What is formed from pyruvate if there's too little oxygen? | Lactic acid | Fatty acids | Phosphocreatine | Oxygen
+What does the "energy continuum" show? | How the energy systems share the work at different intensity and duration | How much food an athlete should eat before and after exercise | How ATP is stored in the liver for later use | How heart rate changes from rest to maximal work
+Which system is dominant in a marathon? | Aerobic | ATP-PC | Anaerobic glycolytic | None of them
+Which system is dominant in a 400 m race? | Anaerobic glycolytic | ATP-PC | Aerobic breakdown of fat | Breakdown of protein
+Which system is dominant in a shot put? | ATP-PC | Aerobic | Anaerobic glycolytic | Breakdown of fat
+What is "beta oxidation"? | The breakdown of fatty acids into acetyl units | The breakdown of glucose into pyruvate | The rebuilding of PC in recovery | The removal of lactate from the blood
+What does "VO₂ max" mean? | The maximum volume of oxygen that can be taken up and used per minute | The maximum volume of air that can be breathed in per minute | The maximum volume of blood pumped per minute | The maximum speed at which ATP is broken down
+Which fuel yields the most ATP per molecule? | Fatty acids | Glucose | Phosphocreatine | Lactate
+## amber
+Which enzyme controls the ATP-PC system? | Creatine kinase | Phosphofructokinase | Lactate dehydrogenase | Lipase
+Which enzyme starts to be active when PC falls and controls glycolysis? | Phosphofructokinase | Creatine kinase | ATPase | Lipase
+Why does carbohydrate, and not fat, fuel hard exercise? | It needs less oxygen per ATP | It needs more oxygen per ATP | It yields more ATP per molecule | It's stored in larger amounts
+What is the main advantage of the ATP-PC system? | ATP is resynthesised very quickly | ATP is resynthesised for hours | It uses fat stores efficiently | It has no need for any fuel
+What is the main disadvantage of the anaerobic glycolytic system? | Hydrogen ions lower pH and inhibit enzymes | Carbon dioxide raises pH and activates enzymes | It takes ten minutes to begin working | It needs a large supply of oxygen
+What enters the Krebs cycle? | Acetyl coenzyme A | Phosphocreatine | Lactate | Oxygen
+What does the Krebs cycle produce? | 2 ATP, carbon dioxide and hydrogen carriers | 34 ATP, oxygen and lactate | 2 ATP, lactate and water | 1 ATP, creatine and phosphate
+What happens in the electron transport chain? | Hydrogen is split, electrons release energy, and water forms | Glucose is split into two molecules of pyruvate | Fatty acids are split into acetyl coenzyme A | Phosphocreatine is split into creatine and phosphate
+What is "OBLA"? | The point at which blood lactate reaches about 4 mmol per litre | The point at which PC stores are used up completely | The point at which VO₂ max is measured | The point at which fat becomes the main fuel
+Which effect does endurance training have on the lactate threshold? | It's reached at a higher percentage of VO₂ max | It's reached at a lower percentage of VO₂ max | It isn't affected by any kind of training | It disappears, as no lactate is produced
+A marathon runner "hits the wall" at 32 km. What has happened? | Glycogen is nearly used up, and fat supplies energy more slowly | Fat stores are used up, and the body must rely on protein only | PC is used up for the first time in the race | ATP production from oxygen has stopped completely
+Which statement about a football match is right? | The systems alternate: sprints are anaerobic, and jogging is aerobic | The aerobic system isn't used, because players sprint | The ATP-PC system supplies nearly all of the energy for 90 minutes | Only the anaerobic glycolytic system is used
+How long does it take for PC stores to recover almost fully? | About 3 minutes | About 3 seconds | About 3 hours | About 3 days
+Why do fast-twitch fibres produce more lactate? | They have more glycolytic enzymes and fewer mitochondria | They have fewer glycolytic enzymes and more mitochondria | They store more oxygen in their myoglobin | They use only fat as a source of energy
+Which factor explains why men have a higher average VO₂ max than women? | More haemoglobin and less body fat on average | Less haemoglobin and more body fat on average | A lower maximum cardiac output | Fewer red blood cells
+Which respiratory exchange ratio shows that mainly carbohydrate is used? | About 1.0 | About 0.7 | About 0.3 | About 2.5
+Which value is typical for the VO₂ max of an elite male endurance athlete? | About 75 to 85 ml per kg per minute | About 7 to 8 ml per kg per minute | About 25 to 35 ml per kg per minute | About 150 to 160 ml per kg per minute
+What does "indirect calorimetry" measure? | Oxygen used and carbon dioxide produced | Heat given off through the skin | Lactate in a drop of blood | Calories eaten in a day
+What's the benefit of a high buffering capacity? | Hydrogen ions are neutralised, so high intensity lasts longer | Fatty acids are neutralised, so they can be stored | Oxygen is released from the lungs more quickly | Creatine is built up from lactate in the blood
+Which training improves the ATP-PC system most? | 6 × 40 m sprints with 3 minutes of rest | 60 minutes of easy running | 8 × 1,000 m with 1 minute of rest | 30 minutes of static stretching
+## red
+A 400 m runner is 1.5 seconds slower in the last 100 m than in the first. Which chain explains this best? | PC falls early, glycolysis dominates, H⁺ lowers pH, enzymes and calcium binding are inhibited | Fat falls early, the Krebs cycle dominates, CO₂ raises pH, enzymes work faster than before | Glycogen is completely used up after 200 m, so protein must be used for the rest of the race | Oxygen uptake falls to zero after 200 m, so the ATP-PC system must take over again
+Two cyclists have the same VO₂ max of 70. A reaches the lactate threshold at 85%, B at 72%. What follows for a 40 km time trial? | A can hold a higher power without lactate building up | B can hold a higher power, as more lactate gives more energy | Both will finish at the same time, as VO₂ max decides | B will use more fat and so be faster than A
+Which work-to-rest ratio fits training of the ATP-PC system? | 1 : 10 | 1 : 1 | 1 : 0.5 | 2 : 1
+At RER 0.85, what's the fuel? | About half fat and half carbohydrate | Nearly all fat | Nearly all carbohydrate | Nearly all protein
+Oxygen uptake is 3.5 litres per minute, body mass 70 kg. What's the relative value? | 50 ml per kg per minute | 5 ml per kg per minute | 245 ml per kg per minute | 20 ml per kg per minute
+Why does it take 2 to 3 minutes until the aerobic system provides most of the energy? | Oxygen transport and many enzyme steps must be speeded up first | The body has to digest food to obtain any glucose | The mitochondria must be built before exercise can go on | Fat must be changed into phosphocreatine
+A hockey player does repeated 6-second sprints. In sprint 10, aerobic energy supplies a much greater share than in sprint 1. Why? | PC isn't fully restored and acidity limits glycolysis | PC is overfilled and acidity speeds up glycolysis | The fast fibres have changed into slow fibres | Oxygen has replaced ATP as the direct source of energy
+Why can taking in carbohydrate during a race of 3 hours improve the result, but not in a race of 30 minutes? | Glycogen stores last for about 90 minutes of hard work | Glycogen stores last for about 5 minutes of hard work | Carbohydrate takes 2 hours to pass into the blood | Carbohydrate blocks the use of oxygen in short races
+Why does a high rate of fat oxidation help an Ironman triathlete? | It spares glycogen for climbs and the finish | It uses less oxygen per ATP than glycogen | It produces lactate that fuels the heart | It refills the PC stores during the swim
+An athlete's lactate after a test: 2.0, 2.3, 2.9, 4.1 and 7.8 mmol per litre at 12, 13, 14, 15 and 16 km/h. Which speed is close to OBLA? | 15 km/h | 12 km/h | 13 km/h | 16 km/h
+## w-green
+D | VO₂ max | The maximum volume of oxygen that can be taken up and used per minute; It's a measure of aerobic power, often given in ml per kg per minute
+D | the lactate threshold | The intensity at which lactate begins to build up in the blood; Production is then faster than removal
+S | the ATP-PC system: fuel, enzyme and yield. | Phosphocreatine; Creatine kinase; One ATP per PC
+S | the three stages of the aerobic system. | Glycolysis; Krebs cycle; Electron transport chain
+## w-amber
+X | how ATP is resynthesised by the anaerobic glycolytic system. | PFK is activated when PC falls; Glycogen is broken down to glucose and then to pyruvate; This releases energy for 2 ATP; Without enough oxygen, pyruvate is turned into lactic acid by LDH
+X | why the 800 m uses all three energy systems. | At the start, the ATP-PC system supplies energy quickly; Then anaerobic glycolysis allows a high speed; The aerobic system supplies a growing share, more than half in total; Lactate builds up towards the finish
+C | A cyclist takes up 4.2 litres of oxygen a minute at maximum and weighs 60 kg. The lactate threshold is at 3.36 litres. Work out the relative VO₂ max and the threshold as a percentage of it. | 70 ml per kg per minute; 80%
+N | A netball centre has these heart rates in a quarter: 160 to 175 for most of the time, with 14 short sprints and 9 breaks of over 20 seconds. ~ how the energy systems work together. | Sprints and jumps use ATP-PC; It acts at once without by-products; In breaks, PC is partly restored with oxygen; 30 seconds restore about half; Repeated sprints without a break use glycolysis; Lactate and H⁺ build up; Jogging is aerobic, and removes lactate; High aerobic fitness speeds up recovery; The share changes with intensity, duration and breaks
+## w-red
+E | A coach claims that VO₂ max is "the best predictor of success in a marathon". ~ this claim. | A high VO₂ max is needed for elite marathon running; It sets the upper limit of aerobic energy; Heart, blood and muscles determine it; But among elite runners with similar values, it doesn't separate them; Lactate threshold decides which percentage can be held for two hours; Running economy lowers the oxygen cost; Glycogen stores, fat use and drinks matter; Pacing, heat and psychology affect the result; Conclusion: necessary, but threshold and economy predict results better among good runners
+E | A 100 m sprinter spends two sessions a week on 45-minute runs "to improve recovery". ~ this training. | The 100 m depends on ATP-PC and glycolysis; Speed, power and technique are the priorities; Aerobic fitness speeds up PC restoration between runs in training; It may help with rounds on the same day and with body fat; But long runs train type I fibres; They can reduce power and freshness; Specificity isn't given; Short tempo runs or cycling would have less effect on speed; Best in the general preparation phase; Conclusion: a little low-intensity work, but not twice 45 minutes in season
+## practice
+D | the energy continuum | The way in which the energy systems contribute at different intensities and durations; All of them work together, but one is usually dominant
+D | OBLA | Onset of blood lactate accumulation; The point at which blood lactate reaches about 4 mmol per litre
+D | the respiratory exchange ratio | Carbon dioxide produced divided by oxygen consumed; It shows which fuel is being used
+S | two advantages and one disadvantage of the ATP-PC system. | ATP is resynthesised very quickly; There are no fatiguing by-products; PC stores last only about 10 seconds
+S | two advantages and one disadvantage of the aerobic system. | Large yield of ATP; No fatiguing by-products; It's slow to start and can't meet very high intensity
+X | how ATP provides energy for a contraction. | ATPase breaks ATP down into ADP and phosphate; The bond that breaks releases energy for the cross-bridges
+X | what happens to pyruvate when enough oxygen is available. | It's turned into acetyl coenzyme A; It enters the Krebs cycle in the mitochondria
+X | the role of the electron transport chain. | Hydrogen carriers bring hydrogen to the cristae; Electrons pass along the chain and release energy for 34 ATP; Hydrogen joins with oxygen to form water
+X | why fat is used mainly at low intensity. | It yields a lot of ATP but needs more oxygen; Oxygen supply is enough only at low intensity
+X | why acidity causes fatigue. | Hydrogen ions lower the pH in the muscle; Enzymes such as PFK are inhibited; Calcium binds less well, so contractions get weaker
+X | three factors that affect VO₂ max. | Genes and fibre type; Training, through stroke volume, capillaries and mitochondria; Age, sex or body composition
+X | the effect of endurance training on fuel use. | More mitochondria and fat-burning enzymes; More fat is used at the same speed, and glycogen is spared
+C | An event lasts 45 seconds at maximal effort. Name the dominant system, the fuel and the main by-product. | Anaerobic glycolytic; Glycogen; Lactic acid
+C | Oxygen uptake 2.8 litres per minute, carbon dioxide output 2.5 litres per minute. Work out the RER and name the main fuel. | 0.89; A mixture with more carbohydrate than fat
+C | Match the events with the dominant system: javelin, 200 m swim, 50 km walk. | ATP-PC; Anaerobic glycolytic with a large aerobic share; Aerobic
+C | After a sprint, PC is at 20%. After 30 seconds, it's at about 60%, after 3 minutes about 98%. What does this mean for the rest between maximal sprints? | A rest of about 3 minutes is needed for full recovery; Shorter rests train glycolysis and tolerance of acidity
+X | why a trained runner has less lactate at the same speed. | More capillaries, myoglobin and mitochondria; More energy comes from the aerobic system; Lactate is removed and reused faster
+N | In a 2,000 m rowing race of about six minutes, crews start very fast, settle and sprint at the end. ~ the energy supply. | Start: ATP-PC for the first strokes; Then anaerobic glycolysis; Lactate rises early; In the middle, the aerobic system supplies most; About 75 to 80% of the total is aerobic; Too fast a start causes early acidity; The final sprint adds anaerobic energy; High VO₂ max and buffering capacity are decisive
+N | A laboratory tests two runners at 14 km/h. Runner A: oxygen uptake 45 ml, RER 0.84, lactate 1.8. Runner B: 51 ml, RER 0.97, lactate 4.6. ~ what the data show. | A needs less oxygen: better economy; A's RER shows a mixture with much fat; A's lactate is close to the resting level; A can hold the speed for a long time; B uses nearly only carbohydrate; B is above OBLA; Glycogen would soon run low; B should train at lower speeds and improve the threshold
+N | A judo fight lasts four minutes, with attacks of 15 to 30 seconds and breaks of about 10 seconds. ~ the demands on the energy systems and training. | Attacks and throws use ATP-PC; Longer attacks need glycolysis; Breaks are too short for full PC recovery; Lactate rises over the fight; Grip strength suffers from acidity; The aerobic system helps in breaks and between fights; Training: intervals of 20 to 30 seconds with short rests; An aerobic base for recovery in a tournament day
+E | An app tells users to exercise "in the fat-burning zone at 60%" to lose weight. ~ this advice. | At low intensity, a high percentage of the energy comes from fat; Beginners can hold it for a long time; It's joint-friendly; But total energy use per minute is low; At higher intensity, more energy and often as much fat is used; EPOC adds a little; Weight loss depends on the energy balance over days; HIIT saves time but isn't for all; Conclusion: a fair starting point, but the zone has no magic effect
+E | "Lactic acid is the athlete's enemy." ~ this statement. | Hydrogen ions lower pH and slow enzymes; They cause burning and loss of power; But anaerobic glycolysis makes high speeds possible; Lactate itself is a fuel for heart and slow fibres; The liver turns it back into glucose; Training with high lactate improves buffering; Lactate tests help to plan training; It isn't the cause of soreness days later; Conclusion: a sign of high intensity and also a useful fuel
+S | three tests or measures of energy use or aerobic power. | Indirect calorimetry; VO₂ max test with gas analysis; Lactate sampling, or the respiratory exchange ratio
+## cards
+How do the three systems compare in time and fuel? ~~ ATP-PC: to 10 s, PC. Glycolytic: 10 s to about 2 to 3 min, glycogen. Aerobic: longer, glycogen and fat.
+How do the three systems compare in yield? ~~ PC 1:1; glycolytic 2 ATP per glucose; aerobic up to 38 ATP per glucose, more from fat.
+What are the stages of aerobic respiration, their sites and yields? ~~ Glycolysis: sarcoplasm, 2. Krebs cycle: matrix, 2. Electron transport chain: cristae, 34.
+Why does H⁺ cause fatigue? ~~ It lowers pH, inhibits enzymes such as PFK and disturbs calcium binding.
+How does training shift the lactate threshold? ~~ More mitochondria and capillaries: OBLA is reached at a higher percentage of VO₂ max.
+What does the RER tell you? ~~ CO₂ produced ÷ O₂ used: 0.7 fat, 1.0 carbohydrate, over 1.0 anaerobic work.
+How much PC is restored after 30 s and 3 min? ~~ About 50% after 30 s and nearly 100% after 3 min.
+What factors affect VO₂ max? ~~ Genes, training, age, sex, body composition, altitude, lifestyle.

@@ -1,0 +1,100 @@
+# Training methods and adaptations (a p o e)
+## green
+What is "continuous training"? | Steady exercise without rests | Short maximal sprints with long rests | Lifting heavy weights | Stretching with a partner
+What is "fartlek training"? | Running with changes of speed and terrain | Running at one steady speed | Jumping from boxes | Moving from station to station
+What is "interval training"? | Periods of work alternating with rest | Exercise without any rest | Stretching after a warm-up | Lifting a weight once
+What is "plyometric training"? | Explosive jumps and bounds | Slow stretching with a partner | Easy jogging | Holding a plank
+What does PNF stand for? | Proprioceptive neuromuscular facilitation | Progressive nerve fibre training | Passive non-stop flexibility | Power needed for flexion
+Which method is best for maximum strength? | Weight training with heavy loads | Continuous running at a low speed | Static stretching | Fartlek
+Which method is best for aerobic endurance? | Continuous training | Plyometrics | Maximal lifts | Static stretching
+What is "static stretching"? | Holding a stretch for some time | Bouncing into a stretch | Moving a joint quickly through its range | Lifting weights slowly
+What is "ballistic stretching"? | Using bouncing movements to stretch | Holding a stretch without moving | Stretching only with a partner's help | Stretching in water
+What is "maximum strength"? | The greatest force in one voluntary contraction | The ability to repeat contractions for a long time | The ability to move a joint through its range | The time taken to react
+What is "strength endurance"? | The ability to repeat contractions without tiring | The greatest force in one contraction | The ability to change direction | The distance covered in a minute
+What is "hypertrophy"? | Growth in the size of muscle fibres | Loss of muscle mass after an injury | A tear in a muscle | A lack of oxygen
+Which adaptation of the heart follows endurance training? | Hypertrophy with a higher stroke volume | A higher resting heart rate each morning | A smaller left ventricle | A lower stroke volume
+Which type of training is a series of stations? | Circuit training | Continuous training | Altitude training | Fartlek
+What does HIIT stand for? | High-intensity interval training | Heavy isometric individual training | Heart improvement in time | Half-interval timed test
+What is a safety rule for weight training? | Learn technique before raising the load | Raise the load in each repetition | Hold your breath for the whole set | Train the same muscle each day
+Which adaptation helps oxygen to reach the muscle? | More capillaries | Fewer red cells | Thicker layer of fat | Smaller lungs
+What is "active stretching"? | Holding a position with one's own muscles | Being stretched slowly by a partner | Stretching with a machine | Lying still
+Which is an adaptation to flexibility training? | More elastic muscle and tendon | Shorter and stiffer muscle and tendon | More fat around the joint | Fewer muscle spindles
+How long should static stretches be held in a cool-down? | About 15 to 30 seconds | About 1 second | About 10 minutes | About 2 hours
+## amber
+Which session fits a 100 m sprinter best? | 5 × 50 m at full speed with 4 minutes of rest | 10 × 400 m at 80% with 1 minute of rest | 60 minutes of steady running at 65% | 20 minutes of fartlek in the woods
+Which session fits a 10,000 m runner best? | 6 × 1,000 m at race pace with 90 seconds of rest | 6 × 30 m at full speed with 4 minutes of rest | 5 × 3 squats at 90% of 1RM only | 10 × 1 drop jumps with full recovery only
+Why does strength rise in the first weeks before muscles grow? | More motor units are recruited, in better coordination | More fat is stored between the muscle fibres | Bones become longer, so levers improve | Fibres change from type II to type I
+Which fibres grow most after heavy weight training? | Type II | Type I | Cardiac fibres | All fibres grow by the same amount
+Which adaptation follows from endurance training in type I fibres? | More mitochondria and myoglobin | Fewer mitochondria and less myoglobin | Larger PC stores and fewer capillaries | Fewer aerobic enzymes
+How does PNF stretching work? | An isometric contraction before the stretch allows a greater range | Fast bouncing before the stretch blocks the pain | A heavy weight pulls the joint for several minutes | The muscle is cooled so that it becomes longer
+Why is static stretching just before a sprint not ideal? | It may reduce power for a time | It may raise the heart rate too much | It may empty glycogen stores | It may cause dehydration
+Which method is best in a warm-up for a football match? | Dynamic stretching | Long static stretching | PNF at maximum range | No movement of the joints
+What's an advantage of fartlek for a games player? | Changes of pace use several energy systems | The intensity can be set exactly for each second | It needs weights and machines indoors | It trains only maximum strength
+What's a drawback of continuous training for a hockey player? | It isn't specific to sprints and changes of direction | It needs expensive equipment and a coach | It can't improve the aerobic system | It leads to fast growth of type II fibres
+How does plyometric training increase power? | An eccentric stretch is followed quickly by a concentric contraction | An isometric hold is followed by a long period of rest | Slow lowering is repeated until the muscle is exhausted | Muscles are warmed up, so that they can relax
+Who should be careful with depth jumps? | Beginners without a base of strength | Triple jumpers with years of training | Volleyball players in pre-season | Sprinters with strong legs
+Which effect does endurance training have on blood pressure in people with raised values? | It lowers it over time | It raises it over time | It has no effect on it | It makes it change every minute
+What happens to tendons and bones after months of strength training? | They become stronger and denser | They become weaker and thinner | They turn into muscle tissue | They become longer and softer
+What's the benefit of circuit training for a school team? | Many players can train several components at once | Each player can lift a maximal load alone | It needs no space and no planning | It trains only the sport's techniques
+Which adaptation raises buffering capacity? | HIIT and training above the threshold | Slow walking over a long distance | Static stretching each day | Complete rest for some weeks
+Why does endurance training lower the resting heart rate? | Stroke volume is higher, so fewer beats are needed | Stroke volume is lower, so fewer beats are needed | The heart muscle becomes thinner and weaker | The need for oxygen at rest is halved
+What makes free weights harder than machines? | They need balance and fixator muscles | They can't be loaded with heavy weight | They guide the movement on rails | They train only one direction of movement
+How often should a beginner train strength per week? | 2 to 3 times with rest days in between | Every day for the same muscles | Once a month with maximal load | Twice a day without rest days
+What is an adaptation of the respiratory muscles to endurance training? | Stronger intercostals and diaphragm | A greater number of lungs | A smaller surface of the alveoli | A lower maximum minute ventilation
+## red
+Two groups train for eight weeks. HIIT: 3 × 20 minutes a week, VO₂ max +9%. Continuous: 4 × 50 minutes, +8%. What can be concluded? | HIIT gave a similar gain in much less time | HIIT is better for every athlete in every sport | Continuous training has no effect on VO₂ max | VO₂ max depends only on training time
+Why can much endurance training limit gains in maximum strength? | It sends opposing signals for adaptation and adds fatigue | It turns all type II fibres into bone tissue | It makes the nervous system stop sending impulses to muscle | It raises testosterone and body mass too far
+An Olympic lifter and a bodybuilder have the same muscle mass, but the lifter is stronger in one lift. Why? | Better neural activation and technique in this lift | More myoglobin and capillaries in the leg muscles | A greater share of type I fibres | Larger glycogen stores in the liver
+Which programme would best combine strength and power for a rugby winger in pre-season? | Heavy squats, then jumps with light loads, 2 to 3 times a week | Light squats with 30 repetitions, then a 10 km run each day | Static stretching for an hour, then maximal squats every day | Only drop jumps from 1 m, 200 a day
+Which adaptation explains best why a trained cyclist uses more fat at the same power? | More mitochondria and beta-oxidation enzymes | More PC and creatine kinase | More type IIx fibres and glycolytic enzymes | More lactate in the resting muscle
+After six months of only sprint training, which change would be most surprising? | A great increase in type I capillaries | Faster recruitment of large motor units | Larger PC stores | Hypertrophy of type II fibres
+A gymnast improves the splits by PNF. Which receptor allows the muscle to relax after the isometric contraction? | Golgi tendon organ | Baroreceptor | Chemoreceptor | Thermoreceptor
+Why might SAQ drills with a ball be better than ladder drills for a footballer? | Players must react and decide, as in a match | Ladder drills make players slower in all cases | The ball increases the load on the arm muscles | Ladder drills raise lactate to dangerous levels
+A 65-year-old with raised blood pressure wants to begin strength training. What should be avoided? | Maximal lifts while holding the breath | Two sets of 15 repetitions with a light load | A warm-up on the exercise bike | Learning the technique on machines
+What is a likely reason for a plateau after 12 weeks with the same circuit? | The body has adapted, as the load hasn't changed | The muscles have lost all of their type II fibres | The heart can't adapt after 12 weeks of training | The circuit has become too intense for progress
+## w-green
+D | plyometric training | Explosive exercises such as bounding or drop jumps; An eccentric contraction is followed at once by a concentric one
+D | muscular hypertrophy | An increase in the size of muscle fibres; It follows strength training with enough load
+S | three methods to improve aerobic endurance. | Continuous training; Fartlek; Interval training or HIIT
+S | three adaptations to long-term strength training. | Hypertrophy of type II fibres; Better motor unit recruitment; Stronger tendons, or larger PC stores
+## w-amber
+X | how endurance training leads to a higher VO₂ max. | The heart grows, so stroke volume and maximum cardiac output rise; More red blood cells and haemoglobin carry oxygen; More capillaries bring blood to the fibres; More mitochondria and myoglobin allow greater use of oxygen
+X | how PNF stretching is carried out and why it works. | The muscle is stretched to its limit, often by a partner; The athlete contracts it isometrically for about 6 to 10 seconds; Golgi tendon organs reduce the tension, so the muscle relaxes; It can then be stretched further
+C | A swimmer does 8 × 100 m in 70 seconds each, with 20 seconds of rest. Work out the work-to-relief ratio and the total swimming time, and name the energy system that's mainly trained. | 3.5 : 1; 9 minutes 20 seconds; Aerobic, close to the threshold
+N | A netball coach plans three sessions a week: Monday 45 minutes steady run, Wednesday circuit with 30 seconds of work and 30 seconds of rest, Friday plyometrics and short sprints. ~ this week for a goal attack. | The steady run builds an aerobic base; This helps PC recovery in the match; But it isn't specific to sprints and stops; The circuit trains strength endurance and glycolysis; Exercises should copy netball movements; Plyometrics improve jumps and first steps; They need freshness and a strength base; Landing technique protects the knees; Match day must be considered; Small-sided games could replace the run
+## w-red
+E | "High-intensity interval training should replace continuous training." ~ this statement. | HIIT raises VO₂ max in less time; It improves buffering and suits games players; It burns energy and gives a large EPOC; Busy people profit; But it needs high motivation; Risk of injury and overtraining is higher; Beginners and people with heart disease need care; Continuous training builds capillaries and fat use; Elite endurance athletes do about 80% at low intensity; Conclusion: the two add to each other, and the mixture depends on aim and person
+E | A youth football academy introduces heavy weight training for all players from the age of 13. ~ this decision. | Strength improves speed, jumps and duels; It can prevent injuries; Studies show that supervised strength training is safe for young people; Technique can be learned early; But growth phases differ greatly at 13; Maximal loads and bad technique can harm growing tissue; Body weight and light loads come first; Time for skills and joy is lost; Psychological pressure and body image matter; Qualified coaches are needed; Conclusion: strength training yes, heavy loads for all no
+## practice
+D | HIIT | Short periods of work at high intensity; Separated by periods of rest or light activity
+D | fartlek | "Speed play": continuous running with changes in speed and terrain; It trains aerobic and anaerobic systems
+D | dynamic stretching | Controlled movements through the full range of a joint; Mostly used in a warm-up
+S | two advantages and one disadvantage of continuous training. | Cheap and simple; Improves the aerobic system; Can be boring, or isn't specific to games
+S | three adaptations of the heart and blood to endurance training. | Greater stroke volume; Lower resting heart rate; More red blood cells or higher plasma volume
+S | three rules for safe plyometric training. | Good base of strength; Soft surface and good shoes; Full recovery and few repetitions
+X | why speed training needs long rests. | PC must be resynthesised, which takes about 3 minutes; Only then can the next sprint be at full speed
+X | how strength training improves sprint performance. | More and larger type II fibres produce more force; Better recruitment increases the rate of force, so ground contact is shorter
+X | why flexibility matters in butterfly swimming. | A greater range at the shoulders allows a longer pull; Less drag and a lower risk of injury follow
+X | how more mitochondria improve endurance. | More aerobic respiration can take place; Less lactate is made at the same speed, and more fat is used
+X | why adaptations depend on the type of training. | Specificity: the body adapts to the stimulus it meets; Heavy loads lead to hypertrophy, and long exercise leads to capillaries and mitochondria
+X | the risk of ballistic stretching. | Fast bouncing triggers the stretch reflex; The muscle contracts while it's stretched, so it may tear
+C | A set of squats: 5 × 3 repetitions at 120 kg. Work out the total load lifted and name the type of strength trained. | 1,800 kg; Maximum strength
+C | A runner does 5 × 3 minutes at 18 km/h. Work out the distance of one interval and in total. | 900 m; 4,500 m
+C | After 12 weeks, a rower's resting heart rate fell from 60 to 52 and resting cardiac output stayed at 5.2 litres. Work out both stroke volumes. | About 87 ml before; 100 ml after
+X | how circuit training can be made specific to basketball. | Stations copy movements such as jumps, slides and passes; Work and rest times match the game
+X | why a combination of strength and endurance needs careful planning. | The signals for adaptation can disturb each other; Sessions should be separated by hours or days, with the main aim first
+N | A triathlete trains 12 hours a week, 10 of them easy and 2 very hard. ~ this distribution. | About 83% is easy; Easy sessions improve capillaries, mitochondria and fat use; They cause little fatigue; Hard sessions improve VO₂ max and buffering; Both together avoid the tiring middle zone; Elite athletes often train like this; For a person with 3 hours a week, more intensity might be better; Recovery and food must fit
+N | A gymnast can't do the splits, although strength is good. ~ how a programme could improve flexibility. | Test with a goniometer or sit and reach; Stretch warm muscles; Static stretches of 30 seconds, several times; PNF 2 to 3 times a week with a partner; Active stretching for strength in the end position; Progress over 6 weeks or more; Tendons and spindles adapt; Pain is a sign to stop
+N | A 1,500 m runner wants to improve the last lap. ~ which training methods would help. | A stronger aerobic base saves glycogen and delays H⁺; Threshold runs raise the speed at OBLA; Intervals of 300 to 500 m improve buffering; Short sprints improve speed; Strength and plyometrics improve economy; Fast finishes in training teach pacing; Taper before races; Recovery between hard sessions
+E | A gym advertises "Ten minutes of HIIT a day is all you need." ~ this claim. | HIIT saves time and raises VO₂ max; It can improve blood pressure and insulin sensitivity; Short sessions may be easier to keep up; But strength, flexibility and balance also matter; Beginners risk injury; Daily intensity leaves little recovery; Studies often use trained supervisors; UK guidelines: 150 minutes moderate or 75 minutes vigorous a week, plus strength twice; Conclusion: better than nothing, but not all you need
+E | A tennis coach relies only on playing matches and does no extra fitness training. ~ this approach. | Match play is fully specific; It trains skills, tactics and decisions; It motivates; But overload can't be controlled; Weaknesses such as shoulder strength are not trained; One-sided load causes imbalance; Power and speed improve better with separate training; Injury prevention needs strength and mobility; Fatigue disturbs technique; Conclusion: matches are a part, but supplementary training is needed
+S | three differences between weight training for strength and for endurance. | Load: over 85% or 50 to 60% of 1RM; Repetitions: 1 to 5 or 15 and more; Rest: 3 to 5 minutes or less than 1 minute
+## cards
+Which method fits which aim? ~~ Continuous, fartlek: aerobic. HIIT: aerobic + anaerobic. Weights: strength. Plyometrics: power. PNF, static: flexibility. SAQ: speed.
+What are the aerobic adaptations? ~~ Bigger stroke volume, more plasma and red cells, capillaries, myoglobin, mitochondria, enzymes, stronger breathing muscles.
+What are the adaptations to strength training? ~~ More motor units, faster recruitment, type II hypertrophy, PC stores, stronger tendons and bones.
+What are the types of strength? ~~ Maximum, explosive, strength endurance, static and dynamic.
+What are the types of stretching? ~~ Static (active, passive), ballistic, dynamic, PNF.
+How is PNF done? ~~ Stretch, isometric contraction 6 to 10 s, relax, stretch further.
+What do plyometrics need? ~~ A strength base, warm-up, good surface, few repetitions, full rest.
+Why is HIIT popular? ~~ Big gains in VO₂ max and buffering in little time; but tiring, and it needs motivation.

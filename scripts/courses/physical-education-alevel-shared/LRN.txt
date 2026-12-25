@@ -1,0 +1,99 @@
+# Stages and theories of learning (a p o e)
+## green
+What are the three stages of learning (Fitts and Posner)? | Cognitive, associative, autonomous | Positive, negative, zero | Forming, storming, norming | Trait, state, goal
+What is typical of the cognitive stage? | Many mistakes and much thinking | Automatic movement with few mistakes | Attention free for tactics | Perfect timing
+What is typical of the autonomous stage? | Skills are performed automatically | Each step needs conscious thought | Large and frequent errors | The learner needs manual help
+What is typical of the associative stage? | Practice leads to fewer errors | The learner sees the skill for the first time | The learner forgets the skill | Attention is only on opponents
+What is a "learning plateau"? | A period without improvement | A period of fast improvement | The first day of learning | The end of a career
+What is "positive reinforcement"? | Giving something pleasant after a correct action | Giving a penalty after a wrong action | Taking away praise | Ignoring a good action
+What is "negative reinforcement"? | Taking away something unpleasant after a correct action | Adding something unpleasant after a wrong action | Giving a reward for effort | Taking away a reward after a mistake
+What is "punishment" meant to do? | Weaken an unwanted action | Strengthen a correct action | Improve memory | Raise self-confidence
+Who developed operant conditioning? | Skinner | Bandura | Fitts | Hull
+Who developed observational learning? | Bandura | Skinner | Thorndike | Welford
+What are the four processes in Bandura's model? | Attention, retention, motor reproduction, motivation | Input, output, feedback, memory | Drive, habit, arousal, cue | Rest, ice, compression, elevation
+What does "retention" mean in Bandura's model? | Remembering the demonstration | Copying the movement | Wanting to copy | Watching closely
+What does "motor reproduction" mean? | Being physically able to copy the skill | Remembering the skill for a week | Watching the model | Getting a reward
+What helps a learner to pay attention to a demonstration? | A model with high status | A quiet voice from far away | A long, complicated talk | A model who hides the action
+What is "shaping" of behaviour? | Rewarding steps that come closer to the target | Punishing every mistake at once | Showing the perfect skill once | Waiting until the skill appears by itself
+What does Gestalt (insight) learning stress? | Understanding the whole problem | Repeating one part without thought | Punishing mistakes | Copying a model exactly
+Which feedback does a beginner need most? | Simple feedback from the coach | Detailed data on joint angles | No feedback at all | Only feelings from inside the body
+What can cause a plateau? | Boredom or fatigue | Good rest and new goals | Varied practice | A better coach
+Which stage does an international gymnast belong to in a cartwheel? | Autonomous | Cognitive | Associative | None
+What is a "stimulus–response bond"? | A link between situation and action | A link between two muscles | An agreement between coach and player | A connection between bones
+## amber
+Which coaching fits the cognitive stage? | Demonstrations and short, simple instructions | Match analysis with detailed statistics | Tactical variations under great pressure | No demonstrations, only mental practice
+Why can autonomous players look up while dribbling? | The movement needs little attention | They have better eyesight than beginners | They dribble more slowly than beginners | The ball has stopped moving
+How can a coach help a player out of a plateau? | Set new goals and change the practice | Repeat the same drill more often | Remove all feedback for a month | Tell the player to give up the sport
+A coach removes extra running after the team has passed well. What is this? | Negative reinforcement | Positive reinforcement | Punishment | Insight learning
+A coach sets up a target on the wall so that players serve deeper, and praises every hit. Which theory is used? | Operant conditioning | Insight learning | Observational learning | Trait theory
+What is a weakness of operant conditioning? | Learners may not understand why the action works | Learners get too much freedom to solve problems | It can't be used with beginners | It needs a perfect demonstration
+What is a strength of insight learning? | Learners can adapt their solution to new situations | Learners never have to make decisions | Learners need no experience at all | Learners copy the model without any change
+Which session shows insight learning? | A 3 v 2 game, then questions about how to use the space | Fifty passes against a wall, with praise for each hit | A video of an expert that's shown three times | Ten push-ups for each lost ball
+Why should a coach avoid demonstrating badly? | Learners store and copy the wrong picture | Learners pay more attention to mistakes only | Learners lose their physical abilities | Learners will understand the skill better
+A child can't copy a handstand because of weak arms. Which process fails? | Motor reproduction | Attention | Retention | Motivation
+A player remembers a set play thanks to a short cue such as "run, hold, go". Which process is supported? | Retention | Motor reproduction | Motivation | Reinforcement
+Why do some players go back to the associative stage? | They stop practising or change their technique | They've played too many matches successfully | They've improved their physical fitness | They've been praised by the coach
+What does punishment risk? | Fear, anger and loss of motivation | Faster understanding of tactics | Greater trust in the coach | A stronger bond with the right action
+What should feedback be like for autonomous learners? | Detailed, and partly from their own feeling | Very general, and only praise | Only visual, with coloured markers | Given by the coach during each movement
+What does "continuous reinforcement" mean, and who needs it? | Praise after each correct attempt, for beginners | Praise once a month, for beginners | Praise at random, for non-athletes | Praise before the attempt, for experts
+Why does praise lose its effect if it's given for everything? | It no longer tells which action was good | It makes learners forget the skill | It raises the number of plateaus to zero | It strengthens only the correct action
+How long does the associative stage last? | It can take a long time, and some never leave it | It always takes exactly ten hours | It takes one session for each skill | It lasts only until the first success
+Which model would a 12-year-old girl in netball copy most readily? | A skilled player similar in age and sex | A retired male boxer from another country | A coach explaining from behind a desk | A diagram without any person in it
+Which physical cause may lie behind a plateau? | A lack of the strength that the next step needs | Too many goals that are clear and close | Too much variety in the training week | Too little feedback from the league table
+What's the role of motivation in Bandura's model? | It decides whether the learner wants to copy | It decides whether the learner sees the model | It decides how strong the learner's muscles are | It decides how long the picture is stored
+## red
+A learner performs a smash correctly 8 times out of 20 and can say afterwards what went wrong. Which stage, and what helps? | Associative: practice with some guidance and own error detection | Cognitive: first demonstration, manual support and short cues | Autonomous: tactical tasks under pressure | Associative: removal of all practice for a while
+A coach says "no more shuttle runs" after three good sets, and "ten more" after a bad one. Which pair fits? | Negative reinforcement, then punishment | Punishment, then negative reinforcement | Positive reinforcement, then punishment | Negative reinforcement, then positive reinforcement
+A player improves quickly for 5 weeks, then not for 4 weeks, then again after learning a new grip. What is the best explanation? | The old technique had reached its limit | The player had no abilities for the sport | The player had left the autonomous stage | The coach had used too much insight learning
+Which criticism of the three-stage model is most valid? | Stages aren't clearly separated, and a player can be in different ones for different skills | It says that no player can ever reach the last stage in a team game | It ignores that beginners make more mistakes than experts do | It claims that experts need more attention for the movement itself than beginners do
+A hockey coach asks: "Why did the pass not arrive? What could you try?" Which effect is most likely in the long term? | Players learn to solve problems on their own | Players depend more on the coach's commands | Players stop thinking about the game | Players learn a fixed response to one cue
+Why might a video of an expert fail for complete beginners? | It contains too much information at a speed they can't take in | It contains too little information for them to pay attention | It makes motor reproduction easier than a live demonstration | It strengthens the wrong response through reward
+A trampolinist gets a badge for each new move. After two years, the badges stop, and the athlete quits. What does this show? | External rewards can replace the joy of the activity itself | External rewards have no influence at all on behaviour | Punishment is a better method than any reward | Observational learning needs badges to work
+Which plan uses Bandura's four processes in the right order? | Point to the key cue, repeat it, check ability, praise success | Praise success, check ability, repeat the cue, point to it | Check ability, praise success, point to the cue, repeat it | Repeat the cue, point to it, praise success, check ability
+A coach wants a beginner to land safely from a jump. Why is insight learning alone a poor choice? | Trial and error could cause an injury | The beginner would learn too quickly | A landing can't be understood by anyone | Understanding stops the muscles from working
+An experienced player performs worse after being told to think about each part of the serve. Why? | Conscious control disturbs an automatic programme | The player has moved up to a higher stage | Conscious control always improves experts | The memory of the serve has been deleted
+## w-green
+D | a learning plateau | A period in which performance doesn't improve; It can be caused by fatigue, boredom or poor coaching
+D | positive reinforcement | A pleasant stimulus after a correct response; It makes the response more likely to be repeated
+S | the features of the three stages of learning. | Cognitive: thinking, many errors; Associative: practice, fewer errors; Autonomous: automatic, attention free for tactics
+S | Bandura's four processes. | Attention; Retention; Motor reproduction and motivation
+## w-amber
+X | how a coach can use operant conditioning to teach a deep serve in badminton. | Mark a target area at the back of the court; Let the player try and shape behaviour by making the target smaller; Praise each hit at once, so that the bond gets stronger; Change the situation, for example a higher net, so that success becomes likely
+X | three causes of a learning plateau and one way to overcome each. | Boredom: varied practice or new games; Fatigue: rest or distributed practice; Goals too low or too high: set new, suitable goals
+C | Match each statement with a stage: (1) "I think about where to put my hand." (2) "I watch the defender while I dribble." (3) "I notice my mistake after the shot." | Cognitive; Autonomous; Associative
+N | A basketball coach shows a lay-up once, quickly, while talking about tactics. The beginners then try, and most fail. ~ the coach's method using Bandura's model. | Attention: the talk about tactics distracts; Key cues weren't pointed out; Retention: one fast demonstration isn't enough; Repeat slowly and give a cue such as "right, left, up"; Motor reproduction: is the skill suitable, are they strong enough?; Break it down into parts; Motivation: failure lowers it; Praise and early success are needed; A model of similar age could help
+## w-red
+G | "Praise is always better than punishment in coaching." ~ this statement. | Praise strengthens the right response; It raises motivation and confidence; Punishment can cause fear and show only what's wrong; But too much praise loses its value; It must be specific and honest; Punishment can stop dangerous or unfair behaviour quickly; Intrinsic motivation should be kept; Age and personality matter; Negative reinforcement is another way; Conclusion: praise should dominate, with clear and fair consequences for serious breaches
+G | A coach teaches beginners only through insight learning, with games and questions. ~ this approach. | Learners understand the whole and develop creativity; Knowledge can be used in new situations; Motivation is high; But beginners have little experience to build on; It takes time; Wrong techniques may be fixed; Dangerous skills need clear instructions; Demonstrations and reinforcement give quick success; Group size and ability differ; Conclusion: valuable for tactics, but beginners also need models and feedback
+## practice
+D | the autonomous stage | The final stage of learning; Skills are performed automatically, with attention free for tactics
+D | operant conditioning | Learning through the consequences of behaviour; Correct responses are strengthened by reinforcement
+D | insight learning | Learning by understanding the whole problem; The learner finds a solution by thinking and experience
+S | three features of a good demonstration. | Correct and seen by everyone; Key points are shown; Repeated, also slowly
+S | suitable feedback for each stage of learning. | Cognitive: simple, positive, from outside; Associative: more exact, partly from own feeling; Autonomous: detailed and self-evaluated
+X | why a role model improves observational learning. | Learners pay more attention to someone they admire; They want to be like the model, so motivation is higher
+X | the difference between negative reinforcement and punishment. | Negative reinforcement removes something unpleasant after a correct action; Punishment adds something unpleasant after a wrong action
+X | why a coach should reinforce at once. | The learner links the praise with the action; A long delay weakens the bond
+X | why a beginner can't use tactical advice during a dribble. | Attention is fully used by the movement; There's no spare capacity for team mates and opponents
+X | how a coach can support retention. | Repeat the demonstration; Use short cues, pictures or mental practice
+X | why practice must go on in the autonomous stage. | Without practice, the skill gets worse, and the player may go back a stage; New opponents need variations
+C | Performance scores of a learner in weeks 1 to 8: 2, 5, 9, 13, 14, 14, 14, 17. Name the weeks of the plateau and suggest one cause and one solution. | Weeks 5 to 7; For example fatigue or lack of new goals; For example rest or varied practice
+C | Give one example each of positive reinforcement, negative reinforcement and punishment in swimming training. | Praise for a good turn; Ending an extra drill after good starts; Extra lengths for being late
+X | how a coach can use the environment to shape a skill. | Change equipment or space so that the right action is likely; Then make the task harder step by step, and reward success
+X | one strength and one weakness of observational learning. | Gives a quick picture of the whole skill; Learners may copy mistakes or not be able to reproduce it
+X | why self-correction shows progress. | The learner has a clear picture of the skill; Can compare the feeling with it and find errors
+N | A tennis player moves from club to county level and changes the serve grip. Results get worse for two months. ~ this in terms of the stages of learning. | The old serve was autonomous; The new grip takes the player back to the associative stage; More attention is needed; Errors rise and tactics suffer; Old programme interferes: negative transfer; Coach should explain that a dip is normal; Feedback and distributed practice; Matches of low importance; Long-term gain in spin and speed
+N | A PE class learns volleyball. Pupils laugh at mistakes, and the teacher shouts at poor passes. ~ the effects on learning. | Shouting is punishment; Fear and embarrassment reduce attention; Beginners need early success; They don't learn what's right; Bandura: motivation is low; Peers as models may show the wrong attitude; Better: praise for effort and good technique; Easier balls and smaller courts; Rules for respect
+N | A judo coach has athletes watch experts, discuss when a throw works, and then try it in light sparring. ~ which theories are used and how they add to each other. | Watching: observational learning; Attention and retention through a clear model; Discussion: insight; Understanding balance and timing; Sparring: trial and error; Success reinforces the response; Each theory covers a weakness of the others; Safety must be considered; Level of athletes decides the mix
+G | A school uses tablets with slow-motion videos in place of live demonstrations by the teacher. ~ this change. | Videos can be repeated and slowed down; Models are perfect and similar in age; Pupils can compare their own film; Teachers have time for individuals; But live demonstrations show depth and allow questions; Technology costs time and money; Too many details overload beginners; Less movement time if pupils watch too long; Data protection for films; Conclusion: a good addition, not a replacement
+G | "A plateau shows that an athlete has reached the limit of their talent." ~ this statement. | Abilities and body do set limits; At elite level, gains get very small; But plateaus are common at every stage; Causes: fatigue, boredom, poor goals, technique, coaching; Changes in practice often help; Improvement may continue below the surface; New technology or strength can open a new phase; Belief in fixed talent lowers motivation; Conclusion: rarely true, and causes should be tested first
+S | two ways in which coaching changes from the cognitive to the autonomous stage. | From demonstrations to discussion of tactics; From simple outside feedback to detailed feedback and self-analysis
+## cards
+What are the features of each stage? ~~ Cognitive: many errors, thinking. Associative: practice, fewer errors. Autonomous: automatic, attention free.
+What guidance suits each stage? ~~ Cognitive: visual, manual. Associative: visual + verbal. Autonomous: verbal, tactical detail.
+What causes plateaus? ~~ Boredom, fatigue, poor goals, lack of ability or fitness, poor coaching, technique at its limit.
+How do you get out of a plateau? ~~ New goals, varied practice, rest, new technique, better feedback, extra fitness.
+What are the types of reinforcement? ~~ Positive: add pleasant. Negative: remove unpleasant. Punishment: weakens a response.
+What are the strengths of insight learning? ~~ Understanding, creativity, adaptation to new situations.
+What makes a model effective? ~~ Correct, high status, similar to the learner, visible, repeated.
+What do critics say about operant conditioning? ~~ Works fast, but little understanding; depends on rewards.

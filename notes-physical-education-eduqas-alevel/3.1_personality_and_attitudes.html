@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — Personality and Attitudes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Personality and Attitudes</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Sport psychology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why is one player calm in a final and another explosive? This topic compares the theories of <strong>personality</strong> and shows how <strong>attitudes</strong> are formed and can be changed.</p>
+
+<h2>1. Personality: three approaches</h2>
+
+<div class="definition">
+    <strong>Personality</strong> is the pattern of characteristics that makes a person unique. It influences how we think, feel and behave.
+</div>
+
+<table>
+    <tr><th>Approach</th><th>Idea</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Trait</strong></td><td>Personality is <strong>innate</strong> and <strong>stable</strong></td><td>Behaviour can be predicted</td><td>Ignores situation and learning</td></tr>
+    <tr><td><strong>Social learning</strong></td><td>Personality is <strong>learned</strong> from others</td><td>Explains the influence of models</td><td>Ignores inherited differences</td></tr>
+    <tr><td><strong>Interactionist</strong></td><td><strong>Both</strong> work together</td><td>Fits real behaviour best</td><td>Hard to make exact predictions</td></tr>
+</table>
+
+<h3>Trait theory</h3>
+
+<p><strong>Eysenck</strong> described personality on two dimensions:</p>
+
+<table>
+    <tr><th></th><th><strong>Stable</strong></th><th><strong>Neurotic</strong> (anxious, moody)</th></tr>
+    <tr><td><strong>Extrovert</strong> (outgoing)</td><td>Lively, relaxed: e.g. a natural leader</td><td>Touchy, restless</td></tr>
+    <tr><td><strong>Introvert</strong> (quiet)</td><td>Calm, thoughtful</td><td>Shy, worried</td></tr>
+</table>
+
+<p>He linked extroversion with the <strong>reticular activating system</strong> (RAS) in the brain. Extroverts are <strong>less easily</strong> aroused, so they look for stimulation. Introverts are aroused quickly and prefer quiet.</p>
+
+<p><strong>Type A</strong> people are competitive, impatient and easily stressed. <strong>Type B</strong> people are relaxed and patient.</p>
+
+<p><em>An athlete's test says "stable introvert", but in finals the athlete explodes. What does this show?</em></p>
+
+<div class="answer">
+    <p>Traits alone don't predict behaviour well. The situation (pressure, opponents, crowd) also matters. This is the main criticism of trait theory.</p>
+</div>
+
+<h3>Social learning theory</h3>
+
+<p>People <strong>observe</strong> and <strong>copy</strong> significant others: parents, friends, coaches, stars. Behaviour is copied more readily if the model has high <strong>status</strong>, is <strong>similar</strong> and is <strong>rewarded</strong> (Bandura). A young player who sees a star argue with the referee may copy it.</p>
+
+<h3>The interactionist approach</h3>
+
+<div class="definition">
+    <strong>B = f(P × E)</strong> (Lewin): <strong>b</strong>ehaviour is a <strong>f</strong>unction of <strong>p</strong>ersonality and <strong>e</strong>nvironment.
+</div>
+
+<p><strong>Hollander</strong> described three layers:</p>
+
+<ol>
+    <li><strong>Psychological core:</strong> true values and beliefs; the most <strong>stable</strong>, hard to see</li>
+    <li><strong>Typical responses:</strong> the usual reaction to situations</li>
+    <li><strong>Role-related behaviour:</strong> depends on the <strong>situation</strong>; changes most and is easy to see</li>
+</ol>
+
+<p><em>A player is quiet at home, loud as a captain and polite with referees. Which is the "real" person?</em></p>
+
+<div class="answer">
+    <p>All of these are <strong>roles</strong>. The core, such as a strong sense of fairness, stays the same. A coach shouldn't judge from one situation.</p>
+</div>
+
+<p><strong>For coaches:</strong> know your players, watch them in different situations, recognise which situations cause problems, and adapt the <strong>environment</strong>, for example with small groups for shy players.</p>
+
+<h3>Profiling</h3>
+
+<p>The <strong>profile of mood states</strong> (POMS) measures tension, depression, anger, <strong>vigour</strong>, fatigue and confusion. Successful athletes often show the <strong>iceberg profile</strong>: high vigour, and low values in the rest. But the profile may be the <strong>result</strong> of success and not its cause, and answers can be faked.</p>
+
+<div class="exam-tip">Studies have found <strong>no single "champion personality"</strong>. Never recommend selecting a team by personality tests alone.</div>
+
+<h2>2. Attitudes</h2>
+
+<div class="definition">
+    An <strong>attitude</strong> is a learned tendency to think, feel and act in a certain way towards an <strong>attitude object</strong>, such as training, an opponent or a referee.
+</div>
+
+<h3>How attitudes are formed</h3>
+
+<p>Through <strong>family</strong>, <strong>friends</strong>, <strong>teachers and coaches</strong>, <strong>media</strong>, culture and above all your own <strong>experience</strong>. Success and praise lead to positive attitudes. Embarrassment leads to negative ones. A negative attitude based on too little knowledge is a <strong>prejudice</strong>.</p>
+
+<h3>The triadic model</h3>
+
+<table>
+    <tr><th>Part</th><th>Means</th><th>Positive</th><th>Negative</th></tr>
+    <tr><td><strong>Cognitive</strong></td><td>Beliefs</td><td>"Fitness training helps me"</td><td>"It's a waste of time"</td></tr>
+    <tr><td><strong>Affective</strong></td><td>Feelings</td><td>Enjoys it</td><td>Finds it boring</td></tr>
+    <tr><td><strong>Behavioural</strong></td><td>Actions</td><td>Goes regularly</td><td>Finds excuses</td></tr>
+</table>
+
+<p>The three parts don't always agree. A person can <strong>believe</strong> in exercise and <strong>like</strong> it but still not <strong>do</strong> it, because time, money or friends are missing. <strong>Specific</strong> attitudes ("I like the Tuesday session") predict behaviour better than general ones.</p>
+
+<p><em>Of 200 pupils, 80% say exercise is important, 60% enjoy it and 35% exercise three times a week. What should a school do?</em></p>
+
+<div class="answer">
+    <p>Belief isn't the problem. The gap lies between feeling and <strong>doing</strong>. So it should offer easy access: clubs at lunchtime, activities with friends, choice.</p>
+</div>
+
+<h3>Changing attitudes</h3>
+
+<p><strong>1. Cognitive dissonance (Festinger)</strong></p>
+
+<div class="definition">
+    If two parts of an attitude are in <strong>conflict</strong>, a person feels uneasy and changes the attitude to get rid of the feeling.
+</div>
+
+<table>
+    <tr><th>Change this part</th><th>How</th><th>Example: warm-ups</th></tr>
+    <tr><td><strong>Cognitive</strong></td><td>New facts</td><td>Show lower injury rates</td></tr>
+    <tr><td><strong>Affective</strong></td><td>Make it fun</td><td>Ball games, music</td></tr>
+    <tr><td><strong>Behavioural</strong></td><td>Get them to do it, reward it</td><td>Player leads the warm-up and gets praise</td></tr>
+</table>
+
+<p><strong>2. Persuasive communication</strong></p>
+
+<table>
+    <tr><th>Factor</th><th>Works best if ...</th></tr>
+    <tr><td><strong>Speaker</strong></td><td>Expert, trusted, admired</td></tr>
+    <tr><td><strong>Message</strong></td><td>Clear, relevant, honest</td></tr>
+    <tr><td><strong>Receiver</strong></td><td>Open to change, able to understand</td></tr>
+    <tr><td><strong>Situation</strong></td><td>Calm, right time, support from others</td></tr>
+</table>
+
+<p>Strong, long-held attitudes are hard to change.</p>
+
+<h2>3. Applying it: a scenario</h2>
+
+<p><em>A talented 15-year-old skips strength sessions: "They're boring, and I'm fast anyway."</em></p>
+
+<div class="answer">
+    <p>All three parts are negative. The coach could show sprint data before and after strength training (<strong>cognitive</strong>), use a partner, music and choice (<strong>affective</strong>) and set a small goal with praise (<strong>behavioural</strong>). An older, respected player should deliver the message. Once one part changes, dissonance arises, and the others can follow.</p>
+</div>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how a coach could use the interactionist approach. (3 marks)</em></p>
+
+<div class="answer">
+    <p>The coach learns how each player reacts and in which situations problems arise. For example, one player gets aggressive in derbies. The coach then changes the environment by practising under similar pressure, or substitutes the player in time.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>trait</strong> and <strong>social learning</strong> theory.</li>
+    <li>Forgetting <strong>examples</strong> for each part of the triadic model.</li>
+    <li>Writing that attitudes are "innate". They're <strong>learned</strong>.</li>
+    <li>Describing dissonance without saying <strong>how</strong> the coach creates it.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the three approaches with strengths and weaknesses?</li>
+    <li>Can you explain Hollander's layers with an example?</li>
+    <li>Can you describe an attitude with the triadic model?</li>
+    <li>Can you give a plan to change a negative attitude?</li>
+</ul>
+
+</div>
+</body>
+</html>

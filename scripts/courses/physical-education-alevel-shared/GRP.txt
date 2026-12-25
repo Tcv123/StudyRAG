@@ -1,0 +1,99 @@
+# Groups, teams and leadership (a p o e)
+## green
+What makes a number of people a "group"? | Interaction and a common goal | The same age and height | Standing in the same place | The same shoe brand
+What is the first stage in Tuckman's model? | Forming | Storming | Norming | Performing
+What happens in the "storming" stage? | Conflict over roles and status | The group meets for the first time | Everyone works perfectly together | The group splits up for good
+What happens in the "norming" stage? | Rules and roles are agreed | Conflicts are at their worst | Members meet for the first time | The group reaches its best results
+What is the "performing" stage? | The group works effectively towards its goal | Members fight about roles | Members get to know each other for the first time | Members leave the group
+What is "cohesion"? | The forces that hold a group together | The conflict in a group | The number of people in a group | The speed of a group's attack
+What is "task cohesion"? | Working together for a common goal | Being good friends off the pitch | Wearing the same kit | Travelling on the same bus
+What is "social cohesion"? | Liking each other and getting on well | Playing the tactics well | Winning each match | Training at the same time each week
+What does Steiner's model say? | Actual = potential productivity − faulty processes | Actual = potential productivity + luck | Actual = number of players × effort | Potential = actual productivity − talent
+What is "social loafing"? | Reduced effort in a group because it isn't noticed | More effort in a group because others watch | Rest between two matches | A celebration with the team
+What is the "Ringelmann effect"? | Average individual effort falls as the group grows | Average individual effort rises as the group grows | Large groups never lose | Groups are always better than individuals
+What is a "prescribed" leader? | One who's appointed from outside | One who's chosen by the group itself | One who never speaks | One who leads only in training
+What is an "emergent" leader? | One who comes from within the group | One who's appointed by the board | One who's hired from another club | One who's named by the league
+What is an "autocratic" leader? | One who makes decisions alone | One who shares decisions | One who leaves the group alone | One who has no aims
+What is a "democratic" leader? | One who involves the group in decisions | One who gives orders without reasons | One who never makes decisions | One who thinks only of results
+What is a "laissez-faire" leader? | One who leaves decisions to the group | One who controls each detail | One who punishes mistakes | One who gives orders in danger
+Which leadership style suits dangerous situations? | Autocratic | Laissez-faire | Democratic | None
+What does trait theory say about leaders? | They're born with leadership qualities | They learn by copying others | They change with each situation | They're elected by the group
+What does social learning theory say about leaders? | They learn by watching role models | They're born to lead | They need no followers | They depend on height and body size
+What does "actual productivity" mean? | The real performance of a team | The best possible performance of a team | The number of training hours | The loss through injury
+## amber
+A team has the best players in the league but finishes sixth. How does Steiner explain this? | Losses through poor coordination and motivation | Losses through a low potential productivity | Gains through strong group processes | Gains through social cohesion
+What is a coordination loss? | Badly timed passes and unclear tactics | Lack of effort by a player who hides | A shortage of money in the club | A player's low maximum strength
+What is a motivation loss? | A player tries less, as nobody notices it | A pass is mistimed in a set move | Players don't know the tactics | The ball is wet and hard to catch
+Which measure best reduces social loafing? | Give each player individual feedback and a role | Make the group larger and the tasks unclear | Praise only the team as a whole | Hide statistics from the players
+Which sport needs most task cohesion through interaction? | Volleyball | Golf | Archery | Swimming
+In which type of sport is co-action typical? | A rowing relay of single boats | Basketball | Netball | Hockey
+Which statement about cohesion and success is right? | Each can strengthen the other | Success always comes first and cohesion has no effect | Cohesion is important only for individual sports | Friends always play better than rivals
+Can a team without social cohesion be successful? | Yes, if task cohesion is high | No, never | Yes, but only in individual sports | Only if there's no coach
+What helps a new group through the storming stage? | Open talks, clear roles and common goals | Ignoring conflicts until they disappear | Changing the captain each day | Removing all rules
+According to Fiedler, when is a task-oriented leader most effective? | In very favourable or very unfavourable situations | Only in moderately favourable situations | Only when relationships are perfect | Never, as groups need friendship
+According to Fiedler, when is a relationship-oriented leader most effective? | In moderately favourable situations | In very unfavourable situations | In very favourable situations | In dangerous situations only
+In Chelladurai's model, what leads to high performance and satisfaction? | Required, preferred and actual behaviour match | Required and preferred behaviour are opposites | The leader ignores the group's wishes | The leader follows only personal habits
+Which characteristic belongs to the "situation" in Chelladurai's model? | Time pressure or danger | The leader's personality | The group's preferred style | The leader's experience
+Which leader is most readily accepted by the players? | An emergent one who knows the group | A prescribed one whom nobody knows | One who was sacked by a rival | One without any knowledge of the sport
+What's an advantage of a prescribed leader? | New ideas and an objective view | Full knowledge of all friendships in the group | Acceptance from the first day without effort | No need for any communication
+Which style suits a small, experienced and friendly group with enough time? | Democratic | Autocratic | Laissez-faire in all cases | Command by punishment
+What's a risk of the laissez-faire style? | Members lose direction and motivation | Members get too many orders | Decisions are made too quickly | Members become dependent on the leader
+Why does an autocratic leader suit a large group of beginners? | Quick, clear instructions keep order and safety | Beginners have the experience to decide together | Large groups have more time for discussion | Beginners dislike being told what to do
+What is the interactionist view of leadership? | Leaders have qualities that fit certain situations | Leaders are born and can lead in every situation | Leaders only copy other leaders | Leaders depend on the size of the club
+What's a danger of strong social cohesion? | Cliques form, and players avoid criticism | Players run more for each other | Players communicate too clearly | New players are accepted too quickly
+## red
+Rope-pull test: 1 person 85 kg, 2 persons 155 kg, 4 persons 270 kg, 8 persons 440 kg. How much does each person pull on average in the group of 8? | 55 kg, about 65% of the single value | 85 kg, 100% of the single value | 67.5 kg, about 79% of the single value | 44 kg, about 52% of the single value
+In the same test, how large is the total loss for the group of 8 compared with its potential? | 240 kg | 440 kg | 680 kg | 30 kg
+A club has bought five stars. They hardly pass to each other, argue about free kicks and have won 2 of 10 matches. Which analysis fits? | Storming stage with low task cohesion and coordination losses | Performing stage with high task cohesion and no losses | Norming stage with social loafing by all the players | Forming stage with high social cohesion and a clear structure
+A mountain leader usually discusses the route with an experienced group. Fog comes in and the path is lost. What should happen? | Change to an autocratic style until the group is safe | Change to a laissez-faire style until the fog has gone | Keep the democratic style, as the group prefers it | Vote on a new leader before going on
+Players prefer a friendly, democratic coach. The situation, a relegation match in three days, needs clear orders. The coach leads democratically. What does Chelladurai's model predict? | Players are satisfied, but performance may suffer | Performance is best, but players are dissatisfied | Both are at their best, as styles match | Both are at their lowest, as nothing matches
+Which evidence speaks against the "Great Man" theory? | A successful captain fails as a coach of another team | Many leaders are self-confident and speak well | Some people take the lead in each group they join | Children of leaders sometimes become leaders
+Statistics show a midfielder covers 11.5 km when GPS is on and 9.8 km when it's off. What does this suggest, and what helps? | Social loafing: individual performance must stay visible | Overtraining: distances should no longer be measured | Coordination loss: more set moves should be practised | High task cohesion: the player runs for the team
+Which strategy targets coordination losses and not motivation losses? | Practising set plays until the timing is right | Praising effort in front of the group | Setting individual goals for each player | Giving each player a responsible role
+A successful team replaces six of its eleven players in the summer. What should the coach expect? | A return to forming and storming before results improve | A direct step into performing without any conflict | An end of all group processes, as players are professionals | A rise in actual productivity above potential productivity
+Which leader fits Fiedler's model for a poorly organised group with bad relationships and an unclear task? | Task-oriented | Relationship-oriented | Laissez-faire | None can lead it
+## w-green
+D | social loafing | The loss of individual effort in a group; Because the player believes that it isn't noticed
+D | task cohesion | How well members work together to reach a common goal; For example in tactics and set plays
+S | Steiner's model of group productivity. | Actual productivity equals potential productivity minus losses due to faulty processes; Losses come from coordination and motivation
+S | the four stages of group formation. | Forming and storming; Norming and performing
+## w-amber
+X | four strategies to increase cohesion in a new team. | Team-building activities away from the pitch; Clear roles for each member; Common goals set together; Praise for cooperation, and avoiding cliques
+X | how a coach can use different leadership styles in one training session. | Autocratic: safety rules in the weights room; Democratic: players help to choose tactics; Laissez-faire: experienced players plan their own warm-up; The style depends on situation, group and leader
+C | A tug-of-war team of 5: each member can pull 80 kg alone. Together they pull 330 kg. Work out the potential productivity, the loss and the average pull per person. | 400 kg; 70 kg; 66 kg
+N | A youth netball team has two groups of friends that hardly pass to each other. Results are getting worse. ~ the group processes and what the coach should do. | Cliques: social cohesion within subgroups; Low task cohesion in the whole team; Coordination losses as passes are missing; Group is in or back in storming; Mix groups in training; Common goals and rules; Roles that depend on each other; Team-building; Talks with both leaders of the cliques; Rewards for assists
+## w-red
+G | "Leaders are born, not made." ~ this statement. | Trait or Great Man theory: confidence, intelligence, charisma; Some take the lead from childhood; But no list of traits predicts leaders in all situations; Social learning: skills are copied from models; Leadership courses improve communication; Interactionist view: qualities must fit the situation; Fiedler and Chelladurai show the role of situation and group; Good leaders in sport fail in other fields; Conclusion: certain traits help, but learning and situation decide
+G | "A team of friends will always beat a team of stars." ~ this statement. | Social cohesion improves communication and willingness to help; Friends stay together after defeats; But task cohesion is more closely linked with success; Stars have a higher potential productivity; Steiner: losses decide what's left of it; Friends may avoid criticism; Interactive sports need more cohesion than co-active ones; Stars can develop task cohesion with good leadership; Success itself creates cohesion; Conclusion: "always" is wrong; talent plus good processes wins
+## practice
+D | cohesion | The forces that keep members together in a group; It has a task side and a social side
+D | an autocratic leader | A leader who makes decisions alone; The focus is on the task
+D | a prescribed leader | A leader who's appointed from outside the group; For example by a governing body
+S | three features of a group. | Common goal; Interaction and communication; Feeling of identity
+S | three qualities of a good leader. | Communication; Knowledge and experience; Empathy, or organisation and vision
+X | why the Ringelmann effect happens. | Coordination gets harder in large groups; Members reduce effort, as their part isn't seen
+X | why roles are important in a team. | Each player knows what to do; Responsibility lowers social loafing
+X | why emergent leaders may lack new ideas. | They've grown up in the group; They share its habits and may be biased by friendships
+X | how success influences cohesion. | Winning creates pride and good feelings; Members want to stay, and trust in tactics grows
+X | why a laissez-faire style can work with elite athletes. | They're experienced and motivated; They want responsibility for their own training
+X | the difference between co-active and interactive sports in terms of cohesion. | Interactive: success depends on cooperation, so task cohesion is vital; Co-active: results are added, so it matters less
+C | Eight rowers have a potential of 8 × 420 W. The boat measures an average total of 2,990 W. Work out the potential, the loss and the loss in per cent. | 3,360 W; 370 W; About 11%
+C | Choose a style and give a reason: (1) first abseil with a school class, (2) planning the season with a senior squad, (3) a friendly kickabout of adults. | Autocratic, danger; Democratic, experience and time; Laissez-faire, no pressure
+X | how a leader can reduce conflict in the storming stage. | Listen to all sides and explain roles; Direct attention to the common goal
+X | how GPS data can reduce social loafing. | Each player's effort becomes visible; Individual feedback and goals can be given
+X | why a captain should be respected and not only popular. | Decisions must be accepted under pressure; Performance and fairness make the captain a role model
+N | A new coach arrives in mid-season. The last one was democratic; the new one gives orders and changes the captain. After five matches, results are better, but three players want to leave. ~ this using Chelladurai's model. | Situation: risk of relegation needs quick decisions; Required: autocratic; Group prefers: democratic; Actual: autocratic; Matches the situation: performance better; Doesn't match preference: satisfaction falls; Long term, cohesion may suffer; Explain decisions; Involve players step by step when the pressure is lower
+N | Two relay teams: A has times of 10.2, 10.3, 10.3 and 10.4 s, total 41.2; race time 39.4. B: 10.0, 10.1, 10.1 and 10.2, total 40.4; race time 39.3. ~ the group productivity. | B has the higher potential by 0.8 s; But in the race, it's ahead by only 0.1 s; A gains 1.8 s through flying changes, B only 1.1 s; B has coordination losses; Baton changes need practice; Order of runners; Perhaps little time together; Motivation less likely; More changes at full speed would improve B
+N | A PE teacher forms groups of eight for a hill-walking project. In two groups, only three pupils do the work. ~ the causes and solutions. | Social loafing; Large groups: Ringelmann; No clear roles; Work isn't visible; Stronger pupils take over; Smaller groups of four; Roles such as navigator or first aid; Individual log books; Interesting tasks for each; Feedback for each pupil; Group agreement on rules
+G | "Team-building weekends are a waste of money." ~ this statement. | They can help new groups in the forming stage; Trust and communication grow; Social cohesion rises; But effects may fade quickly; Task cohesion develops in training and matches; Forced fun can annoy members; Costs and tiredness; Must have aims and follow-up; Cheaper forms exist; Conclusion: useful if linked with goals and roles, not as a cure for all problems
+G | "The democratic style is the best leadership style in modern sport." ~ this statement. | Players take part and accept decisions; Experience of the group is used; Satisfaction and motivation rise; But it takes time; In time-outs and danger, clear orders are needed; Beginners lack experience; Large groups are hard to consult; Personality of the leader matters; Fiedler and Chelladurai: fit is decisive; Conclusion: often good in planning, but effective leaders change styles
+S | two causes of social loafing in a team. | Effort isn't noticed or valued; Low confidence, or belief that others aren't trying either
+## cards
+What are Tuckman's stages? ~~ Forming (meet), storming (conflict), norming (agree), performing (work well).
+What are the two losses in Steiner's model? ~~ Coordination (timing, tactics) and motivation (social loafing).
+How do you reduce social loafing? ~~ Roles, individual goals and feedback, statistics, video, small groups, variety, responsibility.
+What are the leadership styles? ~~ Autocratic: decides alone. Democratic: shares. Laissez-faire: leaves it to the group.
+What are Chelladurai's three characteristics and behaviours? ~~ Situation, leader, group → required, actual, preferred behaviour → performance and satisfaction.
+What does Fiedler's model say? ~~ Task-oriented: very favourable or very unfavourable situations. Relationship-oriented: in between.
+How do prescribed and emergent leaders compare? ~~ Prescribed: new ideas, but must win trust. Emergent: respected, but may be biased.
+What are the theories of leadership? ~~ Trait (born), social learning (copied), interactionist (person + situation).

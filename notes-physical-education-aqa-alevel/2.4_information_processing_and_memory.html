@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.4 — Information Processing and Memory</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Information Processing and Memory</h1>
+<p class="spec-ref">AQA A-level Physical Education (7582) &mdash; Paper 1: Skill acquisition</p>
+
+<h2>What this topic covers</h2>
+
+<p>A returner in tennis has half a second to see, decide and move. This topic explains how the brain <strong>processes information</strong>, how <strong>memory</strong> works and why some players seem to have so much time.</p>
+
+<h2>1. A simple model of information processing</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The multi-store model" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_mem" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sensory store</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Under 1 s,</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">very large</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Selective attention</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Filters out</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">noise</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_mem)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Short-term memory</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">7 ± 2 items,</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">up to 30 s</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_mem)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Long-term memory</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">No known limit</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937"></text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_mem)"/>
+</svg></div>
+
+<table>
+    <tr><th>Step</th><th>What happens</th><th>Example: netball pass</th></tr>
+    <tr><td><strong>Input</strong></td><td>Eyes, ears and <strong>proprioceptors</strong> take in information</td><td>Player sees team mates, hears calls</td></tr>
+    <tr><td><strong>Perception</strong></td><td>Detect, compare, recognise</td><td>"She's free on the left"</td></tr>
+    <tr><td><strong>Decision</strong></td><td>Choose a response from memory</td><td>Bounce pass</td></tr>
+    <tr><td><strong>Output</strong></td><td>Motor programme goes to the muscles</td><td>The pass</td></tr>
+    <tr><td><strong>Feedback</strong></td><td>Result and feeling are stored</td><td>"It arrived"</td></tr>
+</table>
+
+<h3>Whiting's model</h3>
+
+<p><strong>Display</strong> (surroundings) → <strong>receptors</strong> → <strong>perceptual mechanism</strong> (interprets) → <strong>translatory mechanism</strong> (decides) → <strong>effector mechanism</strong> (sends impulses) → <strong>muscular system</strong> → <strong>output</strong> and <strong>feedback</strong>.</p>
+
+<h3>Welford's model</h3>
+
+<p>Sense organs → <strong>perception</strong> with the short-term store → <strong>decision</strong> with the long-term store → <strong>effector control</strong> → response. <strong>Intrinsic</strong> and <strong>extrinsic</strong> feedback go back to the start.</p>
+
+<div class="definition">
+    <strong>DCR:</strong> <strong>d</strong>etection of a stimulus, <strong>c</strong>omparison with memory, <strong>r</strong>ecognition.
+</div>
+
+<h2>2. Selective attention</h2>
+
+<div class="definition">
+    <strong>Selective attention</strong> filters <strong>relevant</strong> cues from irrelevant ones.
+</div>
+
+<p>It protects short-term memory from overload and speeds up decisions. Coaches improve it when they point out key cues, make the stimulus stronger (bright ball), and train with match-like <strong>distractions</strong>.</p>
+
+<h2>3. The memory stores</h2>
+
+<table>
+    <tr><th>Store</th><th>Capacity</th><th>Duration</th><th>Job</th></tr>
+    <tr><td><strong>Short-term sensory store</strong></td><td>Very large</td><td>Under 1 second</td><td>Takes in everything; attention selects</td></tr>
+    <tr><td><strong>Short-term memory</strong></td><td><strong>5 to 9</strong> items</td><td>Up to about <strong>30 seconds</strong></td><td>"Work space": compares and decides</td></tr>
+    <tr><td><strong>Long-term memory</strong></td><td>Unlimited</td><td>Up to a lifetime</td><td>Skills, patterns, experience</td></tr>
+</table>
+
+<p><em>A coach gives eight instructions in a time-out. Players remember two. Why?</em></p>
+
+<div class="answer">
+    <p>Short-term memory holds only 5 to 9 items, and noise and stress lower this. Without rehearsal, information is lost in about 30 seconds. <strong>Two or three</strong> short points work better.</p>
+</div>
+
+<h3>The working memory model (Baddeley and Hitch)</h3>
+
+<table>
+    <tr><th>Part</th><th>Job</th></tr>
+    <tr><td><strong>Central executive</strong></td><td>Controls attention and the other parts</td></tr>
+    <tr><td><strong>Phonological loop</strong></td><td>Sounds and words, e.g. a call</td></tr>
+    <tr><td><strong>Visuospatial sketchpad</strong></td><td>Pictures, space and feel of the movement</td></tr>
+    <tr><td><strong>Episodic buffer</strong></td><td>Links these with long-term memory into one event</td></tr>
+</table>
+
+<h3>Better storage</h3>
+
+<ul>
+    <li><strong>Chunking:</strong> group items: "Red 7 Blue" stands for a whole line-out move</li>
+    <li><strong>Chaining:</strong> link each move to the next</li>
+    <li><strong>Rehearsal:</strong> practise physically and <strong>mentally</strong></li>
+    <li><strong>Meaning, fun and reward:</strong> link with what players know</li>
+</ul>
+
+<h2>4. Reaction, movement and response time</h2>
+
+<table>
+    <tr><th>Time</th><th>From ... to ...</th></tr>
+    <tr><td><strong>Reaction time</strong></td><td>Stimulus → <strong>start</strong> of the movement</td></tr>
+    <tr><td><strong>Movement time</strong></td><td>Start → <strong>end</strong> of the movement</td></tr>
+    <tr><td><strong>Response time</strong></td><td>Stimulus → end: <strong>reaction + movement</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p><em>Reaction 0.22 s, dive 0.40 s: response time <strong>0.62 s</strong>. A shot that takes 0.55 s can be saved only with anticipation.</em></p>
+</div>
+
+<p>A <strong>simple</strong> reaction has one stimulus and one response (the gun). A <strong>choice</strong> reaction has several.</p>
+
+<h3>What affects it?</h3>
+
+<p>Age, sex, fatigue, drugs, strength of the signal, number of <strong>choices</strong>, expectation and experience.</p>
+
+<div class="definition">
+    <strong>Hick's law:</strong> the more choices, the longer the reaction time. The increase gets smaller and smaller.
+</div>
+
+<ul>
+    <li><strong>Attack:</strong> use many different serves or moves.</li>
+    <li><strong>Defence:</strong> cut down options, for example force the opponent to one side.</li>
+</ul>
+
+<h3>The psychological refractory period</h3>
+
+<div class="definition">
+    While the brain is processing a <strong>first</strong> stimulus, a <strong>second</strong> one has to wait. This delay is the <strong>psychological refractory period</strong>.
+</div>
+
+<p>The <strong>single-channel hypothesis</strong> compares the brain with a bottleneck: only one stimulus passes at a time.</p>
+
+<p><em>How does a basketball player use this?</em></p>
+
+<div class="answer">
+    <p>The player fakes a shot (S1). The defender begins to jump. Then the player drives past (S2). The defender can only react after S1 has been processed, so the response comes too late.</p>
+</div>
+
+<h3>Anticipation</h3>
+
+<p>Good players predict what will happen from early <strong>cues</strong>: ball toss, hips, grip, habits of the opponent. This saves more time than faster reactions. But if the prediction is <strong>wrong</strong>, the response is even later. Opponents therefore <strong>hide</strong> or fake cues.</p>
+
+<h2>5. Motor programmes</h2>
+
+<div class="definition">
+    A <strong>motor programme</strong> is a stored plan of a movement in long-term memory. It's made of smaller <strong>subroutines</strong>.
+</div>
+
+<p>A tennis serve consists of stance, grip, toss, swing and follow-through. In experts, it runs automatically, and attention is free.</p>
+
+<h2>6. Schema theory (Schmidt)</h2>
+
+<p>We don't store every movement, but <strong>rules</strong> (schemas) that we adapt to new situations.</p>
+
+<table>
+    <tr><th>Schema</th><th>Source of information</th><th>Question</th></tr>
+    <tr><td><strong>Recall</strong> (starts the movement)</td><td><strong>Initial conditions</strong></td><td>Where am I?</td></tr>
+    <tr><td></td><td><strong>Response specifications</strong></td><td>What do I have to do?</td></tr>
+    <tr><td><strong>Recognition</strong> (controls it)</td><td><strong>Sensory consequences</strong></td><td>How did it feel?</td></tr>
+    <tr><td></td><td><strong>Response outcomes</strong></td><td>What happened?</td></tr>
+</table>
+
+<p><strong>For coaches:</strong> use <strong>varied</strong> practice with match-like situations, give feedback and praise, and explain how the rule can be used elsewhere.</p>
+
+<h2>7. Worked example: the numbers behind a return</h2>
+
+<p><em>A serve reaches the returner after 0.60 s. The player needs 0.25 s to react and 0.45 s to move. Can the player return it?</em></p>
+
+<div class="answer">
+    <p>Response time = 0.25 + 0.45 = <strong>0.70 s</strong>. That's 0.10 s too long. So the player must <strong>anticipate</strong> by at least 0.10 s, for example from the ball toss or the angle of the racket.</p>
+</div>
+
+<p>How can training help?</p>
+
+<table>
+    <tr><th>Part</th><th>Training</th><th>Likely gain</th></tr>
+    <tr><td><strong>Reaction time</strong></td><td>Practise with the real signal, stay alert, cut down options</td><td>Small</td></tr>
+    <tr><td><strong>Movement time</strong></td><td>Power, footwork, technique</td><td>Medium</td></tr>
+    <tr><td><strong>Anticipation</strong></td><td>Video of opponents, learn key cues</td><td><strong>Largest</strong> in open skills</td></tr>
+</table>
+
+<p><em>Why is a sprinter's reaction faster than a returner's?</em></p>
+
+<div class="answer">
+    <p>The sprinter has a <strong>simple</strong> reaction: one signal and one response. The returner has a <strong>choice</strong> reaction with many possible serves and strokes. By Hick's law, this takes longer.</p>
+</div>
+
+<h2>8. Why experts seem to have more time</h2>
+
+<p>In studies, experts remember the positions of players in a <strong>real</strong> match picture much better than novices. With <strong>random</strong> positions, the advantage is gone. So they don't have a "bigger" memory. They store <strong>meaningful patterns</strong>.</p>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain three strategies that help a gymnast to store a routine in long-term memory. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Chunking: the gymnast groups moves into three short sequences. Chaining: the end of each move is linked with the start of the next. Rehearsal: the routine is repeated physically and in the mind, with music that makes it meaningful.</p>
+</div>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>reaction</strong> and <strong>response</strong> time.</li>
+    <li>Saying that short-term memory holds "7 seconds".</li>
+    <li>Forgetting that wrong anticipation costs time.</li>
+    <li>Describing a model without a sporting <strong>example</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you take a skill through the stages of processing?</li>
+    <li>Can you compare the memory stores and suggest strategies?</li>
+    <li>Can you explain Hick's law and the refractory period with examples?</li>
+    <li>Can you explain how experts use cues and patterns?</li>
+</ul>
+
+</div>
+</body>
+</html>

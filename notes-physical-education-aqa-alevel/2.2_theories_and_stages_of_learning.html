@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.2 — Theories and Stages of Learning</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Theories and Stages of Learning</h1>
+<p class="spec-ref">AQA A-level Physical Education (7582) &mdash; Paper 1: Skill acquisition</p>
+
+<h2>What this topic covers</h2>
+
+<p>A beginner watches the ball; an expert watches the game. This topic explains the <strong>stages</strong> a learner goes through, why progress sometimes stops and which <strong>theories</strong> help coaches to teach.</p>
+
+<h2>1. Stages of learning (Fitts and Posner)</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Stages of learning" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_stage" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Cognitive</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Understand,</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">many errors</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Associative</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Practise,</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">fewer errors</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_stage)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Autonomous</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Automatic,</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">attention is free</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_stage)"/>
+</svg></div>
+
+<table>
+    <tr><th></th><th><strong>Cognitive</strong></th><th><strong>Associative</strong></th><th><strong>Autonomous</strong></th></tr>
+    <tr><td><strong>What it looks like</strong></td><td>Slow, jerky, many errors</td><td>Smoother, fewer errors</td><td>Fluent, automatic</td></tr>
+    <tr><td><strong>Attention</strong></td><td>On the movement</td><td>Partly on the movement</td><td>On <strong>tactics</strong> and opponents</td></tr>
+    <tr><td><strong>Guidance</strong></td><td>Demonstration, manual help, short instructions</td><td>Demonstration + verbal advice</td><td>Detailed verbal advice, video</td></tr>
+    <tr><td><strong>Feedback</strong></td><td>Simple, positive, from <strong>outside</strong></td><td>More exact; learner begins to <strong>feel</strong> mistakes</td><td>Detailed; self-analysis</td></tr>
+    <tr><td><strong>Practice</strong></td><td>Simple, distributed</td><td>A lot of it, growing variety</td><td>Match-like, under pressure</td></tr>
+</table>
+
+<p>The associative stage can last a <strong>long</strong> time, and some people never leave it. Without practice, or with a change of technique, players can <strong>go back</strong> a stage. A player can also be in different stages for different skills.</p>
+
+<p><em>Why can an expert look up while dribbling?</em></p>
+
+<div class="answer">
+    <p>The movement is stored as an automatic programme and needs hardly any attention. So there's capacity for team mates and opponents.</p>
+</div>
+
+<h2>2. The learning plateau</h2>
+
+<div class="definition">
+    A <strong>plateau</strong> is a period in which performance doesn't improve.
+</div>
+
+<table>
+    <tr><th>Cause</th><th>Solution</th></tr>
+    <tr><td><strong>Boredom</strong></td><td>Varied practice, games</td></tr>
+    <tr><td><strong>Fatigue</strong></td><td>Rest, distributed practice</td></tr>
+    <tr><td><strong>Goals</strong> too low or too high</td><td>New SMART goals</td></tr>
+    <tr><td><strong>Technique</strong> at its limit</td><td>Learn a new technique</td></tr>
+    <tr><td><strong>Fitness</strong> missing</td><td>Train strength, speed or mobility</td></tr>
+    <tr><td><strong>Poor coaching</strong></td><td>Better feedback, new ideas</td></tr>
+</table>
+
+<h2>3. Operant conditioning (Skinner)</h2>
+
+<div class="definition">
+    Behaviour is <strong>shaped</strong> by its <strong>consequences</strong>. Correct actions are strengthened by reinforcement, so a <strong>stimulus–response bond</strong> forms.
+</div>
+
+<ol>
+    <li>The coach <strong>changes the environment</strong> (for example a target on the court).</li>
+    <li>The learner tries (trial and error).</li>
+    <li>Steps in the right direction are <strong>reinforced</strong>.</li>
+    <li>The task gets harder.</li>
+</ol>
+
+<table>
+    <tr><th>Consequence</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Positive reinforcement</strong></td><td>Something pleasant is <strong>added</strong> after a correct action</td><td>Praise</td></tr>
+    <tr><td><strong>Negative reinforcement</strong></td><td>Something unpleasant is <strong>removed</strong> after a correct action</td><td>"Good, no more shuttle runs"</td></tr>
+    <tr><td><strong>Punishment</strong></td><td>Something unpleasant follows a <strong>wrong</strong> action</td><td>Extra laps</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Negative reinforcement isn't punishment.</strong> It <strong>strengthens</strong> a correct action.</div>
+
+<p><em>Strength:</em> quick success, good for beginners. <em>Weakness:</em> learners may not understand <strong>why</strong> it works.</p>
+
+<h2>4. Observational learning (Bandura)</h2>
+
+<div class="definition">
+    People learn by <strong>watching and copying</strong> others.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Bandura’s observational learning" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_ban" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Attention</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Notice the</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">key cues</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Retention</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Store a</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">picture</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_ban)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Motor reproduction</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Be able</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to copy</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_ban)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Motivation</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Want</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to copy</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_ban)"/>
+</svg></div>
+
+<table>
+    <tr><th>Process</th><th>Meaning</th><th>What the coach does</th></tr>
+    <tr><td><strong>Attention</strong></td><td>Notice the key points</td><td>Visible, attractive model; point to <strong>one or two</strong> cues</td></tr>
+    <tr><td><strong>Retention</strong></td><td>Remember the picture</td><td>Repeat, slow motion, key words, mental practice</td></tr>
+    <tr><td><strong>Motor reproduction</strong></td><td>Be physically able to copy</td><td>Choose the right difficulty; give time to practise</td></tr>
+    <tr><td><strong>Motivation</strong></td><td>Want to copy</td><td>Praise, success, role models</td></tr>
+</table>
+
+<p>The model is copied more readily if it has <strong>high status</strong>, is <strong>similar</strong> to the learner (age, sex, level) and is <strong>successful</strong> or rewarded.</p>
+
+<p><em>A coach shows a lay-up once, quickly, while talking about tactics. What goes wrong?</em></p>
+
+<div class="answer">
+    <p>The talk disturbs <strong>attention</strong>. One fast demonstration isn't enough for <strong>retention</strong>. Maybe the learners lack the coordination for <strong>motor reproduction</strong>. After many failures, <strong>motivation</strong> falls. Better: a slow, repeated demonstration with the cue "right, left, up".</p>
+</div>
+
+<h2>5. Learning by understanding</h2>
+
+<p>Learners solve a <strong>problem as a whole</strong>. They use experience and thinking, and not just a fixed response. For example, a coach lets players play 3 v 2 and then asks: "Where was the space?"</p>
+
+<p>This is <strong>insight learning</strong>, the <strong>Gestalt</strong> theory: "the whole is more than the sum of its parts."</p>
+
+<p><em>Strengths:</em> understanding, creativity, adaptation to new situations. <em>Weaknesses:</em> it takes time, needs experience and is unsafe for dangerous skills.</p>
+
+<h2>6. Social development theory (Vygotsky)</h2>
+
+<p>Learning happens through <strong>interaction</strong> with others, first between people and then inside the learner. A <strong>more knowledgeable other</strong> (MKO), such as a coach or team mate, helps. The <strong>zone of proximal development</strong> lies between what learners can do alone and what they can do <strong>with help</strong>. The coach should set tasks there.</p>
+
+<h2>7. Worked example: a scenario</h2>
+
+<p><em>Performance scores of a learner in weeks 1 to 8: 2, 5, 9, 13, 14, 14, 14, 17. What happened, and what should the coach have done?</em></p>
+
+<div class="answer">
+    <p>The learner improved quickly in the first four weeks. Then came a <strong>plateau</strong> from week 5 to week 7. Possible causes are fatigue, boredom or a goal that had been reached. The jump to 17 in week 8 suggests that something changed: a rest, a new goal or a better technique. The coach could have ended the plateau earlier by varying practice, setting a new goal and giving more exact feedback.</p>
+</div>
+
+<p><em>A county player changes the grip for the serve, and results get worse for two months. Is that a bad sign?</em></p>
+
+<div class="answer">
+    <p>Not necessarily. The old serve was <strong>autonomous</strong>. With the new grip, the player goes back to the <strong>associative</strong> stage and needs attention for the movement again. The old programme also interferes with the new one. The coach should explain this before the change and plan it for a time without important matches.</p>
+</div>
+
+<h2>8. Which theory when?</h2>
+
+<table>
+    <tr><th>Learner or skill</th><th>Good choice</th></tr>
+    <tr><td><strong>Beginner, closed skill</strong></td><td>Demonstration + positive reinforcement</td></tr>
+    <tr><td><strong>Dangerous skill</strong></td><td>Clear model, small steps</td></tr>
+    <tr><td><strong>Tactics, open skill</strong></td><td>Problem-solving in games</td></tr>
+    <tr><td><strong>Expert</strong></td><td>Discussion, video, own solutions</td></tr>
+</table>
+
+<p>Good coaches <strong>combine</strong> them: show it, let players try, praise progress, ask questions.</p>
+
+<h2>9. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how a coach can use operant conditioning to teach a deep serve in badminton. (4 marks)</em></p>
+
+<div class="answer">
+    <p>The coach marks a large target at the back of the court. The player tries, and each hit is praised at once, which strengthens the bond. Step by step, the target gets smaller, so behaviour is shaped. If serves improve, an extra drill can be dropped as negative reinforcement.</p>
+</div>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Calling negative reinforcement a punishment.</li>
+    <li>Listing Bandura's processes without <strong>applying</strong> them.</li>
+    <li>Saying that experts need no feedback.</li>
+    <li>Putting a <strong>person</strong> in one stage. It depends on the <strong>skill</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe each stage with guidance, feedback and practice?</li>
+    <li>Can you give four causes of a plateau with solutions?</li>
+    <li>Can you apply Skinner and Bandura to a named skill?</li>
+    <li>Can you compare the theories and choose one for a scenario?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+# The neuromuscular system (a p o e)
+## green
+What is a "motor unit"? | One motor neuron and all the fibres it supplies | One muscle fibre and all the neurons that reach it | One muscle and the bone to which it's attached | One sarcomere with its actin and myosin
+What does the "all-or-none law" state? | All fibres of a motor unit contract fully or not at all | All motor units of a muscle contract at the same time | All fibres of a muscle contract with half of their force | All muscles of a joint contract or relax together
+Which fibre type is slow oxidative? | Type I | Type IIa | Type IIx | Type III
+Which fibre type is fast glycolytic? | Type IIx | Type I | Type IIa | Cardiac fibre
+Which fibre type is fast oxidative glycolytic? | Type IIa | Type I | Type IIx | Smooth fibre
+Which event depends most on type I fibres? | Marathon | 100 m sprint | Shot put | High jump
+Which event depends most on type IIx fibres? | 100 m sprint | Marathon | 10,000 m run | Triathlon
+What is the gap between a neuron and a muscle fibre called? | Synaptic cleft | Sarcomere | Tendon | Axon hillock
+Which chemical carries the impulse across to the muscle fibre? | Acetylcholine | Adrenaline | Insulin | Lactate
+What is a "sarcomere"? | The smallest contractile unit of a muscle fibre | The membrane around a whole muscle | The end of a motor neuron | The store of glycogen in a muscle
+Which protein forms the thick filament? | Myosin | Actin | Troponin | Tropomyosin
+Which protein forms the thin filament? | Actin | Myosin | Collagen | Myoglobin
+Which ion is released to start a contraction? | Calcium | Iron | Chloride | Iodide
+What is an "action potential"? | An electrical impulse along a neuron or fibre | A store of energy in the muscle | A chemical in the synaptic cleft | A stretch of the tendon
+What do muscle spindles detect? | Changes in muscle length and the speed of stretch | Changes in blood pressure | Changes in carbon dioxide | Changes in skin temperature
+What do Golgi tendon organs detect? | Tension in the muscle | Oxygen in the muscle | Length of the bone | Level of glycogen
+What does "PNF" stand for? | Proprioceptive neuromuscular facilitation | Progressive neural fitness | Passive nerve function | Peripheral neuron firing
+Which fibres have the most mitochondria? | Type I | Type IIx | Type IIa and IIx equally | None of the fibre types
+Which fibres contract with the most force? | Type IIx | Type I | Type IIa | All with the same force
+Which property is typical of type I fibres? | High resistance to fatigue | Large store of phosphocreatine | High speed of contraction | Large motor neuron
+## amber
+What is "wave summation"? | Repeated impulses arrive before the fibre can relax, so force adds up | Several muscles contract one after another, so the movement gets larger | Fewer motor units are recruited, so the force of the muscle falls | One impulse reaches all muscles at once, so force stays the same
+What is a "tetanic contraction"? | A smooth, sustained maximal contraction | A single short twitch | A contraction without any impulse | A slow relaxation of a muscle
+What is "spatial summation"? | Recruiting more and larger motor units to increase force | Sending impulses to one motor unit more slowly | Reducing the number of active motor units over time | Lengthening the sarcomere to increase force
+Which motor units are recruited first as intensity rises? | Small, slow ones | Large, fast glycolytic ones | All of them at once | Only fast oxidative ones
+How does the body avoid fatigue in a long, submaximal hold? | It rotates the work between motor units | It uses only type IIx motor units | It stops all impulses to the muscle | It contracts the antagonist fully
+Why does a fine movement of the eye need small motor units? | Few fibres per neuron allow precise control | Many fibres per neuron allow precise control | Large neurons send impulses more slowly | Small motor units create the greatest force
+What does calcium bind to? | Troponin | Myosin heads | Acetylcholine | ATP
+What happens when troponin changes shape? | Tropomyosin moves away from the binding sites on actin | Myosin breaks down into actin | Calcium is pumped out of the muscle cell | The motor neuron is switched off
+What is the role of ATP in the cross-bridge cycle? | It lets the myosin head detach and reset | It covers the binding sites on the actin | It carries the impulse across the synapse | It stores calcium in the sarcomere
+What happens to the length of actin and myosin during contraction? | It stays the same, but they slide past each other | Both filaments get shorter by half | Actin gets shorter, and myosin gets longer | Both filaments get longer than the sarcomere
+Which adaptation can endurance training bring to type IIa fibres? | More mitochondria and capillaries | Fewer mitochondria and capillaries | A smaller motor neuron in every fibre | A complete change into cardiac muscle
+Which change explains strength gains in the first weeks of training? | Better recruitment and coordination of motor units | A doubling of the number of fibres | A change of type IIx into type I fibres | A loss of Golgi tendon organs
+In PNF, what follows the isometric contraction? | A further stretch of the relaxed muscle | A maximal sprint | A concentric contraction with weights | A period of plyometric jumps
+What is "autogenic inhibition"? | Golgi tendon organs cause the muscle to relax under high tension | Muscle spindles cause the muscle to contract when it's stretched | The brain switches off all muscles in deep sleep | The antagonist contracts to protect the joint
+What is the "stretch reflex"? | A stretched muscle contracts to protect itself | A stretched muscle relaxes at once and gets longer | A contracted muscle stretches its antagonist | A tendon shortens when it gets cold
+Which fibre type would be the most useful in a 400 m race? | Type IIa | Type I | Smooth fibre | Cardiac fibre
+A muscle biopsy shows 80% type I fibres. Which event would suit the athlete? | Long-distance cycling | Weightlifting | Long jump | Javelin throw
+Which system prepares the body for "fight or flight"? | Sympathetic nervous system | Parasympathetic nervous system | Digestive system | Lymphatic system
+Why do type IIx fibres tire quickly? | They rely on anaerobic glycolysis and have few mitochondria | They rely on fat and have many capillaries | They have small stores of PC and glycolytic enzymes | They contract slowly and need a lot of oxygen
+How does a warm-up affect nerve impulses? | They travel faster | They travel more slowly | They stop at the synapse | They aren't affected
+## red
+A lifter raises 40 kg and then 90 kg with the same muscle. How is the extra force produced? | More and larger motor units fire at a higher frequency | The same motor units contract with half of their fibres | The all-or-none law stops working at higher loads | The sarcomeres grow longer during the lift
+After eight weeks, a novice's squat is up by 25%, but thigh size is unchanged. What explains this best? | Neural adaptation: more motor units, better synchronised | Hyperplasia: twice as many fibres in the same space | Hypertrophy: thicker fibres in the same space | A shift from type I fibres to type IIx fibres
+Why might static PNF stretching just before a high jump be unwise? | Reduced muscle stiffness and neural drive can lower power for a time | Increased muscle temperature can lower power for several days | It breaks down the PC stores that are needed for the jump | It turns type IIx fibres into type I fibres
+Which order fits a rise in intensity from walking to sprinting? | Type I, then type IIa, then type IIx | Type IIx, then type IIa, then type I | Type IIa, then type I, then type IIx | All types together from the first step
+A poison stops the breakdown of acetylcholine at the synapse. What would happen first? | The muscle would go on being stimulated and couldn't relax | The muscle would never receive an impulse from the neuron | The muscle would lose its calcium and stay relaxed | The muscle would change into slow-twitch muscle
+Which finding fits a tendon that protects itself under extreme load? | Golgi tendon organs inhibit the motor neuron, so force drops | Muscle spindles excite the motor neuron, so force drops | Calcium binds to the tendon, so force rises | Acetylcholine is stored in the tendon, so force rises
+Two twins have the same proportion of fibres. One trains for the marathon, the other for the shot. What differs most after ten years? | Size, enzymes and capillaries of the fibres | The number of motor neurons in the spine | The all-or-none response of motor units | The type of protein in the thin filaments
+A sprinter's force drops in the last 20 m although motivation is maximal. Which cause fits the neuromuscular system? | PC is nearly used up, and calcium release and cross-bridge cycling slow down | Glycogen and fat are used up completely, so no motor unit can be recruited | Type I fibres take over all of the work, because they produce more force | Acetylcholine is replaced by adrenaline at the neuromuscular junction
+Which statement about plyometric training is best supported? | It uses the stretch reflex and elastic energy to increase force | It stops the stretch reflex, so that the muscle can relax | It trains mainly type I fibres through long contractions | It lowers the frequency of impulses to the motor units
+Force from one motor unit: single twitch 10 N, tetanus 40 N. A muscle uses 60 such units in tetanus. What force is this in theory? | 2,400 N | 600 N | 100 N | 1,500 N
+## w-green
+D | a motor unit | A motor neuron and all the muscle fibres that it supplies; They follow the all-or-none law
+D | the all-or-none law | If an impulse reaches the threshold, all the fibres of the motor unit contract fully; If it doesn't, none of them contract
+S | three characteristics of type IIx muscle fibres. | High speed and force of contraction; Large stores of PC and high anaerobic capacity; Low resistance to fatigue
+X | why type I fibres suit endurance events. | They have many mitochondria, capillaries and much myoglobin; They produce ATP aerobically, so they resist fatigue
+## w-amber
+X | how the strength of a muscle contraction can be increased. | Spatial summation: more and larger motor units are recruited; Wave summation: impulses follow each other before the fibres relax; At a high frequency, this leads to a tetanic contraction
+X | the role of muscle spindles and Golgi tendon organs in PNF stretching. | In a stretch, muscle spindles detect the change in length and cause a stretch reflex; In the isometric contraction, Golgi tendon organs detect high tension; They inhibit the muscle (autogenic inhibition), so it relaxes; It can then be stretched further
+X | how a nerve impulse reaches a muscle fibre. | An action potential travels down the axon of the motor neuron; Acetylcholine is released into the synaptic cleft; It binds to receptors, and if the threshold is reached, an action potential begins in the fibre
+N | In a 1,500 m race, the pace is steady for three laps and then ends in a sprint. ~ how muscle fibres and motor units are used during the race. | At a steady pace, type I and type IIa motor units do most of the work; Small motor units are recruited first; Type IIa fibres add speed and can use oxygen; Work rotates between motor units, which delays fatigue; In the sprint, type IIx motor units are added (spatial summation); The frequency of impulses rises (wave summation); Fast fibres produce lactate and tire quickly; So the sprint can be held only for a short time
+## w-red
+E | A talent scheme wants to select young sprinters by muscle biopsy, "because fibre type decides who will be fast". ~ this plan. | The share of fast fibres is mainly inherited; Type II fibres contract with more speed and force; Elite sprinters often have a high proportion; But a biopsy samples only a small part of one muscle; Training changes the size and enzymes of the fibres; Type IIx and IIa can shift; Technique, coordination, limb length and motivation matter; It's invasive and raises ethical questions with children; Simple sprint and jump tests are cheaper and more valid; Conclusion: fibre type matters, but biopsy isn't a good selection tool
+E | A gymnastics coach wants to replace all static stretching with PNF. ~ this change. | PNF uses the Golgi tendon organs to relax the muscle; It often leads to faster gains in range; It also adds an isometric contraction; But a trained partner is needed; It takes more time and may be uncomfortable; Wrong technique risks strains; Just before a performance, power may fall; Static stretching is simple and can be done alone; Dynamic stretching suits the warm-up; Conclusion: use PNF in separate flexibility sessions and keep the other methods
+## practice
+D | wave summation | Repeated impulses reach a motor unit before it can relax fully; So the force of each contraction builds on the last one
+D | the sarcomere | The smallest contractile unit of a muscle fibre; It contains overlapping actin and myosin filaments
+D | autogenic inhibition | A reflex in which the Golgi tendon organs detect high tension; It makes the same muscle relax
+S | three differences between type I and type IIa fibres. | Type IIa contract faster; Type IIa produce more force; Type I resist fatigue for longer
+S | what happens in the cross-bridge cycle. | The myosin head binds to actin; It pulls the actin towards the middle of the sarcomere (power stroke); ATP binds, and the head detaches and resets
+X | the role of calcium in a muscle contraction. | It's released from the sarcoplasmic reticulum; It binds to troponin; Tropomyosin moves away, so myosin can bind to actin
+X | why a precise dart throw needs small motor units. | Each neuron supplies few fibres; So force can be changed in tiny steps
+X | why strength rises quickly at the start of weight training. | More motor units are recruited and fire together; Inhibition by the antagonist and Golgi tendon organs falls; Muscle size changes only later
+X | how endurance training affects muscle fibres. | More mitochondria and aerobic enzymes; More capillaries and myoglobin; Type IIx fibres take on properties of type IIa
+X | the stretch reflex in a plyometric jump. | A fast eccentric stretch is detected by muscle spindles; They cause a stronger concentric contraction; Elastic energy adds to the force
+X | the difference between the sympathetic and the parasympathetic nervous system in sport. | Sympathetic: prepares for exercise, raises heart rate and breathing; Parasympathetic: slows them down and helps recovery
+X | how the body can hold a plank without all fibres tiring at once. | Only some motor units are active at a time; Others rest, and they alternate
+C | Fibre types in the thigh of three athletes (type I / type II): 78/22, 35/65, 52/48. Match them with a 100 m sprinter, a marathon runner and an untrained person. | Marathon runner; 100 m sprinter; Untrained person
+C | A muscle has 240 motor units with an average force of 12 N each. What force is produced if 25% and if 100% of them are active? | 720 N; 2,880 N
+C | Range of hip flexion before and after six weeks: static group 82° to 90°, PNF group 81° to 95°. Work out both gains and draw a conclusion. | 8° and 14°; PNF was more effective in this study
+N | A weightlifter performs one maximal lift and then ten light ones. ~ the recruitment of motor units in both tasks. | Maximal lift: almost all motor units are recruited; Large type IIx units produce the greatest force; Impulses arrive at a high frequency, up to tetanus; It lasts a few seconds and uses ATP and PC; Light lifts: small type I and some IIa units; Lower frequency; Units can alternate; Towards the end, more units join in as others tire
+N | A dancer with tight hamstrings works with a partner on PNF stretching. ~ how one cycle of the stretch works. | The partner moves the leg to the point of mild discomfort; Muscle spindles detect the stretch; The dancer pushes against the partner for 6 to 10 seconds; This is an isometric contraction; Golgi tendon organs detect the tension; They override the spindles and relax the hamstrings; The leg can be moved further; The cycle is repeated three times or more
+N | A 60-year-old begins strength training after years without exercise. ~ the neuromuscular changes to expect. | With age, type II fibres shrink and motor units are lost; First gains are neural: better recruitment; Fibres fire together; Later, hypertrophy of mainly type II fibres; More force and power; Balance and reaction to stumbling improve; Tendons get stronger; Load must rise gradually
+E | "Fast-twitch fibres are better than slow-twitch fibres." ~ this statement. | Fast fibres produce more force and speed; They decide sprints, jumps and throws; They grow more with strength training; But they tire quickly; Slow fibres work for hours with oxygen; They support posture and recovery between sprints; Many sports need both, with IIa as a bridge; Health also depends on aerobic capacity; Conclusion: "better" depends on the task
+E | A football club spends most of its pre-season on neural training: jumps, sprints and heavy lifts with few repetitions. ~ this approach. | It improves recruitment and firing frequency; Power and acceleration rise without much extra mass; Decisive moments in matches are explosive; But players run 10 to 12 km per match; Type I and IIa fibres need aerobic training; Recovery between sprints depends on oxygen; High load after a break risks strains; Skills and tactics need time; Conclusion: valuable, but in balance with aerobic work and a gradual build-up
+S | two reasons why type IIa fibres are useful for games players. | They produce fast, strong contractions; They resist fatigue better than type IIx, as they can also work aerobically
+## cards
+How do type I, IIa and IIx fibres compare? ~~ I: slow, aerobic, resists fatigue. IIa: fast, both systems. IIx: fastest, anaerobic, tires quickly.
+What are the steps of the sliding filament theory? ~~ Calcium binds to troponin, tropomyosin moves, myosin binds to actin, power stroke, ATP lets go.
+What are the two ways to increase muscle force? ~~ Spatial summation (more units) and wave summation (more frequent impulses).
+What do muscle spindles and Golgi tendon organs do? ~~ Spindles detect stretch and cause contraction; Golgi tendon organs detect tension and cause relaxation.
+What are the steps of PNF? ~~ Stretch, isometric push for 6 to 10 s, relax, stretch further, repeat.
+What happens at the neuromuscular junction? ~~ The impulse releases acetylcholine, which crosses the cleft and starts an action potential in the fibre.
+Which neural adaptations follow strength training? ~~ More motor units, faster firing, better synchronisation, less inhibition.
+How do fibre types adapt to endurance training? ~~ More mitochondria, capillaries, myoglobin; IIx move towards IIa.

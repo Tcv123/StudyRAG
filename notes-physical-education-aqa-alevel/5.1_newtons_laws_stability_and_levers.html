@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.1 — Newton’s Laws, Stability and Levers</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.1 Newton’s Laws, Stability and Levers</h1>
+<p class="spec-ref">AQA A-level Physical Education (7582) &mdash; Paper 2: Biomechanical movement</p>
+
+<h2>What this topic covers</h2>
+
+<p>Biomechanics explains sport with physics. This topic covers <strong>Newton's laws</strong>, <strong>forces</strong>, the <strong>centre of mass</strong> and <strong>levers</strong>, and shows you how to use them in calculations and explanations.</p>
+
+<h2>1. Newton's laws</h2>
+
+<table>
+    <tr><th>Law</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>1st: inertia</strong></td><td>A body stays at rest or at constant velocity unless a net external force acts</td><td>A ball on the penalty spot stays there until it's kicked</td></tr>
+    <tr><td><strong>2nd: acceleration</strong></td><td><strong>F = ma</strong>: acceleration is proportional to force and in its direction</td><td>The harder the kick, the faster the ball speeds up</td></tr>
+    <tr><td><strong>3rd: action and reaction</strong></td><td>Every action has an equal and opposite reaction</td><td>The foot pushes the ground back; the ground pushes the runner forward</td></tr>
+</table>
+
+<p><em>Apply all three laws to a sprint start.</em></p>
+
+<div class="answer">
+    <p><strong>First:</strong> the sprinter stays still in the blocks until a force acts. <strong>Second:</strong> the greater the force on the blocks, the greater the acceleration. <strong>Third:</strong> the feet push back and down, and the blocks push the sprinter forward and up with the same force.</p>
+</div>
+
+<div class="exam-tip">Action and reaction act on <strong>different</strong> bodies, so they don't cancel each other out.</div>
+
+<h3>The formulae</h3>
+
+<table>
+    <tr><th>Quantity</th><th>Formula</th><th>Unit</th></tr>
+    <tr><td><strong>Weight</strong></td><td>mass × g (about 10 m/s²)</td><td>N</td></tr>
+    <tr><td><strong>Force</strong></td><td>mass × acceleration</td><td>N</td></tr>
+    <tr><td><strong>Momentum</strong></td><td>mass × velocity</td><td>kg m/s</td></tr>
+</table>
+
+<div class="answer">
+    <p><em>A jumper of 70 kg pushes with 2,100 N.</em> Weight = 700 N. Net force = 2,100 − 700 = 1,400 N. Acceleration = 1,400 ÷ 70 = <strong>20 m/s²</strong> upwards.</p>
+</div>
+
+<div class="answer">
+    <p><em>Player A: 90 kg at 5 m/s = 450 kg m/s. Player B: 70 kg at 7 m/s = 490 kg m/s.</em> <strong>B</strong> is harder to stop.</p>
+</div>
+
+<h2>2. Forces and free body diagrams</h2>
+
+<div class="definition">
+    A <strong>free body diagram</strong> shows all forces on one body as arrows. The <strong>length</strong> shows the size, the <strong>start</strong> shows the point of action.
+</div>
+
+<table>
+    <tr><th>Force</th><th>Acts from</th><th>Direction</th></tr>
+    <tr><td><strong>Weight (W)</strong></td><td>Centre of mass</td><td>Down</td></tr>
+    <tr><td><strong>Reaction (R)</strong></td><td>Contact point</td><td>Up, at right angles to the surface</td></tr>
+    <tr><td><strong>Friction (F)</strong></td><td>Contact point</td><td>Along the surface, against sliding</td></tr>
+    <tr><td><strong>Air resistance (AR)</strong></td><td>Centre of mass</td><td>Against motion</td></tr>
+</table>
+
+<table>
+    <tr><th>Comparison</th><th>Effect</th></tr>
+    <tr><td><strong>R &gt; W</strong></td><td>Accelerates <strong>up</strong> (take-off)</td></tr>
+    <tr><td><strong>R = W</strong></td><td>No change in vertical motion</td></tr>
+    <tr><td><strong>F &gt; AR</strong></td><td><strong>Speeds up</strong></td></tr>
+    <tr><td><strong>F = AR</strong></td><td>Constant speed</td></tr>
+    <tr><td><strong>F &lt; AR</strong></td><td>Slows down</td></tr>
+</table>
+
+<p><strong>Friction</strong> depends on the surfaces, on the force that presses them together and on temperature. Athletes raise it with spikes, studs and chalk, and reduce it with wax on skis.</p>
+
+<p><em>Why does friction on an accelerating sprinter point <strong>forward</strong>?</em></p>
+
+<div class="answer">
+    <p>The foot tries to slide <strong>backward</strong>. Friction acts against this sliding, so it points forward and drives the runner.</p>
+</div>
+
+<h2>3. Centre of mass and stability</h2>
+
+<div class="definition">
+    The <strong>centre of mass</strong> is the point at which body mass is balanced in all directions. It changes with the position of the body and can lie <strong>outside</strong> it, for example in the Fosbury flop.
+</div>
+
+<table>
+    <tr><th>More stable</th><th>Less stable</th></tr>
+    <tr><td><strong>Low</strong> centre of mass</td><td>High centre of mass</td></tr>
+    <tr><td><strong>Wide</strong> base of support, many contact points</td><td>Small base</td></tr>
+    <tr><td><strong>Line of gravity</strong> in the middle of the base</td><td>Line of gravity near the edge or outside</td></tr>
+    <tr><td><strong>Greater mass</strong></td><td>Small mass</td></tr>
+</table>
+
+<p>The <strong>line of gravity</strong> runs vertically down from the centre of mass. If it leaves the base, the body begins to <strong>topple</strong>.</p>
+
+<ul>
+    <li><strong>Judo, scrum:</strong> bent knees, wide base: hard to move</li>
+    <li><strong>Sprint start:</strong> line of gravity near the front edge: <strong>unstable on purpose</strong>, so the start is quick</li>
+    <li><strong>Handstand:</strong> small base and high centre of mass: small errors lead to a fall</li>
+</ul>
+
+<p>In the high jump, lifting the arms and free leg raises the centre of mass <strong>before</strong> take-off. With an arched back, it may even pass <strong>below</strong> the bar.</p>
+
+<h2>4. Levers</h2>
+
+<div class="definition">
+    A <strong>lever</strong> is a rigid bar that turns about a point. In the body, the <strong>bone</strong> is the bar, the <strong>joint</strong> the fulcrum, the <strong>muscle</strong> the effort and the weight of the limb or object the load.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 660 225" style="width:100%;max-width:660px;height:auto" role="img" aria-label="The three classes of lever" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="105" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">First class: F in the middle</text><line x1="15" y1="110" x2="195" y2="110" stroke="#1f2937" stroke-width="6"/><path d="M105,114 l-13,24 h26 Z" fill="#15803d"/><text x="105" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#15803d">Fulcrum</text><line x1="30" y1="48" x2="30" y2="96" stroke="#dc2626" stroke-width="3"/><path d="M30,105 L36,96 L24,96 Z" fill="#dc2626"/><text x="30" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#dc2626">Load</text><line x1="180" y1="48" x2="180" y2="96" stroke="#2563eb" stroke-width="3"/><path d="M180,105 L186,96 L174,96 Z" fill="#2563eb"/><text x="180" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#2563eb">Effort</text><text x="105" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Nodding, throw-in (triceps)</text><text x="325" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">Second class: L in the middle</text><line x1="235" y1="110" x2="415" y2="110" stroke="#1f2937" stroke-width="6"/><path d="M250,114 l-13,24 h26 Z" fill="#15803d"/><text x="250" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#15803d">Fulcrum</text><line x1="325" y1="48" x2="325" y2="96" stroke="#dc2626" stroke-width="3"/><path d="M325,105 L331,96 L319,96 Z" fill="#dc2626"/><text x="325" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#dc2626">Load</text><line x1="400" y1="172" x2="400" y2="125" stroke="#2563eb" stroke-width="3"/><path d="M400,116 L394,125 L406,125 Z" fill="#2563eb"/><text x="400" y="188" text-anchor="middle" font-size="12.5" font-weight="400" fill="#2563eb">Effort</text><text x="325" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ankle when standing on tiptoe</text><text x="545" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">Third class: E in the middle</text><line x1="455" y1="110" x2="635" y2="110" stroke="#1f2937" stroke-width="6"/><path d="M470,114 l-13,24 h26 Z" fill="#15803d"/><text x="470" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#15803d">Fulcrum</text><line x1="620" y1="48" x2="620" y2="96" stroke="#dc2626" stroke-width="3"/><path d="M620,105 L626,96 L614,96 Z" fill="#dc2626"/><text x="620" y="42" text-anchor="middle" font-size="12.5" font-weight="400" fill="#dc2626">Load</text><line x1="545" y1="172" x2="545" y2="125" stroke="#2563eb" stroke-width="3"/><path d="M545,116 L539,125 L551,125 Z" fill="#2563eb"/><text x="545" y="188" text-anchor="middle" font-size="12.5" font-weight="400" fill="#2563eb">Effort</text><text x="545" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Elbow in a biceps curl</text>
+</svg></div>
+
+<p>Remember <strong>1-2-3 → F-L-E</strong>: the part in the <strong>middle</strong>.</p>
+
+<table>
+    <tr><th>Class</th><th>Middle</th><th>Example</th><th>Advantage</th></tr>
+    <tr><td><strong>First</strong></td><td><strong>F</strong>ulcrum</td><td>Neck when heading; triceps extending the elbow</td><td>Depends on the arms</td></tr>
+    <tr><td><strong>Second</strong></td><td><strong>L</strong>oad</td><td>Ankle on tiptoe</td><td><strong>Force:</strong> heavy loads with little effort</td></tr>
+    <tr><td><strong>Third</strong></td><td><strong>E</strong>ffort</td><td>Biceps flexing the elbow; most joints</td><td><strong>Speed</strong> and range</td></tr>
+</table>
+
+<h3>Mechanical advantage</h3>
+
+<div class="definition">
+    <strong>Mechanical advantage = effort arm ÷ load arm.</strong> Over 1: the lever is good for force. Under 1: a <strong>mechanical disadvantage</strong>, but good for speed and range.
+</div>
+
+<p><strong>Effort × effort arm = load × load arm</strong></p>
+
+<div class="answer">
+    <p><em>Forearm: effort arm 4 cm, load arm 32 cm, load 50 N.</em> Effort = 50 × 32 ÷ 4 = <strong>400 N</strong>. The muscle must pull 8 times as hard as the load. In return, the hand moves 8 times as far and as fast.</p>
+</div>
+
+<h3>Longer levers</h3>
+
+<p>A longer lever gives its end a higher <strong>linear speed</strong>. That's why throwers and servers extend the arm, and why rackets and bats help. But a longer, heavier lever needs more <strong>effort</strong> and is harder to control. So children use short rackets.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why most levers in the body are third class and what this means for sport. (4 marks)</em></p>
+
+<div class="answer">
+    <p>The muscle inserts close to the joint, between fulcrum and load. So the effort arm is short and the load arm long. Muscles must produce large forces to move small loads. In return, hands and feet move fast and through a wide range, which helps with throwing and kicking.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Using <strong>mass</strong> in kg as a force. Weight = mass × 10.</li>
+    <li>Drawing the reaction force from the centre of mass.</li>
+    <li>Saying that friction always slows an athlete down.</li>
+    <li>Forgetting to subtract <strong>weight</strong> in vertical calculations.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you state and apply all three laws to a named skill?</li>
+    <li>Can you draw a free body diagram for a sprint start, mid-flight and landing?</li>
+    <li>Can you explain stability with four factors?</li>
+    <li>Can you identify lever classes and work out effort and mechanical advantage?</li>
+</ul>
+
+</div>
+</body>
+</html>

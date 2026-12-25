@@ -1,0 +1,99 @@
+# Memory and information processing (a p o e)
+## green
+What is the first step in information processing? | Input from the senses | The movement itself | Feedback from the coach | Storage for life
+What are the three main stages in processing after input? | Perception, decision, action | Rest, work, recovery | Attention, praise, reward | Storming, norming, performing
+What is "selective attention"? | Filtering relevant from irrelevant information | Remembering everything that you see | Moving to the ball as fast as possible | Listening to the crowd
+What is the capacity of short-term memory? | About 5 to 9 items | About 50 to 90 items | Unlimited | Only 1 item
+How long does short-term memory hold information without rehearsal? | Up to about 30 seconds | Up to 30 minutes | Up to 30 days | For life
+What is the capacity of long-term memory? | Practically unlimited | 5 to 9 items | 30 items | One item per sense
+What is "reaction time"? | The time from the stimulus to the start of the movement | The time from the start to the end of the movement | The time from the stimulus to the end of the movement | The time between two matches
+What is "movement time"? | The time from the start to the end of the movement | The time from the stimulus to the first movement | The time needed to choose a tactic | The time for a signal to reach the eye
+What is "response time"? | Reaction time plus movement time | Reaction time minus movement time | Movement time only | Reaction time multiplied by two
+What does Hick's law say? | Reaction time rises with the number of choices | Reaction time falls with the number of choices | Movement time rises with body mass | Reaction time is the same for all people
+What is "chunking"? | Grouping items into larger units | Forgetting old information | Breaking a movement into parts | Repeating a movement until fatigue
+What does "rehearsal" help with? | Moving information to long-term memory | Clearing the long-term memory | Slowing down reaction time | Reducing selective attention
+What is a "motor programme"? | A stored plan of a movement in long-term memory | A weekly training plan on paper | A computer that records movements | A machine for strength training
+What are "receptors"? | Sense organs that take in information | Muscles that carry out a movement | Bones that act as levers | Memories of past matches
+What is a "choice reaction"? | A reaction to one of several stimuli | A reaction to a single known stimulus | A reflex of the knee | A decision after the match
+Which start is a simple reaction? | The gun in a 100 m race | A goalkeeper facing three attackers | A return of an unknown serve | A pass with four options
+What is "anticipation"? | Predicting what's going to happen | Waiting until the action is over | Forgetting an earlier stimulus | Reacting to a noise in the crowd
+Which age group usually has the fastest reactions? | Young adults | Toddlers | Children under 6 | People over 70
+Which sense gives information on body position? | Proprioception | Smell | Taste | Colour vision
+What does "feedback" do in the information processing model? | It informs the next performance | It blocks the memory | It replaces the input | It lowers the capacity of memory
+## amber
+Why does selective attention matter in a noisy stadium? | It keeps short-term memory from being overloaded | It raises the capacity of the senses for noise | It moves all information to long-term memory | It makes every stimulus equally important
+How can a coach improve selective attention? | Point out key cues and train with distractions | Give as much information as possible at once | Practise in silence and without any opponents | Use ten new commands in each session
+What is the "psychological refractory period"? | The delay in responding to a second stimulus while the first is being processed | The time that an athlete needs between two training sessions to recover | The time from the sound of the gun until the feet leave the blocks | The delay in learning a skill after a long injury
+Which action uses the psychological refractory period? | A dummy pass | A long clearance | A free throw | A sprint start
+What does the "single channel" hypothesis state? | Only one stimulus can be processed at a time | Each sense has its own unlimited memory | Only one muscle can be used at a time | Two stimuli are always faster than one
+Why does a tennis server hide the grip? | To give the opponent less chance to anticipate | To shorten the server's own movement time | To lower the number of the opponent's choices | To make the ball heavier in flight
+How can a sprinter shorten response time at the start? | Focus on the gun and practise explosive starts | Think about all the opponents in the race | Wait for others to move and then follow | Take a longer first step with straight legs
+What does a cricket batter use for early anticipation? | The bowler's run-up, grip and wrist | The number of spectators in the stand | The colour of the bowler's shirt | The bowler's age and height only
+What's a risk of anticipation? | If it's wrong, the response is even later | If it's wrong, the reaction time falls to zero | If it's right, the opponent gains time | If it's right, the movement time doubles
+Which condition slows down reaction time? | Fatigue | A warm-up | A loud, clear signal | Practice with the signal
+Which aid helps to store a gymnastics routine? | Linking the moves in a fixed order (chaining) | Learning all of the moves in one hour | Changing the order each day | Leaving out feedback and practice
+Where are sensory impressions held for less than a second? | Short-term sensory store | Long-term memory | Motor programme | Decision mechanism
+Which statement about long-term memory is right? | It holds well-learned skills for a very long time | It holds seven items for half a minute | It filters the noise of the crowd | It's emptied each night during sleep
+Why does a performer compare a situation with long-term memory? | To recognise it and choose a response | To delete all earlier experience | To lengthen the reaction time | To send blood to the muscles
+What does schema theory explain? | How stored experience is adapted to new situations | How muscles store energy in a stretch | How players choose their captain | How reaction time falls with age
+A netball player adjusts the shot to a new distance. Which theory explains this best? | Schema theory | Hick's law | Drive theory | Trait theory
+What makes a memory last longer? | A meaningful, enjoyable link with earlier knowledge | A large number of items in a short time | A loud noise during learning | No repetition in the first month
+Which change would raise a goalkeeper's response time? | The shot is partly hidden by defenders | The keeper has studied the striker's habits | The shot is taken from further away | The keeper is well rested and alert
+What is a "subroutine"? | One of the small parts that make up a skill | A plan for a whole season | A type of feedback from the crowd | A rest between two practices
+What do experts look at more than beginners? | A few relevant cues | All details at the same time | Only the ball | Mainly the ground
+## red
+Reaction time is 0.18 s with 1 option, 0.28 s with 2 and 0.38 s with 4. What value does Hick's law suggest for 8? | About 0.48 s | About 0.38 s | About 0.76 s | About 0.18 s
+A sprinter reacts in 0.15 s and reaches 5 m after 1.25 s from the gun. What's the movement time to 5 m? | 1.10 s | 1.40 s | 0.15 s | 1.25 s
+A dribbler feints left (S1) and goes right (S2) 0.1 s later. The defender's reaction to S2 takes 0.45 s and not 0.25 s. What explains the extra 0.2 s? | S1 is still being processed, so S2 has to wait | S2 is easier to see, so it's processed first | S1 and S2 are processed at the same time | S2 has been stored in long-term memory
+A tennis ball takes 0.5 s from serve to return. A player's reaction is 0.25 s and movement time 0.35 s. What must the player do to return it? | Anticipate from the server's body before the hit | Wait for the bounce and then choose a stroke | Look at the ball only after it has passed the net | Choose between more possible strokes
+An athlete remembers a line-out call as "Red 7 Blue" and not as eleven separate movements. Which process is it? | Chunking, which frees capacity in short-term memory | Chaining, which empties the long-term memory | Anticipation, which replaces perception | Feedback, which slows the decision down
+Why might a feint fail against a weak defender? | The defender doesn't react to the first cue at all | The defender processes both cues at the same moment | The defender has a shorter refractory period | The defender knows Hick's law
+A coach gives eight instructions in a time-out. Players remember the first and the last. What is the best improvement? | Two or three short points, repeated at the end | Eight points in a louder and faster voice | Twelve points, written on a small board | No points, as memory can't be improved
+Which example shows that memory of skills lasts longer than that of facts? | A person can still ride a bike after 20 years | A person forgets a phone number in a minute | A person recognises a face in a crowd | A person learns ten new words each day
+Penalty takers look at one corner before the kick. A keeper knows this. What should the taker do, in terms of information processing? | Give false or no cues, so the keeper can't anticipate | Give more true cues, so the keeper has more choices | Look longer, so that the keeper's reaction is slower | Run more slowly, so the keeper has less time
+Two hockey players see the same picture for 3 seconds. The expert places 10 players correctly, the novice 4. With random positions, both place 4. Why? | The expert stores meaningful patterns, not single players | The expert has a larger short-term memory for everything | The expert has better eyesight than the novice | The novice was given less time than the expert
+## w-green
+D | response time | The time from the stimulus to the end of the movement; It equals reaction time plus movement time
+D | selective attention | Concentrating on relevant cues and ignoring others; It protects short-term memory from overload
+S | the main features of short-term and long-term memory. | Short-term: 5 to 9 items for up to about 30 seconds; Long-term: almost unlimited capacity and duration
+S | two factors that make reaction time shorter and one that makes it longer. | Practice with the signal; Fewer choices or a clear stimulus; Fatigue, age or distraction
+## w-amber
+X | how a basketball player can use the psychological refractory period. | The player fakes a shot (first stimulus); The defender begins to respond to it; The player then drives past (second stimulus); The defender can process it only after the first, so the response is late
+X | three strategies that help a gymnast to store a routine in long-term memory. | Chunking: group moves into short sequences; Chaining: link each move with the next; Rehearsal: practise physically and mentally; Make it meaningful or enjoyable, for example with music
+C | A goalkeeper needs 0.22 s to react and 0.40 s to dive. The ball needs 0.55 s. Work out the response time and say if the save is possible without anticipation. | 0.62 s; No, it's 0.07 s too long
+N | A netball centre receives the ball with a defender in front, two team mates calling and the crowd shouting. ~ how the player processes this situation up to the pass. | Input through eyes, ears and proprioception; Sensory store holds it briefly; Selective attention filters the crowd; Short-term memory holds the relevant cues; Comparison with experience in long-term memory; Decision: who's free, which pass; Motor programme is sent to the muscles; Feedback on the result is stored; Pressure and many options lengthen reaction time
+## w-red
+G | "Quick reactions decide success in ball games." ~ this statement. | Returns, saves and duels leave little time; Response time includes reaction time; It can be improved a little by practice; But experts often have similar simple reaction times to novices; Anticipation from cues saves more time; Movement time and position matter; Decisions and technique must be right; Tactics can reduce the number of options; Fitness prevents fatigue from slowing reactions; Conclusion: important, but reading the game matters more
+G | A coach makes training as confusing as possible, with noise, changing rules and many commands, "to train players' brains". ~ this method. | Distraction can train selective attention; Match conditions are noisy; Varied tasks build schemas and motivation; But short-term memory is limited; Beginners are overloaded and learn little; Too many changes prevent rehearsal; Frustration rises; Tasks should be related to match cues; Difficulty should rise step by step; Conclusion: good in measured amounts for advanced players
+## practice
+D | reaction time | The time from the onset of a stimulus to the start of the response; No movement takes place yet
+D | anticipation | Predicting an event from early cues or experience; So that the response can begin earlier
+D | chunking | Grouping single items into larger units; So that more information can be held in short-term memory
+S | the parts of a simple model of information processing in the right order. | Input; Perception and decision; Output; Feedback
+S | three ways to improve response time. | Practise with the real signal; Learn to use cues for anticipation; Improve speed and power
+X | Hick's law with an example from tennis. | The more possible responses, the longer the reaction time; A server who uses three different serves makes the returner slower
+X | why experienced players seem to have more time. | They recognise patterns from long-term memory; They use early cues and select a stored response quickly
+X | the role of the short-term sensory store. | It takes in all information for less than a second; Only what gets attention is passed on
+X | why too much information from the coach is useless in a time-out. | Short-term memory holds only a few items; Without rehearsal, they're lost within about 30 seconds
+X | how a hockey player can hide information from opponents. | Late change of the wrist or eyes gives few cues; Several options make the reaction of the defender longer
+X | how mental rehearsal supports memory. | It repeats the motor programme without fatigue; The path to long-term memory is strengthened
+C | Reaction 0.19 s, movement 0.46 s before a six-week programme; afterwards 0.18 s and 0.40 s. Work out both response times and say which part improved most. | 0.65 s and 0.58 s; Movement time, by 0.06 s
+C | A serve reaches the returner after 0.60 s. Response time is 0.70 s. By how much must the player anticipate, and which cue could help? | At least 0.10 s before the hit; Ball toss or racket angle
+C | A player has to choose from 2, 4 and 8 options. Reaction times are 0.25, 0.35 and 0.45 s. Describe the relationship. | Each doubling of the options adds 0.10 s; This fits Hick's law: reaction time rises, but not in a straight line
+X | why reaction time gets longer in old age. | Nerve signals and processing slow down; Practice and experience can partly make up for it
+X | how feedback updates memory. | Results and feelings of the movement are compared with the plan; Successful solutions are stored for later
+N | A badminton player deceives with a slow drop shot after a full swing. ~ why the opponent is late. | The full swing is the first stimulus for a smash; The opponent moves back and prepares; Decision and programme have been started; The slow shuttle is a second stimulus; It has to wait: refractory period; Movement must be reversed; Response time gets longer; Experience and late cues could help
+N | A goalkeeper trains with a machine that shoots from a visible slot at fixed times. ~ how useful this is. | Reaction and movement can be repeated often; Technique and power improve; But timing can be predicted; There are no cues from a run-up or body; Selective attention isn't trained; Transfer to matches is limited; Use changing times and directions; Add real shooters and obstructed views; Good for warm-up and for beginners
+N | A young referee must judge offside. ~ which processes are involved and why mistakes happen. | Two events far apart must be seen: pass and position; Selective attention is divided; Eyes need time to move between them; Players move during this time; Short-term memory must hold the picture; Decision under pressure and noise; Experience offers patterns; Position in line improves input; Technology adds exact information
+G | "The more a coach explains, the better players will understand." ~ this statement. | Explanations give reasons and tactics; Experts can link them with stored knowledge; Questions deepen understanding; But short-term memory is limited; Beginners need pictures; Time for practice is lost; Irrelevant details hide the key cue; Repetition in short form supports rehearsal; Understanding shows in action; Conclusion: quality and timing count more than quantity
+G | A club uses reaction-light walls for its goalkeepers three times a week. ~ this training. | Lights train simple and choice reactions; Players are motivated and get instant results; Movement time and hand speed may improve; But lights aren't shots; No cues for anticipation; Perception isn't specific; Transfer to matches is doubtful; Costs and time could go to video work and real shots; May be useful in rehab; Conclusion: small addition at most
+S | what experts can store in long-term memory that helps in a match. | Motor programmes; Patterns of play and opponents' habits; Experience of successful decisions
+## cards
+How do the three memory stores compare? ~~ Sensory: huge, under 1 s. Short-term: 5 to 9 items, up to 30 s. Long-term: unlimited, for life.
+What are the ways to improve memory? ~~ Chunking, chaining, rehearsal, mental practice, meaning, fun, uniqueness, reward.
+How do reaction, movement and response time differ? ~~ Reaction: stimulus to start. Movement: start to end. Response: both together.
+What factors affect reaction time? ~~ Age, sex, fatigue, number of choices, strength of the signal, experience, drugs.
+What is Hick's law? ~~ More choices, longer reaction time. Attackers vary; defenders limit options.
+How can you use the refractory period? ~~ Feint: a second stimulus while the opponent is still processing the first.
+What are the steps in decision making? ~~ Input, selective attention, comparison with memory, decision, motor programme, feedback.
+What can improve anticipation? ~~ Study of opponents, video, knowledge of cues, experience.

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.6 — Energy Systems</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Energy Systems</h1>
+<p class="spec-ref">Edexcel A-level Physical Education (9PE0) &mdash; Component 1: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>A sprinter and a marathon runner both need ATP in every step, but they make it in very different ways. This topic explains the <strong>three energy systems</strong>, how they <strong>work together</strong> and how aerobic power is <strong>measured</strong>.</p>
+
+<h2>1. ATP: the energy currency</h2>
+
+<div class="definition">
+    <strong>ATP</strong> (adenosine triphosphate) is the only energy source that muscles can use <strong>directly</strong>.
+</div>
+
+<p>The enzyme <strong>ATPase</strong> breaks it down: <strong>ATP → ADP + P + energy</strong>. Muscles store only enough for about <strong>2 to 3 seconds</strong>. So ATP has to be <strong>resynthesised</strong> all the time: <strong>energy + ADP + P → ATP</strong>.</p>
+
+<h2>2. The three systems</h2>
+
+<table>
+    <tr><th></th><th><strong>ATP-PC</strong></th><th><strong>Anaerobic glycolytic</strong></th><th><strong>Aerobic</strong></th></tr>
+    <tr><td><strong>Fuel</strong></td><td>Phosphocreatine (PC)</td><td>Glycogen, glucose</td><td>Glycogen, glucose, fatty acids</td></tr>
+    <tr><td><strong>Site</strong></td><td>Sarcoplasm</td><td>Sarcoplasm</td><td>Sarcoplasm, then <strong>mitochondria</strong></td></tr>
+    <tr><td><strong>Main enzyme</strong></td><td>Creatine kinase</td><td>PFK (and LDH)</td><td>Many, e.g. PFK, acetyl CoA enzymes, lipase</td></tr>
+    <tr><td><strong>Yield</strong></td><td><strong>1</strong> ATP per PC</td><td><strong>2</strong> ATP per glucose</td><td>Up to <strong>38</strong> ATP per glucose</td></tr>
+    <tr><td><strong>By-products</strong></td><td>None that tire you</td><td><strong>Lactic acid</strong></td><td>CO₂, water, heat</td></tr>
+    <tr><td><strong>Dominant for</strong></td><td>Up to about <strong>10 s</strong></td><td>About <strong>10 s to 2–3 min</strong></td><td>Over about <strong>3 min</strong></td></tr>
+    <tr><td><strong>Strength</strong></td><td>Fastest resynthesis</td><td>Quick; no oxygen needed</td><td>Huge yield, no fatiguing by-products</td></tr>
+    <tr><td><strong>Weakness</strong></td><td>Small store</td><td>Acidity causes fatigue</td><td>Slow to start; needs oxygen</td></tr>
+    <tr><td><strong>Example</strong></td><td>Shot, 100 m, jump</td><td>400 m, long rally</td><td>Marathon, triathlon</td></tr>
+</table>
+
+<h3>ATP-PC</h3>
+
+<p>When ATP falls and ADP rises, <strong>creatine kinase</strong> breaks down PC. The energy <strong>couples</strong> with ADP to make ATP. PC is restored <strong>with oxygen</strong> in recovery: about <strong>50%</strong> after 30 seconds and nearly all after <strong>3 minutes</strong>.</p>
+
+<h3>Anaerobic glycolysis</h3>
+
+<p>Glycogen is broken down to glucose and then to <strong>pyruvate</strong>. This gives 2 ATP. If there isn't enough oxygen, <strong>LDH</strong> turns pyruvate into <strong>lactic acid</strong>, which splits into <strong>lactate</strong> and <strong>hydrogen ions (H⁺)</strong>.</p>
+
+<p>The H⁺ <strong>lower pH</strong>. Enzymes such as PFK are inhibited, and calcium binds less well. So contractions get weaker.</p>
+
+<h3>The aerobic system</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The aerobic system" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_aer" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Glycolysis</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Cytoplasm:</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">2 ATP</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Krebs cycle</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Matrix: 2 ATP,</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">CO₂, hydrogen</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_aer)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Electron transport</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Cristae: 34 ATP,</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">water</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_aer)"/>
+</svg></div>
+
+<ol>
+    <li><strong>Glycolysis</strong> (sarcoplasm): glucose → 2 pyruvate, <strong>2 ATP</strong></li>
+    <li><strong>Krebs cycle</strong> (matrix of the mitochondria): acetyl coenzyme A is broken down; <strong>2 ATP</strong>, CO₂, hydrogen carriers</li>
+    <li><strong>Electron transport chain</strong> (cristae): hydrogen is split, and its electrons release energy for <strong>34 ATP</strong>; hydrogen joins oxygen to form <strong>water</strong></li>
+</ol>
+
+<p><strong>Fat</strong> is first broken down by <strong>lipase</strong> into glycerol and fatty acids. <strong>Beta oxidation</strong> turns these into acetyl coenzyme A. Fat yields much more ATP per molecule, but it needs about <strong>15% more oxygen</strong> for the same energy. So it's used mainly at <strong>low intensity</strong>.</p>
+
+<h2>3. The energy continuum</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 600 300" style="width:100%;max-width:600px;height:auto" role="img" aria-label="The energy continuum" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="70" y1="20" x2="70" y2="240" stroke="#1f2937" stroke-width="1.5"/><line x1="70" y1="240" x2="560" y2="240" stroke="#1f2937" stroke-width="1.5"/><text x="315" y="286" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Duration of maximal exercise</text><g transform="rotate(-90 24 130)"><text x="24" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Share of the energy</text></g>
+<path d="M70,45 C110,45 120,120 150,190 C170,225 200,236 260,238 L560,239" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M70,232 C100,215 120,95 165,75 C215,60 240,150 300,195 C360,225 450,232 560,234" fill="none" stroke="#dc2626" stroke-width="2.5"/><path d="M70,238 C160,232 220,190 280,130 C340,75 420,50 560,42" fill="none" stroke="#15803d" stroke-width="2.5"/><text x="82" y="36" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">ATP-PC</text><text x="178" y="62" text-anchor="start" font-size="12.5" font-weight="700" fill="#dc2626">Glycolytic</text><text x="470" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15803d">Aerobic</text><text x="110" y="256" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">10 s</text><text x="180" y="256" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">1 min</text><text x="270" y="256" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">3 min</text><text x="540" y="256" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">2 h</text>
+</svg></div>
+
+<p>All the systems work <strong>at the same time</strong>. Their share depends on <strong>intensity</strong> and <strong>duration</strong>, and also on fitness, food and the length of the <strong>breaks</strong>.</p>
+
+<p><em>How do the systems work together in a netball match?</em></p>
+
+<div class="answer">
+    <p>A sprint for the ball uses ATP-PC. If several sprints follow without a break, glycolysis takes over and lactate rises. In quieter phases, the aerobic system supplies the energy, restores PC and removes lactate. A player with high aerobic fitness recovers faster between sprints.</p>
+</div>
+
+<div class="exam-tip">Never write that a system "switches off". Write "is dominant" or "contributes a greater share".</div>
+
+<h3>Fibre types</h3>
+
+<p><strong>Type I</strong> fibres have many mitochondria and make ATP mainly aerobically. <strong>Type II</strong> fibres have more PC and glycolytic enzymes, so they make ATP faster but tire quickly.</p>
+
+<h2>4. Lactate threshold and OBLA</h2>
+
+<div class="definition">
+    <strong>OBLA</strong> (onset of blood lactate accumulation) is the point at which blood lactate reaches about <strong>4 mmol per litre</strong>. At rest, it's 1 to 2 mmol.
+</div>
+
+<p>Below the threshold, lactate is removed as quickly as it's made. Above it, it builds up.</p>
+
+<table>
+    <tr><th></th><th>Lactate threshold as % of VO₂ max</th></tr>
+    <tr><td><strong>Untrained</strong></td><td>about 50 to 60%</td></tr>
+    <tr><td><strong>Trained</strong></td><td>about 80 to 90%</td></tr>
+</table>
+
+<p><em>Two cyclists both have a VO₂ max of 70. A reaches the threshold at 85%, B at 72%. Who wins the 40 km time trial?</em></p>
+
+<div class="answer">
+    <p>Probably A. A can work at 59.5 ml/kg/min without lactate building up, and B only at 50.4. So A can hold a higher power for the whole race.</p>
+</div>
+
+<p>Training raises the threshold through more capillaries, mitochondria and enzymes, and through better <strong>buffering</strong> of H⁺.</p>
+
+<h2>5. VO₂ max</h2>
+
+<div class="definition">
+    <strong>VO₂ max</strong> is the maximum volume of oxygen that can be <strong>taken up and used</strong> per minute. It's a measure of aerobic power.
+</div>
+
+<table>
+    <tr><th>Factor</th><th>Effect</th></tr>
+    <tr><td><strong>Physiology</strong></td><td>Large stroke volume, much haemoglobin, many type I fibres, capillaries and mitochondria raise it</td></tr>
+    <tr><td><strong>Genes</strong></td><td>Set much of the range</td></tr>
+    <tr><td><strong>Training</strong></td><td>Improves it by about 10 to 20%</td></tr>
+    <tr><td><strong>Age</strong></td><td>Falls by about 1% a year after the mid-20s without training</td></tr>
+    <tr><td><strong>Sex</strong></td><td>Women's values are on average 15 to 30% lower: less haemoglobin, more body fat</td></tr>
+    <tr><td><strong>Body composition</strong></td><td>More fat lowers the value <strong>per kg</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p><em>4.2 l/min at 60 kg:</em> 4,200 ÷ 60 = <strong>70 ml/kg/min</strong>.</p>
+</div>
+
+<p>VO₂ max sets the <strong>upper limit</strong>. Among elite runners, <strong>threshold</strong> and <strong>running economy</strong> often decide who wins.</p>
+
+<h2>6. Measuring energy expenditure</h2>
+
+<table>
+    <tr><th>Method</th><th>What it shows</th><th>Note</th></tr>
+    <tr><td><strong>Indirect calorimetry</strong></td><td>O₂ used and CO₂ produced</td><td>Accurate; needs a laboratory</td></tr>
+    <tr><td><strong>Lactate sampling</strong></td><td>Threshold, training zones</td><td>A drop of blood; objective</td></tr>
+    <tr><td><strong>VO₂ max test</strong></td><td>Aerobic power</td><td>Maximal effort on a treadmill or bike</td></tr>
+    <tr><td><strong>RER</strong> (CO₂ ÷ O₂)</td><td>Fuel: <strong>0.7</strong> fat, <strong>1.0</strong> carbohydrate, <strong>over 1.0</strong> anaerobic work</td><td>Needs steady state</td></tr>
+</table>
+
+<p><em>O₂ uptake is 2.8 l/min, CO₂ output 2.5 l/min. What does this tell you?</em></p>
+
+<div class="answer">
+    <p>RER = 2.5 ÷ 2.8 = <strong>0.89</strong>. The athlete uses a mixture with more carbohydrate than fat.</p>
+</div>
+
+<h2>7. Training the systems</h2>
+
+<table>
+    <tr><th>System</th><th>Session</th><th>Rest</th></tr>
+    <tr><td><strong>ATP-PC</strong></td><td>6 × 40 m flat out</td><td>Long: work to rest about 1 : 10</td></tr>
+    <tr><td><strong>Glycolytic</strong></td><td>6 × 300 m hard</td><td>About 1 : 2 to 1 : 3</td></tr>
+    <tr><td><strong>Aerobic</strong></td><td>45 minutes steady, or 5 × 1,000 m</td><td>None, or short (1 : 1 or less)</td></tr>
+</table>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why the 800 m uses all three energy systems. (4 marks)</em></p>
+
+<div class="answer">
+    <p>At the start, ATP-PC supplies energy at once for the acceleration. As PC falls, anaerobic glycolysis keeps the speed high. During the race, oxygen transport rises, so the aerobic system supplies a growing share, over half in total. In the last 100 m, H⁺ builds up and the runner slows down.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that lactic acid causes the soreness on the <strong>next day</strong>.</li>
+    <li>Giving the ATP yield of the wrong system.</li>
+    <li>Placing the Krebs cycle in the <strong>sarcoplasm</strong>.</li>
+    <li>Mixing up <strong>lactate threshold</strong> and <strong>VO₂ max</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give fuel, site, yield, by-products and duration for each system?</li>
+    <li>Can you describe the three stages of the aerobic system?</li>
+    <li>Can you apply the continuum to a team game?</li>
+    <li>Can you explain what OBLA, VO₂ max and RER tell a coach?</li>
+</ul>
+
+</div>
+</body>
+</html>

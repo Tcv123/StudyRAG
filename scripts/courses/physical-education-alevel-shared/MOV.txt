@@ -1,0 +1,99 @@
+# Joints, muscles and movement analysis (a p o e)
+## green
+Which type of synovial joint is the hip? | Ball and socket | Hinge | Pivot | Gliding
+Which type of synovial joint is the elbow? | Hinge | Ball and socket | Condyloid | Saddle
+Which bones articulate at the knee? | Femur and tibia | Femur and fibula | Tibia and fibula | Femur and pelvis
+Which bones articulate at the shoulder? | Humerus and scapula | Humerus and clavicle | Radius and scapula | Ulna and humerus
+Which movement decreases the angle at a joint? | Flexion | Extension | Abduction | Rotation
+Which movement takes a limb away from the midline? | Abduction | Adduction | Flexion | Pronation
+What is an "agonist"? | The muscle that causes the movement | The muscle that lengthens to control it | The muscle that holds the origin still | The muscle that isn't involved
+What is an "antagonist"? | The muscle that works in opposition to the agonist | The muscle that produces the movement | The muscle that stabilises the agonist's origin | The muscle that crosses no joint
+What is a "fixator"? | A muscle that stabilises the origin of the agonist | A muscle that lengthens as the agonist shortens | A muscle that moves the limb back | A ligament that holds two bones together
+In which contraction does a muscle shorten under tension? | Concentric | Eccentric | Isometric | Tetanic
+In which contraction does a muscle lengthen under tension? | Eccentric | Concentric | Isometric | Isokinetic only
+In which contraction does muscle length stay the same? | Isometric | Concentric | Eccentric | Isotonic
+Which muscle extends the elbow? | Triceps brachii | Biceps brachii | Deltoid | Brachialis
+Which muscle group extends the knee? | Quadriceps | Hamstrings | Gluteals | Adductors
+Which muscle group flexes the knee? | Hamstrings | Quadriceps | Hip flexors | Abductors
+Which muscle causes dorsiflexion? | Tibialis anterior | Gastrocnemius | Soleus | Rectus femoris
+Which muscles cause plantar flexion? | Gastrocnemius and soleus | Tibialis anterior and soleus | Quadriceps and hamstrings | Iliopsoas and gluteals
+Which muscle extends the hip? | Gluteus maximus | Iliopsoas | Rectus femoris | Adductor longus
+Which muscle abducts the shoulder? | Middle deltoid | Pectoralis major | Latissimus dorsi | Biceps brachii
+Which plane divides the body into left and right? | Sagittal | Frontal | Transverse | Longitudinal
+## amber
+In the downward phase of a squat, how do the quadriceps work? | Eccentrically, to control knee flexion | Concentrically, to cause knee flexion | Isometrically, to hold the knee still | They relax, as gravity does the work
+In the upward phase of a biceps curl, what does the triceps do? | It acts as the antagonist and lengthens | It acts as the agonist and shortens | It acts as the fixator of the biceps | It contracts isometrically to stop the arm
+Which muscles act at the hip and knee as a sprinter drives off the blocks? | Gluteus maximus and quadriceps | Iliopsoas and hamstrings | Adductors and tibialis anterior | Rectus abdominis and deltoid
+Which contraction holds a gymnast in a crucifix on the rings? | Isometric | Concentric | Eccentric | Plyometric
+What is the movement at the shoulder when a swimmer pulls the arm down from above the head to the side? | Adduction | Abduction | Horizontal abduction | Flexion of the elbow
+Which movement at the shoulder takes place in a discus throw as the arm swings forward at shoulder height? | Horizontal flexion | Vertical extension | Abduction | Circumduction
+Which muscle causes horizontal flexion of the shoulder? | Pectoralis major | Trapezius | Teres minor | Middle deltoid
+In a drop jump, which contraction do the calf muscles perform on landing? | Eccentric | Concentric | Isometric | None
+Why is muscle soreness greater after downhill running? | The quadriceps work eccentrically against gravity | The quadriceps work concentrically against gravity | The hamstrings don't contract at all downhill | The calf muscles hold an isometric contraction
+Which structure reduces friction between bones in a joint? | Articular cartilage | Tendon | Ligament | Deltoid
+Which structure joins bone to bone and gives stability? | Ligament | Tendon | Bursa | Meniscus
+Which feature makes the shoulder more mobile than the hip? | A shallower socket | A deeper socket | Fewer planes of movement | Thicker ligaments
+A football kick: which describes the knee in the kicking phase? | Extension, quadriceps, concentric | Flexion, hamstrings, concentric | Extension, hamstrings, eccentric | Flexion, quadriceps, isometric
+What is the role of the hamstrings just before the foot strikes the ball in a kick? | Eccentric contraction to slow the lower leg | Concentric contraction to speed up the lower leg | Isometric contraction to hold the hip | No role, as they're fully relaxed
+At the top of a calf raise, which joint action has taken place? | Plantar flexion | Dorsiflexion | Knee flexion | Hip abduction
+In which plane do hip abduction and adduction take place? | Frontal | Sagittal | Transverse | Longitudinal
+Around which axis does a body turn in a pirouette? | From head to foot | From side to side | From front to back | Through both hips
+Which movements take place in the sagittal plane? | Flexion and extension | Abduction and adduction | Medial and lateral rotation | Horizontal flexion and extension
+What is "hyperextension"? | Extension beyond the normal anatomical position | A very fast flexion of a joint | Extension without any muscle action | A movement that takes place in the frontal plane
+Which muscle flexes the hip in the recovery phase of sprinting? | Iliopsoas | Gluteus maximus | Biceps femoris | Soleus
+## red
+In the lowering phase of a press-up, which describes the elbow? | Flexion, triceps as the agonist, eccentric | Flexion, biceps as the agonist, concentric | Extension, triceps as the agonist, concentric | Extension, biceps as the agonist, eccentric
+In a controlled lowering, why is the "opposite" muscle group named as the agonist? | Gravity causes the movement, and the lengthening muscle controls it | Gravity stops the movement, and the shortening muscle restarts it | The antagonist always produces more force than the agonist | The joint moves in the opposite direction to the limb
+A basketball player blocks a shot with an arm raised to the side. Which row fits the shoulder? | Abduction, middle deltoid, frontal plane | Adduction, latissimus dorsi, frontal plane | Flexion, anterior deltoid, transverse plane | Abduction, pectoralis major, sagittal plane
+A judo player holds the opponent's jacket with a bent elbow while the opponent pulls away. The elbow doesn't move. What happens in the biceps? | Isometric contraction against the pull | Eccentric contraction, as the arm is pulled | Concentric contraction, as the elbow is bent | No contraction, as there's no movement
+Which joint action and muscle limit a hurdler with a tight hamstring in the leading leg? | Hip flexion with an extended knee, biceps femoris group | Hip extension with a flexed knee, quadriceps group | Ankle dorsiflexion, tibialis anterior | Hip abduction, gluteus medius
+Two athletes jump: A straight from a squat, B with a quick dip. B jumps higher. Why? | Eccentric stretch stores elastic energy for the concentric phase | Isometric hold uses up the energy for the concentric phase | The dip moves the jump into the frontal plane | The dip turns the hamstrings into fixators
+Which sequence describes the ankle from landing to take-off in a run? | Dorsiflexion under eccentric control, then concentric plantar flexion | Plantar flexion under eccentric control, then concentric dorsiflexion | Concentric dorsiflexion only, then relaxation of the calf | Isometric plantar flexion from landing to take-off
+In a tennis forehand, the trunk rotates. Which plane and axis are correct? | Transverse plane, longitudinal axis | Sagittal plane, transverse axis | Frontal plane, sagittal axis | Transverse plane, sagittal axis
+Why does the rectus femoris feel especially tight when the hip is extended and the knee flexed? | It crosses both joints and is lengthened at each of them | It crosses only the knee and is shortened there | It crosses only the hip and is lengthened there | It crosses both joints and is shortened at each of them
+The hamstrings tear most often late in the swing phase of sprinting. What's the best explanation? | They contract eccentrically at high speed while being lengthened | They contract concentrically at low speed while being shortened | They're relaxed and cooled by the air at this moment | They act as fixators for the calf at this moment
+## w-green
+D | an eccentric contraction | A muscle lengthens under tension; It usually controls a movement against gravity
+D | a fixator | A muscle that stabilises the origin of the agonist; So the agonist can work effectively
+S | the joint type, movement and agonist at the knee in the upward phase of a squat. | Hinge joint; Extension; Quadriceps, for example rectus femoris
+S | three features of a synovial joint and their functions. | Articular cartilage reduces friction; Synovial fluid lubricates the joint; Ligaments give stability
+## w-amber
+X | why the quadriceps are the agonist in both phases of a squat. | On the way down, gravity bends the knee; The quadriceps contract eccentrically to control the speed; On the way up, they contract concentrically to extend the knee
+C | A netball player performs a chest pass. Name, for the elbow, the joint type, the movement, the agonist and the type of contraction. | Hinge; Extension; Triceps brachii; Concentric
+X | how the structure of the shoulder explains both its mobility and its risk of injury. | It's a ball and socket joint with a shallow socket; It allows movement in all three planes; There's little bony stability; So it depends on muscles and ligaments and can dislocate
+N | In a sprint, the leg drives off the ground, swings forward and is slowed before the next contact. ~ the joint actions, agonists and contractions at the hip and knee. | Drive: hip extension by the gluteus maximus, concentric; Knee extension by the quadriceps, concentric; Swing: hip flexion by the iliopsoas; Knee flexion by the hamstrings, concentric, brings the mass closer to the hip; Late swing: the hamstrings work eccentrically; They slow the lower leg and prepare for contact; Movements are in the sagittal plane around the transverse (side-to-side) axis; High eccentric load explains many hamstring strains
+## w-red
+E | A strength coach bases a javelin thrower's whole programme on a movement analysis of the throw. ~ this approach. | An analysis shows which joints, muscles and contractions matter; Shoulder rotation, trunk rotation, elbow extension by the triceps; The front leg works eccentrically to block the run-up; Exercises can copy planes, speed and contraction type; This follows specificity and transfers better; But one-sided work can cause imbalance; Antagonists and fixators of the shoulder blade protect the joint; General strength, mobility and energy systems matter too; The thrower's age, history and season must be considered; Conclusion: an excellent basis, if balance and prevention are added
+E | "Isometric exercises such as planks and wall sits are the most useful strength exercises for athletes." ~ this statement. | They strengthen fixators and the trunk; They need no equipment and put little stress on joints; They're specific to scrums, ring holds or sailing; But strength rises mainly at the trained angle; Most sports need concentric and eccentric work through a range; Power and speed need fast movements; Eccentric training protects the hamstrings; Holding heavy loads raises blood pressure; Conclusion: a useful part, but only a small part for most sports
+## practice
+D | a concentric contraction | A muscle shortens under tension; It causes movement, usually against gravity
+D | an isometric contraction | A muscle contracts under tension without changing its length; There's no visible movement at the joint
+D | an agonist | The muscle that contracts to cause or control a movement; It works with an antagonist
+S | the planes and axes of a cartwheel and a somersault. | Cartwheel: frontal plane, axis from front to back; Somersault: sagittal plane, axis from side to side
+S | the movements possible at the hip. | Flexion and extension; Abduction and adduction; Rotation or circumduction
+S | the names of three quadriceps muscles. | Rectus femoris; Vastus lateralis; Vastus medialis or intermedius
+S | the names of the three hamstring muscles. | Biceps femoris; Semimembranosus; Semitendinosus
+C | Lowering a dumbbell in a biceps curl. Name the movement at the elbow, the agonist and the type of contraction. | Extension; Biceps brachii; Eccentric
+C | The take-off of a high jump: name the movement at the hip, knee and ankle of the take-off leg. | Hip extension; Knee extension; Plantar flexion
+C | The recovery phase of a star jump, arms moving back down to the side. Name the plane, the movement at the shoulder and one agonist. | Frontal plane; Adduction; Latissimus dorsi or pectoralis major
+X | why antagonistic pairs are needed at a joint. | Muscles can only pull and not push; One muscle moves the bone one way, and the other returns it
+X | how a fixator helps in a biceps curl. | The origin of the biceps is on the scapula; Muscles such as the trapezius hold the scapula still; So the pull moves the forearm and not the shoulder
+X | the function of articular cartilage and synovial fluid in running. | Cartilage covers the bone ends and absorbs shock; Synovial fluid reduces friction and feeds the cartilage
+X | why eccentric training can prevent hamstring injuries. | Injuries happen when the muscle is stretched under load; Eccentric training strengthens it at long lengths
+X | the difference between flexion and horizontal flexion at the shoulder. | Flexion lifts the arm forwards in the sagittal plane; Horizontal flexion brings a raised arm across the body in the transverse plane
+X | why a warm-up improves movement at a joint. | More synovial fluid is released and becomes less viscous; Muscles and tendons get more elastic, so the range increases
+X | how a dip before a jump increases its height. | The muscles are first stretched eccentrically; Elastic energy is stored and the stretch reflex is triggered; The concentric contraction is stronger
+N | A rower takes one stroke: the legs push, the back swings, and the arms pull the handle to the ribs. ~ the joint actions and muscles in this drive phase. | Knee extension by the quadriceps; Hip extension by the gluteus maximus; Both concentric; The ankle moves into plantar flexion; Elbow flexion by the biceps brachii; Shoulder extension by the latissimus dorsi; The trunk muscles work isometrically as fixators; Movement is in the sagittal plane
+N | A volleyball player lands on both feet after a block and jumps again at once. ~ the muscle action at ankle, knee and hip. | On landing, ankles dorsiflex and knees and hips flex; Calf, quadriceps and gluteals work eccentrically; They absorb the impact; Elastic energy is stored; The short pause keeps this energy; Then all three joints extend; The same muscles work concentrically; If the knees fall inwards, ligaments are at risk
+N | A golfer has pain in the lower back and little hip rotation. ~ how this could affect the swing. | The swing needs rotation in the transverse plane; Limited hip rotation reduces the turn; The spine rotates more to compensate; Load on the back rises; Club head speed falls; Fixators of the trunk tire; Mobility training for the hips and strength for the trunk help; Technique should be adapted for a time
+E | A PE student says, "Machines in the gym are better than free weights, because they train the agonist alone." ~ this view. | Machines guide the movement and are safe for beginners; They can isolate one muscle, for example after an injury; Load is easy to change; But fixators and synergists are hardly trained; Movements in sport involve many joints and planes; Free weights need balance and coordination; They copy sport better but need good technique and a spotter; Conclusion: machines for beginners and rehab, free weights for athletes with experience
+E | A national team invests in 3D motion capture to analyse every athlete's movement. ~ this investment. | It measures joint angles and speeds that the eye can't see; It shows differences between left and right; Injury risks and technical faults can be found; Progress can be measured; But it's expensive and needs experts; Laboratory movement may differ from competition; Data must be turned into simple feedback; Good coaches and slow-motion video already show a lot; Conclusion: worthwhile for elite technical sports if results reach daily training
+## cards
+What are the agonists at the hip? ~~ Flexion: iliopsoas. Extension: gluteus maximus, hamstrings. Abduction: gluteus medius. Adduction: adductors.
+What are the agonists at the shoulder? ~~ Flexion: anterior deltoid. Extension: latissimus dorsi. Abduction: middle deltoid. Horizontal flexion: pectoralis major.
+What are the agonists at the ankle? ~~ Dorsiflexion: tibialis anterior. Plantar flexion: gastrocnemius, soleus.
+How do you decide between concentric and eccentric? ~~ Is the muscle getting shorter (concentric) or longer (eccentric) while it's under tension?
+What do you name in a movement analysis? ~~ Joint type, articulating bones, movement, agonist, antagonist, contraction, plane and axis.
+What does the stretch-shortening cycle do? ~~ An eccentric stretch stores elastic energy and strengthens the following concentric contraction.
+Which movements belong to which plane? ~~ Sagittal: flexion, extension. Frontal: abduction, adduction. Transverse: rotation, horizontal flexion and extension.
+Why is a muscle such as the rectus femoris special? ~~ It crosses two joints: it flexes the hip and extends the knee.

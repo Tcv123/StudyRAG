@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.9 — Injury Prevention and Rehabilitation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.9 Injury Prevention and Rehabilitation</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Exercise physiology, performance analysis and training</p>
+
+<h2>What this topic covers</h2>
+
+<p>Injuries cost athletes months. This topic shows you <strong>types</strong> and <strong>causes</strong> of injury, how to <strong>prevent</strong> them, how to <strong>react</strong> in the first minutes and how <strong>rehabilitation</strong> works.</p>
+
+<h2>1. Types of injury</h2>
+
+<div class="definition">
+    An <strong>acute</strong> injury happens suddenly through one event. A <strong>chronic</strong> injury develops slowly through <strong>overuse</strong>.
+</div>
+
+<table>
+    <tr><th>Acute</th><th>What happens?</th></tr>
+    <tr><td><strong>Fracture</strong></td><td>A bone breaks (closed, or open through the skin)</td></tr>
+    <tr><td><strong>Dislocation</strong></td><td>Bones are forced out of position at a joint</td></tr>
+    <tr><td><strong>Strain</strong></td><td>Tear in a <strong>muscle</strong> or tendon</td></tr>
+    <tr><td><strong>Sprain</strong></td><td>Damage to a <strong>ligament</strong></td></tr>
+    <tr><td><strong>Concussion</strong></td><td>The brain is shaken by a blow or sudden movement</td></tr>
+</table>
+
+<table>
+    <tr><th>Chronic</th><th>What happens?</th><th>Typical in</th></tr>
+    <tr><td><strong>Achilles tendonitis</strong></td><td>Pain in the tendon through repeated load</td><td>Runners, jumpers</td></tr>
+    <tr><td><strong>Stress fracture</strong></td><td>Tiny cracks in a bone</td><td>Distance runners</td></tr>
+    <tr><td><strong>Shin splints</strong></td><td>Pain along the tibia</td><td>Runners after a rise in volume</td></tr>
+    <tr><td><strong>Tennis elbow</strong></td><td>Overused tendon at the outside of the elbow</td><td>Tennis, golf, rowing</td></tr>
+</table>
+
+<div class="exam-tip"><strong>sTrain</strong> has a T for <strong>T</strong>endon (and muscle). A <strong>sprain</strong> affects a <strong>ligament</strong>.</div>
+
+<h2>2. Risk factors</h2>
+
+<table>
+    <tr><th><strong>Intrinsic</strong> (within the athlete)</th><th><strong>Extrinsic</strong> (from outside)</th></tr>
+    <tr><td>Previous injury</td><td>Poor technique or training plan by the coach</td></tr>
+    <tr><td>Age, growth</td><td>Surface, weather</td></tr>
+    <tr><td>Muscle <strong>imbalance</strong></td><td>Wrong or worn <strong>equipment</strong></td></tr>
+    <tr><td>Poor flexibility or joint stability</td><td>Opponents, foul play</td></tr>
+    <tr><td>Fatigue, poor diet, too little sleep</td><td>Too many matches</td></tr>
+</table>
+
+<p><em>Why do knee ligaments tear so often without contact?</em></p>
+
+<div class="answer">
+    <p>Several factors come together. A player lands with a straight knee that falls inwards (intrinsic: poor control and weak hips), is tired, and the shoe sticks to the floor (extrinsic).</p>
+</div>
+
+<h2>3. Preventing injuries</h2>
+
+<ul>
+    <li><strong>Screening:</strong> movement, strength, imbalance and heart checks before the season</li>
+    <li><strong>Warm-up:</strong> higher temperature, elastic tissue, more synovial fluid, faster nerve signals</li>
+    <li><strong>Strength</strong> and <strong>balance</strong> training, for example eccentric hamstring exercises</li>
+    <li><strong>Careful progression</strong> and enough recovery</li>
+    <li><strong>Protective equipment</strong>, taping and bracing</li>
+    <li>Correct <strong>technique</strong> and fair play</li>
+    <li>Safe surfaces, fluids and sleep</li>
+</ul>
+
+<p>A <strong>PAR-Q</strong> is a short health questionnaire before a person begins exercise. It shows who should see a doctor first.</p>
+
+<p>Structured warm-up programmes with balance, strength and landing exercises reduce injuries in team sports clearly, if they're done <strong>two or three times a week</strong>.</p>
+
+<h2>4. Reacting to an injury</h2>
+
+<h3>SALTAPS: is it serious?</h3>
+
+<table>
+    <tr><th>Step</th><th>Action</th></tr>
+    <tr><td><strong>S</strong>top</td><td>Stop play</td></tr>
+    <tr><td><strong>A</strong>sk</td><td>Where does it hurt? How did it happen?</td></tr>
+    <tr><td><strong>L</strong>ook</td><td>Swelling, bleeding, deformity</td></tr>
+    <tr><td><strong>T</strong>ouch</td><td>Gently feel for pain and swelling</td></tr>
+    <tr><td><strong>A</strong>ctive</td><td>Can the player move it?</td></tr>
+    <tr><td><strong>P</strong>assive</td><td>Can you move it through its range?</td></tr>
+    <tr><td><strong>S</strong>trength</td><td>Can the player stand and carry load?</td></tr>
+</table>
+
+<p><strong>Stop at the first sign of a serious injury</strong>, keep the player still and call for help. Don't go on to the next step.</p>
+
+<h3>PRICE and POLICE</h3>
+
+<p><strong>P</strong>rotection, <strong>R</strong>est, <strong>I</strong>ce (10 to 20 minutes, never directly on the skin), <strong>C</strong>ompression, <strong>E</strong>levation.</p>
+
+<p>In <strong>POLICE</strong>, rest is replaced by <strong>O</strong>ptimal <strong>L</strong>oading: gentle, pain-free movement soon after the injury helps the tissue to heal in better order.</p>
+
+<p>In the first 48 to 72 hours, avoid <strong>heat, alcohol, running and massage</strong>, because they can increase bleeding.</p>
+
+<h3>Concussion</h3>
+
+<p>Signs: headache, dizziness, confusion, loss of memory, nausea, unsteady walk. The player doesn't have to be unconscious.</p>
+
+<div class="answer">
+    <p><strong>If in doubt, sit them out:</strong> remove the player at once, no return on that day, medical check, then a step-by-step return.</p>
+</div>
+
+<h2>5. Treatment and rehabilitation</h2>
+
+<div class="definition">
+    <strong>Rehabilitation</strong> restores full function after an injury.
+</div>
+
+<table>
+    <tr><th>Stage</th><th>Aim</th><th>Example (hamstring strain)</th></tr>
+    <tr><td><strong>Early</strong></td><td>Protect, reduce pain and swelling</td><td>PRICE, gentle movement</td></tr>
+    <tr><td><strong>Middle</strong></td><td>Range and strength</td><td>Bridges, then eccentric exercises</td></tr>
+    <tr><td><strong>Late</strong></td><td>Running, speed</td><td>Build-up runs, changes of direction</td></tr>
+    <tr><td><strong>Return</strong></td><td>Sport-specific</td><td>Full training, tests, match minutes</td></tr>
+</table>
+
+<table>
+    <tr><th>Method</th><th>How it helps</th><th>Limits</th></tr>
+    <tr><td><strong>Proprioceptive training</strong></td><td>Wobble board: restores joint sense and stability</td><td>Needs patience</td></tr>
+    <tr><td><strong>Strength training</strong></td><td>Rebuilds muscle, protects the joint</td><td>Load must rise slowly</td></tr>
+    <tr><td><strong>Hydrotherapy</strong></td><td>Buoyancy takes the load off; water gives resistance</td><td>Access to a pool</td></tr>
+    <tr><td><strong>Cryotherapy</strong></td><td>Cold reduces pain and swelling</td><td>May slow repair; ice burns</td></tr>
+    <tr><td><strong>Hyperbaric chamber</strong></td><td>Pure oxygen at high pressure: more O₂ in the plasma</td><td>Expensive; limited evidence</td></tr>
+    <tr><td><strong>Massage</strong></td><td>Blood flow, relaxed muscle</td><td>Not in the acute phase</td></tr>
+    <tr><td><strong>Physiotherapy</strong></td><td>Exercises and hands-on treatment</td><td>Time</td></tr>
+    <tr><td><strong>Anti-inflammatory drugs</strong></td><td>Less pain and swelling</td><td>Side effects; hide pain</td></tr>
+    <tr><td><strong>Surgery</strong></td><td>Repairs ligaments, tendons, bones</td><td>Risks, long break</td></tr>
+</table>
+
+<p><strong>Electrotherapy</strong> uses currents to ease pain or activate muscle. <strong>Kinesio tape</strong> is elastic and may give a feeling of support, but evidence is weak. <strong>Hypoxic tents</strong> keep up red blood cells while an athlete can't train.</p>
+
+<p><em>Ice baths ease soreness, but some studies show slower muscle growth. What should a coach do?</em></p>
+
+<div class="answer">
+    <p>It depends on the aim. In a tournament with matches every two days, less pain may matter more. In a strength-building phase, the athlete should avoid using them regularly.</p>
+</div>
+
+<h2>6. Return to sport</h2>
+
+<p>A date in the calendar isn't enough. Athletes should be <strong>pain-free</strong>, reach about 90% of the strength of the healthy side, manage sport-specific tests and feel <strong>mentally ready</strong>. A return that's too early often leads to <strong>re-injury</strong> and a longer absence.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how hydrotherapy helps an athlete with a leg injury. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Buoyancy supports the body, so there's less load on the injured leg. The athlete can move early without pain and keep up range of movement. The resistance of the water trains strength and the heart. Warm water also increases blood flow to the tissue.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Using <strong>heat or massage</strong> right after an acute injury.</li>
+    <li>Mixing up sprain and strain.</li>
+    <li>Calling concussion a "minor" injury.</li>
+    <li>Naming treatments without explaining <strong>why</strong> they work.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you sort injuries into acute and chronic?</li>
+    <li>Can you give intrinsic and extrinsic factors for a named sport?</li>
+    <li>Can you use SALTAPS and PRICE in a scenario?</li>
+    <li>Can you evaluate three rehabilitation methods?</li>
+</ul>
+
+</div>
+</body>
+</html>

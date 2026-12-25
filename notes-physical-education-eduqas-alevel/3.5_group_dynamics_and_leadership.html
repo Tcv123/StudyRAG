@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.5 — Group Dynamics and Leadership</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5 Group Dynamics and Leadership</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Sport psychology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Eleven great players don't always make a great team. This topic explains how <strong>groups</strong> form, why they often do worse than they could, and what makes <strong>leadership</strong> effective.</p>
+
+<h2>1. What is a group?</h2>
+
+<div class="definition">
+    A <strong>group</strong> is two or more people who <strong>interact</strong>, share a <strong>common goal</strong> and feel that they <strong>belong together</strong>.
+</div>
+
+<p>People waiting for a bus aren't a group, but a netball team is.</p>
+
+<h3>Tuckman's stages</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How groups form" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_tuck" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Forming</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Getting to know</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">each other</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Storming</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Conflict about</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">roles</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_tuck)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Norming</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Shared rules</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and goals</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_tuck)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Performing</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Working as</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">a unit</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_tuck)"/>
+</svg></div>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th><th>What the leader does</th></tr>
+    <tr><td><strong>Forming</strong></td><td>Members meet, are polite and look for their place</td><td>Gives information and structure</td></tr>
+    <tr><td><strong>Storming</strong></td><td><strong>Conflict</strong> about roles and status</td><td>Listens, explains roles, stays calm</td></tr>
+    <tr><td><strong>Norming</strong></td><td><strong>Rules</strong> and roles are agreed; cooperation grows</td><td>Praises, hands over responsibility</td></tr>
+    <tr><td><strong>Performing</strong></td><td>Members work well for the goal</td><td>Keeps standards, sets new challenges</td></tr>
+</table>
+
+<p>A group can <strong>go back</strong> a stage, for example when six new players arrive in the summer.</p>
+
+<h2>2. Cohesion</h2>
+
+<div class="definition">
+    <strong>Cohesion</strong> is the total of all the forces that hold a group together.
+</div>
+
+<table>
+    <tr><th><strong>Task cohesion</strong></th><th><strong>Social cohesion</strong></th></tr>
+    <tr><td>Working together for the goal</td><td>Liking each other</td></tr>
+    <tr><td>Tactics, set plays</td><td>Friendship, trust</td></tr>
+    <tr><td>Closely linked with success</td><td>Helps, but isn't always necessary</td></tr>
+</table>
+
+<p>Teams with little friendship can still win if <strong>task</strong> cohesion is high. Very strong <strong>social</strong> cohesion can even harm: cliques form, and nobody criticises friends.</p>
+
+<p>Cohesion matters most in <strong>interactive</strong> sports (volleyball, hockey), and less in <strong>co-active</strong> ones (swimming teams), where results are added up.</p>
+
+<p><strong>Success and cohesion</strong> strengthen each other: winning brings a team together, and a close team wins more often.</p>
+
+<h2>3. Steiner's model</h2>
+
+<div class="definition">
+    <strong>Actual productivity = potential productivity − losses due to faulty processes</strong>
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Steiner’s model" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pa_st" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="114.66666666666667" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Actual</text><text x="114.66666666666667" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">productivity</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">= Potential</text><text x="350" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">productivity</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_st)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">− Losses</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">coordination and</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">motivation</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#166534" stroke-width="2" marker-end="url(#pa_st)"/>
+</svg></div>
+
+<table>
+    <tr><th>Loss</th><th>Meaning</th><th>Example</th><th>Solution</th></tr>
+    <tr><td><strong>Coordination</strong></td><td>Timing and tactics fail</td><td>Late baton change</td><td>Practise set plays, explain roles</td></tr>
+    <tr><td><strong>Motivation</strong></td><td>Members try less</td><td>A player hides in defence</td><td>Individual goals and feedback</td></tr>
+</table>
+
+<h3>The Ringelmann effect</h3>
+
+<p>The <strong>larger</strong> the group, the <strong>lower</strong> the average effort. In a rope pull:</p>
+
+<table>
+    <tr><th>People</th><th>Total pull</th><th>Average</th><th>% of single value</th></tr>
+    <tr><td>1</td><td>85 kg</td><td>85 kg</td><td>100%</td></tr>
+    <tr><td>4</td><td>270 kg</td><td>67.5 kg</td><td>79%</td></tr>
+    <tr><td>8</td><td>440 kg</td><td>55 kg</td><td>65%</td></tr>
+</table>
+
+<div class="answer">
+    <p>Potential for 8 people: 8 × 85 = 680 kg. Loss: 680 − 440 = <strong>240 kg</strong>, through poor timing and less effort.</p>
+</div>
+
+<h3>Social loafing</h3>
+
+<div class="definition">
+    <strong>Social loafing</strong> is the loss of individual effort in a group, because a member believes that it <strong>isn't noticed</strong>.
+</div>
+
+<p><strong>Causes:</strong> no feedback, no clear role, low confidence, boredom, "the others aren't trying either".</p>
+
+<p><strong>Strategies:</strong> clear roles · individual statistics (tackles, GPS) · video · personal goals · praise · smaller groups · varied tasks</p>
+
+<p><em>A midfielder covers 11.5 km with GPS and 9.8 km without. What does this show?</em></p>
+
+<div class="answer">
+    <p>Probably social loafing. When effort is visible, the player runs more. So individual data should be recorded and discussed.</p>
+</div>
+
+<h2>4. Leadership</h2>
+
+<div class="definition">
+    <strong>Leadership</strong> is the process of influencing people towards a goal.
+</div>
+
+<table>
+    <tr><th></th><th><strong>Prescribed</strong> (from outside)</th><th><strong>Emergent</strong> (from the group)</th></tr>
+    <tr><td><strong>Example</strong></td><td>National coach named by the governing body</td><td>Captain chosen by the players</td></tr>
+    <tr><td><strong>For</strong></td><td>New ideas, objective</td><td>Known, respected</td></tr>
+    <tr><td><strong>Against</strong></td><td>Must win trust</td><td>May be biased by friendships, few new ideas</td></tr>
+</table>
+
+<h3>Styles</h3>
+
+<table>
+    <tr><th>Style</th><th>Decision</th><th>Good for</th><th>Risk</th></tr>
+    <tr><td><strong>Autocratic</strong> (task)</td><td>Leader alone</td><td>Danger, little time, large groups, beginners</td><td>Low satisfaction</td></tr>
+    <tr><td><strong>Democratic</strong> (people)</td><td>Group takes part</td><td>Small, experienced groups, enough time</td><td>Slow</td></tr>
+    <tr><td><strong>Laissez-faire</strong></td><td>Group alone</td><td>Experts, creative tasks</td><td>Loss of direction</td></tr>
+</table>
+
+<h3>How do people become leaders?</h3>
+
+<ul>
+    <li><strong>Trait ("Great Man") theory:</strong> leaders are <strong>born</strong> with qualities such as confidence and charisma. <em>Criticism:</em> successful captains can fail elsewhere.</li>
+    <li><strong>Social learning:</strong> leadership is <strong>learned</strong> from role models. <em>Criticism:</em> ignores inherited qualities.</li>
+    <li><strong>Interactionist:</strong> certain qualities fit certain <strong>situations</strong>. This matches reality best.</li>
+</ul>
+
+<h3>Fiedler's contingency model</h3>
+
+<table>
+    <tr><th>Situation</th><th>Best leader</th></tr>
+    <tr><td><strong>Very favourable</strong> (good relationships, clear task, strong position)</td><td><strong>Task</strong>-oriented</td></tr>
+    <tr><td><strong>Moderately favourable</strong></td><td><strong>Relationship</strong>-oriented</td></tr>
+    <tr><td><strong>Very unfavourable</strong> (conflict, unclear task, weak position)</td><td><strong>Task</strong>-oriented</td></tr>
+</table>
+
+<h3>Chelladurai's multidimensional model</h3>
+
+<table>
+    <tr><th>Characteristic</th><th>Leads to</th></tr>
+    <tr><td><strong>Situation</strong> (danger, time, type of sport)</td><td><strong>Required</strong> behaviour</td></tr>
+    <tr><td><strong>Leader</strong> (personality, experience)</td><td><strong>Actual</strong> behaviour</td></tr>
+    <tr><td><strong>Group</strong> (age, ability, sex)</td><td><strong>Preferred</strong> behaviour</td></tr>
+</table>
+
+<p>The better the three <strong>match</strong>, the higher the <strong>performance</strong> and <strong>satisfaction</strong>.</p>
+
+<p><em>Players prefer a democratic coach, but a relegation match in three days needs clear orders. The coach leads democratically. What does the model predict?</em></p>
+
+<div class="answer">
+    <p>Actual and preferred behaviour match, so the players are <strong>satisfied</strong>. But it doesn't match what's required, so <strong>performance</strong> may suffer.</p>
+</div>
+
+<div class="exam-tip">Good leaders <strong>change</strong> their style. A mountain leader discusses the route in sunshine but gives orders in fog.</div>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain four strategies to increase cohesion in a new team. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Activities away from the pitch help members to trust each other. Clear roles show each player what's expected. Goals set together give a common direction. Mixed groups in training and praise for cooperation prevent cliques.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>Steiner</strong> (model) and <strong>Ringelmann</strong> (effect of group size).</li>
+    <li>Mixing up task and social cohesion.</li>
+    <li>Naming one style as "the best" for all situations.</li>
+    <li>Forgetting that all three behaviours in Chelladurai's model must <strong>match</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe Tuckman's stages with a sports example?</li>
+    <li>Can you calculate and explain productivity losses?</li>
+    <li>Can you suggest strategies against social loafing?</li>
+    <li>Can you choose a style for a scenario and justify it with a model?</li>
+</ul>
+
+</div>
+</body>
+</html>

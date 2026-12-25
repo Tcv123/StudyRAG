@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — The Respiratory System</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 The Respiratory System</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Exercise physiology, performance analysis and training</p>
+
+<h2>What this topic covers</h2>
+
+<p>At rest, you breathe about 6 litres of air a minute. A rower in a final may reach over 200. This topic explains the <strong>mechanics</strong> of breathing, <strong>gas exchange</strong>, how breathing is <strong>controlled</strong>, and what smoking and disease do to it.</p>
+
+<h2>1. Lung volumes</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 620 280" style="width:100%;max-width:620px;height:auto" role="img" aria-label="A spirometer trace" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="55" y1="20" x2="55" y2="250" stroke="#1f2937" stroke-width="1.5"/><line x1="55" y1="250" x2="540" y2="250" stroke="#1f2937" stroke-width="1.5"/><path d="M60,120 q12,-26 24,0 t24,0 q12,-26 24,0 t24,0 q12,-26 24,0 t24,0 q12,-26 24,0 t24,0 C262,20 276,20 288,110 C298,215 312,215 326,140 q12,-66 24,0 t24,0 q12,-66 24,0 t24,0 q12,-66 24,0 t24,0 q12,-66 24,0 t24,0" fill="none" stroke="#15803d" stroke-width="2.5"/><line x1="55" y1="205" x2="540" y2="205" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/><text x="500" y="232" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6b7280">Residual volume</text><text x="150" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Tidal volume at rest</text><text x="440" y="85" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Tidal volume in exercise</text><text x="272" y="22" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">Deepest breath in</text><text x="325" y="222" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2937">Deepest breath out</text><text x="300" y="272" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Time</text><g transform="rotate(-90 32 135)"><text x="32" y="135" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1f2937">Volume of air in the lungs</text></g>
+</svg></div>
+
+<table>
+    <tr><th>Volume</th><th>Meaning</th><th>Rest</th><th>In exercise</th></tr>
+    <tr><td><strong>Tidal volume (TV)</strong></td><td>Air breathed in <strong>or</strong> out per breath</td><td>about 0.5 l</td><td><strong>Rises</strong> to about 3 l</td></tr>
+    <tr><td><strong>Inspiratory reserve (IRV)</strong></td><td>Extra air that can be breathed <strong>in</strong></td><td>about 3 l</td><td><strong>Falls</strong></td></tr>
+    <tr><td><strong>Expiratory reserve (ERV)</strong></td><td>Extra air that can be breathed <strong>out</strong></td><td>about 1.2 l</td><td>Falls slightly</td></tr>
+    <tr><td><strong>Residual volume (RV)</strong></td><td>Air that <strong>stays</strong> in the lungs</td><td>about 1.2 l</td><td>Hardly changes</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Minute ventilation (VE)</strong> = breathing frequency (f) × tidal volume (TV).
+</div>
+
+<div class="answer">
+    <p><em>Rest:</em> 12 × 0.5 l = <strong>6 l/min</strong>. <em>Hard exercise:</em> 45 × 3 l = <strong>135 l/min</strong>.</p>
+</div>
+
+<p><strong>Vital capacity</strong> = TV + IRV + ERV. <strong>Total lung capacity</strong> = vital capacity + RV.</p>
+
+<p>A deep breath is more efficient than a shallow one. About 150 ml of every breath stay in the <strong>dead space</strong> of the airways and take no part in gas exchange.</p>
+
+<h2>2. The mechanics of breathing</h2>
+
+<p>Air always flows from <strong>high</strong> to <strong>low</strong> pressure.</p>
+
+<table>
+    <tr><th></th><th>At rest</th><th>In exercise</th></tr>
+    <tr><td><strong>Breathing in</strong></td><td><strong>Diaphragm</strong> and <strong>external intercostals</strong> contract; chest volume rises; pressure falls</td><td>Also <strong>sternocleidomastoid</strong>, <strong>scalenes</strong> and <strong>pectoralis minor</strong></td></tr>
+    <tr><td><strong>Breathing out</strong></td><td><strong>Passive</strong>: muscles relax and the lungs recoil</td><td><strong>Active</strong>: <strong>internal intercostals</strong> and <strong>rectus abdominis</strong></td></tr>
+</table>
+
+<p><em>Why does forced breathing help a rower?</em></p>
+
+<div class="answer">
+    <p>More muscles contract, so the volume of the chest changes more and faster. The pressure gradient is steeper. More air is moved per breath and per minute.</p>
+</div>
+
+<h2>3. Gas exchange</h2>
+
+<div class="definition">
+    The <strong>partial pressure</strong> of a gas is the pressure that it exerts in a mixture. Gases <strong>diffuse</strong> from high to low partial pressure.
+</div>
+
+<table>
+    <tr><th>Place</th><th>Oxygen</th><th>Carbon dioxide</th></tr>
+    <tr><td><strong>Alveoli</strong></td><td>pO₂ is higher in the alveoli than in the blood: O₂ moves <strong>into the blood</strong></td><td>pCO₂ is higher in the blood: CO₂ moves <strong>into the alveoli</strong></td></tr>
+    <tr><td><strong>Muscles</strong></td><td>pO₂ is higher in the blood than in the muscle: O₂ moves <strong>into the muscle</strong></td><td>pCO₂ is higher in the muscle: CO₂ moves <strong>into the blood</strong></td></tr>
+</table>
+
+<p>In exercise, muscles use more O₂ and make more CO₂. So the <strong>gradients are steeper</strong>, and diffusion is <strong>faster</strong>.</p>
+
+<p>Alveoli are built for diffusion: a huge <strong>surface area</strong>, walls <strong>one cell thick</strong>, a <strong>moist</strong> lining and a dense network of <strong>capillaries</strong>.</p>
+
+<p><em>pO₂ in the blood is 13.1 kPa. In the muscle, it's 5.3 at rest and 1.5 in exercise. What does this mean?</em></p>
+
+<div class="answer">
+    <p>The gradient rises from 7.8 to <strong>11.6 kPa</strong>, so oxygen diffuses into the muscle faster. The Bohr shift adds to this effect.</p>
+</div>
+
+<p>Carbon dioxide travels in three ways: about 70% as <strong>hydrogen carbonate ions</strong>, about 23% bound to haemoglobin and the rest dissolved in plasma.</p>
+
+<h2>4. Control of breathing</h2>
+
+<p>The <strong>respiratory control centre</strong> in the medulla sends impulses through the <strong>phrenic nerve</strong> to the diaphragm and through the <strong>intercostal nerves</strong>.</p>
+
+<table>
+    <tr><th>Stimulus</th><th>Receptor</th><th>When?</th></tr>
+    <tr><td>Movement</td><td><strong>Proprioceptors</strong></td><td><strong>At once</strong> when exercise begins</td></tr>
+    <tr><td>More CO₂, lower pH, less O₂</td><td><strong>Chemoreceptors</strong></td><td>Within seconds to minutes; the strongest control</td></tr>
+    <tr><td>Stretching of the lungs</td><td><strong>Stretch receptors</strong> in the airways and lungs</td><td>Prevent over-inflation</td></tr>
+    <tr><td>Changes in blood pressure</td><td><strong>Baroreceptors</strong></td><td>A fall in pressure increases breathing</td></tr>
+    <tr><td>Excitement</td><td><strong>Adrenaline</strong></td><td><strong>Before</strong> the start (anticipatory rise)</td></tr>
+</table>
+
+<p><strong>Sympathetic</strong> activity raises breathing in exercise. <strong>Parasympathetic</strong> activity lowers it in recovery.</p>
+
+<h3>The curve during a run</h3>
+
+<ol>
+    <li><strong>Anticipatory rise</strong>: hormones</li>
+    <li><strong>Rapid rise</strong>: proprioceptors</li>
+    <li><strong>Slower rise or plateau</strong>: chemoreceptors; plateau only in <strong>submaximal</strong> work</li>
+    <li><strong>Rapid fall</strong> at the end: proprioceptors stop</li>
+    <li><strong>Slow fall</strong>: CO₂, heat and lactate are removed</li>
+</ol>
+
+<div class="exam-tip">The main trigger is <strong>more CO₂</strong>, not less oxygen. An athlete who breathes very fast before diving lowers CO₂, so the urge to breathe comes <strong>too late</strong>. This has killed swimmers.</div>
+
+<h2>5. Smoking and disease</h2>
+
+<table>
+    <tr><th>Effect of smoking</th><th>Consequence for performance</th></tr>
+    <tr><td><strong>Carbon monoxide</strong> binds to haemoglobin over 200 times more easily than oxygen</td><td>Less O₂ is transported; VO₂ max falls</td></tr>
+    <tr><td><strong>Tar and mucus</strong> narrow the airways</td><td>Higher resistance, breathlessness</td></tr>
+    <tr><td><strong>Cilia</strong> are damaged</td><td>More infections, missed training</td></tr>
+    <tr><td><strong>Alveoli</strong> break down</td><td>Smaller surface area for diffusion</td></tr>
+</table>
+
+<table>
+    <tr><th>Condition</th><th>What happens</th><th>Management</th></tr>
+    <tr><td><strong>Asthma</strong></td><td>Airways narrow and swell, often triggered by cold, dry air or pollen</td><td>Inhaler, long warm-up, scarf in cold air</td></tr>
+    <tr><td><strong>COPD</strong></td><td>Long-term inflammation; alveoli are destroyed</td><td>Stop smoking; gentle exercise improves quality of life</td></tr>
+</table>
+
+<h2>6. Adaptation to training</h2>
+
+<ul>
+    <li><strong>Respiratory muscles</strong> get stronger and tire later.</li>
+    <li><strong>Maximum</strong> tidal volume, breathing frequency and ventilation rise.</li>
+    <li>More <strong>capillaries</strong> around the alveoli improve diffusion.</li>
+    <li>At the <strong>same</strong> submaximal speed, a trained person breathes <strong>less</strong>.</li>
+</ul>
+
+<p>The size of the lungs hardly changes in adults. In healthy people at sea level, arterial blood is already about <strong>97%</strong> saturated, so the heart and muscles usually limit VO₂ max.</p>
+
+<p><em>Two swimmers both have a VE of 120 l/min. A takes 60 breaths of 2 l, and B 40 breaths of 3 l. Who breathes more efficiently?</em></p>
+
+<div class="answer">
+    <p>B. The dead space of about 0.15 l is lost in every breath. A loses 9 l a minute, and B only 6 l. So more fresh air reaches B's alveoli.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how chemical changes increase breathing during exercise. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Working muscles produce more CO₂, and the pH of the blood falls. Chemoreceptors detect this. They send impulses to the respiratory control centre in the medulla. It sends more impulses through the phrenic and intercostal nerves, so breathing gets faster and deeper.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Defining tidal volume as air breathed in <strong>and</strong> out.</li>
+    <li>Saying that oxygen moves from "high concentration" without mentioning <strong>partial pressure</strong>.</li>
+    <li>Forgetting that quiet breathing out is <strong>passive</strong>.</li>
+    <li>Claiming that training makes the lungs much <strong>larger</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define and calculate all the lung volumes?</li>
+    <li>Can you name the muscles in quiet and forced breathing?</li>
+    <li>Can you explain gas exchange at the alveoli and at the muscles?</li>
+    <li>Can you explain the neural, chemical and hormonal control of breathing?</li>
+</ul>
+
+</div>
+</body>
+</html>

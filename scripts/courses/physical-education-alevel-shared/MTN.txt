@@ -1,0 +1,100 @@
+# Linear and angular motion (a p o e)
+## green
+Which quantity is a vector? | Velocity | Distance | Speed | Mass
+Which quantity is a scalar? | Speed | Displacement | Velocity | Force
+What is "displacement"? | The straight-line distance from start to finish with direction | The total length of the path covered | The speed in a certain direction | The time taken from start to finish
+What is the displacement after one lap of a 400 m track? | 0 m | 400 m | 200 m | 800 m
+What is the formula for speed? | Distance ÷ time | Displacement × time | Time ÷ distance | Mass × distance
+What is the unit of acceleration? | m/s² | m/s | kg m/s | N s
+What does the gradient of a distance–time graph show? | Speed | Force | Acceleration | Mass
+What does the gradient of a velocity–time graph show? | Acceleration | Displacement | Mass | Distance
+What does a horizontal line in a velocity–time graph show? | Constant velocity | Rest | Acceleration | Deceleration
+What causes linear motion? | A force through the centre of mass | A force outside the centre of mass | A force on the longest limb | No force at all
+What causes angular motion? | An eccentric force that acts outside the centre of mass | A force that acts exactly through the centre of mass | A force that acts only from above | A body without any mass
+What is "moment of inertia"? | The resistance of a body to rotation | The speed of rotation | The force of gravity on a body | The time of flight
+What happens to the rate of spin if a skater pulls the arms in? | It increases | It decreases | It stays the same | It stops
+What is conserved in flight, if air resistance is ignored? | Angular momentum | Angular velocity | Moment of inertia | Vertical velocity
+What is the unit of angular velocity? | rad/s | m/s | kg m² | N m
+Which position has the smallest moment of inertia in a somersault? | Tucked | Straight | Piked | Star shape
+Around which axis does a somersault take place? | From side to side | From head to foot | From front to back | Around the ankle
+How many radians are there in a full turn? | About 6.28 | About 3.14 | 360 | 57.3
+What is the formula for angular momentum? | Moment of inertia × angular velocity | Mass × velocity | Force × time | Mass × acceleration
+What does a negative acceleration mean? | The body slows down in the positive direction | The body has a negative mass | The body stands still for a moment | The body moves in a circle
+## amber
+A sprinter runs 100 m in 10.0 s. What's the average speed? | 10 m/s | 1 m/s | 100 m/s | 0.1 m/s
+A swimmer does two lengths of a 25 m pool in 28 s. What's the average velocity? | 0 m/s | 1.8 m/s | 0.9 m/s | 50 m/s
+A cyclist speeds up from 6 to 14 m/s in 4 s. What's the acceleration? | 2 m/s² | 3.5 m/s² | 5 m/s² | 32 m/s²
+In a velocity–time graph, what does the area under the line show? | Displacement | Acceleration | Force | Momentum
+A sprinter's velocity–time graph falls slightly after 60 m. What does this mean? | The sprinter slows down but still moves forward | The sprinter runs back towards the start | The sprinter stands still at 60 m | The sprinter speeds up after 60 m
+Why does a diver open out of the tuck before the entry? | To raise the moment of inertia and slow the rotation | To lower the moment of inertia and slow the rotation | To raise the angular momentum before the water | To lower the mass before the water
+A body turns 720° in 0.8 s. What's the angular velocity in rad/s? | About 15.7 | About 900 | About 12.6 | About 5.0
+What decides the moment of inertia? | Mass and its distance from the axis | Mass and speed of the run-up | Height and time of flight | Force and air resistance
+Why does a sprinter bend the knee of the recovery leg? | A smaller moment of inertia lets the leg swing faster | A greater moment of inertia lets the leg swing faster | It raises the angular momentum of the ground | It moves the centre of mass behind the body
+Which take-off gives a gymnast most angular momentum? | A large force that acts away from the centre of mass | A large force through the centre of mass | A small force through the centre of mass | A force that acts after leaving the floor
+Angular momentum is 24 kg m²/s, moment of inertia 6 kg m². What's the angular velocity? | 4 rad/s | 144 rad/s | 18 rad/s | 0.25 rad/s
+In flight, a trampolinist halves the moment of inertia. What happens to angular velocity? | It doubles | It halves | It stays the same | It becomes four times as great
+What does a steeper line in a distance–time graph mean? | Higher speed | Lower speed | Greater mass | Greater distance to the start
+Why does a football that is kicked off-centre spin? | The force doesn't pass through its centre of mass | The force passes exactly through its centre of mass | The ball loses mass when it's kicked | The ball has no moment of inertia
+What is "general motion"? | A combination of linear and angular motion | Motion at a constant speed only | Motion without any external force | Motion of the ball and not of the body
+Which example shows general motion? | A cyclist moving forward while the legs turn | A skater gliding in a fixed position | A spinning top on one spot | A tobogganist sliding straight with no movement
+A runner covers a lap of 400 m in 50 s and 800 m in 110 s. What does the second lap show? | Speed fell from 8.0 to about 6.7 m/s | Speed rose from 8.0 to about 9.2 m/s | Speed stayed at 8.0 m/s | Speed fell from 8.0 to about 3.6 m/s
+Which row fits a tight tuck? | Low moment of inertia, high angular velocity | High moment of inertia, high angular velocity | Low moment of inertia, low angular velocity | High moment of inertia, low angular velocity
+What is needed to change angular momentum? | An external turning force (torque) | A change of body shape | A longer time in the air | A deep breath
+What does the "dish" shape of a skier's velocity–time curve near the end of a straight mean if it becomes flat? | Drag balances the driving force, so speed is constant | Driving force is zero, so the skier stands still | Gravity has stopped, so the skier rises | Mass has increased, so the skier speeds up
+## red
+A sprinter reaches 11.5 m/s after 5 s at an even rate. How far has the sprinter run by then? | 28.75 m | 57.5 m | 2.3 m | 11.5 m
+A diver has 40 kg m²/s of angular momentum. Tucked, I = 4 kg m²; straight, I = 16 kg m². How long do 1.5 somersaults (9.42 rad) take in the tuck? | About 0.94 s | About 3.8 s | About 0.24 s | About 1.5 s
+A skater at 2 rev/s has I = 4 kg m² and pulls in to 1.6 kg m². What is the new rate? | 5 rev/s | 3.2 rev/s | 0.8 rev/s | 12.8 rev/s
+A triathlete swims 1.5 km in 20 min, cycles 40 km in 60 min and runs 10 km in 35 min. What's the average speed in m/s? | About 7.5 | About 4.5 | About 26.9 | About 0.45
+A gymnast can't finish a double somersault, although the tuck is tight. Which change at take-off helps most? | A greater eccentric force and more height for a longer flight | A force through the centre of mass and less height | Opening earlier to raise the angular velocity | Lifting the head only after the first turn
+Why can't a long jumper stop forward rotation in the air by hanging or hitch-kicking, but only control it? | Angular momentum is conserved, and the limbs only take up or slow the rotation | Angular momentum falls to zero, and the limbs start the rotation again | The mass of the limbs is too small to have any effect on the body | Gravity acts on the arms only and turns the body back
+A graph shows the velocity of a skydiver rising steeply, then flattening. Which force pair explains the flat part? | Weight and air resistance are equal | Weight is greater than air resistance | Air resistance is greater than weight | Reaction and friction are equal
+A discus thrower turns with the arm stretched out and not bent. Why, although the moment of inertia is greater? | Linear speed of the discus = angular velocity × radius | Linear speed of the discus = radius ÷ angular velocity | The greater inertia makes the turn faster | The discus loses its weight at a long radius
+A runner's velocity changes from +5 m/s to −3 m/s in 0.4 s in a shuttle test. What's the acceleration? | −20 m/s² | −5 m/s² | +20 m/s² | −0.8 m/s²
+In a velocity–time graph, runner A's line lies above B's for the first 4 s, then below. When is the distance between them greatest? | At the point where the lines cross | At the start of the race | At the moment A has the highest velocity | At the end of the race
+## w-green
+D | displacement | The shortest straight-line distance from start to finish; In a certain direction, so it's a vector
+D | the moment of inertia | The resistance of a body to a change in its rotation; It depends on mass and its distance from the axis
+S | the difference between a scalar and a vector with one example each. | A scalar has only size, for example speed; A vector has size and direction, for example velocity
+S | how distance, displacement and average velocity differ in a 400 m race on a track. | Distance: 400 m; Displacement: 0 m; Average velocity: 0 m/s
+## w-amber
+X | how a gymnast controls the rotation in a tucked somersault from take-off to landing. | At take-off, a force outside the centre of mass gives angular momentum; In the air, angular momentum is conserved; Tucking lowers the moment of inertia, so angular velocity rises; Opening out raises it again, and rotation slows for the landing
+C | A skater of angular momentum 18 kg m²/s spins with a moment of inertia of 6 kg m² and then pulls in to 2 kg m². Work out both angular velocities. | 3 rad/s; 9 rad/s
+C | A sprinter's times: 10 m 1.9 s, 20 m 2.9 s, 30 m 3.8 s, 40 m 4.65 s. Work out the average velocity over the first and the last 10 m, and describe the change. | 5.3 m/s; 11.8 m/s; The sprinter is still speeding up
+N | Two runners finish a 200 m race together. Runner A reaches 11 m/s early and drops to 9 m/s. Runner B reaches 10.4 m/s and falls only to 9.8 m/s. ~ the velocity–time graphs and what each should train. | The area under both lines is equal, 200 m; A has a steeper start: greater acceleration; A's peak is higher; A's line falls more: poorer speed endurance; B has an even race; B needs more force at the start and a higher top speed; A should train glycolytic capacity; Fatigue: PC falls and H⁺ rises; Reaction time isn't shown
+## w-red
+E | A diving coach relies on the rule "tuck as tightly as possible, as long as possible". ~ this rule. | A tight tuck lowers the moment of inertia; Angular velocity is higher, so more somersaults are possible; Angular momentum is set at take-off and can't be changed in the air; But opening too late means over-rotation; The body needs time to extend for a vertical entry; Judges reward clean lines and entry; Height and take-off force decide how much time and rotation there is; Vision and timing must be trained; Beginners need simpler dives; Conclusion: good for the middle phase, but take-off and a well-timed opening matter just as much
+E | A club buys timing gates and software that draw velocity–time graphs for every sprint. ~ the value of such data for games players. | They show acceleration, top speed and speed loss; Weak phases can be trained; Progress can be measured objectively; Gates are more accurate than hand timing; But players rarely sprint 40 m in a straight line; Changes of direction, reaction and the ball are missing; GPS in matches is more specific; Data must be explained simply; Cost and time are factors; Conclusion: useful in part, combined with match data
+## practice
+D | velocity | The rate of change of displacement; It's a vector, measured in m/s
+D | acceleration | The rate of change of velocity; Measured in m/s²
+D | an eccentric force | A force that acts outside the centre of mass; It causes rotation
+S | what these parts of a distance–time graph show: horizontal line, straight sloping line, curve that gets steeper. | Rest; Constant speed; Acceleration
+S | the three main axes of rotation with a sports example each. | Side to side: somersault; Front to back: cartwheel; Head to foot: pirouette
+X | why the average velocity of a swimmer over two lengths is zero. | The swimmer returns to the starting point; Displacement is zero, and velocity is displacement divided by time
+X | why a hammer thrower moves in ever faster turns before the release. | Angular velocity rises; Linear speed of the hammer at release is greater, as it's angular velocity times radius
+X | why a full-twisting straight somersault is harder than a tucked one. | Mass is further from the side-to-side axis; Moment of inertia is greater, so rotation is slower and needs more angular momentum
+X | how a figure skater stops a spin. | The arms and free leg are moved out, so moment of inertia rises; Angular velocity falls, and friction of the blade gives an external torque
+X | why a badminton player swings with a long arm and a loose wrist. | A long radius increases the linear speed of the racket head; The late snap of the wrist adds angular velocity
+C | A cyclist goes from 0 to 12 m/s in 6 s, then rides at that speed for 10 s. Work out the acceleration and the total distance. | 2 m/s²; 156 m
+C | A trampolinist turns 540° in 0.9 s. Work out the angular velocity in degrees and radians per second. | 600° per second; About 10.5 rad/s
+C | A long-distance runner covers 5,000 m in 14 min 20 s. Work out the average speed in m/s and km/h. | 5.8 m/s; About 20.9 km/h
+C | Moment of inertia 12 kg m² in the straight and 4 kg m² in the tucked position. A gymnast rotates at 5 rad/s when straight. Work out the angular momentum and the angular velocity in the tuck. | 60 kg m²/s; 15 rad/s
+X | what a sprint coach can read from the area and the gradient of a velocity–time graph. | Area: distance covered; Gradient: acceleration
+X | why the angular momentum of a diver stays constant in the air. | Weight acts through the centre of mass and gives no torque; Air resistance is very small, so there's no external turning force
+X | the difference between linear and angular motion in a wheelchair race. | The chair and athlete move in a straight or curved line; The wheels and arms rotate around an axis
+N | A high-bar gymnast swings, lets go and does a double somersault. ~ the motion with the terms angular velocity, moment of inertia and angular momentum. | In the swing, the body is stretched: high moment of inertia; Gravity gives torque and raises angular momentum; Bending near the bottom increases speed; At release, the body has linear and angular motion; Angular momentum is conserved in flight; A tuck raises angular velocity; Opening slows it; Path of the centre of mass is fixed after release
+N | Velocity data from a 100 m final: 20 m 9.2, 40 m 11.1, 60 m 11.8, 80 m 11.6, 100 m 11.2 m/s. ~ the race. | Velocity rises most in the first 20 m; Acceleration gets smaller; Top speed at about 60 m; Then the sprinter slows by about 5%; PC falls and coordination gets worse; Horizontal force equals air resistance at top speed; Training: start power, top speed, speed endurance; Fast finishers slow down less
+N | A long jumper loses distance, because the body rotates forward in flight and the feet land early. ~ causes and solutions. | At take-off, the force acts behind the centre of mass; This gives forward angular momentum; It can't be removed in the air; Stretching out in the hang raises the moment of inertia; Rotation slows; The hitch-kick moves limbs to take up rotation; Upright trunk at take-off; Legs brought forward for landing
+E | "Graphs of motion are of little use to athletes, who learn by feeling." ~ this statement. | Skilled athletes rely on feeling and rhythm; Graphs are abstract; Too many data can distract; But feeling can be wrong; Graphs show exactly where speed is lost; They motivate through progress; Video with graphs links numbers with movement; Coaches can explain them in simple words; Conclusion: useful, if combined with feedback the athlete can feel
+E | "Young gymnasts have a natural advantage in rotation." ~ this statement. | They're smaller and lighter; Moment of inertia is lower; They can turn faster with little angular momentum; Strength in relation to mass is often high; But older gymnasts can produce more force and height; Experience helps timing; Growth changes levers and causes problems; Health and age limits must be considered; Conclusion: a mechanical advantage exists, but power and technique also decide
+S | three things a skater can change before or during a spin. | Force at take-off or entry; Distribution of mass; Friction with the ice
+## cards
+What is the difference between scalars and vectors? ~~ Scalars: size only (distance, speed, mass). Vectors: size + direction (displacement, velocity, force).
+What do gradient and area show? ~~ Distance–time: gradient = speed. Velocity–time: gradient = acceleration, area = displacement.
+What are the angular terms? ~~ Angular displacement (rad), angular velocity (rad/s), angular acceleration (rad/s²).
+What is conserved in the air? ~~ Angular momentum = moment of inertia × angular velocity.
+How do you spin faster? ~~ Bring mass close to the axis: smaller moment of inertia, higher angular velocity.
+How do you change degrees into radians? ~~ Degrees ÷ 57.3 (180° = 3.14 rad).
+How does angular speed become linear speed? ~~ Linear speed = angular velocity × radius: long arms and rackets.
+What creates rotation? ~~ An eccentric force: one that acts outside the centre of mass.

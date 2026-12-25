@@ -1,0 +1,99 @@
+# Attribution, self-efficacy and confidence (a p o e)
+## green
+What is an "attribution"? | The reason we give for a result | The skill of an athlete | A reward for a win | A type of goal
+Who developed the best-known model of attribution in sport? | Weiner | Tuckman | Hull | Steiner
+Which attribution is internal and stable? | Ability | Effort | Luck | Task difficulty
+Which attribution is internal and unstable? | Effort | Ability | Luck | Strength of the opponent
+Which attribution is external and unstable? | Luck | Ability | Effort | Task difficulty
+Which attribution is external and stable? | Task difficulty | Effort | Luck | Ability
+What does "locus of causality" mean? | Whether the cause lies inside or outside the person | Whether the cause changes or stays the same over time | Whether the cause is fair | Whether the cause is known
+What does "stability" mean in Weiner's model? | Whether a cause stays the same or can change | Whether a player can keep balance | Whether the cause lies inside the person | Whether a team stays together
+What is "learned helplessness"? | The belief that failure can't be avoided | The wish to help team mates | A lack of physical strength | A short rest after a defeat
+What is "mastery orientation"? | The belief that effort leads to success | The belief that success is only luck | The wish to be the captain | The fear of new tasks
+What is "attribution retraining"? | Teaching athletes to change the reasons that they give | Teaching athletes a new technique for their sport | Training a team for a new league | Repeating the same exercise
+What is "self-efficacy"? | Confidence in a specific situation or task | A general opinion of one's own value as a person | Physical fitness | Trust in the team mates
+Who developed the theory of self-efficacy? | Bandura | Weiner | Fiedler | Cattell
+What is the strongest source of self-efficacy? | Past performance | Verbal persuasion | Watching others | Emotional state
+What does "vicarious experience" mean? | Watching others succeed | Being told that you can do it | Your own earlier success | Feeling calm before the start
+What does "verbal persuasion" mean? | Encouragement by others | Watching a model | Winning a match | Low heart rate
+What is "sport confidence"? | The belief that one can succeed in sport | The number of matches won in a whole season | The ability to run fast | The trust in a referee
+What is "self-esteem"? | How much a person values himself or herself | How strong a person is | How a person plays under pressure | How many friends a person has
+What is the "self-serving bias"? | Success is explained by oneself, failure by others | Failure is explained by oneself, success by others | Both are explained by luck | Neither can be explained
+Which attribution protects a player after a defeat? | "The referee was unfair" | "I have no talent" | "I'm just not good enough" | "I'll never learn it"
+## amber
+After a defeat, which attribution should a coach encourage? | "We didn't work hard enough on our defence" | "We don't have the talent for this league" | "The other team is always lucky" | "I'm no good at this sport"
+Why is effort a helpful attribution for failure? | It can be changed and controlled | It can't be changed or controlled | It protects from any criticism | It lies outside the person
+Why is low ability a harmful attribution for failure? | It's seen as stable, so the athlete expects to fail again | It's seen as unstable, so the athlete expects to win | It's external, so the athlete feels no responsibility | It's controllable, so the athlete trains too much
+What did Weiner add as a third dimension? | Controllability | Popularity | Difficulty | Probability
+Which cause is controllable? | Tactics chosen by the athlete | Weather on the day | The opponent's form | Decisions by the referee
+What is "general" learned helplessness? | It affects all sports or activities | It affects one skill only | It lasts for one match only | It affects only beginners
+"I'm fine in PE, but I can't swim and never will." What is this? | Specific learned helplessness | General learned helplessness | Self-serving bias | Mastery orientation
+How can a coach avoid learned helplessness? | Set achievable tasks and praise progress | Compare the athlete with the best in the group | Blame failure on a lack of ability | Avoid any challenge in training
+How can a coach use past performance to raise self-efficacy? | Remind the athlete of successes and create new ones | Show a video of the worst mistakes | Tell the athlete about the opponent's most recent wins | Avoid all talk about the past
+Which model is best for vicarious experience? | A person of similar age and ability | A world champion on a film | A person who fails at the task | A coach of the other sex and age
+How does emotional arousal influence self-efficacy? | Nerves seen as readiness raise it; seen as fear, they lower it | A high heart rate always lowers it in each athlete, whatever they think | It has no effect on what the athlete expects | A low heart rate always raises it in each athlete
+A gymnast is afraid of the beam after a fall. Which first step fits Bandura's theory? | Success on a low beam with mats | The full routine on the high beam at once | A talk about the injury statistics | A week without any gymnastics
+What does Vealey's model add? | Trait confidence, state confidence and the situation | Forming, storming, norming and the performing stage | Habit strength and drive | Locus and stability
+In Vealey's model, what does "competitiveness orientation" describe? | What the athlete sees as success | How strong the opponents are | How many matches are played | How aggressive the athlete is
+Which attribution for a win raises confidence most? | "We won because we're good and worked hard" | "We won because the others had a bad day" | "We won because of the wind" | "We won by pure luck"
+How can the self-serving bias harm a team in the long run? | Players don't see their own mistakes, so they don't learn | Players take too much responsibility and lose confidence | Players explain all wins by luck and train less | Players blame a lack of ability and give up
+Why does high self-efficacy improve performance? | Athletes try harder and persist after setbacks | Athletes choose only the easiest tasks | Athletes don't have to train as much | Athletes no longer listen to feedback
+What may happen with too much confidence? | Poor preparation and careless mistakes | Greater effort in training | Lower risk of errors | A better view of one's own weaknesses
+How does sport confidence generalise? | Success in one activity can raise confidence in others | Confidence stays in one skill and never transfers | Failure in one sport raises confidence in others | Confidence depends only on genes
+Which statement shows an attribution to task difficulty? | "They're the league champions" | "I was tired and lazy" | "The ball hit the post" | "I'm a born winner"
+## red
+A tennis player explains five defeats in a row by "no talent". The coach wants attribution retraining. Which sentence fits best? | "Your first serve was at 45%. Let's change the toss and check again in two weeks." | "You're right. Some people are born for this sport, and others aren't." | "The draw was unlucky each time. Next time, you'll surely win." | "Forget the matches. Results don't tell us anything at all."
+Two players miss a penalty. A: "I rushed it." B: "I'm hopeless at penalties." Who's more likely to score next time, and why? | A, as the cause is unstable and controllable | B, as the cause is internal and stable | A, as the cause is external and stable | B, as the cause is unstable and controllable
+Which row shows Weiner's dimensions for "we used the wrong tactics"? | Internal, unstable, controllable | External, stable, uncontrollable | Internal, stable, uncontrollable | External, unstable, uncontrollable
+A coach tells a novice "you can do it!" ten times, but the novice fails each time. What happens to self-efficacy? | It falls, as own experience counts more than words | It rises, as verbal persuasion is the strongest source | It stays, as neither words nor experience count | It rises, as failure builds up confidence at once
+Survey: 72% of players explain wins by ability or effort; 24% explain defeats by ability or effort. What does this show? | Self-serving bias | Learned helplessness | Mastery orientation in defeat | Social loafing
+Which athlete shows high trait confidence but low state confidence? | A confident sprinter who doubts success in this final after an injury | A shy sprinter who feels sure of success in this final | A sprinter who's confident in all races, including this final | A sprinter who's never confident and also doubts success now
+A football team wins 1–0 through an own goal in the last minute. Which attribution is realistic and still useful? | "We were lucky, but our pressure led to the mistake" | "We won because we're simply the best" | "It was only luck, so training makes no difference" | "The other team wanted us to win"
+Which plan uses all four sources of self-efficacy for a nervous swimmer before the first gala? | Review of good times, a friend who swam well, honest encouragement, breathing exercises | A harder start list, a film of a world record, strict orders, extra coffee | No talk of the past, a watching crowd, criticism, cold water | Only encouragement, repeated each hour until the start
+Why might constant praise of "talent" be harmful in the long run? | A later failure seems to prove a lack of talent | A later failure seems to prove a lack of effort | Talent is unstable and controllable, so effort falls | Praise of talent makes attributions external
+A coach says: "The girls lost because girls aren't competitive." What's wrong in terms of attribution? | A stable, uncontrollable and stereotyped cause leads to low expectations | An unstable, controllable cause leads to too high expectations | An external cause protects the players from any criticism | A controllable cause makes the players responsible for the crowd
+## w-green
+D | self-efficacy | A person's confidence in succeeding in a specific task; It varies from situation to situation
+D | learned helplessness | The belief that failure is certain and can't be avoided; It often comes from blaming a lack of ability
+S | Weiner's four main attributions. | Internal: ability and effort; External: task difficulty and luck
+S | Bandura's four sources of self-efficacy. | Performance accomplishments and vicarious experience; Verbal persuasion and emotional arousal
+## w-amber
+X | how attribution retraining can help a player who believes "I'm just no good". | Find out the present attributions; Replace the stable cause (ability) by unstable, controllable ones such as effort or tactics; Give tasks in which success is possible; Praise the link between effort and success, so expectations rise
+X | how a coach could use Bandura's theory to help a beginner in rock climbing. | Easy routes first, so there's early success; Let the beginner watch someone of similar ability; Honest encouragement, such as "you've good balance"; Breathing exercises, and explain that a fast heartbeat is normal
+C | Classify by locus and stability: "It rained", "I trained hard", "They have better players", "I'm naturally quick". | External, unstable; Internal, unstable; External, stable; Internal, stable
+N | A 13-year-old was laughed at in gymnastics two years ago. Now the pupil refuses all sports: "I can't do any of it." ~ how this has developed and what a teacher could do. | Early failure in front of others; Attributed to ability: internal, stable; Expectation of failure; First specific, now general learned helplessness; Low self-esteem and avoidance; Teacher: private practice and new activities; Small process goals; Attribute mistakes to changeable causes; Similar model, no comparison; Praise for effort and success
+## w-red
+G | "Athletes should always take responsibility for defeat." ~ this statement. | Internal, controllable causes show what can be improved; Responsibility is respected by team mates; Excuses prevent learning; But blaming oneself for ability harms confidence; Sometimes external causes are real, for example injury or a stronger opponent; Self-serving bias protects self-esteem in the short term; Beginners need protection; Attributions should be realistic; Coaches should shift the focus to effort and tactics; Conclusion: yes for changeable causes, but not for everything
+G | "Confidence is the most important factor in elite sport." ~ this statement. | Confident athletes try harder and persist; They interpret nerves positively; They take decisions quickly; Research links confidence with success; But success also creates confidence; Without skill and fitness, confidence is empty; Overconfidence leads to poor preparation; Other factors: anxiety control, tactics, team, luck; Confidence can be trained through success; Conclusion: very important among equals, but built on ability and preparation
+## practice
+D | attribution | The reason that a person gives for success or failure; It influences motivation and future performance
+D | mastery orientation | The view that success comes from effort and can be repeated; Failure is seen as temporary
+D | the self-serving bias | Explaining success by internal causes and failure by external ones; It protects self-esteem
+S | the difference between self-esteem, sport confidence and self-efficacy. | Self-esteem: how a person values himself or herself; Sport confidence: belief in success in sport in general; Self-efficacy: belief in success in a specific task
+S | two signs of learned helplessness in PE lessons. | Avoids tasks or gives up quickly; Says "I can't do it anyway"
+X | why past performance is the strongest source of self-efficacy. | It's a real, personal experience; Success gives proof that it can be repeated
+X | why the choice of model matters for vicarious experience. | A similar person shows that the task is possible; A star may seem out of reach
+X | why coaches should attribute success to internal causes. | Athletes feel proud and competent; They expect to succeed again, so motivation rises
+X | how the situation influences sport confidence. | Importance of the match, opponents and crowd change state confidence; A person may be confident in training but not in a final
+X | how confidence can reduce anxiety. | The challenge is seen as manageable; There are fewer negative thoughts, so attention stays on the task
+X | why external attributions can help a team after a heavy defeat. | They protect self-esteem, for example a much stronger opponent; Motivation for the next match remains
+C | After a win, 18 of 20 players name effort or ability; after a loss, 7 of 20 do. Work out both percentages and name the effect. | 90% and 35%; Self-serving bias
+C | Change the statement "I missed because I'm nervous by nature" into a helpful attribution and name its dimensions. | For example "I didn't use my breathing routine"; Internal, unstable and controllable
+X | how a teacher's words can influence attributions. | Pupils take over the reasons that adults give; "Try a different grip" points to change, and "you're not sporty" to a fixed lack of ability
+X | why learned helplessness is hard to change. | Expectation of failure lowers effort; Low effort leads to more failure, which seems to prove the belief
+X | how imagery can raise self-efficacy. | The athlete sees and feels success; It works like a kind of own or observed experience and calms nerves
+N | After ten wins, a team loses three matches. Players blame the referee, the pitch and bad luck. ~ these attributions and the coach's possible reaction. | All causes are external; Partly unstable, not controllable; Self-serving bias protects self-esteem; But no changes in training follow; Perhaps overconfidence after ten wins; Coach should collect facts: video, statistics; Name controllable causes such as distances in defence; Set goals; Keep up belief in ability; Praise honest self-criticism
+N | A long jumper with a best of 7.10 m has doubts before the final: "Everyone else jumps 7.30." ~ the jumper's self-confidence and how it can be raised. | Comparison with others: outcome orientation; Low state confidence in an important situation; Past performance: remind of 7.10 and good training; Vicarious: others who improved in finals; Persuasion by a trusted coach; Interpret arousal as readiness; Process goal: last three steps; Imagery of the best jump; Attribute earlier success to own work
+N | A football coach shouts at a young goalkeeper after each goal: "You'll never learn!" ~ the likely consequences. | Attribution to a stable lack of ability; Expectation of failure; Self-efficacy falls: negative persuasion; Emotional arousal: fear; Performance gets worse, which seems to confirm it; Learned helplessness, dropping out; Team copies the behaviour; Better: concrete help on position; Praise for good saves; Private talk
+G | "Coaches should build confidence with praise, whatever the performance." ~ this statement. | Encouragement is a source of self-efficacy; Beginners need it; Positive climate lowers anxiety; But undeserved praise isn't believed; Athletes then don't know what to improve; Own success is a stronger source; Praise for effort and progress is always possible; Honest feedback shows respect; Overconfidence may follow; Conclusion: specific, honest praise together with tasks that allow success
+G | "Learned helplessness is the athlete's own fault." ~ this statement. | The athlete's explanations play a role; Some have low self-esteem or high anxiety; But experience of failure and public criticism come from outside; Teachers and parents influence attributions; Stereotypes about sex, body or disability; Tasks that are too hard; It can be prevented and changed; Blame makes it worse; Athletes can learn to take steps themselves; Conclusion: it develops in interaction with the environment, so blame is wrong
+S | strategies that a coach can use to raise sport confidence. | Tasks with success and clear goals; Good preparation and imagery; Similar role models, or positive attributions
+## cards
+What is Weiner's model? ~~ Internal/external × stable/unstable: ability, effort, task difficulty, luck. Plus controllability.
+What are the best attributions after success and failure? ~~ Success: internal (ability, effort). Failure: unstable, controllable (effort, tactics).
+How do you treat learned helplessness? ~~ Attribution retraining, success, process goals, praise for effort, no comparison.
+What is the order of the sources of self-efficacy? ~~ Past performance, vicarious experience, verbal persuasion, emotional arousal.
+How do general and specific helplessness differ? ~~ General: all sports. Specific: one sport or skill.
+What does Vealey's model consist of? ~~ Situation + trait confidence + competitiveness orientation → state confidence → behaviour → outcome → feedback.
+What are the effects of high self-efficacy? ~~ Harder tasks, more effort, persistence, less anxiety.
+What is the danger of a self-serving bias? ~~ Own mistakes aren't seen, so nothing improves.

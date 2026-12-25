@@ -1,0 +1,100 @@
+# Fitness testing, principles and periodisation (a p o e)
+## green
+What does the "S" in SPORR stand for? | Specificity | Speed | Strength | Stamina
+What does "progressive overload" mean? | Gradually raising the demands | Training at the same level each week | Resting for as long as possible | Changing the sport each month
+What is "reversibility"? | Fitness is lost without training | Fitness rises when training stops | Training is done in the reverse order | Muscles work in the opposite direction
+What does FITT stand for? | Frequency, intensity, time, type | Fitness, injury, training, testing | Force, impulse, time, tension | Frequency, interval, tempo, target
+What does the multi-stage fitness test estimate? | VO₂ max | Maximum strength | Flexibility of the hips | Reaction time
+What does the Wingate test measure? | Anaerobic power | Aerobic capacity | Flexibility | Balance
+What does the sit and reach test measure? | Flexibility of the lower back and hamstrings | Strength of the abdominal muscles | Power of the legs | Muscular endurance of the arms
+What does "1RM" mean? | The greatest load that can be lifted once | The time of one rest between sets | One repetition with a light load | The first round of a match
+What is a "macrocycle"? | A long training period, often a year | A single training session | A week of training | A set of ten repetitions
+What is a "microcycle"? | A short period, often a week | A period of a year | A period of four years | A single exercise
+What is a "mesocycle"? | A block of about 4 to 12 weeks | A block of 4 years | A block of one day | A block of one hour
+What does "tapering" mean? | Reducing training volume before a competition | Raising training volume before a competition | Stopping training after an injury | Changing the type of training
+What does the Borg scale record? | How hard the exercise feels | How far an athlete can jump | How much oxygen is used | How fast lactate rises
+What does "reliability" of a test mean? | It gives consistent results | It measures what it's supposed to measure | It's cheap and quick to run | It feels easy for the athlete
+What does "validity" of a test mean? | It measures what it's supposed to measure | It gives the same result each time | It can be done by large groups | It's the newest test available
+Which data are quantitative? | A sprint time of 11.4 seconds | "My legs felt heavy" | "The dance looked elegant" | A coach's opinion on effort
+Which device measures the angle at a joint? | Goniometer | Dynamometer | Spirometer | Stopwatch
+What does a hand grip dynamometer measure? | Static strength | Aerobic power | Speed | Coordination
+In which phase does the off-season general conditioning take place? | Preparation phase | Competition phase | Transition phase | Taper
+What is the main aim of the transition phase? | Recovery with light activity | Peak performance | Highest training load | Selection of the team
+## amber
+Maximum heart rate 200, resting heart rate 60. What's the Karvonen target at 70%? | 158 beats per minute | 140 beats per minute | 98 beats per minute | 182 beats per minute
+What load suits training for maximum strength? | 85 to 95% of 1RM, 1 to 5 repetitions | 30 to 40% of 1RM, 20 to 30 repetitions | 50 to 60% of 1RM, 15 to 20 repetitions | 10 to 20% of 1RM, 40 repetitions
+What load suits training for strength endurance? | 50 to 60% of 1RM, 15 to 20 repetitions | 90 to 95% of 1RM, 2 to 3 repetitions | 100% of 1RM, 1 repetition | 80 to 90% of 1RM, 4 to 6 repetitions
+Which test is most valid for VO₂ max? | Gas analysis on a treadmill to exhaustion | Queen's College step test with a pulse count | Cooper 12-minute run on a track | Multi-stage fitness test in a hall
+Which is a weakness of the multi-stage fitness test? | The result depends on motivation and turning skill | It can be done only with a single athlete at a time | It needs a laboratory with expensive machines | It measures only the strength of the upper body
+Why might the Wingate test be less valid for a runner? | It's done on a bike and not running | It lasts for more than 20 minutes | It measures only aerobic power | It uses no resistance
+What does the fatigue index in a sprint test show? | The drop in power from the best to the worst result | The rise in power from the first to the last result | The time that an athlete takes to warm up | The heart rate one day after the test
+What improves the reliability of a test? | Same time, equipment, warm-up and tester | New equipment and a new tester each time | A longer break without training before it | Loud music only in the second test
+Which test suits a rugby prop's maximum strength? | 1RM squat | Cooper run | Sit and reach | Step test
+What is the aim of "double periodisation"? | Two peaks in one season | Two sessions a day all year | Two sports in one week | Two rest years before the Games
+How long is a typical taper before a major competition? | About 1 to 3 weeks | About 1 to 2 hours | About 2 to 3 months | About a year
+What changes in a taper? | Volume falls, and intensity is kept up | Volume rises, and intensity is kept up | Volume and intensity both rise | Volume stays, and intensity falls to zero
+Which test uses a flight of stairs to measure anaerobic power? | Margaria-Kalamen test | Queen's College test | Multi-stage fitness test | Sit and reach test
+Which test measures repeated-effort endurance with short breaks, as in football? | Yo-yo intermittent recovery test | Cooper 12-minute run | 1RM bench press | Goniometer test
+What does "variance" prevent? | Boredom and overuse injuries | Progress and adaptation | Warm-ups and cool-downs | Recovery and sleep
+Which data come from a Borg rating of 15? | Subjective and quantitative | Objective and qualitative | Objective only, as a machine is used | Neither subjective nor objective
+What does the "moderation" principle say? | Training load must fit the athlete to avoid overtraining | All athletes should train at a medium speed all year | Coaches should watch each session from a distance | Tests should be done at medium effort
+What's an advantage of a submaximal test such as the step test? | It's safer for untrained or older people | It's more accurate than gas analysis | It shows the true maximum heart rate | It measures power and strength together
+Which week fits a competition phase in rugby? | Low volume, high intensity and time for recovery | High volume of long runs and heavy squats each day | No training between Sunday and the next match | New exercises and tests on the day before a match
+How should a coach compare a player's test result? | With earlier results and with norm tables | Only with the best result in the world | With results of other sports only | With no other data, to be fair
+## red
+An athlete aged 20 (maximum 200) with a resting heart rate of 50 trains at 155. Which intensity is this by Karvonen? | 70% | 78% | 52% | 105%
+An athlete lifts 100 kg for five repetitions, about 87% of 1RM. What load should be chosen for power at 60%? | About 69 kg | About 60 kg | About 87 kg | About 115 kg
+A sprint test gives peak power 900 W and minimum power 630 W. What's the fatigue index? | 30% | 70% | 43% | 27%
+A squad's yo-yo results improve by 12% after six weeks. What must be known before the new training is praised? | If a control group or other training explains the gain | If the players liked the music that was played | If the yo-yo test is shorter than a match | If all the players have the same body mass
+Two testers measure sit and reach. Results differ by 4 cm on the same day. What is this mainly a problem of? | Reliability | Validity | Specificity | Periodisation
+Which plan peaks a swimmer for trials in April and the Games in July? | Double periodisation with a short taper before each meeting | One long taper from January until July without hard training | Highest volume in the week before each meeting | A transition phase of two months between trials and Games
+Why is 220 minus age a weak basis for training zones? | Individual maximum heart rates differ by 10 beats or more | Heart rate doesn't change with intensity | Age has no effect on maximum heart rate at all | It can be used only on a treadmill in a laboratory
+Which statement about supercompensation is right? | The next session should come when fitness is above the starting level | The next session should come when fatigue is greatest | Fitness is highest during a hard session | Without rest, supercompensation comes earlier and is greater
+A runner's VO₂ max hasn't changed in a year, but the time over 10 km has improved by 60 seconds. What's likely? | A better threshold or running economy | A lower threshold and worse running economy | A mistake, as times depend only on VO₂ max | A change from slow to fast fibres
+Which argument speaks against testing a team in the middle of a busy match period? | Maximal tests add fatigue, and results are affected by it | Tests are only valid if they're done after a match | Results in season are always better than in reality | Players can't be tested without a six-week break
+## w-green
+D | validity | The extent to which a test measures what it's meant to measure; For example, a step test isn't a valid test of strength
+D | tapering | Reducing the volume of training before a competition; Intensity is kept up, so that the athlete is fresh and at a peak
+S | the three phases of a training year. | Preparation, general and specific; Competition; Transition
+S | how each letter of FITT can be changed. | Frequency: sessions per week; Intensity: for example % of maximum heart rate; Time and type: duration and kind of training
+## w-amber
+X | how a coach can use the principles of training to improve a rower's endurance. | Specificity: rowing or ergometer at race-like movements; Progressive overload through FITT; Variance to avoid boredom and overuse; Recovery to allow adaptation
+C | A 25-year-old has a resting heart rate of 55. Use 220 minus age and the Karvonen formula to work out the target at 60% and 80%. | 60%: 139 beats per minute; 80%: 167 beats per minute
+X | why a sports scientist might choose gas analysis and not the multi-stage fitness test. | It measures oxygen uptake directly; So validity and reliability are higher; It also shows thresholds and the fuel used; It isn't affected by turning skill
+N | A sprinter's main races are in August. In March, the coach plans long intervals and heavy weights, in June fast starts and plyometrics, in late July little volume but fast runs. ~ this plan. | It shows periodisation; March: preparation, general base and maximum strength; June: specific preparation, power and speed; Late July: taper; Volume falls while intensity stays high; Fatigue goes down, and PC and muscle recover; Progression from general to specific follows specificity; Tests should check each block; A transition phase follows the season
+## w-red
+E | A school wants to use the multi-stage fitness test for all pupils twice a year and publish the results in class. ~ this plan. | The test is cheap and quick, and many pupils can take part; It gives an estimate of VO₂ max; Progress and norm data can be used; It may motivate some; But it needs maximal effort; Results depend on motivation and turning; Pupils with asthma or other illnesses need care; Publishing can shame weak pupils and lower self-esteem; Reliability needs equal conditions; Private feedback and personal goals are better; Conclusion: use it with safety checks, but don't publish the results
+E | "Traditional periodisation is out of date for team sports." ~ this statement. | Seasons last for nine or ten months with weekly matches; One peak isn't enough; Long blocks of strength cause fatigue in season; Tactical periodisation and weekly plans fit better; But preparation, competition and transition still exist; Pre-season builds a base; Planned recovery prevents overtraining and injury; Olympic sports still need clear peaks; Players differ in match time; Conclusion: the principles hold, but blocks must be shorter and more flexible
+## practice
+D | periodisation | Dividing training into planned blocks with specific aims; So that the athlete peaks at the right time and avoids overtraining
+D | reliability | The consistency of a test; It gives similar results when repeated under the same conditions
+D | specificity | Training must match the demands of the sport and the athlete; For example the muscles, energy system and movement
+S | three ways to make a fitness test more reliable. | Same equipment and place; Same warm-up and protocol; Trained tester, or several trials
+S | three reasons for fitness testing. | To find strengths and weaknesses; To plan training; To measure progress or motivate
+X | the difference between objective and subjective data. | Objective data are based on measurements and not on opinion; Subjective data depend on a person's judgement, such as RPE
+X | one strength and one weakness of the Borg scale. | It's free and can be used anywhere; It depends on the honesty and experience of the athlete
+X | why intensity is kept high in a taper. | It keeps up speed, enzymes and nerve activation; Lower volume alone removes the fatigue
+X | why recovery is a principle of training. | Adaptation happens in rest; Without it, fatigue adds up, and overtraining and injury follow
+X | why a vertical jump test is suitable for a volleyball player. | It measures explosive leg power; The movement is similar to a block or spike
+X | how the work-to-relief ratio differs between speed and endurance training. | Speed: long rests, for example 1 to 5 or more, to restore PC; Endurance: short rests, 1 to 1 or less, to stress the aerobic system
+C | RAST results (seconds for 35 m): 5.0, 5.1, 5.3, 5.5, 5.8, 6.0. Work out the difference between the best and the worst sprint in seconds and in per cent of the best. | 1.0 second; 20%
+C | A cyclist's 1RM leg press is 180 kg. Work out loads at 85% and 55% and name the aim of each. | 153 kg, maximum strength; 99 kg, strength endurance
+C | Cooper test: distance 2,800 m. VO₂ max = (distance − 504.9) ÷ 44.73. Work out the estimated value. | About 51; ml per kg per minute
+C | Maximum heart rate 190, resting 48. Work out the heart rate reserve and the target at 75%. | 142; About 155 beats per minute
+X | why results should be compared with norm tables only with care. | Tables apply to a certain age, sex and level; Methods may differ from one's own test
+X | how reversibility affects a player after six weeks of injury. | VO₂ max, plasma volume and strength fall; Aerobic fitness falls within 2 to 3 weeks; The load must be built up again step by step
+N | Test data of a hockey player, September and December: multi-stage level 11.2 and 12.6; 30 m sprint 4.35 and 4.41 seconds; sit and reach 8 and 7 cm. ~ the data and draw conclusions. | Aerobic endurance has improved clearly; Sprint speed is slightly worse; Flexibility is slightly worse; Training probably had much endurance work; Changes of 0.06 s and 1 cm may be measuring error; Conditions must have been the same; Next block: speed with full rest, and mobility; Keep up endurance with one or two sessions
+N | A coach raises weekly distance from 40 to 60 km in one week for a runner aged 16. Two weeks later, the runner has shin pain. ~ what went wrong. | An increase of 50% is far above careful progression; About 10% a week is a common guide; Bones and tendons adapt more slowly than the heart; Growing bones are at special risk; Moderation and recovery were ignored; Variance, for example cycling, would lower the impact; Signs of fatigue should have been recorded; Now rest, then build up slowly
+N | A coach has 12 weeks to prepare a judo player for a championship. ~ how the coach could divide this time. | Test first and set aims; Weeks 1 to 4: general base and strength; Weeks 5 to 8: maximum strength and power, specific grips; Weeks 9 to 11: competition-like intervals and tactics; Week 12: taper; Volume falls and intensity stays; Recovery weeks after each block; Retest and adapt the plan
+E | A club uses GPS, heart rate and daily questionnaires to control the load of each player. ~ this approach. | Load can be adapted to each person; Warning signs of overtraining are seen early; Injuries may be prevented; Objective and subjective data complete each other; But it costs money and time; Data can be misread or answered dishonestly; Players may feel watched; Data protection matters; Coaches still have to decide; Conclusion: valuable when data are few, clear and used in talks with players
+E | "Laboratory tests are always better than field tests." ~ this statement. | Laboratory tests are controlled, valid and reliable; They measure directly, such as gas analysis; But they're expensive and take time; Only one athlete can be tested at a time; Movement may differ from the sport; Field tests are cheap and suit groups; They take place in the usual setting; Weather, surface and motivation affect them; Yo-yo tests copy the demands of games well; Conclusion: it depends on aim, level and money
+S | the difference between a macrocycle, a mesocycle and a microcycle. | Macrocycle: long term, often a year or season; Mesocycle: a block of about 4 to 12 weeks; Microcycle: usually a week
+## cards
+What are the principles of training? ~~ Specificity, progression, overload, reversibility, recovery, variance, moderation.
+What is the Karvonen formula? ~~ Target HR = resting HR + % × (maximum HR − resting HR).
+Which test fits which component? ~~ Gas analysis, multi-stage, Cooper: aerobic. Wingate, RAST: anaerobic. 1RM, grip: strength. Sit and reach, goniometer: flexibility.
+How do load and repetitions match aims? ~~ Maximum strength 85% +, 1 to 5. Muscle growth 70 to 80%, 8 to 12. Endurance 50 to 60%, 15 to 20.
+What happens in each phase of the year? ~~ Preparation: base, then specific. Competition: maintain, sharpen, peak. Transition: active rest.
+How does a taper work? ~~ Volume down by about 40 to 60%, intensity kept, 1 to 3 weeks.
+What is the difference between validity and reliability? ~~ Validity: measures the right thing. Reliability: gives the same result again.
+How can intensity be measured? ~~ Heart rate, RPE (Borg), % of 1RM, % of VO₂ max, lactate, watts.

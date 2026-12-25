@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.1 — Joints, Muscles and Movement Analysis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Joints, Muscles and Movement Analysis</h1>
+<p class="spec-ref">Edexcel A-level Physical Education (9PE0) &mdash; Component 1: Applied anatomy and physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Every throw, jump or kick can be broken down into joints, muscles and contractions. This topic gives you the vocabulary and a <strong>step-by-step method</strong> for analysing any sporting movement.</p>
+
+<h2>1. Joints</h2>
+
+<div class="definition">
+    A <strong>joint</strong> is a place where two or more bones meet. <strong>Synovial joints</strong> move freely and are the most important for sport.
+</div>
+
+<table>
+    <tr><th>Joint</th><th>Type</th><th>Articulating bones</th><th>Movements</th></tr>
+    <tr><td><strong>Shoulder</strong></td><td>Ball and socket</td><td>Humerus, scapula</td><td>All: flexion, extension, abduction, adduction, horizontal flexion and extension, rotation, circumduction</td></tr>
+    <tr><td><strong>Hip</strong></td><td>Ball and socket</td><td>Femur, pelvis</td><td>As the shoulder, but with a smaller range</td></tr>
+    <tr><td><strong>Elbow</strong></td><td>Hinge</td><td>Humerus, radius, ulna</td><td>Flexion, extension</td></tr>
+    <tr><td><strong>Knee</strong></td><td>Hinge</td><td>Femur, tibia</td><td>Flexion, extension</td></tr>
+    <tr><td><strong>Ankle</strong></td><td>Hinge</td><td>Tibia, fibula, talus</td><td>Plantar flexion, dorsiflexion</td></tr>
+    <tr><td><strong>Wrist</strong></td><td>Condyloid</td><td>Radius, carpals</td><td>Flexion, extension, abduction, adduction</td></tr>
+</table>
+
+<table>
+    <tr><th>Feature</th><th>Function</th></tr>
+    <tr><td><strong>Articular cartilage</strong></td><td>Smooth surface; absorbs shock</td></tr>
+    <tr><td><strong>Synovial fluid</strong></td><td>Lubricates and feeds the cartilage</td></tr>
+    <tr><td><strong>Joint capsule</strong></td><td>Encloses the joint</td></tr>
+    <tr><td><strong>Ligaments</strong></td><td>Join bone to <strong>bone</strong>: stability</td></tr>
+    <tr><td><strong>Bursae</strong></td><td>Pads that reduce friction</td></tr>
+    <tr><td><strong>Tendons</strong></td><td>Join <strong>muscle</strong> to bone</td></tr>
+</table>
+
+<p><em>Why does the shoulder dislocate more easily than the hip?</em></p>
+
+<div class="answer">
+    <p>Its socket is <strong>shallow</strong>, so there's little bony support. This gives it a very large range of movement but makes it depend on muscles and ligaments.</p>
+</div>
+
+<h2>2. Planes and axes</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 126" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Planes, axes and movements" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pe_pl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#166534"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="102" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sagittal plane</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Axis: side to side</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Forwards, backwards:</text><text x="118.66666666666667" y="91.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">somersault, running</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="102" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Frontal plane</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Axis: front to back</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Side to side:</text><text x="350" y="91.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">cartwheel, star jump</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="102" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Transverse plane</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Axis: head to foot</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Turning:</text><text x="581.3333333333334" y="91.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">spin, pirouette</text>
+</svg></div>
+
+<table>
+    <tr><th>Plane</th><th>Axis</th><th>Movements</th><th>Example</th></tr>
+    <tr><td><strong>Sagittal</strong></td><td>Frontal (transverse) (side to side)</td><td><strong>Flexion, extension</strong></td><td>Sprint, squat, somersault</td></tr>
+    <tr><td><strong>Frontal</strong></td><td>Sagittal (front to back)</td><td><strong>Abduction, adduction</strong></td><td>Cartwheel, star jump</td></tr>
+    <tr><td><strong>Transverse</strong></td><td>Vertical (longitudinal) (head to foot)</td><td><strong>Rotation, horizontal flexion and extension</strong></td><td>Discus, pirouette, tennis forehand</td></tr>
+</table>
+
+<h2>3. Muscles and what they do</h2>
+
+<table>
+    <tr><th>Joint</th><th>Movement</th><th>Agonist</th></tr>
+    <tr><td><strong>Shoulder</strong></td><td>Flexion</td><td>Anterior deltoid</td></tr>
+    <tr><td></td><td>Extension, adduction</td><td>Latissimus dorsi</td></tr>
+    <tr><td></td><td>Abduction</td><td>Middle deltoid</td></tr>
+    <tr><td></td><td>Horizontal flexion</td><td>Pectoralis major</td></tr>
+    <tr><td></td><td>Horizontal extension</td><td>Posterior deltoid, teres minor</td></tr>
+    <tr><td><strong>Elbow</strong></td><td>Flexion / extension</td><td>Biceps brachii / triceps brachii</td></tr>
+    <tr><td><strong>Hip</strong></td><td>Flexion</td><td>Iliopsoas</td></tr>
+    <tr><td></td><td>Extension</td><td>Gluteus maximus, hamstrings</td></tr>
+    <tr><td></td><td>Abduction</td><td>Gluteus medius and minimus</td></tr>
+    <tr><td></td><td>Adduction</td><td>Adductor longus, brevis, magnus</td></tr>
+    <tr><td><strong>Knee</strong></td><td>Flexion</td><td>Hamstrings: biceps femoris, semimembranosus, semitendinosus</td></tr>
+    <tr><td></td><td>Extension</td><td>Quadriceps: rectus femoris, vastus lateralis, medialis, intermedius</td></tr>
+    <tr><td><strong>Ankle</strong></td><td>Plantar flexion</td><td>Gastrocnemius, soleus</td></tr>
+    <tr><td></td><td>Dorsiflexion</td><td>Tibialis anterior</td></tr>
+</table>
+
+<h3>The roles of muscles</h3>
+
+<ul>
+    <li><strong>Agonist:</strong> causes or controls the movement</li>
+    <li><strong>Antagonist:</strong> works in opposition and helps to control it</li>
+    <li><strong>Fixator:</strong> holds the <strong>origin</strong> of the agonist still</li>
+    <li><strong>Synergist:</strong> assists the agonist or prevents unwanted movement</li>
+</ul>
+
+<p><em>In a biceps curl, the trapezius acts as a fixator. Why is it needed?</em></p>
+
+<div class="answer">
+    <p>The biceps has its origin on the scapula. The trapezius holds the scapula still, so the whole pull moves the forearm.</p>
+</div>
+
+<h2>4. Types of contraction</h2>
+
+<table>
+    <tr><th>Type</th><th>Length of the muscle</th><th>Example</th></tr>
+    <tr><td><strong>Concentric</strong> (isotonic)</td><td><strong>Shortens</strong></td><td>Quadriceps on the way <strong>up</strong> in a squat</td></tr>
+    <tr><td><strong>Eccentric</strong> (isotonic)</td><td><strong>Lengthens</strong> under tension</td><td>Quadriceps on the way <strong>down</strong></td></tr>
+    <tr><td><strong>Isometric</strong></td><td><strong>Stays the same</strong></td><td>Plank, ring crucifix, scrum</td></tr>
+</table>
+
+<div class="exam-tip"><strong>The classic trap:</strong> in a controlled lowering, <strong>gravity</strong> causes the movement. The agonist is the muscle that <strong>controls</strong> it eccentrically. So the quadriceps are the agonist in <strong>both</strong> phases of a squat, and the triceps in both phases of a press-up.</div>
+
+<p>Eccentric contractions produce the greatest force and cause the most muscle soreness, for example after downhill running.</p>
+
+<h3>The stretch-shortening cycle</h3>
+
+<p>In a quick dip before a jump, the muscles are stretched <strong>eccentrically</strong>. They store <strong>elastic energy</strong> and trigger the stretch reflex. The <strong>concentric</strong> contraction that follows is stronger. The pause in between must be short, or the energy is lost as heat.</p>
+
+<h2>5. How to analyse a movement</h2>
+
+<ol>
+    <li>Which <strong>joint</strong> and which <strong>phase</strong>?</li>
+    <li>Joint <strong>type</strong> and articulating <strong>bones</strong></li>
+    <li><strong>Movement</strong> (flexion, extension ...)</li>
+    <li><strong>Agonist</strong> and <strong>antagonist</strong></li>
+    <li><strong>Contraction:</strong> is the agonist shorter, longer or unchanged?</li>
+    <li><strong>Plane</strong> and <strong>axis</strong></li>
+</ol>
+
+<h3>Example 1: kicking a football (kicking leg)</h3>
+
+<table>
+    <tr><th>Joint</th><th>Movement</th><th>Agonist</th><th>Antagonist</th><th>Contraction</th></tr>
+    <tr><td><strong>Hip</strong></td><td>Flexion</td><td>Iliopsoas</td><td>Gluteus maximus</td><td>Concentric</td></tr>
+    <tr><td><strong>Knee</strong></td><td>Extension</td><td>Quadriceps</td><td>Hamstrings</td><td>Concentric</td></tr>
+    <tr><td><strong>Ankle</strong></td><td>Held in plantar flexion</td><td>Gastrocnemius</td><td>Tibialis anterior</td><td>Isometric</td></tr>
+</table>
+
+<p>All movements are in the sagittal plane.</p>
+
+<h3>Example 2: a press-up at the elbow</h3>
+
+<table>
+    <tr><th>Phase</th><th>Movement</th><th>Agonist</th><th>Contraction</th></tr>
+    <tr><td><strong>Down</strong></td><td>Flexion</td><td><strong>Triceps</strong></td><td>Eccentric</td></tr>
+    <tr><td><strong>Up</strong></td><td>Extension</td><td><strong>Triceps</strong></td><td>Concentric</td></tr>
+</table>
+
+<h3>Example 3: the sprint</h3>
+
+<div class="answer">
+    <p><strong>Drive:</strong> hip extension (gluteus maximus), knee extension (quadriceps) and plantar flexion (gastrocnemius), all concentric.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Swing:</strong> hip flexion (iliopsoas) and knee flexion (hamstrings). The short lever comes through faster.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Late swing:</strong> the hamstrings work <strong>eccentrically</strong> to slow the lower leg. They're lengthened at high speed, and this is when most hamstring strains happen.</p>
+</div>
+
+<h2>6. Using an analysis in training</h2>
+
+<p>A good analysis shows <strong>what</strong> to train: the same muscles, the same type of contraction, the same speed and plane. This is <strong>specificity</strong>. But fixators and antagonists also need work, or imbalances lead to injury.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain why the quadriceps are the agonist in both phases of a squat. (3 marks)</em></p>
+
+<div class="answer">
+    <p>On the way down, gravity bends the knees, and the quadriceps contract eccentrically to control the speed. On the way up, they contract concentrically to extend the knee.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Naming the biceps as the agonist on the way <strong>down</strong> in a press-up.</li>
+    <li>Writing "the arm flexes". Name the <strong>joint</strong>: "flexion at the elbow".</li>
+    <li>Using everyday names such as "calf" or "quads".</li>
+    <li>Mixing up <strong>ligaments</strong> and <strong>tendons</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name type, bones and movements for each main joint?</li>
+    <li>Can you name the agonist for each movement?</li>
+    <li>Can you explain the three types of contraction with an example?</li>
+    <li>Can you analyse a throw-in, a jump and a rowing stroke?</li>
+</ul>
+
+</div>
+</body>
+</html>

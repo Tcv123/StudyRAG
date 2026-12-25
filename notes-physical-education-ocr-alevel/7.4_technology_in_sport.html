@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 7.4 — Technology in Sport</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.4 Technology in Sport</h1>
+<p class="spec-ref">OCR A-level Physical Education (H555) &mdash; Component 03: Contemporary issues</p>
+
+<h2>What this topic covers</h2>
+
+<p>Sensors in shirts, cameras on the line, carbon in shoes: technology changes how athletes <strong>train</strong>, how officials <strong>decide</strong> and how we <strong>watch</strong>. This topic explains the main systems and shows you how to judge their effects.</p>
+
+<h2>1. Collecting and using data</h2>
+
+<table>
+    <tr><th>Type of data</th><th>Example</th></tr>
+    <tr><td><strong>Quantitative</strong> / <strong>qualitative</strong></td><td>10.4 km / "good timing of runs"</td></tr>
+    <tr><td><strong>Objective</strong> / <strong>subjective</strong></td><td>Force plate / how hard it felt</td></tr>
+    <tr><td><strong>Valid</strong></td><td>Measures the right thing</td></tr>
+    <tr><td><strong>Reliable</strong></td><td>Gives the same result again</td></tr>
+</table>
+
+<p><em>Two watches measure a 5.00 km course. A shows 4.99, 5.01 and 5.00 km. B shows 5.21, 5.20 and 5.21 km. Judge them.</em></p>
+
+<div class="answer">
+    <p>A is valid and reliable. B is <strong>reliable but not valid</strong>: it always gives nearly the same value, but it's about 0.2 km too long. B needs to be <strong>calibrated</strong>.</p>
+</div>
+
+<h3>Tools for analysis</h3>
+
+<table>
+    <tr><th>Tool</th><th>What it shows</th><th>Use</th></tr>
+    <tr><td><strong>Video and analysis software</strong></td><td>Technique, tactics, number of actions</td><td>Feedback, study of opponents</td></tr>
+    <tr><td><strong>GPS</strong></td><td>Distance, speed, position</td><td>Control load, plan recovery</td></tr>
+    <tr><td><strong>Heart rate monitor, wearables</strong></td><td>Intensity, sleep</td><td>Training zones</td></tr>
+    <tr><td><strong>Metabolic cart</strong></td><td>Oxygen used, carbon dioxide produced</td><td>VO₂ max, fuel use</td></tr>
+    <tr><td><strong>Force plate</strong></td><td>Ground reaction forces</td><td>Sprint start, jumps</td></tr>
+    <tr><td><strong>Wind tunnel</strong></td><td>Air flow, drag</td><td>Cycling position, helmets</td></tr>
+</table>
+
+<p><em>Player A covers 11.8 km with 420 m of sprinting, player B 9.9 km with 910 m. Who worked harder?</em></p>
+
+<div class="answer">
+    <p>Total distance alone doesn't tell you. B did more than twice as much sprinting. Position, tactics and heart rate must also be considered. <strong>Data need context.</strong></p>
+</div>
+
+<h3>Data integrity</h3>
+
+<div class="definition">
+    <strong>Data integrity</strong> means that data are accurate, complete and protected from loss or manipulation.
+</div>
+
+<p>It's threatened by wrong calibration, careless recording, hacking or people who change values. It needs clear responsibility, access rights, secure storage and regular checks. Health data are private, so athletes should know <strong>who</strong> sees them and <strong>why</strong>.</p>
+
+<h2>2. Technology for officials</h2>
+
+<table>
+    <tr><th>System</th><th>Sport</th><th>How it works</th></tr>
+    <tr><td><strong>Hawk-Eye</strong></td><td>Tennis, cricket</td><td>Several cameras calculate the path of the ball</td></tr>
+    <tr><td><strong>Goal-line technology</strong></td><td>Football</td><td>Automatic signal within about a second</td></tr>
+    <tr><td><strong>VAR</strong></td><td>Football</td><td>Assistants check key situations on video</td></tr>
+    <tr><td><strong>TMO</strong></td><td>Rugby</td><td>A video official helps the referee</td></tr>
+    <tr><td><strong>DRS</strong></td><td>Cricket</td><td>Teams can ask for a review</td></tr>
+    <tr><td><strong>Electronic timing, photo finish</strong></td><td>Athletics, swimming</td><td>Thousandths of a second</td></tr>
+</table>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Clear errors are corrected</td><td>The game is <strong>interrupted</strong></td></tr>
+    <tr><td>Less pressure from one human mistake</td><td>Officials may hesitate and rely on the review</td></tr>
+    <tr><td>Deters diving and hidden fouls</td><td>Many decisions remain a matter of <strong>judgement</strong></td></tr>
+    <tr><td>Tension for spectators</td><td>Cost: not available in lower leagues</td></tr>
+</table>
+
+<p><em>Correct key decisions rise from 82% to 96%, but fans are less satisfied. Why?</em></p>
+
+<div class="answer">
+    <p>Accuracy is only one goal. Fans also want flow, quick decisions and spontaneous joy after a goal. Shorter checks and open explanations in the stadium could help.</p>
+</div>
+
+<h2>3. Equipment and facilities</h2>
+
+<table>
+    <tr><th>Development</th><th>Benefit</th><th>Problem</th></tr>
+    <tr><td><strong>Carbon-plate shoes</strong></td><td>Better running economy</td><td>Price; records are hard to compare</td></tr>
+    <tr><td><strong>Full-body swimsuits</strong></td><td>Less drag, more buoyancy</td><td>Many world records in 2008 and 2009; <strong>banned from 2010</strong></td></tr>
+    <tr><td><strong>Helmets, pads</strong></td><td>Safety</td><td>May lead to riskier play</td></tr>
+    <tr><td><strong>Artificial turf</strong></td><td>Play in all weather, many hours</td><td>Skin burns, cost, microplastics</td></tr>
+    <tr><td><strong>Synthetic tracks, sprung floors</strong></td><td>Even, fast, softer landings</td><td>Expensive</td></tr>
+</table>
+
+<h3>Adapted equipment</h3>
+
+<p><strong>Sports wheelchairs</strong>, <strong>prosthetic blades</strong>, balls with bells and pool hoists let disabled people take part and reach top performances. A debate remains: does a blade only replace what's missing, or does it give an <strong>advantage</strong>? In 2012, a sprinter with two blades ran at the Olympics as well as the Paralympics.</p>
+
+<h2>4. Is technology fair?</h2>
+
+<p>Ask four questions about any new product:</p>
+
+<ol>
+    <li>Is it <strong>safe</strong>?</li>
+    <li>Do <strong>all</strong> competitors have <strong>access</strong>?</li>
+    <li>Does the <strong>athlete</strong> still decide the result and not the material?</li>
+    <li>Does the <strong>character</strong> of the sport remain?</li>
+</ol>
+
+<p>If the answer is no, governing bodies set <strong>limits</strong>, for example on the thickness of soles.</p>
+
+<h2>5. Effects on groups</h2>
+
+<table>
+    <tr><th>Group</th><th>Positive</th><th>Negative</th></tr>
+    <tr><td><strong>Performers</strong></td><td>Exact feedback, safety, quicker recovery</td><td>Pressure, overload with data, loss of feeling</td></tr>
+    <tr><td><strong>Coaches</strong></td><td>Objective basis, load control</td><td>Time, cost, less conversation</td></tr>
+    <tr><td><strong>Officials</strong></td><td>Support, fewer serious errors</td><td>Loss of authority, constant review</td></tr>
+    <tr><td><strong>Spectators</strong></td><td>Replays, statistics, access anywhere</td><td>Waiting, cost</td></tr>
+    <tr><td><strong>Participation</strong></td><td>Apps, all-weather pitches, adapted equipment</td><td>Expensive kit scares people off; screens replace activity</td></tr>
+    <tr><td><strong>The sport</strong></td><td>Fairness, attention, income</td><td>Gap between rich and poor, tradition lost</td></tr>
+</table>
+
+<div class="exam-tip">In an "evaluate" answer, use <strong>different groups</strong> and a <strong>named</strong> technology for each point.</div>
+
+<h2>6. Applying it: a scenario</h2>
+
+<p><em>An amateur runner uses a watch, a power meter, a sleep app and an AI plan. Results stagnate, and joy is fading.</em></p>
+
+<div class="answer">
+    <p>Too many values without a clear aim create pressure. The devices have errors, and the plan doesn't know about stress at work. The runner should pick two useful values, add RPE, sometimes run without a watch and join a group.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain positive and negative effects of video review on a match. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Clear mistakes can be corrected, so results are fairer. Players know that cameras see fouls and dives, so they cheat less. But checks interrupt the flow of the game. Long waits and unclear decisions annoy players and spectators.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Describing a device without its <strong>effect</strong> on performance.</li>
+    <li>Mixing up <strong>Hawk-Eye</strong> (path of the ball) and <strong>VAR</strong> (people who judge video).</li>
+    <li>Saying that technology is always right. Every system has a <strong>margin of error</strong>.</li>
+    <li>Forgetting cost and access.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name tools for data collection and explain their use?</li>
+    <li>Can you compare three systems for officials?</li>
+    <li>Can you judge a new product with the four questions?</li>
+    <li>Can you evaluate effects on five groups?</li>
+</ul>
+
+</div>
+</body>
+</html>

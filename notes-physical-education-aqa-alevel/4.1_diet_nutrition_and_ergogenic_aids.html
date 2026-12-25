@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.1 — Diet, Nutrition and Ergogenic Aids</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Diet, Nutrition and Ergogenic Aids</h1>
+<p class="spec-ref">AQA A-level Physical Education (7582) &mdash; Paper 2: Exercise physiology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Food can't replace training, but it decides how well you can train and recover. This topic covers the <strong>nutrients</strong>, eating <strong>before, during and after</strong> exercise, and <strong>ergogenic aids</strong> with their benefits and risks.</p>
+
+<h2>1. The nutrients</h2>
+
+<table>
+    <tr><th>Nutrient</th><th>Function in sport</th><th>Sources</th></tr>
+    <tr><td><strong>Carbohydrate</strong> (4 kcal/g)</td><td>Main fuel for <strong>high</strong> intensity; stored as <strong>glycogen</strong></td><td>Rice, pasta, oats, bread; sugar for quick energy</td></tr>
+    <tr><td><strong>Fat</strong> (9 kcal/g)</td><td>Fuel for <strong>long, easy</strong> exercise; hormones; insulation</td><td>Nuts, fish, oils</td></tr>
+    <tr><td><strong>Protein</strong> (4 kcal/g)</td><td><strong>Growth and repair</strong>; enzymes, haemoglobin</td><td>Meat, fish, eggs, beans, tofu</td></tr>
+    <tr><td><strong>Vitamins</strong></td><td>Regulate reactions</td><td>Fruit, vegetables</td></tr>
+    <tr><td><strong>Minerals</strong></td><td>Bones, blood, nerves</td><td>Milk, meat, green vegetables</td></tr>
+    <tr><td><strong>Fibre</strong></td><td>Digestion</td><td>Wholegrain, beans</td></tr>
+    <tr><td><strong>Water</strong></td><td>Transport, <strong>temperature</strong> control, joints</td><td>Drinks, food</td></tr>
+</table>
+
+<h3>Types of fat</h3>
+
+<p><strong>Saturated</strong> fat (butter, fatty meat) and <strong>trans</strong> fat in excess raise harmful cholesterol (<strong>LDL</strong>) and lead to deposits in the arteries. <strong>Unsaturated</strong> fat (olive oil, fish) is better for the heart.</p>
+
+<h3>Vitamins and minerals</h3>
+
+<table>
+    <tr><th></th><th>Why athletes need it</th></tr>
+    <tr><td><strong>Vitamin C</strong></td><td>Skin, tendons, blood vessels; immune system</td></tr>
+    <tr><td><strong>Vitamin D</strong></td><td>Uptake of <strong>calcium</strong> for bones</td></tr>
+    <tr><td><strong>B vitamins</strong></td><td>Release energy from food</td></tr>
+    <tr><td><strong>Vitamin B12</strong></td><td>Red blood cells and nerves; only in animal foods, so vegans need a source</td></tr>
+    <tr><td><strong>Iron</strong></td><td><strong>Haemoglobin</strong>, so oxygen transport</td></tr>
+    <tr><td><strong>Calcium</strong></td><td><strong>Bones</strong>, nerve transmission, contraction</td></tr>
+    <tr><td><strong>Sodium</strong></td><td>Fluid balance, nerves; lost in sweat</td></tr>
+</table>
+
+<p><em>Why does iron deficiency hurt a distance runner so much?</em></p>
+
+<div class="answer">
+    <p>Less haemoglobin can be made, so less oxygen reaches the muscles. VO₂ max falls, and lactate builds up at a lower speed.</p>
+</div>
+
+<h2>2. Energy balance</h2>
+
+<div class="definition">
+    <strong>Energy balance</strong> compares <strong>energy intake</strong> (food) with <strong>energy expenditure</strong> (basal metabolic rate + digestion + activity).
+</div>
+
+<ul>
+    <li>Intake &gt; expenditure: body mass <strong>rises</strong></li>
+    <li>Intake &lt; expenditure: body mass <strong>falls</strong></li>
+    <li>Intake = expenditure: body mass stays the <strong>same</strong></li>
+</ul>
+
+<div class="answer">
+    <p><em>BMR 1,700 kcal, activity factor 1.9:</em> 1,700 × 1.9 = <strong>3,230 kcal</strong> a day. An intake of 3,000 kcal leaves a shortage of 230.</p>
+</div>
+
+<p>A long-term shortage is dangerous: hormones are upset, bones get weaker and illness is more likely. This affects athletes of any sex, and above all in endurance, aesthetic and weight-class sports.</p>
+
+<h2>3. Before, during and after exercise</h2>
+
+<table>
+    <tr><th>Time</th><th>What</th><th>Why</th></tr>
+    <tr><td><strong>3 to 4 h before</strong></td><td>1 to 4 g/kg carbohydrate, low in fat and fibre</td><td>Fills liver and muscle glycogen; stomach is empty at the start</td></tr>
+    <tr><td><strong>1 to 2 h before</strong></td><td>Small snack, e.g. banana; 300 to 500 ml of water</td><td>Keeps blood glucose up</td></tr>
+    <tr><td><strong>During</strong> (over 60 min)</td><td><strong>30 to 60 g</strong> carbohydrate per hour; fluid with sodium</td><td>Spares glycogen; prevents dehydration</td></tr>
+    <tr><td><strong>0 to 2 h after</strong></td><td>About <strong>1 g/kg</strong> carbohydrate + <strong>20 to 25 g</strong> protein</td><td>Glycogen is rebuilt fastest; repair begins</td></tr>
+    <tr><td><strong>Up to 24 h after</strong></td><td>About 1.5 × the fluid lost, with sodium</td><td>Restores plasma volume</td></tr>
+</table>
+
+<h3>Drinks</h3>
+
+<table>
+    <tr><th>Type</th><th>Concentration</th><th>Use</th></tr>
+    <tr><td><strong>Hypotonic</strong></td><td>Below blood</td><td>Quick rehydration, few carbohydrates</td></tr>
+    <tr><td><strong>Isotonic</strong></td><td>Same as blood (about 5 to 8% carbohydrate)</td><td><strong>During</strong> most sports</td></tr>
+    <tr><td><strong>Hypertonic</strong></td><td>Above blood</td><td>Energy after exercise; slow to absorb</td></tr>
+</table>
+
+<p><em>Why is a 20% sugar drink a bad choice at half-time?</em></p>
+
+<div class="answer">
+    <p>It empties slowly from the stomach and draws water into the gut. The player gets less fluid and may have cramps.</p>
+</div>
+
+<h2>4. Legal ergogenic aids</h2>
+
+<div class="definition">
+    An <strong>ergogenic aid</strong> is a substance, device or method used to improve performance or recovery.
+</div>
+
+<table>
+    <tr><th>Aid</th><th>How it works</th><th>For whom?</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Glycogen loading</strong></td><td>More carbohydrate (8 to 12 g/kg) with a taper; stores rise above normal</td><td>Endurance over 90 min</td><td>Extra water and mass; heavy legs, stomach trouble</td></tr>
+    <tr><td><strong>Creatine</strong></td><td>More <strong>PC</strong>; faster recovery between sets</td><td>Sprint, throws, weights, team games</td><td>Water retention, cramps; no use in the marathon</td></tr>
+    <tr><td><strong>Caffeine</strong></td><td>Stimulates the <strong>nervous system</strong>; lower perceived effort; may spare glycogen</td><td>Endurance, reaction sports</td><td>Sleep, trembling, anxiety, dehydration in large doses</td></tr>
+    <tr><td><strong>Bicarbonate</strong></td><td>Raises <strong>buffering</strong> of H⁺ in the blood</td><td>Events of 1 to 7 min</td><td>Nausea, stomach pain</td></tr>
+    <tr><td><strong>Nitrate</strong> (beetroot juice)</td><td>Widens vessels; lower oxygen cost</td><td>Endurance of 5 to 30 min</td><td>Less effect in elite athletes; stomach</td></tr>
+    <tr><td><strong>Protein</strong> (whey, casein)</td><td>Amino acids for repair</td><td>After training</td><td>Expensive; food is often enough</td></tr>
+</table>
+
+<div class="exam-tip">Always match the aid to the <strong>energy system</strong>: creatine to ATP-PC, bicarbonate to glycolysis, glycogen loading to long aerobic events.</div>
+
+<h2>5. Judging supplements</h2>
+
+<p><em>Eight athletes improve after taking a new powder. Does it work?</em></p>
+
+<div class="answer">
+    <p>Not proven. Without a <strong>control group</strong>, the gain may come from training or a <strong>placebo</strong> effect. Eight people are few. Look for blind tests with many athletes, repeated by independent researchers.</p>
+</div>
+
+<p>Products can also be <strong>contaminated</strong> with banned substances. In UK sport, the athlete is <strong>responsible</strong> for whatever is found in the body. Batch-tested products lower this risk.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how glycogen loading could help a marathon runner, and give one disadvantage. (4 marks)</em></p>
+
+<div class="answer">
+    <p>In the last days, training is reduced and carbohydrate intake rises. Muscle glycogen stores increase above normal. So the runner can hold a fast pace for longer before fat must supply most of the energy. A drawback is that extra water is stored, so body mass rises.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Recommending creatine to a <strong>marathon</strong> runner.</li>
+    <li>Writing that protein is "for energy".</li>
+    <li>Forgetting <strong>timing</strong> and <strong>amounts</strong>.</li>
+    <li>Listing benefits only. "Evaluate" also needs risks, evidence and a judgement.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the role of each nutrient, vitamin and mineral?</li>
+    <li>Can you plan food and drink around a match?</li>
+    <li>Can you explain how four legal aids work and whom they help?</li>
+    <li>Can you judge the evidence for a supplement?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.8 — Training Methods and Adaptations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.8 Training Methods and Adaptations</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Exercise physiology, performance analysis and training</p>
+
+<h2>What this topic covers</h2>
+
+<p>Which training makes you faster, stronger or fitter, and what changes in the body? This topic explains the <strong>methods</strong> and the <strong>adaptations</strong> they cause, so that you can plan and evaluate training for any athlete.</p>
+
+<h2>1. Methods for endurance</h2>
+
+<table>
+    <tr><th>Method</th><th>How</th><th>Advantage</th><th>Disadvantage</th></tr>
+    <tr><td><strong>Continuous</strong></td><td>20 minutes to 2 hours at 60 to 80% of max HR</td><td>Simple; builds the base</td><td>Not specific to games; can be boring</td></tr>
+    <tr><td><strong>Fartlek</strong></td><td>Changes of pace and terrain</td><td>Several energy systems; varied</td><td>Intensity is hard to control</td></tr>
+    <tr><td><strong>Intervals</strong></td><td>Work and rest, e.g. 6 × 1,000 m</td><td>Exact load; more time at high speed</td><td>Tiring; needs motivation</td></tr>
+    <tr><td><strong>HIIT</strong></td><td>Short bouts over 85%, e.g. 10 × 1 min</td><td>Large gains in little time</td><td>Risk for beginners; needs recovery</td></tr>
+    <tr><td><strong>Circuit</strong></td><td>Stations, 30 s on, 30 s off</td><td>Many people and components</td><td>Equipment, technique under fatigue</td></tr>
+</table>
+
+<p><em>A swimmer does 8 × 100 m in 70 s with 20 s of rest. What does it train?</em></p>
+
+<div class="answer">
+    <p>The ratio is 70 : 20 = <strong>3.5 : 1</strong>. With such short rests, the aerobic system works close to the threshold.</p>
+</div>
+
+<h2>2. Methods for strength, power and speed</h2>
+
+<div class="definition">
+    <strong>Maximum strength</strong> is the greatest force in one voluntary contraction. <strong>Explosive strength</strong> (power) is force produced quickly. <strong>Strength endurance</strong> is the ability to repeat contractions.
+</div>
+
+<p>Strength can be <strong>static</strong> (isometric, a scrum) or <strong>dynamic</strong> (with movement, a throw).</p>
+
+<table>
+    <tr><th>Method</th><th>Notes</th></tr>
+    <tr><td><strong>Free weights</strong></td><td>Train fixators and balance; need technique and a spotter</td></tr>
+    <tr><td><strong>Machines</strong></td><td>Safe, guided; less specific</td></tr>
+    <tr><td><strong>Resistance bands, body weight</strong></td><td>Cheap, anywhere</td></tr>
+    <tr><td><strong>Plyometrics</strong></td><td>Bounding, hopping, drop jumps</td></tr>
+    <tr><td><strong>Speed training</strong></td><td>Short, maximal, <strong>full rest</strong></td></tr>
+</table>
+
+<h3>Plyometrics</h3>
+
+<p>An <strong>eccentric</strong> stretch is followed at once by a <strong>concentric</strong> contraction. Elastic energy and the stretch reflex add force. This suits jumpers, sprinters and games players.</p>
+
+<div class="exam-tip">Plyometrics need a <strong>strength base</strong>, a good surface, few repetitions and full recovery. They aren't for beginners or straight after an injury.</div>
+
+<h2>3. Methods for flexibility</h2>
+
+<table>
+    <tr><th>Type</th><th>How</th><th>When?</th></tr>
+    <tr><td><strong>Static active</strong></td><td>Hold the position with your own muscles</td><td>Cool-down, extra sessions</td></tr>
+    <tr><td><strong>Static passive</strong></td><td>A partner or the floor holds the position</td><td>Cool-down</td></tr>
+    <tr><td><strong>Ballistic</strong></td><td>Swinging or bouncing</td><td>Experienced gymnasts; higher risk</td></tr>
+    <tr><td><strong>Dynamic</strong></td><td>Controlled movement through the full range</td><td><strong>Warm-up</strong></td></tr>
+    <tr><td><strong>PNF</strong></td><td>Stretch, isometric contraction (6 to 10 s), relax, stretch further</td><td>Flexibility sessions</td></tr>
+</table>
+
+<p><em>Why does PNF work?</em></p>
+
+<div class="answer">
+    <p>During the strong isometric contraction, the <strong>Golgi tendon organs</strong> sense the tension. They reduce it, so the muscle relaxes and can be stretched further than before.</p>
+</div>
+
+<h2>4. Adaptations to aerobic training</h2>
+
+<table>
+    <tr><th>System</th><th>Adaptation</th><th>Effect</th></tr>
+    <tr><td><strong>Heart</strong></td><td>Hypertrophy, larger left ventricle</td><td>Higher <strong>stroke volume</strong> and maximum cardiac output; lower resting HR</td></tr>
+    <tr><td><strong>Blood</strong></td><td>More plasma, red cells and haemoglobin</td><td>More oxygen is carried; blood flows easily</td></tr>
+    <tr><td><strong>Vessels</strong></td><td>More <strong>capillaries</strong>, more elastic arteries</td><td>Better diffusion, lower blood pressure</td></tr>
+    <tr><td><strong>Lungs</strong></td><td>Stronger diaphragm and intercostals</td><td>Higher maximum minute ventilation</td></tr>
+    <tr><td><strong>Muscles</strong></td><td>More <strong>myoglobin, mitochondria</strong> and enzymes in type I fibres</td><td>More fat is used; lactate threshold rises</td></tr>
+    <tr><td><strong>Metabolism</strong></td><td>Better use of fat and insulin</td><td>Less body fat; lower risk of diabetes</td></tr>
+</table>
+
+<div class="answer">
+    <p>Together, these raise <strong>VO₂ max</strong>: more oxygen is delivered <strong>and</strong> more is used.</p>
+</div>
+
+<h2>5. Adaptations to strength and speed training</h2>
+
+<table>
+    <tr><th>When?</th><th>Adaptation</th></tr>
+    <tr><td><strong>First weeks</strong></td><td><strong>Neural:</strong> more motor units are recruited, faster and in better coordination</td></tr>
+    <tr><td><strong>After 6 to 8 weeks</strong></td><td><strong>Hypertrophy</strong>, mainly of <strong>type II</strong> fibres</td></tr>
+    <tr><td><strong>Months</strong></td><td>Stronger tendons, ligaments and bones</td></tr>
+    <tr><td><strong>Speed, HIIT</strong></td><td>Larger PC and glycogen stores, more anaerobic enzymes, better <strong>buffering</strong></td></tr>
+</table>
+
+<p><em>An Olympic lifter and a bodybuilder have the same muscle mass. Why is the lifter stronger in the snatch?</em></p>
+
+<div class="answer">
+    <p>The lifter recruits more motor units at the same time and has better technique. Strength depends on the nervous system as well as on size.</p>
+</div>
+
+<h2>6. Adaptations to flexibility training</h2>
+
+<p>Muscle and connective tissue become longer and more elastic. <strong>Muscle spindles</strong> adapt to the new length, so the stretch reflex comes later. The greater range can improve technique and reduce some injuries.</p>
+
+<h2>7. Planning: matching the method to the sport</h2>
+
+<table>
+    <tr><th>Athlete</th><th>Main methods</th></tr>
+    <tr><td><strong>100 m sprinter</strong></td><td>Speed with full rest, heavy weights, plyometrics</td></tr>
+    <tr><td><strong>Netball player</strong></td><td>Intervals, plyometrics, SAQ, small-sided games</td></tr>
+    <tr><td><strong>Marathon runner</strong></td><td>About 80% easy continuous, 20% hard intervals; core strength</td></tr>
+    <tr><td><strong>Gymnast</strong></td><td>Strength with body weight, PNF, plyometrics</td></tr>
+</table>
+
+<p><strong>Strength plus endurance:</strong> the signals for adaptation can disturb each other. Separate the sessions by several hours and put the main aim first.</p>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how endurance training leads to a higher VO₂ max. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Cardiac hypertrophy raises stroke volume and so maximum cardiac output. More red blood cells carry more oxygen. A denser capillary network brings it closer to the fibres. There, more myoglobin and mitochondria allow the muscle to use more oxygen per minute.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Listing adaptations without their <strong>effect</strong> on performance.</li>
+    <li>Giving short rests for <strong>speed</strong> training.</li>
+    <li>Recommending long static stretching right <strong>before</strong> a sprint.</li>
+    <li>Saying that fibres "increase in number". They grow in <strong>size</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the endurance methods with advantages and drawbacks?</li>
+    <li>Can you describe PNF and plyometrics and explain why they work?</li>
+    <li>Can you list adaptations to aerobic and strength training and link each to performance?</li>
+    <li>Can you design a week for a named athlete and justify it?</li>
+</ul>
+
+</div>
+</body>
+</html>

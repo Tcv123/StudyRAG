@@ -61,6 +61,7 @@
     // GCSE only: AQA is 8382, Edexcel is 1ST0.
     'Statistics':          ['AQA', 'Edexcel'],
     // GCSE: AQA is 8582, Edexcel is 1PE0, OCR is J587, Eduqas is C550.
+    // A-level: AQA is 7582, Edexcel is 9PE0, OCR is H555, Eduqas is A550.
     'Physical Education':  ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     // AQA is 7138 and OCR is H436 (first exams 2028). AQA 2027 (7132) and OCR 2027
     // (H431) are the old courses, last sat in summer 2027: remove them after that.
@@ -167,7 +168,6 @@
     'German',
     'Spanish',
     'Statistics',
-    'Physical Education',
   ];
 
   function getSubjectsFor(level) {

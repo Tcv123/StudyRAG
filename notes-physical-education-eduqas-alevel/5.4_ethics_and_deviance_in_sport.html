@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 5.4 — Ethics and Deviance in Sport</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #15803d; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #15803d; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.4 Ethics and Deviance in Sport</h1>
+<p class="spec-ref">Eduqas A-level Physical Education (A550) &mdash; Sport and society</p>
+
+<h2>What this topic covers</h2>
+
+<p>A striker handles the ball, scores and says nothing. Clever, unfair or a crime against sport? This topic deals with <strong>fair play</strong>, <strong>deviance</strong>, <strong>drugs</strong>, <strong>violence</strong>.</p>
+
+<h2>1. Values in sport</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Amateurism</strong></td><td>Taking part for the love of sport; fair play matters more than winning</td><td>Victorian ideal</td></tr>
+    <tr><td><strong>Olympic Oath</strong></td><td>Promise by athletes, coaches and officials to compete fairly, without doping</td><td>Opening ceremony</td></tr>
+    <tr><td><strong>Sportsmanship</strong></td><td>Respect for written <strong>and</strong> unwritten rules, opponents and officials</td><td>Kicking the ball out when an opponent is hurt; a batter walks</td></tr>
+    <tr><td><strong>Gamesmanship</strong></td><td><strong>Bending</strong> the rules for an advantage</td><td>Time-wasting, sledging, breaking a server's rhythm</td></tr>
+    <tr><td><strong>Win ethic</strong></td><td>Winning is all that matters</td><td>Sacking a coach after three defeats</td></tr>
+</table>
+
+<p>The win ethic is also called the <strong>Lombardian</strong> ethic, after the American football coach Vince Lombardi.</p>
+
+<p><strong>Gamesmanship or cheating?</strong> As long as no written rule is broken, it's gamesmanship. <strong>Breaking</strong> a rule on purpose, such as diving, is cheating.</p>
+
+<div class="definition">
+    The <strong>contract to compete</strong> is an unwritten agreement to try to win <strong>within</strong> the rules and to let opponents do the same.
+</div>
+
+<p><strong>Promoting sportsmanship:</strong> fair-play awards, role models, campaigns such as Respect, consistent punishment, video evidence, praise in schools and clubs.</p>
+
+<h2>2. Deviance</h2>
+
+<div class="definition">
+    <strong>Deviance</strong> is behaviour that goes against the norms of a society or sport.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Negative</strong></td><td>Breaking norms to gain or harm</td><td>Doping, violence, bribery</td></tr>
+    <tr><td><strong>Positive</strong></td><td><strong>Over-conforming</strong>: going too far in following sport's values</td><td>Playing with a stress fracture, extreme dieting</td></tr>
+</table>
+
+<p>Causes: pressure to win, money, media attention, weak controls, and seeing others do it.</p>
+
+<h3>Relative and absolute deviance</h3>
+
+<p><strong>Absolute</strong> deviance breaks society's laws as well, for example assault. <strong>Relative</strong> deviance depends on the group: hard contact is normal in rugby but not in the street. The <strong>sport ethic</strong> says: make sacrifices, seek distinction, accept pain, refuse limits. Athletes who follow it without question may harm themselves.</p>
+
+<h2>3. Drugs</h2>
+
+<table>
+    <tr><th>Drug</th><th>Effect</th><th>Who?</th><th>Dangers</th></tr>
+    <tr><td><strong>Anabolic steroids</strong></td><td>More protein synthesis: muscle mass; faster recovery</td><td>Sprinters, throwers, lifters</td><td>Heart and liver damage, aggression, hormone changes</td></tr>
+    <tr><td><strong>EPO</strong></td><td>More <strong>red blood cells</strong>: more oxygen</td><td>Cyclists, distance runners</td><td>Thick blood: clots, stroke, heart attack</td></tr>
+    <tr><td><strong>Beta blockers</strong></td><td>Lower heart rate, less trembling</td><td>Archery, shooting</td><td>Low blood pressure, tiredness, worse endurance</td></tr>
+</table>
+
+<h3>Why do athletes dope?</h3>
+
+<ul>
+    <li><strong>Physiological:</strong> strength, endurance, recovery, less pain</li>
+    <li><strong>Psychological:</strong> confidence, calm, aggression</li>
+    <li><strong>Social:</strong> pressure from coaches, sponsors or states; money and fame; "everyone does it"; little chance of being caught</li>
+</ul>
+
+<h3>Should drugs be allowed?</h3>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Tests are expensive and don't catch everybody</td><td>Serious <strong>health</strong> risks</td></tr>
+    <tr><td>The line between legal and illegal aids is unclear</td><td><strong>Unfair</strong>; clean athletes come under pressure</td></tr>
+    <tr><td>Adults could decide for themselves</td><td>Athletes are <strong>role models</strong></td></tr>
+    <tr><td>Medical control might reduce risks</td><td>Rich countries would have better drugs</td></tr>
+</table>
+
+<h3>The fight against doping</h3>
+
+<p><strong>WADA</strong> (since 1999) keeps the list of banned substances and the world code. <strong>UK Anti-Doping</strong> works in Britain.</p>
+
+<ol>
+    <li><strong>Education</strong> of young athletes and coaches</li>
+    <li><strong>Random tests</strong> in and out of competition</li>
+    <li><strong>Biological passport</strong>: blood values over time</li>
+    <li><strong>Investigations</strong> and whistle-blowers</li>
+    <li><strong>Bans</strong> (often up to four years for intentional use), loss of medals and funding</li>
+</ol>
+
+<div class="definition">
+    <strong>Strict liability:</strong> athletes are responsible for whatever is found in their body, even from a contaminated supplement. The ban can be <strong>shorter</strong> if there's little fault.
+</div>
+
+<p><em>A cyclist's haematocrit rises from 42% to 51% in three weeks without altitude training. What now?</em></p>
+
+<div class="answer">
+    <p>This is a warning sign of EPO or blood doping. The passport leads to further tests and an investigation. The value alone isn't yet a complete proof.</p>
+</div>
+
+<h2>4. Violence</h2>
+
+<h3>Among players</h3>
+
+<p><strong>Causes:</strong> win ethic, rivalry, frustration, provocation, weak refereeing, contact sport, money. <strong>Strategies:</strong> clear and early sanctions, video review and bans after the match, fines, education, calm captains, points for fair play.</p>
+
+<h3>Among spectators</h3>
+
+<p><strong>Causes:</strong> rivalry, group identity, alcohol, provocation, poor decisions, poor crowd control.</p>
+
+<table>
+    <tr><th>Strategy</th><th>How it works</th></tr>
+    <tr><td><strong>All-seater stadiums</strong> (Taylor Report after Hillsborough, 1989)</td><td>Safer; people can be identified</td></tr>
+    <tr><td><strong>Separate rival fans</strong></td><td>No direct contact</td></tr>
+    <tr><td><strong>CCTV, stewards, police spotters</strong></td><td>Offenders are found quickly</td></tr>
+    <tr><td><strong>Banning orders</strong></td><td>Known offenders stay away</td></tr>
+    <tr><td><strong>Alcohol limits, early kick-offs, family areas</strong></td><td>Calmer atmosphere</td></tr>
+</table>
+
+<p>The Hillsborough disaster itself was <strong>not</strong> caused by hooligans. Later inquests found that failures by the police were a main cause of the deaths.</p>
+
+<h2>5. Applying it: a scenario</h2>
+
+<p><em>A 19-year-old weightlifter fails to reach the national squad twice. A partner offers steroids: "Everyone does it."</em></p>
+
+<div class="answer">
+    <p><strong>Reasons:</strong> disappointment, pressure, belief that others dope. <strong>Effects:</strong> more muscle, but a risk to heart, liver and mood. <strong>Consequences:</strong> ban, loss of funding and self-respect; supplying is a crime. <strong>Alternatives:</strong> a coach, better food and sleep, new goals, advice from UK Anti-Doping.</p>
+</div>
+
+<div class="exam-tip">An "evaluate" answer needs <strong>both sides</strong>, examples from different sports and a clear judgement.</div>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Explain how all-seater stadiums, CCTV and banning orders help against hooliganism. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Numbered seats keep people in place and allow them to be identified. CCTV helps stewards and police to find offenders quickly. Banning orders keep known offenders away from matches.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>gamesmanship</strong> and <strong>cheating</strong>.</li>
+    <li>Thinking that <strong>positive</strong> deviance is something good.</li>
+    <li>Linking EPO with sprinters or beta blockers with marathon runners.</li>
+    <li>Listing strategies without explaining <strong>how</strong> they work.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you classify five actions from your own sport?</li>
+    <li>Can you explain effects, dangers and reasons for three drugs?</li>
+    <li>Can you argue for and against legal doping?</li>
+    <li>Can you explain causes of violence and evaluate strategies?</li>
+</ul>
+
+</div>
+</body>
+</html>
