@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA E.1 — Exam Skills: Listening, Reading and Summaries</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>E.1 Exam Skills: Listening, Reading and Summaries</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>How Paper 1 works and how to score well on listening, reading and summary questions.</p>
+
+<h2>1. Paper 1 at a glance</h2>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>What you do</th></tr>
+    <tr><td>Listening</td><td>about 30</td><td>Answer questions in Spanish on several recordings that you control yourself</td></tr>
+    <tr><td>Listening summary</td><td>12 (part of the paper)</td><td>Summarise a recording in no more than 90 words</td></tr>
+    <tr><td>Reading</td><td>about 50 with the summary</td><td>Answer questions in Spanish on several texts</td></tr>
+    <tr><td>Reading summary</td><td>12 (part of the reading marks)</td><td>Summarise a text in no more than 90 words</td></tr>
+    <tr><td>Translation</td><td>10 + 10</td><td>Into English and into Spanish</td></tr>
+</table>
+
+<p>The paper lasts <strong>2 hours 30 minutes</strong>, has <strong>100 marks</strong> and is worth <strong>50%</strong> of the A-level.</p>
+
+<div class="exam-tip">Practise with the board's own past papers and the recordings that go with them. Our recordings are short practice pieces read by a computer voice.</div>
+
+<h2>2. Listening in four steps</h2>
+
+<ol>
+    <li><strong>Before.</strong> Read the questions. Underline question words, numbers of details and names. Think of words that may come up.</li>
+    <li><strong>First time.</strong> Do not write much. Who is speaking? About what? For or against?</li>
+    <li><strong>Second time.</strong> Pause after each answer and write it down. Use figures for numbers.</li>
+    <li><strong>Third time.</strong> Check only the gaps and doubtful answers.</li>
+</ol>
+
+<div class="definition">
+    <strong>A distractor</strong> is a detail that is in the recording but does not answer the question. Speakers correct themselves, quote other people and talk about the past before they come to the present.
+</div>
+
+<h2>3. Reading in four steps</h2>
+
+<ol>
+    <li>Look at the title, the source and any picture.</li>
+    <li>Read the text once for its main idea.</li>
+    <li>Read a question, find the place and read the sentences around it.</li>
+    <li>Answer what was asked. <strong>Two details asked for means two details given.</strong></li>
+</ol>
+
+<h3>Small words that change everything</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><em>solo, no… más que</em></td><td>only</td></tr>
+    <tr><td><em>apenas</em></td><td>hardly</td></tr>
+    <tr><td><em>casi</em></td><td>nearly</td></tr>
+    <tr><td><em>la mayoría, la mitad, un tercio</em></td><td>most, half, a third</td></tr>
+    <tr><td><em>salvo, excepto</em></td><td>except</td></tr>
+    <tr><td><em>para 2030</em></td><td>by 2030</td></tr>
+    <tr><td><em>hace diez años, dentro de diez años</em></td><td>ten years ago, in ten years' time</td></tr>
+</table>
+
+<h2>4. Saying it in your own words</h2>
+
+<table>
+    <tr><th>Method</th><th>Source idea</th><th>Your version</th></tr>
+    <tr><td>Synonym</td><td>many people</td><td>a large number of people</td></tr>
+    <tr><td>Noun to verb</td><td>the closure of the factory</td><td>the factory closed</td></tr>
+    <tr><td>Opposite + negative</td><td>it is forbidden</td><td>you may not</td></tr>
+    <tr><td>Turn it round</td><td>A is older than B</td><td>B is younger than A</td></tr>
+    <tr><td>General word</td><td>mothers and fathers</td><td>parents</td></tr>
+</table>
+
+<h2>5. Writing a summary</h2>
+
+<p><strong>What earns the marks:</strong> 7 for content and 5 for language. Every bullet point must be covered.</p>
+
+<ol>
+    <li>Number your notes to match the bullet points.</li>
+    <li>Choose the clearest facts. Leave out examples and repeated ideas.</li>
+    <li>Write about the same amount for each bullet point.</li>
+    <li>Do not add your opinion, an introduction or a conclusion.</li>
+    <li><strong>Count the words.</strong> Aim for 80 to 90. Points after the limit may not be marked.</li>
+</ol>
+
+<h3>An example</h3>
+
+<p>Imagine a recording which says: "Our village shop shut in 2021. Since then, my grandmother has had to ask neighbours to drive her to town. Last month, twenty of us decided to reopen it ourselves."</p>
+
+<table>
+    <tr><th>Weak</th><th>Better</th></tr>
+    <tr><td>The shop has problems and it is sad.</td><td>The shop closed in 2021. Older people depended on neighbours for lifts. Now a group of residents plans to open it again.</td></tr>
+</table>
+
+<p>The second version gives three separate facts, changes the words and stays with what the speaker said.</p>
+
+<h2>6. Types of question you may meet</h2>
+
+<table>
+    <tr><th>Type</th><th>How to handle it</th></tr>
+    <tr><td>Multiple choice</td><td>Rule out two options first. Look for the option that says the same thing in <strong>different</strong> words</td></tr>
+    <tr><td>True statements to choose</td><td>Check each statement against the source. A statement can be sensible and still not be there</td></tr>
+    <tr><td>Gap-fill summary</td><td>Decide what kind of word is missing: noun, verb or adjective, singular or plural</td></tr>
+    <tr><td>Matching people to views</td><td>Write a plus, a minus or a question mark beside each person as you go</td></tr>
+    <tr><td>Short answer</td><td>Answer in a few words, but include the detail that makes it precise</td></tr>
+    <tr><td>Find a word that means…</td><td>Copy the word exactly as it is in the text</td></tr>
+</table>
+
+<h2>7. How to practise</h2>
+
+<ul>
+    <li><strong>A little each day</strong> beats one long session. Ten minutes of news in Spanish is enough.</li>
+    <li><strong>Listen in three stages:</strong> without a text, then with the transcript, then without it again.</li>
+    <li><strong>Keep a list of synonyms.</strong> Examiners use them all the time. Write pairs such as <em>increase</em> and <em>rise</em>, or <em>young people</em> and <em>teenagers</em>, in Spanish.</li>
+    <li><strong>Use our topic pages.</strong> Each society, politics and culture topic has recordings, reading texts and summary tasks on the same theme.</li>
+    <li><strong>Mark your own work strictly.</strong> Give the point only if the exact fact is there.</li>
+</ul>
+
+<p>A good weekly routine is one recording with its summary, one reading text with its summary and one translation in each direction.</p>
+
+<h2>8. Mistakes that cost marks</h2>
+
+<ul>
+    <li>Writing what you know about the topic, not what the source says.</li>
+    <li>Lifting a long sentence that includes the answer and much more.</li>
+    <li>Leaving <em>I</em> when the answer needs <em>he</em> or <em>she</em>.</li>
+    <li>Missing a negative, or a word such as <em>nearly</em>.</li>
+    <li>Leaving a gap. There is no penalty for a sensible guess.</li>
+</ul>
+
+<h2>9. When you mark your own practice</h2>
+
+<p>Use three colours. <strong>Green</strong> for an answer that was right and precise. <strong>Orange</strong> for one that was partly right: write beside it what was missing. <strong>Red</strong> for one that was wrong: find the exact place in the transcript or text and work out why you missed it. Was it a word that you did not know, a grammar form that you misread, or a question that you read too fast? After a few weeks, a pattern appears, and that pattern tells you what to work on next.</p>
+
+<div class="definition">
+    <strong>Transcript</strong>: the written text of a recording. Read it only after you have answered, or you will be practising reading and not listening.
+</div>
+
+<h2>10. A plan for the time</h2>
+
+<p>Spend about 50 minutes on listening, 50 on reading, 20 on each translation and 10 on checking. Write each summary while the facts are still fresh.</p>
+
+</div>
+</body>
+</html>

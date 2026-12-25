@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel T.6 — El coronel no tiene quien le escriba</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.6 El coronel no tiene quien le escriba</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set novel for Paper 2: <em>El coronel no tiene quien le escriba</em> by Gabriel García Márquez. These notes cover the background, the plot, the characters, the themes and the techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The author and the background</h2>
+
+<p>García Márquez (1927 to 2014) wrote this short novel in Paris in 1956 and 1957. The newspaper that paid him had been closed by Colombia's dictator, and he was himself poor and waiting for money by post. It appeared in 1958 and as a book in 1961. The colonel is partly based on his grandfather, who also waited in vain for a veteran's pension.</p>
+
+<table>
+    <tr><th>Date</th><th>Colombia</th></tr>
+    <tr><td>1899 to 1902</td><td>the War of a Thousand Days, which the Liberals lose</td></tr>
+    <tr><td>from 1948</td><td><em>La Violencia</em>, years of killing between Liberals and Conservatives</td></tr>
+    <tr><td>1953 to 1957</td><td>the dictatorship of Rojas Pinilla</td></tr>
+    <tr><td>1956</td><td>the time of the story: the papers talk about the Suez Canal</td></tr>
+</table>
+
+<h2>2. The plot</h2>
+
+<p>It is October in a damp village by a river. The <strong>colonel</strong>, aged 75, scrapes the last coffee from the tin for his <strong>wife</strong>. Each Friday he goes to the harbour to meet the post. For fifteen years he has expected a letter about his pension.</p>
+
+<p>Nine months ago the police shot their son <strong>Agustín</strong> at a cockfight, because he was handing out secret papers. He left a fighting cock. If they can feed it until January, it may win money. But they have no food for themselves.</p>
+
+<p>They change lawyers. They try to sell the clock. The wife begs him to sell the cock to <strong>don Sabas</strong>, who speaks of 900 pesos but offers 400, with a small sum in advance. The colonel accepts, then sees the whole village cheering at a trial fight. He takes the cock home and decides to give the money back.</p>
+
+<p><em>What shall we eat?</em> asks his wife. He answers with a single rude word. Never has he felt so clean.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>The colonel</strong></td><td>proud, gentle, funny, stubborn. He has no name</td></tr>
+    <tr><td><strong>His wife</strong></td><td>ill, strong, practical. She holds the house together</td></tr>
+    <tr><td><strong>Agustín</strong></td><td>dead, but present in everything</td></tr>
+    <tr><td><strong>Don Sabas</strong></td><td>rich, ill, made his money by betraying others</td></tr>
+    <tr><td><strong>The doctor</strong></td><td>young, generous, part of the resistance</td></tr>
+    <tr><td><strong>Father Ángel</strong></td><td>the Church as moral police</td></tr>
+    <tr><td><strong>Álvaro, Alfonso, Germán</strong></td><td>tailors, Agustín's friends</td></tr>
+    <tr><td><strong>The postmaster</strong></td><td>always the same answer</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Waiting and hope.</strong> Is it strength, or a slow way to die?</li>
+    <li><strong>Dignity in poverty.</strong> The couple hide their hunger.</li>
+    <li><strong>Political repression</strong>, shown through small details.</li>
+    <li><strong>Injustice and bureaucracy.</strong> The state has forgotten its soldiers.</li>
+    <li><strong>Solidarity.</strong> Neighbours feed the cock, and the doctor does not charge.</li>
+    <li><strong>Old age, illness and marriage.</strong></li>
+</ul>
+
+<div class="definition">
+    <strong>Idealism against realism.</strong> He says that hope can't be eaten, but it feeds you. She answers that dreams do not fill a plate. Both are right, and that is the tragedy.
+</div>
+
+<h2>5. Techniques</h2>
+
+<ul>
+    <li><strong>A bare style.</strong> Short sentences, few adjectives, no magic. It is very different from <em>Cien años de soledad</em>.</li>
+    <li><strong>Irony and dark humour</strong> in the dialogue.</li>
+    <li><strong>What is left out.</strong> We must guess at much of the violence.</li>
+    <li><strong>Repetition.</strong> Friday after Friday, the same walk and the same answer.</li>
+    <li><strong>Symbols:</strong> the cock (hope), the umbrella with holes (it only serves to count the stars), the wall clock, the rain.</li>
+</ul>
+
+<div class="exam-tip">The plot is thin, so examiners look for analysis of details. Learn five objects and what each one means.</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is the colonel a hero, or a selfish dreamer who lets his wife go hungry?</li>
+    <li>Is the ending a victory or a defeat?</li>
+    <li>Is it above all a political novel, or a story about a couple?</li>
+</ul>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>El coronel espera una carta que nunca llega.</em></li>
+    <li><em>El gallo encarna la esperanza de todo un pueblo.</em></li>
+    <li><em>La represión se percibe en los pequeños detalles.</em></li>
+    <li><em>Finge haber comido para que su mujer no se preocupe.</em></li>
+    <li><em>Por muy pobre que sea, no pierde el orgullo.</em></li>
+    <li><em>El autor no juzga, sino que deja que hablen los hechos.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el coronel</strong></td><td>colonel</td></tr>
+    <tr><td><strong>la pensión</strong></td><td>pension</td></tr>
+    <tr><td><strong>el gallo de pelea</strong></td><td>fighting cock</td></tr>
+    <tr><td><strong>la espera</strong></td><td>waiting</td></tr>
+    <tr><td><strong>la dignidad</strong></td><td>dignity</td></tr>
+    <tr><td><strong>el hambre</strong></td><td>hunger</td></tr>
+    <tr><td><strong>la censura</strong></td><td>censorship</td></tr>
+    <tr><td><strong>el toque de queda</strong></td><td>curfew</td></tr>
+    <tr><td><strong>el estado de sitio</strong></td><td>state of siege</td></tr>
+    <tr><td><strong>clandestino</strong></td><td>secret, underground</td></tr>
+    <tr><td><strong>el correo</strong></td><td>post, mail</td></tr>
+    <tr><td><strong>el abogado</strong></td><td>lawyer</td></tr>
+    <tr><td><strong>la burocracia</strong></td><td>bureaucracy</td></tr>
+    <tr><td><strong>el veterano</strong></td><td>veteran</td></tr>
+    <tr><td><strong>el compadre</strong></td><td>close family friend, godfather</td></tr>
+    <tr><td><strong>la esperanza</strong></td><td>hope</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analice el valor simbólico del gallo.</strong></p>
+
+<div class="answer">
+    <p>El gallo es mucho más que un animal. Para el coronel, representa a su hijo muerto, y cuidarlo es una forma de seguir siendo su padre. Para los amigos de Agustín, que lo alimentan cuando no hay maíz, simboliza la resistencia contra los que lo mataron. Su mujer, en cambio, solo ve una boca más. El momento clave es el entrenamiento: al oír los aplausos, el coronel comprende que el gallo pertenece a todo el pueblo, que llevaba años dormido. Por eso devuelve el dinero. Venderlo habría significado vender lo único que les queda: la dignidad.</p>
+</div>
+
+<p><strong>Muestre cómo se presenta la dignidad del coronel.</strong></p>
+
+<div class="answer">
+    <p>El coronel vive en la miseria, pero nunca lo reconoce. En la primera escena, da a su mujer el último café y le asegura que él ya ha tomado. No lleva sombrero, según dice, para no tener que quitárselo ante nadie. Estas mentiras y bromas lo protegen de la vergüenza. Tampoco baja la cabeza ante el hombre que mató a su hijo: aparta el fusil con la mano y sigue su camino. García Márquez lo describe sin sentimentalismo, de manera que el lector siente admiración más que pena. Su última palabra resume setenta y cinco años de orgullo.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>Analice la importancia del gallo en la novela. (Analyse the importance of the cock in the novel.)</li>
+    <li>«El coronel es un hombre ingenuo más que un héroe.» ¿Hasta qué punto está usted de acuerdo? (“The colonel is a naive man rather than a hero.” How far do you agree?)</li>
+    <li>Examine cómo se presenta la situación política del país. (Examine how the political situation of the country is presented.)</li>
+    <li>Analice la relación entre el coronel y su mujer. (Analyse the relationship between the colonel and his wife.)</li>
+    <li>Analice el tema de la espera y la esperanza. (Analyse the theme of waiting and hope.)</li>
+    <li>Examine el estilo de García Márquez en esta obra. (Examine García Márquez's style in this work.)</li>
+    <li>Analice la crítica de la injusticia social. (Analyse the criticism of social injustice.)</li>
+    <li>Compare a don Sabas con el médico. (Compare don Sabas with the doctor.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

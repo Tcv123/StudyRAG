@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.1 — Music</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Music</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Music in the Spanish-speaking world: how it has changed, what the trends are, and the effect it has on young people, identity and politics.</p>
+
+<h2>1. Traditional roots</h2>
+
+<table>
+    <tr><th>Style</th><th>Where</th><th>What it is like</th></tr>
+    <tr><td>El flamenco</td><td>Andalusia</td><td>Song, guitar and dance, linked with the gypsies</td></tr>
+    <tr><td>El tango</td><td>Buenos Aires and Montevideo</td><td>Sad songs and a close dance. Carlos Gardel is its great name</td></tr>
+    <tr><td>El son and la salsa</td><td>Cuba, then New York</td><td>African and Spanish rhythms. Celia Cruz, Buena Vista Social Club</td></tr>
+    <tr><td>La cumbia</td><td>Colombia, now all of Latin America</td><td>African drums, indigenous flutes and European instruments</td></tr>
+    <tr><td>El mariachi</td><td>Mexico</td><td>Bands with violins, trumpets and guitars</td></tr>
+</table>
+
+<h2>2. Music and politics</h2>
+
+<ul>
+    <li><strong>La nueva canción.</strong> In the 1960s and 1970s singers such as <strong>Violeta Parra</strong> and <strong>Víctor Jara</strong> (Chile) and <strong>Mercedes Sosa</strong> (Argentina) mixed folk music with social protest. Soldiers murdered Jara in September 1973. Sosa went into exile.</li>
+    <li><strong>Under Franco</strong>, censors checked lyrics. Songs in Catalan and Basque became a form of resistance. <em>L'estaca</em> by Lluís Llach used the image of a rotten stake that will fall if everyone pulls.</li>
+    <li><strong>Chile, 2019.</strong> Crowds sang Jara's <em>El derecho de vivir en paz</em> in the streets.</li>
+</ul>
+
+<div class="definition">
+    <strong>La movida madrileña</strong> was the explosion of pop, film and fashion in Madrid around 1980. After the dictatorship, young people wanted colour and freedom. Almodóvar was part of it.
+</div>
+
+<h2>3. Today's trends</h2>
+
+<p><strong>El reguetón.</strong> It grew from Spanish-language reggae in Panama and rap in Puerto Rico. In the 1990s the police seized the tapes. <em>Gasolina</em> (2004) and <em>Despacito</em> (2017) took it round the world. <strong>Bad Bunny</strong> sings only in Spanish and talks about power cuts, tourism and emigration in Puerto Rico.</p>
+
+<p><strong>La fusión.</strong> <strong>Rosalía</strong> mixes flamenco with pop and electronic music. Some accuse her of <em>apropiación cultural</em>, because she is Catalan and not a gypsy. Others say that flamenco has always been a mixture.</p>
+
+<table>
+    <tr><th>Criticism of reggaeton</th><th>Reply</th></tr>
+    <tr><td>Many lyrics are sexist</td><td>So were many boleros and rock songs</td></tr>
+    <tr><td>It all sounds the same</td><td>People said that about rock and roll</td></tr>
+    <tr><td>It is only commercial</td><td>It has made Spanish a world language in music</td></tr>
+</table>
+
+<p>Female artists such as <strong>Ivy Queen</strong> and <strong>Karol G</strong> have changed the point of view.</p>
+
+<div class="exam-tip">When you give an example, say what it proves. <em>Las canciones de Víctor Jara demuestran que la música puede ser un arma política.</em></div>
+
+<h2>4. The music business</h2>
+
+<p>Streaming pays artists very little for each play, so tours and festivals matter more. Spain holds hundreds of festivals a year, such as Primavera Sound in Barcelona. They bring tourists and jobs, but small artists earn little.</p>
+
+<h2>5. Music as opportunity</h2>
+
+<p><strong>El Sistema</strong>, founded in Venezuela in 1975 by José Antonio Abreu, has taught hundreds of thousands of children to play in orchestras, many from poor areas. The conductor <strong>Gustavo Dudamel</strong> is its most famous pupil. Critics say that the government has used it for propaganda.</p>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>La música refleja los problemas de cada época.</em></li>
+    <li><em>Me molesta que algunas letras traten mal a las mujeres.</em></li>
+    <li><em>Por mucho que se critique, el reguetón seguirá sonando.</em></li>
+    <li><em>Sin la fusión, la tradición se habría perdido.</em></li>
+</ul>
+
+<h2>7. Key words</h2>
+
+<h3>Styles</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el género musical</strong></td><td>musical genre</td></tr>
+    <tr><td><strong>el reguetón</strong></td><td>reggaeton</td></tr>
+    <tr><td><strong>la salsa</strong></td><td>salsa</td></tr>
+    <tr><td><strong>el flamenco</strong></td><td>flamenco</td></tr>
+    <tr><td><strong>la cumbia</strong></td><td>cumbia</td></tr>
+    <tr><td><strong>la canción de protesta</strong></td><td>protest song</td></tr>
+</table>
+
+<h3>Making music</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el cantautor</strong></td><td>singer-songwriter</td></tr>
+    <tr><td><strong>la letra</strong></td><td>lyrics</td></tr>
+    <tr><td><strong>el ritmo</strong></td><td>rhythm</td></tr>
+    <tr><td><strong>grabar</strong></td><td>to record</td></tr>
+    <tr><td><strong>componer</strong></td><td>to compose</td></tr>
+    <tr><td><strong>la voz</strong></td><td>voice</td></tr>
+</table>
+
+<h3>Listening</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el oyente</strong></td><td>listener</td></tr>
+    <tr><td><strong>en directo</strong></td><td>live</td></tr>
+    <tr><td><strong>la gira</strong></td><td>tour</td></tr>
+    <tr><td><strong>el concierto</strong></td><td>concert</td></tr>
+    <tr><td><strong>la emisora</strong></td><td>radio station</td></tr>
+    <tr><td><strong>el festival</strong></td><td>festival</td></tr>
+</table>
+
+<h3>Business</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la discográfica</strong></td><td>record company</td></tr>
+    <tr><td><strong>las ventas</strong></td><td>sales</td></tr>
+    <tr><td><strong>el éxito</strong></td><td>hit, success</td></tr>
+    <tr><td><strong>la piratería</strong></td><td>piracy</td></tr>
+    <tr><td><strong>los derechos de autor</strong></td><td>copyright</td></tr>
+    <tr><td><strong>la plataforma digital</strong></td><td>digital platform</td></tr>
+</table>
+
+<h3>Influence</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>las raíces</strong></td><td>roots</td></tr>
+    <tr><td><strong>la fusión</strong></td><td>fusion</td></tr>
+    <tr><td><strong>emocionar</strong></td><td>to move (emotionally)</td></tr>
+    <tr><td><strong>transmitir</strong></td><td>to pass on, convey</td></tr>
+    <tr><td><strong>la identidad cultural</strong></td><td>cultural identity</td></tr>
+    <tr><td><strong>unir</strong></td><td>to unite</td></tr>
+</table>
+
+<h3>Debate</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>machista</strong></td><td>sexist</td></tr>
+    <tr><td><strong>censurar</strong></td><td>to censor</td></tr>
+    <tr><td><strong>pegadizo</strong></td><td>catchy</td></tr>
+    <tr><td><strong>comercial</strong></td><td>commercial</td></tr>
+    <tr><td><strong>la denuncia social</strong></td><td>criticism of social problems</td></tr>
+    <tr><td><strong>el mensaje</strong></td><td>message</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/f11ddf7db023.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Escucho música todos los días.</td><td>I listen to music every day.</td></tr>
+    <tr><td>Sus canciones son muy pegadizas.</td><td>Her songs are very catchy.</td></tr>
+    <tr><td>El reguetón es popular en todo el mundo.</td><td>Reggaeton is popular all over the world.</td></tr>
+    <tr><td>Algunas letras son machistas.</td><td>Some lyrics are sexist.</td></tr>
+    <tr><td>Mezcla flamenco y pop.</td><td>She mixes flamenco and pop.</td></tr>
+    <tr><td>El concierto duró tres horas.</td><td>The concert lasted three hours.</td></tr>
+    <tr><td>Los músicos ganan muy poco en las plataformas digitales.</td><td>Musicians earn very little on digital platforms.</td></tr>
+    <tr><td>Franco censuró muchas canciones.</td><td>Franco censored many songs.</td></tr>
+    <tr><td>Víctor Jara cantaba sobre la pobreza.</td><td>Víctor Jara sang about poverty.</td></tr>
+    <tr><td>La música une a la gente.</td><td>Music unites people.</td></tr>
+    <tr><td>Han vendido millones de discos.</td><td>They have sold millions of records.</td></tr>
+    <tr><td>Prefiero la música en directo.</td><td>I prefer live music.</td></tr>
+    <tr><td>Es increíble que esta canción tenga tanto éxito.</td><td>It is incredible that this song is so successful.</td></tr>
+    <tr><td>A mis padres no les gusta que escuche rap.</td><td>My parents don't like me to listen to rap.</td></tr>
+    <tr><td>Si supiera cantar, formaría un grupo.</td><td>If I could sing, I would form a group.</td></tr>
+    <tr><td>La música tradicional no debe desaparecer.</td><td>Traditional music must not disappear.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/684890eefeca.mp3"></audio></p>
+
+<div class="definition">
+    La música ha acompañado siempre los grandes cambios del mundo hispano. Durante las dictaduras, una guitarra podía ser más peligrosa que un discurso, y hubo cantantes que pagaron con la vida sus palabras. Tras la muerte de Franco, los jóvenes de Madrid llenaron los bares de colores, ruido y libertad. Hoy, los artistas caribeños demuestran que no hace falta cantar en inglés para conquistar el mundo. Algunos lamentan que todas las canciones suenen igual. Quizá sus padres dijeran lo mismo de las suyas.
+</div>
+
+<p><strong>In English:</strong> Music has always gone hand in hand with the great changes of the Spanish-speaking world. During the dictatorships, a guitar could be more dangerous than a speech, and there were singers who paid for their words with their lives. After Franco's death, the young people of Madrid filled the bars with colour, noise and freedom. Today, Caribbean artists prove that it is not necessary to sing in English to conquer the world. Some people regret that all songs sound the same. Perhaps their parents said the same about theirs.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Qué tipo de música representa mejor a España?</h3>
+
+<p><em>Which kind of music best represents Spain?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/111446881798.mp3"></audio></p>
+
+<div class="answer">
+    <p>Muchos extranjeros dirían que el flamenco, y es verdad que es un arte único. Sin embargo, es sobre todo andaluz. En Galicia se tocan gaitas y en Cataluña se baila la sardana. Los jóvenes escuchan pop, rap y reguetón. Por eso diría que lo que representa a España es precisamente la variedad.</p>
+</div>
+
+<h3>¿Puede la música cambiar la sociedad?</h3>
+
+<p><em>Can music change society?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/bf05325790d9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Por sí sola no cambia las leyes, pero puede dar voz a los que no la tienen. Las canciones de Víctor Jara asustaban tanto a los militares que lo mataron. Décadas más tarde, los chilenos las cantaron en las protestas de 2019. Creo que la música une a la gente y mantiene viva la memoria.</p>
+</div>
+
+<h3>¿Es el reguetón una música machista?</h3>
+
+<p><em>Is reggaeton sexist music?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/f69d4d3a7564.mp3"></audio></p>
+
+<div class="answer">
+    <p>Muchas letras lo son, y no me gusta que presenten a la mujer como un objeto. No obstante, no se puede juzgar todo un género. Artistas como Karol G o Ivy Queen hablan de independencia y respeto. También hay machismo en el rock y en los boleros antiguos. Lo importante es escuchar con espíritu crítico.</p>
+</div>
+
+<h3>¿Ha sido buena la tecnología para los músicos?</h3>
+
+<p><em>Has technology been good for musicians?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/0bee8e547b00.mp3"></audio></p>
+
+<div class="answer">
+    <p>Tiene dos caras. Gracias a internet, una chica puede grabar una canción en su habitación y hacerse conocida sin una discográfica. En cambio, las plataformas pagan muy poco, así que solo unos pocos viven de sus discos. Ahora existe otro problema: la inteligencia artificial puede imitar una voz sin pedir permiso.</p>
+</div>
+
+</div>
+</body>
+</html>

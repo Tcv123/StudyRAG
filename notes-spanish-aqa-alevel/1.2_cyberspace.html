@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.2 — Cyberspace</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Cyberspace</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How the internet, social media and smartphones have changed life in the Spanish-speaking world: what they make possible, what the dangers are and who is left out.</p>
+
+<h2>1. A connected society</h2>
+
+<p>Almost every young Spaniard uses the internet daily, and the phone is the main way to go online. Shopping, banking, dating and news have all moved to the screen. In Latin America the change has been just as fast, although many people have a phone but no computer or fixed connection.</p>
+
+<table>
+    <tr><th>Spain</th><th>Latin America</th></tr>
+    <tr><td>el móvil</td><td>el celular</td></tr>
+    <tr><td>el ordenador</td><td>la computadora</td></tr>
+    <tr><td>el portátil</td><td>la laptop or el computador portátil</td></tr>
+</table>
+
+<h2>2. What it makes possible</h2>
+
+<ul>
+    <li><strong>El teletrabajo.</strong> It grew suddenly in the 2020 lockdown. Some workers have moved from the cities to villages.</li>
+    <li><strong>El contacto.</strong> Families divided by emigration talk by video call every day.</li>
+    <li><strong>La participación.</strong> The 15-M protests of 2011 in Spain and the student marches in Chile were organised partly through social media.</li>
+    <li><strong>El conocimiento.</strong> Free courses and information reach people far from a university.</li>
+</ul>
+
+<div class="definition">
+    <strong>La España vaciada</strong>: the inland areas that have lost most of their people. Good broadband is one of the things they ask for, along with doctors, trains and schools.
+</div>
+
+<h2>3. The dangers</h2>
+
+<ul>
+    <li><strong>El ciberacoso</strong> follows the victim home. Many stay silent out of shame. In Spain you can call <strong>017</strong> for advice.</li>
+    <li><strong>La adicción</strong> affects sleep, attention and mood.</li>
+    <li><strong>Los bulos</strong> travel faster than the corrections. In elections and health crises they do real harm.</li>
+    <li><strong>La privacidad.</strong> Photos and data can be copied, sold or stolen.</li>
+</ul>
+
+<p>Many Spanish regions have limited phones in schools, and the government has worked on a law to protect children online, with a higher minimum age for social media.</p>
+
+<div class="exam-tip">Check the state of that law before your exam, and name your source: <em>Según un artículo reciente de El País…</em></div>
+
+<h2>4. El derecho al olvido</h2>
+
+<p>Mario Costeja found that a 1998 notice about debts he had already paid still came up when people searched for his name. In 2014 the European Court of Justice decided that search engines must remove links to personal data that are no longer relevant, if the person asks.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Everyone deserves a second chance</td><td>Public figures could hide their past</td></tr>
+    <tr><td>Old data can stop someone getting a job</td><td>It limits the freedom of information</td></tr>
+</table>
+
+<h2>5. Who is left out?</h2>
+
+<p><em>La brecha digital</em> has several causes: <strong>age</strong>, <strong>income</strong> and <strong>place</strong>. In 2022 a retired doctor from Valencia, Carlos San Juan, collected more than 600,000 signatures with the slogan <em>Soy mayor, no idiota</em>, because banks had moved so many services online. The banks promised better service for older customers. In rural Peru or Guatemala, the problem is having any connection at all.</p>
+
+<h2>6. Building an argument</h2>
+
+<p>Weigh up the tool and the way it is used: <em>Internet no es bueno ni malo en sí mismo; todo depende del uso que se haga de él.</em></p>
+
+<p>Structures to show off:</p>
+
+<ul>
+    <li><em>Cuanto más tiempo pasamos conectados, menos hablamos cara a cara.</em></li>
+    <li><em>Es imprescindible que los jóvenes aprendan a proteger sus datos.</em></li>
+    <li><em>Si las empresas controlaran mejor los contenidos, habría menos bulos.</em></li>
+</ul>
+
+<h2>7. Key words</h2>
+
+<h3>The internet</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la red</strong></td><td>network, the internet</td></tr>
+    <tr><td><strong>estar conectado</strong></td><td>to be online</td></tr>
+    <tr><td><strong>el navegador</strong></td><td>browser</td></tr>
+    <tr><td><strong>descargar</strong></td><td>to download</td></tr>
+    <tr><td><strong>el enlace</strong></td><td>link</td></tr>
+    <tr><td><strong>la contraseña</strong></td><td>password</td></tr>
+</table>
+
+<h3>Social media</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>las redes sociales</strong></td><td>social media</td></tr>
+    <tr><td><strong>el perfil</strong></td><td>profile</td></tr>
+    <tr><td><strong>el usuario</strong></td><td>user</td></tr>
+    <tr><td><strong>compartir</strong></td><td>to share</td></tr>
+    <tr><td><strong>subir una foto</strong></td><td>to upload a photo</td></tr>
+    <tr><td><strong>el seguidor</strong></td><td>follower</td></tr>
+</table>
+
+<h3>Smartphones</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el móvil</strong></td><td>mobile phone (Spain)</td></tr>
+    <tr><td><strong>la pantalla</strong></td><td>screen</td></tr>
+    <tr><td><strong>el mensaje</strong></td><td>message</td></tr>
+    <tr><td><strong>la aplicación</strong></td><td>app</td></tr>
+    <tr><td><strong>estar enganchado a</strong></td><td>to be hooked on</td></tr>
+    <tr><td><strong>apagar</strong></td><td>to switch off</td></tr>
+</table>
+
+<h3>Dangers</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el ciberacoso</strong></td><td>cyberbullying</td></tr>
+    <tr><td><strong>el robo de identidad</strong></td><td>identity theft</td></tr>
+    <tr><td><strong>la estafa</strong></td><td>scam</td></tr>
+    <tr><td><strong>la privacidad</strong></td><td>privacy</td></tr>
+    <tr><td><strong>los bulos</strong></td><td>fake news, hoaxes</td></tr>
+    <tr><td><strong>la adicción</strong></td><td>addiction</td></tr>
+</table>
+
+<h3>Benefits</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el teletrabajo</strong></td><td>working from home</td></tr>
+    <tr><td><strong>la herramienta</strong></td><td>tool</td></tr>
+    <tr><td><strong>el acceso a</strong></td><td>access to</td></tr>
+    <tr><td><strong>mantenerse en contacto</strong></td><td>to keep in touch</td></tr>
+    <tr><td><strong>ahorrar tiempo</strong></td><td>to save time</td></tr>
+    <tr><td><strong>el conocimiento</strong></td><td>knowledge</td></tr>
+</table>
+
+<h3>Debate</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la brecha digital</strong></td><td>digital divide</td></tr>
+    <tr><td><strong>el derecho al olvido</strong></td><td>right to be forgotten</td></tr>
+    <tr><td><strong>prohibir</strong></td><td>to ban</td></tr>
+    <tr><td><strong>la libertad de expresión</strong></td><td>freedom of speech</td></tr>
+    <tr><td><strong>la inteligencia artificial</strong></td><td>artificial intelligence</td></tr>
+    <tr><td><strong>la desinformación</strong></td><td>disinformation</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/fa860e6fe24c.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Siempre estoy conectado.</td><td>I am always online.</td></tr>
+    <tr><td>Mi hermana está enganchada al móvil.</td><td>My sister is hooked on her phone.</td></tr>
+    <tr><td>Las redes sociales pueden ser peligrosas.</td><td>Social media can be dangerous.</td></tr>
+    <tr><td>Deberías cambiar tu contraseña.</td><td>You should change your password.</td></tr>
+    <tr><td>Compartimos demasiada información.</td><td>We share too much information.</td></tr>
+    <tr><td>Gracias a internet, me mantengo en contacto con mis primos.</td><td>Thanks to the internet, I keep in touch with my cousins.</td></tr>
+    <tr><td>El teletrabajo ahorra tiempo.</td><td>Working from home saves time.</td></tr>
+    <tr><td>Mucha gente se cree los bulos.</td><td>Many people believe fake news.</td></tr>
+    <tr><td>Subió una foto sin pedir permiso.</td><td>He uploaded a photo without asking for permission.</td></tr>
+    <tr><td>El pueblo no tiene una buena conexión.</td><td>The village has no good connection.</td></tr>
+    <tr><td>Los móviles están prohibidos en clase.</td><td>Mobile phones are banned in class.</td></tr>
+    <tr><td>Uso esta aplicación desde hace un año.</td><td>I have been using this app for a year.</td></tr>
+    <tr><td>No quiero que lean mis mensajes.</td><td>I don't want them to read my messages.</td></tr>
+    <tr><td>Es posible que la inteligencia artificial lo cambie todo.</td><td>It is possible that artificial intelligence will change everything.</td></tr>
+    <tr><td>Si apagara el móvil, dormiría mejor.</td><td>If I switched off my phone, I would sleep better.</td></tr>
+    <tr><td>Las personas mayores necesitan ayuda con la tecnología.</td><td>Older people need help with technology.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/56fe29806893.mp3"></audio></p>
+
+<div class="definition">
+    Internet ha transformado nuestra forma de trabajar, de comprar y hasta de enamorarnos. Gracias al móvil, podemos hablar con alguien que vive al otro lado del mundo como si estuviera en la misma habitación. Sin embargo, no todo son ventajas. Muchos jóvenes reconocen que miran la pantalla antes de levantarse y que se ponen nerviosos si se quedan sin batería. Los expertos aconsejan que las familias coman sin teléfonos. También sería útil que en los colegios se enseñara a distinguir entre una noticia y una mentira.
+</div>
+
+<p><strong>In English:</strong> The internet has transformed our way of working, of shopping and even of falling in love. Thanks to mobile phones, we can talk to someone who lives on the other side of the world as if they were in the same room. However, not everything is an advantage. Many young people admit that they look at the screen before getting up and that they get nervous if they run out of battery. Experts advise families to eat without phones. It would also be useful if schools taught how to tell the difference between a piece of news and a lie.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Podría usted vivir sin internet?</h3>
+
+<p><em>Could you live without the internet?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/85ee64430c8f.mp3"></audio></p>
+
+<div class="answer">
+    <p>Podría pasar unos días sin internet, pero vivir así siempre sería casi imposible. Lo necesito para estudiar, para hablar con mis amigos y hasta para comprar un billete de tren. Lo que sí intento hacer es apagar el móvil por la noche. Creo que hay que usar la red sin depender de ella.</p>
+</div>
+
+<h3>¿Son las redes sociales más peligrosas que útiles?</h3>
+
+<p><em>Are social networks more dangerous than useful?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/303f755c88d9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Depende del uso. Por un lado, facilitan el ciberacoso y difunden bulos. Por otro lado, permiten que las familias separadas por la emigración estén en contacto y que los movimientos sociales se organicen. No las prohibiría, pero me gustaría que las empresas protegieran mejor a los menores.</p>
+</div>
+
+<h3>¿Qué es más importante: la seguridad o la libertad en la red?</h3>
+
+<p><em>What matters more online: safety or freedom?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/ae9f27050297.mp3"></audio></p>
+
+<div class="answer">
+    <p>Es una pregunta difícil. Si los gobiernos controlan demasiado, desaparece la libertad de expresión, como ocurre en Cuba, donde a veces se corta el acceso durante las protestas. Pero tampoco es aceptable que se publiquen amenazas. Lo ideal sería una ley clara, aplicada por jueces y no por políticos.</p>
+</div>
+
+<h3>¿Cómo se puede reducir la brecha digital?</h3>
+
+<p><em>How can the digital divide be reduced?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/7b8ff683734e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Primero hay que llevar una buena conexión a los pueblos y a los barrios pobres. También es necesario que haya cursos gratuitos para las personas mayores. Por último, los bancos y las administraciones deberían mantener la atención en persona. Sin estas medidas, una parte de la población quedaría excluida.</p>
+</div>
+
+</div>
+</body>
+</html>

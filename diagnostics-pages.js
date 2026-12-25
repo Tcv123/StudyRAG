@@ -174,6 +174,8 @@
     'Media Studies_Eduqas|alevel': 'diagnostics/media-studies-eduqas-alevel-diagnostic.html',
     'French_AQA|alevel': 'diagnostics/french-aqa-alevel-diagnostic.html',
     'French_Edexcel|alevel': 'diagnostics/french-edexcel-alevel-diagnostic.html',
+    'Spanish_AQA|alevel': 'diagnostics/spanish-aqa-alevel-diagnostic.html',
+    'Spanish_Edexcel|alevel': 'diagnostics/spanish-edexcel-alevel-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

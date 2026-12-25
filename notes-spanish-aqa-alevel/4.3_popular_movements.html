@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.3 — Popular Movements</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.3 Popular Movements</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How ordinary people in the Spanish-speaking world try to change things: strikes and demonstrations, the power of trade unions, and some famous social movements.</p>
+
+<h2>1. Strikes and unions in Spain</h2>
+
+<p>Under Franco free unions and strikes were banned, yet the miners of Asturias stopped work in 1962 and won a pay rise. The Constitution of 1978 made both a right.</p>
+
+<ul>
+    <li>The two biggest unions are <strong>CCOO</strong> and <strong>UGT</strong>.</li>
+    <li><strong>14 December 1988</strong>: a general strike stopped the country. Even state television went off the air. The government dropped a plan for low-paid youth contracts.</li>
+    <li><strong>2012</strong>: two general strikes against cuts and easier dismissals. The law did not change at the time.</li>
+</ul>
+
+<div class="definition">
+    <strong>Los servicios mínimos</strong>: during a strike, part of the transport, health care and other key services must go on. Unions often say that the level is set too high.
+</div>
+
+<p>Fewer than one worker in five belongs to a union. But the unions still negotiate <em>los convenios</em>, which fix pay and hours for millions of people who are not members.</p>
+
+<p>New kinds of work bring new struggles. Delivery riders organised by phone, and a law of 2021 recognised them as employees.</p>
+
+<h2>2. Movements in Spain</h2>
+
+<ul>
+    <li><strong>El 15-M (2011).</strong> The <em>indignados</em> filled the squares to protest against banks, corruption and cuts.</li>
+    <li><strong>Las mareas.</strong> Waves of people in coloured T-shirts: green for schools, white for hospitals. In Madrid the white wave helped to stop a plan to privatise the running of several hospitals.</li>
+    <li><strong>La PAH.</strong> Founded in 2009, it stops evictions peacefully with the slogan <em>Sí se puede</em>. One of its leaders, <strong>Ada Colau</strong>, was mayor of Barcelona from 2015 to 2023.</li>
+    <li><strong>El 8-M (2018).</strong> The women's strike.</li>
+    <li><strong>Valencia (2024 to 2025).</strong> Monthly marches after the floods ended with the resignation of the regional president, Carlos Mazón.</li>
+</ul>
+
+<h2>3. Movements in Latin America</h2>
+
+<table>
+    <tr><th>Movement</th><th>Aim</th><th>Result</th></tr>
+    <tr><td>Madres de la Plaza de Mayo (Argentina, 1977)</td><td>To know what happened to their children</td><td>The crimes became known, and leaders were tried</td></tr>
+    <tr><td>Zapatistas (Mexico, 1994)</td><td>Land and rights for indigenous people</td><td>Villages in Chiapas that run themselves</td></tr>
+    <tr><td>Cochabamba (Bolivia, 2000)</td><td>Public water at a fair price</td><td>The contract with a foreign company was cancelled</td></tr>
+    <tr><td>Ni una menos (Argentina, 2015)</td><td>An end to violence against women</td><td>It spread over the region and changed the debate</td></tr>
+    <tr><td><em>El estallido social</em> (Chile, 2019)</td><td>Fair pensions, health, a new constitution</td><td>A vote for a new text, then two drafts rejected</td></tr>
+</table>
+
+<h2>4. What makes a protest work?</h2>
+
+<ol>
+    <li><strong>A clear aim.</strong> <em>Agua pública</em> is easier to win than <em>otro mundo</em>.</li>
+    <li><strong>Peaceful methods.</strong> Violence scares away supporters.</li>
+    <li><strong>Attention.</strong> The 1978 World Cup brought cameras to the Plaza de Mayo.</li>
+    <li><strong>Time.</strong> The Mothers marched for years before anyone was judged.</li>
+</ol>
+
+<div class="exam-tip">Do not only tell the story. Judge it: <em>Aunque no lograron todos sus objetivos, consiguieron que el tema entrara en la agenda política.</em></div>
+
+<h2>5. Building an argument</h2>
+
+<ul>
+    <li><em>Las protestas solo son eficaces cuando cuentan con el apoyo de la mayoría.</em></li>
+    <li><em>Por mucho que protesten, el Gobierno no siempre cede.</em></li>
+    <li><em>Si no hubiera sido por las Madres, muchos crímenes se habrían olvidado.</em></li>
+</ul>
+
+<h2>6. Key words</h2>
+
+<h3>Protest</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la protesta</strong></td><td>protest</td></tr>
+    <tr><td><strong>la manifestación</strong></td><td>demonstration</td></tr>
+    <tr><td><strong>la marcha</strong></td><td>march</td></tr>
+    <tr><td><strong>la pancarta</strong></td><td>banner</td></tr>
+    <tr><td><strong>el lema</strong></td><td>slogan</td></tr>
+    <tr><td><strong>el encierro</strong></td><td>sit-in</td></tr>
+</table>
+
+<h3>Strikes</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la huelga</strong></td><td>strike</td></tr>
+    <tr><td><strong>la huelga general</strong></td><td>general strike</td></tr>
+    <tr><td><strong>los servicios mínimos</strong></td><td>minimum service during a strike</td></tr>
+    <tr><td><strong>estar en huelga</strong></td><td>to be on strike</td></tr>
+    <tr><td><strong>el piquete</strong></td><td>picket line</td></tr>
+    <tr><td><strong>el despido</strong></td><td>dismissal</td></tr>
+</table>
+
+<h3>Unions</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el sindicato</strong></td><td>trade union</td></tr>
+    <tr><td><strong>el afiliado</strong></td><td>member</td></tr>
+    <tr><td><strong>negociar</strong></td><td>to negotiate</td></tr>
+    <tr><td><strong>la patronal</strong></td><td>employers' organisation</td></tr>
+    <tr><td><strong>el convenio</strong></td><td>pay and conditions agreement</td></tr>
+    <tr><td><strong>los recortes</strong></td><td>cuts</td></tr>
+</table>
+
+<h3>Results</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>conseguir</strong></td><td>to achieve</td></tr>
+    <tr><td><strong>fracasar</strong></td><td>to fail</td></tr>
+    <tr><td><strong>ceder</strong></td><td>to give way</td></tr>
+    <tr><td><strong>eficaz</strong></td><td>effective</td></tr>
+    <tr><td><strong>la reforma</strong></td><td>reform</td></tr>
+    <tr><td><strong>el cambio</strong></td><td>change</td></tr>
+</table>
+
+<h3>Social causes</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el desahucio</strong></td><td>eviction</td></tr>
+    <tr><td><strong>la vivienda</strong></td><td>housing</td></tr>
+    <tr><td><strong>la justicia</strong></td><td>justice</td></tr>
+    <tr><td><strong>la privatización</strong></td><td>privatisation</td></tr>
+    <tr><td><strong>los derechos humanos</strong></td><td>human rights</td></tr>
+    <tr><td><strong>la desigualdad</strong></td><td>inequality</td></tr>
+</table>
+
+<h3>Order</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la violencia</strong></td><td>violence</td></tr>
+    <tr><td><strong>pacífico</strong></td><td>peaceful</td></tr>
+    <tr><td><strong>la policía antidisturbios</strong></td><td>riot police</td></tr>
+    <tr><td><strong>el disturbio</strong></td><td>riot</td></tr>
+    <tr><td><strong>detener</strong></td><td>to arrest</td></tr>
+    <tr><td><strong>el apoyo popular</strong></td><td>public support</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/2d562b88002c.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Los trabajadores están en huelga.</td><td>The workers are on strike.</td></tr>
+    <tr><td>Miles de personas participaron en la manifestación.</td><td>Thousands of people took part in the demonstration.</td></tr>
+    <tr><td>Los sindicatos negociaron con el Gobierno.</td><td>The unions negotiated with the government.</td></tr>
+    <tr><td>La huelga fue un éxito.</td><td>The strike was a success.</td></tr>
+    <tr><td>Las madres marchaban todos los jueves.</td><td>The mothers marched every Thursday.</td></tr>
+    <tr><td>La policía detuvo a diez personas.</td><td>The police arrested ten people.</td></tr>
+    <tr><td>Protestaron contra los recortes.</td><td>They protested against the cuts.</td></tr>
+    <tr><td>El Gobierno tuvo que ceder.</td><td>The government had to give way.</td></tr>
+    <tr><td>Muchas familias perdieron su casa.</td><td>Many families lost their homes.</td></tr>
+    <tr><td>Fue una protesta pacífica.</td><td>It was a peaceful protest.</td></tr>
+    <tr><td>Las huelgas afectan a todos.</td><td>Strikes affect everybody.</td></tr>
+    <tr><td>Sin apoyo popular, un movimiento fracasa.</td><td>Without public support, a movement fails.</td></tr>
+    <tr><td>Dudo que la violencia sea útil.</td><td>I doubt that violence is useful.</td></tr>
+    <tr><td>Quieren que cambie la ley.</td><td>They want the law to change.</td></tr>
+    <tr><td>Si nadie protestara, nada cambiaría.</td><td>If nobody protested, nothing would change.</td></tr>
+    <tr><td>Las redes sociales ayudan a organizar marchas.</td><td>Social media helps to organise marches.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/5c7b78bc10ae.mp3"></audio></p>
+
+<div class="definition">
+    Cuando una persona protesta sola, se la puede ignorar; cuando lo hacen cien mil, los políticos encienden la televisión. Eso explica por qué los gobiernos autoritarios temen tanto las plazas llenas. Sin embargo, salir a la calle no garantiza la victoria. Algunos movimientos desaparecen en cuanto llega el invierno, mientras que otros se transforman en partidos o en asociaciones. Los expertos señalan tres condiciones para que una protesta sea eficaz: un objetivo claro, el apoyo de la mayoría y mucha paciencia. La violencia, en cambio, suele dar argumentos al adversario.
+</div>
+
+<p><strong>In English:</strong> When one person protests alone, they can be ignored; when a hundred thousand do so, politicians turn on the television. That explains why authoritarian governments are so afraid of full squares. However, taking to the streets does not guarantee victory. Some movements disappear as soon as winter arrives, while others turn into parties or associations. Experts point to three conditions for a protest to be effective: a clear aim, the support of the majority and a lot of patience. Violence, on the other hand, usually gives arguments to the opponent.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Son las huelgas la mejor forma de protestar?</h3>
+
+<p><em>Are strikes the best way of protesting?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/829daff7b19c.mp3"></audio></p>
+
+<div class="answer">
+    <p>Son una forma muy fuerte de presión, porque las empresas pierden dinero. Sin embargo, también perjudican a personas que no tienen la culpa, por ejemplo, a los pacientes. Creo que deberían ser el último recurso, después de negociar. En cualquier caso, muchos derechos que hoy nos parecen normales se ganaron gracias a ellas.</p>
+</div>
+
+<h3>¿Por qué son tan admiradas las Madres de la Plaza de Mayo?</h3>
+
+<p><em>Why are the Mothers of the Plaza de Mayo so admired?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/1b40144d6e27.mp3"></audio></p>
+
+<div class="answer">
+    <p>Porque se enfrentaron sin armas a una dictadura que hacía desaparecer a la gente. Eran amas de casa, sin experiencia política, y varias de ellas perdieron la vida. Además, no se rindieron nunca. Su pañuelo blanco se ha convertido en un símbolo mundial de los derechos humanos.</p>
+</div>
+
+<h3>¿Está justificada alguna vez la violencia en una protesta?</h3>
+
+<p><em>Is violence ever justified in a protest?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/6b4b107487bf.mp3"></audio></p>
+
+<div class="answer">
+    <p>En una democracia, no lo creo, porque existen otros medios, como el voto y los tribunales. Bajo una dictadura la pregunta es más complicada. De todos modos, los ejemplos hispanos que más admiro, como las Madres o la PAH, fueron pacíficos. La violencia suele quitar apoyo popular y justifica la represión.</p>
+</div>
+
+<h3>¿Qué papel tienen las redes sociales en los movimientos populares?</h3>
+
+<p><em>What part does social media play in popular movements?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/aa1c7479b6d6.mp3"></audio></p>
+
+<div class="answer">
+    <p>Son esenciales. «Ni una menos» comenzó con un mensaje de una periodista en internet, y pocas semanas después había cientos de miles de personas en la calle. También permiten mostrar abusos de la policía. El peligro es que algunos creen que basta con poner un «me gusta». Un movimiento necesita gente real y una organización.</p>
+</div>
+
+</div>
+</body>
+</html>

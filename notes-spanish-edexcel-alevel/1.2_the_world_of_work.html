@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.2 — The World of Work</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 The World of Work</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Working life in Spain: jobs and contracts, attitudes and hours, chances for young people, and equality between men and women at work.</p>
+
+<h2>1. The Spanish job market</h2>
+
+<table>
+    <tr><th>Period</th><th>What happened</th></tr>
+    <tr><td>Until 2008</td><td>A building boom. Many young people left school early for well-paid jobs on sites</td></tr>
+    <tr><td>2008 to 2013</td><td>The crisis. One worker in four, and more than half of the young, were out of work</td></tr>
+    <tr><td>Since 2014</td><td>Slow recovery, with many short contracts</td></tr>
+    <tr><td>Since 2022</td><td>More permanent contracts and a record number of people in work</td></tr>
+</table>
+
+<p>Unemployment is still among the highest in the EU. The main reasons are:</p>
+
+<ul>
+    <li><strong>El turismo</strong> and farming need many people for only part of the year.</li>
+    <li><strong>La formación.</strong> Some workers have few qualifications, while many graduates have more than their job needs.</li>
+    <li><strong>Las diferencias regionales.</strong> The rate is much higher in Andalusia than in the Basque Country.</li>
+</ul>
+
+<h2>2. Contracts and pay</h2>
+
+<p>The reform agreed at the end of 2021 by the government, the unions and the employers made <em>el contrato indefinido</em> the normal kind. Seasonal workers now often have a contract called <em>fijo discontinuo</em>: they work part of the year, but the firm must call them back.</p>
+
+<p>The minimum wage has risen by more than 60% since 2018. Critics feared job losses, but employment has gone on rising. The real problem for many people is that rents have gone up even faster than pay.</p>
+
+<div class="definition">
+    <strong>Un funcionario</strong> is a public employee with a job for life. To become one you must pass competitive exams, <em>las oposiciones</em>, which can take years to prepare for.
+</div>
+
+<h2>3. Hours and attitudes</h2>
+
+<p>The traditional day has a long lunch break (<em>jornada partida</em>) and ends at seven or eight. Few people have time to go home for a <em>siesta</em>. In 1940 Franco moved the clocks to match Germany's, and they have stayed there. More firms now offer <em>la jornada continua</em>, for example from eight to three.</p>
+
+<p>Good work, for most Spaniards, means security and time for family and friends. Younger workers add flexible hours and the right not to answer messages in the evening.</p>
+
+<div class="exam-tip">Avoid the cliché of the lazy Spaniard. Contrast it with the facts: <em>Se cree que los españoles trabajan poco; en realidad, pasan más horas en el trabajo que los alemanes.</em></div>
+
+<h2>4. Young people</h2>
+
+<ul>
+    <li><strong>El paro juvenil</strong> is far lower than in 2013, but around a quarter of the under-25s who look for work still cannot find it.</li>
+    <li><strong>Las prácticas</strong> are often badly paid. A <em>becario</em> may do the work of an ordinary employee.</li>
+    <li><strong>La fuga de cerebros</strong>: nurses, scientists and engineers have gone to Germany, the United Kingdom or Denmark.</li>
+    <li><strong>La formación profesional</strong> leads to work because firms lack technicians.</li>
+</ul>
+
+<h2>5. Women at work</h2>
+
+<ul>
+    <li>More women than men finish university, but few study computing or engineering.</li>
+    <li><em>La brecha salarial</em> is mostly due to part-time work and breaks for childcare.</li>
+    <li><em>El techo de cristal</em>: few large firms are run by a woman.</li>
+    <li>Since 2021 fathers and mothers have had the same leave, and one cannot give it to the other.</li>
+</ul>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Aunque ha bajado el paro, los sueldos siguen siendo bajos.</em></li>
+    <li><em>Hace falta que las empresas inviertan en la formación.</em></li>
+    <li><em>Buscan a alguien que tenga experiencia, pero nadie se la da.</em></li>
+    <li><em>Si los horarios fueran más cortos, sería más fácil conciliar.</em></li>
+</ul>
+
+<h2>7. Key words</h2>
+
+<h3>Jobs</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el puesto de trabajo</strong></td><td>job, post</td></tr>
+    <tr><td><strong>el empleado</strong></td><td>employee</td></tr>
+    <tr><td><strong>la empresa</strong></td><td>company</td></tr>
+    <tr><td><strong>el sueldo</strong></td><td>salary</td></tr>
+    <tr><td><strong>el autónomo</strong></td><td>self-employed person</td></tr>
+    <tr><td><strong>la jornada laboral</strong></td><td>working day</td></tr>
+</table>
+
+<h3>Contracts</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el contrato indefinido</strong></td><td>permanent contract</td></tr>
+    <tr><td><strong>el contrato temporal</strong></td><td>temporary contract</td></tr>
+    <tr><td><strong>el salario mínimo</strong></td><td>minimum wage</td></tr>
+    <tr><td><strong>a tiempo parcial</strong></td><td>part-time</td></tr>
+    <tr><td><strong>las horas extra</strong></td><td>overtime</td></tr>
+    <tr><td><strong>el despido</strong></td><td>dismissal</td></tr>
+</table>
+
+<h3>Out of work</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el paro</strong></td><td>unemployment</td></tr>
+    <tr><td><strong>el desempleado</strong></td><td>unemployed person</td></tr>
+    <tr><td><strong>la crisis económica</strong></td><td>economic crisis</td></tr>
+    <tr><td><strong>solicitar</strong></td><td>to apply for</td></tr>
+    <tr><td><strong>la entrevista</strong></td><td>interview</td></tr>
+    <tr><td><strong>sin experiencia</strong></td><td>without experience</td></tr>
+</table>
+
+<h3>Young workers</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>las prácticas</strong></td><td>work placement</td></tr>
+    <tr><td><strong>el becario</strong></td><td>intern</td></tr>
+    <tr><td><strong>la formación profesional</strong></td><td>vocational training</td></tr>
+    <tr><td><strong>la fuga de cerebros</strong></td><td>brain drain</td></tr>
+    <tr><td><strong>mal pagado</strong></td><td>badly paid</td></tr>
+    <tr><td><strong>la carrera</strong></td><td>degree course, career</td></tr>
+</table>
+
+<h3>Equality</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la brecha salarial</strong></td><td>pay gap</td></tr>
+    <tr><td><strong>el techo de cristal</strong></td><td>glass ceiling</td></tr>
+    <tr><td><strong>la conciliación</strong></td><td>balancing work and family</td></tr>
+    <tr><td><strong>el permiso de paternidad</strong></td><td>paternity leave</td></tr>
+    <tr><td><strong>el acoso laboral</strong></td><td>harassment at work</td></tr>
+    <tr><td><strong>ascender</strong></td><td>to be promoted</td></tr>
+</table>
+
+<h3>Working life</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la siesta</strong></td><td>afternoon nap</td></tr>
+    <tr><td><strong>la jornada partida</strong></td><td>split shift with a long lunch</td></tr>
+    <tr><td><strong>el teletrabajo</strong></td><td>working from home</td></tr>
+    <tr><td><strong>el ambiente laboral</strong></td><td>atmosphere at work</td></tr>
+    <tr><td><strong>jubilarse</strong></td><td>to retire</td></tr>
+    <tr><td><strong>el sindicato</strong></td><td>trade union</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/a4507f221abd.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Está buscando trabajo.</td><td>She is looking for a job.</td></tr>
+    <tr><td>Lo despidieron el mes pasado.</td><td>He was dismissed last month.</td></tr>
+    <tr><td>Tengo un contrato temporal.</td><td>I have a temporary contract.</td></tr>
+    <tr><td>El paro ha bajado.</td><td>Unemployment has fallen.</td></tr>
+    <tr><td>Ganan el salario mínimo.</td><td>They earn the minimum wage.</td></tr>
+    <tr><td>Muchos empleos dependen del turismo.</td><td>Many jobs depend on tourism.</td></tr>
+    <tr><td>Los españoles salen tarde del trabajo.</td><td>Spaniards finish work late.</td></tr>
+    <tr><td>Me gustaría trabajar desde casa.</td><td>I would like to work from home.</td></tr>
+    <tr><td>Las mujeres ganan menos que los hombres.</td><td>Women earn less than men.</td></tr>
+    <tr><td>Se necesita experiencia para conseguir este puesto.</td><td>You need experience to get this job.</td></tr>
+    <tr><td>Mi tío es autónomo.</td><td>My uncle is self-employed.</td></tr>
+    <tr><td>Se jubiló a los sesenta y cinco años.</td><td>He retired at sixty-five.</td></tr>
+    <tr><td>Quieren que trabaje los domingos.</td><td>They want me to work on Sundays.</td></tr>
+    <tr><td>Espero que me ofrezcan un contrato indefinido.</td><td>I hope that they will offer me a permanent contract.</td></tr>
+    <tr><td>Si hablara alemán, trabajaría en Berlín.</td><td>If I spoke German, I would work in Berlin.</td></tr>
+    <tr><td>Es difícil conciliar el trabajo y la familia.</td><td>It is difficult to balance work and family.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/1759f752d56a.mp3"></audio></p>
+
+<div class="definition">
+    Para mis abuelos, un buen trabajo era para toda la vida. Entraban en la fábrica a los catorce años y salían el día de la jubilación con un reloj de regalo. Mi generación ha tenido que acostumbrarse a otra cosa. Cambiamos de empresa cada poco tiempo, unas veces porque queremos y otras porque no nos renuevan el contrato. También pedimos cosas que ellos no se habrían atrevido a pedir, como trabajar desde casa o no contestar correos por la noche. No es que seamos más vagos, como dicen algunos. Simplemente, hemos comprendido que vivir no consiste solo en trabajar.
+</div>
+
+<p><strong>In English:</strong> For my grandparents, a good job was for life. They started at the factory at the age of fourteen and left on the day of their retirement with a watch as a present. My generation has had to get used to something else. We change company every so often, sometimes because we want to and other times because our contract is not renewed. We also ask for things that they would not have dared to ask for, such as working from home or not answering emails at night. It is not that we are lazier, as some people say. We have simply understood that living is not just about working.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Se vive para trabajar o se trabaja para vivir en España?</h3>
+
+<p><em>Do people in Spain live to work or work to live?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/7055b6fb2085.mp3"></audio></p>
+
+<div class="answer">
+    <p>Los turistas creen que los españoles trabajan poco, pero en realidad pasan muchas horas en la oficina. Lo que ocurre es que valoran mucho el tiempo libre, la familia y la vida en la calle. Yo diría que trabajan para vivir, aunque los horarios largos no siempre se lo permiten.</p>
+</div>
+
+<h3>¿Qué consejo daría a un joven español que busca trabajo?</h3>
+
+<p><em>What advice would you give to a young Spaniard looking for work?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/9df94bc7dae2.mp3"></audio></p>
+
+<div class="answer">
+    <p>Le aconsejaría que aprendiera idiomas y que no pensara solo en la universidad. La formación profesional da buenos resultados, porque faltan electricistas e informáticos. También le diría que hiciera prácticas, siempre que fueran pagadas. Y si tiene que irse un tiempo al extranjero, que lo vea como una oportunidad.</p>
+</div>
+
+<h3>¿Es bueno o malo el teletrabajo?</h3>
+
+<p><em>Is working from home good or bad?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/33b372f22399.mp3"></audio></p>
+
+<div class="answer">
+    <p>Tiene muchas ventajas: se ahorra tiempo, se contamina menos y es posible vivir en un pueblo. Sin embargo, algunas personas se sienten solas y no saben desconectar. En España existe el derecho a no contestar mensajes fuera del horario. Me parece ideal combinar unos días en casa y otros en la oficina.</p>
+</div>
+
+<h3>¿Habría que cambiar los horarios españoles?</h3>
+
+<p><em>Should Spanish working hours be changed?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/b24d2a89d51a.mp3"></audio></p>
+
+<div class="answer">
+    <p>Creo que sería positivo. Si la gente saliera a las cinco o a las seis, pasaría más tiempo con sus hijos y dormiría mejor. Algunas empresas ya lo han hecho con éxito. De todas formas, no es fácil, porque también tendrían que cambiar las tiendas, los colegios y hasta los programas de televisión.</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,159 @@
+# The world of work
+## vocab
+> Jobs
+der Arbeitgeber | employer
+der Arbeitnehmer | employee
+die Stelle | job, position
+der Beruf | profession, occupation
+der Mittelstand | small and medium-sized firms
+die Branche | industry, sector
+> Conditions
+das Gehalt | salary
+der Mindestlohn | minimum wage
+der Tarifvertrag | collective pay agreement
+die Überstunden | overtime
+der Urlaub | holiday, leave
+unbefristet | permanent (of a contract)
+> Workers' rights
+die Gewerkschaft | trade union
+der Betriebsrat | works council
+der Streik | strike
+kündigen | to give notice, to dismiss
+der Kündigungsschutz | protection against dismissal
+die Mitbestimmung | right of workers to have a say
+> Change
+die künstliche Intelligenz | artificial intelligence
+ersetzen | to replace
+die Gleitzeit | flexible working hours
+die Teilzeit | part-time work
+der Fachkräftemangel | shortage of skilled workers
+sich weiterbilden | to do further training
+> Life and work
+vereinbaren | to combine, to reconcile
+der Feierabend | end of the working day
+die Belastung | strain
+kündigungsbereit | ready to leave one's job
+der Ruhestand | retirement
+ausgebrannt | burnt out
+> Economy
+die Wirtschaft | economy
+die Arbeitslosigkeit | unemployment
+der Wettbewerb | competition
+herstellen | to manufacture
+die Fabrik | factory
+der Umsatz | turnover
+## know
+What is the statutory minimum wage in Germany since January 2026? | 13.90 euros an hour | 9.50 euros an hour | 18.20 euros an hour | 11.10 euros an hour
+What is the “Mittelstand”? | Small and medium-sized firms, many run by families | The middle floor of a large factory building | A trade union for office workers and teachers | The time between two jobs without an income
+Which union represents workers in the metal and car industries? | IG Metall | ver.di | GEW | Marburger Bund
+What is the job of a “Betriebsrat”? | To represent the staff of a firm to the management | To choose the suppliers from whom a firm buys goods | To check the accounts of a firm for the tax office | To design the advertising for a firm's new products
+How large was the gender pay gap in Germany in 2026, unadjusted? | About 16 per cent | About 3 per cent | About 40 per cent | About 28 per cent
+What share of employees worked from home at least partly in 2026? | About a quarter | About three quarters | About a twentieth | About half
+At what age will people born after 1963 normally be able to retire on a full pension? | 67 | 60 | 72 | 63
+What does the word “Feierabend” refer to? | The time after work | A party for the whole firm | A public holiday in the autumn | The last day of a contract
+Where is Volkswagen based? | In Wolfsburg | In Stuttgart | In Munich | In Leipzig
+What is the legal minimum holiday for someone who works five days a week? | 20 days | 10 days | 30 days | 40 days
+## know2
+Why has Germany so few strikes compared with France? | Unions and employers usually settle things in negotiations and contracts | Unions and employers are both run by the government and may not disagree | Unions were banned after the war and have never been allowed to return | Unions only have members in very small companies with fewer than ten staff
+Why is the car industry in such difficulty? | It turned late to electric cars and faces strong competition from China | It turned too early to electric cars and can no longer sell any in Europe | It has too many orders and cannot find enough space for new factories | It has lost its workers, who now prefer to build aeroplanes in Hamburg
+Why do shortages and unemployment exist side by side? | The unemployed often lack the training, or live in the wrong region | The unemployed are not allowed to apply for jobs advertised by firms | The firms only take people who already have a second job elsewhere | The firms would rather close down than employ people over the age of thirty
+Why do so many mothers in the West of Germany work part-time? | Childcare places are short and traditions strong | The law forbids them to work more than four hours | Part-time work is much better paid than full-time work | Most of their employers close early in the afternoon
+## L1
+Guten Tag, mein Name ist Renate Voss, ich habe eine kleine Firma im Schwarzwald, wir machen Schrauben. Ganz besondere Schrauben. In jedem zweiten Flugzeug, in dem Sie sitzen, steckt eine von uns. Kennen tut uns niemand, das ist typisch Mittelstand. Fünfundachtzig Leute, vierte Generation. Seit zwei Jahren machen wir die Viertagewoche. Mein Vater hat getobt: „Zu meiner Zeit hat man samstags gearbeitet!“ Aber wissen Sie, ich habe achtzehn Monate lang keinen einzigen Lehrling gefunden. Dann stand in der Anzeige: „Freitag frei“, und ich bekam vierundsechzig Bewerbungen. Wir schaffen dieselbe Menge, weil niemand mehr eine Stunde über Fußball redet. Das vermisse ich allerdings ein bisschen. Und mein Vater? Der ist achtundsiebzig und steht noch jeden Freitag in der leeren Halle. Er putzt die Maschinen und sagt, endlich habe er seine Ruhe.
+? Was ist typisch für Firmen wie die von Frau Voss? | Sie sind wichtig, aber unbekannt. | Sie sind berühmt, aber unwichtig. | Sie bauen eigene Flugzeuge. | Sie arbeiten nur für den Schwarzwald.
+? Warum hat sie die Viertagewoche eingeführt? | Sie brauchte dringend Nachwuchs. | Ihr Vater hatte es vorgeschlagen. | Sie wollte weniger produzieren. | Die Maschinen waren zu alt.
+? Welche Wirkung hatte die Änderung auf die Produktion? | Sie blieb gleich. | Sie wurde halbiert. | Sie verdoppelte sich. | Sie wurde ins Ausland verlegt.
+? Was erfährt man über den Vater? | Er kommt auch heute noch in die Firma. | Er hat die Firma im Streit verlassen. | Er arbeitet samstags mit den Lehrlingen. | Er interessiert sich nur für Fußball.
+* Was stellt die Firma her? | Schrauben
+* Wie viele Leute arbeiten dort? | fünfundachtzig
+* Wie lange fand sie keinen Lehrling? | achtzehn Monate
+* Wie viele Bewerbungen kamen danach? | vierundsechzig
+* An welchem Tag ist frei? | am Freitag
+## L2
+In Wolfsburg ist sogar die Currywurst ein Autoteil. Sie wird bei Volkswagen selbst hergestellt und hat eine eigene Teilenummer. Jahrelang verkaufte der Konzern mehr Würste als Autos. Doch das Lachen ist vielen vergangen. Kurz vor Weihnachten zweitausendvierundzwanzig einigten sich Unternehmen und Gewerkschaft nach siebzig Stunden Verhandlung: Bis zweitausenddreißig fallen mehr als fünfunddreißigtausend Stellen weg, dafür wird niemand entlassen. Murat Kaya, seit einunddreißig Jahren am Band, hat Glück gehabt und bleibt. Sein Sohn hat sich trotzdem gegen das Werk entschieden, obwohl der Großvater und der Vater dort gearbeitet haben. Er lernt lieber Wärmepumpen einbauen. „Früher hat man in Wolfsburg gesagt: Wenn VW hustet, hat die Stadt Grippe“, erzählt Kaya. „Mein Sohn hat sich eben impfen lassen.“
+? Was ist an der Currywurst ungewöhnlich? | Sie gilt offiziell als Teil der Produktion. | Sie wird nur in Autos gegessen. | Sie ist teurer als ein Auto. | Sie wurde zu Weihnachten verschenkt.
+? Worauf einigten sich Unternehmen und Gewerkschaft? | Es gibt weniger Stellen, aber keine Entlassungen. | Alle Mitarbeiter bekommen sofort mehr Geld. | Das Werk in Wolfsburg wird bald geschlossen. | Die Arbeitszeit wird für alle verlängert.
+? Warum geht der Sohn nicht zu VW? | Er sucht einen Beruf mit mehr Sicherheit. | Er hat sich mit seinem Vater gestritten. | Er wurde dort nicht genommen. | Er möchte Koch werden.
+? Was meint Herr Kaya mit „impfen lassen“? | Der Sohn hat sich vor der Krise geschützt. | Der Sohn war früher oft krank. | Der Sohn arbeitet in einem Krankenhaus. | Der Sohn hat Angst vor der Grippe.
+* Wie lange wurde verhandelt? | siebzig Stunden
+* Wie viele Stellen fallen weg? | mehr als fünfunddreißigtausend
+* Seit wann arbeitet Herr Kaya am Band? | seit einunddreißig Jahren
+* Wer hat auch bei VW gearbeitet? | der Großvater
+* Was lernt der Sohn einzubauen? | Wärmepumpen
+## R1
+Die Kündigung kam an einem Dienstag, per Videokonferenz, und sie dauerte vier Minuten. Elf Jahre lang hatte Simone Falter für einen Verlag in München Gebrauchsanweisungen aus dem Englischen übersetzt. Jetzt erledigt das eine künstliche Intelligenz. Falter, 52, bekam das Angebot, die Texte der Maschine zu korrigieren, für ein Drittel des Honorars. „Das ist, als würde man den Koch entlassen und ihn bitten, die Tiefkühlpizza zu probieren“, sagt sie. Sie lehnte ab. Volkswirte streiten darüber, wie viele Arbeitsplätze die neue Technik kosten wird; in Deutschland, wo allein aus Altersgründen in den nächsten Jahren Millionen Menschen aufhören, könnte sie auch Lücken füllen. Pflegekräfte etwa verbringen ungefähr ein Viertel ihrer Zeit mit Schreiben, das ihnen ein Programm abnehmen könnte. Doch solche Rechnungen trösten niemanden, der gerade seinen Schreibtisch leer räumt. Falter übersetzt inzwischen vor Gericht, wo ein Mensch haften muss, wenn ein Wort falsch ist. Neulich hat der alte Verlag angerufen. In der Anleitung für einen Rasenmäher hatte die Maschine empfohlen, „das Kind vor jedem Gebrauch zu schärfen“. Gemeint war die Klinge.
+? Warum lehnte Falter das Angebot ab? | Sie empfand es als Beleidigung. | Sie hatte schon eine neue Stelle. | Sie konnte die Texte nicht lesen. | Sie wollte in Rente gehen.
+? Welchen Vorteil könnte KI in Deutschland haben? | Sie könnte fehlende Arbeitskräfte ersetzen. | Sie könnte die Löhne deutlich erhöhen. | Sie könnte Menschen jünger machen. | Sie könnte Gerichte überflüssig machen.
+? Warum braucht man vor Gericht menschliche Übersetzer? | Jemand muss die Verantwortung tragen. | Maschinen sind dort viel zu teuer. | Richter sprechen kein Englisch. | Programme arbeiten dort zu langsam.
+? Was zeigt das Beispiel mit dem Rasenmäher? | Die Maschine macht gefährliche Fehler. | Der Verlag druckt lustige Bücher. | Kinder sollten im Garten helfen. | Die Übersetzerin hatte nicht aufgepasst.
+* Wie lange dauerte die Videokonferenz? | vier Minuten
+* Was hatte Falter übersetzt? | Gebrauchsanweisungen
+* Wie viel Honorar bot man ihr an? | ein Drittel
+* Womit verbringen Pflegekräfte viel Zeit? | mit Schreiben
+* Wo arbeitet Falter jetzt? | vor Gericht
+## R2
+„Mahlzeit!“, ruft man sich um zwölf in deutschen Fluren zu, und spätestens um 17 Uhr „Schönen Feierabend!“. Kaum ein Wort lässt sich schlechter übersetzen. Der Feierabend ist mehr als das Ende der Arbeit, er ist ein kleines Heiligtum. Im europäischen Vergleich arbeiten die Deutschen wenige Stunden im Jahr, was Politiker neuerdings gern beklagen. Bundeskanzler Merz meinte, mit Viertagewoche und Work-Life-Balance werde man den Wohlstand nicht erhalten. Statistiker widersprechen nicht, ergänzen aber eine Zahl: Noch nie waren so viele Menschen erwerbstätig wie in den letzten Jahren. Der Durchschnitt sinkt vor allem, weil beinahe jede zweite Frau in Teilzeit arbeitet, häufig unfreiwillig. Die Kölnerin Dilek Aydin würde gern vierzig Stunden als Ingenieurin arbeiten. Ihre Kita schließt um 14.30 Uhr, und wegen Personalmangels blieb sie im letzten Jahr an 27 Tagen ganz zu. „Ich bin nicht faul“, sagt sie. „Ich arbeite nur in einer Firma, die nicht zahlt.“ Damit meint sie ihre Familie. Ihr Mann hat inzwischen auf dreißig Stunden reduziert. Seine Kollegen fragten besorgt, ob er krank sei.
+? Was sagt der Text über den Feierabend? | Er ist den Deutschen sehr wichtig. | Er beginnt überall erst um 18 Uhr. | Er wurde von Merz abgeschafft. | Er bedeutet dasselbe wie „Mahlzeit“.
+? Welchen Vorwurf machen manche Politiker? | Die Deutschen arbeiten zu wenig. | Die Deutschen gehen zu spät in Rente. | Es arbeiten zu viele Frauen. | Die Löhne sind viel zu niedrig.
+? Warum arbeitet Dilek Aydin nicht Vollzeit? | Es fehlt an Kinderbetreuung. | Ihre Firma hat keine Aufträge. | Sie möchte mehr Freizeit haben. | Ihr Mann hat es ihr verboten.
+? Was zeigt die Reaktion der Kollegen ihres Mannes? | Teilzeit gilt bei Männern noch als ungewöhnlich. | Der Mann hatte ein gesundheitliches Problem. | Die Kollegen wollten auch weniger arbeiten. | Der Chef war mit der Entscheidung zufrieden.
+* Was ruft man um zwölf Uhr? | „Mahlzeit!“
+* Welcher Anteil der Frauen arbeitet in Teilzeit? | beinahe jede zweite
+* Was ist Dilek Aydin von Beruf? | Ingenieurin
+* An wie vielen Tagen blieb die Kita zu? | an 27 Tagen
+* Wie viele Stunden arbeitet ihr Mann jetzt? | dreißig
+## sum
+wie die Übersetzerin ihre Arbeit verlor; welche Vor- und Nachteile KI hat; was sie jetzt macht | man entließ sie in einem kurzen Videogespräch; ein Programm übersetzt nun die Texte; sie sollte es für wenig Geld verbessern; Technik könnte helfen, wenn viele in Rente gehen; Pflegerinnen hätten mehr Zeit; Betroffenen hilft das wenig; vor Gericht braucht man noch Menschen; die Maschine machte einen peinlichen Fehler
+was Politiker an der Arbeitszeit kritisieren; was die Statistik zeigt; welches Problem Familien haben | sie meinen, die Deutschen arbeiten zu wenig; so könne das Land nicht reich bleiben; es haben aber mehr Menschen Arbeit als früher; viele Frauen arbeiten nicht Vollzeit; oft fehlt ein Platz oder Personal in der Kita; eine Ingenieurin muss deshalb weniger arbeiten; ihr Mann hat ebenfalls Stunden reduziert
+## red
+Which is the best German for “it is hard to combine family and career”? | Es ist schwer, Familie und Beruf zu vereinbaren. | Es ist schwer, Familie und Beruf vereinbaren. | Es ist schwer zu vereinbaren Familie mit Beruf sein. | Es ist hart, dass Familie und Beruf zu vereinbaren.
+Which is the best German for “he was dismissed without warning”? | Ihm wurde ohne Vorwarnung gekündigt. | Er wurde ohne Vorwarnung gekündet. | Er hat ohne Vorwarnung gekündigt worden. | Ihn wurde ohne Vorwarnung gekündigt.
+Which is the best German for “many tasks will be taken over by machines”? | Viele Aufgaben werden von Maschinen übernommen werden. | Viele Aufgaben werden von Maschinen übernehmen werden. | Viele Aufgaben wollen von Maschinen übernommen sein. | Viele Aufgaben werden bei Maschinen übergenommen.
+Which is the best German for “the more she earns, the less time she has”? | Je mehr sie verdient, desto weniger Zeit hat sie. | Je mehr sie verdient, desto weniger sie Zeit hat. | Desto mehr sie verdient, je weniger Zeit hat sie. | Je mehr verdient sie, desto hat sie weniger Zeit.
+Which is the best German for “she has been working here for ten years”? | Sie arbeitet seit zehn Jahren hier. | Sie hat für zehn Jahre hier gearbeitet. | Sie arbeitet hier für zehn Jahren. | Sie ist seit zehn Jahre hier arbeitend.
+Which statement about working hours is the most balanced? | The average is low, partly because many women work part-time | The average is low because most Germans refuse to have a job | The average is high because nobody in Germany takes any leave | The average is high because all the shops are open on Sundays
+What does the VW agreement show about German industrial relations? | Both sides accept painful compromises to avoid open conflict | Both sides prefer long strikes to any kind of agreement | Employers alone decide, and the unions are then informed | Unions alone decide, and the employers have to agree
+What is Simone Falter's comparison with the cook about? | Being asked to approve poor work that replaces your own | Being asked to work in a restaurant after losing a job | Being asked to teach a machine how to prepare meals | Being asked to pay for a product that nobody needs
+Why is a four-day week not possible everywhere? | Hospitals and care homes need staff on every day | Factories are forbidden by law to close on Fridays | Employees have voted against it in every survey | Machines have to be cleaned by the owner's father
+What does Dilek Aydin mean by “a firm that doesn't pay”? | Care work at home is work, but unpaid | Her employer has not paid her for months | Her husband refuses to share his income | The day-care centre ought to pay parents
+## in
+Bei der Müllabfuhr in Kassel gibt es eine Regel: Wer im Schnee gestürzt ist, bekommt von den Kollegen einen Schlitten geschenkt. Herr Wenzel besitzt drei. Um halb vier steht er auf, um acht hat er dreihundert Tonnen bewegt, und um zwei sitzt er mit seiner Enkelin auf dem Spielplatz. „Akademiker werden mich nie beneiden“, sagt er, „außer im Juli, wenn ich schon im Freibad liege.“ Würde seine Truppe eine Woche lang streiken, wüsste jeder, wie wichtig sie ist. ~~ The refuse collectors in Kassel have a rule: anyone who has fallen over in the snow is given a sledge by their colleagues. Mr Wenzel owns three. At half past three he gets up, by eight he has moved three hundred bins, and at two he is sitting in the playground with his granddaughter. “People with degrees will never envy me,” he says, “except in July, when I'm already lying at the open-air pool.” If his team went on strike for a week, everyone would know how important they are.
+## out
+My cousin wanted to become a teacher, but she was not happy at university. After two years she gave up her studies and started an apprenticeship as a baker. Her parents were worried because bakers have to get up at two in the morning. Today she has her own shop with six employees. She closes at noon and is never at home late. Last week a former professor came in and bought a loaf. He asked her whether she needed help on Saturdays. ~~ Meine Cousine wollte Lehrerin werden, aber sie war an der Universität nicht glücklich. Nach zwei Jahren brach sie ihr Studium ab und begann eine Ausbildung zur Bäckerin. Ihre Eltern machten sich Sorgen, weil Bäcker um zwei Uhr morgens aufstehen müssen. Heute hat sie ihren eigenen Laden mit sechs Angestellten. Sie schließt mittags und ist nie spät zu Hause. Letzte Woche kam ein ehemaliger Professor herein und kaufte ein Brot. Er fragte sie, ob sie samstags Hilfe brauche.
+A quarter of German employees now work from home at least one day a week. Most of them do not want to give this up, because they save time and can concentrate better. Some bosses, however, fear that ideas are born at the coffee machine and not in front of a screen. Both sides may be right. The danger is that a new gap will develop: some can choose their place of work, while nurses, bus drivers and cooks will never have this freedom. ~~ Ein Viertel der deutschen Beschäftigten arbeitet inzwischen mindestens einen Tag pro Woche zu Hause. Die meisten von ihnen wollen darauf nicht verzichten, weil sie Zeit sparen und sich besser konzentrieren können. Einige Chefs befürchten jedoch, dass Ideen an der Kaffeemaschine entstehen und nicht vor einem Bildschirm. Beide Seiten könnten recht haben. Die Gefahr ist, dass eine neue Kluft entsteht: Manche können ihren Arbeitsort wählen, während Pflegekräfte, Busfahrer und Köche diese Freiheit nie haben werden.
+## sent
+Many firms are looking for skilled workers. | Viele Firmen suchen Fachkräfte.
+He has found a new job. | Er hat eine neue Stelle gefunden.
+She works part-time. | Sie arbeitet in Teilzeit.
+The minimum wage has been raised. | Der Mindestlohn wurde erhöht.
+Women earn less than men. | Frauen verdienen weniger als Männer.
+The union is calling for higher wages. | Die Gewerkschaft fordert höhere Löhne.
+Machines are replacing many jobs. | Maschinen ersetzen viele Arbeitsplätze.
+A quarter work from home. | Ein Viertel arbeitet im Homeoffice.
+He retires at 67. | Er geht mit 67 in Rente.
+A good working atmosphere is important. | Ein gutes Arbeitsklima ist wichtig.
+She is self-employed. | Sie ist selbstständig.
+Many work more than 40 hours. | Viele arbeiten mehr als 40 Stunden.
+The company manufactures machines. | Das Unternehmen stellt Maschinen her.
+One must keep on learning. | Man muss ständig weiterlernen.
+Nobody was dismissed. | Niemand wurde entlassen.
+If I were the boss, I would pay everyone the same. | Wenn ich der Chef wäre, würde ich allen das Gleiche zahlen.
+## facts
+Was ist der Mittelstand? | kleine und mittlere Firmen; oft im Besitz einer Familie; viele sind auf ihrem Gebiet Weltmarktführer
+Welche Rechte haben Arbeitnehmer in Deutschland? | einen Mindestlohn von 13,90 Euro; mindestens zwanzig Tage Urlaub; einen Betriebsrat, wenn sie einen wählen
+Warum fehlen Fachkräfte? | viele Ältere gehen in Rente; zu wenig junge Leute lernen ein Handwerk; im Ausland erworbene Abschlüsse werden langsam anerkannt
+Welche Branchen sind wichtig? | die Autoindustrie; der Maschinenbau; die Chemie
+Wie verändert die Technik die Arbeit? | künstliche Intelligenz übernimmt Routinearbeit; manche Berufe verschwinden; es entstehen neue Aufgaben
+Welche Vorteile hat das Homeoffice? | man spart den Weg zur Arbeit; man kann seine Zeit besser einteilen; man wird weniger gestört
+Welche Nachteile hat es? | man sieht die Kollegen selten; Arbeit und Freizeit vermischen sich; nicht jeder Beruf erlaubt es
+Warum verdienen Frauen im Durchschnitt weniger? | sie arbeiten öfter in Teilzeit; soziale Berufe werden schlechter bezahlt; es gibt weniger Frauen in der Führung
+## card
+Vier Tage sind genug? | In einem deutschen Versuch haben 45 Unternehmen 2024 sechs Monate lang die Viertagewoche getestet, bei gleichem Lohn. Die Mitarbeiter fühlten sich gesünder, und die Umsätze blieben ungefähr gleich. Viele der Firmen wollten danach weitermachen. | Was sagt der Text über die Viertagewoche? ~ Würden Sie gern vier Tage arbeiten? ~ Wie verändert sich die Arbeitswelt in Deutschland? | Sie verändert sich schnell. Etwa ein Viertel der Beschäftigten arbeitet heute teilweise zu Hause, vor allem im Büro. Künstliche Intelligenz übernimmt Texte und Rechnungen, und manche Übersetzer oder Grafiker haben schon ihre Aufträge verloren. Gleichzeitig steckt die Autoindustrie in einer Krise: Bei VW fallen bis 2030 mehr als 35 000 Stellen weg. Anderswo fehlen aber Leute, zum Beispiel in der Pflege und auf dem Bau, weil viele Ältere in Rente gehen. Junge Leute können deshalb mehr verlangen als früher, etwa flexible Zeiten. Ich glaube, das Wichtigste wird sein, dass man sich ein Leben lang weiterbildet.
+Weniger Geld für Frauen | Frauen verdienten in Deutschland 2026 pro Stunde durchschnittlich 16 Prozent weniger als Männer. Im Osten beträgt der Unterschied nur 6 Prozent. Vergleicht man die gleiche Arbeit und Qualifikation, bleiben ebenfalls 6 Prozent. | Was sagen die Zahlen? ~ Wie kann man diesen Unterschied erklären? ~ Welche Probleme gibt es auf dem deutschen Arbeitsmarkt? | Ein Problem ist die Vereinbarkeit von Familie und Beruf. In vielen westdeutschen Städten gibt es zu wenig Kitaplätze, und deshalb arbeitet fast jede zweite Frau in Teilzeit. Ein zweites Problem ist der Fachkräftemangel. In einer Umfrage sagte im Herbst 2026 fast ein Viertel der Firmen, dass ihnen Leute fehlen. Gleichzeitig sind etwa 2,9 Millionen Menschen arbeitslos, weil sie nicht die richtige Ausbildung haben oder am falschen Ort wohnen. Dazu kommt die Krise der Autoindustrie. Positiv ist, dass die Gewerkschaften stark sind und der Mindestlohn gestiegen ist. Man müsste mehr in Kitas und in Weiterbildung investieren.
+## ask
+Arbeiten die Deutschen zu wenig? | Do the Germans work too little? | Pro Kopf arbeiten sie weniger Stunden als viele Nachbarn, das stimmt. Aber das liegt vor allem an der Teilzeit. Wenn es mehr Kitas gäbe, würden viele Mütter länger arbeiten. Außerdem zählt nicht nur, wie lange, sondern auch, wie gut man arbeitet. Wer ausgeruht ist, macht weniger Fehler.
+Haben Sie Angst, dass künstliche Intelligenz Ihren Beruf ersetzt? | Are you afraid that artificial intelligence will replace your job? | Ein wenig schon, denn ich interessiere mich für Sprachen, und viele Übersetzer spüren das bereits. Aber Maschinen haften nicht für ihre Fehler und trösten auch niemanden. In Deutschland fehlen vor allem Pflegekräfte und Handwerker. Ein Roboter, der bei meiner Oma die Heizung repariert, ist nicht in Sicht.
+Was ist Ihnen wichtiger, das Geld oder die Freizeit? | What matters more to you, money or free time? | Ich brauche genug Geld für eine Wohnung, danach ist mir die Zeit wichtiger. In Deutschland gefällt mir die Idee vom Feierabend: Danach ruft der Chef nicht mehr an. Allerdings weiß ich, dass sich nicht jeder diese Frage leisten kann. Wer den Mindestlohn bekommt, muss oft Überstunden machen.
+Sollte man in Deutschland später in Rente gehen? | Should people in Germany retire later? | Für einen Professor ist siebzig vielleicht kein Problem, für einen Dachdecker schon. Man kann nicht alle gleich behandeln. Tatsache ist, dass immer weniger Junge für immer mehr Alte bezahlen. Deshalb wäre ich für ein flexibles System, bei dem man freiwillig länger arbeiten kann und dafür mehr bekommt.
+## research
+Wird die Viertagewoche in Deutschland zur Normalität? | erklären Sie, wie die Arbeitszeit seit dem 19. Jahrhundert gesunken ist; stellen Sie Ergebnisse eines Versuchs vor; nennen Sie Argumente von Gewerkschaften und Arbeitgebern; beurteilen Sie, für welche Berufe sie geeignet ist

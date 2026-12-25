@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.1 — Today’s Youth, Tomorrow’s Citizens</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Today’s Youth, Tomorrow’s Citizens</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Young people in the Spanish-speaking world as citizens: how they feel about politics, how hard it is to find work, and the society they would like to live in.</p>
+
+<h2>1. Active or apathetic?</h2>
+
+<p>People often say that the young <em>pasan de todo</em>. The evidence is mixed.</p>
+
+<table>
+    <tr><th>Signs of apathy</th><th>Signs of activity</th></tr>
+    <tr><td>Many do not vote</td><td>Big marches on climate, women's rights and housing</td></tr>
+    <tr><td>Very few join a party</td><td>Campaigns and petitions online</td></tr>
+    <tr><td>Trust in politicians is very low</td><td>Volunteering with charities</td></tr>
+</table>
+
+<p>A good summary: <em>No rechazan la política, sino a los políticos.</em></p>
+
+<h2>2. Movements led by the young</h2>
+
+<ul>
+    <li><strong>El 15-M (Spain, 2011).</strong> The <em>indignados</em> camped in the Puerta del Sol and in squares all over Spain. They were angry about the banks, corruption and unemployment. The party <strong>Podemos</strong>, founded in 2014, grew partly out of it and shared power from 2020.</li>
+    <li><strong>Chile (2006 and 2011).</strong> School pupils, called <em>pingüinos</em> because of their uniform, and then students demanded free, fair education. Two of the leaders, Camila Vallejo and Gabriel Boric, later reached government. Boric was elected president at thirty-five.</li>
+    <li><strong>Yo soy 132 (Mexico, 2012).</strong> Students protested against the way in which television covered the election.</li>
+</ul>
+
+<div class="definition">
+    <strong>Votar a los dieciséis</strong>: possible in Argentina since 2012. The Spanish government has proposed it, but it needs enough support in parliament. Check whether that has changed.
+</div>
+
+<h2>3. Work</h2>
+
+<ul>
+    <li>In 2013, after the financial crisis, more than half of the under-25s who wanted work could not find it. The rate has halved since then, but is still among the highest in the EU.</li>
+    <li>Many jobs are seasonal, in tourism. A law of 2021 cut back temporary contracts.</li>
+    <li>About a third of graduates do a job that does not need a degree (<em>están sobrecualificados</em>).</li>
+    <li><strong>La fuga de cerebros</strong>: scientists, doctors and engineers move to countries with better pay.</li>
+    <li><strong>La formación profesional</strong> is growing, because it leads to work.</li>
+</ul>
+
+<p><strong>Un ni-ni</strong> neither studies nor works. Use the word with care. It can sound as if the person is to blame, when there may simply be no job or training.</p>
+
+<p>In Latin America the problem is less a lack of work than a lack of rights: many young people work <em>en la economía informal</em>, with no contract, sick pay or pension.</p>
+
+<div class="exam-tip">Explain figures with <em>la mitad, un tercio, uno de cada cuatro, más del doble</em>. Examiners reward a number that you use to prove something.</div>
+
+<h2>4. The society they want</h2>
+
+<p>Surveys of young Spaniards put these at the top:</p>
+
+<ol>
+    <li>a home they can afford</li>
+    <li>a stable job</li>
+    <li>equality</li>
+    <li>a healthy planet</li>
+    <li>better care for mental health</li>
+</ol>
+
+<p>Nearly half think that they will live worse than their parents. Young women lean more to the left. Among young men, support for the far right has grown.</p>
+
+<h2>5. Building an argument</h2>
+
+<ul>
+    <li><em>Es comprensible que estén desilusionados, ya que…</em></li>
+    <li><em>No es que no les interese la política, es que no se sienten representados.</em></li>
+    <li><em>Si los alquileres bajaran, los jóvenes podrían formar una familia.</em></li>
+    <li><em>Ojalá los partidos escucharan más a la juventud.</em></li>
+</ul>
+
+<h2>6. Key words</h2>
+
+<h3>Politics</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>votar</strong></td><td>to vote</td></tr>
+    <tr><td><strong>las elecciones</strong></td><td>election</td></tr>
+    <tr><td><strong>el partido político</strong></td><td>political party</td></tr>
+    <tr><td><strong>la apatía</strong></td><td>apathy</td></tr>
+    <tr><td><strong>comprometerse</strong></td><td>to get involved</td></tr>
+    <tr><td><strong>el ciudadano</strong></td><td>citizen</td></tr>
+</table>
+
+<h3>Protest</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>manifestarse</strong></td><td>to demonstrate</td></tr>
+    <tr><td><strong>el activismo</strong></td><td>activism</td></tr>
+    <tr><td><strong>la pancarta</strong></td><td>banner</td></tr>
+    <tr><td><strong>reivindicar</strong></td><td>to demand (a right)</td></tr>
+    <tr><td><strong>indignado</strong></td><td>outraged</td></tr>
+    <tr><td><strong>la causa</strong></td><td>cause</td></tr>
+</table>
+
+<h3>Work</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el paro juvenil</strong></td><td>youth unemployment</td></tr>
+    <tr><td><strong>el contrato temporal</strong></td><td>temporary contract</td></tr>
+    <tr><td><strong>las prácticas</strong></td><td>work placement</td></tr>
+    <tr><td><strong>la formación profesional</strong></td><td>vocational training</td></tr>
+    <tr><td><strong>el becario</strong></td><td>intern</td></tr>
+    <tr><td><strong>la precariedad</strong></td><td>job insecurity</td></tr>
+</table>
+
+<h3>Studies</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la carrera universitaria</strong></td><td>degree course</td></tr>
+    <tr><td><strong>la beca</strong></td><td>grant</td></tr>
+    <tr><td><strong>el título</strong></td><td>qualification</td></tr>
+    <tr><td><strong>abandonar los estudios</strong></td><td>to drop out</td></tr>
+    <tr><td><strong>sobrecualificado</strong></td><td>overqualified</td></tr>
+    <tr><td><strong>la fuga de cerebros</strong></td><td>brain drain</td></tr>
+</table>
+
+<h3>Feelings</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el desencanto</strong></td><td>disappointment</td></tr>
+    <tr><td><strong>la esperanza</strong></td><td>hope</td></tr>
+    <tr><td><strong>la confianza</strong></td><td>trust</td></tr>
+    <tr><td><strong>la incertidumbre</strong></td><td>uncertainty</td></tr>
+    <tr><td><strong>la salud mental</strong></td><td>mental health</td></tr>
+    <tr><td><strong>harto de</strong></td><td>fed up with</td></tr>
+</table>
+
+<h3>An ideal society</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la justicia social</strong></td><td>social justice</td></tr>
+    <tr><td><strong>el medio ambiente</strong></td><td>environment</td></tr>
+    <tr><td><strong>la vivienda digna</strong></td><td>decent housing</td></tr>
+    <tr><td><strong>sostenible</strong></td><td>sustainable</td></tr>
+    <tr><td><strong>solidario</strong></td><td>caring, supportive of others</td></tr>
+    <tr><td><strong>la igualdad de oportunidades</strong></td><td>equal opportunities</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/3ac3a701b951.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Muchos jóvenes no votan.</td><td>Many young people don't vote.</td></tr>
+    <tr><td>Me interesa la política.</td><td>I am interested in politics.</td></tr>
+    <tr><td>El paro juvenil sigue siendo alto.</td><td>Youth unemployment is still high.</td></tr>
+    <tr><td>No pueden permitirse un piso.</td><td>They can't afford a flat.</td></tr>
+    <tr><td>Encontró trabajo en Alemania.</td><td>She found work in Germany.</td></tr>
+    <tr><td>Los estudiantes hicieron huelga.</td><td>The students went on strike.</td></tr>
+    <tr><td>Queremos una sociedad más justa.</td><td>We want a fairer society.</td></tr>
+    <tr><td>A los jóvenes les importa el medio ambiente.</td><td>Young people care about the environment.</td></tr>
+    <tr><td>Ni estudia ni trabaja.</td><td>He neither studies nor works.</td></tr>
+    <tr><td>Los políticos no nos escuchan.</td><td>Politicians don't listen to us.</td></tr>
+    <tr><td>Votaría a un partido que creara empleo.</td><td>I would vote for a party that created jobs.</td></tr>
+    <tr><td>Miles de estudiantes salieron a la calle.</td><td>Thousands of students took to the streets.</td></tr>
+    <tr><td>Es normal que estén preocupados.</td><td>It is normal that they are worried.</td></tr>
+    <tr><td>Necesitamos contratos estables.</td><td>We need stable contracts.</td></tr>
+    <tr><td>Cuando termine la carrera, buscaré trabajo.</td><td>When I finish my degree, I will look for a job.</td></tr>
+    <tr><td>Mi generación quiere cambiar las cosas.</td><td>My generation wants to change things.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/bc440454dd15.mp3"></audio></p>
+
+<div class="definition">
+    Se suele decir que los jóvenes de hoy no se interesan por nada, pero la realidad es más complicada. Es cierto que pocos se afilian a un partido y que muchos no votan. En cambio, son los primeros en salir a la calle por el clima o por la vivienda. Han crecido entre dos crisis económicas y una pandemia, de modo que no es extraño que desconfíen de las promesas. Lo que piden no es un lujo: un contrato que dure más de tres meses y un alquiler que puedan pagar. Quizá no griten tanto como sus padres, pero saben muy bien lo que quieren.
+</div>
+
+<p><strong>In English:</strong> It is often said that today's young people are not interested in anything, but the reality is more complicated. It is true that few join a party and that many do not vote. On the other hand, they are the first to take to the streets over the climate or housing. They have grown up between two economic crises and a pandemic, so it is not surprising that they distrust promises. What they ask for is not a luxury: a contract that lasts more than three months and a rent that they can pay. Perhaps they do not shout as much as their parents, but they know very well what they want.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Les interesa la política a los jóvenes españoles?</h3>
+
+<p><em>Are young Spaniards interested in politics?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/240d88334ece.mp3"></audio></p>
+
+<div class="answer">
+    <p>Les interesan los problemas políticos, pero no tanto los partidos. En 2011 llenaron las plazas, y hoy protestan por el precio de la vivienda. Sin embargo, muchos piensan que los políticos solo los buscan antes de las elecciones. Creo que participarían más si vieran a gente de su edad en el Congreso.</p>
+</div>
+
+<h3>¿Es mejor ir a la universidad o hacer formación profesional?</h3>
+
+<p><em>Is it better to go to university or to do vocational training?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/b00d265285e6.mp3"></audio></p>
+
+<div class="answer">
+    <p>Depende de la persona. La universidad abre la mente y es necesaria para ser médico o ingeniero. No obstante, la formación profesional ofrece más empleo a corto plazo. Es una pena que algunas familias la vean todavía como una segunda opción. En Alemania, por ejemplo, tiene mucho prestigio.</p>
+</div>
+
+<h3>¿Qué piensa usted de los jóvenes que se marchan al extranjero?</h3>
+
+<p><em>What do you think of young people who go abroad?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/3c3a2fa4fb38.mp3"></audio></p>
+
+<div class="answer">
+    <p>Los entiendo, porque buscan un sueldo digno y experiencia. Además, aprenden idiomas y se hacen más independientes. El problema es que España paga su formación y otro país se beneficia. Ojalá pudieran elegir entre irse y quedarse en lugar de verse obligados.</p>
+</div>
+
+<h3>¿Cómo sería su sociedad ideal?</h3>
+
+<p><em>What would your ideal society be like?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/43956ef4dd92.mp3"></audio></p>
+
+<div class="answer">
+    <p>En mi sociedad ideal, nadie tendría que elegir entre pagar el alquiler y comer bien. Habría igualdad de oportunidades, sin importar el apellido ni el origen. También me gustaría que cuidáramos más el planeta. Quizás parezca una utopía, pero sin utopías no se habría conseguido ni el voto femenino.</p>
+</div>
+
+</div>
+</body>
+</html>

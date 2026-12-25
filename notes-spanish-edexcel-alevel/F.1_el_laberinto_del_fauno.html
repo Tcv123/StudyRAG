@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.1 — El laberinto del fauno</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.1 El laberinto del fauno</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set film for Paper 2: <em>El laberinto del fauno</em> (2006), directed by Guillermo del Toro. These notes cover the background, the plot, the characters, the themes and the film techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The director and the background</h2>
+
+<p>Guillermo del Toro was born in Mexico in 1964. He grew up on horror films, fairy tales and the memories of Spanish exiles. An earlier film, <em>El espinazo del diablo</em>, is set during the Civil War, and he thinks of this one as its sister. It won three Oscars, for its photography, its art direction and its make-up.</p>
+
+<p>The story takes place in <strong>1944</strong>, in the mountains of the north. The war ended five years earlier, but groups of guerrillas, <em>el maquis</em>, are still fighting. They hope that once Hitler is beaten the Allies will free Spain. They never came.</p>
+
+<h2>2. The plot</h2>
+
+<table>
+    <tr><th>The real world</th><th>The fantasy world</th></tr>
+    <tr><td><strong>Ofelia</strong> and her pregnant mother <strong>Carmen</strong> arrive at the mill of <strong>Captain Vidal</strong></td><td>an insect leads her to the labyrinth. A <strong>faun</strong> says that she is Princess Moanna</td></tr>
+    <tr><td>Vidal kills two innocent hunters</td><td><strong>Task one:</strong> a key from the toad under the fig tree</td></tr>
+    <tr><td><strong>Mercedes</strong> and the <strong>doctor</strong> help the guerrillas</td><td>a <strong>mandrake</strong> root to cure her mother</td></tr>
+    <tr><td>a prisoner is tortured, and the doctor ends his pain</td><td><strong>Task two:</strong> a dagger from the <strong>Pale Man</strong>. She eats two grapes, and two fairies die</td></tr>
+    <tr><td>Carmen dies giving birth. Mercedes is discovered and cuts Vidal's mouth</td><td>the faun gives her a last chance</td></tr>
+    <tr><td>Vidal follows Ofelia and shoots her. The guerrillas kill him</td><td><strong>Task three:</strong> her brother's blood. She refuses, and so passes the test</td></tr>
+</table>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Ofelia</strong></td><td>imaginative, brave, thinks for herself</td></tr>
+    <tr><td><strong>Vidal</strong></td><td>fascism in one man: order, pride, cruelty</td></tr>
+    <tr><td><strong>Carmen</strong></td><td>tired and lonely, chooses safety</td></tr>
+    <tr><td><strong>Mercedes</strong></td><td>a second mother, resists in secret</td></tr>
+    <tr><td><strong>Doctor Ferreiro</strong></td><td>quiet moral courage</td></tr>
+    <tr><td><strong>The faun</strong></td><td>old, half kind, half threatening</td></tr>
+    <tr><td><strong>The Pale Man</strong></td><td>hunger for power, eats the innocent</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Obedience and choice.</strong> The central question of the film.</li>
+    <li><strong>Innocence and brutality.</strong> A child looks at an adult world of violence.</li>
+    <li><strong>Fantasy and reality.</strong> Escape, or a deeper truth?</li>
+    <li><strong>The losers of the war.</strong> Hunger, fear and hope.</li>
+    <li><strong>Mothers, fathers and heirs.</strong> What do we hand on to our children?</li>
+    <li><strong>Death and rebirth.</strong> The first and the last scenes meet.</li>
+</ul>
+
+<div class="definition">
+    <strong>Three who say no.</strong> The doctor, Mercedes and Ofelia all disobey, and all pay for it. The film honours them.
+</div>
+
+<h2>5. Film techniques</h2>
+
+<ul>
+    <li><strong>Colour:</strong> cold blues and greens for Vidal's world, warm golds and reds for the magic one.</li>
+    <li><strong>Shapes:</strong> straight lines at the mill, curves in the labyrinth.</li>
+    <li><strong>Hidden cuts:</strong> the camera passes behind a tree and comes out in another world.</li>
+    <li><strong>Real make-up and models</strong>, with computer images only to help. This makes the creatures feel solid.</li>
+    <li><strong>Sound:</strong> boots, leather and the ticking watch for the captain. A wordless lullaby for Ofelia and Mercedes.</li>
+    <li><strong>Parallels:</strong> two tables, two keys, two knives.</li>
+    <li><strong>A circular structure</strong>, beginning with the end.</li>
+</ul>
+
+<div class="exam-tip">In a film essay always name a technique: <em>un primer plano, la luz fría, el montaje paralelo</em>. The story alone will not get high marks.</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is the magic real? Look at the chalk, the closing walls and the flower on the fig tree. Then look at the shot in which Vidal sees nobody.</li>
+    <li>Is Vidal too simple a villain?</li>
+    <li>Is the ending happy?</li>
+</ul>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>La película transcurre en la España de la posguerra.</em></li>
+    <li><em>El director contrapone la crueldad de la realidad a la fantasía.</em></li>
+    <li><em>Los tonos fríos transmiten la dureza del régimen.</em></li>
+    <li><em>Vidal quiere que su hijo sepa a qué hora murió.</em></li>
+    <li><em>El espectador decide si el mundo mágico existe.</em></li>
+    <li><em>De haber obedecido, Ofelia habría salvado la vida, pero no su dignidad.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el director</strong></td><td>director</td></tr>
+    <tr><td><strong>el rodaje</strong></td><td>shooting (of a film)</td></tr>
+    <tr><td><strong>la escena</strong></td><td>scene</td></tr>
+    <tr><td><strong>el plano</strong></td><td>shot (camera)</td></tr>
+    <tr><td><strong>la banda sonora</strong></td><td>soundtrack</td></tr>
+    <tr><td><strong>la iluminación</strong></td><td>lighting</td></tr>
+    <tr><td><strong>el fauno</strong></td><td>faun</td></tr>
+    <tr><td><strong>el laberinto</strong></td><td>labyrinth</td></tr>
+    <tr><td><strong>el molino</strong></td><td>mill</td></tr>
+    <tr><td><strong>el padrastro</strong></td><td>stepfather</td></tr>
+    <tr><td><strong>la guerrilla</strong></td><td>guerrilla force</td></tr>
+    <tr><td><strong>desobedecer</strong></td><td>to disobey</td></tr>
+    <tr><td><strong>la crueldad</strong></td><td>cruelty</td></tr>
+    <tr><td><strong>el cuento de hadas</strong></td><td>fairy tale</td></tr>
+    <tr><td><strong>la prueba</strong></td><td>task, test</td></tr>
+    <tr><td><strong>el reloj</strong></td><td>watch</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analice el tema de la desobediencia.</strong></p>
+
+<div class="answer">
+    <p>En la película, los personajes se definen por su relación con las órdenes. Vidal exige obediencia absoluta y castiga la mínima duda. Frente a él, el doctor Ferreiro pone fin al dolor del prisionero y explica que obedecer sin pensar es propio de gente como el capitán. Mercedes también desobedece, aunque en silencio. En la última prueba, Ofelia se niega a entregar una gota de sangre de su hermano, a pesar de que eso le cuesta el reino. Paradójicamente, esa era la respuesta correcta. Del Toro defiende así que la verdadera moral no consiste en cumplir órdenes, sino en elegir.</p>
+</div>
+
+<p><strong>Muestre cómo se utilizan el color y la luz.</strong></p>
+
+<div class="answer">
+    <p>Del Toro separa los dos mundos por medio del color. El molino y el bosque están rodados en tonos fríos, azules y grises, y casi todo sucede de noche o bajo la lluvia. En cambio, el reino subterráneo y la sala del Hombre Pálido brillan en dorado y rojo, colores que recuerdan el interior del cuerpo materno. A medida que avanza la historia, los dos tipos de luz empiezan a mezclarse, como si la fantasía entrara en la realidad. En la escena final, el oro ilumina la cara de Ofelia moribunda. Así, el espectador puede creer en su salvación.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>Analice cómo se presenta el tema de la obediencia y la desobediencia. (Analyse how the theme of obedience and disobedience is presented.)</li>
+    <li>«El mundo fantástico solo existe en la imaginación de Ofelia.» ¿Hasta qué punto está usted de acuerdo? (“The fantasy world exists only in Ofelia's imagination.” How far do you agree?)</li>
+    <li>Examine el personaje del capitán Vidal. (Examine the character of Captain Vidal.)</li>
+    <li>Analice las técnicas cinematográficas que utiliza Del Toro. (Analyse the film techniques that Del Toro uses.)</li>
+    <li>Compare a los personajes femeninos de la película. (Compare the female characters in the film.)</li>
+    <li>Analice cómo refleja la película la España de la posguerra. (Analyse how the film reflects post-war Spain.)</li>
+    <li>Examine el uso de los símbolos en la película. (Examine the use of symbols in the film.)</li>
+    <li>Analice la importancia de la violencia en la película. (Analyse the importance of violence in the film.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

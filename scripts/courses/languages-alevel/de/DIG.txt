@@ -1,0 +1,159 @@
+# The digital world
+## vocab
+> Online life
+das Internet | internet
+das soziale Netzwerk | social network
+der Bildschirm | screen
+die Bildschirmzeit | screen time
+herunterladen | to download
+hochladen | to upload
+> Communication
+die Nachricht | message, news item
+sich austauschen | to exchange ideas
+in Kontakt bleiben | to stay in touch
+der Beitrag | post, contribution
+teilen | to share
+erreichbar | reachable, available
+> Dangers
+das Cybermobbing | cyberbullying
+der Betrug | fraud
+süchtig | addicted
+der Hass im Netz | online hate
+die Falschmeldung | fake news item
+gefährden | to endanger
+> Privacy
+der Datenschutz | data protection
+die Daten | data
+das Passwort | password
+die Privatsphäre | privacy
+speichern | to save, to store
+löschen | to delete
+> New technology
+die künstliche Intelligenz | artificial intelligence
+die Digitalisierung | move to digital
+das Gerät | device
+bargeldlos | cashless
+die Zeitersparnis | time saving
+der Fortschritt | progress
+> Rules
+das Verbot | ban
+die Altersgrenze | age limit
+der Jugendschutz | protection of young people
+der Nutzer | user
+die Meinungsfreiheit | freedom of opinion
+verantwortlich | responsible
+## know
+What is the “JIM-Studie”? | A yearly study of young people and media | A test for pupils in computer science | A law about mobile phones in schools | A magazine about video games
+About how long do 12 to 19-year-olds in Germany use their smartphone each day? | Just under four hours | About thirty minutes | One hour and a half | More than nine hours
+Which app is by far the most important for young people in Germany? | WhatsApp | Facebook | Snapchat | LinkedIn
+What does the letter “KI” stand for in German? | künstliche Intelligenz | kostenloses Internet | kurze Information | kreative Idee
+What did the German government propose in October 2026? | No social media for children under 13 | No smartphones for children under 16 | Free internet for everybody under 25 | An end to homework done on computers
+What does the word “Datenschutz” mean? | Data protection | Date of birth | Data storage | Device security
+Which means of payment do many older Germans still prefer? | Cash | Credit cards | Phone payment | Cheques
+What is “Homeoffice” in German? | Working from home | The Ministry of the Interior | A room for a home computer | A shop for office furniture
+What is the DSGVO? | A European law about personal data | A German maker of mobile phones | A list of dangerous websites | A school exam in digital skills
+What is a “Hasskommentar”? | A hateful comment | An honest review | A hidden advert | A secret password
+## know2
+Why is data protection taken so seriously in Germany? | Two dictatorships in Germany spied on their own citizens | Two large companies in Germany own all of the world's data | Germans have never been allowed to use social networks at work | Germans pay a special tax on every photograph that they upload
+Why do experts warn young people about learning only with AI? | They may trust wrong answers and stop thinking for themselves | They may finish their homework too late and miss the bus home | They may be asked to pay a fine for each question that they ask | They may lose the right to take the Abitur in several subjects
+Why is it hard for the police to act against online hate? | Many users hide behind false names or foreign platforms | Many users are employed by the police and warn the others | Insults on the internet are allowed under German law | Judges are not allowed to use computers in the courtroom
+What do critics of a social media ban for children argue? | It is easy to get round, and children need to learn to cope | It is too cheap, and platforms would earn even more money | It is unfair to parents, who would lose their own accounts | It is out of date, since children no longer use any phones
+## L1
+Hallo, ich bin Fenja, und ich habe ein Experiment gemacht: dreißig Tage ohne Smartphone. Meine Mutter hat mir ihr altes Tastenhandy gegeben. Am ersten Tag habe ich in der Straßenbahn neunmal in meine leere Tasche gegriffen. Peinlich! In der zweiten Woche wurde es richtig schwierig, weil meine Volleyballgruppe alles über WhatsApp organisiert. Ich stand allein vor einer geschlossenen Halle. Aber dann ist etwas Komisches passiert: Ich habe wieder gelesen, vier Bücher in einem Monat, und ich bin vor elf Uhr eingeschlafen. Ein Freund hat mich sogar angerufen, also richtig mit Stimme. Heute habe ich mein Smartphone wieder, allerdings ohne TikTok. Nachts liegt es in der Küche, neben dem Toaster. Dort stört es niemanden.
+? Warum griff Fenja so oft in ihre Tasche? | Aus Gewohnheit suchte sie ihr Smartphone. | Sie hatte ihre Fahrkarte vergessen. | Sie wollte ihre Mutter anrufen. | Jemand hatte ihr Geld gestohlen.
+? Warum stand sie vor der geschlossenen Halle? | Sie hatte eine Nachricht nicht bekommen. | Sie hatte sich im Tag geirrt. | Die Gruppe wollte sie nicht mehr sehen. | Sie hatte den Schlüssel verloren.
+? Welche positive Folge nennt sie? | Sie hat besser geschlafen. | Sie hat mehr Volleyball gespielt. | Sie hat viel Geld gespart. | Sie hat neue Freunde gefunden.
+? Was macht sie heute anders? | Das Handy liegt nachts nicht bei ihr. | Sie benutzt nur noch das Tastenhandy. | Sie sieht mehr Videos als früher. | Sie nimmt das Handy mit ins Bett.
+* Wie lange dauerte das Experiment? | dreißig Tage
+* Von wem war das alte Handy? | von ihrer Mutter
+* Wie viele Bücher hat sie gelesen? | vier
+* Was hat ein Freund gemacht? | er hat sie angerufen
+* Welche App hat sie nicht mehr? | TikTok
+## L2
+Ab welchem Alter sollten Kinder soziale Netzwerke nutzen dürfen? Im Oktober zweitausendsechsundzwanzig hat die Bundesregierung einen Vorschlag gemacht: Unter dreizehn Jahren sollen TikTok und Co. grundsätzlich verboten sein, danach soll es bis achtzehn Stufen geben. Die Lehrerin Petra Kolb ist erleichtert. In ihrer sechsten Klasse gebe es Kinder, die nachts um zwei noch Nachrichten schrieben. Der Medienpädagoge Yannick Thoma ist skeptischer. „Ein Verbot ist schnell beschlossen“, sagt er, „aber Dreizehnjährige sind sehr kreativ, wenn es um Geburtsdaten geht.“ Er fordert, dass die Plattformen ihre Produkte ändern: kein endloses Scrollen, keine Nachrichten in der Nacht. In einem Punkt sind sich beide einig. Eltern, die beim Abendessen selbst aufs Handy schauen, seien keine glaubwürdigen Vorbilder.
+? Was schlägt die Regierung vor? | Ein Verbot für jüngere Kinder und Stufen für ältere | Ein Verbot für alle, die noch zur Schule gehen | Eine Stunde Internet am Tag für jedes Kind | Einen Kurs über Medien für alle Eltern
+? Warum ist Frau Kolb erleichtert? | Manche Schüler bekommen nachts keine Ruhe. | Manche Schüler stören mit dem Handy den Unterricht. | Ihre Klasse hat keine Handys mehr. | Sie muss keine Nachrichten mehr schreiben.
+? Was meint Herr Thoma mit den Geburtsdaten? | Kinder werden ein falsches Alter angeben. | Kinder vergessen oft ihren Geburtstag. | Eltern feiern den Geburtstag online. | Die Regierung kennt das Alter der Kinder nicht.
+? Worin sind sich beide einig? | Eltern sollten ein gutes Beispiel geben. | Eltern sollten abends länger arbeiten. | Plattformen sollten Geld bezahlen. | Lehrer sollten mehr Verbote aussprechen.
+* Wann machte die Regierung den Vorschlag? | im Oktober 2026
+* Welche Klasse unterrichtet Frau Kolb? | eine sechste Klasse
+* Um wie viel Uhr schreiben manche Kinder noch? | um zwei Uhr nachts
+* Was ist Herr Thoma von Beruf? | Medienpädagoge
+* Was soll es laut Thoma nicht mehr geben? | endloses Scrollen und Nachrichten in der Nacht
+## R1
+Im Dorf Hinterzarten im Schwarzwald hat die letzte Bank vor drei Jahren geschlossen. „Machen Sie das doch online“, riet man Elfriede Sommer, 84, als sie eine Rechnung bezahlen wollte. Sie besitzt aber keinen Computer. Dem Seniorenclub ging es ähnlich: Arzttermine, Fahrkarten, sogar der Eintritt ins Schwimmbad – ohne App lief kaum noch etwas. Da hatte die sechzehnjährige Merle Kaltenbach eine Idee. Jeden Donnerstag sitzen nun acht Schülerinnen und Schüler im Gemeindehaus und beantworten Fragen. Manche sind einfach („Wo ist der Knopf zum Ausmachen?“), andere nicht: Ein Herr hätte beinahe einem Betrüger 6000 Euro überwiesen, der sich am Telefon als sein Enkel ausgab. Merle merkte es noch rechtzeitig. Frau Sommer hat inzwischen ein Tablet und spielt damit gegen eine Dame in Norwegen Schach. Trotzdem sammelt sie Unterschriften für einen Bankschalter mit einem Menschen dahinter. „Digital ist gut“, sagt sie, „aber es darf kein Zwang sein.“
+? Welches Problem hatten die Senioren? | Vieles war ohne App kaum noch möglich. | Der Computer im Club war kaputt. | Die Jugendlichen wollten nicht helfen. | Es gab im Dorf keinen Arzt mehr.
+? Was macht Merles Gruppe? | Sie hilft älteren Leuten mit der Technik. | Sie verkauft gebrauchte Tablets im Dorf. | Sie spielt donnerstags Schach im Club. | Sie bringt Senioren mit dem Bus zur Bank.
+? Was hätte dem Herrn passieren können? | Er hätte viel Geld verloren. | Er hätte seinen Enkel verpasst. | Er hätte sein Telefon verloren. | Er hätte die Fahrkarte vergessen.
+? Wie ist Frau Sommers Haltung? | Sie ist offen, will aber die Wahl haben. | Sie lehnt jede neue Technik ab. | Sie möchte nur noch digital leben. | Sie hat Angst vor den Jugendlichen.
+* Wann hat die letzte Bank geschlossen? | vor drei Jahren
+* An welchem Tag trifft sich die Gruppe? | am Donnerstag
+* Als wer gab sich der Betrüger aus? | als sein Enkel
+* Wie viel Geld wollte der Betrüger? | 6000 Euro
+* Wofür sammelt Frau Sommer Unterschriften? | für einen Bankschalter mit einem Menschen
+## R2
+Die Geschichtslehrerin Ayla Demirtas aus Hannover hat eine Klassenarbeit der besonderen Art geschrieben. Sie ließ eine künstliche Intelligenz einen Aufsatz über den Mauerbau verfassen und versteckte darin nichts, denn die Fehler hatte die Maschine selbst gemacht: ein falsches Datum, ein erfundenes Zitat, einen Politiker, den es nie gab. Die Aufgabe für ihre zehnte Klasse lautete: „Korrigiert diesen Text.“ Niemand fand alle neun Fehler. „Er klang so sicher“, sagte ein Schüler verblüfft. Genau darum geht es ihr. Laut der JIM-Studie von 2025 nutzen drei Viertel der Jugendlichen KI für Hausaufgaben, und mehr als die Hälfte hält die Antworten für zuverlässig. Verbieten will Demirtas die Programme nicht. Sie vergleicht sie mit einem Taschenrechner, der manchmal lügt. Wer ihn benutzen wolle, müsse vorher rechnen können. Ihr Kollege nebenan denkt anders: Bei ihm werden Aufsätze seit September nur noch mit der Hand und im Klassenzimmer geschrieben.
+? Welche Aufgabe bekam die Klasse? | Sie sollte Fehler in einem KI-Text finden. | Sie sollte mit KI einen Aufsatz schreiben. | Sie sollte Zitate über die Mauer lernen. | Sie sollte einen Politiker interviewen.
+? Warum war die Aufgabe schwierig? | Der Text wirkte sehr überzeugend. | Der Text war in schlechtem Deutsch. | Die Schüler hatten zu wenig Zeit. | Die Lehrerin hatte Fehler versteckt.
+? Was bedeutet der Vergleich mit dem Taschenrechner? | Man braucht Wissen, um KI zu kontrollieren. | Man sollte KI nur im Matheunterricht nutzen. | KI macht nie Fehler, wenn man gut rechnet. | KI ist teurer als andere Geräte.
+? Wie reagiert der Kollege auf KI? | Er lässt nur noch in der Schule schreiben. | Er benutzt sie seit September jeden Tag. | Er schreibt seine Aufsätze mit der Klasse. | Er hat aufgehört, Aufsätze zu korrigieren.
+* Welches Fach unterrichtet Frau Demirtas? | Geschichte
+* Worüber war der Aufsatz? | über den Mauerbau
+* Wie viele Fehler gab es im Text? | neun
+* Wie viele Jugendliche nutzen KI für Hausaufgaben? | drei Viertel
+* Seit wann gilt die Regel des Kollegen? | seit September
+## sum
+welche Schwierigkeiten ältere Menschen haben; wie die Jugendlichen helfen; was Frau Sommer fordert | die Bank im Dorf ist zu; viele Dinge gehen nur noch mit einer App; nicht jeder hat einen Computer; Schüler beantworten einmal pro Woche Fragen; sie haben einen Betrug verhindert; Frau Sommer benutzt jetzt gern ein Tablet; sie möchte trotzdem Schalter mit Personal behalten
+was die Lehrerin mit ihrer Klasse gemacht hat; wie Jugendliche KI benutzen; zwei verschiedene Meinungen über KI in der Schule | die Klasse musste einen Text der KI korrigieren; keiner entdeckte alle Fehler; die meisten Jugendlichen benutzen KI für Hausaufgaben; viele glauben den Antworten; die Lehrerin will KI nicht verbieten; man braucht zuerst eigenes Wissen; ein Kollege lässt nur noch von Hand schreiben
+## red
+Which is the best German for “the more time you spend online, the less you sleep”? | Je mehr Zeit man online verbringt, desto weniger schläft man. | Je mehr Zeit man verbringt online, desto man schläft weniger. | Desto mehr Zeit man online verbringt, je weniger schläft man. | Mehr Zeit verbringt man online, weniger schläft man als.
+Which is the best German for “I can't imagine a life without the internet”? | Ich kann mir ein Leben ohne Internet nicht vorstellen. | Ich kann mich ein Leben ohne Internet nicht vorstellen. | Ich kann nicht vorstellen ein Leben ohne Internet. | Ich kann ein Leben ohne Internet nicht imaginieren mir.
+Which is the best German for “personal data must not be passed on”? | Persönliche Daten dürfen nicht weitergegeben werden. | Persönliche Daten müssen nicht weitergegeben werden. | Persönliche Daten dürfen nicht weitergeben geworden. | Persönliche Daten dürfen nicht werden weitergegeben.
+Which is the best German for “she had her account deleted”? | Sie hat ihr Konto löschen lassen. | Sie hat ihr Konto gelöscht gelassen. | Sie hatte ihr Konto gelöscht haben. | Sie ließ ihr Konto zu löschen.
+Which is the best German for “instead of talking, they stare at their phones”? | Anstatt miteinander zu reden, starren sie auf ihre Handys. | Anstatt sie reden miteinander, starren sie auf ihre Handys. | Anstatt miteinander reden, sie starren an ihren Handys. | Anstatt zu miteinander reden, starren auf ihre Handys sie.
+Which fact best supports concern about young people's phone use? | Two thirds of teenagers find it hard to limit their screen time | Two thirds of teenagers say that they enjoy being offline | Three quarters of teenagers use AI programs for their homework | Almost all teenagers use WhatsApp to stay in touch with friends
+Which argument best supports going digital in public offices? | People in the country save long journeys and waiting times | People in the country have a poorer internet connection | Older people are often afraid of making mistakes online | Officials would have less contact with the citizens
+Which argument best opposes shops that accept only cards or phones? | Those without a bank card or a smartphone are shut out | Those with a bank card or a smartphone pay more quickly | The shops no longer have to take their cash to the bank | The shops can see at once how much they have earned
+What does the teacher's test with the AI essay show? | A confident tone is no proof that a text is true | A long text is always better than a short one | A machine finds mistakes faster than a pupil | A pupil can learn history without any teacher
+Which conclusion on a ban for under-13s is the most balanced? | It can help, but platforms and parents must do their part | It is enough, so platforms and parents need do nothing more | It is useless, because children never meet any dangers online | It is harmful, because children learn only on social media
+## in
+Kaum jemand verlässt heute das Haus, ohne sein Handy dabeizuhaben. Wir lassen uns von ihm wecken, den Weg zeigen und an Geburtstage erinnern. Dass wir dabei ständig Spuren hinterlassen, verdrängen die meisten. In Deutschland, wo die Stasi einst Millionen Menschen überwachte, ist das Misstrauen größer als anderswo. Trotzdem stimmen auch hier fast alle den Bedingungen zu, ohne sie gelesen zu haben. Bequemlichkeit, so scheint es, ist stärker als jede Erfahrung. ~~ Hardly anyone leaves the house today without having their mobile with them. We let it wake us up, show us the way and remind us of birthdays. Most people push aside the thought that we are constantly leaving traces as we do so. In Germany, where the Stasi once watched over millions of people, distrust is greater than elsewhere. Nevertheless, almost everyone here too agrees to the conditions without having read them. Convenience, it seems, is stronger than any experience.
+## out
+When my father was young, he wrote letters to his friend in Vienna. He often had to wait two weeks for an answer. I send my cousin in Zurich ten messages a day, and she answers immediately. But we have never told each other anything important in this way. Last month I wrote her a real letter with four pages. She read it three times and rang me up. Perhaps we should not always choose the fastest way. ~~ Als mein Vater jung war, schrieb er seinem Freund in Wien Briefe. Oft musste er zwei Wochen auf eine Antwort warten. Ich schicke meiner Cousine in Zürich zehn Nachrichten am Tag, und sie antwortet sofort. Aber wir haben einander auf diese Weise noch nie etwas Wichtiges erzählt. Letzten Monat habe ich ihr einen richtigen Brief mit vier Seiten geschrieben. Sie hat ihn dreimal gelesen und mich angerufen. Vielleicht sollten wir nicht immer den schnellsten Weg wählen.
+A boy in my class was bullied on the internet. Somebody had uploaded a photo of him without asking him. Hundreds of people wrote cruel comments, although they did not know him. At first he did not tell anybody because he was ashamed. When a teacher finally heard about it, the police were informed. The photo was deleted, but he will never forget what happened. Everyone who shared it was partly responsible. ~~ Ein Junge aus meiner Klasse wurde im Internet gemobbt. Jemand hatte ein Foto von ihm hochgeladen, ohne ihn zu fragen. Hunderte von Menschen schrieben grausame Kommentare, obwohl sie ihn nicht kannten. Zuerst erzählte er niemandem davon, weil er sich schämte. Als ein Lehrer endlich davon hörte, wurde die Polizei informiert. Das Foto wurde gelöscht, aber er wird nie vergessen, was passiert ist. Alle, die es geteilt haben, waren mitverantwortlich.
+## sent
+I use my mobile every day. | Ich benutze mein Handy jeden Tag.
+Young people stay in touch through WhatsApp. | Jugendliche bleiben über WhatsApp in Kontakt.
+You should never give away your password. | Man sollte sein Passwort nie weitergeben.
+Many people are addicted to their smartphone. | Viele Menschen sind nach ihrem Smartphone süchtig.
+Cyberbullying is a serious problem. | Cybermobbing ist ein ernstes Problem.
+He spends four hours a day online. | Er verbringt vier Stunden am Tag im Internet.
+I have deleted the app. | Ich habe die App gelöscht.
+Data protection is important to Germans. | Datenschutz ist den Deutschen wichtig.
+Older people often need help. | Ältere Menschen brauchen oft Hilfe.
+Artificial intelligence is changing the world of work. | Künstliche Intelligenz verändert die Arbeitswelt.
+The internet makes life easier. | Das Internet macht das Leben leichter.
+Not everything on the internet is true. | Nicht alles im Internet ist wahr.
+The photo was shared without permission. | Das Foto wurde ohne Erlaubnis geteilt.
+The government wants to protect children. | Die Regierung will Kinder schützen.
+I could not live without the internet. | Ich könnte nicht ohne Internet leben.
+Parents should be good role models. | Eltern sollten gute Vorbilder sein.
+## facts
+Welche Vorteile hat das Internet? | man findet schnell Informationen; man bleibt mit Freunden in Kontakt; man kann von zu Hause aus arbeiten oder einkaufen
+Welche Gefahren gibt es online? | Cybermobbing und Hass; Betrug und Datenklau; falsche Informationen
+Wie nutzen Jugendliche in Deutschland ihr Smartphone? | fast vier Stunden am Tag; vor allem für WhatsApp und Instagram; auch zum Lernen mit KI
+Warum ist Datenschutz in Deutschland ein großes Thema? | die Gestapo und die Stasi haben Menschen überwacht; Firmen verdienen Geld mit Daten; es gibt strenge europäische Regeln
+Was plant die Regierung für Kinder? | kein Social Media unter dreizehn; Stufen für ältere Jugendliche; eine digitale Kontrolle des Alters
+Was kann man gegen Cybermobbing tun? | mit Eltern oder Lehrern sprechen; Beweise speichern und Nutzer blockieren; zur Polizei gehen
+Welche Probleme haben Senioren mit der Digitalisierung? | manche haben kein Smartphone; Banken und Schalter schließen; Betrüger rufen gern bei ihnen an
+Wie verändert KI die Schule? | Schüler lassen sich Aufgaben erklären; manche lassen sich ganze Texte schreiben; Lehrer müssen anders prüfen
+## card
+Jugendliche und ihr Handy | Laut der JIM-Studie 2025 sitzen Zwölf- bis Neunzehnjährige in Deutschland fast vier Stunden täglich am Smartphone. Zwei Drittel finden es schwer, ihre Zeit zu begrenzen. Genauso viele genießen es, wenn sie einmal offline sind. | Was steht hier über Jugendliche? ~ Überraschen Sie diese Zahlen? ~ Welche Rolle spielen soziale Netzwerke im Leben junger Menschen in Deutschland? | Sie spielen eine sehr große Rolle. Fast alle Jugendlichen benutzen täglich WhatsApp, und viele informieren sich nur noch über Instagram oder TikTok über die Politik. Das hat Vorteile, denn man kann sich leicht engagieren: Fridays for Future hat seine Demonstrationen online organisiert. Andererseits stoßen Jugendliche ständig auf Falschmeldungen, und viele schlafen schlecht, weil sie abends nicht aufhören können. Die Regierung will soziale Netzwerke für Kinder unter 13 verbieten. Ich halte das für sinnvoll, aber noch wichtiger ist Unterricht in Medienkompetenz. Man muss lernen, Informationen zu prüfen, bevor man sie teilt.
+Bargeld oder Karte? | In Deutschland wird noch immer viel mit Bargeld bezahlt, vor allem in Bäckereien und auf Märkten. Kritiker finden das altmodisch. Andere sagen, dass Bargeld ein Stück Freiheit ist, weil niemand sehen kann, was man kauft. | Was steht hier über das Bargeld in Deutschland? ~ Wie bezahlen Sie lieber? ~ Hat die Digitalisierung das Leben in Deutschland besser gemacht? | In vielen Bereichen ja. Man kann im Homeoffice arbeiten, Fahrkarten auf dem Handy kaufen und mit Verwandten im Ausland sprechen. Während der Pandemie hat man allerdings gemerkt, dass Deutschland nicht besonders digital war: In vielen Schulen gab es kein schnelles WLAN, und Ämter schickten Faxe. Seitdem hat sich einiges verbessert. Es gibt aber auch Verlierer, zum Beispiel ältere Menschen, deren Bank geschlossen hat. Außerdem machen sich viele Deutsche wegen ihrer Geschichte Sorgen um den Datenschutz. Meiner Meinung nach ist die Digitalisierung gut, solange es für alle noch einen anderen Weg gibt.
+## ask
+Machen soziale Netzwerke einsam? | Do social networks make people lonely? | Das kommt darauf an, wie man sie nutzt. Wenn man nur die perfekten Bilder der anderen anschaut, fühlt man sich schnell schlecht. Wer aber Kontakt zu Freunden hält oder sich in einer Gruppe engagiert, profitiert davon. Laut Studien genießen zwei Drittel der deutschen Jugendlichen auch Zeiten ohne Handy.
+Sollte es in Schulen ein Handyverbot geben? | Should mobiles be banned in schools? | An vielen deutschen Schulen gibt es das schon, zum Beispiel an Grundschulen in mehreren Bundesländern. Ich finde es in den Pausen sinnvoll, weil die Schüler dann mehr miteinander reden. Im Unterricht kann ein Handy aber nützlich sein, etwa um Wörter nachzuschlagen. Ein totales Verbot bereitet nicht auf das Leben vor.
+Haben Sie Angst um Ihre Daten? | Are you worried about your data? | Ein bisschen schon. Firmen wissen, was ich kaufe und wo ich bin. In Deutschland ist man da vorsichtiger als bei uns, weil die Stasi in der DDR Millionen von Menschen ausspioniert hat. Deshalb gibt es strenge Gesetze. Ich lösche regelmäßig alte Konten und teile meinen Standort nicht.
+Wird künstliche Intelligenz viele Arbeitsplätze vernichten? | Will artificial intelligence destroy many jobs? | Einige Berufe werden verschwinden, zum Beispiel in der Verwaltung oder bei einfachen Übersetzungen. Aber in Deutschland fehlen Fachkräfte, besonders im Handwerk und in der Pflege, und diese Arbeit kann keine Maschine allein machen. Ich glaube deshalb, dass sich die Arbeit eher verändert, als dass sie verschwindet.
+## research
+Kann ein Social-Media-Verbot Kinder in Deutschland wirklich schützen? | stellen Sie den Vorschlag der Bundesregierung vom Oktober 2026 vor; sammeln Sie Argumente von Ärzten, Lehrern und Jugendlichen; nutzen Sie Zahlen aus der JIM-Studie; vergleichen Sie Deutschland mit Australien

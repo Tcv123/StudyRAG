@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel T.2 — Crónica de una muerte anunciada</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.2 Crónica de una muerte anunciada</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set novel for Paper 2: <em>Crónica de una muerte anunciada</em> by Gabriel García Márquez. These notes cover the background, the plot, the characters, the themes and the techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The author and the background</h2>
+
+<p>García Márquez (1927 to 2014) was a Colombian journalist and novelist. He won the Nobel Prize in 1982. This short novel came out in 1981. It is based on a real murder of 1951 in the town of Sucre, where his family had lived. He waited thirty years to write about it.</p>
+
+<p>The setting is a small river town on Colombia's Caribbean coast, with an Arab community, a powerful Church and strict ideas about honour.</p>
+
+<h2>2. The plot in time order</h2>
+
+<ol>
+    <li><strong>Bayardo San Román</strong>, rich and mysterious, arrives and decides to marry <strong>Ángela Vicario</strong>. She does not love him.</li>
+    <li>After a huge wedding, he finds that she is not a virgin and takes her back to her parents that same night.</li>
+    <li>Her mother beats her. Her twin brothers ask for a name. She says <strong>Santiago Nasar</strong>.</li>
+    <li><strong>Pedro and Pablo</strong> take their pig knives and wait for him in Clotilde Armenta's milk shop. They tell everyone.</li>
+    <li>The whole town is up early, because the bishop is due. His boat passes without stopping.</li>
+    <li>Warnings fail. Santiago's mother, thinking that he is inside, bolts the door. The twins kill him against it.</li>
+    <li>The twins spend three years in prison waiting for their trial, and are then set free.</li>
+    <li>Ángela, far away, writes to Bayardo for years. He comes back at last, with some two thousand letters that he has never opened.</li>
+</ol>
+
+<h2>3. How the book tells it</h2>
+
+<p>The five chapters do <strong>not</strong> follow that order.</p>
+
+<table>
+    <tr><th>Chapter</th><th>Main subject</th></tr>
+    <tr><td>1</td><td>Santiago's last morning, the bishop</td></tr>
+    <tr><td>2</td><td>Bayardo, Ángela and the wedding</td></tr>
+    <tr><td>3</td><td>The twins and their preparations</td></tr>
+    <tr><td>4</td><td>The autopsy, and what happened afterwards</td></tr>
+    <tr><td>5</td><td>The missed warnings and the killing</td></tr>
+</table>
+
+<p>We know the end from the first line. The question is not <em>what</em>, but <em>why did nobody stop it?</em></p>
+
+<h2>4. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Santiago Nasar</strong></td><td>aged 21, rich, cheerful, half Arab, not kind to servant girls</td></tr>
+    <tr><td><strong>Ángela Vicario</strong></td><td>seems weak, becomes strong</td></tr>
+    <tr><td><strong>Bayardo San Román</strong></td><td>used to buying whatever he wants</td></tr>
+    <tr><td><strong>Pedro and Pablo Vicario</strong></td><td>good men with a duty that they do not want</td></tr>
+    <tr><td><strong>Pura Vicario</strong></td><td>the mother, guardian of the rules</td></tr>
+    <tr><td><strong>Plácida Linero</strong></td><td>Santiago's mother, reads dreams, but not this one</td></tr>
+    <tr><td><strong>Clotilde Armenta</strong></td><td>the one who understands and tries</td></tr>
+    <tr><td><strong>Victoria Guzmán, Divina Flor</strong></td><td>cook and daughter, who do not warn him</td></tr>
+    <tr><td><strong>Cristo Bedoya</strong></td><td>the friend who arrives too late</td></tr>
+    <tr><td><strong>Lázaro Aponte, Carmen Amador</strong></td><td>mayor and priest, who fail</td></tr>
+</table>
+
+<h2>5. The themes</h2>
+
+<ul>
+    <li><strong>Honour.</strong> The court accepts it as a reason to kill.</li>
+    <li><strong>Shared guilt.</strong> Everyone had an excuse.</li>
+    <li><strong>Fate and chance.</strong> Omens and small accidents pile up. Is it destiny, or just people not acting?</li>
+    <li><strong>Women and men.</strong> Brothers were brought up to be men, and daughters to get married.</li>
+    <li><strong>Religion.</strong> Much ceremony, little help.</li>
+    <li><strong>Truth and memory.</strong> Witnesses can't even agree on the weather.</li>
+</ul>
+
+<div class="definition">
+    <strong>Was it Santiago?</strong> The book gives no proof. Almost nobody believes it, and Ángela never changes her answer. The doubt is deliberate.
+</div>
+
+<h2>6. Techniques</h2>
+
+<ul>
+    <li><strong>The style of a report:</strong> exact times, names, quotations and an official file.</li>
+    <li><strong>Magical touches:</strong> dreams, a smell that will not wash away, strange coincidences. They are told in the same calm voice.</li>
+    <li><strong>Foreshadowing:</strong> the rabbits, the white clothes, the birds in the dream.</li>
+    <li><strong>Irony and dark humour:</strong> the bishop's boat, the clumsy autopsy.</li>
+    <li><strong>Exaggeration:</strong> the size of the wedding, the number of letters.</li>
+    <li><strong>Many voices</strong>, which the narrator, a friend of the family, puts together.</li>
+</ul>
+
+<div class="exam-tip">Avoid retelling. For each paragraph choose one idea, two precise details and one comment on technique.</div>
+
+<h2>7. Different points of view</h2>
+
+<ul>
+    <li>Are the twins murderers or victims?</li>
+    <li>Is it a detective story, a tragedy or a love story?</li>
+    <li>Does the author blame fate, or does he show how people hide behind it?</li>
+</ul>
+
+<h2>8. Useful phrases</h2>
+
+<ul>
+    <li><em>La novela tiene una estructura circular.</em></li>
+    <li><em>El autor pone en duda la versión oficial.</em></li>
+    <li><em>Los gemelos actúan como si esperasen que alguien los detuviera.</em></li>
+    <li><em>Una serie de casualidades hace que el crimen parezca inevitable.</em></li>
+    <li><em>Lejos de juzgar, el narrador deja que hablen los testigos.</em></li>
+    <li><em>De haber actuado el alcalde, Santiago no habría muerto.</em></li>
+</ul>
+
+<h2>9. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la deshonra</strong></td><td>dishonour</td></tr>
+    <tr><td><strong>la virginidad</strong></td><td>virginity</td></tr>
+    <tr><td><strong>los gemelos</strong></td><td>twins</td></tr>
+    <tr><td><strong>el cuchillo</strong></td><td>knife</td></tr>
+    <tr><td><strong>el obispo</strong></td><td>bishop</td></tr>
+    <tr><td><strong>el presagio</strong></td><td>omen</td></tr>
+    <tr><td><strong>la culpa</strong></td><td>guilt, blame</td></tr>
+    <tr><td><strong>el testigo</strong></td><td>witness</td></tr>
+    <tr><td><strong>el narrador</strong></td><td>narrator</td></tr>
+    <tr><td><strong>la venganza</strong></td><td>revenge</td></tr>
+    <tr><td><strong>el destino</strong></td><td>fate</td></tr>
+    <tr><td><strong>la autopsia</strong></td><td>autopsy</td></tr>
+    <tr><td><strong>el sumario</strong></td><td>court file</td></tr>
+    <tr><td><strong>la casualidad</strong></td><td>chance, coincidence</td></tr>
+    <tr><td><strong>devolver</strong></td><td>to give back</td></tr>
+    <tr><td><strong>advertir</strong></td><td>to warn</td></tr>
+</table>
+
+<h2>10. Model paragraphs</h2>
+
+<p><strong>Analice la responsabilidad del pueblo en el crimen.</strong></p>
+
+<div class="answer">
+    <p>García Márquez reparte la culpa entre casi todos los habitantes. Los gemelos cuentan lo que van a hacer a todo el que entra en la tienda, y pronto lo sabe todo el pueblo menos la víctima. Unos piensan que es una broma de borrachos, otros creen que Santiago ya está avisado y algunos, como Victoria Guzmán, callan por rencor. El alcalde se limita a quitarles los cuchillos. Aunque hay excepciones, como Clotilde Armenta, nadie actúa con decisión. El autor sugiere que el silencio de muchos puede ser tan mortal como los cuchillos de dos hombres.</p>
+</div>
+
+<p><strong>Explique la importancia del honor en la novela.</strong></p>
+
+<div class="answer">
+    <p>El honor funciona como una ley que está por encima de la justicia. Cuando Bayardo devuelve a Ángela, la familia entera queda deshonrada, y los hermanos se sienten obligados a matar, aunque no lo desean. Lo demuestra el hecho de que anuncien su plan por todas partes. Después, el tribunal los absuelve, y Pablo se casa con una mujer que no lo habría aceptado si no hubiera cumplido como hombre. Con mucha ironía, el autor muestra que esta tradición destruye a todos: a la víctima, a los asesinos y a la propia Ángela.</p>
+</div>
+
+<h2>11. Practice essay titles</h2>
+
+<ul>
+    <li>«Todo el pueblo es culpable de la muerte de Santiago Nasar.» ¿Hasta qué punto está usted de acuerdo? (“The whole village is guilty of Santiago Nasar's death.” How far do you agree?)</li>
+    <li>Analice la importancia del honor en la novela. (Analyse the importance of honour in the novel.)</li>
+    <li>Examine el papel del destino y de la casualidad. (Examine the role of fate and chance.)</li>
+    <li>Analice la técnica narrativa de García Márquez. (Analyse García Márquez's narrative technique.)</li>
+    <li>Analice la presentación de la mujer en la novela. (Analyse the presentation of women in the novel.)</li>
+    <li>¿Es Santiago Nasar una víctima inocente? (Is Santiago Nasar an innocent victim?)</li>
+    <li>Examine la crítica de la religión en la obra. (Examine the criticism of religion in the work.)</li>
+    <li>Analice la relación entre Ángela Vicario y Bayardo San Román. (Analyse the relationship between Ángela Vicario and Bayardo San Román.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.3 — Festivals and Traditions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Festivals and Traditions</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Festivals, customs and traditions in the Spanish-speaking world: what people celebrate, what the celebrations mean, and how they are changing.</p>
+
+<h2>1. The festival year</h2>
+
+<table>
+    <tr><th>When</th><th>Festival</th><th>What happens</th></tr>
+    <tr><td>5 and 6 January</td><td>Los Reyes Magos</td><td>Parades, then presents for the children</td></tr>
+    <tr><td>February</td><td>Carnaval</td><td>Costumes and music in Cádiz and Tenerife. Franco had banned it</td></tr>
+    <tr><td>15 to 19 March</td><td>Las Fallas, Valencia</td><td>Giant comic figures burn on the last night</td></tr>
+    <tr><td>March or April</td><td>Semana Santa</td><td>Processions with heavy floats (<em>pasos</em>)</td></tr>
+    <tr><td>Two weeks after Easter</td><td>Feria de Abril, Seville</td><td>Horses, <em>casetas</em>, dancing <em>sevillanas</em></td></tr>
+    <tr><td>24 June</td><td>San Juan, and Inti Raymi in Cuzco</td><td>Bonfires on Spanish beaches. The Inca festival of the sun</td></tr>
+    <tr><td>6 to 14 July</td><td>Los Sanfermines, Pamplona</td><td>Bull runs each morning</td></tr>
+    <tr><td>Last Wednesday of August</td><td>La Tomatina, Buñol</td><td>A huge tomato fight</td></tr>
+    <tr><td>1 and 2 November</td><td>El Día de los Muertos, Mexico</td><td>Altars, candles, orange flowers</td></tr>
+    <tr><td>31 December</td><td>Nochevieja</td><td>Twelve grapes as the clock strikes midnight</td></tr>
+</table>
+
+<h2>2. What festivals mean</h2>
+
+<ul>
+    <li><strong>La religión.</strong> Many began as saints' days. Today plenty of people who never go to Mass carry a float in Holy Week, because it is part of their family and their town.</li>
+    <li><strong>La identidad.</strong> <em>La Feria</em> is Seville, <em>las Fallas</em> are Valencia. People who have left come home for <em>las fiestas del pueblo</em>.</li>
+    <li><strong>La crítica.</strong> The Fallas and the carnival songs of Cádiz make fun of politicians.</li>
+    <li><strong>La economía.</strong> Hotels and bars fill up. For some towns it is the best week of the year.</li>
+</ul>
+
+<div class="definition">
+    <strong>El Día de los Muertos</strong> mixes indigenous beliefs with the Catholic calendar. The dead are thought to come back for one night, so families welcome them with their favourite food. It is joyful, not frightening.
+</div>
+
+<h2>3. Festivals under pressure</h2>
+
+<p><strong>Tourism.</strong> The film <em>Coco</em> (2017) and a James Bond film brought crowds to Mexico. The big parade in Mexico City, now famous, only began in 2016. In small towns people ask visitors to keep their voices down in the cemetery.</p>
+
+<p><strong>Halloween and Father Christmas.</strong> Some call it an invasion. Others point out that cultures have always borrowed from each other.</p>
+
+<p><strong>Animals.</strong> Festivals with bulls are the most disputed.</p>
+
+<table>
+    <tr><th>Keep them</th><th>Change them</th></tr>
+    <tr><td>Part of art and history</td><td>The animal suffers and dies</td></tr>
+    <tr><td>Jobs and visitors</td><td>Most Spaniards never go to a bullfight</td></tr>
+    <tr><td>Each town should decide</td><td>Being old does not make a custom right</td></tr>
+</table>
+
+<p><strong>Equality.</strong> Women may now carry floats in many towns, and the part of King Baltasar is usually played by a black person. In Pamplona a red hand is the sign against sexual assault, following a gang rape in 2016 that led to a change in the law.</p>
+
+<div class="exam-tip">Avoid a list of festivals. Take one, describe it in two sentences, and use the rest to say what it shows about society.</div>
+
+<h2>4. Building an argument</h2>
+
+<ul>
+    <li><em>Aunque su origen es religioso, hoy se vive como una fiesta cultural.</em></li>
+    <li><em>Conviene que las tradiciones se adapten a los tiempos.</em></li>
+    <li><em>Hay costumbres que deberían desaparecer, por ejemplo…</em></li>
+    <li><em>Si no participaran los jóvenes, estas fiestas morirían.</em></li>
+</ul>
+
+<h2>5. Key words</h2>
+
+<h3>Celebrations</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la fiesta</strong></td><td>festival, party</td></tr>
+    <tr><td><strong>celebrar</strong></td><td>to celebrate</td></tr>
+    <tr><td><strong>la costumbre</strong></td><td>custom</td></tr>
+    <tr><td><strong>el santo patrón</strong></td><td>patron saint</td></tr>
+    <tr><td><strong>el desfile</strong></td><td>parade</td></tr>
+    <tr><td><strong>los fuegos artificiales</strong></td><td>fireworks</td></tr>
+</table>
+
+<h3>Religion</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la Semana Santa</strong></td><td>Holy Week, Easter</td></tr>
+    <tr><td><strong>la procesión</strong></td><td>procession</td></tr>
+    <tr><td><strong>el paso</strong></td><td>religious float carried in processions</td></tr>
+    <tr><td><strong>la Navidad</strong></td><td>Christmas</td></tr>
+    <tr><td><strong>los Reyes Magos</strong></td><td>the Three Kings</td></tr>
+    <tr><td><strong>la misa</strong></td><td>Mass</td></tr>
+</table>
+
+<h3>Famous festivals</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>las Fallas</strong></td><td>March festival of Valencia</td></tr>
+    <tr><td><strong>los Sanfermines</strong></td><td>July festival of Pamplona</td></tr>
+    <tr><td><strong>la Tomatina</strong></td><td>tomato fight of Buñol</td></tr>
+    <tr><td><strong>el Carnaval</strong></td><td>carnival</td></tr>
+    <tr><td><strong>el Día de los Muertos</strong></td><td>Day of the Dead</td></tr>
+    <tr><td><strong>la Feria de Abril</strong></td><td>April Fair of Seville</td></tr>
+</table>
+
+<h3>Bulls</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la corrida</strong></td><td>bullfight</td></tr>
+    <tr><td><strong>el torero</strong></td><td>bullfighter</td></tr>
+    <tr><td><strong>el encierro</strong></td><td>bull run</td></tr>
+    <tr><td><strong>el maltrato animal</strong></td><td>cruelty to animals</td></tr>
+    <tr><td><strong>la plaza de toros</strong></td><td>bullring</td></tr>
+    <tr><td><strong>el aficionado</strong></td><td>fan</td></tr>
+</table>
+
+<h3>What you see</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el disfraz</strong></td><td>fancy dress</td></tr>
+    <tr><td><strong>la hoguera</strong></td><td>bonfire</td></tr>
+    <tr><td><strong>la vela</strong></td><td>candle</td></tr>
+    <tr><td><strong>la calavera</strong></td><td>skull</td></tr>
+    <tr><td><strong>el altar</strong></td><td>altar</td></tr>
+    <tr><td><strong>la caseta</strong></td><td>tent, stand at a fair</td></tr>
+</table>
+
+<h3>Debate</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>mantener viva</strong></td><td>to keep alive</td></tr>
+    <tr><td><strong>perderse</strong></td><td>to be lost</td></tr>
+    <tr><td><strong>la herencia</strong></td><td>heritage</td></tr>
+    <tr><td><strong>el orgullo</strong></td><td>pride</td></tr>
+    <tr><td><strong>el negocio</strong></td><td>business</td></tr>
+    <tr><td><strong>adaptarse a los tiempos</strong></td><td>to move with the times</td></tr>
+</table>
+
+<h2>6. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/61b940130b0f.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Celebramos la Navidad en familia.</td><td>We celebrate Christmas with the family.</td></tr>
+    <tr><td>La gente baila en la calle.</td><td>People dance in the streets.</td></tr>
+    <tr><td>La procesión empieza a medianoche.</td><td>The procession starts at midnight.</td></tr>
+    <tr><td>Comen doce uvas en Nochevieja.</td><td>They eat twelve grapes on New Year's Eve.</td></tr>
+    <tr><td>Los Reyes Magos traen los regalos.</td><td>The Three Kings bring the presents.</td></tr>
+    <tr><td>Muchas tradiciones son religiosas.</td><td>Many traditions are religious.</td></tr>
+    <tr><td>Los niños se disfrazan en carnaval.</td><td>The children dress up for carnival.</td></tr>
+    <tr><td>Los mexicanos recuerdan a los muertos con alegría.</td><td>Mexicans remember the dead with joy.</td></tr>
+    <tr><td>La fiesta atrae a miles de turistas.</td><td>The festival attracts thousands of tourists.</td></tr>
+    <tr><td>Cada pueblo tiene su santo patrón.</td><td>Every village has its patron saint.</td></tr>
+    <tr><td>Estoy en contra de las corridas de toros.</td><td>I'm against bullfights.</td></tr>
+    <tr><td>Las tradiciones cambian con el tiempo.</td><td>Traditions change with time.</td></tr>
+    <tr><td>Espero que mis hijos mantengan esta costumbre.</td><td>I hope that my children will keep this custom.</td></tr>
+    <tr><td>No es necesario ser religioso para disfrutarlo.</td><td>It is not necessary to be religious to enjoy it.</td></tr>
+    <tr><td>Si fuera a Valencia, vería las Fallas.</td><td>If I went to Valencia, I would see the Fallas.</td></tr>
+    <tr><td>Antes solo los hombres llevaban los pasos.</td><td>Before, only men carried the floats.</td></tr>
+</table>
+
+<h2>7. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/fa293897a232.mp3"></audio></p>
+
+<div class="definition">
+    Pocas cosas dicen tanto de un pueblo como su manera de divertirse. En las fiestas hispanas se mezclan la religión, el ruido y la comida, y a menudo no se sabe dónde termina una cosa y empieza la otra. En Sevilla, durante la Semana Santa, hombres que no pisan una iglesia en todo el año lloran al ver pasar a su Virgen. Los extranjeros se extrañan; los sevillanos se encogen de hombros. Aunque cada generación cambia algo, nadie quiere ser el último en celebrar lo que celebraron sus abuelos.
+</div>
+
+<p><strong>In English:</strong> Few things say as much about a people as their way of having fun. In Hispanic festivals, religion, noise and food are mixed together, and often you do not know where one thing ends and the other begins. In Seville, during Holy Week, men who do not set foot in a church all year weep when they see their Virgin go by. Foreigners are surprised; the people of Seville shrug their shoulders. Although each generation changes something, nobody wants to be the last to celebrate what their grandparents celebrated.</p>
+
+<h2>8. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Por qué son tan importantes las fiestas en el mundo hispano?</h3>
+
+<p><em>Why are festivals so important in the Spanish-speaking world?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/62e45a82bfd4.mp3"></audio></p>
+
+<div class="answer">
+    <p>Porque unen a las familias y a los vecinos. Mucha gente que vive en la ciudad vuelve a su pueblo solo para las fiestas del patrón. Además, son una forma de recordar la historia y de expresar una identidad regional. Y, claro, también ayudan a olvidar los problemas durante unos días.</p>
+</div>
+
+<h3>¿Se están perdiendo las tradiciones?</h3>
+
+<p><em>Are traditions being lost?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/26ef298b74a8.mp3"></audio></p>
+
+<div class="answer">
+    <p>Algunas sí, sobre todo en los pueblos donde quedan pocos jóvenes. No obstante, otras están más vivas que nunca, como las Fallas o el Día de los Muertos. Creo que internet ayuda, porque los jóvenes comparten fotos y se sienten orgullosos. Lo que me preocupa es que se conviertan en un simple negocio.</p>
+</div>
+
+<h3>¿Es Halloween una amenaza para las tradiciones hispanas?</h3>
+
+<p><em>Is Halloween a threat to Hispanic traditions?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/d400f4d016b4.mp3"></audio></p>
+
+<div class="answer">
+    <p>No me parece una amenaza grave. En México, muchos niños se disfrazan y también ponen un altar para sus abuelos. Las culturas siempre se han mezclado: el propio Día de los Muertos es una mezcla de ritos indígenas y católicos. Pero sería triste que las tiendas vendieran solo calabazas y nadie contara ya las historias locales.</p>
+</div>
+
+<h3>¿A qué fiesta hispana le gustaría ir y por qué?</h3>
+
+<p><em>Which Hispanic festival would you like to go to and why?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/414b7bafe219.mp3"></audio></p>
+
+<div class="answer">
+    <p>Me encantaría ir a las Fallas de Valencia, porque combinan arte, humor y fuego. Me parece fascinante que un artista trabaje nueve meses en una figura que se quemará en veinte minutos. Además, los monumentos critican a los políticos, así que aprendería mucho sobre la actualidad española.</p>
+</div>
+
+</div>
+</body>
+</html>

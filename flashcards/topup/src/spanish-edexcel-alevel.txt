@@ -1,0 +1,1366 @@
+deck: Spanish|Edexcel|alevel
+# Edexcel A-level Spanish (9SP0).
+# Made by scripts/build-course.js from scripts/courses/spanish-edexcel-alevel/.
+
+## 1.1
+el matrimonio ~~ marriage, married couple
+la pareja de hecho ~~ unmarried couple with legal rights
+casarse por la Iglesia ~~ to get married in church
+el hogar ~~ home, household
+criar a los hijos ~~ to bring up children
+independizarse ~~ to leave home, become independent
+la familia monoparental ~~ single-parent family
+la familia numerosa ~~ large family
+el matrimonio homosexual ~~ same-sex marriage
+la familia reconstituida ~~ blended family
+el divorcio ~~ divorce
+la custodia compartida ~~ shared custody
+el creyente ~~ believer
+practicante ~~ practising, churchgoing
+el laicismo ~~ secularism
+la Iglesia católica ~~ the Catholic Church
+el bautizo ~~ christening
+ateo ~~ atheist
+la tasa de natalidad ~~ birth rate
+el envejecimiento ~~ ageing
+la mentalidad ~~ way of thinking
+el ama de casa ~~ housewife
+desaparecer ~~ to disappear
+estar en declive ~~ to be in decline
+la brecha generacional ~~ generation gap
+los abuelos ~~ grandparents
+el apoyo ~~ support
+el respeto ~~ respect
+la autoridad ~~ authority
+cuidar de ~~ to look after
+los valores tradicionales ~~ traditional values
+estar mal visto ~~ to be frowned upon
+anticuado ~~ old-fashioned
+la tolerancia ~~ tolerance
+el prejuicio ~~ prejudice
+el cambio social ~~ social change
+Say in Spanish: Society has changed a lot. ~~ La sociedad ha cambiado mucho.
+Say in Spanish: Fewer couples get married in church. ~~ Menos parejas se casan por la Iglesia.
+Say in Spanish: My grandparents are very religious. ~~ Mis abuelos son muy religiosos.
+Say in Spanish: Young people leave home later. ~~ Los jóvenes se independizan más tarde.
+Say in Spanish: Divorce has been legal since 1981. ~~ El divorcio es legal desde 1981.
+Say in Spanish: The birth rate is very low. ~~ La tasa de natalidad es muy baja.
+Say in Spanish: Rents are too expensive. ~~ Los alquileres son demasiado caros.
+Say in Spanish: My grandmother looks after my brother. ~~ Mi abuela cuida de mi hermano.
+Say in Spanish: Family ties are still strong. ~~ Los lazos familiares siguen siendo fuertes.
+
+## 1.2
+el puesto de trabajo ~~ job, post
+el empleado ~~ employee
+la empresa ~~ company
+el sueldo ~~ salary
+el autónomo ~~ self-employed person
+la jornada laboral ~~ working day
+el contrato indefinido ~~ permanent contract
+el contrato temporal ~~ temporary contract
+el salario mínimo ~~ minimum wage
+a tiempo parcial ~~ part-time
+las horas extra ~~ overtime
+el despido ~~ dismissal
+el paro ~~ unemployment
+el desempleado ~~ unemployed person
+la crisis económica ~~ economic crisis
+solicitar ~~ to apply for
+la entrevista ~~ interview
+sin experiencia ~~ without experience
+las prácticas ~~ work placement
+el becario ~~ intern
+la formación profesional ~~ vocational training
+la fuga de cerebros ~~ brain drain
+mal pagado ~~ badly paid
+la carrera ~~ degree course, career
+la brecha salarial ~~ pay gap
+el techo de cristal ~~ glass ceiling
+la conciliación ~~ balancing work and family
+el permiso de paternidad ~~ paternity leave
+el acoso laboral ~~ harassment at work
+ascender ~~ to be promoted
+la siesta ~~ afternoon nap
+la jornada partida ~~ split shift with a long lunch
+el teletrabajo ~~ working from home
+el ambiente laboral ~~ atmosphere at work
+jubilarse ~~ to retire
+el sindicato ~~ trade union
+Say in Spanish: She is looking for a job. ~~ Está buscando trabajo.
+Say in Spanish: He was dismissed last month. ~~ Lo despidieron el mes pasado.
+Say in Spanish: I have a temporary contract. ~~ Tengo un contrato temporal.
+Say in Spanish: Unemployment has fallen. ~~ El paro ha bajado.
+Say in Spanish: They earn the minimum wage. ~~ Ganan el salario mínimo.
+Say in Spanish: Many jobs depend on tourism. ~~ Muchos empleos dependen del turismo.
+Say in Spanish: Spaniards finish work late. ~~ Los españoles salen tarde del trabajo.
+Say in Spanish: I would like to work from home. ~~ Me gustaría trabajar desde casa.
+Say in Spanish: Women earn less than men. ~~ Las mujeres ganan menos que los hombres.
+
+## 1.3
+el turismo de sol y playa ~~ beach tourism
+el turista ~~ tourist
+veranear ~~ to spend the summer holidays
+el alojamiento ~~ accommodation
+la temporada alta ~~ high season
+el destino ~~ destination
+la fuente de ingresos ~~ source of income
+el PIB ~~ GDP, national income
+crear empleo ~~ to create jobs
+la hostelería ~~ hotel and catering trade
+estacional ~~ seasonal
+gastar ~~ to spend
+el turismo rural ~~ countryside tourism
+el turismo cultural ~~ cultural tourism
+el turismo de borrachera ~~ drinking tourism
+el crucero ~~ cruise
+el piso turístico ~~ tourist flat
+el turismo sostenible ~~ sustainable tourism
+la costa ~~ coast
+la escasez de agua ~~ water shortage
+los residuos ~~ waste
+la contaminación ~~ pollution
+el paisaje ~~ landscape
+destruir ~~ to destroy
+el vecino ~~ local resident
+la masificación ~~ overcrowding
+el alquiler ~~ rent
+el ruido ~~ noise
+echar a ~~ to drive out
+la tienda de barrio ~~ local shop
+limitar ~~ to limit
+la tasa turística ~~ tourist tax
+la multa ~~ fine
+proteger ~~ to protect
+fuera de temporada ~~ out of season
+repartir ~~ to spread, share out
+Say in Spanish: Tourism creates jobs. ~~ El turismo crea empleo.
+Say in Spanish: Spain receives millions of visitors. ~~ España recibe millones de visitantes.
+Say in Spanish: Many hotels close in winter. ~~ Muchos hoteles cierran en invierno.
+Say in Spanish: The beaches are too crowded. ~~ Las playas están demasiado llenas.
+Say in Spanish: Rents have gone up a lot. ~~ Los alquileres han subido mucho.
+Say in Spanish: The coast has been destroyed. ~~ Se ha destruido la costa.
+Say in Spanish: Tourists use too much water. ~~ Los turistas gastan demasiada agua.
+Say in Spanish: Local residents complain about the noise. ~~ Los vecinos se quejan del ruido.
+Say in Spanish: Rural tourism is growing. ~~ El turismo rural está creciendo.
+
+## 2.1
+el género musical ~~ musical genre
+el reguetón ~~ reggaeton
+la salsa ~~ salsa
+el flamenco ~~ flamenco
+la cumbia ~~ cumbia
+la canción de protesta ~~ protest song
+el cantautor ~~ singer-songwriter
+la letra ~~ lyrics
+el ritmo ~~ rhythm
+grabar ~~ to record
+componer ~~ to compose
+la voz ~~ voice
+el oyente ~~ listener
+en directo ~~ live
+la gira ~~ tour
+el concierto ~~ concert
+la emisora ~~ radio station
+el festival ~~ festival
+la discográfica ~~ record company
+las ventas ~~ sales
+el éxito ~~ hit, success
+la piratería ~~ piracy
+los derechos de autor ~~ copyright
+la plataforma digital ~~ digital platform
+las raíces ~~ roots
+la fusión ~~ fusion
+emocionar ~~ to move (emotionally)
+transmitir ~~ to pass on, convey
+la identidad cultural ~~ cultural identity
+unir ~~ to unite
+machista ~~ sexist
+censurar ~~ to censor
+pegadizo ~~ catchy
+comercial ~~ commercial
+la denuncia social ~~ criticism of social problems
+el mensaje ~~ message
+Say in Spanish: I listen to music every day. ~~ Escucho música todos los días.
+Say in Spanish: Her songs are very catchy. ~~ Sus canciones son muy pegadizas.
+Say in Spanish: Reggaeton is popular all over the world. ~~ El reguetón es popular en todo el mundo.
+Say in Spanish: Some lyrics are sexist. ~~ Algunas letras son machistas.
+Say in Spanish: She mixes flamenco and pop. ~~ Mezcla flamenco y pop.
+Say in Spanish: The concert lasted three hours. ~~ El concierto duró tres horas.
+Say in Spanish: Musicians earn very little on digital platforms. ~~ Los músicos ganan muy poco en las plataformas digitales.
+Say in Spanish: Franco censored many songs. ~~ Franco censuró muchas canciones.
+Say in Spanish: Víctor Jara sang about poverty. ~~ Víctor Jara cantaba sobre la pobreza.
+
+## 2.2
+la prensa ~~ the press
+el periódico ~~ newspaper
+el titular ~~ headline
+el periodista ~~ journalist
+la portada ~~ front page
+la prensa rosa ~~ gossip magazines
+la telenovela ~~ soap opera
+la cadena ~~ channel
+el telespectador ~~ viewer
+la audiencia ~~ audience, ratings
+la serie ~~ series
+el telediario ~~ TV news
+el periódico digital ~~ online newspaper
+la fuente ~~ source
+suscribirse a ~~ to subscribe to
+difundir ~~ to spread
+el bulo ~~ hoax, fake story
+en línea ~~ online
+el anuncio ~~ advert
+la publicidad ~~ advertising
+promocionar ~~ to promote
+el consumidor ~~ consumer
+la marca ~~ brand
+engañar ~~ to deceive
+la libertad de prensa ~~ press freedom
+la censura ~~ censorship
+la propaganda ~~ propaganda
+la amenaza ~~ threat
+imparcial ~~ impartial
+fiable ~~ reliable
+manipular ~~ to manipulate
+informar ~~ to inform
+entretener ~~ to entertain
+la telebasura ~~ trash TV
+el estereotipo ~~ stereotype
+la opinión pública ~~ public opinion
+Say in Spanish: I read the news on my phone. ~~ Leo las noticias en el móvil.
+Say in Spanish: Fewer people buy newspapers. ~~ Menos gente compra periódicos.
+Say in Spanish: Television influences public opinion. ~~ La televisión influye en la opinión pública.
+Say in Spanish: This source is not reliable. ~~ Esta fuente no es fiable.
+Say in Spanish: The journalist received threats. ~~ El periodista recibió amenazas.
+Say in Spanish: Adverts often deceive consumers. ~~ Los anuncios engañan a menudo a los consumidores.
+Say in Spanish: Telenovelas are watched all over the world. ~~ Las telenovelas se ven en todo el mundo.
+Say in Spanish: The series was a great success. ~~ La serie tuvo mucho éxito.
+Say in Spanish: The government controlled the press. ~~ El Gobierno controlaba la prensa.
+
+## 2.3
+la fiesta ~~ festival, party
+celebrar ~~ to celebrate
+la costumbre ~~ custom
+el santo patrón ~~ patron saint
+el desfile ~~ parade
+los fuegos artificiales ~~ fireworks
+la Semana Santa ~~ Holy Week, Easter
+la procesión ~~ procession
+el paso ~~ religious float carried in processions
+la Navidad ~~ Christmas
+los Reyes Magos ~~ the Three Kings
+la misa ~~ Mass
+las Fallas ~~ March festival of Valencia
+los Sanfermines ~~ July festival of Pamplona
+la Tomatina ~~ tomato fight of Buñol
+el Carnaval ~~ carnival
+el Día de los Muertos ~~ Day of the Dead
+la Feria de Abril ~~ April Fair of Seville
+la corrida ~~ bullfight
+el torero ~~ bullfighter
+el encierro ~~ bull run
+el maltrato animal ~~ cruelty to animals
+la plaza de toros ~~ bullring
+el aficionado ~~ fan
+el disfraz ~~ fancy dress
+la hoguera ~~ bonfire
+la vela ~~ candle
+la calavera ~~ skull
+el altar ~~ altar
+la caseta ~~ tent, stand at a fair
+mantener viva ~~ to keep alive
+perderse ~~ to be lost
+la herencia ~~ heritage
+el orgullo ~~ pride
+el negocio ~~ business
+adaptarse a los tiempos ~~ to move with the times
+Say in Spanish: We celebrate Christmas with the family. ~~ Celebramos la Navidad en familia.
+Say in Spanish: People dance in the streets. ~~ La gente baila en la calle.
+Say in Spanish: The procession starts at midnight. ~~ La procesión empieza a medianoche.
+Say in Spanish: They eat twelve grapes on New Year's Eve. ~~ Comen doce uvas en Nochevieja.
+Say in Spanish: The Three Kings bring the presents. ~~ Los Reyes Magos traen los regalos.
+Say in Spanish: Many traditions are religious. ~~ Muchas tradiciones son religiosas.
+Say in Spanish: The children dress up for carnival. ~~ Los niños se disfrazan en carnaval.
+Say in Spanish: Mexicans remember the dead with joy. ~~ Los mexicanos recuerdan a los muertos con alegría.
+Say in Spanish: The festival attracts thousands of tourists. ~~ La fiesta atrae a miles de turistas.
+
+## 3.1
+la convivencia ~~ living together in harmony
+la mezcla de culturas ~~ mix of cultures
+el barrio multicultural ~~ multicultural district
+enriquecedor ~~ enriching
+el vecino ~~ neighbour
+compartir ~~ to share
+la mezquita ~~ mosque
+el islam ~~ Islam
+el judío ~~ Jew
+rezar ~~ to pray
+el Ramadán ~~ Ramadan
+la libertad religiosa ~~ religious freedom
+la segunda generación ~~ second generation
+el aula de acogida ~~ class for new arrivals
+aprender el idioma ~~ to learn the language
+el mediador ~~ mediator
+el alumnado extranjero ~~ pupils from abroad
+la segregación ~~ segregation
+la aportación ~~ contribution
+montar un negocio ~~ to set up a business
+la cocina ~~ cuisine
+el talento ~~ talent
+aportar ~~ to contribute
+el emprendedor ~~ entrepreneur
+adaptarse ~~ to adapt
+sentirse en casa ~~ to feel at home
+las raíces ~~ roots
+mestizo ~~ of mixed race or culture
+el velo ~~ headscarf
+aceptar ~~ to accept
+el malentendido ~~ misunderstanding
+el gueto ~~ ghetto
+aislado ~~ isolated
+la tensión ~~ tension
+la norma ~~ rule
+superar ~~ to overcome
+Say in Spanish: Diversity enriches society. ~~ La diversidad enriquece la sociedad.
+Say in Spanish: Three religions coexisted in Toledo. ~~ Tres religiones convivieron en Toledo.
+Say in Spanish: My neighbours come from Morocco. ~~ Mis vecinos son de Marruecos.
+Say in Spanish: Immigrants have opened many shops. ~~ Los inmigrantes han abierto muchas tiendas.
+Say in Spanish: She was born here but her parents weren't. ~~ Ella nació aquí, pero sus padres no.
+Say in Spanish: Learning the language is essential. ~~ Aprender el idioma es esencial.
+Say in Spanish: Football unites people. ~~ El fútbol une a la gente.
+Say in Spanish: I like trying dishes from other countries. ~~ Me gusta probar platos de otros países.
+Say in Spanish: There are few Spanish pupils in that school. ~~ Hay pocos alumnos españoles en esa escuela.
+
+## 3.2
+emigrar ~~ to emigrate
+el inmigrante ~~ immigrant
+el refugiado ~~ refugee
+huir de ~~ to flee from
+la pobreza ~~ poverty
+la patria ~~ homeland
+la patera ~~ small open boat used by migrants
+la frontera ~~ border
+la valla ~~ fence
+naufragar ~~ to be shipwrecked
+arriesgar la vida ~~ to risk your life
+el traficante ~~ trafficker
+los sin papeles ~~ undocumented migrants
+el permiso de residencia ~~ residence permit
+la ley de extranjería ~~ immigration law
+pedir asilo ~~ to ask for asylum
+la regularización ~~ granting of legal status
+la nacionalidad ~~ nationality
+la mano de obra ~~ labour, workforce
+la agricultura ~~ farming
+el invernadero ~~ greenhouse
+el servicio doméstico ~~ domestic work
+explotar ~~ to exploit
+enviar remesas ~~ to send money home
+integrarse ~~ to integrate
+la barrera del idioma ~~ language barrier
+el choque cultural ~~ culture shock
+la acogida ~~ welcome, reception
+echar de menos ~~ to miss
+el alojamiento ~~ accommodation
+los beneficios ~~ benefits
+la carga ~~ burden
+cotizar ~~ to pay social security contributions
+rejuvenecer la población ~~ to make the population younger
+el control de fronteras ~~ border control
+la expulsión ~~ deportation
+Say in Spanish: Many people leave their country because of poverty. ~~ Mucha gente deja su país a causa de la pobreza.
+Say in Spanish: They risk their lives at sea. ~~ Arriesgan la vida en el mar.
+Say in Spanish: He has been in Spain for five years. ~~ Lleva cinco años en España.
+Say in Spanish: She misses her family. ~~ Echa de menos a su familia.
+Say in Spanish: Immigrants do essential jobs. ~~ Los inmigrantes hacen trabajos esenciales.
+Say in Spanish: They send money to their parents. ~~ Envían dinero a sus padres.
+Say in Spanish: Without papers it is hard to find work. ~~ Sin papeles es difícil encontrar trabajo.
+Say in Spanish: The population is ageing. ~~ La población está envejeciendo.
+Say in Spanish: Some employers exploit their workers. ~~ Algunos empresarios explotan a sus trabajadores.
+
+## 3.3
+el racismo ~~ racism
+la xenofobia ~~ hatred of foreigners
+el odio ~~ hatred
+el insulto ~~ insult
+el color de la piel ~~ skin colour
+despreciar ~~ to look down on
+la minoría étnica ~~ ethnic minority
+los gitanos ~~ Roma, Gypsies
+el pueblo indígena ~~ indigenous people
+marginar ~~ to exclude from society
+sufrir ~~ to suffer
+el chivo expiatorio ~~ scapegoat
+el tópico ~~ stereotype, cliché
+el rechazo ~~ rejection
+la desconfianza ~~ mistrust
+tener prejuicios ~~ to be prejudiced
+juzgar por la apariencia ~~ to judge by appearance
+la ignorancia ~~ ignorance
+la extrema derecha ~~ the far right
+el discurso del odio ~~ hate speech
+la opinión pública ~~ public opinion
+la encuesta ~~ opinion poll
+culpar a ~~ to blame
+el votante ~~ voter
+el delito de odio ~~ hate crime
+la pena de cárcel ~~ prison sentence
+la multa ~~ fine
+condenar ~~ to condemn, convict
+la igualdad de trato ~~ equal treatment
+el testigo ~~ witness
+concienciar ~~ to raise awareness
+la campaña ~~ campaign
+combatir ~~ to fight against
+la convivencia ~~ living together in harmony
+la educación ~~ education
+solidarizarse con ~~ to show solidarity with
+Say in Spanish: Racism is a crime. ~~ El racismo es un delito.
+Say in Spanish: He was insulted in the street. ~~ Lo insultaron en la calle.
+Say in Spanish: We must fight against prejudice. ~~ Debemos luchar contra los prejuicios.
+Say in Spanish: The Roma have lived in Spain for centuries. ~~ Los gitanos viven en España desde hace siglos.
+Say in Spanish: Ignorance causes fear. ~~ La ignorancia provoca miedo.
+Say in Spanish: Some politicians blame immigrants. ~~ Algunos políticos culpan a los inmigrantes.
+Say in Spanish: The far right has gained votes. ~~ La extrema derecha ha ganado votos.
+Say in Spanish: False videos spread hatred. ~~ Los vídeos falsos difunden el odio.
+Say in Spanish: Many victims don't dare to report it. ~~ Muchas víctimas no se atreven a denunciarlo.
+
+## 4.1
+la Segunda República ~~ the Second Republic
+el Frente Popular ~~ Popular Front (left-wing alliance)
+la reforma agraria ~~ land reform
+el terrateniente ~~ large landowner
+la derecha ~~ the right
+la izquierda ~~ the left
+el golpe de Estado ~~ military coup
+el levantamiento ~~ uprising
+el ejército ~~ army
+los sublevados ~~ the rebels
+la Falange ~~ Spanish fascist party
+el bando ~~ side (in a war)
+la guerra civil ~~ civil war
+la batalla ~~ battle
+el frente ~~ front line
+el bombardeo ~~ bombing
+las Brigadas Internacionales ~~ the International Brigades
+la trinchera ~~ trench
+fusilar ~~ to execute by shooting
+el hambre ~~ hunger
+la represalia ~~ reprisal
+el miliciano ~~ militia fighter
+el refugiado ~~ refugee
+la fosa común ~~ mass grave
+la derrota ~~ defeat
+la victoria ~~ victory
+rendirse ~~ to surrender
+huir ~~ to flee
+el exilio ~~ exile
+el vencedor ~~ victor
+la desigualdad ~~ inequality
+el analfabetismo ~~ illiteracy
+el anticlericalismo ~~ hostility to the Church
+el enfrentamiento ~~ clash
+la pobreza ~~ poverty
+dividido ~~ divided
+Say in Spanish: The war lasted almost three years. ~~ La guerra duró casi tres años.
+Say in Spanish: The country was divided. ~~ El país estaba dividido.
+Say in Spanish: Many farm workers had no land. ~~ Muchos campesinos no tenían tierra.
+Say in Spanish: The left won the elections. ~~ La izquierda ganó las elecciones.
+Say in Spanish: The army rebelled against the government. ~~ El ejército se rebeló contra el gobierno.
+Say in Spanish: Hitler helped Franco. ~~ Hitler ayudó a Franco.
+Say in Spanish: German planes bombed Guernica. ~~ Aviones alemanes bombardearon Guernica.
+Say in Spanish: Thousands of volunteers came to Spain. ~~ Miles de voluntarios vinieron a España.
+Say in Spanish: Madrid resisted until 1939. ~~ Madrid resistió hasta 1939.
+
+## 4.2
+la dictadura franquista ~~ Franco's dictatorship
+el Caudillo ~~ the Leader (Franco's title)
+el Movimiento ~~ Franco's single party
+el régimen ~~ regime
+la autarquía ~~ economic self-sufficiency
+el nacionalcatolicismo ~~ union of State and Catholic Church
+la represión ~~ repression
+el preso político ~~ political prisoner
+la cárcel ~~ prison
+la policía secreta ~~ secret police
+la pena de muerte ~~ death penalty
+el exiliado ~~ exile (person)
+la censura ~~ censorship
+prohibir ~~ to ban
+el himno ~~ anthem
+la propaganda ~~ propaganda
+el castigo ~~ punishment
+la clandestinidad ~~ secrecy, underground activity
+la posguerra ~~ the post-war years
+la cartilla de racionamiento ~~ ration book
+el hambre ~~ hunger
+el estraperlo ~~ black market
+la miseria ~~ extreme poverty
+aislado ~~ isolated
+el milagro económico ~~ economic miracle
+el turismo ~~ tourism
+la emigración ~~ emigration
+el Seat 600 ~~ small family car, symbol of the 1960s
+la clase media ~~ middle class
+el desarrollo ~~ development
+la oposición ~~ opposition
+el sindicato clandestino ~~ underground trade union
+la huelga ~~ strike
+el estudiante ~~ student
+el atentado ~~ terrorist attack
+el sucesor ~~ successor
+Say in Spanish: There was no freedom of speech. ~~ No había libertad de expresión.
+Say in Spanish: Many families went hungry. ~~ Muchas familias pasaban hambre.
+Say in Spanish: The Church controlled education. ~~ La Iglesia controlaba la educación.
+Say in Spanish: Strikes were illegal. ~~ Las huelgas eran ilegales.
+Say in Spanish: The police arrested students. ~~ La policía detenía a los estudiantes.
+Say in Spanish: Tourists brought money and new ideas. ~~ Los turistas trajeron dinero e ideas nuevas.
+Say in Spanish: People listened to foreign radio in secret. ~~ La gente escuchaba la radio extranjera en secreto.
+Say in Spanish: A million Spaniards emigrated. ~~ Un millón de españoles emigró.
+Say in Spanish: Women depended on their husbands. ~~ Las mujeres dependían de sus maridos.
+
+## 4.3
+la transición ~~ transition to democracy
+la democracia ~~ democracy
+la reforma ~~ reform
+la ruptura ~~ complete break (with the past)
+el consenso ~~ agreement, consensus
+el proceso ~~ process
+el rey ~~ king
+el presidente del Gobierno ~~ prime minister
+el heredero ~~ heir
+el líder ~~ leader
+el diputado ~~ member of parliament
+el general ~~ general
+la Constitución ~~ Constitution
+las elecciones generales ~~ general election
+el referéndum ~~ referendum
+legalizar ~~ to legalise
+la amnistía ~~ amnesty
+el voto ~~ vote
+el golpe de Estado ~~ coup
+el guardia civil ~~ civil guard
+el Congreso ~~ lower house of parliament
+el disparo ~~ shot
+el rehén ~~ hostage
+el tanque ~~ tank
+el terrorismo ~~ terrorism
+la ultraderecha ~~ far right
+el atentado ~~ attack
+la crisis económica ~~ economic crisis
+la incertidumbre ~~ uncertainty
+el miedo ~~ fear
+la libertad ~~ freedom
+los derechos ~~ rights
+la autonomía ~~ self-government
+ingresar en ~~ to join (an organisation)
+la memoria ~~ memory
+el pacto del olvido ~~ agreement to forget the past
+Say in Spanish: Franco died in November 1975. ~~ Franco murió en noviembre de 1975.
+Say in Spanish: The king supported democracy. ~~ El rey apoyó la democracia.
+Say in Spanish: Suárez legalised the Communist Party. ~~ Suárez legalizó el Partido Comunista.
+Say in Spanish: The first elections were in 1977. ~~ Las primeras elecciones fueron en 1977.
+Say in Spanish: Spaniards approved the Constitution. ~~ Los españoles aprobaron la Constitución.
+Say in Spanish: Tejero entered parliament with a pistol. ~~ Tejero entró en el Congreso con una pistola.
+Say in Spanish: The coup failed. ~~ El golpe fracasó.
+Say in Spanish: Many people were afraid of another war. ~~ Mucha gente tenía miedo de otra guerra.
+Say in Spanish: The political prisoners were freed. ~~ Los presos políticos fueron liberados.
+
+## T.1
+el luto ~~ mourning
+la honra ~~ honour, reputation
+el qué dirán ~~ what people will say
+la vara ~~ stick
+el encierro ~~ confinement
+la soltera ~~ unmarried woman
+rebelarse ~~ to rebel
+la represión ~~ repression
+el personaje ~~ character
+el acto ~~ act (of a play)
+la acotación ~~ stage direction
+el símbolo ~~ symbol
+el estreno ~~ first performance
+la autoridad ~~ authority
+el ambiente ~~ atmosphere
+ahorcarse ~~ to hang oneself
+Who wrote La casa de Bernarda Alba? ~~ Federico García Lorca.
+How many acts does the play have? ~~ Three.
+Where does the action take place? ~~ Inside Bernarda's house in an Andalusian village.
+How many daughters does Bernarda have? ~~ Five.
+How long does Bernarda say that the mourning will last? ~~ Eight years.
+What is Bernarda's first word on stage? ~~ Silence.
+Who is the youngest daughter? ~~ Adela.
+Who is the eldest daughter? ~~ Angustias.
+Who is going to marry Pepe el Romano at the start? ~~ Angustias.
+Why is Angustias attractive to suitors? ~~ She has money from her own father.
+Who is La Poncia? ~~ The housekeeper.
+Who is María Josefa? ~~ Bernarda's elderly mother.
+What colour is Adela's dress in Act One? ~~ Green.
+Which character never appears on stage? ~~ Pepe el Romano.
+What does Bernarda carry as a sign of power? ~~ A stick.
+How does Adela die? ~~ She hangs herself.
+Whose funeral opens the play? ~~ That of Bernarda's second husband.
+Which animal kicks the wall in Act Three? ~~ A stallion.
+What is Bernarda's last word? ~~ Silence.
+Why does Martirio steal the portrait of Pepe? ~~ She is secretly in love with him.
+Why did Enrique Humanas never come to see Martirio? ~~ Bernarda sent him away because of his family.
+What is Lorca suggesting when Adela breaks the stick? ~~ She rejects her mother's authority.
+Why does Bernarda insist that Adela died a virgin? ~~ Reputation matters more to her than truth.
+What do the white walls suggest? ~~ Purity, but also a prison.
+What does the heat add to the play? ~~ It builds up tension and desire.
+What do we learn from the story of Paca la Roseta? ~~ Women's behaviour is watched and judged.
+How does Bernarda react to the lynching of Librada's daughter? ~~ She shouts that the girl should be killed.
+What does María Josefa want? ~~ To marry by the sea and be free.
+What truth does María Josefa tell in her “madness”? ~~ None of the daughters will have the man they want.
+
+## T.2
+la deshonra ~~ dishonour
+la virginidad ~~ virginity
+los gemelos ~~ twins
+el cuchillo ~~ knife
+el obispo ~~ bishop
+el presagio ~~ omen
+la culpa ~~ guilt, blame
+el testigo ~~ witness
+el narrador ~~ narrator
+la venganza ~~ revenge
+el destino ~~ fate
+la autopsia ~~ autopsy
+el sumario ~~ court file
+la casualidad ~~ chance, coincidence
+devolver ~~ to give back
+advertir ~~ to warn
+Who wrote Crónica de una muerte anunciada? ~~ Gabriel García Márquez.
+Who is murdered in the novel? ~~ Santiago Nasar.
+Who commit the murder? ~~ The Vicario twins.
+Who is returned to her family on her wedding night? ~~ Ángela Vicario.
+Who is Bayardo San Román? ~~ The rich stranger who marries Ángela.
+Why does Bayardo give his bride back? ~~ She is not a virgin.
+What are the names of the twins? ~~ Pedro and Pablo.
+What is the twins' job? ~~ They slaughter pigs.
+Which weapons do the twins use? ~~ Knives.
+What does Santiago Nasar's family background go back to? ~~ Arab immigrants.
+Who is expected to arrive by boat that morning? ~~ The bishop.
+How old is Santiago when he dies? ~~ Twenty-one.
+Who is Santiago's mother? ~~ Plácida Linero.
+Who runs the milk shop where the twins wait? ~~ Clotilde Armenta.
+Who is Santiago's fiancée? ~~ Flora Miguel.
+How many chapters does the novel have? ~~ Five.
+How long after the crime does the narrator return to investigate? ~~ Twenty-seven years.
+Where is Santiago killed? ~~ At the door of his own house.
+When do we first learn that Santiago will die? ~~ In the opening sentence.
+Why do the twins tell so many people about their plan? ~~ They seem to hope that somebody will stop them.
+What does the mayor do when he hears of the plan? ~~ He takes the knives and sends them home to bed.
+What does Clotilde Armenta understand about the twins? ~~ They need to be freed from a terrible duty.
+Why does Plácida Linero bolt the front door? ~~ She believes that her son is already inside.
+What is Plácida Linero famous for? ~~ Interpreting other people's dreams.
+What mistake does Plácida make about her son's dream? ~~ She does not see the sign of death in the trees.
+How is the crime judged in court? ~~ As the lawful defence of honour.
+Which doubt is never cleared up? ~~ Whether Santiago was the man responsible.
+Why do many people doubt Ángela's accusation? ~~ Nobody had seen her and Santiago together.
+How does Ángela spend the years after the scandal? ~~ She writes to Bayardo week after week.
+
+## T.3
+la receta ~~ recipe
+el rancho ~~ ranch
+la hija menor ~~ youngest daughter
+la tradición ~~ tradition
+soltera ~~ single, unmarried
+el realismo mágico ~~ magical realism
+la codorniz ~~ quail
+el pétalo ~~ petal
+la revolución ~~ revolution
+el fantasma ~~ ghost
+la pasión ~~ passion
+las cerillas ~~ matches
+la colcha ~~ bedspread
+la sensualidad ~~ sensuality
+heredar ~~ to inherit
+el capítulo ~~ chapter
+Who wrote Como agua para chocolate? ~~ Laura Esquivel.
+What is happening in the country during the story? ~~ A revolution.
+What does each chapter begin with? ~~ A recipe.
+Who is the main character? ~~ Tita.
+What is Tita not allowed to do, as the youngest daughter? ~~ Marry.
+Who enforces this rule? ~~ Mamá Elena.
+Whom does Pedro marry? ~~ Rosaura.
+Why does Pedro say that he accepts this marriage? ~~ To stay close to Tita.
+Who brings Tita up in the kitchen? ~~ Nacha.
+Where is Tita born? ~~ On the kitchen table.
+What do Tita's tears fall into before the wedding? ~~ The mixture for the cake.
+Which dish makes Gertrudis burn with desire? ~~ Quails in rose petals.
+What does Gertrudis become? ~~ A general in the revolution.
+What is the name of Pedro and Rosaura's first child? ~~ Roberto.
+Which doctor looks after Tita? ~~ John Brown.
+What is the name of Rosaura's daughter? ~~ Esperanza.
+How does the novel end? ~~ A fire destroys the ranch.
+What does the title suggest about Tita? ~~ Her feelings are close to boiling over.
+What happens to the guests who eat the wedding cake? ~~ They weep with longing and are sick.
+Why can Tita feed her nephew Roberto? ~~ She miraculously has milk.
+Why is Roberto sent away to San Antonio? ~~ Mamá Elena wants to separate Tita and Pedro.
+How does Tita react to the news of Roberto's death? ~~ She accuses her mother and breaks down.
+What does Doctor Brown explain to Tita with matches? ~~ Everyone needs something to light their inner fire.
+Who was “Luz del amanecer”? ~~ Doctor Brown's Kikapú grandmother.
+What brings Tita back to life at the doctor's house? ~~ Chencha's ox-tail soup.
+What secret does Tita discover after her mother's death? ~~ Her mother had loved another man.
+Who is Gertrudis's real father? ~~ José Treviño.
+How does Mamá Elena keep her power after death? ~~ As a ghost who blames Tita.
+What does Tita do that finally drives the ghost away? ~~ She says that she hates her and claims her own life.
+
+## T.4
+el cura ~~ priest
+el campesino ~~ peasant, farm worker
+el monaguillo ~~ altar boy
+la misa de réquiem ~~ mass for the dead
+la sacristía ~~ sacristy, vestry
+el romance ~~ ballad
+el terrateniente ~~ landowner
+el duque ~~ duke
+la cueva ~~ cave
+la conciencia ~~ conscience
+traicionar ~~ to betray
+delatar ~~ to inform on
+fusilar ~~ to shoot, to execute
+el remordimiento ~~ remorse
+el bautizo ~~ baptism
+la aldea ~~ small village
+Who wrote Réquiem por un campesino español? ~~ Ramón J. Sender.
+Where was the author living when the novel first appeared in 1953? ~~ In exile.
+What was the novel's first title? ~~ Mosén Millán.
+Who is Mosén Millán? ~~ The village priest.
+What is Mosén Millán waiting to do? ~~ Celebrate a requiem mass.
+How long has Paco been dead? ~~ One year.
+Who comes in and out while the priest waits? ~~ The altar boy.
+What does the altar boy recite? ~~ A ballad about Paco's life and death.
+How many men come to the mass? ~~ Three.
+Who are these men? ~~ The rich men of the village.
+What animal gets into the church? ~~ Paco's horse.
+Where did Paco go with the priest as a boy? ~~ To the caves of the poor.
+What shocked Paco during that visit? ~~ A dying man's extreme poverty.
+Whom does Paco marry? ~~ Águeda.
+Whose land does Paco want to give to the village? ~~ The duke's.
+What is La Jerónima? ~~ A midwife and healer who loves gossip.
+Who tells the centurion where Paco is hiding? ~~ Mosén Millán.
+Where is Paco shot? ~~ By the cemetery wall.
+Why does nobody from the village come to the mass? ~~ They blame the priest for his part in Paco's death.
+Why do the three rich men offer to pay for the mass? ~~ They want to appear innocent and ease their guilt.
+Which event of April 1931 changes life in the village? ~~ The elections and the fall of the king.
+What does Paco do once he is on the village council? ~~ He refuses to go on paying rent to the duke.
+How does Mosén Millán react to the poverty in the caves? ~~ He says that there are worse things and leaves quickly.
+What does Paco decide after the visit to the caves? ~~ Something should be done to help such people.
+Who are the young men with pistols who arrive in July? ~~ Well-dressed strangers who kill peasants.
+What happens to the shoemaker? ~~ He is murdered.
+How does the priest find out where Paco is? ~~ Paco's father tells him, believing that he knows.
+What promise does the priest believe? ~~ That Paco will be given a proper trial.
+Why does Paco give himself up? ~~ He trusts the priest and fears for his family.
+
+## T.5
+el espíritu ~~ spirit
+la clarividencia ~~ second sight
+el patrón ~~ boss, landowner
+el campesino ~~ peasant
+la finca ~~ country estate
+la violación ~~ rape
+la maldición ~~ curse
+el hijo ilegítimo ~~ child born outside marriage
+el senador ~~ senator
+la reforma agraria ~~ land reform
+el golpe militar ~~ military coup
+la tortura ~~ torture
+el cuaderno ~~ notebook
+la venganza ~~ revenge
+la saga familiar ~~ family saga
+el perdón ~~ forgiveness
+Who wrote La casa de los espíritus? ~~ Isabel Allende.
+Which country's history does the novel reflect? ~~ Chile.
+Which family is at the centre of the novel? ~~ The Truebas.
+Who is Clara's husband? ~~ Esteban Trueba.
+What special gift does Clara have? ~~ She can see the future and move objects.
+What is the name of Esteban's country estate? ~~ Las Tres Marías.
+Who is Blanca's great love? ~~ Pedro Tercero García.
+Who is Blanca's daughter? ~~ Alba.
+Whom did Esteban first plan to marry? ~~ Rosa.
+What was unusual about Rosa's appearance? ~~ She had green hair.
+How does Rosa die? ~~ She drinks poison meant for her father.
+What does Clara write in? ~~ Notebooks about daily life.
+Who are the twins? ~~ Jaime and Nicolás.
+What is Jaime's profession? ~~ Doctor.
+Which party does Esteban represent as a senator? ~~ The Conservative Party.
+Whom does Alba love? ~~ Miguel, a revolutionary student.
+What event overthrows the elected government? ~~ A military coup.
+Who tortures Alba in prison? ~~ Esteban García.
+What is Barrabás? ~~ A huge dog.
+Why does Clara stop speaking as a child? ~~ She is shocked by what she sees after Rosa's death.
+How long does Clara stay silent the first time? ~~ Nine years.
+What are Clara's first words when she speaks again? ~~ That she will soon get married.
+How does Esteban treat the peasants on his estate? ~~ He improves their houses but rules them with violence.
+Who is Pancha García? ~~ A peasant girl whom Esteban rapes.
+What does Esteban García want? ~~ Revenge on the Trueba family.
+Why does Férula curse her brother? ~~ He throws her out of his house.
+What happens to Esteban's body after Férula's curse? ~~ It slowly shrinks.
+What does Esteban do to Pedro Tercero with an axe? ~~ He cuts off three of his fingers.
+How does Clara respond after Esteban hits her? ~~ She never speaks to him again.
+
+## T.6
+el coronel ~~ colonel
+la pensión ~~ pension
+el gallo de pelea ~~ fighting cock
+la espera ~~ waiting
+la dignidad ~~ dignity
+el hambre ~~ hunger
+la censura ~~ censorship
+el toque de queda ~~ curfew
+el estado de sitio ~~ state of siege
+clandestino ~~ secret, underground
+el correo ~~ post, mail
+el abogado ~~ lawyer
+la burocracia ~~ bureaucracy
+el veterano ~~ veteran
+el compadre ~~ close family friend, godfather
+la esperanza ~~ hope
+Who wrote El coronel no tiene quien le escriba? ~~ Gabriel García Márquez.
+What is the colonel waiting for? ~~ A letter about his pension.
+How old is the colonel? ~~ Seventy-five.
+What was the name of their son? ~~ Agustín.
+What happened to their son? ~~ He was shot for giving out secret papers.
+What did the son leave behind? ~~ A fighting cock.
+When are the cockfights due to begin? ~~ In January.
+Whose funeral does the colonel attend at the start? ~~ A musician's.
+Who is don Sabas? ~~ The rich man who offers to buy the cock.
+Who passes secret news sheets to the colonel? ~~ The doctor.
+How long has the colonel been waiting for his letter? ~~ Fifteen years.
+Where did the son's friends work? ~~ In a tailor's shop.
+What does the priest ring the bells for? ~~ To say which films are banned.
+What is not allowed after eleven at night? ~~ Being out in the street.
+What does the colonel say that he will not sell in the end? ~~ The cock.
+What is the last word of the novel? ~~ Shit.
+Why is the musician's death an event? ~~ It is the first natural death for many years.
+Which war did the colonel fight in as a young man? ~~ A Colombian civil war at the turn of the century.
+What does the cock stand for in the eyes of the village? ~~ Hope, dignity and the memory of Agustín.
+Why does the wife want to sell the cock? ~~ They have nothing left to eat.
+Why does the wife boil stones in a pot? ~~ So that the neighbours do not know that they have no food.
+How did don Sabas become rich? ~~ By making a deal with the mayor and buying land cheaply.
+How does don Sabas cheat the colonel? ~~ He speaks of nine hundred pesos and then offers four hundred.
+What does the colonel do about his lawyer? ~~ He takes the case away from him.
+Why is it so difficult to get the pension? ~~ Governments and officials change, and papers get lost.
+How is censorship shown? ~~ Newspapers hide the truth, and real news passes by hand.
+What happens to the colonel during the police raid? ~~ His son's killer points a gun at him, then lets him pass.
+What does the colonel's humour show? ~~ His way of keeping his dignity.
+How does the wife describe dreams or hope? ~~ You can't eat them.
+
+## F.1
+el director ~~ director
+el rodaje ~~ shooting (of a film)
+la escena ~~ scene
+el plano ~~ shot (camera)
+la banda sonora ~~ soundtrack
+la iluminación ~~ lighting
+el fauno ~~ faun
+el laberinto ~~ labyrinth
+el molino ~~ mill
+el padrastro ~~ stepfather
+la guerrilla ~~ guerrilla force
+desobedecer ~~ to disobey
+la crueldad ~~ cruelty
+el cuento de hadas ~~ fairy tale
+la prueba ~~ task, test
+el reloj ~~ watch
+Who directed El laberinto del fauno? ~~ Guillermo del Toro.
+Who is the young heroine? ~~ Ofelia.
+Who is Captain Vidal? ~~ Ofelia's stepfather.
+Why have Ofelia and her mother come to the mill? ~~ The captain wants his child to be born there.
+Who are the “maquis”? ~~ Guerrilla fighters in the hills.
+Who is Mercedes? ~~ The housekeeper who helps the resistance.
+Who is Mercedes's brother? ~~ Pedro, a guerrilla fighter.
+Which creature tells Ofelia that she is a princess? ~~ The faun.
+How many tasks must Ofelia carry out? ~~ Three.
+Where does the giant toad live? ~~ Under an old fig tree.
+What does Ofelia get from the toad? ~~ A golden key.
+Where are the Pale Man's eyes placed? ~~ In his hands.
+What does Ofelia eat at the Pale Man's table? ~~ Two grapes.
+What is Ofelia told to put under her mother's bed? ~~ A mandrake root in milk.
+What object does the captain look after so carefully? ~~ His father's watch.
+How does Ofelia's mother die? ~~ Giving birth.
+Who kills Ofelia? ~~ Captain Vidal.
+What happens to Captain Vidal at the end? ~~ He is shot by the guerrillas.
+What does Vidal do to the two rabbit hunters? ~~ He kills them, although they had told the truth.
+Why does Mercedes keep the key to the storeroom? ~~ She passes supplies to the men in the hills.
+What does Doctor Ferreiro refuse to do? ~~ Obey without thinking.
+How does the doctor help the tortured prisoner? ~~ He ends his suffering with an injection.
+What does the captain say when he has to choose between mother and baby? ~~ The doctor must save the baby.
+Why is the captain so sure that the child is a boy? ~~ He can only imagine a son who carries on his name.
+How does the captain react to the story about his father's watch? ~~ He denies that the watch exists.
+Which mistake does Ofelia make in the second task? ~~ She eats from the table, although it was forbidden.
+What must Ofelia do in the third task? ~~ Let the faun have a drop of her brother's blood.
+What does Ofelia choose in the third task? ~~ She refuses to harm her brother.
+How does Mercedes wound the captain? ~~ She cuts his mouth with a kitchen knife.
+
+## F.2
+el viento solano ~~ hot east wind
+la tumba ~~ grave
+el fantasma ~~ ghost
+el abuso ~~ abuse
+el congelador ~~ freezer
+la peluquería ~~ hairdresser's
+la telebasura ~~ trash TV
+la solidaridad ~~ solidarity
+el secreto ~~ secret
+la ausencia ~~ absence
+el cáncer ~~ cancer
+el incendio ~~ fire
+el plano cenital ~~ overhead shot
+la superstición ~~ superstition
+el maquillaje ~~ make-up
+la vecina ~~ neighbour (female)
+Who directed Volver? ~~ Pedro Almodóvar.
+Who plays Raimunda? ~~ Penélope Cruz.
+Who is Raimunda's sister? ~~ Sole.
+Who is Irene? ~~ The mother of Raimunda and Sole.
+What are the women doing in the first scene? ~~ Cleaning graves.
+Which natural force is linked with the village? ~~ The east wind.
+Who is Paula? ~~ Raimunda's teenage daughter.
+Whom does Paula kill? ~~ Paco.
+What weapon does Paula use? ~~ A kitchen knife.
+Where does Raimunda hide the body? ~~ In the restaurant freezer.
+What kind of customers does Raimunda cook for? ~~ A film crew.
+What work does Sole do at home? ~~ Hairdressing.
+Whom does Sole find in the boot of her car? ~~ Her mother.
+Whom does Irene pretend to be at Sole's flat? ~~ A Russian assistant.
+Which neighbour in the village has cancer? ~~ Agustina.
+What does Raimunda sing in the restaurant? ~~ A song called Volver.
+How were Raimunda's parents believed to have died? ~~ In a fire.
+Which prize did the actresses win together at Cannes? ~~ Best actress.
+Why does Paula kill Paco? ~~ He tries to abuse her.
+What does Paco say to Paula to excuse himself? ~~ That he is not her real father.
+How does Raimunda react to her daughter's confession? ~~ She takes the blame and cleans up the kitchen.
+Who is Paula's real father? ~~ Raimunda's own father.
+Why did Raimunda grow distant from her mother? ~~ Her mother had not noticed that she was being abused.
+What did Irene do when she found out the truth? ~~ She set fire to the hut where her husband was sleeping.
+Who died in the fire with Irene's husband? ~~ Agustina's mother.
+Why do the villagers accept that Irene is a ghost? ~~ They believe that the dead can return.
+Where had Irene been living since the fire? ~~ In Aunt Paula's house, looking after her.
+What does Agustina ask Raimunda? ~~ To ask Irene's ghost about her missing mother.
+Why does Agustina go on television? ~~ She is offered treatment in return for the story.
+
+## F.3
+la posguerra ~~ the post-war period
+la militante ~~ activist, party member (female)
+la octavilla ~~ leaflet
+detener ~~ to arrest
+el interrogatorio ~~ questioning, interrogation
+la tortura ~~ torture
+el consejo de guerra ~~ court martial
+la condena ~~ sentence
+el fusilamiento ~~ execution by firing squad
+el indulto ~~ pardon
+la celda ~~ cell
+la reclusa ~~ prisoner (female)
+el delator ~~ informer
+la inocencia ~~ innocence
+la memoria histórica ~~ historical memory
+el homenaje ~~ tribute
+Who directed Las 13 rosas? ~~ Emilio Martínez-Lázaro.
+What is the film based on? ~~ Real events.
+Who are the “thirteen roses”? ~~ Young women executed by Franco's regime.
+What has just ended when the film begins? ~~ The Spanish Civil War.
+What does Julia work as? ~~ A tram conductor.
+Who is Blanca? ~~ A married woman with a young son.
+What is the job of Blanca's husband, Enrique? ~~ Musician.
+What does Blanca's family show about her beliefs? ~~ She is a practising Catholic.
+What do the girls hand out in the streets? ~~ Leaflets against the regime.
+Who betrays his friends to the police? ~~ Teo.
+What is the sentence of the military court? ~~ Death by firing squad.
+Where were they shot? ~~ By the wall of a cemetery.
+What do the women write on their last night? ~~ Letters to their families.
+What is the name of the girl who is too young to be shot? ~~ Carmen.
+Which crime is used as an excuse for the executions? ~~ The killing of an officer, Gabaldón, and his daughter.
+Why could the women not have taken part in that crime? ~~ They were already in prison when it happened.
+Why is Blanca arrested, although she takes no part in politics? ~~ Her husband has helped a fellow musician with money.
+How do the police get information from the girls? ~~ Through beatings and torture.
+Why does Adelina's father take her to the authorities? ~~ He believes that she will be asked a few questions and freed.
+What does the scene with the bread thrown from planes show? ~~ Propaganda aimed at a starving people.
+What are the conditions in the prison like? ~~ Far too many women with little food or water.
+How do the women keep their spirits up in prison? ~~ They sing, dance and look after one another.
+What does the prison director, also called Carmen, show in the end? ~~ A trace of pity beneath her severity.
+What do the women ask for before they die? ~~ To be shot with their male companions.
+What hope is taken away from the women? ~~ That a pardon will arrive in time.
+How is the trial presented? ~~ As quick, unfair and already decided.
+What does the girls' age make the audience feel? ~~ How cruel and senseless their deaths are.
+What is the main idea of Julia's last letter? ~~ That her name should not be wiped from history.
+What does Blanca tell her son in her letter? ~~ Not to hold on to hatred.
+
+## G.1
+Which noun endings are usually feminine? ~~ -ción, -sión, -dad, -tad, -tud and -umbre, as in la libertad and la costumbre
+Which nouns ending in -a are masculine? ~~ Many in -ma from Greek (el problema, el tema, el sistema, el clima), plus el día, el mapa and el planeta
+Why do we say “el agua” but “las aguas”? ~~ A feminine noun that starts with a stressed a- takes el in the singular. It is still feminine: el agua fría
+Which adjectives lose their ending before a masculine singular noun? ~~ bueno, malo, primero, tercero, alguno and ninguno: un buen amigo, el tercer día
+What happens to “grande” before a singular noun? ~~ It becomes gran and means “great”: una gran idea. After the noun it means “big”
+Which adjectives change meaning with position? ~~ antiguo (former / old), pobre (unfortunate / without money), nuevo (another / brand new), mismo (same / self)
+How do you say “more… than” and “as… as”? ~~ más… que and tan… como. With nouns: más… que and tanto, tanta, tantos, tantas… como
+When does “than” become “de”? ~~ Before a number or amount (más de cien) and in de lo que before a verb (más de lo que crees)
+How do you say “in” after a superlative? ~~ With de: el país más grande de América Latina
+What does “lo” do before an adjective? ~~ It makes an idea: lo bueno (the good thing), lo más difícil (the hardest part)
+When do you need the personal “a”? ~~ Before a direct object that is a particular person or a pet, and before alguien and nadie: No veo a nadie
+What are the indirect object pronouns? ~~ me, te, le, nos, os, les
+What happens when le or les meets lo, la, los or las? ~~ le or les becomes se: se lo di (I gave it to him, her or them)
+In which order do two object pronouns go? ~~ Indirect first, then direct: me lo, te la, nos los, se las
+Where do object pronouns go? ~~ Before the conjugated verb, but joined to the end of an infinitive, a gerund or a positive command: verlo, viéndolo, míralo
+How do you use “cuyo”? ~~ It means “whose” and agrees with the thing owned: una mujer cuyos hijos viven fuera
+What is the difference between “que” and “lo que”? ~~ que joins to a noun (el libro que leo). lo que means “what” or “which” for a whole idea (no sé lo que quiere)
+Which relative pronouns follow a preposition? ~~ el que, la que, los que, las que (or el cual…) and quien for people: la casa en la que vivo
+When do you use “por”? ~~ Cause, exchange, by, through, along and length of time: gracias por venir, pasé por Madrid
+When do you use “para”? ~~ Purpose, destination, deadline and opinion: para mejorar, para el lunes, para mí
+Say in Spanish: The woman whose son is ill lives here. ~~ La mujer cuyo hijo está enfermo vive aquí.
+Say in Spanish: The city I live in is very noisy. ~~ La ciudad en la que vivo es muy ruidosa.
+Say in Spanish: I gave it (el libro) to them yesterday. ~~ Se lo di ayer.
+Say in Spanish: I do not know what she wants. ~~ No sé lo que quiere.
+Say in Spanish: It is the most important law in the country. ~~ Es la ley más importante del país.
+Say in Spanish: There are as many problems as before. ~~ Hay tantos problemas como antes.
+Say in Spanish: She is less optimistic than her brother. ~~ Es menos optimista que su hermano.
+Say in Spanish: We need more time. ~~ Necesitamos más tiempo.
+Say in Spanish: Nobody listened to the old woman. ~~ Nadie escuchó a la anciana.
+Say in Spanish: I have never seen anything like it. ~~ Nunca he visto nada parecido.
+Say in Spanish: The worst thing is the noise. ~~ Lo peor es el ruido.
+Say in Spanish: More than half of young people live with their parents. ~~ Más de la mitad de los jóvenes vive con sus padres.
+Say in Spanish: My house is older than yours (to a friend). ~~ Mi casa es más antigua que la tuya.
+Say in Spanish: Those who arrive late cannot enter. ~~ Los que llegan tarde no pueden entrar.
+Say in Spanish: They like traditions. ~~ Les gustan las tradiciones.
+Say in Spanish: He left without saying anything. ~~ Se fue sin decir nada.
+Say in Spanish: I am looking for my sister. ~~ Busco a mi hermana.
+Say in Spanish: Tell me the truth (to a friend). ~~ Dime la verdad.
+Say in Spanish: Do not tell her (to a friend, it). ~~ No se lo digas.
+Say in Spanish: The former president has written a book. ~~ El antiguo presidente ha escrito un libro.
+Say in Spanish: We thanked them for their help. ~~ Les dimos las gracias por su ayuda.
+Say in Spanish: It must be finished by Friday. ~~ Tiene que estar terminado para el viernes.
+Say in Spanish: These photos are better than those. ~~ Estas fotos son mejores que esas.
+Say in Spanish: It is easier than it seems. ~~ Es más fácil de lo que parece.
+Say in Spanish: No party has a majority. ~~ Ningún partido tiene mayoría.
+
+## G.2
+Which verbs change their stem in the present? ~~ Many: e to ie (querer, quiero), o to ue (poder, puedo) and e to i (pedir, pido). Not in the nosotros or vosotros forms
+Which common verbs have an irregular “yo” form in the present? ~~ hago, pongo, salgo, tengo, vengo, digo, traigo, conozco, sé, doy, voy
+How do you form the preterite of regular verbs? ~~ -ar: -é, -aste, -ó, -amos, -asteis, -aron. -er and -ir: -í, -iste, -ió, -imos, -isteis, -ieron
+What are the irregular preterite stems of tener, estar, poder, poner, saber and haber? ~~ tuv-, estuv-, pud-, pus-, sup-, hub-
+What are the irregular preterite stems of hacer, querer, venir, decir and traer? ~~ hic- (él hizo), quis-, vin-, dij-, traj-
+Which spelling changes are there in the yo form of the preterite? ~~ -car to -qué, -gar to -gué, -zar to -cé: busqué, llegué, empecé
+Which -ir verbs change in the preterite? ~~ Stem-changing ones, in the él and ellos forms: pidió, sintieron, durmió, murieron
+How do you form the imperfect? ~~ -ar: -aba, -abas, -aba, -ábamos, -abais, -aban. -er and -ir: -ía, -ías, -ía, -íamos, -íais, -ían
+Which verbs are irregular in the imperfect? ~~ Only three: ser (era), ir (iba) and ver (veía)
+When do you use the preterite? ~~ For completed events, with a clear start or end, and for the steps of a story
+When do you use the imperfect? ~~ For descriptions, habits, feelings and actions that were going on
+How do you form the perfect tense? ~~ he, has, ha, hemos, habéis, han + past participle. The participle does not change: han llegado
+Which past participles are irregular? ~~ abierto, cubierto, dicho, escrito, hecho, muerto, puesto, roto, visto, vuelto
+How do you form the pluperfect? ~~ había, habías, había, habíamos, habíais, habían + past participle: habían votado
+How do you form the future? ~~ The infinitive + -é, -ás, -á, -emos, -éis, -án
+Which verbs have an irregular future stem? ~~ dir-, har-, podr-, pondr-, querr-, sabr-, saldr-, tendr-, vendr-, habr-
+How do you form the conditional? ~~ The future stem + -ía, -ías, -ía, -íamos, -íais, -ían: diría, tendrían
+How do you say that something has been going on for some time? ~~ Present tense + desde hace, or llevar + time + gerund: llevo dos años estudiando
+Which verbs change meaning in the preterite? ~~ conocí (I met), supe (I found out), quise (I tried), no quise (I refused), pude (I managed)
+What follows a preposition in Spanish? ~~ The infinitive, never the gerund: antes de salir, sin decir nada
+Say in Spanish: I met my best friend at school. ~~ Conocí a mi mejor amigo en el colegio.
+Say in Spanish: We used to spend our summers in Galicia. ~~ Pasábamos los veranos en Galicia.
+Say in Spanish: They have been living in Chile for six years. ~~ Viven en Chile desde hace seis años.
+Say in Spanish: She had never seen the sea. ~~ Nunca había visto el mar.
+Say in Spanish: What were you doing when I called you (to a friend)? ~~ ¿Qué estabas haciendo cuando te llamé?
+Say in Spanish: The government will have to change the law. ~~ El gobierno tendrá que cambiar la ley.
+Say in Spanish: He told me the truth. ~~ Me dijo la verdad.
+Say in Spanish: They did not want to go in. ~~ No querían entrar.
+Say in Spanish: I have written three letters. ~~ He escrito tres cartas.
+Say in Spanish: There was a lot of poverty in those years. ~~ Había mucha pobreza en aquellos años.
+Say in Spanish: There was an accident last night. ~~ Anoche hubo un accidente.
+Say in Spanish: She found out the truth yesterday. ~~ Supo la verdad ayer.
+Say in Spanish: We were eating when the police came in. ~~ Estábamos comiendo cuando entró la policía.
+Say in Spanish: The population continues to grow. ~~ La población sigue creciendo.
+Say in Spanish: He stopped smoking two years ago. ~~ Dejó de fumar hace dos años.
+Say in Spanish: They have just arrived. ~~ Acaban de llegar.
+Say in Spanish: I began to work at sixteen. ~~ Empecé a trabajar a los dieciséis años.
+Say in Spanish: Next year there will be elections. ~~ El año que viene habrá elecciones.
+Say in Spanish: My grandparents had emigrated before the war. ~~ Mis abuelos habían emigrado antes de la guerra.
+Say in Spanish: She put the letter on the table. ~~ Puso la carta en la mesa.
+Say in Spanish: They brought their own food. ~~ Trajeron su propia comida.
+Say in Spanish: He died in 1936. ~~ Murió en 1936.
+Say in Spanish: They asked for more freedom. ~~ Pidieron más libertad.
+Say in Spanish: You spend a lot of time talking (to a friend). ~~ Pasas mucho tiempo hablando.
+Say in Spanish: By 2050, the population will have doubled. ~~ Para 2050, la población se habrá duplicado.
+
+## G.3
+How do you form the present subjunctive? ~~ Take the yo form, remove -o and add the opposite endings. -ar: -e, -es, -e, -emos, -éis, -en. -er and -ir: -a, -as, -a, -amos, -áis, -an
+Which verbs are irregular in the present subjunctive? ~~ ser (sea), ir (vaya), haber (haya), saber (sepa), estar (esté) and dar (dé)
+How do you form the imperfect subjunctive? ~~ Take the ellos form of the preterite, remove -ron and add -ra, -ras, -ra, -ramos, -rais, -ran: hicieron, hiciera
+Is there a second form of the imperfect subjunctive? ~~ Yes, -se: hablase, comiese. It means the same as hablara, comiera
+Which verbs of wishing need the subjunctive? ~~ querer que, esperar que, preferir que, pedir que, exigir que, permitir que
+Which feelings need the subjunctive? ~~ alegrarse de que, sentir que, tener miedo de que, me sorprende que, es una pena que
+What follows creer que and no creer que? ~~ creer que + indicative. no creer que + subjunctive
+Which link words always take the subjunctive? ~~ para que, sin que, antes de que, a menos que, con tal de que
+What follows “cuando”? ~~ The subjunctive for the future (cuando llegue). The indicative for the present or past (cuando llego, cuando llegó)
+When does “aunque” take the subjunctive? ~~ When it means “even if”. With a known fact, “although”, use the indicative
+When do you use the subjunctive after “que” in a description? ~~ When the thing may not exist: busco a alguien que sepa ruso, no hay nadie que lo entienda
+What follows “ojalá”? ~~ The subjunctive: ojalá venga (let's hope he comes), ojalá viniera (if only he came)
+Which tenses go in a sentence with a real “si”? ~~ si + present, then future, present or command: si puedo, iré
+Which tenses go with an imagined “si”? ~~ si + imperfect subjunctive, then conditional: si pudiera, iría
+Which tenses go with a past that did not happen? ~~ si + pluperfect subjunctive, then conditional perfect: si hubiera podido, habría ido
+What never follows “si” when it means “if” in a condition? ~~ The present subjunctive, the future or the conditional
+What does the conditional do in reported speech? ~~ It reports the future from a past moment: dijo que vendría
+How do you make a positive command to a friend? ~~ Use the él form of the present: habla, come. Eight are irregular: di, haz, ve, pon, sal, sé, ten, ven
+How do you make a negative command? ~~ no + present subjunctive: no hables, no lo hagas, no se vayan
+Which tense follows a main verb in the past? ~~ The imperfect subjunctive: quería que vinieras
+Say in Spanish: I want you to tell me the truth (to a friend). ~~ Quiero que me digas la verdad.
+Say in Spanish: It is important that everybody votes. ~~ Es importante que todo el mundo vote.
+Say in Spanish: I do not believe that it is fair. ~~ No creo que sea justo.
+Say in Spanish: When I finish my studies, I will travel. ~~ Cuando termine mis estudios, viajaré.
+Say in Spanish: If I had more time, I would learn Catalan. ~~ Si tuviera más tiempo, aprendería catalán.
+Say in Spanish: If it rains, we will stay at home. ~~ Si llueve, nos quedaremos en casa.
+Say in Spanish: Don't touch it (el cuadro, to a friend)! ~~ ¡No lo toques!
+Say in Spanish: She works so that her children can study. ~~ Trabaja para que sus hijos puedan estudiar.
+Say in Spanish: I am sorry that you are ill (to a friend). ~~ Siento que estés enfermo.
+Say in Spanish: They would prefer to live in the country. ~~ Preferirían vivir en el campo.
+Say in Spanish: We must act before it is too late. ~~ Debemos actuar antes de que sea demasiado tarde.
+Say in Spanish: He asked me to help him. ~~ Me pidió que lo ayudara.
+Say in Spanish: Perhaps there will be changes. ~~ Quizás haya cambios.
+Say in Spanish: There is no law that protects them. ~~ No hay ninguna ley que los proteja.
+Say in Spanish: I would not have said it. ~~ Yo no lo habría dicho.
+Say in Spanish: Come here (to a friend)! ~~ ¡Ven aquí!
+Say in Spanish: Let's go! ~~ ¡Vamos!
+Say in Spanish: He speaks as if he were the king. ~~ Habla como si fuera el rey.
+Say in Spanish: It surprises me that nobody protests. ~~ Me sorprende que nadie proteste.
+Say in Spanish: I will call you when I arrive (to a friend). ~~ Te llamaré cuando llegue.
+Say in Spanish: They let us go in without paying. ~~ Nos dejaron entrar sin pagar.
+Say in Spanish: The teacher wanted us to read more. ~~ El profesor quería que leyéramos más.
+Say in Spanish: If they had voted, they would have won. ~~ Si hubieran votado, habrían ganado.
+Say in Spanish: It is a pity that they have closed the cinema. ~~ Es una pena que hayan cerrado el cine.
+Say in Spanish: You could have told me (to a friend). ~~ Podrías habérmelo dicho.
+
+## G.4
+What is “ser” used for? ~~ Identity, nationality, jobs, material, character, time, dates and where an event takes place
+What is “estar” used for? ~~ Where something is, moods, states, results of a change and actions in progress
+How does “listo” change its meaning? ~~ ser listo means “to be clever”. estar listo means “to be ready”
+How do “aburrido” and “cansado” change with ser and estar? ~~ es aburrido: it is boring. está aburrido: he is bored. es cansado: it is tiring. está cansado: he is tired
+Which verb goes with “muerto” and “vivo”? ~~ estar: está muerto, está vivo. (ser vivo means “to be sharp”)
+What is the difference between “hay” and “está”? ~~ hay says that something exists (hay un banco). está says where a known thing is (el banco está en la plaza)
+How do you form the passive? ~~ ser + past participle, which agrees with the subject, + por: las casas fueron construidas por presos
+What is the difference between “fue cerrada” and “estaba cerrada”? ~~ fue cerrada is the action (somebody closed it). estaba cerrada is the result (it was shut)
+How does Spanish usually avoid the passive? ~~ With se + verb (se construyeron casas) or with “they” (construyeron casas)
+Which form does the verb take after “se” in this use? ~~ It agrees with the thing: se vende pan, se venden libros. With a person and “a” it stays singular: se detuvo a los líderes
+Why can't you say “fui dado un libro”? ~~ An indirect object can't be the subject of a Spanish passive. Say me dieron un libro
+When do you use “sino” instead of “pero”? ~~ After a negative, to correct it: no es rojo, sino azul. Before a verb use sino que
+How do you write porque, por qué and el porqué? ~~ porque: because. ¿por qué?: why? el porqué: the reason
+How do tenses change in reported speech after a past verb? ~~ present to imperfect, perfect or preterite to pluperfect, future to conditional
+How do you say “on doing” or “when doing” something? ~~ al + infinitive: al llegar a casa, vio la carta
+What does hacer + infinitive mean? ~~ To make somebody do something: me hizo esperar
+Which verbs are followed by “a” before an infinitive? ~~ empezar, aprender, ayudar, invitar, volver, negarse, atreverse
+Which verbs are followed by “de” before an infinitive? ~~ acabar, dejar, tratar, alegrarse, olvidarse, encargarse
+Which verbs are followed by “en” or “con”? ~~ en: insistir, consistir, tardar, pensar, confiar. con: soñar, contar, amenazar
+How do you put stress on one part of a sentence? ~~ Fue… quien, cuando, donde: fue Suárez quien legalizó los partidos
+Say in Spanish: The prisoners were freed in 1977. ~~ Los presos fueron liberados en 1977.
+Say in Spanish: The door was open. ~~ La puerta estaba abierta.
+Say in Spanish: Catalan is spoken in several regions. ~~ El catalán se habla en varias regiones.
+Say in Spanish: New schools were built. ~~ Se construyeron nuevas escuelas.
+Say in Spanish: They gave us a second chance. ~~ Nos dieron una segunda oportunidad.
+Say in Spanish: The concert is in the main square. ~~ El concierto es en la plaza mayor.
+Say in Spanish: She is Argentinian, but she is in Spain now. ~~ Es argentina, pero ahora está en España.
+Say in Spanish: He is dead. ~~ Está muerto.
+Say in Spanish: My soup is cold. ~~ Mi sopa está fría.
+Say in Spanish: The film is based on a novel. ~~ La película está basada en una novela.
+Say in Spanish: They began to protest. ~~ Empezaron a protestar.
+Say in Spanish: He tried to escape. ~~ Trató de escapar.
+Say in Spanish: I dream of living in Peru. ~~ Sueño con vivir en Perú.
+Say in Spanish: It depends on the government. ~~ Depende del gobierno.
+Say in Spanish: She said that she had lost her passport. ~~ Dijo que había perdido el pasaporte.
+Say in Spanish: He asked if we were hungry. ~~ Preguntó si teníamos hambre.
+Say in Spanish: It is not a right but a privilege. ~~ No es un derecho, sino un privilegio.
+Say in Spanish: On leaving prison, he wrote a book. ~~ Al salir de la cárcel, escribió un libro.
+Say in Spanish: In spite of the rain, thousands came. ~~ A pesar de la lluvia, vinieron miles de personas.
+Say in Spanish: It was Suárez who legalised the party. ~~ Fue Suárez quien legalizó el partido.
+Say in Spanish: The teacher made us repeat the sentence. ~~ El profesor nos hizo repetir la frase.
+Say in Spanish: We are thinking about the future. ~~ Pensamos en el futuro.
+Say in Spanish: They refused to obey. ~~ Se negaron a obedecer.
+Say in Spanish: The problem is due to the lack of work. ~~ El problema se debe a la falta de trabajo.
+Say in Spanish: It is believed that the figures are false. ~~ Se cree que las cifras son falsas.
+
+## E.1
+What do you do before you listen? ~~ Read the title and all the questions, underline question words and predict key vocabulary
+Who controls the recording in Paper 1? ~~ You do. You can pause, go back and listen again
+In which order do questions usually come? ~~ In the same order as the information in the recording or text
+Do you answer questions on the texts in English? ~~ No. You answer in Spanish, except for the translation into English
+What does “in your own words” mean? ~~ Keep the meaning but change the wording: synonyms, a different structure, a different word class
+How can you turn a noun phrase into your own words? ~~ Use a verb: “the closure of the school” becomes “the school closed”
+How can a negative help you to reword? ~~ Say the opposite: “it is forbidden” becomes “you are not allowed to”
+What should you listen for with figures? ~~ Whether the number goes up or down, what it refers to, and words such as nearly, more than, hardly
+What is a distractor? ~~ A detail in the source that looks like the answer but does not fit the question
+What do you do with a mark of (2) or (3)? ~~ Give two or three separate facts and no more
+Why can extra details lose marks? ~~ A wrong extra detail can contradict a right answer
+What should you check when the text says “I”? ~~ Change the person in your answer: “I” becomes “he” or “she”
+What does a summary never include? ~~ Your own opinion or facts from outside the source
+What does the listening summary reward? ~~ The right facts under each heading, in clear Spanish
+How are the 80 marks of Paper 1 shared? ~~ 30 for listening, 30 for reading and 20 for translation into English
+How long is Paper 1 and what is it worth? ~~ 2 hours, 80 marks, 40% of the A-level
+How do you plan a summary? ~~ One short group of facts for each bullet or heading, in the order given
+What is the best first use of a recording? ~~ Listen once for the general idea before you write details
+What do words such as “however” tell you? ~~ A contrast is coming, and the real answer often follows it
+What should you do when you do not know a word? ~~ Use the context, the word family and similar English words to work it out
+What is a false friend? ~~ A word that looks like an English one but means something else
+How do you deal with a question you can't answer? ~~ Mark it, move on and come back. Never leave a gap at the end
+How do you tell a speaker's attitude? ~~ Listen to tone, adjectives and phrases that show approval or doubt
+Why read the last paragraph with care? ~~ It often contains the writer's own conclusion
+How long should you leave to check? ~~ About ten minutes at the end of the paper
+un tercio ~~ a third
+la mayoría de la gente ~~ most people
+según, de acuerdo con ~~ according to
+aumentar, disminuir ~~ to increase, to decrease
+en cambio ~~ on the other hand
+apenas ~~ hardly, barely
+How long is Paper 1? ~~ 2 hours.
+How many marks is Paper 1 worth? ~~ 80.
+Who controls the listening recording in Paper 1? ~~ You do, on your own.
+Which part of the course do the recordings and texts in Paper 1 come from? ~~ The themes on society, culture and politics.
+What should you do before you play a recording? ~~ Read the questions and underline key words.
+What does the listening summary ask you to do? ~~ Give the main points under the headings given.
+How many marks are there for listening on Paper 1? ~~ 30.
+How many marks are there for reading on Paper 1, before the translation? ~~ 30.
+What does “in your own words” ask you to do? ~~ Change the wording but keep the meaning.
+How should you answer a question marked for one fact? ~~ With a short, precise answer.
+What is the best thing to do if you miss a word in the recording? ~~ Go back a few seconds and listen again.
+What is a synonym? ~~ A word with nearly the same meaning.
+Why do questions often use synonyms? ~~ To test whether you have understood.
+Which detail is easiest to check at the end? ~~ Whether every question has an answer.
+
+## E.2
+How should you begin a translation? ~~ Read the whole passage before you write anything
+How is a translation marked? ~~ The passage is divided into small sections and each correct section earns credit
+Where are the translations in the Edexcel exam? ~~ Into English on Paper 1 (20 marks) and into Spanish on Paper 2 (20 marks)
+Should you leave a gap for an unknown word? ~~ No. A sensible guess can earn credit, a gap can't
+What do you check first in a translation into Spanish? ~~ Verbs: person, tense and ending
+What do you check in a translation into English? ~~ That nothing is missing and that it sounds natural
+How do you translate “used to”? ~~ With the past tense for habits
+How do you translate “have been doing for…” when it still goes on? ~~ With the present tense in Spanish
+What is the safest way to deal with an idiom? ~~ Translate its meaning, not its words
+What if the English word has several meanings? ~~ Decide what it means in this sentence before you look for the word in Spanish
+How do you translate “people” when nobody in particular is meant? ~~ Often with the word for “one”, or with a reflexive verb
+What does “would” mean in translation? ~~ It may be conditional, a past habit or the future seen from the past
+What do you do with a very long sentence? ~~ Find the main verb first, then add the other parts
+How do you treat titles, names and years? ~~ Keep names and years exactly as they are
+How do you deal with “which” when it means a whole idea? ~~ Use the special form in Spanish, not the ordinary relative pronoun
+How many versions should you write for one word? ~~ One. Two answers can cancel each other
+What is the danger of words that look English? ~~ They may be false friends
+actualmente ~~ currently, not “actually”
+una librería ~~ a bookshop, not “a library”
+embarazada ~~ pregnant, not “embarrassed”
+asistir a ~~ to attend, not “to assist”
+realizar ~~ to carry out, not “to realise”
+sensible ~~ sensitive, not “sensible”
+un éxito ~~ a success, not “an exit”
+pretender ~~ to aim to, not “to pretend”
+soportar ~~ to put up with, not “to support”
+los parientes ~~ relatives, not “parents”
+la carrera ~~ degree course, race or career
+el paro ~~ unemployment
+How many marks is each translation on Paper 1 worth? ~~ 20.
+Where do you translate into Spanish? ~~ On Paper 2.
+What does the examiner give credit for in a translation? ~~ Each small section that is correct.
+How long is the passage for translation, roughly? ~~ At least 100 words.
+What should you do first with a passage? ~~ Read all of it for the general meaning.
+What is a false friend? ~~ A word that looks like an English word but means something else.
+What is an idiom? ~~ A phrase whose meaning is not the sum of its words.
+Which is the best rule for tenses in translation? ~~ Check what time each verb refers to.
+What should you do with a word that you do not know? ~~ Work it out from the context and write something.
+What does “actualmente” mean? ~~ currently.
+What does “una librería” mean? ~~ a bookshop.
+What does “asistir a una reunión” mean? ~~ to attend a meeting.
+What does “sensible” mean? ~~ sensitive.
+What does “eventualmente” usually mean? ~~ possibly.
+Which is right for “I am hungry”? ~~ Tengo hambre..
+Which is right for “in 2020”? ~~ en 2020.
+
+## E.3
+How many works do you write about in Paper 2? ~~ Two: a text and a film, or two texts
+How long should each essay be? ~~ 300 to 350 words
+How is each essay marked? ~~ 20 marks for critical response, 20 for range of language and 10 for accuracy
+What are the parts of a good paragraph? ~~ Point, evidence, analysis, link to the question
+What should you never do in a set-work essay? ~~ Retell the story from beginning to end
+Which tense do you use to discuss a work? ~~ The present tense
+What is a thesis? ~~ Your main answer to the question, given in the introduction
+What do you do with “To what extent…”? ~~ Look at both sides and reach a clear judgement
+What makes evidence precise? ~~ An exact scene, object, gesture or short quotation
+How long should a quotation be? ~~ Only a few words, followed by an explanation
+What is context for? ~~ To explain a choice in the work, not to fill a page
+What is the difference between a theme and a symbol? ~~ A theme is an idea in the work. A symbol is an object or image that stands for an idea
+How do you deal with a different reading of the work? ~~ Mention it, then say why yours is more convincing
+How many key scenes should you know well? ~~ Six or seven that fit several themes
+What do you write in the last sentence of a paragraph? ~~ A link back to the question
+How long do you plan for? ~~ About five minutes for each essay
+What is a close-up used for? ~~ To show emotion or the importance of a detail
+What is dramatic irony? ~~ The audience knows something that a character does not
+What is an open ending? ~~ One that leaves the main question unanswered
+What is a narrator you can't fully trust? ~~ One whose view is limited or biased, so the reader must judge
+a través de este personaje, el autor denuncia… ~~ through this character, the author condemns…
+esta escena pone de manifiesto… ~~ this scene highlights…
+por un lado… por otro ~~ on the one hand… on the other
+es cierto que… pero ~~ it is true that… but
+se podría objetar que… ~~ it could be objected that…
+en resumen, en definitiva ~~ in short, when all is said and done
+el dramaturgo, el director ~~ playwright, director
+un primer plano, un plano general ~~ a close-up, a wide shot
+el desenlace ~~ the ending, how the plot is resolved
+encarnar, simbolizar ~~ to embody, to symbolise
+How many essays do you write on Paper 2? ~~ Two.
+How long is each essay supposed to be? ~~ 300 to 350 words.
+How many marks is each essay worth? ~~ 50.
+Which combination of works is allowed? ~~ A text and a film, or two texts.
+How many questions are you given on each work? ~~ Two, and you answer one.
+What should you spend the first minutes on? ~~ Choosing the question and making a plan.
+What does a good introduction do? ~~ It answers the question briefly and shows your line of argument.
+What belongs in each main paragraph? ~~ One point with evidence and analysis.
+What is evidence in a literature essay? ~~ A precise moment, detail or short quotation from the work.
+What does “analyse” ask you to do? ~~ Explain how and why something works.
+What should the conclusion do? ~~ Give a clear final answer to the question.
+Which tense is usual when you write about a work? ~~ The present.
+What is a theme? ~~ A main idea that runs through a work.
+What is a narrator? ~~ The voice that tells the story.
+What is a close-up? ~~ A shot that fills the screen with a face or detail.
+
+## E.4
+How long is the speaking exam? ~~ 21 to 23 minutes, with 5 minutes of preparation
+How is the speaking exam marked? ~~ 72 marks: 30 for the discussion of a theme and 42 for the research project
+What is the first task? ~~ A discussion about a theme based on short statements
+What is the second task? ~~ A presentation of about two minutes on your research, then a discussion
+What should your research be about? ~~ A question that is linked to a Spanish-speaking country
+How do you develop an answer? ~~ Opinion, reason, example, other side, conclusion
+What do you note in the five minutes of preparation? ~~ Key ideas, facts from the country, useful words, possible questions
+What do you do if you do not understand? ~~ Ask in Spanish for the question to be repeated or explained
+How do you make a point with a fact? ~~ Give the fact, say what it shows, link it to your view
+What makes a good project title? ~~ A precise question that can be argued about
+What is a reliable source? ~~ One with a known author, a date and evidence you can check
+How many main findings fit into two minutes? ~~ Two or three
+How do you correct a mistake in speech? ~~ Say the right form calmly and continue
+What does the examiner look for in the first task? ~~ Knowledge of the society, accurate and varied language, and good interaction
+How do you deal with an opposing view? ~~ Accept what is true in it, then answer with evidence
+Why not learn answers by heart? ~~ They sound unnatural and rarely fit the question
+How do you practise fluency? ~~ Speak from key words, record yourself and try again
+What do you do with your conclusion if you are challenged? ~~ Defend it or adjust it, with reasons
+What should you know for each theme? ~~ Three facts, two examples, one law or event, and your own view
+en mi opinión, a mi parecer ~~ in my opinion
+me parece que ~~ it seems to me that
+no comparto esa opinión ~~ I do not share that view
+es una buena pregunta ~~ that is a good question
+a ver, pues, digamos que ~~ let's see, well, let's say that
+es decir ~~ that is to say
+dicho esto ~~ that said
+a propósito de eso ~~ on that subject
+según las cifras ~~ according to the figures
+no hay que olvidar que ~~ we must not forget that
+How long does the speaking exam last, with preparation time? ~~ 21 to 23 minutes.
+How long do you have to prepare the first task? ~~ 5 minutes.
+How many marks is the speaking exam worth? ~~ 72.
+What is the first part of the exam about? ~~ A theme from the course.
+What is the second part of the exam about? ~~ Your own research project.
+Which country should your research be linked to? ~~ A country where Spanish is spoken.
+Who chooses the topic of the research project? ~~ You do.
+How long may your presentation last? ~~ About 2 minutes.
+What follows the presentation? ~~ A discussion about your research.
+What should you use in your research? ~~ Several sources in Spanish.
+What is the best kind of title for a project? ~~ A precise question.
+What does the examiner want most in the discussion? ~~ Ideas that are developed and supported.
+What should you do if you do not understand a question? ~~ Ask for it to be repeated, in Spanish.
+What does the card for the first task contain? ~~ Two short statements on the theme.
+Which phrase type helps you to gain thinking time? ~~ A natural filler in Spanish.
+What does “spontaneous” mean in the mark scheme? ~~ You react without a script.

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.4 — Réquiem por un campesino español</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.4 Réquiem por un campesino español</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set novel for Paper 2: <em>Réquiem por un campesino español</em> by Ramón J. Sender. These notes cover the background, the plot, the characters, the themes and the techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The author and the background</h2>
+
+<p>Sender (1901 to 1982) came from a village in Aragón. He was a journalist and fought for the Republic. His wife and his brother were shot by Franco's side in 1936. He left Spain in 1938 and lived in Mexico and the United States.</p>
+
+<p>The book came out in Mexico in 1953 as <em>Mosén Millán</em>, and got its present title in 1960. It was banned in Spain until the 1970s.</p>
+
+<table>
+    <tr><th>Year</th><th>In Spain</th><th>In the village</th></tr>
+    <tr><td>before 1931</td><td>King Alfonso XIII, great landowners</td><td>rent is paid to a duke who never comes</td></tr>
+    <tr><td>April 1931</td><td>the Republic is born</td><td>Paco is elected and stops the rent</td></tr>
+    <tr><td>July 1936</td><td>Franco's rising</td><td>armed strangers murder the reformers</td></tr>
+</table>
+
+<h2>2. The plot</h2>
+
+<p><strong>The present.</strong> Mosén Millán sits in the sacristy. In a few minutes he will say a mass for Paco el del Molino, who died a year ago. Nobody comes, except the three rich men who were his enemies. The altar boy recites a ballad about Paco. A horse gets into the empty church. It is Paco's.</p>
+
+<p><strong>The past, in the priest's memory.</strong></p>
+
+<ol>
+    <li>He baptises Paco. The boy is lively and curious, and helps at mass.</li>
+    <li>They visit a dying man in <strong>the caves</strong>. Paco is shaken by such poverty. The priest accepts it.</li>
+    <li>Paco grows up, falls in love with <strong>Águeda</strong> and marries her.</li>
+    <li>The Republic comes. On the council, Paco refuses to pay the duke and wants to help the people of the caves.</li>
+    <li>In July 1936 the <em>señoritos</em> come with pistols. The shoemaker and several peasants are killed. Paco hides.</li>
+    <li>His father, thinking that the priest already knows, tells him the place. The centurion presses the priest, promises a trial, and he gives way.</li>
+    <li>The priest persuades Paco to surrender. There is no trial. He hears his confession and watches him shot with two others.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Paco</strong></td><td>generous, practical, asks questions, trusts the priest</td></tr>
+    <tr><td><strong>Mosén Millán</strong></td><td>fond of Paco, weak, tortured by guilt</td></tr>
+    <tr><td><strong>Don Valeriano</strong></td><td>the duke's manager, made mayor by the killers</td></tr>
+    <tr><td><strong>Don Gumersindo</strong></td><td>rich and self-important</td></tr>
+    <tr><td><strong>Don Cástulo</strong></td><td>friend of whoever is in power, lends his car to both sides</td></tr>
+    <tr><td><strong>La Jerónima</strong></td><td>midwife, healer and voice of the people</td></tr>
+    <tr><td><strong>The shoemaker</strong></td><td>free thinker, one of the first victims</td></tr>
+    <tr><td><strong>The altar boy</strong></td><td>innocent witness who saw it all</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Guilt.</strong> What does it mean to do nothing?</li>
+    <li><strong>Social injustice.</strong> The caves on one side, the duke on the other.</li>
+    <li><strong>The Church</strong> and its closeness to power.</li>
+    <li><strong>Betrayal.</strong> Of a friend, and of a whole people.</li>
+    <li><strong>Memory.</strong> The rich want to pay and forget. The people sing and remember.</li>
+</ul>
+
+<div class="definition">
+    <strong>A silent verdict.</strong> The most powerful accusation in the book is a row of empty benches.
+</div>
+
+<h2>5. Techniques</h2>
+
+<ul>
+    <li><strong>Two times at once:</strong> a wait of about half an hour, and the twenty-six years of Paco's life.</li>
+    <li><strong>Three versions:</strong> the priest's memories, the boy's ballad and the reader's own conclusions.</li>
+    <li><strong>Repetition:</strong> the priest keeps asking whether anyone has come.</li>
+    <li><strong>Symbols:</strong> the horse, the watch and handkerchief, the bells, the bare church.</li>
+    <li><strong>Christian parallels:</strong> an innocent man betrayed and killed between two others.</li>
+    <li><strong>A plain style</strong>, close to a report, which makes the violence more shocking.</li>
+</ul>
+
+<div class="exam-tip">Quote short words rather than long lines. <em>El carasol, las cuevas, el centurión</em> already show that you know the text.</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Was the priest deceived, or did he prefer not to see?</li>
+    <li>Is Paco a revolutionary, or just a decent man?</li>
+    <li>Is the novel against religion, or against a Church that forgets the poor?</li>
+</ul>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>La acción del presente dura apenas media hora.</em></li>
+    <li><em>Sender denuncia la complicidad de la Iglesia.</em></li>
+    <li><em>El cura se comporta como si no hubiera podido evitarlo.</em></li>
+    <li><em>Paco encarna las esperanzas de los campesinos.</em></li>
+    <li><em>El hecho de que nadie acuda a la misa es muy significativo.</em></li>
+    <li><em>Por mucho que el cura intente justificarse, el lector lo considera responsable.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el cura</strong></td><td>priest</td></tr>
+    <tr><td><strong>el campesino</strong></td><td>peasant, farm worker</td></tr>
+    <tr><td><strong>el monaguillo</strong></td><td>altar boy</td></tr>
+    <tr><td><strong>la misa de réquiem</strong></td><td>mass for the dead</td></tr>
+    <tr><td><strong>la sacristía</strong></td><td>sacristy, vestry</td></tr>
+    <tr><td><strong>el romance</strong></td><td>ballad</td></tr>
+    <tr><td><strong>el terrateniente</strong></td><td>landowner</td></tr>
+    <tr><td><strong>el duque</strong></td><td>duke</td></tr>
+    <tr><td><strong>la cueva</strong></td><td>cave</td></tr>
+    <tr><td><strong>la conciencia</strong></td><td>conscience</td></tr>
+    <tr><td><strong>traicionar</strong></td><td>to betray</td></tr>
+    <tr><td><strong>delatar</strong></td><td>to inform on</td></tr>
+    <tr><td><strong>fusilar</strong></td><td>to shoot, to execute</td></tr>
+    <tr><td><strong>el remordimiento</strong></td><td>remorse</td></tr>
+    <tr><td><strong>el bautizo</strong></td><td>baptism</td></tr>
+    <tr><td><strong>la aldea</strong></td><td>small village</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analice la culpa de Mosén Millán.</strong></p>
+
+<div class="answer">
+    <p>Mosén Millán no dispara, pero sin él Paco no habría muerto. Primero consigue que el padre le revele el escondite, y después, bajo presión, se lo dice al centurión a cambio de la promesa de un juicio. Es ingenuo creer a hombres que ya han asesinado a varios vecinos. Sender no lo presenta como un monstruo: el cura quería a Paco y vive atormentado por los recuerdos. Sin embargo, su costumbre de aceptar la injusticia como algo natural lo convierte en cómplice. La iglesia vacía demuestra que el pueblo lo ha juzgado.</p>
+</div>
+
+<p><strong>Explique la importancia de la visita a las cuevas.</strong></p>
+
+<div class="answer">
+    <p>Cuando Paco es niño, acompaña al cura a dar los últimos sacramentos a un moribundo que vive en una cueva. No hay luz, ni agua, ni fuego, y el hombre tiene los pies hinchados. Paco pregunta por qué nadie lo ayuda, pero Mosén Millán responde que hay desgracias peores que la pobreza. Este contraste es fundamental: el niño ve un problema que hay que resolver, mientras que el cura ve la voluntad de Dios. Años después, cuando Paco es concejal, no ha olvidado aquel día. La escena explica, por lo tanto, todo su compromiso posterior.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>«Mosén Millán es más culpable que los que dispararon.» ¿Hasta qué punto está usted de acuerdo? (“Mosén Millán is guiltier than those who fired the shots.” How far do you agree?)</li>
+    <li>Analice el personaje de Paco. (Analyse the character of Paco.)</li>
+    <li>Examine la crítica social en la novela. (Examine the social criticism in the novel.)</li>
+    <li>Analice la función del romance en la novela. (Analyse the function of the ballad in the novel.)</li>
+    <li>Analice cómo utiliza Sender el tiempo. (Analyse how Sender uses time.)</li>
+    <li>Examine el papel de la Iglesia en la obra. (Examine the role of the Church in the work.)</li>
+    <li>Analice el uso de los símbolos. (Analyse the use of symbols.)</li>
+    <li>¿Es una novela sobre un hombre o sobre todo un país? (Is it a novel about one man or about a whole country?)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

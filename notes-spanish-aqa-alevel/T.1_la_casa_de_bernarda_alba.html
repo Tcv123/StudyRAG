@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.1 — La casa de Bernarda Alba</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.1 La casa de Bernarda Alba</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set play for Paper 2: <em>La casa de Bernarda Alba</em> by Federico García Lorca. These notes cover the background, the plot, the characters, the themes and the techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Lorca was born near Granada in 1898. He finished this play in June 1936. Two months later, at the start of the Civil War, he was murdered by supporters of Franco's rising. The play was first performed in Buenos Aires in 1945 and only reached the Spanish stage much later, because his work was censored.</p>
+
+<p>With <em>Bodas de sangre</em> and <em>Yerma</em>, it is often called his rural trilogy. The subtitle speaks of women in the villages of Spain, and Lorca wanted it to be as exact as a photograph.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>Act One.</strong> After the funeral of her second husband, Bernarda announces eight years of mourning. Her five daughters may not go out. We learn that Pepe el Romano, aged 25, will marry Angustias, aged 39, for her money. Adela, aged 20, puts on a green dress in protest.</p>
+
+<p><strong>Act Two.</strong> The sisters sew. The reapers pass, singing. Pepe's portrait is stolen and found in Martirio's bed. La Poncia warns Bernarda, who will not listen. In the street a crowd drags along a young woman who has killed her baby. Bernarda demands her death, while Adela holds her own belly.</p>
+
+<p><strong>Act Three.</strong> It is night. A stallion kicks the wall. Adela meets Pepe in the yard, and Martirio gives her away. Adela breaks her mother's stick. Bernarda fires at Pepe, who escapes. Martirio lets Adela believe that he is dead, and Adela hangs herself. Bernarda orders everyone to say that her daughter died a virgin.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Bernarda</strong></td><td>aged 60, proud, ruled by class and honour</td></tr>
+    <tr><td><strong>Angustias</strong></td><td>rich, ill and no longer young, sees marriage as a way out</td></tr>
+    <tr><td><strong>Magdalena</strong></td><td>the one who loved her father, tired of it all</td></tr>
+    <tr><td><strong>Amelia</strong></td><td>timid, obedient</td></tr>
+    <tr><td><strong>Martirio</strong></td><td>bitter, in love with Pepe, a spy out of jealousy</td></tr>
+    <tr><td><strong>Adela</strong></td><td>passionate and brave</td></tr>
+    <tr><td><strong>María Josefa</strong></td><td>the grandmother, locked up, says the truth</td></tr>
+    <tr><td><strong>La Poncia</strong></td><td>the housekeeper, wise, but full of resentment</td></tr>
+    <tr><td><strong>Pepe el Romano</strong></td><td>never seen, wanted by three sisters</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Authority against freedom.</strong> Everything in the house is an order or a way round it.</li>
+    <li><strong>Honour and appearances</strong> (<em>el qué dirán</em>). The truth matters less than the neighbours.</li>
+    <li><strong>The position of women.</strong> Men may sin. Women pay for it. Marriage is the only door.</li>
+    <li><strong>Social class.</strong> Bernarda refused Enrique Humanas for Martirio because his father was a farm worker.</li>
+    <li><strong>Desire and frustration.</strong> What is locked in comes out as envy and violence.</li>
+    <li><strong>Death.</strong> The play begins with one funeral and ends with another.</li>
+</ul>
+
+<h2>5. Symbols and technique</h2>
+
+<table>
+    <tr><th>Symbol</th><th>What it suggests</th></tr>
+    <tr><td>the white walls</td><td>purity, a convent, a prison</td></tr>
+    <tr><td>black</td><td>mourning, repression</td></tr>
+    <tr><td>green</td><td>life and rebellion, but also death in Lorca's poetry</td></tr>
+    <tr><td>the stick</td><td>power</td></tr>
+    <tr><td>the stallion</td><td>male desire that can't be shut in</td></tr>
+    <tr><td>the heat</td><td>tension</td></tr>
+    <tr><td>the well and the sea</td><td>still, bad water against freedom</td></tr>
+</table>
+
+<p>The <strong>stage directions</strong> make the walls a little less white in each act, as night falls. <strong>Noises off stage</strong> (bells, songs, shouts, hooves) bring in the outside world. <strong>Names</strong> speak: <em>Martirio, Angustias</em>. The dialogue is quick, dry and close to village speech, with images from poetry.</p>
+
+<div class="definition">
+    <strong>A circular play.</strong> The first and the last word of Bernarda is <em>silencio</em>. Nothing has been learnt.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is Bernarda a monster, or a victim of the system that she defends?</li>
+    <li>Is Adela a heroine, or does she only change one master for another?</li>
+    <li>Is the play about Spain in 1936, or about any place where fear rules?</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a detail from the play, and explain what Lorca achieves with it.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>La acción transcurre en un espacio cerrado.</em></li>
+    <li><em>Lorca pone de relieve la hipocresía de la sociedad.</em></li>
+    <li><em>El hecho de que Pepe no aparezca en escena aumenta la tensión.</em></li>
+    <li><em>La vara simboliza el poder que Adela destruye.</em></li>
+    <li><em>A primera vista, Bernarda parece fuerte; sin embargo, vive con miedo a los vecinos.</em></li>
+    <li><em>Se podría argumentar que la verdadera culpable es la sociedad.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el luto</strong></td><td>mourning</td></tr>
+    <tr><td><strong>la honra</strong></td><td>honour, reputation</td></tr>
+    <tr><td><strong>el qué dirán</strong></td><td>what people will say</td></tr>
+    <tr><td><strong>la vara</strong></td><td>stick</td></tr>
+    <tr><td><strong>el encierro</strong></td><td>confinement</td></tr>
+    <tr><td><strong>la soltera</strong></td><td>unmarried woman</td></tr>
+    <tr><td><strong>rebelarse</strong></td><td>to rebel</td></tr>
+    <tr><td><strong>la represión</strong></td><td>repression</td></tr>
+    <tr><td><strong>el personaje</strong></td><td>character</td></tr>
+    <tr><td><strong>el acto</strong></td><td>act (of a play)</td></tr>
+    <tr><td><strong>la acotación</strong></td><td>stage direction</td></tr>
+    <tr><td><strong>el símbolo</strong></td><td>symbol</td></tr>
+    <tr><td><strong>el estreno</strong></td><td>first performance</td></tr>
+    <tr><td><strong>la autoridad</strong></td><td>authority</td></tr>
+    <tr><td><strong>el ambiente</strong></td><td>atmosphere</td></tr>
+    <tr><td><strong>ahorcarse</strong></td><td>to hang oneself</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Explique la importancia del silencio en la obra.</strong></p>
+
+<div class="answer">
+    <p>La primera y la última palabra de Bernarda es «silencio». Al volver del funeral, la utiliza para callar a las criadas y a sus hijas, y así establece su autoridad. Sin embargo, el silencio no elimina los problemas, sino que los esconde. Las hijas hablan en voz baja, espían y mienten, y La Poncia avisa en vano de que algo grave está pasando. En la escena final, Bernarda ordena callar incluso la causa de la muerte de Adela. Lorca muestra de esta manera una sociedad en la que importa más parecer honrado que decir la verdad.</p>
+</div>
+
+<p><strong>Muestre cómo se rebela Adela contra su madre.</strong></p>
+
+<div class="answer">
+    <p>Desde el primer acto, Adela rechaza el luto: ofrece a su madre un abanico de colores y se pone un vestido verde para que la vean, aunque sea las gallinas. Más tarde, su rebeldía deja de ser un juego y se convierte en una relación secreta con Pepe. El momento decisivo llega cuando rompe la vara de Bernarda, que simboliza el poder. Ya no reconoce otra autoridad que la de su amante. No obstante, se puede criticar que cambie un dominio por otro. Su suicidio demuestra que en aquella casa no hay lugar para la libertad.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>«Bernarda es tan víctima como sus hijas.» ¿Hasta qué punto está usted de acuerdo? (“Bernarda is as much a victim as her daughters.” How far do you agree?)</li>
+    <li>Analice cómo presenta Lorca el conflicto entre la autoridad y la libertad. (Analyse how Lorca presents the conflict between authority and freedom.)</li>
+    <li>Examine el uso de los símbolos en la obra. (Examine the use of symbols in the play.)</li>
+    <li>Analice el papel de la mujer en la obra. (Analyse the role of women in the play.)</li>
+    <li>«Pepe el Romano es el personaje más importante de la obra.» ¿Está usted de acuerdo? (“Pepe el Romano is the most important character in the play.” Do you agree?)</li>
+    <li>Compare a dos de las hijas de Bernarda. (Compare two of Bernarda's daughters.)</li>
+    <li>Analice la importancia de los rumores y del qué dirán. (Analyse the importance of gossip and of what people will say.)</li>
+    <li>Explique cómo consigue Lorca crear tensión dramática. (Explain how Lorca manages to create dramatic tension.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

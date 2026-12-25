@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.2 — The Media</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 The Media</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Television and telenovelas, newspapers and news websites, and the power that the media have over society and politics in the Spanish-speaking world.</p>
+
+<h2>1. From one voice to many</h2>
+
+<p>Under Franco there was one message. The censors read newspapers before they were printed, and every cinema had to show the <strong>NO-DO</strong>, an official newsreel. Television began in 1956 and belonged to the State.</p>
+
+<table>
+    <tr><th>Year</th><th>Change</th></tr>
+    <tr><td>1976</td><td><em>El País</em> is founded and becomes the voice of the new democracy</td></tr>
+    <tr><td>1978</td><td>The Constitution protects freedom of expression</td></tr>
+    <tr><td>1990</td><td>The first private national channels, Antena 3 and Telecinco</td></tr>
+    <tr><td>Since 2000</td><td>News moves to the internet. Sales of printed papers collapse</td></tr>
+</table>
+
+<h2>2. Newspapers</h2>
+
+<ul>
+    <li><strong>El País</strong>: centre-left, read in Latin America too</li>
+    <li><strong>El Mundo</strong> and <strong>ABC</strong>: centre-right. ABC is also monarchist</li>
+    <li><strong>La Vanguardia</strong>: Barcelona, in Spanish and Catalan</li>
+    <li><strong>Marca</strong> and <strong>As</strong>: sport</li>
+</ul>
+
+<p>Papers now live from digital subscriptions. When a local paper closes, nobody checks what the town council does.</p>
+
+<h2>3. Television and telenovelas</h2>
+
+<div class="definition">
+    <strong>Una telenovela</strong> has a fixed number of episodes and a clear ending. A love that seems impossible, a rich family, a poor one and a secret are the usual ingredients.
+</div>
+
+<ul>
+    <li><em>Yo soy Betty, la fea</em> (Colombia, 1999) was sold or remade all over the world. Its heroine is clever and not pretty, which was new.</li>
+    <li><em>Cuéntame cómo pasó</em> (Spain, 2001 to 2023) told recent history through one family.</li>
+    <li><em>La casa de papel</em> (Spain, 2017) became a worldwide hit online.</li>
+</ul>
+
+<table>
+    <tr><th>For telenovelas</th><th>Against</th></tr>
+    <tr><td>They entertain and bring families together</td><td>They exaggerate and repeat stereotypes</td></tr>
+    <tr><td>They can teach about health or rights</td><td>Heroines were nearly always white</td></tr>
+    <tr><td>They export language and culture</td><td>They sell a dream of easy wealth</td></tr>
+</table>
+
+<p><strong>La telebasura</strong> is television that lives from quarrels and private lives. <em>Sálvame</em> filled the afternoons for fourteen years, until 2023.</p>
+
+<h2>4. The media and politics</h2>
+
+<p><strong>March 2004.</strong> Three days before an election, bombs killed 192 people on trains in Madrid. The government blamed ETA. Radio stations and foreign papers pointed to Islamist terrorists. Text messages ending in <em>pásalo</em> brought people out to demand the truth. The opposition won.</p>
+
+<p><strong>Fake news.</strong> <em>Los bulos</em> were behind much of the violence in Torre Pacheco in 2025. Fact-checkers such as <em>Maldita</em> and <em>Newtral</em> try to correct them.</p>
+
+<h2>5. Freedom of the press</h2>
+
+<ul>
+    <li><strong>Mexico</strong>: more than 150 journalists have been killed since 2000. Most cases are never solved.</li>
+    <li><strong>Cuba</strong>: the media belong to the State. Independent journalists risk prison.</li>
+    <li><strong>Venezuela</strong>: the channel RCTV lost its licence in 2007, and many papers have closed.</li>
+    <li><strong>Nicaragua</strong>: hundreds of journalists have gone into exile.</li>
+</ul>
+
+<div class="exam-tip">Say who controls a source when you quote it: <em>Según el diario conservador ABC…</em> It shows that you read critically.</div>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Los medios no solo informan, sino que también influyen en el voto.</em></li>
+    <li><em>Es esencial que los ciudadanos comparen varias fuentes.</em></li>
+    <li><em>Sin que nos demos cuenta, los algoritmos eligen lo que leemos.</em></li>
+    <li><em>Si no hubiera periodistas valientes, la corrupción quedaría oculta.</em></li>
+</ul>
+
+<h2>7. Key words</h2>
+
+<h3>The press</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la prensa</strong></td><td>the press</td></tr>
+    <tr><td><strong>el periódico</strong></td><td>newspaper</td></tr>
+    <tr><td><strong>el titular</strong></td><td>headline</td></tr>
+    <tr><td><strong>el periodista</strong></td><td>journalist</td></tr>
+    <tr><td><strong>la portada</strong></td><td>front page</td></tr>
+    <tr><td><strong>la prensa rosa</strong></td><td>gossip magazines</td></tr>
+</table>
+
+<h3>Television</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la telenovela</strong></td><td>soap opera</td></tr>
+    <tr><td><strong>la cadena</strong></td><td>channel</td></tr>
+    <tr><td><strong>el telespectador</strong></td><td>viewer</td></tr>
+    <tr><td><strong>la audiencia</strong></td><td>audience, ratings</td></tr>
+    <tr><td><strong>la serie</strong></td><td>series</td></tr>
+    <tr><td><strong>el telediario</strong></td><td>TV news</td></tr>
+</table>
+
+<h3>Online</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el periódico digital</strong></td><td>online newspaper</td></tr>
+    <tr><td><strong>la fuente</strong></td><td>source</td></tr>
+    <tr><td><strong>suscribirse a</strong></td><td>to subscribe to</td></tr>
+    <tr><td><strong>difundir</strong></td><td>to spread</td></tr>
+    <tr><td><strong>el bulo</strong></td><td>hoax, fake story</td></tr>
+    <tr><td><strong>en línea</strong></td><td>online</td></tr>
+</table>
+
+<h3>Advertising</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el anuncio</strong></td><td>advert</td></tr>
+    <tr><td><strong>la publicidad</strong></td><td>advertising</td></tr>
+    <tr><td><strong>promocionar</strong></td><td>to promote</td></tr>
+    <tr><td><strong>el consumidor</strong></td><td>consumer</td></tr>
+    <tr><td><strong>la marca</strong></td><td>brand</td></tr>
+    <tr><td><strong>engañar</strong></td><td>to deceive</td></tr>
+</table>
+
+<h3>Freedom</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la libertad de prensa</strong></td><td>press freedom</td></tr>
+    <tr><td><strong>la censura</strong></td><td>censorship</td></tr>
+    <tr><td><strong>la propaganda</strong></td><td>propaganda</td></tr>
+    <tr><td><strong>la amenaza</strong></td><td>threat</td></tr>
+    <tr><td><strong>imparcial</strong></td><td>impartial</td></tr>
+    <tr><td><strong>fiable</strong></td><td>reliable</td></tr>
+</table>
+
+<h3>Influence</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>manipular</strong></td><td>to manipulate</td></tr>
+    <tr><td><strong>informar</strong></td><td>to inform</td></tr>
+    <tr><td><strong>entretener</strong></td><td>to entertain</td></tr>
+    <tr><td><strong>la telebasura</strong></td><td>trash TV</td></tr>
+    <tr><td><strong>el estereotipo</strong></td><td>stereotype</td></tr>
+    <tr><td><strong>la opinión pública</strong></td><td>public opinion</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/ab932fff9109.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Leo las noticias en el móvil.</td><td>I read the news on my phone.</td></tr>
+    <tr><td>Menos gente compra periódicos.</td><td>Fewer people buy newspapers.</td></tr>
+    <tr><td>La televisión influye en la opinión pública.</td><td>Television influences public opinion.</td></tr>
+    <tr><td>Esta fuente no es fiable.</td><td>This source is not reliable.</td></tr>
+    <tr><td>El periodista recibió amenazas.</td><td>The journalist received threats.</td></tr>
+    <tr><td>Los anuncios engañan a menudo a los consumidores.</td><td>Adverts often deceive consumers.</td></tr>
+    <tr><td>Las telenovelas se ven en todo el mundo.</td><td>Telenovelas are watched all over the world.</td></tr>
+    <tr><td>La serie tuvo mucho éxito.</td><td>The series was a great success.</td></tr>
+    <tr><td>El Gobierno controlaba la prensa.</td><td>The government controlled the press.</td></tr>
+    <tr><td>Algunas cadenas solo quieren más audiencia.</td><td>Some channels only want bigger audiences.</td></tr>
+    <tr><td>Los bulos se difunden rápidamente.</td><td>False news spreads quickly.</td></tr>
+    <tr><td>Necesitamos medios independientes.</td><td>We need independent media.</td></tr>
+    <tr><td>Es importante que la prensa sea libre.</td><td>It is important that the press be free.</td></tr>
+    <tr><td>No creo lo que dice esta página web.</td><td>I don't believe what this website says.</td></tr>
+    <tr><td>Si fuera periodista, trabajaría en México.</td><td>If I were a journalist, I would work in Mexico.</td></tr>
+    <tr><td>El titular no cuenta toda la historia.</td><td>The headline does not tell the whole story.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/2a53ea31e34f.mp3"></audio></p>
+
+<div class="definition">
+    Nunca hemos tenido tanta información y nunca ha sido tan difícil saber qué es verdad. Un vídeo manipulado da la vuelta al mundo antes de que un periodista haya podido comprobarlo. Muchos ciudadanos leen solo a quienes piensan como ellos, y los algoritmos les dan la razón. En España han surgido organizaciones que se dedican a desmentir bulos. Su trabajo es útil, pero llega tarde: la mentira emociona, mientras que la corrección aburre. Tal vez la mejor defensa sea enseñar en las escuelas a hacer una sola pregunta: ¿quién me cuenta esto y por qué?
+</div>
+
+<p><strong>In English:</strong> We have never had so much information, and it has never been so difficult to know what is true. A manipulated video goes round the world before a journalist has been able to check it. Many citizens read only those who think as they do, and algorithms prove them right. In Spain, organisations have appeared that specialise in exposing false stories. Their work is useful, but it comes late: a lie excites people, whereas a correction bores them. Perhaps the best defence is to teach a single question in schools: who is telling me this and why?</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Informa bien la prensa española?</h3>
+
+<p><em>Does the Spanish press inform people well?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/f1e1e8551707.mp3"></audio></p>
+
+<div class="answer">
+    <p>En general hay buenos periódicos, pero cada uno tiene su ideología. El País se considera más progresista, y ABC es conservador y monárquico. Por eso conviene leer varios. El problema más grave es que muchos medios digitales publican titulares exagerados para conseguir clics, y eso daña la confianza de la gente.</p>
+</div>
+
+<h3>¿Son una pérdida de tiempo las telenovelas?</h3>
+
+<p><em>Are telenovelas a waste of time?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/e30a67e1a94a.mp3"></audio></p>
+
+<div class="answer">
+    <p>No lo creo. Es verdad que las historias son exageradas y que algunas repiten estereotipos. Sin embargo, relajan al público y a veces tratan temas serios, como la salud, la corrupción o la violencia. Además, son una de las mayores exportaciones culturales de América Latina. Yo mismo aprendo vocabulario con ellas.</p>
+</div>
+
+<h3>¿Deberían los políticos controlar las redes sociales?</h3>
+
+<p><em>Should politicians control social media?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/73724be7f5c8.mp3"></audio></p>
+
+<div class="answer">
+    <p>Es peligroso dar ese poder a los políticos, porque podrían eliminar las críticas. Pero tampoco podemos aceptar que los bulos provoquen violencia, como ocurrió en Torre Pacheco en 2025. Me parece mejor que haya leyes europeas claras, jueces independientes y multas para las empresas que no eliminen los contenidos ilegales.</p>
+</div>
+
+<h3>¿Qué influencia tiene la televisión en la política?</h3>
+
+<p><em>What influence does television have on politics?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/d1b43a7d7ab1.mp3"></audio></p>
+
+<div class="answer">
+    <p>Tiene todavía mucha, sobre todo entre las personas mayores. Los debates electorales pueden cambiar la opinión de los indecisos. En España se acusa a menudo a cada gobierno de usar la televisión pública a su favor. En América Latina, varios presidentes han tenido su propio programa. Aun así, los jóvenes se informan cada vez más por el móvil.</p>
+</div>
+
+</div>
+</body>
+</html>

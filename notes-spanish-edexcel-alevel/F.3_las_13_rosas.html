@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.3 — Las 13 rosas</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.3 Las 13 rosas</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set film for Paper 2: <em>Las 13 rosas</em> (2007), directed by Emilio Martínez-Lázaro. These notes cover the background, the plot, the characters, the themes and the film techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The real story</h2>
+
+<p>On <strong>5 August 1939</strong>, four months after the end of the Civil War, thirteen young women were shot against the wall of the East Cemetery in Madrid. They were between 18 and 29. Seven were under 21, the legal age of adulthood at the time. More than forty young men were shot on the same day.</p>
+
+<p>Most belonged to the <strong>JSU</strong> (<em>Juventudes Socialistas Unificadas</em>). They had been arrested for trying to organise again in secret. On 29 July an officer, <strong>Gabaldón</strong>, was murdered on the road with his daughter and his driver. The women were already in prison, but the regime wanted revenge and an example.</p>
+
+<p>The film draws on a book by the journalist Carlos Fonseca. It came out in the year in which Spain passed its <strong>Law of Historical Memory</strong>.</p>
+
+<h2>2. The plot</h2>
+
+<ol>
+    <li><strong>The last days of the war.</strong> Carmen and Virtudes speak in the street. Julia works on the trams. Blanca, a pianist, cares only about her family.</li>
+    <li><strong>Franco's victory.</strong> Bread falls from planes. People must raise their arm and sing. Some girls hand out leaflets asking for white bread.</li>
+    <li><strong>Betrayal.</strong> Teo is arrested and gives names. One by one the girls are taken, beaten and questioned. Adelina's father hands her over in good faith.</li>
+    <li><strong>Ventas prison.</strong> Thousands of women in a building made for a few hundred. Friendship, songs, hunger, prayers.</li>
+    <li><strong>The trial.</strong> It is short, and its result is already decided.</li>
+    <li><strong>The last night.</strong> They write letters and wait for a pardon. They walk out together. In the prison their friends listen for the shots.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Julia</strong></td><td>lively, brave, loved by a soldier from the other side</td></tr>
+    <tr><td><strong>Blanca</strong></td><td>Catholic, mother, not political</td></tr>
+    <tr><td><strong>Virtudes</strong></td><td>committed, loyal, a natural leader</td></tr>
+    <tr><td><strong>Carmen</strong></td><td>the youngest, survives and remembers</td></tr>
+    <tr><td><strong>Adelina</strong></td><td>trusting, betrayed by her father's trust in the system</td></tr>
+    <tr><td><strong>Teo</strong></td><td>friend turned informer</td></tr>
+    <tr><td><strong>Enrique</strong></td><td>Blanca's husband, shot too</td></tr>
+    <tr><td><strong>The prison director</strong></td><td>strict, but shaken by the girls' death</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Repression and injustice.</strong> Fear as a way of ruling.</li>
+    <li><strong>Innocence and youth.</strong> The punishment is out of all proportion.</li>
+    <li><strong>Solidarity between women.</strong></li>
+    <li><strong>Loyalty and betrayal.</strong></li>
+    <li><strong>Women in the new Spain:</strong> expected to be silent wives and mothers.</li>
+    <li><strong>Memory.</strong> Who is allowed to be remembered?</li>
+</ul>
+
+<div class="definition">
+    <strong>Julia's wish.</strong> In her real last letter, Julia Conesa asked that her name should not be erased from history. The film can be seen as an answer.
+</div>
+
+<h2>5. Film techniques</h2>
+
+<ul>
+    <li><strong>Light and colour:</strong> warm at the beginning, grey and brown in prison.</li>
+    <li><strong>Close-ups</strong> of young faces, so that we know each one.</li>
+    <li><strong>Parallel editing:</strong> the stories of several girls cross and come together in Ventas.</li>
+    <li><strong>Music and songs:</strong> cheerful songs in a terrible place, Franco's anthem as humiliation.</li>
+    <li><strong>Restraint</strong> at the execution. We hear it with the other prisoners.</li>
+    <li><strong>Real texts:</strong> the letters at the end.</li>
+</ul>
+
+<div class="exam-tip">Learn to separate the film from the history. <em>En la película… / En la realidad…</em> shows real control of the subject.</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li><strong>For:</strong> it gave forgotten women a face and reached a large audience.</li>
+    <li><strong>Against:</strong> the villains are flat, the girls too perfect, and the politics rather simplified.</li>
+    <li>Should a film about real victims try to be neutral?</li>
+</ul>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>La película está basada en hechos reales.</em></li>
+    <li><em>El director denuncia la crueldad de la posguerra.</em></li>
+    <li><em>Las jóvenes confían en que llegue el indulto.</em></li>
+    <li><em>Fueron condenadas sin que se demostrara su culpa.</em></li>
+    <li><em>El contraste entre la alegría inicial y el final conmueve al espectador.</em></li>
+    <li><em>Es fundamental que no se olvide lo que ocurrió.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la posguerra</strong></td><td>the post-war period</td></tr>
+    <tr><td><strong>la militante</strong></td><td>activist, party member (female)</td></tr>
+    <tr><td><strong>la octavilla</strong></td><td>leaflet</td></tr>
+    <tr><td><strong>detener</strong></td><td>to arrest</td></tr>
+    <tr><td><strong>el interrogatorio</strong></td><td>questioning, interrogation</td></tr>
+    <tr><td><strong>la tortura</strong></td><td>torture</td></tr>
+    <tr><td><strong>el consejo de guerra</strong></td><td>court martial</td></tr>
+    <tr><td><strong>la condena</strong></td><td>sentence</td></tr>
+    <tr><td><strong>el fusilamiento</strong></td><td>execution by firing squad</td></tr>
+    <tr><td><strong>el indulto</strong></td><td>pardon</td></tr>
+    <tr><td><strong>la celda</strong></td><td>cell</td></tr>
+    <tr><td><strong>la reclusa</strong></td><td>prisoner (female)</td></tr>
+    <tr><td><strong>el delator</strong></td><td>informer</td></tr>
+    <tr><td><strong>la inocencia</strong></td><td>innocence</td></tr>
+    <tr><td><strong>la memoria histórica</strong></td><td>historical memory</td></tr>
+    <tr><td><strong>el homenaje</strong></td><td>tribute</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analice la presentación de la injusticia.</strong></p>
+
+<div class="answer">
+    <p>La película insiste en que el castigo no tiene relación con los hechos. Las chicas han repartido papeles o han pertenecido a una organización juvenil, y Blanca ni siquiera eso. Sin embargo, el tribunal las trata como a criminales peligrosas: el juicio dura muy poco, y el abogado casi no habla. Además, se las condena para responder a un asesinato que ocurrió cuando ya estaban en la cárcel. Los primeros planos de sus caras incrédulas contrastan con la frialdad de los jueces. De esta manera, el director denuncia un sistema que no busca la verdad, sino el miedo.</p>
+</div>
+
+<p><strong>Muestre cómo se apoyan las presas.</strong></p>
+
+<div class="answer">
+    <p>En Ventas, donde duermen once mujeres en una celda pensada para dos, la solidaridad es una forma de resistencia. Las presas comparten la comida, cuidan de los niños y enseñan a bailar claqué a las compañeras. Cuando las obligan a cantar el himno de Franco, algunas cambian la letra o se callan. Blanca, que al principio se siente extraña entre ellas, acaba formando parte del grupo. En la última noche, se peinan y se consuelan unas a otras. Estas escenas demuestran que el régimen podía quitarles la libertad y la vida, pero no la humanidad.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>Analice cómo se presenta la represión franquista. (Analyse how Franco's repression is presented.)</li>
+    <li>«Las 13 rosas es una película demasiado sentimental.» ¿Hasta qué punto está usted de acuerdo? (“Las 13 rosas is too sentimental a film.” How far do you agree?)</li>
+    <li>Analice el tema de la solidaridad entre mujeres. (Analyse the theme of solidarity between women.)</li>
+    <li>Compare a Blanca con Julia. (Compare Blanca and Julia.)</li>
+    <li>Examine el papel de los personajes masculinos. (Examine the role of the male characters.)</li>
+    <li>Analice las técnicas que utiliza el director para emocionar al público. (Analyse the techniques that the director uses to move the audience.)</li>
+    <li>Analice la importancia de la memoria histórica en la película. (Analyse the importance of historical memory in the film.)</li>
+    <li>Examine la relación entre la juventud y la política. (Examine the relationship between youth and politics.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

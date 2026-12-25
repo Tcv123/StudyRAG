@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.3 — The Transition from Dictatorship to Democracy</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.3 The Transition from Dictatorship to Democracy</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How Spain moved from Franco's dictatorship to democracy after 1975: the parts played by King Juan Carlos and Adolfo Suárez, and the attempted coup of 23 February 1981.</p>
+
+<h2>1. A timetable of change</h2>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>20 November 1975</td><td>Franco dies</td></tr>
+    <tr><td>22 November 1975</td><td>Juan Carlos I becomes king</td></tr>
+    <tr><td>July 1976</td><td>The king names <strong>Adolfo Suárez</strong> as prime minister</td></tr>
+    <tr><td>December 1976</td><td>A referendum backs the Law for Political Reform, with 94% in favour</td></tr>
+    <tr><td>January 1977</td><td>Far-right gunmen kill five people in a labour lawyers' office in Atocha, Madrid</td></tr>
+    <tr><td>April 1977</td><td>The Communist Party is made legal</td></tr>
+    <tr><td>15 June 1977</td><td>The first free election since 1936. Suárez's party, UCD, wins</td></tr>
+    <tr><td>October 1977</td><td>The Moncloa Pacts on the economy, and the amnesty law</td></tr>
+    <tr><td>6 December 1978</td><td>The Constitution is approved, with 88% in favour</td></tr>
+    <tr><td>23 February 1981</td><td>Tejero's coup fails</td></tr>
+    <tr><td>October 1982</td><td>Felipe González and the Socialists win</td></tr>
+</table>
+
+<h2>2. The king</h2>
+
+<p>Franco had educated Juan Carlos to continue the regime. Many people expected him to last a few months. Instead he used the powers he had inherited to end the system.</p>
+
+<ul>
+    <li>He replaced Franco's last prime minister with Suárez.</li>
+    <li>He accepted a Constitution that left him with almost no power.</li>
+    <li>On the night of the coup he stood by democracy.</li>
+</ul>
+
+<h2>3. Suárez</h2>
+
+<p>He was young, charming and came from inside the regime, so the old guard trusted him at first. He persuaded Franco's own parliament to vote for its own end. Legalising the Communists at Easter, while many officers were on holiday, was his boldest step. Unemployment, ETA's attacks and quarrels in his party wore him down. He resigned in January 1981.</p>
+
+<div class="definition">
+    <strong>Reforma o ruptura.</strong> The left first wanted a clean break (<em>ruptura</em>) with the dictatorship. The government wanted a step-by-step reform, from law to law. The result was a reform that went so far that it became a break: <em>una ruptura pactada</em>.
+</div>
+
+<h2>4. El 23-F</h2>
+
+<p>Members of parliament were voting on a new prime minister when <strong>Lieutenant Colonel Antonio Tejero</strong> burst in with about two hundred civil guards. General Milans del Bosch sent tanks onto the streets of Valencia. The plotters claimed that the king was with them. At 1.14 in the morning he appeared on television, in uniform, and said that the Crown would not allow it. By noon it was over. Days later there were huge marches for democracy.</p>
+
+<h2>5. Success or unfinished business?</h2>
+
+<table>
+    <tr><th>Success</th><th>Doubts</th></tr>
+    <tr><td>No new civil war</td><td>Hundreds died in political violence</td></tr>
+    <tr><td>Everyone gave way on something</td><td>Nobody was tried for the crimes of the regime</td></tr>
+    <tr><td>Rights, parties and self-government for the regions</td><td>Families had to search for their dead alone</td></tr>
+    <tr><td>A peaceful change of government in 1982</td><td>The Catalan question was not settled</td></tr>
+</table>
+
+<p><strong>El pacto del olvido</strong> was never written down. It was an understanding not to use the past as a weapon. Since the laws of 2007 and 2022, Spain has begun to face it.</p>
+
+<div class="exam-tip">Do not give all the credit to one person. <em>Aunque el rey tuvo un papel fundamental, también fueron decisivos…</em></div>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Lo sorprendente es que el cambio lo dirigieran antiguos franquistas.</em></li>
+    <li><em>Suárez logró que los franquistas votaran a favor de la reforma.</em></li>
+    <li><em>De no haber sido por el consenso, habría podido estallar otro conflicto.</em></li>
+    <li><em>Por muy admirable que fuera, la transición dejó heridas abiertas.</em></li>
+</ul>
+
+<h2>7. Key words</h2>
+
+<h3>The change</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la transición</strong></td><td>transition to democracy</td></tr>
+    <tr><td><strong>la democracia</strong></td><td>democracy</td></tr>
+    <tr><td><strong>la reforma</strong></td><td>reform</td></tr>
+    <tr><td><strong>la ruptura</strong></td><td>complete break (with the past)</td></tr>
+    <tr><td><strong>el consenso</strong></td><td>agreement, consensus</td></tr>
+    <tr><td><strong>el proceso</strong></td><td>process</td></tr>
+</table>
+
+<h3>The people</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el rey</strong></td><td>king</td></tr>
+    <tr><td><strong>el presidente del Gobierno</strong></td><td>prime minister</td></tr>
+    <tr><td><strong>el heredero</strong></td><td>heir</td></tr>
+    <tr><td><strong>el líder</strong></td><td>leader</td></tr>
+    <tr><td><strong>el diputado</strong></td><td>member of parliament</td></tr>
+    <tr><td><strong>el general</strong></td><td>general</td></tr>
+</table>
+
+<h3>Laws and votes</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la Constitución</strong></td><td>Constitution</td></tr>
+    <tr><td><strong>las elecciones generales</strong></td><td>general election</td></tr>
+    <tr><td><strong>el referéndum</strong></td><td>referendum</td></tr>
+    <tr><td><strong>legalizar</strong></td><td>to legalise</td></tr>
+    <tr><td><strong>la amnistía</strong></td><td>amnesty</td></tr>
+    <tr><td><strong>el voto</strong></td><td>vote</td></tr>
+</table>
+
+<h3>The coup</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el golpe de Estado</strong></td><td>coup</td></tr>
+    <tr><td><strong>el guardia civil</strong></td><td>civil guard</td></tr>
+    <tr><td><strong>el Congreso</strong></td><td>lower house of parliament</td></tr>
+    <tr><td><strong>el disparo</strong></td><td>shot</td></tr>
+    <tr><td><strong>el rehén</strong></td><td>hostage</td></tr>
+    <tr><td><strong>el tanque</strong></td><td>tank</td></tr>
+</table>
+
+<h3>Dangers</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el terrorismo</strong></td><td>terrorism</td></tr>
+    <tr><td><strong>la ultraderecha</strong></td><td>far right</td></tr>
+    <tr><td><strong>el atentado</strong></td><td>attack</td></tr>
+    <tr><td><strong>la crisis económica</strong></td><td>economic crisis</td></tr>
+    <tr><td><strong>la incertidumbre</strong></td><td>uncertainty</td></tr>
+    <tr><td><strong>el miedo</strong></td><td>fear</td></tr>
+</table>
+
+<h3>Results</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la libertad</strong></td><td>freedom</td></tr>
+    <tr><td><strong>los derechos</strong></td><td>rights</td></tr>
+    <tr><td><strong>la autonomía</strong></td><td>self-government</td></tr>
+    <tr><td><strong>ingresar en</strong></td><td>to join (an organisation)</td></tr>
+    <tr><td><strong>la memoria</strong></td><td>memory</td></tr>
+    <tr><td><strong>el pacto del olvido</strong></td><td>agreement to forget the past</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/606b84cb53cd.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Franco murió en noviembre de 1975.</td><td>Franco died in November 1975.</td></tr>
+    <tr><td>El rey apoyó la democracia.</td><td>The king supported democracy.</td></tr>
+    <tr><td>Suárez legalizó el Partido Comunista.</td><td>Suárez legalised the Communist Party.</td></tr>
+    <tr><td>Las primeras elecciones fueron en 1977.</td><td>The first elections were in 1977.</td></tr>
+    <tr><td>Los españoles aprobaron la Constitución.</td><td>Spaniards approved the Constitution.</td></tr>
+    <tr><td>Tejero entró en el Congreso con una pistola.</td><td>Tejero entered parliament with a pistol.</td></tr>
+    <tr><td>El golpe fracasó.</td><td>The coup failed.</td></tr>
+    <tr><td>Mucha gente tenía miedo de otra guerra.</td><td>Many people were afraid of another war.</td></tr>
+    <tr><td>Los presos políticos fueron liberados.</td><td>The political prisoners were freed.</td></tr>
+    <tr><td>Las regiones obtuvieron más autonomía.</td><td>The regions obtained more autonomy.</td></tr>
+    <tr><td>Los socialistas ganaron en 1982.</td><td>The Socialists won in 1982.</td></tr>
+    <tr><td>España entró en Europa en 1986.</td><td>Spain joined Europe in 1986.</td></tr>
+    <tr><td>Nadie fue juzgado por los crímenes del franquismo.</td><td>Nobody was tried for Franco's crimes.</td></tr>
+    <tr><td>El rey ordenó a los soldados que obedecieran.</td><td>The king ordered the soldiers to obey.</td></tr>
+    <tr><td>Era sorprendente que el cambio fuera tan rápido.</td><td>It was surprising that the change was so quick.</td></tr>
+    <tr><td>Si el golpe hubiera triunfado, no habría democracia.</td><td>If the coup had succeeded, there would be no democracy.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/f48b9b57befb.mp3"></audio></p>
+
+<div class="definition">
+    Cuando murió Franco, algunos descorcharon champán y otros hicieron cola durante horas para despedirse de él. Todos se preguntaban lo mismo: ¿y ahora qué? El dictador creía haberlo dejado todo «atado y bien atado», pero se equivocó. El joven rey, del que muchos se reían, comprendió que sin democracia la monarquía no duraría. Políticos que se habían odiado durante cuarenta años aprendieron a tomar café juntos. Nadie consiguió todo lo que quería. Tal vez ese fuera precisamente el secreto: que todos perdieran un poco para que no volviera a perder nadie.
+</div>
+
+<p><strong>In English:</strong> When Franco died, some people opened champagne and others queued for hours to say goodbye to him. They were all wondering the same thing: what now? The dictator believed that he had left everything “tied up, and well tied up”, but he was wrong. The young king, whom many people laughed at, understood that without democracy the monarchy would not last. Politicians who had hated each other for forty years learnt to have coffee together. Nobody got everything they wanted. Perhaps that was precisely the secret: that everyone should lose a little so that nobody would lose again.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Quién fue más importante, el rey o Suárez?</h3>
+
+<p><em>Who was more important, the king or Suárez?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/9d12a6d1b782.mp3"></audio></p>
+
+<div class="answer">
+    <p>Creo que se necesitaban mutuamente. El rey tenía el poder que había heredado de Franco, pero fue Suárez quien negoció cada paso y legalizó a los comunistas. También pagó un precio más alto, porque perdió el apoyo de su partido. Sin olvidar, claro, la presión de los ciudadanos en las calles.</p>
+</div>
+
+<h3>¿Hicieron bien los políticos en no hablar del pasado?</h3>
+
+<p><em>Were politicians right not to talk about the past?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/953550c857c5.mp3"></audio></p>
+
+<div class="answer">
+    <p>En 1977 había miedo a otra guerra, así que entiendo su decisión. El silencio permitió que antiguos enemigos trabajaran juntos. Pero para las víctimas fue muy injusto, y duró demasiado. Creo que, cuando la democracia ya era fuerte, se debería haber investigado lo ocurrido, como hizo Argentina.</p>
+</div>
+
+<h3>¿Por qué fracasó el golpe de 1981?</h3>
+
+<p><em>Why did the 1981 coup fail?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/31634ca7bec9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Fracasó por varias razones. Los golpistas estaban mal organizados y no se ponían de acuerdo sobre el nuevo gobierno. La mayoría de los generales esperó la orden del rey, que apoyó la Constitución. Además, las radios siguieron informando toda la noche. Cuatro días después, millones de españoles se manifestaron a favor de la democracia.</p>
+</div>
+
+<h3>¿Cuándo terminó la transición?</h3>
+
+<p><em>When did the transition end?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/7972a6c31450.mp3"></audio></p>
+
+<div class="answer">
+    <p>No hay una fecha clara. Muchos historiadores señalan octubre de 1982, cuando ganó el PSOE y se vio que la izquierda podía gobernar en paz. Otros prefieren 1978, por la Constitución, o 1986, con la entrada en Europa. Algunos jóvenes opinan incluso que no ha terminado, porque siguen buscando a los desaparecidos.</p>
+</div>
+
+</div>
+</body>
+</html>

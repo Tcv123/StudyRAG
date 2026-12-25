@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.3 — Como agua para chocolate</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.3 Como agua para chocolate</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set novel for Paper 2: <em>Como agua para chocolate</em> by Laura Esquivel. These notes cover the background, the plot, the characters, the themes and the techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The author and the background</h2>
+
+<p>Laura Esquivel was born in Mexico City in 1950. She worked as a teacher and wrote for the screen before this first novel made her famous in 1989. The film of 1992 was directed by Alfonso Arau, her husband at the time.</p>
+
+<p>The story takes place on a ranch near Piedras Negras, on the border with Texas, from about 1895 to the 1930s. The <strong>Mexican Revolution</strong> begins in 1910 and forms the background.</p>
+
+<div class="definition">
+    <strong>The title.</strong> Water for chocolate must be just about to boil. In Mexico the phrase describes a person who is close to exploding, with anger or with desire.
+</div>
+
+<h2>2. The plot</h2>
+
+<ol>
+    <li><strong>Tita</strong> is the youngest daughter, so family tradition forbids her to marry. She must look after her mother.</li>
+    <li><strong>Pedro</strong> asks for her hand. <strong>Mamá Elena</strong> offers him Rosaura instead. He accepts, to be near Tita.</li>
+    <li>Tita's tears in the wedding cake make every guest weep. <strong>Nacha</strong>, the old cook, dies.</li>
+    <li>Quails in rose petals fill <strong>Gertrudis</strong> with fire. She rides off with a revolutionary.</li>
+    <li>Tita feeds and loves her baby nephew <strong>Roberto</strong>. Mamá Elena sends him away with his parents, and he dies. Tita breaks down.</li>
+    <li><strong>Doctor John Brown</strong> cares for her in Texas. She agrees to marry him.</li>
+    <li>Mamá Elena dies. Pedro and Tita become lovers. The mother's ghost torments Tita, who believes she is pregnant.</li>
+    <li>Tita tells John the truth. Rosaura wants to keep her daughter <strong>Esperanza</strong> unmarried, and Tita fights her.</li>
+    <li>Twenty years later Esperanza marries John's son Alex. Pedro dies in Tita's arms. She eats matches to light her inner fire and joins him, and the ranch burns. Only the recipe book is left.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Tita</strong></td><td>sensitive, creative, learns to say no</td></tr>
+    <tr><td><strong>Mamá Elena</strong></td><td>hard and strong, hides her own lost love</td></tr>
+    <tr><td><strong>Pedro</strong></td><td>passionate, jealous, rather weak</td></tr>
+    <tr><td><strong>Rosaura</strong></td><td>defends the rules and suffers from them</td></tr>
+    <tr><td><strong>Gertrudis</strong></td><td>free, joyful, a general</td></tr>
+    <tr><td><strong>John Brown</strong></td><td>patient, scientific, generous</td></tr>
+    <tr><td><strong>Nacha and Chencha</strong></td><td>the warmth and knowledge of the kitchen</td></tr>
+    <tr><td><strong>Esperanza</strong></td><td>“hope”: the one who escapes the tradition</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Food and feelings.</strong> Cooking is Tita's language.</li>
+    <li><strong>Tradition and rebellion.</strong> Some traditions trap (the youngest daughter), and others feed (the recipes).</li>
+    <li><strong>Mothers and daughters.</strong> Power passes from one woman to the next.</li>
+    <li><strong>Love:</strong> calm (John) or burning (Pedro).</li>
+    <li><strong>Women's lives:</strong> three sisters, three answers.</li>
+    <li><strong>Revolution</strong> in the country and in the house.</li>
+</ul>
+
+<h2>5. Techniques</h2>
+
+<ul>
+    <li><strong>Twelve chapters</strong>, each with a month and a recipe, like the serial stories in old women's magazines.</li>
+    <li><strong>Magical realism:</strong> the impossible told in a calm, everyday voice.</li>
+    <li><strong>Exaggeration and humour:</strong> tons of salt from tears, a bedspread hundreds of metres long.</li>
+    <li><strong>The narrator</strong> is Esperanza's daughter, who cooks from Tita's book. Memory goes from woman to woman.</li>
+    <li><strong>Symbols:</strong> fire, matches, roses, the bedspread, onions and tears.</li>
+</ul>
+
+<div class="exam-tip">When you mention a magical event, always say which feeling it makes visible. That turns description into analysis.</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li><strong>For:</strong> it gives value to the kitchen and to women's knowledge.</li>
+    <li><strong>Against:</strong> Tita's happiness still depends on a man, and she never leaves the stove.</li>
+    <li>Is Mamá Elena a cruel mother, or the product of a cruel rule?</li>
+    <li>Is the ending a triumph of love or a tragedy?</li>
+</ul>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>La cocina es a la vez una cárcel y un espacio de libertad.</em></li>
+    <li><em>Cada receta desencadena una emoción.</em></li>
+    <li><em>La autora hace que el lector acepte lo imposible.</em></li>
+    <li><em>Mamá Elena impide que su hija se case.</em></li>
+    <li><em>Si Pedro hubiera sido más valiente, habría rechazado la boda.</em></li>
+    <li><em>Tita consigue que la tradición termine con ella.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la receta</strong></td><td>recipe</td></tr>
+    <tr><td><strong>el rancho</strong></td><td>ranch</td></tr>
+    <tr><td><strong>la hija menor</strong></td><td>youngest daughter</td></tr>
+    <tr><td><strong>la tradición</strong></td><td>tradition</td></tr>
+    <tr><td><strong>soltera</strong></td><td>single, unmarried</td></tr>
+    <tr><td><strong>el realismo mágico</strong></td><td>magical realism</td></tr>
+    <tr><td><strong>la codorniz</strong></td><td>quail</td></tr>
+    <tr><td><strong>el pétalo</strong></td><td>petal</td></tr>
+    <tr><td><strong>la revolución</strong></td><td>revolution</td></tr>
+    <tr><td><strong>el fantasma</strong></td><td>ghost</td></tr>
+    <tr><td><strong>la pasión</strong></td><td>passion</td></tr>
+    <tr><td><strong>las cerillas</strong></td><td>matches</td></tr>
+    <tr><td><strong>la colcha</strong></td><td>bedspread</td></tr>
+    <tr><td><strong>la sensualidad</strong></td><td>sensuality</td></tr>
+    <tr><td><strong>heredar</strong></td><td>to inherit</td></tr>
+    <tr><td><strong>el capítulo</strong></td><td>chapter</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analice la importancia de la comida en la novela.</strong></p>
+
+<div class="answer">
+    <p>En esta novela, cocinar es una forma de hablar. Como Tita no puede decir lo que siente, sus emociones pasan a los platos, y de los platos a los que comen. El ejemplo más claro es la tarta de la boda: sus lágrimas caen en la masa, y todos los invitados lloran por un amor perdido. Más tarde, las codornices en pétalos de rosas transmiten su deseo por Pedro. La autora convierte así un trabajo poco valorado, el de la cocina, en un arte y en un arma. Además, las recetas que abren cada capítulo conservan la memoria de las mujeres de la familia.</p>
+</div>
+
+<p><strong>Explique la relación entre Tita y su madre.</strong></p>
+
+<div class="answer">
+    <p>La relación entre Tita y Mamá Elena se basa en el miedo. La madre controla cada gesto de su hija y castiga cualquier señal de alegría. Durante años, Tita se calla y obedece, pero la muerte de su sobrino Roberto marca un cambio, porque por primera vez culpa a su madre en voz alta. Ni siquiera la muerte de Mamá Elena la libera: su fantasma vuelve para llenarla de vergüenza. Solo cuando Tita afirma que tiene derecho a vivir como quiera, desaparece. La autora sugiere que la opresión más difícil de vencer es la que llevamos dentro.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>Analice la importancia de la comida en la novela. (Analyse the importance of food in the novel.)</li>
+    <li>«Mamá Elena es la verdadera culpable del sufrimiento de Tita.» ¿Hasta qué punto está usted de acuerdo? (“Mamá Elena is truly to blame for Tita's suffering.” How far do you agree?)</li>
+    <li>Examine el uso del realismo mágico. (Examine the use of magical realism.)</li>
+    <li>Compare a las tres hermanas. (Compare the three sisters.)</li>
+    <li>Analice cómo se presenta el tema de la tradición y la rebeldía. (Analyse how the theme of tradition and rebellion is presented.)</li>
+    <li>¿Es Pedro un héroe romántico? (Is Pedro a romantic hero?)</li>
+    <li>Analice el papel de la Revolución mexicana en la novela. (Analyse the role of the Mexican Revolution in the novel.)</li>
+    <li>Examine la importancia del fuego y del calor como símbolos. (Examine the importance of fire and heat as symbols.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

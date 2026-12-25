@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.3 — Equal Rights</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Equal Rights</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The position of women in work and at home, violence against women, and the rights of gay, lesbian and trans people in the Spanish-speaking world.</p>
+
+<h2>1. A century of women's rights in Spain</h2>
+
+<table>
+    <tr><th>Year</th><th>What happened</th></tr>
+    <tr><td>1931</td><td>Clara Campoamor wins the vote for women in parliament. They first use it in a general election in 1933</td></tr>
+    <tr><td>1939 to 1975</td><td>Under Franco, women lose these rights. The <em>Sección Femenina</em> teaches them to serve husband and children</td></tr>
+    <tr><td>1978</td><td>The Constitution bans discrimination by sex</td></tr>
+    <tr><td>2004</td><td>A law against gender violence, with special courts</td></tr>
+    <tr><td>2007</td><td>An equality law asks for balanced election lists</td></tr>
+    <tr><td>2018</td><td>A huge women's strike on 8 March</td></tr>
+    <tr><td>2021</td><td>Equal leave for both parents</td></tr>
+</table>
+
+<h2>2. Work and home</h2>
+
+<ul>
+    <li><strong>La brecha salarial.</strong> Women still earn less on average. A main cause is that far more women work part-time or stop to look after children.</li>
+    <li><strong>El techo de cristal.</strong> More than half of graduates are women, but few large companies are led by one.</li>
+    <li><strong>La conciliación.</strong> Long Spanish working days make it hard to fit in family life.</li>
+    <li><strong>Las tareas domésticas.</strong> Women do about twice as much, according to surveys.</li>
+</ul>
+
+<div class="definition">
+    <strong>La corresponsabilidad</strong> means that both partners are responsible. <em>Ayudar en casa</em> suggests that the work really belongs to the woman, so careful speakers say <em>repartir</em> or <em>compartir</em>.
+</div>
+
+<h2>3. La violencia de género</h2>
+
+<p>Every party in parliament voted for the 2004 law. It created special courts, restraining orders and support for victims. The free number <strong>016</strong> leaves no trace on the phone bill. Dozens of women are still killed each year by a partner or former partner, and many had never gone to the police.</p>
+
+<p>In Latin America the word <em>feminicidio</em> is widely used. <strong>Ni una menos</strong> began in Argentina in 2015 and spread across the region.</p>
+
+<div class="exam-tip">Use a precise example: <em>En 2023 el presidente de la federación de fútbol, Luis Rubiales, tuvo que dimitir después de besar sin permiso a la jugadora Jenni Hermoso.</em></div>
+
+<h2>4. Los derechos LGTB</h2>
+
+<p>Under Franco, homosexual people could be sent to prison. Spain is now among the most open countries in the world.</p>
+
+<ul>
+    <li>2005: same-sex marriage and adoption</li>
+    <li>2023: from the age of sixteen, a person can change their legal sex without medical reports</li>
+    <li>Each summer, <em>el Orgullo</em> fills the Chueca district of Madrid</li>
+</ul>
+
+<p>Argentina (2010) was the first country in Latin America to allow same-sex marriage, and it passed a pioneering law on gender identity in 2012. In some countries of Central America these rights do not exist, and in Spain attacks still take place.</p>
+
+<h2>5. Who leads?</h2>
+
+<p>Latin America has had several women presidents: Michelle Bachelet (Chile), Cristina Fernández (Argentina), Dilma Rousseff (Brazil, where Portuguese is spoken) and, since 2024, Claudia Sheinbaum, the first in Mexico. Spain has had governments with more women than men, but never a woman prime minister.</p>
+
+<h2>6. Building an argument</h2>
+
+<p>A useful line is the gap between law and life: <em>La ley ha cambiado más deprisa que la mentalidad.</em> Then prove each half with one fact.</p>
+
+<ul>
+    <li><em>Aunque existe igualdad ante la ley, en la práctica…</em></li>
+    <li><em>Hace falta que los hombres participen más.</em></li>
+    <li><em>Si se eliminaran los estereotipos en la escuela, habría más ingenieras.</em></li>
+</ul>
+
+<h2>7. Key words</h2>
+
+<h3>Equality between the sexes</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la igualdad de género</strong></td><td>gender equality</td></tr>
+    <tr><td><strong>el machismo</strong></td><td>male chauvinism, sexism</td></tr>
+    <tr><td><strong>el feminismo</strong></td><td>feminism</td></tr>
+    <tr><td><strong>el papel de la mujer</strong></td><td>the role of women</td></tr>
+    <tr><td><strong>la discriminación</strong></td><td>discrimination</td></tr>
+    <tr><td><strong>el estereotipo</strong></td><td>stereotype</td></tr>
+</table>
+
+<h3>At work</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la brecha salarial</strong></td><td>pay gap</td></tr>
+    <tr><td><strong>el techo de cristal</strong></td><td>glass ceiling</td></tr>
+    <tr><td><strong>el puesto directivo</strong></td><td>management post</td></tr>
+    <tr><td><strong>la conciliación</strong></td><td>balancing work and family</td></tr>
+    <tr><td><strong>el permiso de paternidad</strong></td><td>paternity leave</td></tr>
+    <tr><td><strong>la jornada parcial</strong></td><td>part-time hours</td></tr>
+</table>
+
+<h3>At home</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>las tareas domésticas</strong></td><td>household chores</td></tr>
+    <tr><td><strong>repartir</strong></td><td>to share out</td></tr>
+    <tr><td><strong>el cuidado de los hijos</strong></td><td>childcare</td></tr>
+    <tr><td><strong>el cabeza de familia</strong></td><td>head of the family</td></tr>
+    <tr><td><strong>la carga mental</strong></td><td>mental load</td></tr>
+    <tr><td><strong>la corresponsabilidad</strong></td><td>sharing of responsibilities</td></tr>
+</table>
+
+<h3>Violence</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la violencia de género</strong></td><td>gender-based violence</td></tr>
+    <tr><td><strong>el maltrato</strong></td><td>abuse</td></tr>
+    <tr><td><strong>la víctima</strong></td><td>victim</td></tr>
+    <tr><td><strong>denunciar</strong></td><td>to report to the police</td></tr>
+    <tr><td><strong>el agresor</strong></td><td>attacker</td></tr>
+    <tr><td><strong>la orden de alejamiento</strong></td><td>restraining order</td></tr>
+</table>
+
+<h3>LGTB rights</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el orgullo gay</strong></td><td>gay pride</td></tr>
+    <tr><td><strong>la homofobia</strong></td><td>homophobia</td></tr>
+    <tr><td><strong>la persona transexual</strong></td><td>transgender person</td></tr>
+    <tr><td><strong>salir del armario</strong></td><td>to come out</td></tr>
+    <tr><td><strong>la orientación sexual</strong></td><td>sexual orientation</td></tr>
+    <tr><td><strong>el colectivo LGTB</strong></td><td>the LGBT community</td></tr>
+</table>
+
+<h3>Progress</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la ley</strong></td><td>law</td></tr>
+    <tr><td><strong>luchar por</strong></td><td>to fight for</td></tr>
+    <tr><td><strong>los derechos</strong></td><td>rights</td></tr>
+    <tr><td><strong>el logro</strong></td><td>achievement</td></tr>
+    <tr><td><strong>lograr</strong></td><td>to achieve</td></tr>
+    <tr><td><strong>la manifestación</strong></td><td>demonstration</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/f9717b568008.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Las mujeres lucharon por sus derechos.</td><td>Women fought for their rights.</td></tr>
+    <tr><td>El machismo sigue existiendo.</td><td>Machismo still exists.</td></tr>
+    <tr><td>Los hombres y las mujeres deberían ganar lo mismo.</td><td>Men and women should earn the same.</td></tr>
+    <tr><td>En casa cocina mi padre.</td><td>My father does the cooking at home.</td></tr>
+    <tr><td>Repartimos las tareas domésticas.</td><td>We share the housework.</td></tr>
+    <tr><td>Fue la primera mujer que ganó el premio.</td><td>She was the first woman to win the prize.</td></tr>
+    <tr><td>Miles de personas participaron en la marcha.</td><td>Thousands of people took part in the march.</td></tr>
+    <tr><td>La víctima denunció a su agresor.</td><td>The victim reported her attacker.</td></tr>
+    <tr><td>La brecha salarial se ha reducido.</td><td>The pay gap has got smaller.</td></tr>
+    <tr><td>Pocas mujeres ocupan puestos directivos.</td><td>Few women hold management posts.</td></tr>
+    <tr><td>Es necesario educar a los niños en la igualdad.</td><td>It is necessary to educate children in equality.</td></tr>
+    <tr><td>La homofobia es un delito.</td><td>Homophobia is a crime.</td></tr>
+    <tr><td>Quiero que mi hija pueda elegir.</td><td>I want my daughter to be able to choose.</td></tr>
+    <tr><td>Las parejas del mismo sexo tienen los mismos derechos.</td><td>Same-sex couples have the same rights.</td></tr>
+    <tr><td>Si hubiera más guarderías, trabajarían más madres.</td><td>If there were more nurseries, more mothers would work.</td></tr>
+    <tr><td>Todavía queda mucho por hacer.</td><td>There is still a lot to do.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/08dce5f9fa38.mp3"></audio></p>
+
+<div class="definition">
+    A lo largo del último siglo, las mujeres españolas han conquistado derechos que sus abuelas ni siquiera imaginaban. Hoy hay más mujeres que hombres en la universidad y en muchos gobiernos la mitad de los ministros son mujeres. No obstante, la igualdad real todavía no ha llegado a todas las casas. Según las encuestas, ellas dedican el doble de tiempo a las tareas domésticas. Además, cada año decenas de mujeres mueren a manos de sus parejas o exparejas. Para que las cosas cambien de verdad, es fundamental que los niños reciban una educación sin estereotipos.
+</div>
+
+<p><strong>In English:</strong> Over the last century, Spanish women have won rights that their grandmothers did not even imagine. Today there are more women than men at university, and in many governments half of the ministers are women. Nevertheless, real equality has not yet reached every home. According to surveys, women spend twice as much time on housework. Furthermore, every year dozens of women die at the hands of their partners or ex-partners. For things to really change, it is essential that children receive an education without stereotypes.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Existe todavía el machismo en la sociedad española?</h3>
+
+<p><em>Does machismo still exist in Spanish society?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/8bef1468eda1.mp3"></audio></p>
+
+<div class="answer">
+    <p>Sí, aunque menos que antes. Se ve en el reparto de las tareas domésticas, en la brecha salarial y, en su forma más grave, en la violencia de género. No obstante, la reacción social ha cambiado: el caso de Jenni Hermoso en 2023 mostró que la gente ya no acepta ciertos comportamientos.</p>
+</div>
+
+<h3>¿Son necesarias las cuotas para mujeres?</h3>
+
+<p><em>Are quotas for women necessary?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/f35ccaaf77c2.mp3"></audio></p>
+
+<div class="answer">
+    <p>Creo que son útiles durante un tiempo, porque rompen el techo de cristal y ofrecen modelos a las niñas. Es verdad que algunos piensan que se debe elegir siempre a la persona mejor preparada. Pero si más de la mitad de los licenciados son mujeres y casi no hay directoras, es que el sistema actual no es justo.</p>
+</div>
+
+<h3>¿Quién debe cambiar más: las leyes o las personas?</h3>
+
+<p><em>Who has to change more: the laws or people?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/4597e3cc7899.mp3"></audio></p>
+
+<div class="answer">
+    <p>Las leyes españolas ya son bastante avanzadas, así que ahora deben cambiar las personas. La educación es clave: si un niño ve que su padre cocina y limpia, le parecerá normal. De todos modos, una ley también puede cambiar la mentalidad, como pasó con el matrimonio homosexual.</p>
+</div>
+
+<h3>¿Qué importancia tuvo la huelga feminista de 2018?</h3>
+
+<p><em>How important was the feminist strike of 2018?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/806e6fe77378.mp3"></audio></p>
+
+<div class="answer">
+    <p>Fue muy importante porque hizo visible el trabajo de millones de mujeres, tanto pagado como no pagado. Participaron mujeres de todas las edades, y la prensa de todo el mundo habló de España. Quizás no cambió las leyes de inmediato, pero sí puso la igualdad en el centro del debate político.</p>
+</div>
+
+</div>
+</body>
+</html>

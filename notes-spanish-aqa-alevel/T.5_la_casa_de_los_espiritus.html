@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.5 — La casa de los espíritus</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.5 La casa de los espíritus</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set novel for Paper 2: <em>La casa de los espíritus</em> by Isabel Allende. These notes cover the background, the plot, the characters, the themes and the techniques that you need for an essay in Spanish.</p>
+
+<h2>1. The author and the background</h2>
+
+<p>Isabel Allende was born in 1942 into a Chilean family. Her father's cousin, <strong>Salvador Allende</strong>, was the elected Socialist president who died in the military coup of 11 September 1973. She went into exile in Venezuela. In 1981 she began a letter to her dying grandfather, and it grew into this novel, published in 1982.</p>
+
+<p>The country is never named, but the reader recognises Chile: the great estates, the earthquake, the left's victory in 1970, the coup and General Pinochet's dictatorship.</p>
+
+<table>
+    <tr><th>In the novel</th><th>In real life</th></tr>
+    <tr><td><em>el Candidato</em>, later <em>el Presidente</em></td><td>Salvador Allende</td></tr>
+    <tr><td><em>el Poeta</em></td><td>Pablo Neruda</td></tr>
+    <tr><td>the singer Pedro Tercero</td><td>reminds many readers of Víctor Jara</td></tr>
+</table>
+
+<h2>2. The plot</h2>
+
+<ol>
+    <li><strong>Clara</strong>, a child who sees the future, foretells a death. Her sister <strong>Rosa</strong> drinks poisoned brandy. Clara goes silent for nine years.</li>
+    <li>Rosa's fiancé, <strong>Esteban Trueba</strong>, rebuilds his estate, <em>Las Tres Marías</em>. He rapes <strong>Pancha García</strong> and other peasant women. He then marries Clara.</li>
+    <li>They have <strong>Blanca</strong> and the twins <strong>Jaime</strong> and <strong>Nicolás</strong>. Esteban drives away his sister <strong>Férula</strong>, who curses him.</li>
+    <li>Blanca loves <strong>Pedro Tercero García</strong>, son of the foreman. Esteban finds out, beats her and hits Clara, who never speaks to him again.</li>
+    <li>Pregnant, Blanca is made to marry a false French count. She leaves him, and <strong>Alba</strong> is born in the big house.</li>
+    <li>Alba grows up loved by all. At university she falls in love with <strong>Miguel</strong>, a guerrilla fighter.</li>
+    <li>The left wins the election. The rich plot against it, Esteban among them. The army takes power. Jaime is killed.</li>
+    <li><strong>Esteban García</strong>, grandson of Pancha, has Alba arrested and tortured. <strong>Tránsito Soto</strong> gets her freed.</li>
+    <li>Alba and her grandfather write the story. He dies in peace. She is pregnant and refuses to hate.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Clara</strong></td><td>free in spirit, generous, impossible to own</td></tr>
+    <tr><td><strong>Esteban Trueba</strong></td><td>hard-working, violent, loving, finally sorry</td></tr>
+    <tr><td><strong>Blanca</strong></td><td>faithful in love, but afraid to break with her world</td></tr>
+    <tr><td><strong>Alba</strong></td><td>brave, brings all the threads together</td></tr>
+    <tr><td><strong>Férula</strong></td><td>sacrifice, jealousy, loneliness</td></tr>
+    <tr><td><strong>Jaime</strong></td><td>the doctor of the poor</td></tr>
+    <tr><td><strong>Esteban García</strong></td><td>hatred handed down</td></tr>
+    <tr><td><strong>Tránsito Soto</strong></td><td>ambition and loyalty</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Women's resistance</strong> over four generations.</li>
+    <li><strong>Class conflict:</strong> who owns the land, and who works it?</li>
+    <li><strong>Violence and revenge</strong>, which come round again.</li>
+    <li><strong>Love across barriers:</strong> Blanca and Pedro, Alba and Miguel.</li>
+    <li><strong>Memory and writing</strong> against silence.</li>
+    <li><strong>Family and nation:</strong> the house is split just as the country is.</li>
+</ul>
+
+<h2>5. Techniques</h2>
+
+<ul>
+    <li><strong>Two voices.</strong> Alba tells most of the story from Clara's notebooks. Esteban speaks in the first person in certain passages and gives his own excuses.</li>
+    <li><strong>Magical realism</strong>, strong at the beginning and weaker as history grows darker.</li>
+    <li><strong>Hints about the future:</strong> the narrator often says what will happen many years later.</li>
+    <li><strong>A circle:</strong> the last sentence repeats the first.</li>
+    <li><strong>Names of light:</strong> <em>Nívea, Clara, Blanca, Alba</em>.</li>
+</ul>
+
+<div class="definition">
+    <strong>The curse of Férula.</strong> She tells her brother that he will always be alone and that his body and soul will shrink. He does get smaller, and has to buy new clothes in the United States. The magic shows a moral truth.
+</div>
+
+<div class="exam-tip">It is a long book. Learn six or seven scenes in detail rather than trying to remember everything.</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Can Esteban be forgiven? Does the book ask us to do it?</li>
+    <li>Is Alba's refusal of revenge noble, or too easy on the guilty?</li>
+    <li>Is it a love story with politics, or a political novel with love?</li>
+</ul>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>La novela abarca cuatro generaciones.</em></li>
+    <li><em>La casa funciona como un reflejo del país.</em></li>
+    <li><em>Esteban exige que todos le obedezcan.</em></li>
+    <li><em>Alba decide no vengarse para que se rompa la cadena del odio.</em></li>
+    <li><em>A medida que avanza la novela, lo mágico cede ante la realidad.</em></li>
+    <li><em>Al dar voz a Esteban, la autora evita una visión simplista.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el espíritu</strong></td><td>spirit</td></tr>
+    <tr><td><strong>la clarividencia</strong></td><td>second sight</td></tr>
+    <tr><td><strong>el patrón</strong></td><td>boss, landowner</td></tr>
+    <tr><td><strong>el campesino</strong></td><td>peasant</td></tr>
+    <tr><td><strong>la finca</strong></td><td>country estate</td></tr>
+    <tr><td><strong>la violación</strong></td><td>rape</td></tr>
+    <tr><td><strong>la maldición</strong></td><td>curse</td></tr>
+    <tr><td><strong>el hijo ilegítimo</strong></td><td>child born outside marriage</td></tr>
+    <tr><td><strong>el senador</strong></td><td>senator</td></tr>
+    <tr><td><strong>la reforma agraria</strong></td><td>land reform</td></tr>
+    <tr><td><strong>el golpe militar</strong></td><td>military coup</td></tr>
+    <tr><td><strong>la tortura</strong></td><td>torture</td></tr>
+    <tr><td><strong>el cuaderno</strong></td><td>notebook</td></tr>
+    <tr><td><strong>la venganza</strong></td><td>revenge</td></tr>
+    <tr><td><strong>la saga familiar</strong></td><td>family saga</td></tr>
+    <tr><td><strong>el perdón</strong></td><td>forgiveness</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analice el papel de Clara en la familia.</strong></p>
+
+<div class="answer">
+    <p>Clara es el centro espiritual de la casa. Aunque parece distraída y no se ocupa de los asuntos prácticos, todos dependen de ella. Su capacidad de ver el futuro y de hablar con los espíritus le permite vivir fuera del control de su marido. Cuando Esteban le pega, no grita ni se marcha: deja de hablarle para siempre, y este silencio lo castiga más que cualquier palabra. Además, sus cuadernos conservan la memoria de la familia. Tras su muerte, la casa se va cayendo a pedazos, lo que demuestra que era ella quien la mantenía viva.</p>
+</div>
+
+<p><strong>Muestre cómo se presenta a Esteban Trueba.</strong></p>
+
+<div class="answer">
+    <p>Esteban Trueba reúne lo mejor y lo peor de su clase. Con un trabajo enorme convierte unas tierras abandonadas en una finca próspera, y está orgulloso de que los campesinos tengan casas de ladrillo. Pero los trata como niños y abusa de las mujeres sin sentir ninguna culpa. Al darle voz propia, Allende deja que se justifique ante el lector. Solo cuando los militares detienen a su nieta comprende el monstruo que ha ayudado a crear. No es, por lo tanto, un simple villano, sino un hombre que aprende demasiado tarde.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>Analice el papel de la mujer en la novela. (Analyse the role of women in the novel.)</li>
+    <li>«Esteban Trueba es el verdadero protagonista de la novela.» ¿Hasta qué punto está usted de acuerdo? (“Esteban Trueba is the true main character of the novel.” How far do you agree?)</li>
+    <li>Examine el uso del realismo mágico. (Examine the use of magical realism.)</li>
+    <li>Analice la presentación de las clases sociales. (Analyse the presentation of social class.)</li>
+    <li>Analice la relación entre la historia de la familia y la historia del país. (Analyse the relationship between the family's story and the country's story.)</li>
+    <li>Examine el tema de la venganza y el perdón. (Examine the theme of revenge and forgiveness.)</li>
+    <li>Analice la técnica narrativa de Isabel Allende. (Analyse Isabel Allende's narrative technique.)</li>
+    <li>Compare a Clara y a Alba. (Compare Clara and Alba.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

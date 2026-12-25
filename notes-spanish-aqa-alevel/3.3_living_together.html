@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3 — Living Together</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Living Together</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How people of different cultures and religions live together in the Spanish-speaking world, at school, at work and in the street, and what still gets in the way.</p>
+
+<h2>1. A long history of mixing</h2>
+
+<p>In the Middle Ages, Christians, Muslims and Jews shared cities such as <strong>Toledo</strong> and <strong>Córdoba</strong>. Scholars of the three faiths translated works of science and philosophy together. But minorities paid special taxes and were not equal in law. In 1391 there were massacres of Jews. In 1492 they had to convert or leave, and the Muslims followed later.</p>
+
+<div class="definition">
+    <strong>La convivencia</strong> means more than living in the same place. It means sharing daily life with respect. Historians warn against painting medieval Spain as a paradise.
+</div>
+
+<h2>2. What immigrants bring</h2>
+
+<table>
+    <tr><th>Area</th><th>Example</th></tr>
+    <tr><td>La economía</td><td>Farm work, building, care for the elderly, shops open all hours</td></tr>
+    <tr><td>La población</td><td>Children who keep village schools open</td></tr>
+    <tr><td>La gastronomía</td><td>Peruvian ceviche, Moroccan couscous, Venezuelan arepas</td></tr>
+    <tr><td>El deporte</td><td>Lamine Yamal and Nico Williams, stars of the team that won Euro 2024</td></tr>
+    <tr><td>La cultura</td><td>Chinese New Year in Usera, Latin music everywhere</td></tr>
+</table>
+
+<p><strong>Aguaviva</strong>, a village in Aragon, invited families from Argentina and Romania in the early 2000s, offering work and cheap homes. Some left because of the cold and loneliness. Others stayed and the idea was copied elsewhere.</p>
+
+<h2>3. Religion today</h2>
+
+<p>The Constitution of 1978 guarantees freedom of religion. The State has agreements with Catholics, Protestants, Jews and Muslims. More than two million Muslims live in Spain, many of them Spanish citizens. Two questions come up often:</p>
+
+<ul>
+    <li><strong>Las mezquitas.</strong> Some neighbours protest when a new one is planned, so many communities pray in garages and shops.</li>
+    <li><strong>El velo.</strong> There is no national law as there is in France. Each region or school decides. In 2010 the case of Najwa, a pupil in Pozuelo, was argued over in every newspaper.</li>
+</ul>
+
+<div class="exam-tip">Compare countries when it helps: <em>A diferencia de Francia, en España no existe una ley que prohíba el velo en las escuelas.</em></div>
+
+<h2>4. School: where it works or fails</h2>
+
+<ul>
+    <li><em>Las aulas de acogida</em> teach Spanish to new pupils before or while they join normal lessons.</li>
+    <li>Pupil mediators help to calm conflicts.</li>
+    <li>The danger is <strong>la segregación</strong>: some state schools have mainly pupils of foreign origin, while many <em>colegios concertados</em> have few.</li>
+</ul>
+
+<h2>5. In Latin America</h2>
+
+<p>Latin American societies are themselves a mix of indigenous, European, African and Asian people. <strong>Peru</strong> has a large community of Chinese and Japanese origin, and its cooking shows it. <strong>Argentina</strong> grew through Italian and Spanish immigration. <strong>Bolivia</strong> changed its Constitution in 2009 to call itself a <em>Estado plurinacional</em>, with thirty-six indigenous languages recognised. Mixing did not end inequality, though: lighter skin still often goes with more money and power.</p>
+
+<h2>6. Integration or assimilation?</h2>
+
+<p><em>Integrarse</em> is to take part without losing your own culture. <em>Asimilarse</em> is to give it up. Most Spaniards say they want the first, but some of them mean the second.</p>
+
+<h2>7. Building an argument</h2>
+
+<ul>
+    <li><em>Tanto los que llegan como los que reciben deben hacer un esfuerzo.</em></li>
+    <li><em>Cuando las familias se conozcan, desaparecerán muchos miedos.</em></li>
+    <li><em>Si no hubiera inmigrantes, muchos pueblos habrían desaparecido ya.</em></li>
+</ul>
+
+<h2>8. Key words</h2>
+
+<h3>Living side by side</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la convivencia</strong></td><td>living together in harmony</td></tr>
+    <tr><td><strong>la mezcla de culturas</strong></td><td>mix of cultures</td></tr>
+    <tr><td><strong>el barrio multicultural</strong></td><td>multicultural district</td></tr>
+    <tr><td><strong>enriquecedor</strong></td><td>enriching</td></tr>
+    <tr><td><strong>el vecino</strong></td><td>neighbour</td></tr>
+    <tr><td><strong>compartir</strong></td><td>to share</td></tr>
+</table>
+
+<h3>Religions</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la mezquita</strong></td><td>mosque</td></tr>
+    <tr><td><strong>el islam</strong></td><td>Islam</td></tr>
+    <tr><td><strong>el judío</strong></td><td>Jew</td></tr>
+    <tr><td><strong>rezar</strong></td><td>to pray</td></tr>
+    <tr><td><strong>el Ramadán</strong></td><td>Ramadan</td></tr>
+    <tr><td><strong>la libertad religiosa</strong></td><td>religious freedom</td></tr>
+</table>
+
+<h3>School</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la segunda generación</strong></td><td>second generation</td></tr>
+    <tr><td><strong>el aula de acogida</strong></td><td>class for new arrivals</td></tr>
+    <tr><td><strong>aprender el idioma</strong></td><td>to learn the language</td></tr>
+    <tr><td><strong>el mediador</strong></td><td>mediator</td></tr>
+    <tr><td><strong>el alumnado extranjero</strong></td><td>pupils from abroad</td></tr>
+    <tr><td><strong>la segregación</strong></td><td>segregation</td></tr>
+</table>
+
+<h3>What newcomers bring</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la aportación</strong></td><td>contribution</td></tr>
+    <tr><td><strong>montar un negocio</strong></td><td>to set up a business</td></tr>
+    <tr><td><strong>la cocina</strong></td><td>cuisine</td></tr>
+    <tr><td><strong>el talento</strong></td><td>talent</td></tr>
+    <tr><td><strong>aportar</strong></td><td>to contribute</td></tr>
+    <tr><td><strong>el emprendedor</strong></td><td>entrepreneur</td></tr>
+</table>
+
+<h3>Fitting in</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>adaptarse</strong></td><td>to adapt</td></tr>
+    <tr><td><strong>sentirse en casa</strong></td><td>to feel at home</td></tr>
+    <tr><td><strong>las raíces</strong></td><td>roots</td></tr>
+    <tr><td><strong>mestizo</strong></td><td>of mixed race or culture</td></tr>
+    <tr><td><strong>el velo</strong></td><td>headscarf</td></tr>
+    <tr><td><strong>aceptar</strong></td><td>to accept</td></tr>
+</table>
+
+<h3>Problems</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el malentendido</strong></td><td>misunderstanding</td></tr>
+    <tr><td><strong>el gueto</strong></td><td>ghetto</td></tr>
+    <tr><td><strong>aislado</strong></td><td>isolated</td></tr>
+    <tr><td><strong>la tensión</strong></td><td>tension</td></tr>
+    <tr><td><strong>la norma</strong></td><td>rule</td></tr>
+    <tr><td><strong>superar</strong></td><td>to overcome</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/ee70e6960ea3.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>La diversidad enriquece la sociedad.</td><td>Diversity enriches society.</td></tr>
+    <tr><td>Tres religiones convivieron en Toledo.</td><td>Three religions coexisted in Toledo.</td></tr>
+    <tr><td>Mis vecinos son de Marruecos.</td><td>My neighbours come from Morocco.</td></tr>
+    <tr><td>Los inmigrantes han abierto muchas tiendas.</td><td>Immigrants have opened many shops.</td></tr>
+    <tr><td>Ella nació aquí, pero sus padres no.</td><td>She was born here but her parents weren't.</td></tr>
+    <tr><td>Aprender el idioma es esencial.</td><td>Learning the language is essential.</td></tr>
+    <tr><td>El fútbol une a la gente.</td><td>Football unites people.</td></tr>
+    <tr><td>Me gusta probar platos de otros países.</td><td>I like trying dishes from other countries.</td></tr>
+    <tr><td>Hay pocos alumnos españoles en esa escuela.</td><td>There are few Spanish pupils in that school.</td></tr>
+    <tr><td>Mantienen sus tradiciones.</td><td>They keep their traditions.</td></tr>
+    <tr><td>La mezquita está al lado de la iglesia.</td><td>The mosque is next to the church.</td></tr>
+    <tr><td>Los pueblos necesitan familias nuevas.</td><td>Villages need new families.</td></tr>
+    <tr><td>Me alegro de que vivamos en un barrio mixto.</td><td>I am glad that we live in a mixed area.</td></tr>
+    <tr><td>La integración lleva tiempo.</td><td>Integration takes time.</td></tr>
+    <tr><td>Deberíamos aprender unos de otros.</td><td>We should learn from each other.</td></tr>
+    <tr><td>A menos que haya respeto, no habrá convivencia.</td><td>Unless there is respect, there will be no harmony.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/ca6deba9e831.mp3"></audio></p>
+
+<div class="definition">
+    En el patio de un colegio de Lavapiés se oyen más de quince idiomas, pero todos los niños discuten en español por el mismo balón. Sus maestros aseguran que la diversidad les prepara para el mundo real. Los padres, en cambio, tienen a veces más miedo que sus hijos. Lo que mejor funciona son las actividades compartidas: un huerto, un coro o una fiesta de fin de curso. Cuando dos familias han cocinado juntas, ya no son «extranjeros», sino vecinos. La convivencia no aparece por arte de magia; hay que construirla cada día.
+</div>
+
+<p><strong>In English:</strong> In the playground of a school in Lavapiés more than fifteen languages can be heard, but all the children argue in Spanish over the same ball. Their teachers say that diversity prepares them for the real world. The parents, on the other hand, are sometimes more afraid than their children. What works best are shared activities: a vegetable garden, a choir or an end-of-year party. When two families have cooked together, they are no longer “foreigners” but neighbours. Living together in harmony does not appear by magic; it has to be built every day.</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Qué beneficios tiene una sociedad multicultural?</h3>
+
+<p><em>What benefits does a multicultural society have?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/26cfd3492fa5.mp3"></audio></p>
+
+<div class="answer">
+    <p>Para mí, el beneficio principal es que aprendemos a ver el mundo de otra manera. Además, hay más variedad en la comida, la música y las fiestas. También mejora la economía, porque los inmigrantes crean empresas y conocen otros mercados. Claro que pueden surgir conflictos, pero suelen venir de la desigualdad y no de la cultura.</p>
+</div>
+
+<h3>¿Quién debe adaptarse: el que llega o el país que recibe?</h3>
+
+<p><em>Who should adapt: the newcomer or the country that receives them?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/e3e532ffb2f5.mp3"></audio></p>
+
+<div class="answer">
+    <p>Los dos. El que llega debe aprender el idioma y respetar las leyes. El país, por su parte, tiene que ofrecer clases, tratar a todos por igual y aceptar que la sociedad cambia. Si solo se adapta una parte, no hay integración, sino asimilación.</p>
+</div>
+
+<h3>¿Se deben permitir los símbolos religiosos en la escuela?</h3>
+
+<p><em>Should religious symbols be allowed at school?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/161daf36de74.mp3"></audio></p>
+
+<div class="answer">
+    <p>Es un tema delicado. En Francia el velo está prohibido, pero en España cada centro decide. Yo lo permitiría, siempre que la alumna lo llevara libremente, porque excluirla sería peor. Al mismo tiempo, la escuela debería enseñar a pensar con espíritu crítico y tratar igual a todas las religiones.</p>
+</div>
+
+<h3>¿Existió de verdad la convivencia de las tres culturas?</h3>
+
+<p><em>Did the harmony of the three cultures really exist?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/1203d8917d32.mp3"></audio></p>
+
+<div class="answer">
+    <p>Existió en parte. En Toledo, sabios cristianos, judíos y musulmanes tradujeron juntos obras de ciencia y filosofía. Sin embargo, no eran iguales ante la ley, y hubo ataques terribles, como los de 1391 contra los judíos. En 1492 fueron expulsados. Por lo tanto, no conviene idealizar aquella época.</p>
+</div>
+
+</div>
+</body>
+</html>

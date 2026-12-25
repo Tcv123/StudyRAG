@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.2 — Franco’s Dictatorship</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 Franco’s Dictatorship</h1>
+<p class="spec-ref">Edexcel A-level Spanish (9SP0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Life in Spain from 1939 to 1975 under General Franco: how people lived, how the regime kept control, and how society was divided and slowly changed.</p>
+
+<h2>1. The pillars of the regime</h2>
+
+<ul>
+    <li><strong>Franco</strong>, <em>el Caudillo</em>, head of State, of the government, of the army and of the only party (<em>el Movimiento</em>).</li>
+    <li><strong>The Church</strong>, which ran much of education and decided on morals. This union is called <em>nacionalcatolicismo</em>.</li>
+    <li><strong>The army and the police.</strong></li>
+    <li><strong>The idea of one Spain</strong>: <em>Una, grande y libre</em>. Regional languages were kept out of schools and public life.</li>
+</ul>
+
+<h2>2. Two very different halves</h2>
+
+<table>
+    <tr><th>The 1940s and early 1950s</th><th>From 1959</th></tr>
+    <tr><td><em>Autarquía</em>: Spain tries to produce everything itself</td><td>The Stabilisation Plan opens the economy</td></tr>
+    <tr><td>Hunger, ration books until 1952, the black market</td><td>Tourism, foreign factories, new flats</td></tr>
+    <tr><td>Isolation: the UN shuts Spain out in 1946</td><td>Bases for the United States since 1953, a member of the UN since 1955</td></tr>
+    <tr><td>Mass prisons and executions</td><td>Less visible repression, but no freedom</td></tr>
+</table>
+
+<p>Around a million people went to work in Germany, France and Switzerland. Millions more moved from the south to Madrid, Barcelona and Bilbao. The <em>Seat 600</em> and the television set became symbols of a new middle class.</p>
+
+<div class="definition">
+    <strong>El estraperlo</strong> was the black market. People with money or friends in the regime could eat well. The poor could not.
+</div>
+
+<h2>3. Repression</h2>
+
+<ul>
+    <li>Tens of thousands were shot after the war ended. One famous case is that of <em>las Trece Rosas</em>, thirteen young women executed in August 1939.</li>
+    <li>Prisoners built roads, dams and the huge monument now called <strong>Cuelgamuros</strong>.</li>
+    <li>Teachers who had supported the Republic lost their posts.</li>
+    <li>Later on, a special court tried people for strikes, leaflets or meetings.</li>
+    <li>The last executions, of five men, took place on 27 September 1975, two months before Franco died.</li>
+</ul>
+
+<h2>4. Censorship</h2>
+
+<p>Every book, song and film was checked. Kisses, criticism and the history of the losers were cut. The <em>NO-DO</em> gave the official news. The press law of 1966 ended checking before publication, but punished mistakes, so journalists censored themselves.</p>
+
+<h2>5. Women</h2>
+
+<p>The law treated a married woman almost as a child. She needed her husband's permission to work, travel or open an account. The <strong>Sección Femenina</strong> taught cooking, sewing and obedience. There was no divorce, and contraception was illegal.</p>
+
+<h2>6. Opposition</h2>
+
+<ol>
+    <li><em>El maquis</em>: guerrilla fighters in the hills until about 1950.</li>
+    <li>Workers: the miners' strike in Asturias in 1962, and the secret union <em>Comisiones Obreras</em>.</li>
+    <li>Students, lawyers and some young priests.</li>
+    <li><strong>ETA</strong>, which turned to terrorism. In December 1973 it killed the prime minister, <strong>Carrero Blanco</strong>, the man who was meant to keep the regime going.</li>
+</ol>
+
+<div class="exam-tip">Always say which part of the period you mean. <em>En los años cuarenta…</em> and <em>a partir de los sesenta…</em> show the examiner that you know the regime changed.</div>
+
+<h2>7. Building an argument</h2>
+
+<ul>
+    <li><em>La economía se abrió, mientras que la política siguió cerrada.</em></li>
+    <li><em>El régimen exigía que las mujeres se dedicaran al hogar.</em></li>
+    <li><em>Es un mito que con Franco se viviera mejor, puesto que…</em></li>
+    <li><em>Quien no estaba de acuerdo tenía que callar.</em></li>
+</ul>
+
+<h2>8. Key words</h2>
+
+<h3>The regime</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la dictadura franquista</strong></td><td>Franco's dictatorship</td></tr>
+    <tr><td><strong>el Caudillo</strong></td><td>the Leader (Franco's title)</td></tr>
+    <tr><td><strong>el Movimiento</strong></td><td>Franco's single party</td></tr>
+    <tr><td><strong>el régimen</strong></td><td>regime</td></tr>
+    <tr><td><strong>la autarquía</strong></td><td>economic self-sufficiency</td></tr>
+    <tr><td><strong>el nacionalcatolicismo</strong></td><td>union of State and Catholic Church</td></tr>
+</table>
+
+<h3>Repression</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la represión</strong></td><td>repression</td></tr>
+    <tr><td><strong>el preso político</strong></td><td>political prisoner</td></tr>
+    <tr><td><strong>la cárcel</strong></td><td>prison</td></tr>
+    <tr><td><strong>la policía secreta</strong></td><td>secret police</td></tr>
+    <tr><td><strong>la pena de muerte</strong></td><td>death penalty</td></tr>
+    <tr><td><strong>el exiliado</strong></td><td>exile (person)</td></tr>
+</table>
+
+<h3>Censorship</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la censura</strong></td><td>censorship</td></tr>
+    <tr><td><strong>prohibir</strong></td><td>to ban</td></tr>
+    <tr><td><strong>el himno</strong></td><td>anthem</td></tr>
+    <tr><td><strong>la propaganda</strong></td><td>propaganda</td></tr>
+    <tr><td><strong>el castigo</strong></td><td>punishment</td></tr>
+    <tr><td><strong>la clandestinidad</strong></td><td>secrecy, underground activity</td></tr>
+</table>
+
+<h3>Hard years</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la posguerra</strong></td><td>the post-war years</td></tr>
+    <tr><td><strong>la cartilla de racionamiento</strong></td><td>ration book</td></tr>
+    <tr><td><strong>el hambre</strong></td><td>hunger</td></tr>
+    <tr><td><strong>el estraperlo</strong></td><td>black market</td></tr>
+    <tr><td><strong>la miseria</strong></td><td>extreme poverty</td></tr>
+    <tr><td><strong>aislado</strong></td><td>isolated</td></tr>
+</table>
+
+<h3>Change</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el milagro económico</strong></td><td>economic miracle</td></tr>
+    <tr><td><strong>el turismo</strong></td><td>tourism</td></tr>
+    <tr><td><strong>la emigración</strong></td><td>emigration</td></tr>
+    <tr><td><strong>el Seat 600</strong></td><td>small family car, symbol of the 1960s</td></tr>
+    <tr><td><strong>la clase media</strong></td><td>middle class</td></tr>
+    <tr><td><strong>el desarrollo</strong></td><td>development</td></tr>
+</table>
+
+<h3>Opposition</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la oposición</strong></td><td>opposition</td></tr>
+    <tr><td><strong>el sindicato clandestino</strong></td><td>underground trade union</td></tr>
+    <tr><td><strong>la huelga</strong></td><td>strike</td></tr>
+    <tr><td><strong>el estudiante</strong></td><td>student</td></tr>
+    <tr><td><strong>el atentado</strong></td><td>terrorist attack</td></tr>
+    <tr><td><strong>el sucesor</strong></td><td>successor</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/c8294541ef04.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>No había libertad de expresión.</td><td>There was no freedom of speech.</td></tr>
+    <tr><td>Muchas familias pasaban hambre.</td><td>Many families went hungry.</td></tr>
+    <tr><td>La Iglesia controlaba la educación.</td><td>The Church controlled education.</td></tr>
+    <tr><td>Las huelgas eran ilegales.</td><td>Strikes were illegal.</td></tr>
+    <tr><td>La policía detenía a los estudiantes.</td><td>The police arrested students.</td></tr>
+    <tr><td>Los turistas trajeron dinero e ideas nuevas.</td><td>Tourists brought money and new ideas.</td></tr>
+    <tr><td>La gente escuchaba la radio extranjera en secreto.</td><td>People listened to foreign radio in secret.</td></tr>
+    <tr><td>Un millón de españoles emigró.</td><td>A million Spaniards emigrated.</td></tr>
+    <tr><td>Las mujeres dependían de sus maridos.</td><td>Women depended on their husbands.</td></tr>
+    <tr><td>Muchos escritores vivían en el exilio.</td><td>Many writers lived in exile.</td></tr>
+    <tr><td>La economía creció en los años sesenta.</td><td>The economy grew in the sixties.</td></tr>
+    <tr><td>El catalán estaba prohibido en la escuela.</td><td>Catalan was banned at school.</td></tr>
+    <tr><td>Franco quería que el país fuera católico.</td><td>Franco wanted the country to be Catholic.</td></tr>
+    <tr><td>Tenían miedo de que alguien los oyera.</td><td>They were afraid that someone would hear them.</td></tr>
+    <tr><td>Si hubiera vivido entonces, me habría marchado.</td><td>If I had lived then, I would have left.</td></tr>
+    <tr><td>Murió en la cama a los 82 años.</td><td>He died in bed at the age of 82.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/6435174b2800.mp3"></audio></p>
+
+<div class="definition">
+    La dictadura no se vivía igual en todas partes. En un barrio rico de Madrid se podía pensar que España era un país tranquilo donde no pasaba nada. En las minas de Asturias o en la universidad, en cambio, bastaba repartir un papel para acabar en comisaría. Muchos padres aconsejaban a sus hijos que no se metieran en política, como si fuera una enfermedad. Aun así, hubo obreros, curas, abogados y estudiantes que arriesgaron su libertad. Gracias a ellos, cuando murió el dictador, la democracia no tuvo que empezar de cero.
+</div>
+
+<p><strong>In English:</strong> The dictatorship was not experienced in the same way everywhere. In a rich district of Madrid, you could think that Spain was a peaceful country where nothing happened. In the mines of Asturias or at the university, on the other hand, handing out a leaflet was enough to end up in a police station. Many parents advised their children not to get involved in politics, as if it were an illness. Even so, there were workers, priests, lawyers and students who risked their freedom. Thanks to them, when the dictator died, democracy did not have to start from nothing.</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Vivían mejor los españoles con Franco?</h3>
+
+<p><em>Did Spaniards live better under Franco?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/376ce2c47938.mp3"></audio></p>
+
+<div class="answer">
+    <p>Algunas personas mayores lo dicen, porque en los años sesenta había trabajo y poca delincuencia. Sin embargo, olvidan el hambre de los cuarenta, el millón de emigrantes y la falta de derechos. Quien pensaba de otra manera podía ir a la cárcel. Además, el crecimiento se debió sobre todo al turismo y al dinero de fuera.</p>
+</div>
+
+<h3>¿Por qué duró tanto la dictadura?</h3>
+
+<p><em>Why did the dictatorship last so long?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/f1be8fc10edd.mp3"></audio></p>
+
+<div class="answer">
+    <p>Hubo varias causas. Tras la guerra, la oposición estaba en la cárcel, en el exilio o muerta. El ejército y la Iglesia apoyaban a Franco, y Estados Unidos lo aceptó como aliado contra el comunismo. Más tarde, la mejora económica hizo que mucha gente se conformara. Y el miedo a otra guerra también influyó.</p>
+</div>
+
+<h3>¿Qué efectos tuvo la censura en la cultura?</h3>
+
+<p><em>What effects did censorship have on culture?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/8290d6f0bdb8.mp3"></audio></p>
+
+<div class="answer">
+    <p>Fue muy negativa, porque obras de autores como Lorca estuvieron prohibidas durante años y muchos intelectuales se marcharon. Pero también obligó a los artistas a ser ingeniosos. Directores como Berlanga hicieron comedias que se reían del sistema sin que los censores se dieran cuenta. Lo peor fue la autocensura.</p>
+</div>
+
+<h3>¿Qué importancia tuvo la Iglesia en el franquismo?</h3>
+
+<p><em>How important was the Church under Franco?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/d9599654a034.mp3"></audio></p>
+
+<div class="answer">
+    <p>Fue uno de los pilares del régimen. Controlaba la educación y la moral, y el matrimonio civil casi no existía. A cambio, apoyaba a Franco, que entraba en las iglesias bajo palio como un rey. No obstante, en los años sesenta algunos curas jóvenes empezaron a defender a los obreros y a prestar las iglesias para reuniones clandestinas.</p>
+</div>
+
+</div>
+</body>
+</html>

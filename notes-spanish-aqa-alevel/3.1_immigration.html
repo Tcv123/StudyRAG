@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1 — Immigration</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Immigration</h1>
+<p class="spec-ref">AQA A-level Spanish (7692) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why people move to Spain and within Latin America, what they bring, the difficulties they meet, and what governments do about it.</p>
+
+<h2>1. From emigrants to immigrants</h2>
+
+<p>Until the 1970s Spaniards were the ones who left. In the 1960s more than a million went to work in Germany, France and Switzerland. Spain then became richer, joined the European Community in 1986, and began to receive people.</p>
+
+<table>
+    <tr><th>Period</th><th>What happened</th></tr>
+    <tr><td>1960s</td><td>Spaniards emigrate to northern Europe</td></tr>
+    <tr><td>1990s to 2008</td><td>Building and farming need workers. Arrivals from Morocco, Romania and Ecuador rise fast</td></tr>
+    <tr><td>2008 to 2014</td><td>Economic crisis. Many leave again, young Spaniards too</td></tr>
+    <tr><td>Since 2015</td><td>New arrivals from Venezuela, Colombia and Peru, and by boat from West Africa</td></tr>
+</table>
+
+<p>More than one person in eight living in Spain is now a foreign citizen.</p>
+
+<h2>2. Why people come</h2>
+
+<ul>
+    <li><strong>Work.</strong> Farming, care, building and tourism depend on them.</li>
+    <li><strong>Safety.</strong> Venezuelans flee crisis and repression. Central Americans flee gangs. People from Mali flee war.</li>
+    <li><strong>Family and language.</strong> Latin Americans often have relatives in Spain, and most can apply for nationality after two years of legal residence. For most other people it is ten.</li>
+</ul>
+
+<h2>3. The routes</h2>
+
+<p>Most migrants arrive by plane, with a visa or as visitors. The dangerous routes are the best known:</p>
+
+<ul>
+    <li><strong>Las Canarias</strong>: days on the open Atlantic in a <em>cayuco</em> or <em>patera</em>. Almost 47,000 people arrived in 2024, a record at the time.</li>
+    <li><strong>Ceuta y Melilla</strong>: two Spanish cities in North Africa with high fences.</li>
+    <li><strong>El Estrecho</strong>: the short but risky crossing from Morocco.</li>
+</ul>
+
+<div class="definition">
+    <strong>Los menores no acompañados</strong> are under eighteen and arrive alone. They live in care, but at eighteen many lose their place overnight.
+</div>
+
+<h2>4. Benefits and pressures</h2>
+
+<table>
+    <tr><th>Benefits</th><th>Pressures</th></tr>
+    <tr><td>Workers for jobs that are hard to fill</td><td>Not enough housing in the big cities</td></tr>
+    <tr><td>Contributions that help to pay pensions</td><td>Full schools and health centres in some areas</td></tr>
+    <tr><td>A younger population, and life in empty villages</td><td>Exploitation of people without papers</td></tr>
+</table>
+
+<div class="exam-tip">Do not write <em>los inmigrantes quitan el trabajo</em> as if it were a fact. Attribute it: <em>Hay quien dice que los inmigrantes quitan el trabajo; sin embargo, los datos muestran que…</em></div>
+
+<h2>5. What governments do</h2>
+
+<ul>
+    <li><em>La ley de extranjería</em> sets the rules for residence and work. <em>El arraigo</em> lets someone who has lived in Spain for some time apply for papers.</li>
+    <li>In 2005 Zapatero's government gave legal status to more than half a million workers. Another large regularisation has been a central debate since 2024. Check the latest news before your exam.</li>
+    <li>Spain works with Morocco, Mauritania and Senegal to stop boats leaving. Human rights groups criticise the methods used.</li>
+</ul>
+
+<h2>6. In Latin America</h2>
+
+<p>More than seven million people have left <strong>Venezuela</strong>, and most have gone to neighbours such as Colombia and Peru. <strong>Mexico</strong> is a country of origin, of passage and of destination: <em>la Bestia</em> is the name of the goods train on whose roof migrants cross the country. In <strong>Argentina</strong>, millions of families descend from Spaniards and Italians who arrived around 1900.</p>
+
+<h2>7. Building an argument</h2>
+
+<ul>
+    <li><em>Si no fuera por los inmigrantes, muchos pueblos no tendrían escuela.</em></li>
+    <li><em>Es indispensable que la Unión Europea adopte una política común.</em></li>
+    <li><em>No se trata de un problema, sino de un reto que hay que organizar.</em></li>
+</ul>
+
+<h2>8. Key words</h2>
+
+<h3>Leaving home</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>emigrar</strong></td><td>to emigrate</td></tr>
+    <tr><td><strong>el inmigrante</strong></td><td>immigrant</td></tr>
+    <tr><td><strong>el refugiado</strong></td><td>refugee</td></tr>
+    <tr><td><strong>huir de</strong></td><td>to flee from</td></tr>
+    <tr><td><strong>la pobreza</strong></td><td>poverty</td></tr>
+    <tr><td><strong>la patria</strong></td><td>homeland</td></tr>
+</table>
+
+<h3>The journey</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la patera</strong></td><td>small open boat used by migrants</td></tr>
+    <tr><td><strong>la frontera</strong></td><td>border</td></tr>
+    <tr><td><strong>la valla</strong></td><td>fence</td></tr>
+    <tr><td><strong>naufragar</strong></td><td>to be shipwrecked</td></tr>
+    <tr><td><strong>arriesgar la vida</strong></td><td>to risk your life</td></tr>
+    <tr><td><strong>el traficante</strong></td><td>trafficker</td></tr>
+</table>
+
+<h3>Papers</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>los sin papeles</strong></td><td>undocumented migrants</td></tr>
+    <tr><td><strong>el permiso de residencia</strong></td><td>residence permit</td></tr>
+    <tr><td><strong>la ley de extranjería</strong></td><td>immigration law</td></tr>
+    <tr><td><strong>pedir asilo</strong></td><td>to ask for asylum</td></tr>
+    <tr><td><strong>la regularización</strong></td><td>granting of legal status</td></tr>
+    <tr><td><strong>la nacionalidad</strong></td><td>nationality</td></tr>
+</table>
+
+<h3>Work</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la mano de obra</strong></td><td>labour, workforce</td></tr>
+    <tr><td><strong>la agricultura</strong></td><td>farming</td></tr>
+    <tr><td><strong>el invernadero</strong></td><td>greenhouse</td></tr>
+    <tr><td><strong>el servicio doméstico</strong></td><td>domestic work</td></tr>
+    <tr><td><strong>explotar</strong></td><td>to exploit</td></tr>
+    <tr><td><strong>enviar remesas</strong></td><td>to send money home</td></tr>
+</table>
+
+<h3>Settling in</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>integrarse</strong></td><td>to integrate</td></tr>
+    <tr><td><strong>la barrera del idioma</strong></td><td>language barrier</td></tr>
+    <tr><td><strong>el choque cultural</strong></td><td>culture shock</td></tr>
+    <tr><td><strong>la acogida</strong></td><td>welcome, reception</td></tr>
+    <tr><td><strong>echar de menos</strong></td><td>to miss</td></tr>
+    <tr><td><strong>el alojamiento</strong></td><td>accommodation</td></tr>
+</table>
+
+<h3>Debate</h3>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>los beneficios</strong></td><td>benefits</td></tr>
+    <tr><td><strong>la carga</strong></td><td>burden</td></tr>
+    <tr><td><strong>cotizar</strong></td><td>to pay social security contributions</td></tr>
+    <tr><td><strong>rejuvenecer la población</strong></td><td>to make the population younger</td></tr>
+    <tr><td><strong>el control de fronteras</strong></td><td>border control</td></tr>
+    <tr><td><strong>la expulsión</strong></td><td>deportation</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/e00d94f4f018.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Mucha gente deja su país a causa de la pobreza.</td><td>Many people leave their country because of poverty.</td></tr>
+    <tr><td>Arriesgan la vida en el mar.</td><td>They risk their lives at sea.</td></tr>
+    <tr><td>Lleva cinco años en España.</td><td>He has been in Spain for five years.</td></tr>
+    <tr><td>Echa de menos a su familia.</td><td>She misses her family.</td></tr>
+    <tr><td>Los inmigrantes hacen trabajos esenciales.</td><td>Immigrants do essential jobs.</td></tr>
+    <tr><td>Envían dinero a sus padres.</td><td>They send money to their parents.</td></tr>
+    <tr><td>Sin papeles es difícil encontrar trabajo.</td><td>Without papers it is hard to find work.</td></tr>
+    <tr><td>La población está envejeciendo.</td><td>The population is ageing.</td></tr>
+    <tr><td>Algunos empresarios explotan a sus trabajadores.</td><td>Some employers exploit their workers.</td></tr>
+    <tr><td>En el pasado, los españoles emigraban a Alemania.</td><td>In the past, Spaniards emigrated to Germany.</td></tr>
+    <tr><td>Huyen de la violencia.</td><td>They are fleeing from violence.</td></tr>
+    <tr><td>La nueva ley les da más derechos.</td><td>The new law gives them more rights.</td></tr>
+    <tr><td>Es necesario ayudarlos a integrarse.</td><td>It is necessary to help them to integrate.</td></tr>
+    <tr><td>Dudo que la valla resuelva el problema.</td><td>I doubt that the fence will solve the problem.</td></tr>
+    <tr><td>Si tuvieran papeles, ganarían más.</td><td>If they had papers, they would earn more.</td></tr>
+    <tr><td>Muchos refugiados han pedido asilo.</td><td>Many refugees have asked for asylum.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/295717ac8be6.mp3"></audio></p>
+
+<div class="definition">
+    España, que durante siglos fue un país de emigrantes, se ha convertido en uno de los principales destinos de Europa. Muchos de los que llegan han dejado atrás a su familia y han gastado todos sus ahorros en el viaje. Al llegar, descubren que la vida no es tan fácil como les habían contado. Sin papeles no pueden firmar un contrato, y sin contrato es casi imposible alquilar un piso. Aun así, la mayoría sale adelante gracias a la ayuda de otros inmigrantes y de las asociaciones. «No pedimos caridad», dicen, «sino una oportunidad para trabajar».
+</div>
+
+<p><strong>In English:</strong> Spain, which for centuries was a country of emigrants, has become one of the main destinations in Europe. Many of those who arrive have left their families behind and have spent all their savings on the journey. On arrival, they discover that life is not as easy as they had been told. Without papers they cannot sign a contract, and without a contract it is almost impossible to rent a flat. Even so, most of them get by thanks to the help of other immigrants and of charities. “We are not asking for charity,” they say, “but for an opportunity to work.”</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>¿Necesita España a los inmigrantes?</h3>
+
+<p><em>Does Spain need immigrants?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/3086032f5e32.mp3"></audio></p>
+
+<div class="answer">
+    <p>Sin ninguna duda. La población española envejece, y muchos sectores, como la agricultura, la hostelería o el cuidado de ancianos, dependen de ellos. El Banco de España dice que harán falta millones de trabajadores. Eso no significa que no haya problemas, pero sin inmigración sería muy difícil pagar las pensiones.</p>
+</div>
+
+<h3>¿Son útiles las vallas y los muros?</h3>
+
+<p><em>Are fences and walls useful?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/f14e12117b41.mp3"></audio></p>
+
+<div class="answer">
+    <p>No creo que solucionen el problema. Las vallas de Ceuta y Melilla no han evitado las llegadas, y muchas personas eligen ahora rutas más peligrosas, como la de Canarias. Entiendo que un país quiera controlar su frontera. Sin embargo, sería mejor abrir vías legales y luchar contra los traficantes.</p>
+</div>
+
+<h3>¿Qué debería hacer el Gobierno por los sin papeles?</h3>
+
+<p><em>What should the government do for undocumented migrants?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/098dcf06f5ab.mp3"></audio></p>
+
+<div class="answer">
+    <p>Me parece justo regularizar a los que ya trabajan y no tienen delitos, como se hizo en 2005. Así pagarían impuestos y no serían explotados. Los críticos temen que esto atraiga a más gente. Por eso haría falta también una política europea común, ya que España no puede resolverlo sola.</p>
+</div>
+
+<h3>¿Es fácil integrarse en España?</h3>
+
+<p><em>Is it easy to integrate in Spain?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/eba081c79e52.mp3"></audio></p>
+
+<div class="answer">
+    <p>Depende del origen. Para un colombiano es más fácil, porque ya habla el idioma y comparte muchas costumbres. En cambio, un joven de Mali tiene que aprenderlo todo y a menudo sufre prejuicios. Creo que la escuela y el deporte ayudan mucho, sobre todo a la segunda generación.</p>
+</div>
+
+</div>
+</body>
+</html>
