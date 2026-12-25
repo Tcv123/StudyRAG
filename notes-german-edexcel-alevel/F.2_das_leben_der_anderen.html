@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.2 — Das Leben der Anderen</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.2 Das Leben der Anderen</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set film for Paper 2: <em>Das Leben der Anderen</em>, directed by Florian Henckel von Donnersmarck. These notes cover the background, the plot, the characters, the themes and the film techniques that you need for an essay in German.</p>
+
+<h2>1. The film and its time</h2>
+
+<p>This was the director's first feature film. It came out in 2006, and in 2007 it won the Oscar for the best foreign-language film. Ulrich Mühe, who plays Wiesler, was himself an actor in the GDR. He died in 2007.</p>
+
+<p><strong>The Stasi</strong> (Ministry for State Security) called itself the shield and sword of the Party. At the end it had around 90,000 full-time staff and about 180,000 unofficial informers. Since 1992 people have been able to read their own files.</p>
+
+<p><strong>The culture of the 1980s:</strong> artists who followed the line were rewarded. Those who protested, for example against the expulsion of the singer Wolf Biermann in 1976, could lose their work.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>1984.</strong> Captain Gerd Wiesler is a loyal and feared interrogator. With his superior Grubitz he goes to the theatre and suspects the playwright Georg Dreyman, who is thought to be loyal. Minister Hempf orders an operation, because he wants Dreyman's partner, the actress Christa-Maria Sieland, for himself.</p>
+
+<p><strong>In the attic.</strong> Wiesler has the flat bugged and listens day and night. He learns why he has been sent. He hears love, arguments, poetry and music, and starts to change.</p>
+
+<p><strong>The article.</strong> The director Jerska, who has been banned from working for years, takes his own life. Dreyman writes an anonymous article for <em>Der Spiegel</em> on suicide in the GDR. Wiesler knows about it, but his reports say that Dreyman is writing a play for the anniversary of the GDR.</p>
+
+<p><strong>The catastrophe.</strong> Christa-Maria rejects the minister and is arrested. She gives away the hiding place of the typewriter. Wiesler takes the machine away before the search. She doesn't know this, runs into the street and is killed by a lorry. Grubitz suspects Wiesler and sends him to a cellar, where he opens letters until the Wall falls.</p>
+
+<p><strong>After reunification.</strong> Hempf tells Dreyman that he was bugged. Dreyman reads his file and understands who protected him. Two years later Wiesler, who delivers adverts, finds Dreyman's novel in a bookshop. It is dedicated to his code name.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Gerd Wiesler</strong></td><td>lonely, exact, a believer who learns compassion</td></tr>
+    <tr><td><strong>Georg Dreyman</strong></td><td>successful, trusting, finds his courage late</td></tr>
+    <tr><td><strong>Christa-Maria Sieland</strong></td><td>gifted, insecure, crushed by the system</td></tr>
+    <tr><td><strong>Bruno Hempf</strong></td><td>minister who abuses his power</td></tr>
+    <tr><td><strong>Anton Grubitz</strong></td><td>cynical, thinks only of his career</td></tr>
+    <tr><td><strong>Albert Jerska</strong></td><td>director without work, without hope</td></tr>
+    <tr><td><strong>Paul Hauser</strong></td><td>outspoken journalist</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Surveillance and control.</strong> Nobody is safe, not even those who are loyal.</li>
+    <li><strong>The power of art.</strong> A poem and a sonata do what no argument could.</li>
+    <li><strong>Change.</strong> Can a person become good? The film says yes, at a price.</li>
+    <li><strong>Betrayal and loyalty.</strong> Christa betrays a man she loves. Wiesler betrays a State he believed in.</li>
+    <li><strong>Abuse of power.</strong> The operation has nothing to do with security.</li>
+    <li><strong>Remembering.</strong> The files give Dreyman the truth, and the book gives something back.</li>
+</ul>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Example and effect</th></tr>
+    <tr><td><strong>Colour</strong></td><td>grey, green and brown, hardly any bright red or blue: a tired country</td></tr>
+    <tr><td><strong>Parallel editing</strong></td><td>attic and flat, two lives side by side</td></tr>
+    <tr><td><strong>Close-ups</strong></td><td>tiny movements in Wiesler's face show his feelings</td></tr>
+    <tr><td><strong>Music by Gabriel Yared</strong></td><td>strings and the piano sonata carry the emotion</td></tr>
+    <tr><td><strong>Silence</strong></td><td>the tension of listening</td></tr>
+    <tr><td><strong>Dramatic irony</strong></td><td>we know who is in the attic, but Dreyman doesn't</td></tr>
+</table>
+
+<p><strong>Symbols:</strong> the typewriter with the red ribbon (free speech), the red fingerprint (Wiesler's signature), headphones (power, but also a connection), the book (recognition).</p>
+
+<div class="definition">
+    <strong>The title.</strong> <em>Die Anderen</em> are the people who are watched. For Wiesler they are also the people who really live, as he does not.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Historians point out that no Stasi officer is known to have saved a target in this way. The director answers that he wanted to tell a story about humanity, not make a documentary.</li>
+    <li>Some former prisoners felt that the film makes a perpetrator into a hero.</li>
+    <li>Others say that it did more than any schoolbook to make the dictatorship understandable.</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a scene, name a film technique, and explain the effect.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Wiesler wandelt sich vom überzeugten Offizier zum heimlichen Beschützer.</em></li>
+    <li><em>Die kalten Farben unterstreichen die Leere seines Lebens.</em></li>
+    <li><em>Durch die Parallelmontage werden zwei Welten verglichen.</em></li>
+    <li><em>Die Kunst weckt sein Mitgefühl.</em></li>
+    <li><em>Der Minister missbraucht seine Macht aus persönlichen Gründen.</em></li>
+    <li><em>Historisch gesehen ist die Figur umstritten.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Überwachung</strong></td><td>surveillance</td></tr>
+    <tr><td><strong>abhören</strong></td><td>to bug, listen in on</td></tr>
+    <tr><td><strong>die Wanze</strong></td><td>bug, hidden microphone</td></tr>
+    <tr><td><strong>der Spitzel</strong></td><td>informer</td></tr>
+    <tr><td><strong>das Berufsverbot</strong></td><td>ban on working in one's profession</td></tr>
+    <tr><td><strong>der Verrat</strong></td><td>betrayal</td></tr>
+    <tr><td><strong>das Verhör</strong></td><td>interrogation</td></tr>
+    <tr><td><strong>der Dramatiker</strong></td><td>playwright</td></tr>
+    <tr><td><strong>die Akte</strong></td><td>file</td></tr>
+    <tr><td><strong>die Schreibmaschine</strong></td><td>typewriter</td></tr>
+    <tr><td><strong>die Zensur</strong></td><td>censorship</td></tr>
+    <tr><td><strong>der Vorgesetzte</strong></td><td>superior</td></tr>
+    <tr><td><strong>erpressen</strong></td><td>to blackmail</td></tr>
+    <tr><td><strong>das Mitgefühl</strong></td><td>compassion</td></tr>
+    <tr><td><strong>der Lastwagen</strong></td><td>lorry</td></tr>
+    <tr><td><strong>widmen</strong></td><td>to dedicate</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie die Bedeutung der Sonate.</strong></p>
+
+<div class="answer">
+    <p>Nachdem Dreyman von Jerskas Tod erfahren hat, setzt er sich ans Klavier und spielt das Stück, das ihm der Freund geschenkt hat. Die Kamera bewegt sich langsam um Wiesler, der auf dem Dachboden zuhört und eine Träne im Auge hat. Kein Wort wird gesprochen. Dreyman fragt anschließend, ob jemand, der diese Musik wirklich gehört hat, noch ein schlechter Mensch sein könne. Der Zuschauer versteht, dass die Frage Wiesler gilt. Die Szene ist damit der entscheidende Wendepunkt in seiner Entwicklung.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie Farben und Räume die Figuren charakterisieren.</strong></p>
+
+<div class="answer">
+    <p>Wiesler wohnt in einem modernen Hochhaus, in dem alles grau, leer und ordentlich ist. Es gibt keine Bilder und keine Bücher. Dreymans Altbauwohnung ist dagegen voll von Möbeln, Büchern und warmem Licht. Durch den Schnitt zwischen Dachboden und Wohnung werden beide Welten ständig verglichen. Man spürt, was Wiesler fehlt, noch bevor er es selbst merkt. Der Regisseur verzichtet außerdem weitgehend auf kräftiges Rot und Blau, sodass die DDR müde und farblos erscheint. Die Räume erzählen also mit.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Wiesler ist der wahre Held des Films.“ Inwieweit stimmen Sie dieser Aussage zu? (“Wiesler is the real hero of the film.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie, wie die Macht des Staates dargestellt wird. (Analyse how the power of the State is presented.)</li>
+    <li>Untersuchen Sie die Rolle der Kunst im Film. (Examine the role of art in the film.)</li>
+    <li>Analysieren Sie die Figur der Christa-Maria Sieland. (Analyse the character of Christa-Maria Sieland.)</li>
+    <li>Untersuchen Sie das Thema Verrat und Vertrauen. (Examine the theme of betrayal and trust.)</li>
+    <li>Analysieren Sie die filmischen Mittel und ihre Wirkung. (Analyse the film techniques and their effect.)</li>
+    <li>„Der Film zeichnet ein zu positives Bild von einem Stasi-Offizier.“ Nehmen Sie Stellung. (“The film gives too positive a picture of a Stasi officer.” Give your view.)</li>
+    <li>Untersuchen Sie, wie sich Georg Dreyman entwickelt. (Examine how Georg Dreyman develops.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

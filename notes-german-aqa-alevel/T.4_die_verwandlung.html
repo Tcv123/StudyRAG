@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.4 — Die Verwandlung</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.4 Die Verwandlung</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set text for Paper 2: <em>Die Verwandlung</em> by Franz Kafka. These notes cover the background, the plot, the characters, the themes and the way in which the story is told, so that you can write an essay on it in German.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Franz Kafka was born in Prague in 1883, into a German-speaking Jewish family. Prague then belonged to Austria-Hungary. He studied law and worked for an insurance company against accidents at work, so he knew offices and factories well. He wrote at night. He died of tuberculosis in 1924.</p>
+
+<p>He wrote the story in a few weeks at the end of 1912. It was published in 1915. His relationship with his strong, loud father was difficult: in his <em>Brief an den Vater</em> of 1919 he describes how small he felt beside him.</p>
+
+<p>The word <strong>kafkaesk</strong> (Kafkaesque) is used today for situations in which a person is helpless in the face of absurd, threatening forces.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>Part One.</strong> Gregor Samsa, a travelling salesman in cloth, wakes up and finds that he has become an enormous vermin. He worries mainly about his train. The chief clerk of his firm arrives and threatens him. When Gregor opens the door, his mother collapses, the clerk flees, and the father drives him back into his room with a stick and a newspaper.</p>
+
+<p><strong>Part Two.</strong> Grete, his sister, brings him food and cleans. Gregor hears that the family has some savings. He learns to crawl on the walls and the ceiling. When his mother and Grete take away his furniture, he clings to the picture of a lady in furs. His mother faints. The father comes home, now in a uniform, and throws apples at him. One of them stays stuck in his back.</p>
+
+<p><strong>Part Three.</strong> Everyone in the family has a job and is tired. A charwoman looks after Gregor, and his room fills with rubbish and dirt. Three lodgers move in. One evening Grete plays the violin, and Gregor crawls out to listen. The lodgers give notice. Grete says that they must get rid of the creature. Gregor returns to his room and dies before morning. The family takes a day off and rides into the country. The parents think of a husband for Grete.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Gregor</strong></td><td>dutiful, modest, lonely, thinks of others until the end</td></tr>
+    <tr><td><strong>Grete</strong></td><td>aged 17, caring at first, then the one who passes sentence</td></tr>
+    <tr><td><strong>The father</strong></td><td>weak before, strong afterwards, violent</td></tr>
+    <tr><td><strong>The mother</strong></td><td>loving but helpless, ill with asthma</td></tr>
+    <tr><td><strong>The chief clerk</strong></td><td>the voice of a firm without trust</td></tr>
+    <tr><td><strong>The lodgers</strong></td><td>three men who act as one, demanding</td></tr>
+    <tr><td><strong>The charwoman</strong></td><td>old, practical, not at all afraid</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Alienation.</strong> Gregor is a stranger in his job, in his family and finally in his own body.</li>
+    <li><strong>Work and usefulness.</strong> As long as he earns money he is respected. When he can't, he is a burden.</li>
+    <li><strong>Family and power.</strong> As Gregor falls, his father rises. Love turns out to have conditions.</li>
+    <li><strong>Guilt and duty.</strong> Gregor never blames anyone. He is ashamed and apologises, though nobody can hear it.</li>
+    <li><strong>Being human.</strong> He looks like an animal, but he is moved by music. The others look like people, but act without pity.</li>
+    <li><strong>Transformation.</strong> Grete, the father and the whole household change as well.</li>
+</ul>
+
+<h2>5. Language and technique</h2>
+
+<table>
+    <tr><th>Technique</th><th>Effect</th></tr>
+    <tr><td><strong>The first sentence</strong> states the change as a fact</td><td>no explanation, the reader is thrown in</td></tr>
+    <tr><td><strong>Third person, Gregor's view</strong></td><td>we feel with him and know only what he knows</td></tr>
+    <tr><td><strong>Sober, exact language</strong></td><td>the fantastic seems real</td></tr>
+    <tr><td><strong>Black humour</strong></td><td>the clerk's flight, the lodgers' behaviour</td></tr>
+    <tr><td><strong>Three parts</strong>, each with an attempt to leave the room</td><td>each time he is driven back, and hurt more</td></tr>
+    <tr><td><strong>After his death</strong> the point of view changes</td><td>the world goes on without him</td></tr>
+</table>
+
+<table>
+    <tr><th>Symbol</th><th>What it suggests</th></tr>
+    <tr><td>the locked doors</td><td>separation from the family</td></tr>
+    <tr><td>the window</td><td>a view and a freedom that fade</td></tr>
+    <tr><td>the picture</td><td>his last private possession, longing</td></tr>
+    <tr><td>the apple</td><td>rejection and guilt that rots</td></tr>
+    <tr><td>the uniform</td><td>the power of the father</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Ungeziefer</strong> is a general word for vermin. Kafka never says which animal it is, and he asked his publisher not to show it on the cover.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li><strong>Biographical:</strong> the son who fears his father and feels useless.</li>
+    <li><strong>Social:</strong> the employee who is thrown away when he stops working.</li>
+    <li><strong>Psychological:</strong> the change as a wish to escape from a life of duty.</li>
+    <li><strong>Illness:</strong> how a family treats somebody who needs care and can't speak.</li>
+</ul>
+
+<p>None of these explains everything. A good essay weighs them up.</p>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a detail from the text, and explain what Kafka achieves with it.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Kafka beschreibt das Unglaubliche in einem nüchternen Ton.</em></li>
+    <li><em>Gregor wird nur geschätzt, solange er Geld verdient.</em></li>
+    <li><em>Die Familie blüht auf, während Gregor zugrunde geht.</em></li>
+    <li><em>Der Apfel steht für die Gewalt und die Schuld des Vaters.</em></li>
+    <li><em>Die Erzählung lässt sich auf verschiedene Weise deuten.</em></li>
+    <li><em>Aus Gregors Sicht erscheint die Welt immer enger.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Verwandlung</strong></td><td>transformation</td></tr>
+    <tr><td><strong>das Ungeziefer</strong></td><td>vermin</td></tr>
+    <tr><td><strong>der Panzer</strong></td><td>shell, armour</td></tr>
+    <tr><td><strong>der Käfer</strong></td><td>beetle</td></tr>
+    <tr><td><strong>der Reisende</strong></td><td>travelling salesman</td></tr>
+    <tr><td><strong>der Prokurist</strong></td><td>chief clerk</td></tr>
+    <tr><td><strong>die Entfremdung</strong></td><td>alienation</td></tr>
+    <tr><td><strong>die Schulden (pl.)</strong></td><td>debts</td></tr>
+    <tr><td><strong>der Zimmerherr</strong></td><td>lodger</td></tr>
+    <tr><td><strong>die Bedienerin</strong></td><td>charwoman</td></tr>
+    <tr><td><strong>das Mitleid</strong></td><td>pity</td></tr>
+    <tr><td><strong>der Ekel</strong></td><td>disgust</td></tr>
+    <tr><td><strong>sich ekeln vor</strong></td><td>to be disgusted by</td></tr>
+    <tr><td><strong>die Einsamkeit</strong></td><td>loneliness</td></tr>
+    <tr><td><strong>das Pflichtgefühl</strong></td><td>sense of duty</td></tr>
+    <tr><td><strong>die Erzählperspektive</strong></td><td>narrative point of view</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie die Wirkung des ersten Satzes.</strong></p>
+
+<div class="answer">
+    <p>Schon im ersten Satz erfährt der Leser, dass Gregor Samsa als Ungeziefer aufgewacht ist. Kafka erklärt weder, wie das geschehen konnte, noch zeigt er Entsetzen. Der Ton bleibt sachlich, als ginge es um eine gewöhnliche Erkältung. Diese Ruhe wirkt viel beunruhigender als ein Schrei. Dazu passt, dass Gregor selbst vor allem an seinen Zug und seinen Chef denkt. So entsteht von Anfang an der Eindruck, dass nicht nur sein Körper, sondern die ganze Welt, in der er lebt, aus den Fugen geraten ist.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie sich Grete verändert.</strong></p>
+
+<div class="answer">
+    <p>Grete ist zunächst die Einzige, die sich um Gregor kümmert. Sie probiert aus, was ihm schmeckt, und putzt sein Zimmer, obwohl sie sich vor ihm fürchtet. Dabei gewinnt sie an Selbstbewusstsein, denn die Eltern verlassen sich auf sie. Je mehr sie jedoch arbeiten muss, desto weniger Geduld hat sie. Nach dem Abend mit den Zimmerherren ist sie es, die fordert, das Tier müsse weg. Am Ende steht sie jung und schön in der Sonne. Ihre Verwandlung verläuft also genau umgekehrt wie die ihres Bruders.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Nicht Gregor, sondern seine Familie ist unmenschlich.“ Inwieweit stimmen Sie dieser Aussage zu? (“It is not Gregor but his family who are inhuman.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie die Beziehung zwischen Gregor und seinem Vater. (Analyse the relationship between Gregor and his father.)</li>
+    <li>Untersuchen Sie die Entwicklung der Schwester Grete. (Examine the development of the sister Grete.)</li>
+    <li>Analysieren Sie, wie Kafka die Arbeitswelt darstellt. (Analyse how Kafka presents the world of work.)</li>
+    <li>Untersuchen Sie die Themen Einsamkeit und Entfremdung. (Examine the themes of loneliness and alienation.)</li>
+    <li>„Gregors Verwandlung ist für die Familie eine Befreiung.“ Nehmen Sie Stellung. (“Gregor's transformation is a liberation for the family.” Give your view.)</li>
+    <li>Analysieren Sie Kafkas Sprache und Erzählweise. (Analyse Kafka's language and narrative technique.)</li>
+    <li>Untersuchen Sie die Bedeutung von Räumen und Gegenständen. (Examine the importance of rooms and objects.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

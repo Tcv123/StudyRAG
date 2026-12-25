@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA F.6 — Lola rennt</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.6 Lola rennt</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set film for Paper 2: <em>Lola rennt</em>, directed by Tom Tykwer. These notes cover the background, the plot, the characters, the themes and the film techniques that you need for an essay in German.</p>
+
+<h2>1. The film and its time</h2>
+
+<p><em>Lola rennt</em> came out in 1998. It cost little, was a great success and made its director and Franka Potente known around the world. It won many prizes, among them the audience award at the Sundance festival.</p>
+
+<p><strong>Berlin in the 1990s</strong> was a city full of building sites, empty spaces and techno clubs. The Love Parade attracted huge crowds. The film catches this energy, although the route that Lola runs is made up: the streets are not really next to each other.</p>
+
+<p>The film starts with two quotations: some lines by the poet T. S. Eliot and a saying by the football coach Sepp Herberger, that after the game is before the game. Philosophy and play belong together from the start.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>The phone call.</strong> Manni does jobs for the criminal Ronnie. He has left a bag with 100,000 marks on the underground, because Lola was not there to pick him up. A homeless man has taken it. If Manni doesn't have the money by twelve, he fears for his life. Lola has 20 minutes.</p>
+
+<table>
+    <tr><th></th><th>Round 1</th><th>Round 2</th><th>Round 3</th></tr>
+    <tr><td><strong>On the stairs</strong></td><td>runs past the dog</td><td>is tripped up by the boy</td><td>jumps over the dog</td></tr>
+    <tr><td><strong>At the bank</strong></td><td>her father throws her out</td><td>she robs him</td><td>he has already left</td></tr>
+    <tr><td><strong>The money</strong></td><td>from the supermarket</td><td>from the bank</td><td>from the casino</td></tr>
+    <tr><td><strong>The end</strong></td><td>Lola is shot</td><td>Manni is run over</td><td>both survive</td></tr>
+</table>
+
+<p><strong>Between the rounds</strong> Lola and Manni are lying in bed in red light. They talk about love and death.</p>
+
+<p><strong>The ending.</strong> In the third round Manni has found the homeless man and given the money to Ronnie. Lola arrives with her winnings. He asks what is in the bag, and the picture freezes.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Lola</strong></td><td>determined, inventive, will not accept fate</td></tr>
+    <tr><td><strong>Manni</strong></td><td>likeable, nervous, dependent on her</td></tr>
+    <tr><td><strong>The father</strong></td><td>bank director, cold, has a second life</td></tr>
+    <tr><td><strong>Jutta Hansen</strong></td><td>his colleague and lover</td></tr>
+    <tr><td><strong>Schuster, the guard</strong></td><td>greets Lola with ironic remarks</td></tr>
+    <tr><td><strong>The homeless man, von Au</strong></td><td>finds the bag, and with it a new life</td></tr>
+    <tr><td><strong>Herr Meier</strong></td><td>has a car accident in every round</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Chance and free will.</strong> A few seconds change a life. But Lola also learns, decides and forces her luck.</li>
+    <li><strong>Time.</strong> It runs out, stops and begins again.</li>
+    <li><strong>Love.</strong> It is the engine of the whole race. Lola runs for Manni.</li>
+    <li><strong>Cause and effect.</strong> Each meeting has consequences, even for strangers.</li>
+    <li><strong>Money.</strong> It destroys and saves. In the end it is almost unimportant.</li>
+    <li><strong>Family.</strong> Nobody listens to Lola at home. Her mother is on the phone and drinks. Her father wants to leave.</li>
+</ul>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Example and effect</th></tr>
+    <tr><td><strong>Fast editing</strong></td><td>about 1,500 cuts in 80 minutes: breathless speed</td></tr>
+    <tr><td><strong>Techno</strong></td><td>the beat is like a pulse, partly written by Tykwer and sung by Potente</td></tr>
+    <tr><td><strong>Animation</strong></td><td>Lola as a cartoon on the stairs: a game with reality</td></tr>
+    <tr><td><strong>Split screen</strong></td><td>Lola, Manni and the clock at the same time: tension</td></tr>
+    <tr><td><strong>Series of photos</strong></td><td>whole lives in a few seconds: <em>Und dann…</em></td></tr>
+    <tr><td><strong>Different material</strong></td><td>film for Lola and Manni, video for scenes without them</td></tr>
+    <tr><td><strong>Red filter</strong></td><td>closeness, a place outside time</td></tr>
+    <tr><td><strong>Slow motion</strong></td><td>death and decisive moments</td></tr>
+</table>
+
+<p><strong>Symbols:</strong> red (love, danger, energy), clocks (pressure), spirals (repetition), glass (something that can break), the scream (Lola's willpower).</p>
+
+<div class="definition">
+    <strong>Does Lola remember?</strong> In Round 1 Manni shows her how to release the safety catch of the gun. In Round 2 she can do it. The film plays with the idea that she learns as a player does.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is the film a serious game with questions about fate, or a long music video?</li>
+    <li>Is Lola a feminist heroine, or does she do everything only for a man?</li>
+    <li>Does the happy ending come from luck, or has she earned it?</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a scene, name a film technique, and explain the effect.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Schon wenige Sekunden verändern den Verlauf der Geschichte.</em></li>
+    <li><em>Der Film ist wie ein Computerspiel aufgebaut.</em></li>
+    <li><em>Die schnellen Schnitte und die Techno-Musik erzeugen Tempo.</em></li>
+    <li><em>Lola nimmt ihr Schicksal selbst in die Hand.</em></li>
+    <li><em>Die roten Szenen unterbrechen die Handlung und schaffen Nähe.</em></li>
+    <li><em>Tykwer spielt mit der Frage, was wäre, wenn …</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Zufall</strong></td><td>chance, coincidence</td></tr>
+    <tr><td><strong>das Schicksal</strong></td><td>fate</td></tr>
+    <tr><td><strong>rennen</strong></td><td>to run</td></tr>
+    <tr><td><strong>die Tüte</strong></td><td>carrier bag</td></tr>
+    <tr><td><strong>der Obdachlose</strong></td><td>homeless man</td></tr>
+    <tr><td><strong>der Überfall</strong></td><td>robbery, hold-up</td></tr>
+    <tr><td><strong>der Schuss</strong></td><td>shot</td></tr>
+    <tr><td><strong>die Geduld</strong></td><td>patience</td></tr>
+    <tr><td><strong>der Schnitt</strong></td><td>cut, editing</td></tr>
+    <tr><td><strong>die Zeitlupe</strong></td><td>slow motion</td></tr>
+    <tr><td><strong>der Zeichentrick</strong></td><td>cartoon, animation</td></tr>
+    <tr><td><strong>die Wiederholung</strong></td><td>repetition</td></tr>
+    <tr><td><strong>die Kugel</strong></td><td>ball, bullet</td></tr>
+    <tr><td><strong>der Countdown</strong></td><td>countdown</td></tr>
+    <tr><td><strong>der geteilte Bildschirm</strong></td><td>split screen</td></tr>
+    <tr><td><strong>retten</strong></td><td>to save</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie, warum die Geschichte dreimal erzählt wird.</strong></p>
+
+<div class="answer">
+    <p>Der Film erzählt dieselben zwanzig Minuten dreimal, aber nie gleich. Schon auf der Treppe verliert oder gewinnt Lola wegen eines Jungen mit Hund ein paar Sekunden. Deshalb trifft sie die anderen Figuren zu einem anderen Zeitpunkt, und ihr Leben nimmt eine neue Richtung. Die Wiederholung macht dem Zuschauer bewusst, wie viel von Kleinigkeiten abhängt. Zugleich erinnert sie an ein Computerspiel, bei dem man nach einer Niederlage noch einmal beginnt. Erst beim dritten Versuch gelingt das glückliche Ende.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie Musik und Schnitt zusammenwirken.</strong></p>
+
+<div class="answer">
+    <p>Wenn Lola läuft, hört man schnelle Techno-Musik, die Tom Tykwer selbst mitkomponiert hat. Der Rhythmus klingt wie ein Herzschlag oder wie das Ticken einer Uhr. Im selben Takt wechseln die Bilder, sodass der Zuschauer kaum Zeit zum Nachdenken hat. Umso stärker wirken die Momente, in denen die Musik plötzlich aufhört, zum Beispiel wenn eine Figur stirbt. Durch diesen Kontrast wird die Angst um Manni körperlich spürbar. Form und Inhalt passen also vollkommen zusammen, denn beide handeln von der Zeit.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„In Lola rennt bestimmt der Zufall das Leben.“ Inwieweit stimmen Sie dieser Aussage zu? (“In Lola rennt, life is ruled by chance.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie die filmischen Mittel und ihre Wirkung. (Analyse the film techniques and their effect.)</li>
+    <li>Untersuchen Sie die Beziehung zwischen Lola und Manni. (Examine the relationship between Lola and Manni.)</li>
+    <li>Analysieren Sie Lola als starke Frauenfigur. (Analyse Lola as a strong female character.)</li>
+    <li>Untersuchen Sie die Bedeutung der Zeit im Film. (Examine the importance of time in the film.)</li>
+    <li>Analysieren Sie den Aufbau des Films. (Analyse the structure of the film.)</li>
+    <li>„Der Film ist nur Unterhaltung ohne tiefere Bedeutung.“ Nehmen Sie Stellung. (“The film is mere entertainment without any deeper meaning.” Give your view.)</li>
+    <li>Untersuchen Sie, welche Rolle die Nebenfiguren spielen. (Examine the role that the minor characters play.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

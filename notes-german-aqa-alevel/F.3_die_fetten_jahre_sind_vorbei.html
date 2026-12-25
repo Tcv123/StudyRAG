@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA F.3 — Die fetten Jahre sind vorbei</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.3 Die fetten Jahre sind vorbei</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set film for Paper 2: <em>Die fetten Jahre sind vorbei</em>, directed by Hans Weingartner. These notes cover the background, the plot, the characters, the themes and the film techniques that you need for an essay in German.</p>
+
+<h2>1. The film and its time</h2>
+
+<p>The Austrian director Hans Weingartner made the film on a small budget with digital cameras. In 2004 it was the first German film for more than ten years in the main competition at Cannes. Its English title is <em>The Edukators</em>.</p>
+
+<p><strong>The time:</strong> around 2000 there were big protests against globalisation, for example at the G8 summit in Genoa in 2001. In Germany unemployment was high.</p>
+
+<p><strong>1968:</strong> students protested against the war in Vietnam, against authority and against the silence about the Nazi period. The SDS was their most important organisation, and Rudi Dutschke its best-known voice. A small number later turned to terrorism in the RAF.</p>
+
+<p><strong>The title</strong> recalls the Bible: seven fat years are followed by seven lean ones. In everyday German it means that the good times are over.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>Berlin.</strong> Jan and Peter watch villas while the owners are away. At night they go in, turn everything upside down, steal nothing and leave a message: <em>Die fetten Jahre sind vorbei</em> or <em>Sie haben zu viel Geld</em>. They sign as <em>Die Erziehungsberechtigten</em>, the legal guardians.</p>
+
+<p>Jule, Peter's girlfriend, is in debt because she once drove into the expensive car of the manager Hardenberg without insurance. While Peter is away, Jan helps her to paint her flat, tells her the secret, and the two fall in love. When she discovers that they are close to Hardenberg's villa, she wants to go in.</p>
+
+<p><strong>The mistake.</strong> Jule forgets her phone there. When she and Jan go back the next evening, Hardenberg surprises them and recognises her. Jan knocks him down. They call Peter and decide in a panic to take Hardenberg to a hut in Tyrol.</p>
+
+<p><strong>The hut.</strong> Hardenberg tells them that he was a rebel himself in 1968. They cook, smoke and argue. Peter finds out about Jan and Jule and leaves in anger, but comes back.</p>
+
+<p><strong>The return.</strong> They take Hardenberg home. He gives Jule a letter that cancels her debt. Then police officers storm the flat, but the friends are gone. A note says that some people never change. The three are in the south and are planning their next action.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Jan</strong></td><td>serious, principled, quick to anger</td></tr>
+    <tr><td><strong>Peter</strong></td><td>relaxed, practical, loyal</td></tr>
+    <tr><td><strong>Jule</strong></td><td>disappointed, impulsive, gains courage</td></tr>
+    <tr><td><strong>Justus Hardenberg</strong></td><td>rich manager, former rebel, clever talker</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Protest.</strong> What can you do when demonstrations change nothing?</li>
+    <li><strong>Wealth and justice.</strong> Jule would have to work for years to pay for a car that means little to its owner.</li>
+    <li><strong>Ideals and age.</strong> Do we all give up our beliefs when we have a job and children?</li>
+    <li><strong>Ends and means.</strong> The step from a joke to a crime is short.</li>
+    <li><strong>Friendship and love.</strong> The three believe in freedom, but jealousy hurts all the same.</li>
+</ul>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Example and effect</th></tr>
+    <tr><td><strong>Handheld digital camera</strong></td><td>nervous, close, like a documentary</td></tr>
+    <tr><td><strong>Natural light</strong></td><td>real rooms, real faces</td></tr>
+    <tr><td><strong>Contrast of settings</strong></td><td>alarm systems and leather sofas against meadows and a wood stove</td></tr>
+    <tr><td><strong>Editing at the end</strong></td><td>makes us believe that the friends are in the flat: the audience is tricked too</td></tr>
+    <tr><td><strong>Music</strong></td><td>rock for energy, <em>Hallelujah</em> sung by Jeff Buckley for the emotional moments</td></tr>
+</table>
+
+<p><strong>Symbols:</strong> the towers of furniture (the world upside down), the phone (one small mistake), the hut (a time outside society), the letter (freedom through the goodwill of a rich man).</p>
+
+<div class="definition">
+    <strong>An open question.</strong> Did Hardenberg call the police, or was he put under pressure? The film leaves it open, so your essay should weigh up both readings.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Some see a spirited defence of young idealism.</li>
+    <li>Others find the friends naive and self-righteous: they frighten people and achieve little.</li>
+    <li>Is Hardenberg a human being with doubts, or a manipulator who divides the friends?</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a scene, name a film technique, and explain the effect.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Der Film stellt die Frage, ob der Zweck die Mittel heiligt.</em></li>
+    <li><em>Hardenberg verkörpert die Generation, die ihre Ideale aufgegeben hat.</em></li>
+    <li><em>Die Handkamera vermittelt den Eindruck eines Dokumentarfilms.</em></li>
+    <li><em>Aus einem Streich wird eine Straftat.</em></li>
+    <li><em>Die Diskussionen in der Hütte bilden den Mittelpunkt des Films.</em></li>
+    <li><em>Das offene Ende regt zum Nachdenken an.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Einbruch</strong></td><td>break-in</td></tr>
+    <tr><td><strong>die Entführung</strong></td><td>kidnapping</td></tr>
+    <tr><td><strong>die Geisel</strong></td><td>hostage</td></tr>
+    <tr><td><strong>der Widerstand</strong></td><td>resistance</td></tr>
+    <tr><td><strong>die Ungerechtigkeit</strong></td><td>injustice</td></tr>
+    <tr><td><strong>der Kapitalismus</strong></td><td>capitalism</td></tr>
+    <tr><td><strong>die Konsumgesellschaft</strong></td><td>consumer society</td></tr>
+    <tr><td><strong>die Botschaft</strong></td><td>message</td></tr>
+    <tr><td><strong>die Schulden (pl.)</strong></td><td>debts</td></tr>
+    <tr><td><strong>das Ideal</strong></td><td>ideal</td></tr>
+    <tr><td><strong>die Dreiecksbeziehung</strong></td><td>love triangle</td></tr>
+    <tr><td><strong>die Eifersucht</strong></td><td>jealousy</td></tr>
+    <tr><td><strong>die Handkamera</strong></td><td>handheld camera</td></tr>
+    <tr><td><strong>der Achtundsechziger</strong></td><td>member of the 1968 generation</td></tr>
+    <tr><td><strong>der Spitzenverdiener</strong></td><td>top earner</td></tr>
+    <tr><td><strong>rebellieren</strong></td><td>to rebel</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie, was die Einbrüche von gewöhnlichen Verbrechen unterscheidet.</strong></p>
+
+<div class="answer">
+    <p>Jan und Peter brechen zwar in fremde Häuser ein, nehmen aber nichts mit. Sie stapeln die Stühle, legen die Stereoanlage in den Kühlschrank und lassen einen Zettel zurück. Den Besitzern soll bewusst werden, dass ihr Reichtum sie nicht schützt. Der Name „Die Erziehungsberechtigten“ ist ironisch gemeint, denn hier wollen die Jungen die Älteren erziehen. Dennoch erzeugen sie Angst, und das ist auch eine Form von Gewalt. Der Regisseur lässt den Zuschauer selbst entscheiden, ob der Zweck die Mittel rechtfertigt.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie Hardenberg das Weltbild der Freunde erschüttert.</strong></p>
+
+<div class="answer">
+    <p>Für Jule ist Hardenberg zunächst nur der Mann, der ihr Leben ruiniert hat. In der Hütte erfahren die Freunde jedoch, dass er 1968 selbst gegen den Staat protestiert und in einer Kommune gelebt hat. Er beschreibt, wie aus kleinen Schritten ein bürgerliches Leben wurde. Damit hält er ihnen einen Spiegel vor: Vielleicht sitzen sie in dreißig Jahren auch in einer Villa. Das einfache Bild vom bösen Reichen funktioniert nun nicht mehr. Ob er ehrlich ist oder nur geschickt, bleibt allerdings offen.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Jan, Peter und Jule sind keine Kriminellen, sondern Idealisten.“ Inwieweit stimmen Sie dieser Aussage zu? (“Jan, Peter and Jule are not criminals but idealists.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie die Figur des Justus Hardenberg. (Analyse the character of Justus Hardenberg.)</li>
+    <li>Untersuchen Sie, wie der Film den Generationenkonflikt darstellt. (Examine how the film presents the conflict between the generations.)</li>
+    <li>Analysieren Sie die Beziehung zwischen Jan, Jule und Peter. (Analyse the relationship between Jan, Jule and Peter.)</li>
+    <li>Untersuchen Sie die Kritik am Kapitalismus im Film. (Examine the criticism of capitalism in the film.)</li>
+    <li>Analysieren Sie die filmischen Mittel und ihre Wirkung. (Analyse the film techniques and their effect.)</li>
+    <li>„Der Film gibt keine Antworten.“ Nehmen Sie Stellung. (“The film gives no answers.” Give your view.)</li>
+    <li>Untersuchen Sie die Bedeutung des Titels. (Examine the importance of the title.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

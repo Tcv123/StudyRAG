@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.3 — Youth Culture: Fashion, Music and Television</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Youth Culture: Fashion, Music and Television</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>What young people in German-speaking countries wear, listen to and watch, and how fashion, music and television shape the way in which they see themselves.</p>
+
+<h2>1. Fashion and image</h2>
+
+<ul>
+    <li><strong>Belonging and standing out.</strong> Clothes show which group you belong to. <em>Gruppenzwang</em> means that not having the right brand can hurt.</li>
+    <li><strong>No uniforms.</strong> Most German schools have none, so clothes matter every day.</li>
+    <li><strong>German brands</strong> known all over the world: Adidas and Puma, founded by two brothers who had quarrelled, Hugo Boss, Birkenstock.</li>
+    <li><strong>Second-hand.</strong> Apps and flea markets are popular, because they save money and protect the environment.</li>
+    <li><strong>The other side:</strong> cheap <em>Wegwerfmode</em>, poor wages in factories abroad, piles of returned parcels.</li>
+</ul>
+
+<div class="definition">
+    <strong>Jeans in the GDR.</strong> Trousers from the West were a sign of freedom. Some schools sent pupils home for wearing them. Later the State made its own jeans, but nobody wanted those.
+</div>
+
+<h2>2. Music</h2>
+
+<table>
+    <tr><th>Style</th><th>Example</th><th>Good to know</th></tr>
+    <tr><td><strong>Schlager</strong></td><td>Helene Fischer</td><td>easy tunes, often laughed at, hugely popular</td></tr>
+    <tr><td><strong>Deutschrap</strong></td><td>Apache 207, Shirin David</td><td>regularly at the top of the charts</td></tr>
+    <tr><td><strong>Punk rock</strong></td><td>Die Toten Hosen, Die Ärzte</td><td>political songs, active since the 1980s</td></tr>
+    <tr><td><strong>Metal</strong></td><td>Rammstein</td><td>sing in German, famous abroad</td></tr>
+    <tr><td><strong>Pop</strong></td><td>Mark Forster, Nena (<em>99 Luftballons</em>)</td><td>songs about daily life</td></tr>
+    <tr><td><strong>Techno</strong></td><td>the clubs of Berlin</td><td>see the topic on Berlin</td></tr>
+</table>
+
+<p>Big festivals: <em>Rock am Ring</em> and <em>Wacken Open Air</em>, the world-famous metal festival in a tiny village.</p>
+
+<h2>3. Television</h2>
+
+<table>
+    <tr><th>Public</th><th>Commercial</th></tr>
+    <tr><td>ARD, ZDF, regional channels</td><td>RTL, ProSieben, Sat.1</td></tr>
+    <tr><td>paid for by the <em>Rundfunkbeitrag</em> (about 18 euros a month per household)</td><td>paid for by adverts</td></tr>
+    <tr><td>news, culture, sport, <em>Tatort</em></td><td>casting shows, reality TV, series</td></tr>
+</table>
+
+<p>Young people watch less and less at fixed times. They stream. The public channels answered with <strong>funk</strong>, which exists only online.</p>
+
+<p><strong>Casting shows</strong> such as <em>Deutschland sucht den Superstar</em> and <em>Germany's Next Topmodel</em> promise fame. Critics speak of humiliation, quick fame that is soon over and an unhealthy <em>Schönheitsideal</em>.</p>
+
+<p><strong>German series</strong> have become an export: <em>Dark</em> and <em>Babylon Berlin</em> are watched around the world.</p>
+
+<h2>4. Youth culture then and now</h2>
+
+<ol>
+    <li><strong>1950s:</strong> <em>Halbstarke</em>, rock 'n' roll and leather jackets</li>
+    <li><strong>1968:</strong> students, long hair, protest against their parents' silence about the Nazi years</li>
+    <li><strong>1980s:</strong> punks in West and East. In the GDR the Stasi watched them.</li>
+    <li><strong>1990s:</strong> techno and the Love Parade in Berlin</li>
+    <li><strong>Today:</strong> many small groups online, second-hand style, climate protest</li>
+</ol>
+
+<h2>5. Building an argument</h2>
+
+<ul>
+    <li><em>Mode ist mehr als Kleidung: Sie drückt eine Haltung aus.</em></li>
+    <li><em>Jugendliche lassen sich von Influencern beeinflussen, ohne es zu merken.</em></li>
+    <li><em>Während man früher gemeinsam fernsah, hat heute jeder seine eigene Serie.</em></li>
+    <li><em>Es wäre übertrieben zu behaupten, dass alle Jugendlichen oberflächlich sind.</em></li>
+</ul>
+
+<div class="exam-tip"><em>Die Jugend</em> is singular: <em>Die Jugend <strong>ist</strong>…</em> But <em>die Jugendlichen <strong>sind</strong>…</em> Many marks are lost here.</div>
+
+<h2>6. Key words</h2>
+
+<h3>Fashion</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Mode</strong></td><td>fashion</td></tr>
+    <tr><td><strong>die Marke</strong></td><td>brand</td></tr>
+    <tr><td><strong>das Aussehen</strong></td><td>appearance</td></tr>
+    <tr><td><strong>sich anziehen</strong></td><td>to get dressed</td></tr>
+    <tr><td><strong>gebraucht</strong></td><td>second-hand</td></tr>
+    <tr><td><strong>die Wegwerfmode</strong></td><td>throwaway fashion</td></tr>
+</table>
+
+<h3>Image</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Schönheitsideal</strong></td><td>ideal of beauty</td></tr>
+    <tr><td><strong>das Selbstbewusstsein</strong></td><td>self-confidence</td></tr>
+    <tr><td><strong>der Gruppenzwang</strong></td><td>peer pressure</td></tr>
+    <tr><td><strong>dazugehören</strong></td><td>to belong</td></tr>
+    <tr><td><strong>sich unterscheiden</strong></td><td>to stand out, be different</td></tr>
+    <tr><td><strong>der Körper</strong></td><td>body</td></tr>
+</table>
+
+<h3>Music</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Band</strong></td><td>band</td></tr>
+    <tr><td><strong>der Texter</strong></td><td>songwriter, writer of lyrics</td></tr>
+    <tr><td><strong>der Schlager</strong></td><td>German pop hit</td></tr>
+    <tr><td><strong>das Konzert</strong></td><td>concert</td></tr>
+    <tr><td><strong>der Ohrwurm</strong></td><td>catchy tune</td></tr>
+    <tr><td><strong>der Rapper</strong></td><td>rapper</td></tr>
+</table>
+
+<h3>Television</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Serie</strong></td><td>series</td></tr>
+    <tr><td><strong>die Sendung</strong></td><td>programme</td></tr>
+    <tr><td><strong>der Zuschauer</strong></td><td>viewer</td></tr>
+    <tr><td><strong>das Privatfernsehen</strong></td><td>commercial TV</td></tr>
+    <tr><td><strong>der Rundfunkbeitrag</strong></td><td>broadcasting fee</td></tr>
+    <tr><td><strong>die Unterhaltung</strong></td><td>entertainment</td></tr>
+</table>
+
+<h3>Influence</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Vorbild</strong></td><td>role model</td></tr>
+    <tr><td><strong>beeinflussen</strong></td><td>to influence</td></tr>
+    <tr><td><strong>die Werbung</strong></td><td>advertising</td></tr>
+    <tr><td><strong>der Fan</strong></td><td>fan</td></tr>
+    <tr><td><strong>nachahmen</strong></td><td>to imitate</td></tr>
+    <tr><td><strong>oberflächlich</strong></td><td>shallow</td></tr>
+</table>
+
+<h3>Youth</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Jugendkultur</strong></td><td>youth culture</td></tr>
+    <tr><td><strong>die Subkultur</strong></td><td>subculture</td></tr>
+    <tr><td><strong>rebellieren</strong></td><td>to rebel</td></tr>
+    <tr><td><strong>der Zeitgeist</strong></td><td>spirit of the age</td></tr>
+    <tr><td><strong>sich ausdrücken</strong></td><td>to express yourself</td></tr>
+    <tr><td><strong>die Freizeit</strong></td><td>free time</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/306361e53a5a.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Mode ist vielen Jugendlichen sehr wichtig.</td><td>Fashion is very important to many young people.</td></tr>
+    <tr><td>Ich kaufe gebrauchte Kleidung.</td><td>I buy second-hand clothes.</td></tr>
+    <tr><td>Marken sind zu teuer.</td><td>Brands are too expensive.</td></tr>
+    <tr><td>Man kann sich durch seine Kleidung ausdrücken.</td><td>You can express yourself through your clothes.</td></tr>
+    <tr><td>Viele Mädchen vergleichen sich mit Influencern.</td><td>Many girls compare themselves with influencers.</td></tr>
+    <tr><td>Ich höre deutschen Rap.</td><td>I listen to German rap.</td></tr>
+    <tr><td>Musik hilft mir, mich zu entspannen.</td><td>Music helps me to relax.</td></tr>
+    <tr><td>Das Konzert war ausverkauft.</td><td>The concert was sold out.</td></tr>
+    <tr><td>Jugendliche sehen weniger klassisches Fernsehen.</td><td>Young people watch less traditional television.</td></tr>
+    <tr><td>Jeder Haushalt muss den Rundfunkbeitrag bezahlen.</td><td>Every household has to pay the broadcasting fee.</td></tr>
+    <tr><td>Diese Serie wurde in Berlin gedreht.</td><td>This series was filmed in Berlin.</td></tr>
+    <tr><td>Castingshows sind oberflächlich.</td><td>Casting shows are superficial.</td></tr>
+    <tr><td>Der Gruppenzwang ist ein großes Problem.</td><td>Peer pressure is a big problem.</td></tr>
+    <tr><td>In manchen Schulen der DDR waren Jeans verboten.</td><td>Jeans were banned in some schools in the GDR.</td></tr>
+    <tr><td>Sie wurde über Nacht berühmt.</td><td>She became famous overnight.</td></tr>
+    <tr><td>Ich gehe lieber ins Konzert, als fernzusehen.</td><td>I would rather go to a concert than watch TV.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/4fe381592dcd.mp3"></audio></p>
+
+<div class="definition">
+    Wer in den Siebzigerjahren in Ost-Berlin eine echte Levi's besaß, war fast so berühmt wie ein Popstar. Verwandte aus dem Westen schickten die Hosen in Paketen, zwischen Kaffee und Schokolade versteckt. Manche Schulen verboten sie, was sie natürlich noch begehrter machte. Mein Onkel hat seine bis heute aufgehoben, obwohl er längst nicht mehr hineinpasst. Es sei nie um den Stoff gegangen, sagt er. Man habe sich darin ein bisschen so gefühlt, als könnte man einfach losfahren.
+</div>
+
+<p><strong>In English:</strong> Anyone who owned a real pair of Levi's in East Berlin in the seventies was almost as famous as a pop star. Relatives from the West sent the trousers in parcels, hidden between coffee and chocolate. Some schools banned them, which of course made them even more sought after. My uncle has kept his to this day, although he has not fitted into them for a long time. It was never about the material, he says. In them you felt a little as if you could simply set off.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Haben Castingshows einen schlechten Einfluss auf junge Leute?</h3>
+
+<p><em>Do casting shows have a bad influence on young people?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/46e0fca5d5a8.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oft ja. In Sendungen wie „Germany's Next Topmodel“ zählt vor allem der Körper, und das kann zu Essstörungen beitragen. Bei Gesangsshows werden schwache Kandidaten manchmal lächerlich gemacht. Andererseits wissen viele Zuschauer genau, dass alles inszeniert ist, und schauen nur zum Spaß.</p>
+</div>
+
+<h3>Muss man auf Deutsch singen, um in Deutschland erfolgreich zu sein?</h3>
+
+<p><em>Do you have to sing in German to be successful in Germany?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/8a16e598f20d.mp3"></audio></p>
+
+<div class="answer">
+    <p>Nein, aber es hilft heute mehr als früher. Lange sangen deutsche Bands auf Englisch, weil es cooler klang. Seit Jahren stehen jedoch deutsche Rapper ganz oben in den Charts, und Sänger wie Mark Forster füllen große Hallen. Rammstein ist sogar im Ausland mit deutschen Texten berühmt.</p>
+</div>
+
+<h3>Kaufen Jugendliche zu viel Kleidung?</h3>
+
+<p><em>Do young people buy too many clothes?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/e01ecf499343.mp3"></audio></p>
+
+<div class="answer">
+    <p>Viele schon, weil Mode im Internet so billig ist. Man bestellt fünf T-Shirts und schickt vier zurück. In Deutschland wird besonders viel zurückgeschickt, was der Umwelt schadet. Zum Glück sind Apps für gebrauchte Kleidung sehr beliebt. Weniger zu kaufen wäre allerdings noch besser.</p>
+</div>
+
+<h3>Rebelliert die Jugend heute noch?</h3>
+
+<p><em>Do young people still rebel today?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/f47372e1daab.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ja, aber anders als früher. Die Halbstarken der Fünfziger und die Punks wollten mit Musik und Kleidung schockieren. Heute streiken Schüler für das Klima oder gegen die Wehrpflicht. Mit ihren Eltern verstehen sich die meisten gut. Die Rebellion richtet sich also eher gegen die Politik als gegen die Familie.</p>
+</div>
+
+</div>
+</body>
+</html>

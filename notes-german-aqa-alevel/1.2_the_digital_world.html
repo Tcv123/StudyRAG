@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.2 — The Digital World</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 The Digital World</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How digital technology shapes life in German-speaking countries: the internet, social networks and the move to digital in everyday life, with its chances and its risks.</p>
+
+<h2>1. Young people online</h2>
+
+<p>The <em>JIM-Studie</em> asks 1,200 young people aged 12 to 19 every year. In 2025 it found:</p>
+
+<table>
+    <tr><th>Finding</th><th>Share or time</th></tr>
+    <tr><td>daily smartphone use</td><td>just under 4 hours</td></tr>
+    <tr><td>hard to limit their screen time</td><td>68%</td></tr>
+    <tr><td>enjoy being offline</td><td>about two thirds</td></tr>
+    <tr><td>met fake news in the last month</td><td>67%</td></tr>
+    <tr><td>use AI for homework or learning</td><td>74%</td></tr>
+    <tr><td>trust what AI tells them</td><td>57%</td></tr>
+</table>
+
+<p><strong>WhatsApp</strong> is by far the most important app, followed by Instagram, Snapchat and TikTok.</p>
+
+<h2>2. Chances and risks</h2>
+
+<table>
+    <tr><th>Chances</th><th>Risks</th></tr>
+    <tr><td>contact with friends and family</td><td><em>Cybermobbing</em></td></tr>
+    <tr><td>quick information and learning</td><td><em>Falschmeldungen</em></td></tr>
+    <tr><td>organising protests, such as <em>Fridays for Future</em></td><td><em>Hass im Netz</em></td></tr>
+    <tr><td>working from home (<em>Homeoffice</em>)</td><td>addiction and lack of sleep</td></tr>
+    <tr><td>help for people with disabilities</td><td>fraud and stolen data</td></tr>
+</table>
+
+<h2>3. Should children be kept off social media?</h2>
+
+<p>In <strong>October 2026</strong> the German government put forward its plan:</p>
+
+<ul>
+    <li>no social media for children <strong>under 13</strong>, with exceptions for services made for children</li>
+    <li>step-by-step rules from <strong>13 to 18</strong></li>
+    <li>proof of age by a digital identity card</li>
+</ul>
+
+<p>This was a plan, not yet a law. Supporters want to protect sleep and mental health. Critics say that bans are easy to get round. They would rather change the platforms and teach <em>Medienkompetenz</em>.</p>
+
+<h2>4. Data protection: a German speciality</h2>
+
+<p>Under the Nazis and again in the GDR, the State collected secrets about its citizens. That is one reason why <strong>Datenschutz</strong> is taken so seriously. The European rules are called the <em>DSGVO</em>. Many Germans blur their house on online maps or prefer cash, because cash leaves no trace.</p>
+
+<div class="definition">
+    <strong>Bargeld</strong> still matters in Germany. Some bakeries and restaurants accept nothing else. Supporters say <em>Bargeld ist Freiheit</em>.
+</div>
+
+<h2>5. Is Germany digital enough?</h2>
+
+<p>The pandemic of 2020 showed the gaps: slow internet in schools and in the country, and offices that still used fax machines. Things have improved, but many people complain that forms can still only be handed in on paper.</p>
+
+<p>At the same time, some are left behind. Banks and ticket offices close, and older people without a smartphone find daily life harder. In many towns, pupils run courses for <em>Senioren</em>.</p>
+
+<h2>6. Artificial intelligence</h2>
+
+<ul>
+    <li><strong>In school:</strong> a personal teacher, or a way of not thinking?</li>
+    <li><strong>At work:</strong> faster, but some office jobs may go.</li>
+    <li><strong>In the news:</strong> false pictures and voices are harder to spot.</li>
+</ul>
+
+<h2>7. Building an argument</h2>
+
+<ul>
+    <li><em>Je mehr Zeit man online verbringt, desto weniger bewegt man sich.</em></li>
+    <li><em>Es ist nicht das Internet, das gefährlich ist, sondern wie man es nutzt.</em></li>
+    <li><em>Man darf nicht vergessen, dass nicht jeder ein Smartphone besitzt.</em></li>
+    <li><em>Statt Handys zu verbieten, sollte man Medienkompetenz unterrichten.</em></li>
+</ul>
+
+<div class="exam-tip">Learn one figure from the JIM-Studie and one point about history (Stasi). Together they turn a general answer into a German one.</div>
+
+<h2>8. Key words</h2>
+
+<h3>Online life</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Internet</strong></td><td>internet</td></tr>
+    <tr><td><strong>das soziale Netzwerk</strong></td><td>social network</td></tr>
+    <tr><td><strong>der Bildschirm</strong></td><td>screen</td></tr>
+    <tr><td><strong>die Bildschirmzeit</strong></td><td>screen time</td></tr>
+    <tr><td><strong>herunterladen</strong></td><td>to download</td></tr>
+    <tr><td><strong>hochladen</strong></td><td>to upload</td></tr>
+</table>
+
+<h3>Communication</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Nachricht</strong></td><td>message, news item</td></tr>
+    <tr><td><strong>sich austauschen</strong></td><td>to exchange ideas</td></tr>
+    <tr><td><strong>in Kontakt bleiben</strong></td><td>to stay in touch</td></tr>
+    <tr><td><strong>der Beitrag</strong></td><td>post, contribution</td></tr>
+    <tr><td><strong>teilen</strong></td><td>to share</td></tr>
+    <tr><td><strong>erreichbar</strong></td><td>reachable, available</td></tr>
+</table>
+
+<h3>Dangers</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Cybermobbing</strong></td><td>cyberbullying</td></tr>
+    <tr><td><strong>der Betrug</strong></td><td>fraud</td></tr>
+    <tr><td><strong>süchtig</strong></td><td>addicted</td></tr>
+    <tr><td><strong>der Hass im Netz</strong></td><td>online hate</td></tr>
+    <tr><td><strong>die Falschmeldung</strong></td><td>fake news item</td></tr>
+    <tr><td><strong>gefährden</strong></td><td>to endanger</td></tr>
+</table>
+
+<h3>Privacy</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Datenschutz</strong></td><td>data protection</td></tr>
+    <tr><td><strong>die Daten</strong></td><td>data</td></tr>
+    <tr><td><strong>das Passwort</strong></td><td>password</td></tr>
+    <tr><td><strong>die Privatsphäre</strong></td><td>privacy</td></tr>
+    <tr><td><strong>speichern</strong></td><td>to save, to store</td></tr>
+    <tr><td><strong>löschen</strong></td><td>to delete</td></tr>
+</table>
+
+<h3>New technology</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die künstliche Intelligenz</strong></td><td>artificial intelligence</td></tr>
+    <tr><td><strong>die Digitalisierung</strong></td><td>move to digital</td></tr>
+    <tr><td><strong>das Gerät</strong></td><td>device</td></tr>
+    <tr><td><strong>bargeldlos</strong></td><td>cashless</td></tr>
+    <tr><td><strong>die Zeitersparnis</strong></td><td>time saving</td></tr>
+    <tr><td><strong>der Fortschritt</strong></td><td>progress</td></tr>
+</table>
+
+<h3>Rules</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Verbot</strong></td><td>ban</td></tr>
+    <tr><td><strong>die Altersgrenze</strong></td><td>age limit</td></tr>
+    <tr><td><strong>der Jugendschutz</strong></td><td>protection of young people</td></tr>
+    <tr><td><strong>der Nutzer</strong></td><td>user</td></tr>
+    <tr><td><strong>die Meinungsfreiheit</strong></td><td>freedom of opinion</td></tr>
+    <tr><td><strong>verantwortlich</strong></td><td>responsible</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/4bef66c0af74.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Ich benutze mein Handy jeden Tag.</td><td>I use my mobile every day.</td></tr>
+    <tr><td>Jugendliche bleiben über WhatsApp in Kontakt.</td><td>Young people stay in touch through WhatsApp.</td></tr>
+    <tr><td>Man sollte sein Passwort nie weitergeben.</td><td>You should never give away your password.</td></tr>
+    <tr><td>Viele Menschen sind nach ihrem Smartphone süchtig.</td><td>Many people are addicted to their smartphone.</td></tr>
+    <tr><td>Cybermobbing ist ein ernstes Problem.</td><td>Cyberbullying is a serious problem.</td></tr>
+    <tr><td>Er verbringt vier Stunden am Tag im Internet.</td><td>He spends four hours a day online.</td></tr>
+    <tr><td>Ich habe die App gelöscht.</td><td>I have deleted the app.</td></tr>
+    <tr><td>Datenschutz ist den Deutschen wichtig.</td><td>Data protection is important to Germans.</td></tr>
+    <tr><td>Ältere Menschen brauchen oft Hilfe.</td><td>Older people often need help.</td></tr>
+    <tr><td>Künstliche Intelligenz verändert die Arbeitswelt.</td><td>Artificial intelligence is changing the world of work.</td></tr>
+    <tr><td>Das Internet macht das Leben leichter.</td><td>The internet makes life easier.</td></tr>
+    <tr><td>Nicht alles im Internet ist wahr.</td><td>Not everything on the internet is true.</td></tr>
+    <tr><td>Das Foto wurde ohne Erlaubnis geteilt.</td><td>The photo was shared without permission.</td></tr>
+    <tr><td>Die Regierung will Kinder schützen.</td><td>The government wants to protect children.</td></tr>
+    <tr><td>Ich könnte nicht ohne Internet leben.</td><td>I could not live without the internet.</td></tr>
+    <tr><td>Eltern sollten gute Vorbilder sein.</td><td>Parents should be good role models.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/26d3bfbd7246.mp3"></audio></p>
+
+<div class="definition">
+    Kaum jemand verlässt heute das Haus, ohne sein Handy dabeizuhaben. Wir lassen uns von ihm wecken, den Weg zeigen und an Geburtstage erinnern. Dass wir dabei ständig Spuren hinterlassen, verdrängen die meisten. In Deutschland, wo die Stasi einst Millionen Menschen überwachte, ist das Misstrauen größer als anderswo. Trotzdem stimmen auch hier fast alle den Bedingungen zu, ohne sie gelesen zu haben. Bequemlichkeit, so scheint es, ist stärker als jede Erfahrung.
+</div>
+
+<p><strong>In English:</strong> Hardly anyone leaves the house today without having their mobile with them. We let it wake us up, show us the way and remind us of birthdays. Most people push aside the thought that we are constantly leaving traces as we do so. In Germany, where the Stasi once watched over millions of people, distrust is greater than elsewhere. Nevertheless, almost everyone here too agrees to the conditions without having read them. Convenience, it seems, is stronger than any experience.</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Machen soziale Netzwerke einsam?</h3>
+
+<p><em>Do social networks make people lonely?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/c835ece7688f.mp3"></audio></p>
+
+<div class="answer">
+    <p>Das kommt darauf an, wie man sie nutzt. Wenn man nur die perfekten Bilder der anderen anschaut, fühlt man sich schnell schlecht. Wer aber Kontakt zu Freunden hält oder sich in einer Gruppe engagiert, profitiert davon. Laut Studien genießen zwei Drittel der deutschen Jugendlichen auch Zeiten ohne Handy.</p>
+</div>
+
+<h3>Sollte es in Schulen ein Handyverbot geben?</h3>
+
+<p><em>Should mobiles be banned in schools?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/b2ea75ef3ea3.mp3"></audio></p>
+
+<div class="answer">
+    <p>An vielen deutschen Schulen gibt es das schon, zum Beispiel an Grundschulen in mehreren Bundesländern. Ich finde es in den Pausen sinnvoll, weil die Schüler dann mehr miteinander reden. Im Unterricht kann ein Handy aber nützlich sein, etwa um Wörter nachzuschlagen. Ein totales Verbot bereitet nicht auf das Leben vor.</p>
+</div>
+
+<h3>Haben Sie Angst um Ihre Daten?</h3>
+
+<p><em>Are you worried about your data?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/95dba95339b6.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ein bisschen schon. Firmen wissen, was ich kaufe und wo ich bin. In Deutschland ist man da vorsichtiger als bei uns, weil die Stasi in der DDR Millionen von Menschen ausspioniert hat. Deshalb gibt es strenge Gesetze. Ich lösche regelmäßig alte Konten und teile meinen Standort nicht.</p>
+</div>
+
+<h3>Wird künstliche Intelligenz viele Arbeitsplätze vernichten?</h3>
+
+<p><em>Will artificial intelligence destroy many jobs?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/c8a7620f2be3.mp3"></audio></p>
+
+<div class="answer">
+    <p>Einige Berufe werden verschwinden, zum Beispiel in der Verwaltung oder bei einfachen Übersetzungen. Aber in Deutschland fehlen Fachkräfte, besonders im Handwerk und in der Pflege, und diese Arbeit kann keine Maschine allein machen. Ich glaube deshalb, dass sich die Arbeit eher verändert, als dass sie verschwindet.</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.2 — Integration</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Integration</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How newcomers become part of society: what helps, what gets in the way, and what people from different backgrounds have experienced.</p>
+
+<h2>1. What does integration mean?</h2>
+
+<ul>
+    <li><strong>Integration:</strong> people take part fully and may keep their own culture.</li>
+    <li><strong>Assimilation:</strong> people give up their own culture.</li>
+    <li><strong>Parallelgesellschaft:</strong> groups live side by side without contact.</li>
+</ul>
+
+<div class="definition">
+    Integration is a process with two sides: newcomers learn the language and respect the law, and the majority opens its doors.
+</div>
+
+<h2>2. Measures</h2>
+
+<table>
+    <tr><th>Measure</th><th>What it does</th></tr>
+    <tr><td><strong>Integrationskurs</strong> (since 2005)</td><td>600 hours of German and 100 hours on law, history and values</td></tr>
+    <tr><td><strong>Willkommensklassen</strong></td><td>German first, then the normal class</td></tr>
+    <tr><td><strong>Anerkennungsgesetz</strong> (2012)</td><td>checks foreign qualifications</td></tr>
+    <tr><td><strong>Staatsangehörigkeitsgesetz</strong> (2024)</td><td>passport after five years instead of eight, dual nationality for all</td></tr>
+    <tr><td><strong>Vereine und Ehrenamt</strong></td><td>football, choirs, the fire brigade, volunteers</td></tr>
+</table>
+
+<p>A fast route to a passport after three years was abolished again in October 2025. In the same year <strong>about 332,500 people</strong> became citizens, a record. The biggest groups came from Syria, Turkey and Russia.</p>
+
+<h2>3. Obstacles</h2>
+
+<ul>
+    <li><strong>Language:</strong> without courses there is no contact and no good job.</li>
+    <li><strong>Bureaucracy:</strong> months or years of waiting for papers and recognition.</li>
+    <li><strong>School:</strong> success depends strongly on the family. In most states children are separated after the fourth year.</li>
+    <li><strong>Housing and work:</strong> in tests, applicants with Turkish names are invited less often.</li>
+    <li><strong>On the other side:</strong> families who stay among themselves, or who do not accept equal rights for women.</li>
+</ul>
+
+<h2>4. Experiences to quote</h2>
+
+<ul>
+    <li><strong>Mesut Özil</strong> (2018): German when the team wins, an immigrant when it loses. The hashtag <strong>#MeTwo</strong> followed.</li>
+    <li><strong>Cem Özdemir</strong>, son of Turkish guest workers from Swabia, has been premier of Baden-Württemberg since May 2026. He is the first <em>Ministerpräsident</em> with Turkish roots.</li>
+    <li><strong>The Rütli school</strong> in Neukölln: a cry for help in 2006, today a model school.</li>
+    <li><strong>Fatih Akin</strong> makes films about life between two cultures.</li>
+</ul>
+
+<h2>5. The headscarf</h2>
+
+<p>Religious freedom is in the constitution. Pupils may wear a <em>Kopftuch</em>. For teachers the rules differ from state to state, but the Constitutional Court rejected a general ban in 2015.</p>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Die Sprache ist der Schlüssel, aber sie öffnet nicht jede Tür.</em></li>
+    <li><em>Integration ist keine Einbahnstraße.</em></li>
+    <li><em>Wer arbeitet, lernt schneller Deutsch und findet Freunde.</em></li>
+    <li><em>Viele fühlen sich weder hier noch dort ganz zu Hause.</em></li>
+</ul>
+
+<div class="exam-tip"><strong>gelingen</strong> is impersonal and takes <em>sein</em> and the dative: <em>Es ist ihnen gelungen, sich ein neues Leben aufzubauen.</em></div>
+
+<h2>7. Key words</h2>
+
+<h3>Joining in</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>sich integrieren</strong></td><td>to integrate</td></tr>
+    <tr><td><strong>teilnehmen an</strong></td><td>to take part in</td></tr>
+    <tr><td><strong>die Teilhabe</strong></td><td>participation</td></tr>
+    <tr><td><strong>dazugehören</strong></td><td>to belong</td></tr>
+    <tr><td><strong>sich einleben</strong></td><td>to settle in</td></tr>
+    <tr><td><strong>der Nachbar</strong></td><td>neighbour</td></tr>
+</table>
+
+<h3>Language and learning</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Integrationskurs</strong></td><td>integration course</td></tr>
+    <tr><td><strong>der Sprachkurs</strong></td><td>language course</td></tr>
+    <tr><td><strong>die Muttersprache</strong></td><td>mother tongue</td></tr>
+    <tr><td><strong>zweisprachig</strong></td><td>bilingual</td></tr>
+    <tr><td><strong>beherrschen</strong></td><td>to master</td></tr>
+    <tr><td><strong>die Förderung</strong></td><td>support, assistance</td></tr>
+</table>
+
+<h3>Work</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Anerkennung</strong></td><td>recognition</td></tr>
+    <tr><td><strong>die Qualifikation</strong></td><td>qualification</td></tr>
+    <tr><td><strong>der Ausbildungsplatz</strong></td><td>apprenticeship place</td></tr>
+    <tr><td><strong>selbstständig</strong></td><td>self-employed, independent</td></tr>
+    <tr><td><strong>arbeitslos</strong></td><td>unemployed</td></tr>
+    <tr><td><strong>die Arbeitserlaubnis</strong></td><td>work permit</td></tr>
+</table>
+
+<h3>Citizenship</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Staatsangehörigkeit</strong></td><td>nationality</td></tr>
+    <tr><td><strong>die Einbürgerung</strong></td><td>naturalisation</td></tr>
+    <tr><td><strong>der Einbürgerungstest</strong></td><td>citizenship test</td></tr>
+    <tr><td><strong>doppelt</strong></td><td>double, dual</td></tr>
+    <tr><td><strong>das Wahlrecht</strong></td><td>right to vote</td></tr>
+    <tr><td><strong>der Pass</strong></td><td>passport</td></tr>
+</table>
+
+<h3>Obstacles</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Hindernis</strong></td><td>obstacle</td></tr>
+    <tr><td><strong>die Parallelgesellschaft</strong></td><td>parallel society</td></tr>
+    <tr><td><strong>das Vorurteil</strong></td><td>prejudice</td></tr>
+    <tr><td><strong>sich ausgeschlossen fühlen</strong></td><td>to feel excluded</td></tr>
+    <tr><td><strong>das Heimweh</strong></td><td>homesickness</td></tr>
+    <tr><td><strong>der Kulturschock</strong></td><td>culture shock</td></tr>
+</table>
+
+<h3>Values</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Kopftuch</strong></td><td>headscarf</td></tr>
+    <tr><td><strong>die Gleichberechtigung</strong></td><td>equal rights</td></tr>
+    <tr><td><strong>sich anpassen</strong></td><td>to adapt</td></tr>
+    <tr><td><strong>respektieren</strong></td><td>to respect</td></tr>
+    <tr><td><strong>die Identität</strong></td><td>identity</td></tr>
+    <tr><td><strong>gelingen</strong></td><td>to succeed</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/425899cd864b.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Die Sprache ist der Schlüssel zur Integration.</td><td>Language is the key to integration.</td></tr>
+    <tr><td>Sie nimmt an einem Integrationskurs teil.</td><td>She is taking part in an integration course.</td></tr>
+    <tr><td>Er hat die deutsche Staatsangehörigkeit.</td><td>He has German nationality.</td></tr>
+    <tr><td>Viele Einwanderer finden schnell Arbeit.</td><td>Many immigrants find work quickly.</td></tr>
+    <tr><td>Ihr Abschluss wurde nicht anerkannt.</td><td>Her qualification was not recognised.</td></tr>
+    <tr><td>Vereine helfen den Menschen, Freunde zu finden.</td><td>Clubs help people to make friends.</td></tr>
+    <tr><td>Beide Seiten müssen sich Mühe geben.</td><td>Both sides have to make an effort.</td></tr>
+    <tr><td>Sie fühlt sich hier zu Hause.</td><td>She feels at home here.</td></tr>
+    <tr><td>Er ist zweisprachig aufgewachsen.</td><td>He grew up bilingual.</td></tr>
+    <tr><td>Vorurteile erschweren die Integration.</td><td>Prejudices make integration harder.</td></tr>
+    <tr><td>Man muss die eigene Kultur nicht aufgeben.</td><td>You do not have to give up your own culture.</td></tr>
+    <tr><td>Kinder lernen die Sprache am schnellsten.</td><td>Children learn the language fastest.</td></tr>
+    <tr><td>Seit 2024 darf man zwei Pässe haben.</td><td>Since 2024 one may have two passports.</td></tr>
+    <tr><td>Sie leben in ihrer eigenen Welt.</td><td>They live in their own world.</td></tr>
+    <tr><td>Die Kurse sollten kostenlos sein.</td><td>The courses should be free of charge.</td></tr>
+    <tr><td>Wenn ich im Ausland leben würde, würde ich in einen Chor gehen.</td><td>If I lived abroad, I would join a choir.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/6af830951a2b.mp3"></audio></p>
+
+<div class="definition">
+    In der Kleingartenanlage „Abendsonne“ gelten strenge Regeln: Die Hecke darf höchstens 1,25 Meter hoch sein, und zwischen eins und drei wird nicht gehämmert. Als Familie Yilmaz den ersten Garten pachtete, waren einige Nachbarn misstrauisch. Zehn Jahre später ist Herr Yilmaz Vorsitzender des Vereins. Er misst die Hecken persönlich mit einem Zollstock nach. „So deutsch wie er“, seufzt ein älteres Mitglied, „ist hier sonst keiner.“
+</div>
+
+<p><strong>In English:</strong> Strict rules apply in the “Abendsonne” allotments: the hedge may be 1.25 metres high at most, and there is no hammering between one and three o'clock. When the Yilmaz family rented their first garden, some neighbours were suspicious. Ten years later Mr Yilmaz is chairman of the club. He personally checks the height of the hedges with a folding ruler. “Nobody else here,” sighs an elderly member, “is as German as he is.”</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Wer ist für die Integration verantwortlich?</h3>
+
+<p><em>Who is responsible for integration?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/9462eeb13515.mp3"></audio></p>
+
+<div class="answer">
+    <p>Beide Seiten. Wer kommt, sollte die Sprache lernen und die Gesetze achten. Aber der Staat muss Kurse anbieten, und die Nachbarn sollten nicht nur zuschauen. In Altena zum Beispiel hatte jede Familie eine Person, die ihr im Alltag geholfen hat. Das hat besser funktioniert als jede Broschüre.</p>
+</div>
+
+<h3>Sollte man seine alte Staatsangehörigkeit aufgeben müssen?</h3>
+
+<p><em>Should people have to give up their old nationality?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/69336b8206a5.mp3"></audio></p>
+
+<div class="answer">
+    <p>Nein, ich halte die Regel von 2024 für richtig. Viele Türken haben früher auf den deutschen Pass verzichtet, weil sie den türkischen nicht verlieren wollten. Dadurch konnten sie jahrzehntelang nicht wählen. Man kann zwei Länder lieben, so wie man auch zwei Großmütter haben kann.</p>
+</div>
+
+<h3>Soll das Kopftuch in der Schule erlaubt sein?</h3>
+
+<p><em>Should the headscarf be allowed at school?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/9d22edea2d7a.mp3"></audio></p>
+
+<div class="answer">
+    <p>Für Schülerinnen ja, denn die Religionsfreiheit steht im Grundgesetz. Bei Lehrerinnen haben die Bundesländer lange verschieden entschieden. Das Verfassungsgericht hat 2015 gesagt, ein allgemeines Verbot sei nicht zulässig. Das finde ich vernünftig. Wichtig ist, dass kein Mädchen gezwungen wird, weder dazu noch dagegen.</p>
+</div>
+
+<h3>Was würden Sie tun, um einem neuen Mitschüler zu helfen?</h3>
+
+<p><em>What would you do to help a new classmate?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/354e3c077ad0.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich würde ihn einfach mitnehmen, zum Sport oder zu einem Geburtstag. Am Anfang redet man vielleicht mit den Händen. Viele Flüchtlinge erzählen, dass nicht die Kurse, sondern Freunde ihnen am meisten geholfen haben. Ich würde ihn aber nicht als Erstes nach dem Krieg fragen.</p>
+</div>
+
+</div>
+</body>
+</html>

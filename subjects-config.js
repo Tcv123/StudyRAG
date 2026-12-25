@@ -139,8 +139,7 @@
   }
 
   // Subject set restricted to GCSE. Further Maths is not
-  // offered at GCSE on this platform; the
-  // German is GCSE-only until its A-level course is added.
+  // offered at GCSE on this platform.
   const gcseSubjectNames = [
     'Mathematics',
     'Physics',
@@ -167,7 +166,6 @@
   // Subjects that only have GCSE content — hidden at AS / A-Level.
   const gcseOnlySubjectNames = [
     'Combined Science',
-    'German',
     'Statistics',
   ];
 

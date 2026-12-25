@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel T.3 — Andorra</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.3 Andorra</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set play for Paper 2: <em>Andorra</em> by Max Frisch. These notes cover the background, the plot, the characters, the themes, the symbols and the techniques that you need for an essay in German.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Max Frisch (1911 to 1991) was a Swiss writer and trained architect. He first wrote the idea down as a short prose text in his diary in 1946. The play was performed in Zürich in 1961.</p>
+
+<p>That was the year of the trial of Adolf Eichmann in Jerusalem. Germany, Austria and Switzerland were asking who had known what, and who had helped. Frisch wrote for a Swiss audience as well: his own country liked to see itself as innocent.</p>
+
+<p>Frisch says at the start that this Andorra has nothing to do with the real small state. It is the name of a <strong>model</strong>. The message applies everywhere.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>The beginning.</strong> Andorra prepares for St George's Day. Barblin whitewashes her father's house. Everybody praises the teacher, Can, because he once saved a Jewish child, Andri, from the “Blacks” across the border. The soldier Peider pursues Barblin, who loves Andri.</p>
+
+<p><strong>The pressure grows.</strong> Andri wants to be a carpenter, but the master makes him a salesman, because he thinks that Jews are good with money. The doctor insults the Jews without knowing who Andri is. When Andri and Barblin want to marry, the teacher says no but does not give the reason. Andri believes that it is because he is a Jew.</p>
+
+<p><strong>The turning point.</strong> The soldier forces his way into Barblin's room while Andri is sitting outside her door. The Senora arrives from the land of the Blacks. She is Andri's mother, and the teacher is his father. The priest is asked to tell Andri the truth, but Andri no longer believes it. When the Senora leaves, she is killed by a stone. The innkeeper blames Andri.</p>
+
+<p><strong>The end.</strong> The Blacks march in, and nobody resists. In the square everyone must walk past the Jew Inspector with a cloth over their head. Andri is picked out, his finger is cut off for the ring, and he is killed. The teacher hangs himself in the schoolroom. Barblin, whose head has been shaved, has lost her mind. She whitewashes the square and guards Andri's shoes.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Andri</strong></td><td>sensitive, wants to belong, takes on the role he is given</td></tr>
+    <tr><td><strong>Barblin</strong></td><td>his fiancée and half-sister, broken by violence</td></tr>
+    <tr><td><strong>The teacher, Can</strong></td><td>once a rebel, too cowardly to admit the truth in time</td></tr>
+    <tr><td><strong>The mother</strong></td><td>kind, but has little influence</td></tr>
+    <tr><td><strong>The Senora</strong></td><td>brave, asks why the teacher lied</td></tr>
+    <tr><td><strong>Peider, the soldier</strong></td><td>brutal, a hero only in words</td></tr>
+    <tr><td><strong>The priest</strong></td><td>well-meaning, recognises his guilt</td></tr>
+    <tr><td><strong>The carpenter, the innkeeper, the doctor</strong></td><td>greed, false accusation, envy</td></tr>
+    <tr><td><strong>Fedri, the journeyman</strong></td><td>says that he is a friend, but stays silent</td></tr>
+    <tr><td><strong>The Somebody</strong></td><td>the indifferent observer</td></tr>
+</table>
+
+<p>Most of the figures are named only by their job. They are types and not individuals.</p>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Images of others.</strong> The priest quotes the commandment not to make an image. Whoever decides what another person <em>is</em> takes away their freedom.</li>
+    <li><strong>Prejudice.</strong> Andri is not a Jew. The prejudices are therefore about the Andorrans, not about him.</li>
+    <li><strong>Identity.</strong> Andri becomes what the others see in him.</li>
+    <li><strong>Guilt and excuses.</strong> Each of the witnesses says “not I”.</li>
+    <li><strong>Cowardice.</strong> The teacher keeps silent, the people keep silent, the army gives up its weapons.</li>
+    <li><strong>Love.</strong> It could save Andri, but the lie destroys it.</li>
+</ul>
+
+<h2>5. Symbols and technique</h2>
+
+<table>
+    <tr><th>Symbol</th><th>What it suggests</th></tr>
+    <tr><td>the whitewash</td><td>hidden guilt, false innocence</td></tr>
+    <tr><td>red earth beneath it</td><td>blood</td></tr>
+    <tr><td>the stake</td><td>the coming execution that nobody wants to see</td></tr>
+    <tr><td>the chair</td><td>facts don't count against prejudice</td></tr>
+    <tr><td>the shoes</td><td>the trace that the victim leaves behind</td></tr>
+    <tr><td>the black cloths</td><td>everyone could be chosen</td></tr>
+</table>
+
+<ul>
+    <li><strong>The witness stand.</strong> Between the scenes the citizens speak from a later time. We know early that Andri is dead, so we ask how it could happen.</li>
+    <li><strong>Influence of Brecht.</strong> These breaks stop us from only feeling pity. We have to judge.</li>
+    <li><strong>Circular structure.</strong> The play begins and ends with Barblin and her brush.</li>
+    <li><strong>Repeated phrases.</strong> The citizens speak in clichés. They all blame someone else, or fate.</li>
+</ul>
+
+<div class="definition">
+    <strong>The tragic irony.</strong> The teacher invented the lie so as not to look bad, and he believed that Andorra was free of prejudice. The truth comes when nobody can believe it any more.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is Andri only a victim, or does he choose his role with pride?</li>
+    <li>Who carries the greatest guilt: the teacher, the citizens or the Blacks?</li>
+    <li>Some critics say that the play turns antisemitism into a general problem of images and says too little about history. Do you agree?</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a detail from the play, and explain what Frisch achieves with it.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Frisch zeigt, wie ein Vorurteil einen Menschen verändert.</em></li>
+    <li><em>Andri wird zum Sündenbock gemacht.</em></li>
+    <li><em>Die Bürger weisen jede Verantwortung von sich.</em></li>
+    <li><em>Das Weißeln symbolisiert den Versuch, die Schuld zu verdecken.</em></li>
+    <li><em>Andorra ist ein Modell für jede Gesellschaft, die Außenseiter ausgrenzt.</em></li>
+    <li><em>Durch die Zeugenaussagen wird das Publikum zum Richter.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Vorurteil</strong></td><td>prejudice</td></tr>
+    <tr><td><strong>der Außenseiter</strong></td><td>outsider</td></tr>
+    <tr><td><strong>das Bildnis</strong></td><td>image, likeness</td></tr>
+    <tr><td><strong>die Feigheit</strong></td><td>cowardice</td></tr>
+    <tr><td><strong>der Feigling</strong></td><td>coward</td></tr>
+    <tr><td><strong>der Pfahl</strong></td><td>stake, post</td></tr>
+    <tr><td><strong>weißeln</strong></td><td>to whitewash</td></tr>
+    <tr><td><strong>die Zeugenschranke</strong></td><td>witness stand</td></tr>
+    <tr><td><strong>die Judenschau</strong></td><td>inspection to find Jews</td></tr>
+    <tr><td><strong>der Pflegesohn</strong></td><td>foster son</td></tr>
+    <tr><td><strong>der Mitläufer</strong></td><td>person who goes along with others</td></tr>
+    <tr><td><strong>der Sündenbock</strong></td><td>scapegoat</td></tr>
+    <tr><td><strong>der Antisemitismus</strong></td><td>antisemitism</td></tr>
+    <tr><td><strong>die Identität</strong></td><td>identity</td></tr>
+    <tr><td><strong>der Verrat</strong></td><td>betrayal</td></tr>
+    <tr><td><strong>ausgrenzen</strong></td><td>to exclude</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie die Bedeutung der Szene mit dem Stuhl.</strong></p>
+
+<div class="answer">
+    <p>In der Tischlerei hat Andri einen festen Stuhl gebaut, während der von Fedri sofort auseinanderfällt. Der Meister ist jedoch überzeugt, dass ein Jude kein Handwerk lernen kann. Deshalb schreibt er Andri den schlechten Stuhl zu, und Fedri schweigt, obwohl er sich seinen Freund nennt. Die Tatsachen spielen keine Rolle, weil das Urteil schon vorher feststeht. Andri soll nun verkaufen, da er angeblich gut mit Geld umgehen kann. Frisch zeigt an diesem alltäglichen Beispiel, wie ein Vorurteil einem Menschen die Zukunft nimmt.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie sich das Bild der Andorraner auf Andri auswirkt.</strong></p>
+
+<div class="answer">
+    <p>Am Anfang wünscht sich Andri nichts mehr, als ein Andorraner wie alle anderen zu sein. Weil man ihm aber ständig sagt, er sei anders, beginnt er sich selbst zu beobachten. Er prüft, ob er wirklich an Geld denkt und ob er wirklich feige ist. Schließlich nimmt er die Rolle an, die man ihm gegeben hat, und verteidigt sie sogar gegen die Wahrheit. Das fremde Bild ist zu seinem eigenen geworden. Genau davor warnt Frisch: Wer sich ein Bildnis macht, tötet das Lebendige im anderen.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Alle Andorraner sind an Andris Tod schuld.“ Inwieweit stimmen Sie dieser Aussage zu? (“All the Andorrans are guilty of Andri's death.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie, wie Frisch die Entstehung von Vorurteilen darstellt. (Analyse how Frisch shows the way in which prejudices arise.)</li>
+    <li>Untersuchen Sie Andris Suche nach seiner Identität. (Examine Andri's search for his identity.)</li>
+    <li>Analysieren Sie die Funktion der Szenen an der Zeugenschranke. (Analyse the function of the scenes at the witness stand.)</li>
+    <li>Untersuchen Sie die Rolle des Lehrers. (Examine the role of the teacher.)</li>
+    <li>„Das Stück ist auch heute noch aktuell.“ Nehmen Sie Stellung. (“The play is still topical today.” Give your view.)</li>
+    <li>Analysieren Sie die Bedeutung der Symbole im Stück. (Analyse the importance of the symbols in the play.)</li>
+    <li>Untersuchen Sie, wie die Frauenfiguren dargestellt werden. (Examine how the female characters are presented.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

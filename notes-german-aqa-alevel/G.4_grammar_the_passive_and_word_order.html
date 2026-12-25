@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA G.4 — Grammar: The Passive and Word Order</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>G.4 Grammar: The Passive and Word Order</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; used in every paper</p>
+
+<h2>What this topic covers</h2>
+
+<p>The passive and the ways round it, the position of the verb, conjunctions, infinitives with <em>zu</em>, negatives and participles. These structures turn simple sentences into A-level German.</p>
+
+<h2>1. The passive</h2>
+
+<p><em><strong>werden</strong></em> <strong>+ past participle.</strong> The active object becomes the subject:</p>
+
+<p><em>Man baut das Haus.</em> → <em>Das Haus <strong>wird gebaut</strong>.</em></p>
+
+<table>
+    <tr><th>Tense</th><th>Passive</th></tr>
+    <tr><td>Present</td><td><em>Das Haus <strong>wird gebaut</strong>.</em></td></tr>
+    <tr><td>Imperfect</td><td><em>Das Haus <strong>wurde gebaut</strong>.</em></td></tr>
+    <tr><td>Perfect</td><td><em>Das Haus <strong>ist gebaut worden</strong>.</em></td></tr>
+    <tr><td>Pluperfect</td><td><em>Das Haus <strong>war gebaut worden</strong>.</em></td></tr>
+    <tr><td>Future</td><td><em>Das Haus <strong>wird gebaut werden</strong>.</em></td></tr>
+    <tr><td>With a modal</td><td><em>Das Haus <strong>muss gebaut werden</strong>.</em></td></tr>
+    <tr><td>Could have been</td><td><em>Es <strong>hätte gebaut werden können</strong>.</em></td></tr>
+</table>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/de/d92647f487e6.mp3"></audio></p>
+
+<ul>
+    <li><strong>von</strong> + dative for the person: <em>von der Polizei verhaftet</em></li>
+    <li><strong>durch</strong> + accusative for the cause or means: <em>durch ein Feuer zerstört</em></li>
+</ul>
+
+<div class="definition">
+    <strong>Action or state?</strong> <em>Die Tür <strong>wird</strong> geschlossen</em> means that somebody is closing it. <em>Die Tür <strong>ist</strong> geschlossen</em> means that it is shut.
+</div>
+
+<p><strong>Verbs with the dative</strong> keep it: <em><strong>Ihm</strong> wurde geholfen. <strong>Uns</strong> wurde gesagt, dass…</em></p>
+
+<p><strong>No subject at all:</strong> <em>Es wurde getanzt. Hier wird gearbeitet.</em></p>
+
+<h2>2. Avoiding the passive</h2>
+
+<table>
+    <tr><th>Way</th><th>Example</th></tr>
+    <tr><td><strong>man</strong></td><td><em>Man spricht hier Deutsch.</em></td></tr>
+    <tr><td><strong>sich lassen</strong> + infinitive</td><td><em>Das lässt sich ändern.</em> (can be changed)</td></tr>
+    <tr><td><strong>sein + zu</strong> + infinitive</td><td><em>Das ist leicht zu verstehen.</em></td></tr>
+    <tr><td><strong>reflexive</strong></td><td><em>Das Buch verkauft sich gut.</em></td></tr>
+</table>
+
+<div class="exam-tip"><strong>man</strong> has no other nominative form. In the accusative use <em>einen</em>, in the dative <em>einem</em>: <em>So etwas macht <strong>einen</strong> traurig.</em></div>
+
+<h2>3. Where does the verb go?</h2>
+
+<p><strong>1. Main clause: second idea.</strong> Anything can come first, but the verb stays second: <em>Seit dem Krieg <strong>ist</strong> die Stadt geteilt.</em></p>
+
+<p><strong>2. Subordinate clause: at the end:</strong> <em>…, weil er es vergessen <strong>hat</strong>.</em></p>
+
+<p><strong>3. Subordinate clause first:</strong> the main verb follows the comma: <em>Weil es regnete, <strong>blieben</strong> wir zu Hause.</em></p>
+
+<p><strong>4. Two infinitives at the end:</strong> <em>haben</em> comes before them: <em>…, weil er nicht <strong>hat kommen können</strong>.</em></p>
+
+<p><strong>Time, manner, place:</strong> <em>Sie fährt <strong>am Montag mit dem Zug nach Köln</strong>.</em></p>
+
+<h2>4. Conjunctions</h2>
+
+<table>
+    <tr><th>Verb to the end</th><th>No change</th><th>Verb comes next</th></tr>
+    <tr><td><em>weil, da</em> because, as</td><td><em>und</em> and</td><td><em>deshalb, daher</em> therefore</td></tr>
+    <tr><td><em>obwohl</em> although</td><td><em>aber</em> but</td><td><em>trotzdem</em> nevertheless</td></tr>
+    <tr><td><em>dass</em> that, <em>ob</em> whether</td><td><em>oder</em> or</td><td><em>außerdem</em> besides</td></tr>
+    <tr><td><em>damit</em> so that</td><td><em>denn</em> because</td><td><em>dann</em> then</td></tr>
+    <tr><td><em>bevor, nachdem, während</em></td><td><em>sondern</em> but (instead)</td><td><em>allerdings</em> however</td></tr>
+    <tr><td><em>bis, seitdem, falls, sodass</em></td><td></td><td><em>sonst</em> otherwise</td></tr>
+</table>
+
+<p><strong>Pairs:</strong> <em>entweder … oder</em>, <em>weder … noch</em>, <em>sowohl … als auch</em>, <em>nicht nur … sondern auch</em>, <em>je … desto</em></p>
+
+<div class="exam-tip"><strong>sondern</strong> corrects a negative: <em>nicht heute, <strong>sondern</strong> morgen</em>. <strong>aber</strong> only adds a contrast: <em>nicht billig, <strong>aber</strong> gut</em>.</div>
+
+<h2>5. Infinitives</h2>
+
+<ul>
+    <li><strong>with zu:</strong> after <em>hoffen, versuchen, beginnen, vergessen, es ist wichtig</em>: <em>Ich versuche, ihn <strong>zu</strong> verstehen.</em> With a separable verb <em>zu</em> goes in the middle: <em><strong>an</strong>zu<strong>rufen</strong></em>.</li>
+    <li><strong>without zu:</strong> after modals, <em>lassen, sehen, hören, gehen, bleiben</em></li>
+    <li><strong>um … zu</strong> in order to, <strong>ohne … zu</strong> without, <strong>statt … zu</strong> instead of</li>
+    <li>Use <strong>damit</strong> when the subject changes: <em>Er arbeitet, <strong>damit</strong> seine Kinder studieren können.</em></li>
+</ul>
+
+<h2>6. Negatives</h2>
+
+<ul>
+    <li><strong>kein</strong> with nouns: <em>Sie hat keine Angst.</em></li>
+    <li><strong>nicht</strong> with everything else. It stands before what it negates, or at the end: <em>Ich kenne ihn nicht. Er ist nicht alt.</em></li>
+    <li><em>nie, niemand, nichts, nirgends, noch nie, nicht mehr, kaum</em></li>
+</ul>
+
+<h2>7. Participles as adjectives</h2>
+
+<ul>
+    <li><strong>-ing:</strong> infinitive + <em>d</em> + ending: <em>die <strong>steigenden</strong> Mieten</em></li>
+    <li><strong>-ed:</strong> past participle + ending: <em>das <strong>zerstörte</strong> Haus</em></li>
+    <li>In formal texts a whole phrase may stand before the noun: <em>die <strong>von den Nazis verbotenen</strong> Bücher</em> = the books banned by the Nazis. Look for the noun first, then work backwards.</li>
+</ul>
+
+<h2>8. Sentences that show the rules</h2>
+
+<p>Cover the first column and say each sentence before you look.</p>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/cb47a3ad344a.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Die Brücke wird repariert.</td><td>The bridge is being repaired.</td></tr>
+    <tr><td>Das Museum wurde 2001 eröffnet.</td><td>The museum was opened in 2001.</td></tr>
+    <tr><td>Er wurde von der Polizei verhaftet.</td><td>He was arrested by the police.</td></tr>
+    <tr><td>Das Problem ist noch nicht gelöst worden.</td><td>The problem has not yet been solved.</td></tr>
+    <tr><td>Es muss etwas getan werden.</td><td>Something must be done.</td></tr>
+    <tr><td>Viele Fehler hätten vermieden werden können.</td><td>Many mistakes could have been avoided.</td></tr>
+    <tr><td>Obwohl es spät war, arbeiteten sie weiter.</td><td>Although it was late, they went on working.</td></tr>
+    <tr><td>Ich weiß nicht, warum er das gesagt hat.</td><td>I don't know why he said that.</td></tr>
+    <tr><td>Sie lernt Deutsch, um in Wien zu arbeiten.</td><td>She learns German in order to work in Vienna.</td></tr>
+    <tr><td>Er ging, ohne sich zu verabschieden.</td><td>He left without saying goodbye.</td></tr>
+    <tr><td>Deshalb sind viele Menschen wütend.</td><td>Because of that, many people are angry.</td></tr>
+    <tr><td>Sie flohen, damit ihre Kinder in Sicherheit leben konnten.</td><td>They fled so that their children could live in safety.</td></tr>
+    <tr><td>Weder er noch sie wollte sprechen.</td><td>Neither he nor she wanted to speak.</td></tr>
+    <tr><td>Das lässt sich nicht mehr ändern.</td><td>You can't change that any more.</td></tr>
+    <tr><td>Während er kochte, las sie die Zeitung.</td><td>While he was cooking, she read the newspaper.</td></tr>
+    <tr><td>In der Schweiz werden vier Sprachen gesprochen.</td><td>In Switzerland four languages are spoken.</td></tr>
+    <tr><td>Uns wurde nichts gesagt.</td><td>We were not told anything.</td></tr>
+    <tr><td>Das Buch, das damals verboten war, ist heute ein Klassiker.</td><td>The book, which was banned at that time, is a classic today.</td></tr>
+    <tr><td>Steigende Preise sind ein Problem.</td><td>Rising prices are a problem.</td></tr>
+    <tr><td>Es ist wichtig, aus der Geschichte zu lernen.</td><td>It is important to learn from history.</td></tr>
+    <tr><td>Seitdem die Mauer gefallen ist, hat sich viel verändert.</td><td>Since the Wall fell, a lot has changed.</td></tr>
+    <tr><td>Sie singt nicht nur, sondern schreibt auch die Texte.</td><td>She not only sings but also writes the lyrics.</td></tr>
+    <tr><td>Niemand wurde verletzt.</td><td>Nobody was injured.</td></tr>
+    <tr><td>Nicht alle sind damit einverstanden.</td><td>Not everybody agrees with it.</td></tr>
+    <tr><td>Er ließ sein Auto reparieren.</td><td>He had his car repaired.</td></tr>
+    <tr><td>Bevor das Gesetz geändert wurde, brauchten Frauen eine Erlaubnis.</td><td>Before the law was changed, women needed permission.</td></tr>
+    <tr><td>Meiner Meinung nach stimmt das nicht.</td><td>In my opinion, that is not true.</td></tr>
+    <tr><td>Die Stadt wurde nach dem Krieg wiederaufgebaut.</td><td>The city was rebuilt after the war.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/3c0b83fefe1e.mp3"></audio></p>
+
+<div class="definition">
+    In dem Dorf wurde nie über das leere Haus gesprochen. Man ging daran vorbei, ohne den Kopf zu heben. Erst als die Mauern abgerissen werden sollten, meldete sich eine neunzigjährige Frau. Unter dem Keller sei ein zweiter Raum, sagte sie, in dem 1943 vier Menschen versteckt worden seien. Niemand habe sie je danach gefragt. Die Arbeiter fanden einen Tisch, vier Teller und an der Wand mehr als sechshundert Striche. Das Haus steht heute unter Denkmalschutz.
+</div>
+
+<p><strong>In English:</strong> In the village the empty house was never talked about. People walked past it without raising their heads. It was only when the walls were about to be pulled down that a ninety-year-old woman came forward. There was a second room under the cellar, she said, in which four people had been hidden in 1943. Nobody had ever asked her about it. The workmen found a table, four plates and more than six hundred lines on the wall. Today the house is a protected monument.</p>
+
+</div>
+</body>
+</html>

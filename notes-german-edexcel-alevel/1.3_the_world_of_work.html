@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.3 — The World of Work</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 The World of Work</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Jobs and working conditions in the German-speaking world, what is changing, and how work fits with the rest of life.</p>
+
+<h2>1. The economy in brief</h2>
+
+<ul>
+    <li><strong>Germany</strong> has the largest economy in Europe. Cars, machines and chemicals are its great exports.</li>
+    <li><strong>Der Mittelstand:</strong> small and medium-sized firms, often family-owned, employ more than half of all workers. Some are <em>Hidden Champions</em>, world leaders nobody has heard of.</li>
+    <li><strong>Austria</strong> lives largely from tourism and industry, <strong>Switzerland</strong> from banks, medicines and watches.</li>
+</ul>
+
+<div class="definition">
+    <strong>Two problems at once:</strong> about 2.9 million people were unemployed in November 2026, yet 23 per cent of firms said they lacked skilled workers. In building it was 31 per cent.
+</div>
+
+<h2>2. Workers and employers</h2>
+
+<table>
+    <tr><th>Term</th><th>What it means</th></tr>
+    <tr><td><strong>Mindestlohn</strong></td><td>13.90 euros an hour since January 2026</td></tr>
+    <tr><td><strong>Tarifvertrag</strong></td><td>agreement on pay between a union and the employers</td></tr>
+    <tr><td><strong>Betriebsrat</strong></td><td>elected council that speaks for the staff</td></tr>
+    <tr><td><strong>Mitbestimmung</strong></td><td>in large firms, workers sit on the supervisory board</td></tr>
+    <tr><td><strong>Urlaub</strong></td><td>at least 20 days by law, usually about 30</td></tr>
+    <tr><td><strong>Rente</strong></td><td>the retirement age is rising to 67</td></tr>
+</table>
+
+<p>The largest unions are <strong>IG Metall</strong> and <strong>ver.di</strong>. Germans strike less than the French because they usually negotiate first.</p>
+
+<h2>3. What is changing?</h2>
+
+<ul>
+    <li><strong>Homeoffice:</strong> a quarter of employees use it. In services it is 35 per cent, on building sites 5.</li>
+    <li><strong>Viertagewoche:</strong> in a trial with 45 firms in 2024 people felt better and turnover stayed about the same.</li>
+    <li><strong>Künstliche Intelligenz:</strong> a threat to routine work in offices, but a help where staff are missing</li>
+    <li><strong>Crisis in the car industry:</strong> more than 35,000 posts are to go at <strong>VW</strong> by 2030, without dismissals. The move to electric cars and Chinese competition are the main reasons.</li>
+    <li><strong>An ageing society:</strong> millions will retire in the next few years.</li>
+</ul>
+
+<h2>4. Women and work</h2>
+
+<p>The gap in hourly pay was <strong>16 per cent</strong> in 2026: 16 in the West and 6 in the East. For equal work and qualifications it is still about 6. Nearly half of all working women are part-time, often because day care is missing.</p>
+
+<h2>5. Work and life</h2>
+
+<p><em>Der Feierabend</em> is the time after work, and it is respected. Politicians such as Friedrich Merz say that Germans must work more. Others answer that people need better childcare first.</p>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Immer mehr Menschen wünschen sich flexible Arbeitszeiten.</em></li>
+    <li><em>Künstliche Intelligenz vernichtet nicht nur Arbeitsplätze, sie schafft auch neue.</em></li>
+    <li><em>Für junge Leute zählt nicht nur das Gehalt.</em></li>
+    <li><em>Solange Kitaplätze fehlen, bleibt die Gleichberechtigung ein Traum.</em></li>
+</ul>
+
+<div class="exam-tip"><strong>kündigen</strong> needs care. <em>Ich habe gekündigt</em> means that I resigned. <em>Mir wurde gekündigt</em> means that I was dismissed.</div>
+
+<h2>7. Key words</h2>
+
+<h3>Jobs</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Arbeitgeber</strong></td><td>employer</td></tr>
+    <tr><td><strong>der Arbeitnehmer</strong></td><td>employee</td></tr>
+    <tr><td><strong>die Stelle</strong></td><td>job, position</td></tr>
+    <tr><td><strong>der Beruf</strong></td><td>profession, occupation</td></tr>
+    <tr><td><strong>der Mittelstand</strong></td><td>small and medium-sized firms</td></tr>
+    <tr><td><strong>die Branche</strong></td><td>industry, sector</td></tr>
+</table>
+
+<h3>Conditions</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Gehalt</strong></td><td>salary</td></tr>
+    <tr><td><strong>der Mindestlohn</strong></td><td>minimum wage</td></tr>
+    <tr><td><strong>der Tarifvertrag</strong></td><td>collective pay agreement</td></tr>
+    <tr><td><strong>die Überstunden</strong></td><td>overtime</td></tr>
+    <tr><td><strong>der Urlaub</strong></td><td>holiday, leave</td></tr>
+    <tr><td><strong>unbefristet</strong></td><td>permanent (of a contract)</td></tr>
+</table>
+
+<h3>Workers' rights</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Gewerkschaft</strong></td><td>trade union</td></tr>
+    <tr><td><strong>der Betriebsrat</strong></td><td>works council</td></tr>
+    <tr><td><strong>der Streik</strong></td><td>strike</td></tr>
+    <tr><td><strong>kündigen</strong></td><td>to give notice, to dismiss</td></tr>
+    <tr><td><strong>der Kündigungsschutz</strong></td><td>protection against dismissal</td></tr>
+    <tr><td><strong>die Mitbestimmung</strong></td><td>right of workers to have a say</td></tr>
+</table>
+
+<h3>Change</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die künstliche Intelligenz</strong></td><td>artificial intelligence</td></tr>
+    <tr><td><strong>ersetzen</strong></td><td>to replace</td></tr>
+    <tr><td><strong>die Gleitzeit</strong></td><td>flexible working hours</td></tr>
+    <tr><td><strong>die Teilzeit</strong></td><td>part-time work</td></tr>
+    <tr><td><strong>der Fachkräftemangel</strong></td><td>shortage of skilled workers</td></tr>
+    <tr><td><strong>sich weiterbilden</strong></td><td>to do further training</td></tr>
+</table>
+
+<h3>Life and work</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>vereinbaren</strong></td><td>to combine, to reconcile</td></tr>
+    <tr><td><strong>der Feierabend</strong></td><td>end of the working day</td></tr>
+    <tr><td><strong>die Belastung</strong></td><td>strain</td></tr>
+    <tr><td><strong>kündigungsbereit</strong></td><td>ready to leave one's job</td></tr>
+    <tr><td><strong>der Ruhestand</strong></td><td>retirement</td></tr>
+    <tr><td><strong>ausgebrannt</strong></td><td>burnt out</td></tr>
+</table>
+
+<h3>Economy</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Wirtschaft</strong></td><td>economy</td></tr>
+    <tr><td><strong>die Arbeitslosigkeit</strong></td><td>unemployment</td></tr>
+    <tr><td><strong>der Wettbewerb</strong></td><td>competition</td></tr>
+    <tr><td><strong>herstellen</strong></td><td>to manufacture</td></tr>
+    <tr><td><strong>die Fabrik</strong></td><td>factory</td></tr>
+    <tr><td><strong>der Umsatz</strong></td><td>turnover</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/b07524fde3f3.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Viele Firmen suchen Fachkräfte.</td><td>Many firms are looking for skilled workers.</td></tr>
+    <tr><td>Er hat eine neue Stelle gefunden.</td><td>He has found a new job.</td></tr>
+    <tr><td>Sie arbeitet in Teilzeit.</td><td>She works part-time.</td></tr>
+    <tr><td>Der Mindestlohn wurde erhöht.</td><td>The minimum wage has been raised.</td></tr>
+    <tr><td>Frauen verdienen weniger als Männer.</td><td>Women earn less than men.</td></tr>
+    <tr><td>Die Gewerkschaft fordert höhere Löhne.</td><td>The union is calling for higher wages.</td></tr>
+    <tr><td>Maschinen ersetzen viele Arbeitsplätze.</td><td>Machines are replacing many jobs.</td></tr>
+    <tr><td>Ein Viertel arbeitet im Homeoffice.</td><td>A quarter work from home.</td></tr>
+    <tr><td>Er geht mit 67 in Rente.</td><td>He retires at 67.</td></tr>
+    <tr><td>Ein gutes Arbeitsklima ist wichtig.</td><td>A good working atmosphere is important.</td></tr>
+    <tr><td>Sie ist selbstständig.</td><td>She is self-employed.</td></tr>
+    <tr><td>Viele arbeiten mehr als 40 Stunden.</td><td>Many work more than 40 hours.</td></tr>
+    <tr><td>Das Unternehmen stellt Maschinen her.</td><td>The company manufactures machines.</td></tr>
+    <tr><td>Man muss ständig weiterlernen.</td><td>One must keep on learning.</td></tr>
+    <tr><td>Niemand wurde entlassen.</td><td>Nobody was dismissed.</td></tr>
+    <tr><td>Wenn ich der Chef wäre, würde ich allen das Gleiche zahlen.</td><td>If I were the boss, I would pay everyone the same.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/c6bc5e4d722b.mp3"></audio></p>
+
+<div class="definition">
+    Bei der Müllabfuhr in Kassel gibt es eine Regel: Wer im Schnee gestürzt ist, bekommt von den Kollegen einen Schlitten geschenkt. Herr Wenzel besitzt drei. Um halb vier steht er auf, um acht hat er dreihundert Tonnen bewegt, und um zwei sitzt er mit seiner Enkelin auf dem Spielplatz. „Akademiker werden mich nie beneiden“, sagt er, „außer im Juli, wenn ich schon im Freibad liege.“ Würde seine Truppe eine Woche lang streiken, wüsste jeder, wie wichtig sie ist.
+</div>
+
+<p><strong>In English:</strong> The refuse collectors in Kassel have a rule: anyone who has fallen over in the snow is given a sledge by their colleagues. Mr Wenzel owns three. At half past three he gets up, by eight he has moved three hundred bins, and at two he is sitting in the playground with his granddaughter. “People with degrees will never envy me,” he says, “except in July, when I'm already lying at the open-air pool.” If his team went on strike for a week, everyone would know how important they are.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Arbeiten die Deutschen zu wenig?</h3>
+
+<p><em>Do the Germans work too little?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/5d22779f33e9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Pro Kopf arbeiten sie weniger Stunden als viele Nachbarn, das stimmt. Aber das liegt vor allem an der Teilzeit. Wenn es mehr Kitas gäbe, würden viele Mütter länger arbeiten. Außerdem zählt nicht nur, wie lange, sondern auch, wie gut man arbeitet. Wer ausgeruht ist, macht weniger Fehler.</p>
+</div>
+
+<h3>Haben Sie Angst, dass künstliche Intelligenz Ihren Beruf ersetzt?</h3>
+
+<p><em>Are you afraid that artificial intelligence will replace your job?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/f05bb76ff943.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ein wenig schon, denn ich interessiere mich für Sprachen, und viele Übersetzer spüren das bereits. Aber Maschinen haften nicht für ihre Fehler und trösten auch niemanden. In Deutschland fehlen vor allem Pflegekräfte und Handwerker. Ein Roboter, der bei meiner Oma die Heizung repariert, ist nicht in Sicht.</p>
+</div>
+
+<h3>Was ist Ihnen wichtiger, das Geld oder die Freizeit?</h3>
+
+<p><em>What matters more to you, money or free time?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/7bf082ef8f39.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich brauche genug Geld für eine Wohnung, danach ist mir die Zeit wichtiger. In Deutschland gefällt mir die Idee vom Feierabend: Danach ruft der Chef nicht mehr an. Allerdings weiß ich, dass sich nicht jeder diese Frage leisten kann. Wer den Mindestlohn bekommt, muss oft Überstunden machen.</p>
+</div>
+
+<h3>Sollte man in Deutschland später in Rente gehen?</h3>
+
+<p><em>Should people in Germany retire later?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/ba209f6a6868.mp3"></audio></p>
+
+<div class="answer">
+    <p>Für einen Professor ist siebzig vielleicht kein Problem, für einen Dachdecker schon. Man kann nicht alle gleich behandeln. Tatsache ist, dass immer weniger Junge für immer mehr Alte bezahlen. Deshalb wäre ich für ein flexibles System, bei dem man freiwillig länger arbeiten kann und dafür mehr bekommt.</p>
+</div>
+
+</div>
+</body>
+</html>

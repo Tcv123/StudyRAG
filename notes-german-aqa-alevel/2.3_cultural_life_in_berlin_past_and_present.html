@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.3 — Cultural Life in Berlin, Past and Present</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Cultural Life in Berlin, Past and Present</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Berlin as a centre of culture, from the 1920s to today: theatre, music and museums, how history has changed the arts, and the variety of the people who live there.</p>
+
+<h2>1. Berlin through time</h2>
+
+<table>
+    <tr><th>Time</th><th>Culture</th></tr>
+    <tr><td><strong>1920s</strong></td><td>cabaret, jazz, film, over a hundred newspapers. Brecht, Kästner, Marlene Dietrich</td></tr>
+    <tr><td><strong>1933 to 1945</strong></td><td>books burnt on the Bebelplatz, Jewish and left-wing artists driven out or murdered</td></tr>
+    <tr><td><strong>1949 to 1989</strong></td><td>two halves compete. Brecht's <em>Berliner Ensemble</em> in the East, the <em>Philharmonie</em> and David Bowie in the West</td></tr>
+    <tr><td><strong>after 1989</strong></td><td>empty buildings turn into clubs, studios and galleries</td></tr>
+    <tr><td><strong>today</strong></td><td>world capital of techno, but rising rents and cuts</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Die Goldenen Zwanziger</strong> were golden only for some. In 1923 money lost all its value, and by 1932 about a third of workers had no job.
+</div>
+
+<h2>2. What the city offers</h2>
+
+<ul>
+    <li><strong>Theatre and opera:</strong> three opera houses, the <em>Berliner Ensemble</em>, the <em>Volksbühne</em>, many small stages</li>
+    <li><strong>Museums:</strong> the <em>Museumsinsel</em> has been on the UNESCO list since 1999. Its star is the bust of <strong>Nofretete</strong>. The <em>Pergamonmuseum</em> is being restored for many years.</li>
+    <li><strong>Film:</strong> the <em>Berlinale</em> every February, with the <em>Goldener Bär</em></li>
+    <li><strong>Music:</strong> the Berlin Philharmonic, and clubs such as the <em>Berghain</em></li>
+    <li><strong>Street art:</strong> the <em>East Side Gallery</em>, 1.3 km of the Wall</li>
+</ul>
+
+<p><strong>Techno</strong> was added to Germany's list of living heritage in March 2024.</p>
+
+<h2>3. A city of many cultures</h2>
+
+<ul>
+    <li>People from about <strong>170 countries</strong> live here. About a quarter have no German passport.</li>
+    <li><em>Gastarbeiter</em> from Turkey made <strong>Kreuzberg</strong> what it is.</li>
+    <li><em>Der Karneval der Kulturen</em> fills the streets at Whitsun.</li>
+    <li>Berlin has long been home to a large LGBT community. The <em>Christopher Street Day</em> parade draws hundreds of thousands.</li>
+</ul>
+
+<h2>4. Remembering</h2>
+
+<ul>
+    <li><em>das Denkmal für die ermordeten Juden Europas</em> (2005): 2,711 grey blocks</li>
+    <li><em>die Gedenkstätte Berliner Mauer</em> in the Bernauer Straße</li>
+    <li><em>Stolpersteine</em> with the names of victims</li>
+</ul>
+
+<h2>5. Culture under pressure</h2>
+
+<table>
+    <tr><th>Problem</th><th>Example</th></tr>
+    <tr><td>rents</td><td>artists lose their studios, long-time residents are pushed out (<em>Verdrängung</em>)</td></tr>
+    <tr><td>cuts</td><td>about 130 million euros less for culture in 2025</td></tr>
+    <tr><td>noise rules</td><td>clubs argue with new neighbours</td></tr>
+    <tr><td>the past in museums</td><td>where do objects from the colonial period belong?</td></tr>
+</table>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Berlin lebt von seinen Gegensätzen.</em></li>
+    <li><em>Nach dem Mauerfall entstanden überall neue Freiräume.</em></li>
+    <li><em>Wer an Kultur spart, spart an der Zukunft der Stadt.</em></li>
+    <li><em>Was früher als Lärm galt, ist heute Kulturerbe.</em></li>
+</ul>
+
+<div class="exam-tip">Be careful with <strong>besuchen</strong> and <strong>besichtigen</strong>: <em>Ich besuche meine Freundin</em> and <em>Ich besichtige den Reichstag</em>.</div>
+
+<h2>7. Key words</h2>
+
+<h3>The city</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Hauptstadt</strong></td><td>capital city</td></tr>
+    <tr><td><strong>der Stadtteil</strong></td><td>district</td></tr>
+    <tr><td><strong>die Großstadt</strong></td><td>big city</td></tr>
+    <tr><td><strong>der Einwohner</strong></td><td>inhabitant</td></tr>
+    <tr><td><strong>weltoffen</strong></td><td>open to the world</td></tr>
+    <tr><td><strong>der Kiez</strong></td><td>neighbourhood (Berlin word)</td></tr>
+</table>
+
+<h3>Stage and screen</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Theater</strong></td><td>theatre</td></tr>
+    <tr><td><strong>die Bühne</strong></td><td>stage</td></tr>
+    <tr><td><strong>das Theaterstück</strong></td><td>play</td></tr>
+    <tr><td><strong>die Oper</strong></td><td>opera</td></tr>
+    <tr><td><strong>das Filmfestival</strong></td><td>film festival</td></tr>
+    <tr><td><strong>die Aufführung</strong></td><td>performance</td></tr>
+</table>
+
+<h3>Museums and memory</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Museum</strong></td><td>museum</td></tr>
+    <tr><td><strong>die Museumsinsel</strong></td><td>Museum Island</td></tr>
+    <tr><td><strong>das Denkmal</strong></td><td>monument</td></tr>
+    <tr><td><strong>die Gedenkstätte</strong></td><td>place of remembrance</td></tr>
+    <tr><td><strong>besichtigen</strong></td><td>to visit (a sight)</td></tr>
+    <tr><td><strong>das Erbe</strong></td><td>heritage</td></tr>
+</table>
+
+<h3>Night life</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Nachtleben</strong></td><td>night life</td></tr>
+    <tr><td><strong>der Türsteher</strong></td><td>doorman, bouncer</td></tr>
+    <tr><td><strong>die Szene</strong></td><td>scene</td></tr>
+    <tr><td><strong>tanzen</strong></td><td>to dance</td></tr>
+    <tr><td><strong>der Veranstalter</strong></td><td>organiser</td></tr>
+    <tr><td><strong>der Lärmschutz</strong></td><td>noise protection</td></tr>
+</table>
+
+<h3>Diversity</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Vielfalt</strong></td><td>diversity</td></tr>
+    <tr><td><strong>multikulturell</strong></td><td>multicultural</td></tr>
+    <tr><td><strong>das Viertel</strong></td><td>quarter, district</td></tr>
+    <tr><td><strong>zugezogen</strong></td><td>newly moved in</td></tr>
+    <tr><td><strong>das Zusammenleben</strong></td><td>living side by side</td></tr>
+    <tr><td><strong>die Toleranz</strong></td><td>tolerance</td></tr>
+</table>
+
+<h3>Pressure</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Mieterhöhung</strong></td><td>rent increase</td></tr>
+    <tr><td><strong>verdrängen</strong></td><td>to push out</td></tr>
+    <tr><td><strong>die Kürzung</strong></td><td>cut (in funding)</td></tr>
+    <tr><td><strong>die Förderung</strong></td><td>funding, support</td></tr>
+    <tr><td><strong>schließen</strong></td><td>to close</td></tr>
+    <tr><td><strong>erschwinglich</strong></td><td>affordable</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/aa992946b195.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Berlin ist die Hauptstadt Deutschlands.</td><td>Berlin is the capital of Germany.</td></tr>
+    <tr><td>Die Stadt schläft nie.</td><td>The city never sleeps.</td></tr>
+    <tr><td>Es gibt für jeden etwas.</td><td>There is something for everyone.</td></tr>
+    <tr><td>Die Museen sind weltberühmt.</td><td>The museums are world-famous.</td></tr>
+    <tr><td>Viele junge Künstler leben in Berlin.</td><td>Many young artists live in Berlin.</td></tr>
+    <tr><td>Die Mieten sind stark gestiegen.</td><td>The rents have risen a lot.</td></tr>
+    <tr><td>Techno gehört zu Berlin.</td><td>Techno belongs to Berlin.</td></tr>
+    <tr><td>Die Clubs ziehen Touristen aus aller Welt an.</td><td>The clubs attract tourists from all over the world.</td></tr>
+    <tr><td>Menschen aus vielen Ländern leben zusammen.</td><td>People from many countries live together.</td></tr>
+    <tr><td>Man kann noch Reste der Mauer sehen.</td><td>Remains of the Wall can still be seen.</td></tr>
+    <tr><td>Das Theater bekommt Geld vom Staat.</td><td>The theatre receives money from the State.</td></tr>
+    <tr><td>Das Filmfestival findet im Februar statt.</td><td>The film festival takes place in February.</td></tr>
+    <tr><td>1933 wurden Bücher verbrannt.</td><td>Books were burnt in 1933.</td></tr>
+    <tr><td>In den Zwanzigerjahren war Berlin sehr modern.</td><td>In the twenties Berlin was very modern.</td></tr>
+    <tr><td>Einige Clubs mussten schließen.</td><td>Some clubs have had to close.</td></tr>
+    <tr><td>Wenn ich reich wäre, würde ich eine Wohnung in Berlin kaufen.</td><td>If I were rich, I would buy a flat in Berlin.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/941743659ecf.mp3"></audio></p>
+
+<div class="definition">
+    Die längste Galerie der Welt unter freiem Himmel hat keinen Eingang und kostet nichts. Kurz nach dem Mauerfall bemalten 118 Künstler aus 21 Ländern ein über einen Kilometer langes Stück Beton, das bis dahin nur Angst verbreitet hatte. Das bekannteste Bild zeigt zwei Politiker, die sich leidenschaftlich auf den Mund küssen. Millionen lassen sich davor fotografieren, ohne zu wissen, wer die beiden sind. Vielleicht ist das sogar ein gutes Zeichen.
+</div>
+
+<p><strong>In English:</strong> The longest open-air gallery in the world has no entrance and costs nothing. Shortly after the fall of the Wall, 118 artists from 21 countries painted a piece of concrete over a kilometre long which until then had spread nothing but fear. The best-known picture shows two politicians kissing each other passionately on the mouth. Millions have their photograph taken in front of it without knowing who the two are. Perhaps that is even a good sign.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Ist Berlin typisch deutsch?</h3>
+
+<p><em>Is Berlin typically German?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/c9cd0c7e8cd4.mp3"></audio></p>
+
+<div class="answer">
+    <p>Nein, viele Deutsche sagen sogar, Berlin sei ein eigenes Land. Die Stadt ist lauter, ärmer und internationaler als zum Beispiel München. Rund ein Viertel der Einwohner hat keinen deutschen Pass. Aber die deutsche Geschichte ist nirgends so sichtbar, vom Kaiserreich über die Nazizeit bis zur Mauer.</p>
+</div>
+
+<h3>Zerstört der Tourismus das echte Berlin?</h3>
+
+<p><em>Is tourism destroying the real Berlin?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/ea5834fb8c06.mp3"></audio></p>
+
+<div class="answer">
+    <p>Teilweise. In Vierteln wie Kreuzberg wurden Wohnungen an Touristen vermietet, und die Bewohner fanden nichts mehr. Deshalb hat Berlin strenge Regeln für Ferienwohnungen eingeführt. Andererseits leben Theater, Clubs und Museen von den Besuchern. Man braucht also einen Mittelweg.</p>
+</div>
+
+<h3>Soll Deutschland die Nofretete zurückgeben?</h3>
+
+<p><em>Should Germany give back Nefertiti?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/5381ffc1af0e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Das ist eine schwierige Frage. Berlin sagt, die Büste sei 1913 legal ausgeführt worden, aber Ägypten sieht das anders. Ich finde, dass man über faire Lösungen reden sollte, so wie bei den Benin-Bronzen, die an Nigeria zurückgegangen sind. Vielleicht könnte sie abwechselnd in Kairo und in Berlin stehen.</p>
+</div>
+
+<h3>Möchten Sie in Berlin leben?</h3>
+
+<p><em>Would you like to live in Berlin?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/d57d20af6cac.mp3"></audio></p>
+
+<div class="answer">
+    <p>Für ein paar Jahre schon, am liebsten als Student. Mich reizen die Theater und die Mischung der Kulturen, zum Beispiel beim Karneval der Kulturen. Allerdings ist es sehr schwer geworden, eine bezahlbare Wohnung zu finden. Außerdem sollen die Berliner nicht besonders höflich sein, aber das finde ich eher lustig.</p>
+</div>
+
+</div>
+</body>
+</html>

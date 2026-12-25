@@ -655,6 +655,16 @@ const EXAM_DATES = {
     { paper: 'Paper 1 — Listening, Reading and Translation', date: '2027-05-27', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Written Response to Works and Translation', date: '2027-06-08', time: 'PM', duration: '2h 40m' },
   ],
+  // AQA 7662, from the final summer 2027 timetable. The speaking test is held at school in April and May.
+  'German_AQA|alevel': [
+    { paper: 'Paper 1 — Listening, Reading and Writing', date: '2027-05-19', time: 'AM', duration: '2h 30m' },
+    { paper: 'Paper 2 — Writing', date: '2027-05-26', time: 'AM', duration: '2h' },
+  ],
+  // Edexcel 9GN0, from the final summer 2027 timetable. The speaking test is held at school in April and May.
+  'German_Edexcel|alevel': [
+    { paper: 'Paper 1 — Listening, Reading and Translation', date: '2027-05-19', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 — Written Response to Works and Translation', date: '2027-05-26', time: 'AM', duration: '2h 40m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

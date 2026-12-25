@@ -1,0 +1,1460 @@
+deck: German|AQA|alevel
+# AQA A-level German (7662).
+# Made by scripts/build-course.js from scripts/courses/german-aqa-alevel/.
+
+## 1.1
+die Ehe ~~ marriage
+heiraten ~~ to marry
+die Hochzeit ~~ wedding
+der Lebensgefährte ~~ (male) life partner
+zusammenleben ~~ to live together
+die Beziehung ~~ relationship
+die Scheidung ~~ divorce
+sich trennen ~~ to separate
+sich scheiden lassen ~~ to get divorced
+der Streit ~~ argument
+das Sorgerecht ~~ custody
+der Unterhalt ~~ maintenance payments
+die Kernfamilie ~~ nuclear family
+die Patchworkfamilie ~~ blended family
+alleinerziehend ~~ bringing up a child alone
+das Einzelkind ~~ only child
+die Großfamilie ~~ extended family
+gleichgeschlechtlich ~~ same-sex
+die Geburtenrate ~~ birth rate
+die Erziehung ~~ upbringing
+aufwachsen ~~ to grow up
+die Elternzeit ~~ parental leave
+das Kindergeld ~~ child benefit
+der Kitaplatz ~~ nursery place
+der Haushalt ~~ household, housework
+die Hausfrau ~~ housewife
+berufstätig ~~ working, in employment
+die Gleichberechtigung ~~ equal rights
+sich kümmern um ~~ to look after
+die Vereinbarkeit ~~ combining (family and work)
+die Generation ~~ generation
+der Zusammenhalt ~~ sticking together, closeness
+das Vertrauen ~~ trust
+die Pflege ~~ care (of the old or ill)
+das Altersheim ~~ old people's home
+der Generationenkonflikt ~~ conflict between generations
+Say in German: My parents are divorced. ~~ Meine Eltern sind geschieden.
+Say in German: Fewer people get married today. ~~ Heute heiraten weniger Menschen.
+Say in German: Many couples live together without getting married. ~~ Viele Paare leben zusammen, ohne zu heiraten.
+Say in German: She brings up her son alone. ~~ Sie erzieht ihren Sohn allein.
+Say in German: I get on well with my stepfather. ~~ Ich verstehe mich gut mit meinem Stiefvater.
+Say in German: Both parents work. ~~ Beide Eltern sind berufstätig.
+Say in German: The father stays at home with the baby. ~~ Der Vater bleibt mit dem Baby zu Hause.
+Say in German: There are not enough nursery places. ~~ Es gibt nicht genug Kitaplätze.
+Say in German: Grandparents often look after the children. ~~ Großeltern kümmern sich oft um die Kinder.
+
+## 1.2
+das Internet ~~ internet
+das soziale Netzwerk ~~ social network
+der Bildschirm ~~ screen
+die Bildschirmzeit ~~ screen time
+herunterladen ~~ to download
+hochladen ~~ to upload
+die Nachricht ~~ message, news item
+sich austauschen ~~ to exchange ideas
+in Kontakt bleiben ~~ to stay in touch
+der Beitrag ~~ post, contribution
+teilen ~~ to share
+erreichbar ~~ reachable, available
+das Cybermobbing ~~ cyberbullying
+der Betrug ~~ fraud
+süchtig ~~ addicted
+der Hass im Netz ~~ online hate
+die Falschmeldung ~~ fake news item
+gefährden ~~ to endanger
+der Datenschutz ~~ data protection
+die Daten ~~ data
+das Passwort ~~ password
+die Privatsphäre ~~ privacy
+speichern ~~ to save, to store
+löschen ~~ to delete
+die künstliche Intelligenz ~~ artificial intelligence
+die Digitalisierung ~~ move to digital
+das Gerät ~~ device
+bargeldlos ~~ cashless
+die Zeitersparnis ~~ time saving
+der Fortschritt ~~ progress
+das Verbot ~~ ban
+die Altersgrenze ~~ age limit
+der Jugendschutz ~~ protection of young people
+der Nutzer ~~ user
+die Meinungsfreiheit ~~ freedom of opinion
+verantwortlich ~~ responsible
+Say in German: I use my mobile every day. ~~ Ich benutze mein Handy jeden Tag.
+Say in German: Young people stay in touch through WhatsApp. ~~ Jugendliche bleiben über WhatsApp in Kontakt.
+Say in German: You should never give away your password. ~~ Man sollte sein Passwort nie weitergeben.
+Say in German: Many people are addicted to their smartphone. ~~ Viele Menschen sind nach ihrem Smartphone süchtig.
+Say in German: Cyberbullying is a serious problem. ~~ Cybermobbing ist ein ernstes Problem.
+Say in German: He spends four hours a day online. ~~ Er verbringt vier Stunden am Tag im Internet.
+Say in German: I have deleted the app. ~~ Ich habe die App gelöscht.
+Say in German: Data protection is important to Germans. ~~ Datenschutz ist den Deutschen wichtig.
+Say in German: Older people often need help. ~~ Ältere Menschen brauchen oft Hilfe.
+
+## 1.3
+die Mode ~~ fashion
+die Marke ~~ brand
+das Aussehen ~~ appearance
+sich anziehen ~~ to get dressed
+gebraucht ~~ second-hand
+die Wegwerfmode ~~ throwaway fashion
+das Schönheitsideal ~~ ideal of beauty
+das Selbstbewusstsein ~~ self-confidence
+der Gruppenzwang ~~ peer pressure
+dazugehören ~~ to belong
+sich unterscheiden ~~ to stand out, be different
+der Körper ~~ body
+die Band ~~ band
+der Texter ~~ songwriter, writer of lyrics
+der Schlager ~~ German pop hit
+das Konzert ~~ concert
+der Ohrwurm ~~ catchy tune
+der Rapper ~~ rapper
+die Serie ~~ series
+die Sendung ~~ programme
+der Zuschauer ~~ viewer
+das Privatfernsehen ~~ commercial TV
+der Rundfunkbeitrag ~~ broadcasting fee
+die Unterhaltung ~~ entertainment
+das Vorbild ~~ role model
+beeinflussen ~~ to influence
+die Werbung ~~ advertising
+der Fan ~~ fan
+nachahmen ~~ to imitate
+oberflächlich ~~ shallow
+die Jugendkultur ~~ youth culture
+die Subkultur ~~ subculture
+rebellieren ~~ to rebel
+der Zeitgeist ~~ spirit of the age
+sich ausdrücken ~~ to express yourself
+die Freizeit ~~ free time
+Say in German: Fashion is very important to many young people. ~~ Mode ist vielen Jugendlichen sehr wichtig.
+Say in German: I buy second-hand clothes. ~~ Ich kaufe gebrauchte Kleidung.
+Say in German: Brands are too expensive. ~~ Marken sind zu teuer.
+Say in German: You can express yourself through your clothes. ~~ Man kann sich durch seine Kleidung ausdrücken.
+Say in German: Many girls compare themselves with influencers. ~~ Viele Mädchen vergleichen sich mit Influencern.
+Say in German: I listen to German rap. ~~ Ich höre deutschen Rap.
+Say in German: Music helps me to relax. ~~ Musik hilft mir, mich zu entspannen.
+Say in German: The concert was sold out. ~~ Das Konzert war ausverkauft.
+Say in German: Young people watch less traditional television. ~~ Jugendliche sehen weniger klassisches Fernsehen.
+
+## 2.1
+das Fest ~~ festival, celebration
+feiern ~~ to celebrate
+der Feiertag ~~ public holiday
+der Brauch ~~ custom
+die Tradition ~~ tradition
+stattfinden ~~ to take place
+das Weihnachten ~~ Christmas
+der Heilige Abend ~~ Christmas Eve
+der Weihnachtsmarkt ~~ Christmas market
+der Adventskranz ~~ Advent wreath
+das Silvester ~~ New Year's Eve
+das Feuerwerk ~~ fireworks
+der Karneval ~~ carnival (Rhineland)
+der Umzug ~~ procession
+sich verkleiden ~~ to dress up
+die Maske ~~ mask
+der Rosenmontag ~~ Monday before Lent
+die Fastenzeit ~~ Lent
+das Volksfest ~~ public festival, fair
+die Tracht ~~ traditional costume
+das Bierzelt ~~ beer tent
+der Maibaum ~~ maypole
+die Ernte ~~ harvest
+das Erntedankfest ~~ harvest festival
+die Kirche ~~ church
+der Glaube ~~ faith
+das Ostern ~~ Easter
+die Gemeinschaft ~~ community
+der Zusammenhalt ~~ togetherness
+die Herkunft ~~ origin
+die Besucherzahl ~~ number of visitors
+der Kommerz ~~ commercialism
+die Einnahmen ~~ takings, income
+die Sicherheit ~~ safety, security
+überfüllt ~~ overcrowded
+bewahren ~~ to preserve
+Say in German: Traditions bring people together. ~~ Traditionen bringen Menschen zusammen.
+Say in German: The Oktoberfest takes place in Munich. ~~ Das Oktoberfest findet in München statt.
+Say in German: Millions of tourists come every year. ~~ Jedes Jahr kommen Millionen von Touristen.
+Say in German: People dress up at carnival. ~~ An Karneval verkleidet man sich.
+Say in German: The procession starts at ten o'clock. ~~ Der Umzug beginnt um zehn Uhr.
+Say in German: Presents are given on Christmas Eve. ~~ Geschenke gibt es am Heiligen Abend.
+Say in German: The first Christmas markets are very old. ~~ Die ersten Weihnachtsmärkte sind sehr alt.
+Say in German: Christmas has become too commercial. ~~ Weihnachten ist zu kommerziell geworden.
+Say in German: Many customs have a religious origin. ~~ Viele Bräuche haben einen religiösen Ursprung.
+
+## 2.2
+die Kunst ~~ art
+das Gemälde ~~ painting
+der Künstler ~~ artist
+die Ausstellung ~~ exhibition
+die Bildhauerei ~~ sculpture (as an art)
+das Werk ~~ work (of art)
+das Gebäude ~~ building
+die Architektur ~~ architecture
+der Baustil ~~ architectural style
+das Wahrzeichen ~~ landmark
+die Fassade ~~ façade
+der Entwurf ~~ design, draft
+der Expressionismus ~~ Expressionism
+die Moderne ~~ modernism
+die Strömung ~~ movement, trend
+schlicht ~~ plain, simple
+die Farbe ~~ colour
+die Form ~~ form, shape
+die Straßenkunst ~~ street art
+sprühen ~~ to spray
+öffentlich ~~ public
+der Alltag ~~ everyday life
+schmücken ~~ to decorate
+gestalten ~~ to design, to shape
+der Steuerzahler ~~ taxpayer
+die Baukosten ~~ building costs
+der Denkmalschutz ~~ protection of historic buildings
+wiederaufbauen ~~ to rebuild
+zerstören ~~ to destroy
+das Mahnmal ~~ memorial (as a warning)
+provozieren ~~ to provoke
+beeindruckend ~~ impressive
+umstritten ~~ controversial
+der Geschmack ~~ taste
+berühren ~~ to touch, to move
+die Begeisterung ~~ enthusiasm
+Say in German: Art makes life more beautiful. ~~ Kunst macht das Leben schöner.
+Say in German: This building is a landmark of the city. ~~ Dieses Gebäude ist ein Wahrzeichen der Stadt.
+Say in German: The Bauhaus was founded in 1919. ~~ Das Bauhaus wurde 1919 gegründet.
+Say in German: The style is simple and modern. ~~ Der Stil ist schlicht und modern.
+Say in German: Many works were destroyed. ~~ Viele Werke wurden zerstört.
+Say in German: The exhibition is worth a visit. ~~ Die Ausstellung ist einen Besuch wert.
+Say in German: Modern art is often controversial. ~~ Moderne Kunst ist oft umstritten.
+Say in German: The concert hall was much too expensive. ~~ Das Konzerthaus war viel zu teuer.
+Say in German: I prefer old buildings. ~~ Ich mag alte Gebäude lieber.
+
+## 2.3
+die Hauptstadt ~~ capital city
+der Stadtteil ~~ district
+die Großstadt ~~ big city
+der Einwohner ~~ inhabitant
+weltoffen ~~ open to the world
+der Kiez ~~ neighbourhood (Berlin word)
+das Theater ~~ theatre
+die Bühne ~~ stage
+das Theaterstück ~~ play
+die Oper ~~ opera
+das Filmfestival ~~ film festival
+die Aufführung ~~ performance
+das Museum ~~ museum
+die Museumsinsel ~~ Museum Island
+das Denkmal ~~ monument
+die Gedenkstätte ~~ place of remembrance
+besichtigen ~~ to visit (a sight)
+das Erbe ~~ heritage
+das Nachtleben ~~ night life
+der Türsteher ~~ doorman, bouncer
+die Szene ~~ scene
+tanzen ~~ to dance
+der Veranstalter ~~ organiser
+der Lärmschutz ~~ noise protection
+die Vielfalt ~~ diversity
+multikulturell ~~ multicultural
+das Viertel ~~ quarter, district
+zugezogen ~~ newly moved in
+das Zusammenleben ~~ living side by side
+die Toleranz ~~ tolerance
+die Mieterhöhung ~~ rent increase
+verdrängen ~~ to push out
+die Kürzung ~~ cut (in funding)
+die Förderung ~~ funding, support
+schließen ~~ to close
+erschwinglich ~~ affordable
+Say in German: Berlin is the capital of Germany. ~~ Berlin ist die Hauptstadt Deutschlands.
+Say in German: The city never sleeps. ~~ Die Stadt schläft nie.
+Say in German: There is something for everyone. ~~ Es gibt für jeden etwas.
+Say in German: The museums are world-famous. ~~ Die Museen sind weltberühmt.
+Say in German: Many young artists live in Berlin. ~~ Viele junge Künstler leben in Berlin.
+Say in German: The rents have risen a lot. ~~ Die Mieten sind stark gestiegen.
+Say in German: Techno belongs to Berlin. ~~ Techno gehört zu Berlin.
+Say in German: The clubs attract tourists from all over the world. ~~ Die Clubs ziehen Touristen aus aller Welt an.
+Say in German: People from many countries live together. ~~ Menschen aus vielen Ländern leben zusammen.
+
+## 3.1
+der Einwanderer ~~ immigrant
+der Gastarbeiter ~~ guest worker
+der Flüchtling ~~ refugee
+der Asylbewerber ~~ asylum seeker
+der Aussiedler ~~ ethnic German resettler
+die Fachkraft ~~ skilled worker
+der Krieg ~~ war
+die Verfolgung ~~ persecution
+die Armut ~~ poverty
+fliehen ~~ to flee
+die Sicherheit ~~ safety, security
+auswandern ~~ to emigrate
+der Arbeitskräftemangel ~~ labour shortage
+die Bereicherung ~~ enrichment
+beitragen zu ~~ to contribute to
+die Pflege ~~ care (of the sick or elderly)
+die Vielfalt ~~ diversity
+der Aufschwung ~~ (economic) upturn
+die Unterkunft ~~ accommodation
+überfordert ~~ overwhelmed
+der Wohnraum ~~ living space
+die Behörde ~~ authority, public office
+die Wartezeit ~~ waiting time
+die Kosten ~~ costs
+das Grundgesetz ~~ German constitution
+das Asylrecht ~~ right of asylum
+der Antrag ~~ application
+ablehnen ~~ to reject, to refuse
+die Abschiebung ~~ deportation
+die Aufenthaltserlaubnis ~~ residence permit
+die Grenze ~~ border
+die Grenzkontrolle ~~ border check
+der Anwerbestopp ~~ end of recruitment
+die Rückkehr ~~ return
+aufnehmen ~~ to take in, to accept
+die Heimat ~~ home, homeland
+Say in German: Many people flee from war. ~~ Viele Menschen fliehen vor dem Krieg.
+Say in German: The guest workers came in the sixties. ~~ Die Gastarbeiter kamen in den Sechzigerjahren.
+Say in German: They were supposed to stay for only a few years. ~~ Sie sollten nur ein paar Jahre bleiben.
+Say in German: Many brought their families over. ~~ Viele holten ihre Familien nach.
+Say in German: Germany needs skilled workers. ~~ Deutschland braucht Fachkräfte.
+Say in German: The population is getting older. ~~ Die Bevölkerung wird älter.
+Say in German: Immigrants pay taxes. ~~ Einwanderer zahlen Steuern.
+Say in German: They hope for a better life. ~~ Sie hoffen auf ein besseres Leben.
+Say in German: His application was accepted. ~~ Sein Antrag wurde angenommen.
+
+## 3.2
+sich integrieren ~~ to integrate
+teilnehmen an ~~ to take part in
+die Teilhabe ~~ participation
+dazugehören ~~ to belong
+sich einleben ~~ to settle in
+der Nachbar ~~ neighbour
+der Integrationskurs ~~ integration course
+der Sprachkurs ~~ language course
+die Muttersprache ~~ mother tongue
+zweisprachig ~~ bilingual
+beherrschen ~~ to master
+die Förderung ~~ support, assistance
+die Anerkennung ~~ recognition
+die Qualifikation ~~ qualification
+der Ausbildungsplatz ~~ apprenticeship place
+selbstständig ~~ self-employed, independent
+arbeitslos ~~ unemployed
+die Arbeitserlaubnis ~~ work permit
+die Staatsangehörigkeit ~~ nationality
+die Einbürgerung ~~ naturalisation
+der Einbürgerungstest ~~ citizenship test
+doppelt ~~ double, dual
+das Wahlrecht ~~ right to vote
+der Pass ~~ passport
+das Hindernis ~~ obstacle
+die Parallelgesellschaft ~~ parallel society
+das Vorurteil ~~ prejudice
+sich ausgeschlossen fühlen ~~ to feel excluded
+das Heimweh ~~ homesickness
+der Kulturschock ~~ culture shock
+das Kopftuch ~~ headscarf
+die Gleichberechtigung ~~ equal rights
+sich anpassen ~~ to adapt
+respektieren ~~ to respect
+die Identität ~~ identity
+gelingen ~~ to succeed
+Say in German: Language is the key to integration. ~~ Die Sprache ist der Schlüssel zur Integration.
+Say in German: She is taking part in an integration course. ~~ Sie nimmt an einem Integrationskurs teil.
+Say in German: He has German nationality. ~~ Er hat die deutsche Staatsangehörigkeit.
+Say in German: Many immigrants find work quickly. ~~ Viele Einwanderer finden schnell Arbeit.
+Say in German: Her qualification was not recognised. ~~ Ihr Abschluss wurde nicht anerkannt.
+Say in German: Clubs help people to make friends. ~~ Vereine helfen den Menschen, Freunde zu finden.
+Say in German: Both sides have to make an effort. ~~ Beide Seiten müssen sich Mühe geben.
+Say in German: She feels at home here. ~~ Sie fühlt sich hier zu Hause.
+Say in German: He grew up bilingual. ~~ Er ist zweisprachig aufgewachsen.
+
+## 3.3
+der Rassismus ~~ racism
+die Fremdenfeindlichkeit ~~ hostility to foreigners
+der Antisemitismus ~~ anti-Semitism
+der Hass ~~ hatred
+das Vorurteil ~~ prejudice
+rechtsextrem ~~ extreme right-wing
+beleidigen ~~ to insult
+die Hautfarbe ~~ skin colour
+diskriminieren ~~ to discriminate against
+ausgrenzen ~~ to exclude
+die Herkunft ~~ origin
+benachteiligt ~~ disadvantaged
+die Straftat ~~ criminal offence
+der Anschlag ~~ attack
+der Täter ~~ perpetrator
+das Opfer ~~ victim
+ermorden ~~ to murder
+die Gewalt ~~ violence
+die Judenverfolgung ~~ persecution of the Jews
+der Nationalsozialismus ~~ National Socialism
+das Konzentrationslager ~~ concentration camp
+die Vergangenheit ~~ past
+die Schuld ~~ guilt
+die Erinnerung ~~ memory, remembrance
+bekämpfen ~~ to fight against
+der Mut ~~ courage
+die Demonstration ~~ demonstration
+sich wehren ~~ to defend oneself
+die Aufklärung ~~ education, raising awareness
+sich einmischen ~~ to step in, to get involved
+das Gesetz ~~ law
+die Menschenwürde ~~ human dignity
+verbieten ~~ to forbid, to ban
+bestrafen ~~ to punish
+die Polizei ~~ police
+die Beratungsstelle ~~ advice centre
+Say in German: Racism is a problem for the whole of society. ~~ Rassismus ist ein Problem der ganzen Gesellschaft.
+Say in German: Nobody is born a racist. ~~ Niemand wird als Rassist geboren.
+Say in German: The number of attacks has increased. ~~ Die Zahl der Angriffe hat zugenommen.
+Say in German: Many victims do not go to the police. ~~ Viele Opfer gehen nicht zur Polizei.
+Say in German: We must learn from the past. ~~ Wir müssen aus der Vergangenheit lernen.
+Say in German: Human dignity is inviolable. ~~ Die Würde des Menschen ist unantastbar.
+Say in German: He was turned away because of his name. ~~ Er wurde wegen seines Namens abgewiesen.
+Say in German: Prejudices often arise from fear. ~~ Vorurteile entstehen oft aus Angst.
+Say in German: We should not remain silent. ~~ Wir sollten nicht schweigen.
+
+## 4.1
+die Europäische Union ~~ European Union
+der Mitgliedstaat ~~ member state
+der Vertrag ~~ treaty
+beitreten ~~ to join
+der Beitritt ~~ accession, joining
+die Erweiterung ~~ enlargement
+das Europäische Parlament ~~ European Parliament
+der Abgeordnete ~~ member of parliament
+die Kommission ~~ Commission
+die Präsidentin ~~ (female) president
+abstimmen über ~~ to vote on
+die Entscheidung ~~ decision
+der Haushalt ~~ budget
+der Beitrag ~~ contribution
+der Nettozahler ~~ net contributor
+der Binnenmarkt ~~ single market
+die Währung ~~ currency
+der Export ~~ export
+der Frieden ~~ peace
+die Reisefreiheit ~~ freedom to travel
+der Austausch ~~ exchange
+die Zusammenarbeit ~~ cooperation
+die Sicherheit ~~ security
+der Wohlstand ~~ prosperity
+die Bürokratie ~~ bureaucracy
+die Vorschrift ~~ regulation
+sich einigen auf ~~ to agree on
+umständlich ~~ long-winded, awkward
+die Verschuldung ~~ debt
+der Austritt ~~ withdrawal, leaving
+die Aussöhnung ~~ reconciliation
+der Erbfeind ~~ traditional enemy
+die Partnerschaft ~~ partnership
+der Nachbarstaat ~~ neighbouring state
+gemeinsam ~~ shared, together
+die Verantwortung ~~ responsibility
+Say in German: Germany is a founder member of the EU. ~~ Deutschland ist Gründungsmitglied der EU.
+Say in German: The EU has 27 member states. ~~ Die EU hat 27 Mitgliedstaaten.
+Say in German: Germany pays the largest contribution. ~~ Deutschland zahlt den größten Beitrag.
+Say in German: We can travel without border checks. ~~ Wir können ohne Grenzkontrollen reisen.
+Say in German: The EU has secured peace. ~~ Die EU hat den Frieden gesichert.
+Say in German: Students can study abroad. ~~ Studenten können im Ausland studieren.
+Say in German: Many people complain about the bureaucracy. ~~ Viele Menschen beschweren sich über die Bürokratie.
+Say in German: Austria joined the EU in 1995. ~~ Österreich ist 1995 der EU beigetreten.
+Say in German: The euro makes trade easier. ~~ Der Euro erleichtert den Handel.
+
+## 4.2
+die Wahl ~~ election, choice
+wählen gehen ~~ to go and vote
+das Wahlalter ~~ voting age
+die Wahlbeteiligung ~~ turnout
+der Wähler ~~ voter
+die Stimme ~~ vote, voice
+die Partei ~~ political party
+der Bundestag ~~ German federal parliament
+der Bundeskanzler ~~ federal chancellor
+die Regierung ~~ government
+die Opposition ~~ opposition
+das Bundesland ~~ federal state
+sich engagieren für ~~ to be committed to
+das Ehrenamt ~~ voluntary work
+der Freiwillige ~~ volunteer
+die Bewegung ~~ movement
+sich einsetzen für ~~ to stand up for
+mitbestimmen ~~ to have a say
+streiken ~~ to strike
+die Demonstration ~~ demonstration
+die Forderung ~~ demand
+fordern ~~ to demand
+der Klimaschutz ~~ climate protection
+die Unterschrift ~~ signature
+die Werte ~~ values
+die Gerechtigkeit ~~ justice
+die Freiheit ~~ freedom
+die Meinungsfreiheit ~~ freedom of opinion
+das Vertrauen ~~ trust
+das Ziel ~~ aim, goal
+die Sorge ~~ worry
+die Zukunft ~~ future
+die Wehrpflicht ~~ compulsory military service
+die Rente ~~ pension
+enttäuscht ~~ disappointed
+die Gleichgültigkeit ~~ indifference
+Say in German: Young people want to have a say. ~~ Junge Leute wollen mitbestimmen.
+Say in German: In Austria you can vote at sixteen. ~~ In Österreich kann man mit sechzehn wählen.
+Say in German: Many are worried about the future. ~~ Viele machen sich Sorgen um die Zukunft.
+Say in German: She is committed to the environment. ~~ Sie engagiert sich für die Umwelt.
+Say in German: The turnout was very high. ~~ Die Wahlbeteiligung war sehr hoch.
+Say in German: He does voluntary work in a hospital. ~~ Er arbeitet ehrenamtlich in einem Krankenhaus.
+Say in German: Politicians should listen to young people. ~~ Politiker sollten jungen Leuten zuhören.
+Say in German: Thousands of pupils went on strike. ~~ Tausende Schüler streikten.
+Say in German: Democracy needs every vote. ~~ Die Demokratie braucht jede Stimme.
+
+## 4.3
+die Wiedervereinigung ~~ reunification
+die Wende ~~ the changes of 1989 and 1990 in the GDR
+der Mauerfall ~~ fall of the Wall
+die Einheit ~~ unity
+die neuen Bundesländer ~~ the new federal states (former GDR)
+friedlich ~~ peaceful
+die Treuhand ~~ agency that sold off East German firms
+die Währungsunion ~~ currency union
+der Betrieb ~~ firm, factory
+die Massenarbeitslosigkeit ~~ mass unemployment
+die Abwanderung ~~ migration away
+der Solidaritätszuschlag ~~ tax for rebuilding the East
+der Lohn ~~ wage
+das Vermögen ~~ wealth, assets
+der Unterschied ~~ difference
+das Gefälle ~~ gap, imbalance
+gleichwertig ~~ of equal value
+die Führungsposition ~~ leading position
+die Ostalgie ~~ nostalgia for the GDR
+die Enttäuschung ~~ disappointment
+der Stolz ~~ pride
+sich benachteiligt fühlen ~~ to feel disadvantaged
+die Lebensleistung ~~ what someone has achieved in life
+die Anerkennung ~~ recognition
+der Ossi ~~ person from the East (colloquial)
+der Wessi ~~ person from the West (colloquial)
+das Klischee ~~ cliché
+arrogant ~~ arrogant
+die Mauer in den Köpfen ~~ the wall in people's heads
+zusammenwachsen ~~ to grow together
+sanieren ~~ to renovate
+der Aufschwung ~~ upturn
+das Fördergeld ~~ subsidy
+die Ansiedlung ~~ setting up (of a company)
+zurückkehren ~~ to return
+der Fortschritt ~~ progress
+Say in German: The Wall fell on 9 November 1989. ~~ Die Mauer fiel am 9. November 1989.
+Say in German: Germany has been reunified since 1990. ~~ Deutschland ist seit 1990 wiedervereinigt.
+Say in German: Many people lost their jobs. ~~ Viele Menschen verloren ihre Arbeit.
+Say in German: Many young people moved to the West. ~~ Viele junge Leute zogen in den Westen.
+Say in German: Wages in the East are lower. ~~ Die Löhne im Osten sind niedriger.
+Say in German: The towns have been renovated. ~~ Die Städte wurden saniert.
+Say in German: Many East Germans feel disadvantaged. ~~ Viele Ostdeutsche fühlen sich benachteiligt.
+Say in German: Reunification was very expensive. ~~ Die Wiedervereinigung war sehr teuer.
+Say in German: The revolution was peaceful. ~~ Die Revolution war friedlich.
+
+## T.1
+die Ehre ~~ honour
+der Ruf ~~ reputation
+die Verleumdung ~~ slander
+die Schlagzeile ~~ headline
+die Vernehmung ~~ questioning
+der Verdacht ~~ suspicion
+verdächtigen ~~ to suspect
+die Hausdurchsuchung ~~ house search
+die Menschenwürde ~~ human dignity
+die Pressefreiheit ~~ freedom of the press
+verzerren ~~ to distort
+die Hetze ~~ smear campaign
+der Erzähler ~~ narrator
+die Erzählung ~~ story, tale
+gestehen ~~ to confess
+die Rufschädigung ~~ damage to someone's reputation
+Who wrote Die verlorene Ehre der Katharina Blum? ~~ Heinrich Böll.
+What is Katharina's job? ~~ She is a housekeeper.
+Who does Katharina work for? ~~ The Blornas, a pair of professionals.
+Where does Katharina meet Ludwig Götten? ~~ At a carnival party.
+Who gives the party where Katharina meets Ludwig? ~~ Else Woltersheim.
+Who is Werner Tötges? ~~ A reporter for the ZEITUNG.
+What does Katharina do to Tötges? ~~ She shoots him.
+Who leads the police questioning? ~~ Inspector Beizmenne.
+What is the ZEITUNG? ~~ A sensational tabloid newspaper.
+Which real newspaper does the ZEITUNG recall? ~~ BILD.
+What nickname do Katharina's friends give her because she avoids men? ~~ The nun.
+Where does Ludwig hide after leaving the flat? ~~ In Sträubleder's country house.
+Who gave Katharina the key to the country house? ~~ Alois Sträubleder.
+What happens to Katharina's mother? ~~ She dies in hospital.
+Who was Wilhelm Brettloh? ~~ Katharina's former husband.
+How long does the main action last? ~~ A few days.
+What time of year is it when the story takes place? ~~ Carnival.
+Which prize did Böll win in 1972? ~~ The Nobel Prize in Literature.
+Who directed the film of 1975? ~~ Volker Schlöndorff and Margarethe von Trotta.
+Why do the police search Katharina's flat? ~~ They think that Götten is hiding there.
+How does Götten escape from the building? ~~ Katharina shows him a way through the heating ducts.
+How does Tötges get in to see Katharina's mother? ~~ He says that he is dressed up as a painter.
+What does the ZEITUNG do with the statements it collects? ~~ It twists them so that they mean the opposite.
+How does the ZEITUNG change Blorna's words “clever and cool”? ~~ It turns them into “ice-cold and calculating”.
+Why does Katharina argue with the police about one word in her statement? ~~ She wants “pushy” and not “affectionate” for men's advances.
+What had the police been doing before the party? ~~ Watching Götten and his contacts.
+What do we find out about Götten's real crime? ~~ He deserted from the army and took money.
+Why does Sträubleder contact the Blornas? ~~ He is afraid of a scandal about himself.
+How do strangers react to the articles? ~~ They send hate mail and make obscene calls.
+
+## T.2
+die Gerechtigkeit ~~ justice
+die Rache ~~ revenge
+die Milliarde ~~ billion
+der Wohlstand ~~ prosperity
+die Schuld ~~ guilt, debt
+bestechen ~~ to bribe
+käuflich ~~ that can be bought, corrupt
+der Scheck ~~ cheque
+der Sarg ~~ coffin
+der Zeuge ~~ witness
+die Versuchung ~~ temptation
+das Gewissen ~~ conscience
+auf Kredit kaufen ~~ to buy on credit
+die Heuchelei ~~ hypocrisy
+die Bühnenanweisung ~~ stage direction
+das Opfer ~~ victim, sacrifice
+Who wrote Der Besuch der alten Dame? ~~ Friedrich Dürrenmatt.
+What does Dürrenmatt call the play? ~~ A tragic comedy.
+How many acts does the play have? ~~ Three.
+What is the town called? ~~ Güllen.
+What state is the town in at the start? ~~ Poor and run down.
+Who is the old lady? ~~ Claire Zachanassian.
+What was Claire's name when she was young? ~~ Kläri Wäscher.
+Who was Claire's great love in her youth? ~~ Alfred Ill.
+What is Alfred Ill's job? ~~ He is a shopkeeper.
+How much money does Claire offer? ~~ A billion.
+What does Claire demand in return for the money? ~~ Ill's death.
+What does Claire bring with her to the town? ~~ A coffin.
+Which animal does Claire bring with her? ~~ A black panther.
+Which item in a new colour do the townspeople buy? ~~ Yellow shoes.
+Who are Koby and Loby? ~~ Two blind men in Claire's service.
+Where does Ill try to leave the town? ~~ At the railway station.
+What does the doctor say that Ill died of? ~~ A heart attack.
+What does Claire hand to the mayor at the end? ~~ The cheque.
+Where does Claire take Ill's body? ~~ To Capri.
+Why did Claire have to leave the town as a young woman? ~~ She was pregnant and had been shamed in court.
+What did Ill do in the court case of 1910? ~~ He bribed two witnesses to lie about Claire.
+Why did Ill marry Mathilde? ~~ Her family owned a shop.
+What happened to Claire's child? ~~ It died after a year.
+How did Claire become rich? ~~ By marrying an oil millionaire.
+Who was Claire's butler in earlier life? ~~ The judge in her case.
+How does the mayor react to the offer at first? ~~ He refuses it in the name of humanity.
+How does Ill notice that his life is in danger? ~~ Everyone is buying on credit.
+Why is the hunt for the panther a threat to Ill? ~~ Claire used to call him her black panther.
+What does Ill do when the train arrives? ~~ He can't get on and breaks down.
+
+## T.3
+das Vorurteil ~~ prejudice
+der Außenseiter ~~ outsider
+das Bildnis ~~ image, likeness
+die Feigheit ~~ cowardice
+der Feigling ~~ coward
+der Pfahl ~~ stake, post
+weißeln ~~ to whitewash
+die Zeugenschranke ~~ witness stand
+die Judenschau ~~ inspection to find Jews
+der Pflegesohn ~~ foster son
+der Mitläufer ~~ person who goes along with others
+der Sündenbock ~~ scapegoat
+der Antisemitismus ~~ antisemitism
+die Identität ~~ identity
+der Verrat ~~ betrayal
+ausgrenzen ~~ to exclude
+Who wrote Andorra? ~~ Max Frisch.
+What nationality was the author? ~~ Swiss.
+How many scenes does the play have? ~~ Twelve.
+Who is the main character? ~~ Andri.
+What do the people of Andorra believe about Andri? ~~ That he is a Jew.
+Who is Andri in love with? ~~ Barblin.
+What is Barblin doing at the start of the play? ~~ Whitewashing her father's house.
+What is Can's profession? ~~ He is a teacher.
+Which trade does Andri want to learn? ~~ Carpentry.
+Who is Andri's real mother? ~~ The Senora.
+Who is Andri's real father? ~~ The teacher.
+What are the enemies across the border called? ~~ The Blacks.
+Which soldier pursues Barblin? ~~ Peider.
+What did Andri make for his apprenticeship? ~~ A chair.
+How does the Senora die? ~~ A stone is thrown at her.
+What happens to Andri at the end? ~~ He is taken away and killed.
+What does the teacher do at the end? ~~ He hangs himself.
+Where do the citizens speak between the scenes? ~~ At the witness stand.
+What happens to Barblin's hair? ~~ It is shaved off.
+Why did the teacher say that Andri was a Jewish child he had saved? ~~ He was too cowardly to admit to a son from over there.
+Why does the teacher refuse to let Andri marry Barblin? ~~ They are half brother and sister.
+How does Andri explain the teacher's refusal to himself? ~~ He thinks that it is because he is a Jew.
+What happens with the chair in the workshop? ~~ Fedri's bad chair is taken to be Andri's.
+Where does the carpenter think that Andri belongs? ~~ In the sales department.
+What do we learn about the doctor? ~~ He blames the Jews for his own failed career.
+What advice does the priest give Andri? ~~ To accept that he is different.
+What does the priest later say about his guilt? ~~ He had made an image of Andri.
+What do the other citizens say at the witness stand? ~~ They are not to blame.
+Who does the innkeeper accuse of throwing the stone? ~~ Andri.
+
+## T.4
+die Verwandlung ~~ transformation
+das Ungeziefer ~~ vermin
+der Panzer ~~ shell, armour
+der Käfer ~~ beetle
+der Reisende ~~ travelling salesman
+der Prokurist ~~ chief clerk
+die Entfremdung ~~ alienation
+die Schulden (pl.) ~~ debts
+der Zimmerherr ~~ lodger
+die Bedienerin ~~ charwoman
+das Mitleid ~~ pity
+der Ekel ~~ disgust
+sich ekeln vor ~~ to be disgusted by
+die Einsamkeit ~~ loneliness
+das Pflichtgefühl ~~ sense of duty
+die Erzählperspektive ~~ narrative point of view
+Who wrote Die Verwandlung? ~~ Franz Kafka.
+What does Gregor Samsa find out when he wakes up? ~~ He has turned into an insect-like creature.
+What is Gregor's job? ~~ He is a travelling salesman.
+What is Gregor's sister called? ~~ Grete.
+Which instrument does Gregor's sister play? ~~ The violin.
+Who comes to the flat when Gregor doesn't turn up for work? ~~ The chief clerk.
+How many parts does the story have? ~~ Three.
+Who throws apples at Gregor? ~~ His father.
+Who looks after Gregor at first? ~~ His sister.
+Where does Gregor like to hide when his sister comes in? ~~ Under the sofa.
+What hangs on the wall of Gregor's room? ~~ A picture of a lady in furs.
+How many lodgers does the family take in? ~~ Three.
+Why does Gregor work so hard? ~~ To pay back his parents' debt.
+What does Gregor's father do for work later in the story? ~~ He is a bank messenger.
+Who finds Gregor's dead body? ~~ The charwoman.
+How does the family travel into the countryside at the end? ~~ By tram.
+What happens to Gregor's voice? ~~ It becomes a squeaking that nobody understands.
+What new activity gives Gregor pleasure? ~~ Crawling on the walls and ceiling.
+What does Gregor worry about first after his change? ~~ Missing his train and getting to work late.
+What does the chief clerk hint at outside the door? ~~ Gregor may have taken money from the firm.
+What is the reaction of the chief clerk when he sees Gregor? ~~ He backs away and flees down the stairs.
+How does the father drive Gregor back into his room for the first time? ~~ With a stick and a newspaper.
+How does Gregor's taste in food change? ~~ He prefers rotten food to fresh food.
+What does Gregor learn about the family's money? ~~ A small sum has been saved from before.
+What had Gregor planned to do for his sister? ~~ Send her to study at the conservatoire.
+Why do Grete and her mother take the furniture out? ~~ To give Gregor more room to crawl.
+Why does the mother want to leave the furniture in the room? ~~ It would show that they still hope for his return.
+Which object does Gregor protect with his body? ~~ The picture of the lady.
+What are the consequences of the apple in Gregor's back? ~~ He is badly injured and can hardly move.
+
+## T.5
+der Vorleser ~~ person who reads aloud
+vorlesen ~~ to read aloud
+die Analphabetin ~~ illiterate woman
+die Scham ~~ shame
+sich schämen für ~~ to be ashamed of
+die Schuld ~~ guilt
+die Angeklagte ~~ defendant (f)
+der Prozess ~~ trial
+das Urteil ~~ verdict, judgement
+die Aufseherin ~~ female guard
+die Vergangenheitsbewältigung ~~ coming to terms with the past
+verurteilen ~~ to condemn, sentence
+der Täter ~~ perpetrator
+die Überlebende ~~ survivor (f)
+der Selbstmord ~~ suicide
+verdrängen ~~ to repress, push away
+Who wrote Der Vorleser? ~~ Bernhard Schlink.
+What is the author's other profession? ~~ He is a lawyer and judge.
+Who tells the story? ~~ Michael Berg.
+How old is Michael when he first meets Hanna? ~~ 15.
+How old is Hanna when they first meet? ~~ 36.
+Which illness does Michael have at the start? ~~ Jaundice.
+What is Hanna's job when Michael meets her? ~~ She is a tram conductor.
+What does Hanna ask Michael to do for her? ~~ Read aloud.
+Which secret does Hanna hide? ~~ She can't read or write.
+Where does Michael see Hanna again years later? ~~ In a courtroom.
+What is Michael studying when he sees Hanna again? ~~ Law.
+What had Hanna been during the war? ~~ A guard in a camp.
+What sentence does Hanna receive? ~~ Life in prison.
+What does Michael send Hanna in prison? ~~ Cassettes with recorded books.
+What does Hanna learn in prison? ~~ To read and write.
+How does Hanna die? ~~ She takes her own life.
+How many parts does the novel have? ~~ Three.
+What is Michael's father? ~~ A professor of philosophy.
+Which actress won an Oscar for playing Hanna in the film? ~~ Kate Winslet.
+Why does Hanna lose her temper on the cycling trip? ~~ She has found a note that she can't read.
+Why does Hanna suddenly leave the town? ~~ She was offered a job that would reveal her secret.
+What did Hanna do at Siemens before joining the SS? ~~ She turned down a promotion.
+What is the main charge about the church? ~~ The guards left the women locked in while it burned.
+Who gives evidence about the fire at the trial? ~~ A mother and daughter who survived.
+What do the other defendants do with regard to Hanna? ~~ They blame her for the written report.
+Why does Hanna say that she wrote the report? ~~ She would have had to give a sample of her handwriting.
+What question does Hanna ask the judge? ~~ What would you have done?.
+What did Hanna have young prisoners do in the camp? ~~ Read to her in the evening.
+How does Michael work out Hanna's secret? ~~ He puts together several memories on a walk.
+
+## F.1
+die Wende ~~ the changes of 1989–90
+die Wiedervereinigung ~~ reunification
+der Mauerfall ~~ fall of the Berlin Wall
+das Koma ~~ coma
+der Herzinfarkt ~~ heart attack
+die Notlüge ~~ white lie
+verheimlichen ~~ to keep secret
+die Ostalgie ~~ nostalgia for the GDR
+der Regisseur ~~ director
+der Schauspieler ~~ actor
+die Einstellung ~~ shot (film)
+die Rückblende ~~ flashback
+die Filmmusik ~~ soundtrack
+aus dem Off ~~ in voice-over
+die Tragikomödie ~~ tragicomedy
+die Nachrichtensendung ~~ news programme
+Who directed Good Bye, Lenin!? ~~ Wolfgang Becker.
+Where does the film take place? ~~ In East Berlin.
+What is the main character called? ~~ Alex Kerner.
+Who plays the main character? ~~ Daniel Brühl.
+What happens to Alex's mother in October 1989? ~~ She has a heart attack and falls into a coma.
+How long is the mother in a coma? ~~ About eight months.
+Which event does the mother miss? ~~ The fall of the Berlin Wall.
+Why does Alex hide the truth from his mother? ~~ Any excitement could kill her.
+What does Alex rebuild in the flat? ~~ His mother's bedroom as it was in the GDR.
+Which food does Alex's mother ask for? ~~ Spreewald gherkins.
+Who helps Alex to make false news programmes? ~~ His colleague Denis.
+What does Alex sell at work after the changes? ~~ Satellite dishes.
+Where does Alex's sister Ariane start to work? ~~ At Burger King.
+Who is Lara? ~~ A nurse from the Soviet Union.
+Who was Alex's hero as a child? ~~ The cosmonaut Sigmund Jähn.
+What flies past the mother when she goes outside? ~~ A statue of Lenin.
+Where does Alex's father live? ~~ In West Berlin.
+Which advert does the mother see from her bed? ~~ One for Coca-Cola.
+What happens to the mother's ashes? ~~ They are sent into the sky in a small rocket.
+Why does the mother have a heart attack? ~~ She sees Alex being arrested at a protest.
+What did the mother tell her children about their father? ~~ He had left them for another woman in the West.
+What is the truth about the father's departure? ~~ The family had planned to follow him.
+Where had the mother hidden the letters? ~~ Behind a kitchen cupboard.
+Why did the mother not leave for the West? ~~ She was afraid of losing her children.
+How does Alex explain the Coca-Cola banner? ~~ The drink is said to be a socialist invention.
+How does Alex explain the many westerners in the street? ~~ They have fled from capitalism to the GDR.
+What goes wrong with the mother's savings? ~~ They are found too late to be exchanged.
+How do Alex and Denis make their programmes seem genuine? ~~ They use old recordings of the real news.
+Why does Alex put new food into old jars? ~~ The East German brands have disappeared.
+
+## F.2
+die Überwachung ~~ surveillance
+abhören ~~ to bug, listen in on
+die Wanze ~~ bug, hidden microphone
+der Spitzel ~~ informer
+das Berufsverbot ~~ ban on working in one's profession
+der Verrat ~~ betrayal
+das Verhör ~~ interrogation
+der Dramatiker ~~ playwright
+die Akte ~~ file
+die Schreibmaschine ~~ typewriter
+die Zensur ~~ censorship
+der Vorgesetzte ~~ superior
+erpressen ~~ to blackmail
+das Mitgefühl ~~ compassion
+der Lastwagen ~~ lorry
+widmen ~~ to dedicate
+Who directed Das Leben der Anderen? ~~ Florian Henckel von Donnersmarck.
+Which major prize did the film win in 2007? ~~ The Oscar for best foreign film.
+Who is Gerd Wiesler? ~~ A captain in the Stasi.
+Who is Georg Dreyman? ~~ A playwright.
+Who is Christa-Maria Sieland? ~~ An actress.
+Who plays Gerd Wiesler? ~~ Ulrich Mühe.
+What does Wiesler do in Dreyman's flat? ~~ He installs microphones.
+Where does Wiesler listen to the couple? ~~ In the attic of the building.
+Who is Bruno Hempf? ~~ A powerful minister.
+What does Hempf want? ~~ Christa-Maria.
+Who is Albert Jerska? ~~ A director who is not allowed to work.
+What does Jerska give Dreyman for his birthday? ~~ A piece of music for the piano.
+How does Jerska die? ~~ He takes his own life.
+What is Dreyman's secret article about? ~~ Suicide in the GDR.
+Which magazine prints the article? ~~ Der Spiegel.
+Where is the typewriter hidden? ~~ Under a door sill in the flat.
+What does Dreyman publish after reunification? ~~ A novel dedicated to HGW XX/7.
+What is the real reason for the operation against Dreyman? ~~ Hempf wants to get rid of a rival.
+Why does Grubitz agree so quickly to the operation? ~~ He hopes that it will help his career.
+What does the scene in the lecture room show about Wiesler at the start? ~~ He believes in his methods and shows no pity.
+What does Wiesler do to the student who criticises the methods? ~~ He puts a cross next to the student's name.
+How does Wiesler silence the neighbour, Frau Meineke? ~~ He threatens her daughter's place at university.
+What does Wiesler take from Dreyman's flat? ~~ A volume of Brecht.
+What happens to Wiesler as he listens to the sonata? ~~ He is moved to tears.
+How does the scene with the boy in the lift show a change? ~~ Wiesler does not ask for the father's name.
+What does Wiesler write in his false reports? ~~ The friends are working on a play about Lenin.
+Why do Dreyman and his friends pretend to smuggle someone across the border? ~~ To test whether the flat is bugged.
+What do they conclude when nothing happens at the border? ~~ That the flat is safe.
+Why is Christa-Maria open to blackmail? ~~ She depends on pills and on her career.
+
+## F.3
+der Einbruch ~~ break-in
+die Entführung ~~ kidnapping
+die Geisel ~~ hostage
+der Widerstand ~~ resistance
+die Ungerechtigkeit ~~ injustice
+der Kapitalismus ~~ capitalism
+die Konsumgesellschaft ~~ consumer society
+die Botschaft ~~ message
+die Schulden (pl.) ~~ debts
+das Ideal ~~ ideal
+die Dreiecksbeziehung ~~ love triangle
+die Eifersucht ~~ jealousy
+die Handkamera ~~ handheld camera
+der Achtundsechziger ~~ member of the 1968 generation
+der Spitzenverdiener ~~ top earner
+rebellieren ~~ to rebel
+Who directed Die fetten Jahre sind vorbei? ~~ Hans Weingartner.
+Which city do the three young people live in? ~~ Berlin.
+What are the three young main characters called? ~~ Jan, Peter and Jule.
+Who plays Jan? ~~ Daniel Brühl.
+Who plays Jule? ~~ Julia Jentsch.
+What do Jan and Peter do at night? ~~ They break into villas and move the furniture.
+What do they leave behind in the villas? ~~ A written message.
+What do Jan and Peter take from the houses? ~~ Nothing at all.
+How do they sign their messages? ~~ Die Erziehungsberechtigten.
+Why does Jule owe a lot of money? ~~ She crashed into an expensive car.
+Who does Jule owe the money to? ~~ Hardenberg.
+What is Hardenberg? ~~ A rich manager.
+What job does Jule have at the start? ~~ She is a waitress.
+What does Jule leave behind in Hardenberg's villa? ~~ Her mobile phone.
+Where do the friends take Hardenberg? ~~ To a hut in the mountains.
+Whose hut do they use? ~~ It belongs to Jule's uncle.
+Whose girlfriend is Jule at the start? ~~ Peter's.
+What was Hardenberg in 1968? ~~ An active member of the student movement.
+What do the police find in the flat at the end? ~~ Empty rooms and a message.
+What do Jan and Peter want to achieve with their break-ins? ~~ To frighten the rich and make them think.
+Why doesn't Jan want Peter to steal anything? ~~ It would turn their protest into ordinary crime.
+Why was Jule driving without insurance? ~~ She had not been able to pay for it.
+How much does Jule have to pay back? ~~ Nearly 100,000 euros.
+How do Jan and Jule become close? ~~ While Peter is away in Barcelona.
+How does Jule find out about the break-ins? ~~ Jan tells her and shows her what they do.
+Whose idea is it to enter Hardenberg's villa? ~~ Jule's.
+What do Jan and Jule do in the villa? ~~ They throw furniture and wine into the pool.
+How does the kidnapping come about? ~~ Hardenberg comes home and recognises Jule.
+Which group did Hardenberg belong to as a student? ~~ The leadership of the SDS.
+
+## F.4
+der Gastarbeiter ~~ guest worker
+die Einbürgerung ~~ naturalisation
+der Reisepass ~~ passport
+die Heimat ~~ home, homeland
+die Herkunft ~~ origin
+die Identität ~~ identity
+das Vorurteil ~~ prejudice
+das Klischee ~~ cliché, stereotype
+die Rückblende ~~ flashback
+zugehörig ~~ belonging
+die Beerdigung ~~ funeral
+schwanger ~~ pregnant
+der Enkel ~~ grandson
+die Fassade ~~ façade
+der Perspektivwechsel ~~ change of perspective
+sich fremd fühlen ~~ to feel like a stranger
+Who directed Almanya – Willkommen in Deutschland? ~~ Yasemin Şamdereli.
+What type of film is it? ~~ A comedy with serious moments.
+What does the word “Almanya” mean? ~~ Germany in Turkish.
+What is the family's surname? ~~ Yılmaz.
+Who is the head of the family? ~~ Hüseyin.
+What is the grandmother called? ~~ Fatma.
+Who is the youngest member of the family? ~~ Cenk.
+What question does Cenk ask? ~~ Are we Turks or Germans?.
+Who tells Cenk the story of the family? ~~ His cousin Canan.
+When did Hüseyin come to Germany? ~~ In the 1960s.
+Which number was Hüseyin among the guest workers? ~~ One million and one.
+What secret is Canan keeping? ~~ She is pregnant.
+Where is Canan's boyfriend from? ~~ England.
+What has Hüseyin bought in Turkey? ~~ A house.
+What does Hüseyin want the whole family to do? ~~ Travel to Anatolia together.
+What happens to Hüseyin during the trip? ~~ He dies.
+Who was Hüseyin supposed to speak in front of? ~~ The Chancellor, Angela Merkel.
+Who gives the speech in the end? ~~ Cenk.
+Which nationality do Hüseyin and Fatma take at the start? ~~ German.
+Why is Cenk upset at school? ~~ Neither the Turkish nor the German team wants him.
+What is missing on the map in Cenk's classroom? ~~ The part of Turkey that his family comes from.
+How does Hüseyin feel about getting a German passport? ~~ He has doubts, while his wife is delighted.
+What happens in Hüseyin's nightmare about the German passport? ~~ He has to eat pork and spend holidays in Mallorca.
+Why did Hüseyin leave his village? ~~ He couldn't feed his family.
+Who was celebrated as the one-millionth guest worker? ~~ A man from Portugal who let nobody go first.
+Why did Hüseyin bring his family to Germany? ~~ One of his sons was missing school.
+What frightens Muhamed in Germany as a child? ~~ A figure of Jesus on the cross.
+How do Germans speak in the scenes from the 1960s? ~~ In an invented language that nobody understands.
+Why do the Turkish characters speak perfect German in the flashbacks? ~~ The audience is meant to see the world from their side.
+
+## F.5
+der Widerstand ~~ resistance
+das Flugblatt ~~ leaflet
+das Gewissen ~~ conscience
+das Verhör ~~ interrogation
+der Hausmeister ~~ caretaker
+das Geständnis ~~ confession
+leugnen ~~ to deny
+die Hinrichtung ~~ execution
+das Todesurteil ~~ death sentence
+der Volksgerichtshof ~~ People's Court
+die Meinungsfreiheit ~~ freedom of opinion
+der Hochverrat ~~ high treason
+der Glaube ~~ faith
+die Zelle ~~ cell
+die Zivilcourage ~~ moral courage
+sich opfern ~~ to sacrifice oneself
+Who directed Sophie Scholl – Die letzten Tage? ~~ Marc Rothemund.
+Who plays Sophie Scholl? ~~ Julia Jentsch.
+What was the name of the resistance group? ~~ The White Rose.
+How old was Sophie when she died? ~~ 21.
+What is Sophie's brother called? ~~ Hans.
+Where do Sophie and Hans leave the leaflets? ~~ At the university.
+Who catches Sophie and Hans? ~~ The caretaker.
+Who questions Sophie? ~~ Robert Mohr.
+What is the name of the judge? ~~ Roland Freisler.
+Who shares Sophie's cell? ~~ Else Gebel.
+What did Sophie study? ~~ Biology and philosophy.
+Who is the third person sentenced to death with Sophie and Hans? ~~ Christoph Probst.
+What had just happened when Sophie was arrested? ~~ The German defeat at Stalingrad.
+How were the three executed? ~~ By guillotine.
+How many days pass between the arrest and the execution? ~~ Four.
+Who is Fritz Hartnagel? ~~ Sophie's fiancé, a soldier.
+Which prize did the film win twice at the Berlin film festival? ~~ A Silver Bear.
+Why does Sophie push the last leaflets over the balustrade? ~~ It is a sudden impulse.
+What story does Sophie tell at first? ~~ She was on her way to her parents with an empty suitcase.
+Why was she carrying an empty suitcase, according to her story? ~~ To collect clean laundry in Ulm.
+What stops Sophie from being released at the last moment? ~~ The evidence that is found in the flat.
+What was found on Hans when he was arrested? ~~ A draft for a new leaflet by Christoph Probst.
+When does Sophie admit what she has done? ~~ When she is told that Hans has confessed.
+Whom does Sophie try to protect? ~~ Christoph Probst, who has three children.
+What offer does Mohr make to Sophie? ~~ She could say that she was only led astray by her brother.
+How does Sophie respond to Mohr's offer? ~~ She refuses it, because she would do the same again.
+What do we learn about Mohr's life? ~~ He was a village policeman before 1933.
+Why is Else Gebel in prison? ~~ She worked for the Communist resistance.
+How does Freisler behave during the trial? ~~ He shouts and humiliates the accused.
+
+## F.6
+der Zufall ~~ chance, coincidence
+das Schicksal ~~ fate
+rennen ~~ to run
+die Tüte ~~ carrier bag
+der Obdachlose ~~ homeless man
+der Überfall ~~ robbery, hold-up
+der Schuss ~~ shot
+die Geduld ~~ patience
+der Schnitt ~~ cut, editing
+die Zeitlupe ~~ slow motion
+der Zeichentrick ~~ cartoon, animation
+die Wiederholung ~~ repetition
+die Kugel ~~ ball, bullet
+der Countdown ~~ countdown
+der geteilte Bildschirm ~~ split screen
+retten ~~ to save
+Who directed Lola rennt? ~~ Tom Tykwer.
+Who plays Lola? ~~ Franka Potente.
+Who plays Manni? ~~ Moritz Bleibtreu.
+What colour is Lola's hair? ~~ Red.
+How much money does Manni need? ~~ 100,000 marks.
+How much time does Lola have? ~~ Twenty minutes.
+How many times is the story told? ~~ Three times.
+Where did Manni leave the bag of money? ~~ On the underground.
+Who finds the bag? ~~ A homeless man.
+Who is Manni afraid of? ~~ His boss, Ronnie.
+Where does Manni call Lola from? ~~ A phone box.
+Where does Lola's father work? ~~ At a bank.
+What does Manni want to rob if Lola doesn't come? ~~ A supermarket.
+Where does Lola win money in the third round? ~~ At a casino.
+Which number does Lola bet on? ~~ 20.
+What was stolen from Lola that morning? ~~ Her moped.
+What does Lola do that breaks glass? ~~ She screams.
+Why did Lola not pick Manni up as planned? ~~ Her moped had been stolen while she was buying cigarettes.
+What is Manni's job for Ronnie? ~~ He takes part in smuggling stolen cars.
+How does the first round end? ~~ Lola is shot by a policeman.
+How does the second round end? ~~ Manni is run over by an ambulance.
+How does the third round end? ~~ Both are alive, and Lola has a bag of money.
+How does Lola get the money in the second round? ~~ She robs her father's bank.
+How does Manni solve his problem in the third round? ~~ He gets the bag back from the homeless man.
+What does Lola's father tell her in the first round? ~~ He is not her real father.
+Which secret does Lola's father have? ~~ He has a relationship with a colleague.
+Why does each round develop differently? ~~ Tiny differences in time change everything.
+Where do the differences between the rounds begin? ~~ On the stairs, with a boy and his dog.
+What do the quick series of photos show? ~~ The future lives of people whom Lola meets.
+
+## G.1
+Which noun endings are masculine? ~~ -ismus, -ling, -or, -ant, and most days, months and seasons: der Tourismus, der Montag
+Which noun endings are feminine? ~~ -ung, -heit, -keit, -schaft, -ion, -tät, -ei, -ik and most in -e: die Meinung, die Tradition
+Which noun endings are neuter? ~~ -chen, -lein, -um, most in -ment, and infinitives used as nouns: das Brötchen, das Lernen
+What are the four forms of “the”? ~~ nominative der, die, das, die. Accusative den, die, das, die. Dative dem, der, dem, den. Genitive des, der, des, der
+Which prepositions take only the accusative? ~~ bis, durch, für, gegen, ohne, um
+Which prepositions take only the dative? ~~ aus, außer, bei, gegenüber, mit, nach, seit, von, zu
+Which prepositions take the genitive? ~~ wegen, während, trotz, statt, innerhalb, außerhalb
+Which prepositions can take the accusative or the dative? ~~ an, auf, hinter, in, neben, über, unter, vor, zwischen. Movement to a place: accusative. Position: dative
+What happens to nouns in the dative plural? ~~ They add -n, unless they already end in -n or -s: mit den Kindern, in den Autos
+What happens to masculine and neuter nouns in the genitive? ~~ They add -s or -es: des Vaters, des Landes
+What are weak nouns? ~~ Masculine nouns that add -(e)n in every case except the nominative singular: den Jungen, dem Studenten, des Menschen
+Which adjective endings follow “der, die, das”? ~~ -e in the nominative singular and for feminine and neuter accusative. Everywhere else -en
+Which adjective endings follow “ein”, “kein” and “mein”? ~~ Show the gender where ein does not: ein alter Mann, ein altes Haus. Otherwise as after der
+Which adjective endings are used with no article? ~~ The endings of der, die, das: kaltes Wasser, frische Luft, mit großer Freude. In the masculine and neuter genitive it is -en
+How do you turn an adjective into a noun? ~~ Give it a capital letter and keep the adjective ending: der Jugendliche, ein Jugendlicher, die Deutschen
+How do relative pronouns work? ~~ Gender and number come from the noun, the case from the job in the clause. The verb goes to the end
+Which verbs take the dative? ~~ helfen, danken, folgen, gehören, gefallen, glauben, schaden, vertrauen, zuhören, zustimmen
+How do you compare in German? ~~ adjective + -er + als, or so … wie: schneller als, so schnell wie. Superlative: am schnellsten, der schnellste
+When do you use “da-” words? ~~ For “it” or “them” after a preposition when it is a thing: damit, dafür, darauf. For people use the pronoun: mit ihm
+In which order do two objects come? ~~ Two nouns: dative before accusative. If one is a pronoun, the pronoun comes first. Two pronouns: accusative first: Ich gebe es ihm
+Say in German: I gave my brother a book. ~~ Ich habe meinem Bruder ein Buch gegeben.
+Say in German: She lives with her parents in a small flat. ~~ Sie wohnt mit ihren Eltern in einer kleinen Wohnung.
+Say in German: The results of the study are surprising. ~~ Die Ergebnisse der Studie sind überraschend.
+Say in German: During the war many towns were destroyed. ~~ Während des Krieges wurden viele Städte zerstört.
+Say in German: He put the glass on the table. ~~ Er stellte das Glas auf den Tisch.
+Say in German: The glass is standing on the table. ~~ Das Glas steht auf dem Tisch.
+Say in German: I like the new building. ~~ Das neue Gebäude gefällt mir.
+Say in German: Young people need good role models. ~~ Junge Leute brauchen gute Vorbilder.
+Say in German: That is the woman whose daughter I know. ~~ Das ist die Frau, deren Tochter ich kenne.
+Say in German: Many Germans are proud of their country. ~~ Viele Deutsche sind stolz auf ihr Land.
+Say in German: We went through the old town. ~~ Wir gingen durch die Altstadt.
+Say in German: Because of the high prices nobody buys anything. ~~ Wegen der hohen Preise kauft niemand etwas.
+Say in German: The teacher helps the pupils. ~~ Der Lehrer hilft den Schülern.
+Say in German: Without your help I would not have managed it (to a friend). ~~ Ohne deine Hilfe hätte ich es nicht geschafft.
+Say in German: It is one of the most beautiful cities in Europe. ~~ Es ist eine der schönsten Städte Europas.
+Say in German: She is much more intelligent than him. ~~ Sie ist viel intelligenter als er.
+Say in German: I don't know this gentleman. ~~ Ich kenne diesen Herrn nicht.
+Say in German: An unemployed man told us his story. ~~ Ein Arbeitsloser erzählte uns seine Geschichte.
+Say in German: The town in which I was born is very small. ~~ Die Stadt, in der ich geboren bin, ist sehr klein.
+Say in German: There is nothing new. ~~ Es gibt nichts Neues.
+Say in German: He thanked them for the invitation. ~~ Er dankte ihnen für die Einladung.
+Say in German: Most of the tourists come in summer. ~~ Die meisten Touristen kommen im Sommer.
+Say in German: The more languages you speak, the better. ~~ Je mehr Sprachen man spricht, desto besser.
+Say in German: Instead of a letter she sent him a photo. ~~ Statt eines Briefes schickte sie ihm ein Foto.
+Say in German: The refugees were received with great friendliness. ~~ Die Flüchtlinge wurden mit großer Freundlichkeit empfangen.
+
+## G.2
+Which verbs change their vowel in the present? ~~ Many strong verbs, only in the du and er forms: a to ä (fährt), e to i (gibt), e to ie (liest)
+Where does the prefix of a separable verb go? ~~ In a main clause to the end: Der Zug kommt an. In a subordinate clause it joins up again: wenn er ankommt
+How do you form the perfect tense? ~~ haben or sein in the present + past participle at the end: Ich habe gearbeitet, sie ist gekommen
+Which verbs take “sein” in the perfect? ~~ Verbs of movement or change with no direct object, and sein, bleiben, werden, passieren: ist gefahren, ist gestorben
+How do you form a weak past participle? ~~ ge- + stem + -t: gemacht, gearbeitet
+How do you form a strong past participle? ~~ ge- + stem, often with a new vowel, + -en: geschrieben, gefunden, genommen
+Which past participles have no “ge-”? ~~ Verbs in -ieren, and those with be-, emp-, ent-, er-, ge-, ver- or zer-: studiert, besucht, verloren
+Where does “ge-” go in a separable verb? ~~ Between the prefix and the stem: angerufen, mitgenommen
+How do you form the weak imperfect? ~~ Stem + -te, -test, -te, -ten, -tet, -ten: ich machte, wir arbeiteten
+How do you form the strong imperfect? ~~ A new vowel, and no ending for ich and er: ich ging, du gingst, er ging, wir gingen
+Which verbs are mixed? ~~ They change the vowel and add -te: brachte, dachte, kannte, wusste, nannte, rannte
+When do you use the imperfect and when the perfect? ~~ The imperfect in written stories and reports, the perfect in conversation. With haben, sein and modal verbs the imperfect is normal in both
+How do you form the pluperfect? ~~ hatte or war + past participle: Ich hatte gelesen, er war gegangen
+When do you use the pluperfect? ~~ For something that happened before another past event, often with nachdem or bevor
+How do you form the future? ~~ werden + infinitive at the end: Sie wird studieren
+When can the present be used for the future? ~~ When a time phrase makes it clear: Morgen fahre ich nach Köln
+How do you form the future perfect? ~~ werden + past participle + haben or sein: Er wird es vergessen haben
+How do you say how long something has been going on? ~~ Present + seit + dative: Ich lerne seit sechs Jahren Deutsch. For “had been” use the imperfect
+What is the difference between “als”, “wenn” and “wann”? ~~ als: one event or period in the past. wenn: whenever, if, or the future. wann: a question about time
+What is the difference between “worden” and “geworden”? ~~ worden belongs to the passive: ist gebaut worden. geworden means “become”: ist Ärztin geworden
+Say in German: I have been learning German for six years. ~~ Ich lerne seit sechs Jahren Deutsch.
+Say in German: Yesterday we stayed at home. ~~ Gestern sind wir zu Hause geblieben.
+Say in German: When I was a child, we lived in the country. ~~ Als ich ein Kind war, wohnten wir auf dem Land.
+Say in German: She got up at six o'clock. ~~ Sie ist um sechs Uhr aufgestanden.
+Say in German: He had never seen the sea. ~~ Er hatte das Meer noch nie gesehen.
+Say in German: Many people lost their jobs. ~~ Viele Menschen haben ihre Arbeit verloren.
+Say in German: The situation has become worse. ~~ Die Situation ist schlechter geworden.
+Say in German: They were not allowed to leave the country. ~~ Sie durften das Land nicht verlassen.
+Say in German: Next year I will spend six months in Austria. ~~ Nächstes Jahr werde ich sechs Monate in Österreich verbringen.
+Say in German: What happened? ~~ Was ist passiert?
+Say in German: After she had read the letter, she was silent. ~~ Nachdem sie den Brief gelesen hatte, schwieg sie.
+Say in German: I didn't know that. ~~ Das wusste ich nicht.
+Say in German: He thought of his family. ~~ Er dachte an seine Familie.
+Say in German: There were many problems. ~~ Es gab viele Probleme.
+Say in German: Two years ago she moved to Berlin. ~~ Vor zwei Jahren ist sie nach Berlin gezogen.
+Say in German: He died in 1990. ~~ Er ist 1990 gestorben.
+Say in German: Whenever I visited her, she baked a cake. ~~ Immer wenn ich sie besuchte, backte sie einen Kuchen.
+Say in German: The train has not arrived yet. ~~ Der Zug ist noch nicht angekommen.
+Say in German: We had to wait for a long time. ~~ Wir mussten lange warten.
+Say in German: They wrote to each other every week. ~~ Sie schrieben sich jede Woche.
+Say in German: In 2050 there will be more old people. ~~ Im Jahr 2050 wird es mehr alte Menschen geben.
+Say in German: He probably forgot it. ~~ Er wird es wohl vergessen haben.
+Say in German: She took the money and disappeared. ~~ Sie nahm das Geld und verschwand.
+Say in German: Have you ever been to Switzerland (to a friend)? ~~ Bist du schon einmal in der Schweiz gewesen?
+Say in German: The number of tourists has increased. ~~ Die Zahl der Touristen hat zugenommen.
+
+## G.3
+How do you form the conditional? ~~ würde, würdest, würde, würden, würdet, würden + infinitive at the end: Ich würde gern reisen
+Which verbs normally use their own Konjunktiv II form instead of würde? ~~ sein (wäre), haben (hätte), the modals (könnte, müsste, dürfte, sollte, wollte), wissen (wüsste) and es gäbe
+How is Konjunktiv II built from the imperfect? ~~ Strong verbs add an umlaut where possible and -e: kam, käme. ging, ginge
+How do you write an “if” sentence about something unlikely? ~~ Konjunktiv II in both halves: Wenn ich Zeit hätte, würde ich kommen
+How do you write an “if” sentence about the past? ~~ hätte or wäre + past participle in both halves: Wenn er gefragt hätte, hätte ich geholfen
+How do you write an “if” sentence about something real? ~~ Present in both halves, or present and future: Wenn es regnet, bleiben wir hier
+Where does the main verb go after a “wenn” clause? ~~ Straight after the comma: Wenn ich könnte, würde ich gehen
+How can you leave out “wenn”? ~~ Put the verb first: Hätte ich Zeit, würde ich kommen
+How do you say “should have done”? ~~ hätte + infinitive + sollen: Man hätte früher handeln sollen
+How do you say “could have done”? ~~ hätte + infinitive + können: Sie hätte gewinnen können
+What is Konjunktiv I used for? ~~ Reported speech in formal German, to show that these are someone else's words: Er sagt, er habe keine Zeit
+How do you form Konjunktiv I? ~~ Stem + -e, -est, -e, -en, -et, -en: er komme, er habe, er könne. sein is irregular: ich sei, er sei, sie seien
+What do you do when Konjunktiv I looks like the normal present? ~~ Use Konjunktiv II or würde instead: Sie sagten, sie hätten keine Zeit
+How do you report something from the past? ~~ habe or sei + past participle: Sie sagte, sie habe es vergessen. Er sagte, er sei dort gewesen
+How do you report a question? ~~ With ob, or with the question word, and the verb at the end: Er fragte, ob sie komme
+How do you report a command? ~~ With sollen or mögen: Er sagte, ich solle warten
+How do you form commands to a friend? ~~ du form without -st and without du: Komm! Nimm! Strong verbs with a to ä lose the umlaut: Fahr!
+How do you form commands to several friends, and formal commands? ~~ ihr form without ihr: Kommt! Infinitive + Sie: Kommen Sie!
+What are the commands of “sein”? ~~ Sei! (du), Seid! (ihr), Seien Sie! (Sie)
+What follows “als ob”? ~~ Konjunktiv II with the verb at the end: Er tut, als ob er schliefe. With als alone the verb comes next: als wäre er krank
+Say in German: I would like to live in Austria. ~~ Ich würde gern in Österreich leben.
+Say in German: If I had more money, I would travel more. ~~ Wenn ich mehr Geld hätte, würde ich mehr reisen.
+Say in German: That would be a good idea. ~~ Das wäre eine gute Idee.
+Say in German: You could at least try (to a friend). ~~ Du könntest es wenigstens versuchen.
+Say in German: The State should invest more in schools. ~~ Der Staat sollte mehr in Schulen investieren.
+Say in German: If she had known it, she would have said something. ~~ Wenn sie es gewusst hätte, hätte sie etwas gesagt.
+Say in German: Without the EU there would be more borders. ~~ Ohne die EU gäbe es mehr Grenzen.
+Say in German: He would have stayed longer. ~~ Er wäre länger geblieben.
+Say in German: One should have reacted earlier. ~~ Man hätte früher reagieren sollen.
+Say in German: Give me your hand (to a friend)! ~~ Gib mir deine Hand!
+Say in German: Don't forget your passport (formal)! ~~ Vergessen Sie Ihren Pass nicht!
+Say in German: Speak more slowly, please (formal)! ~~ Sprechen Sie bitte langsamer!
+Say in German: Don't be afraid (to several friends)! ~~ Habt keine Angst!
+Say in German: In your place I would say nothing (to a friend). ~~ An deiner Stelle würde ich nichts sagen.
+Say in German: He asked whether I was ill. ~~ Er fragte, ob ich krank sei.
+Say in German: The minister said that he had made a mistake. ~~ Der Minister sagte, er habe einen Fehler gemacht.
+Say in German: It looks as if it were going to rain. ~~ Es sieht aus, als ob es regnen würde.
+Say in German: I wish that you were here (to a friend). ~~ Ich wünschte, du wärst hier.
+Say in German: If everybody helped, we would be finished sooner. ~~ Wenn alle helfen würden, wären wir schneller fertig.
+Say in German: They would not have been allowed to do that. ~~ Das hätten sie nicht tun dürfen.
+Say in German: Could you tell me where the station is (formal)? ~~ Könnten Sie mir sagen, wo der Bahnhof ist?
+Say in German: If it rains, we will take the bus. ~~ Wenn es regnet, nehmen wir den Bus.
+Say in German: She behaves as if nothing had happened. ~~ Sie benimmt sich, als ob nichts passiert wäre.
+Say in German: Nobody would have expected that. ~~ Das hätte niemand erwartet.
+Say in German: I would rather stay at home. ~~ Ich würde lieber zu Hause bleiben.
+
+## G.4
+How do you form the passive? ~~ werden + past participle: Das Haus wird gebaut
+What are the passive forms in the past? ~~ Imperfect: wurde gebaut. Perfect: ist gebaut worden. Pluperfect: war gebaut worden
+How do you form the passive with a modal verb? ~~ Modal + past participle + werden: Das muss gemacht werden, das konnte gemacht werden
+How do you say “by” in the passive? ~~ von + dative for people: von der Polizei. durch + accusative for the means or cause: durch ein Feuer
+What is the difference between “wird geöffnet” and “ist geöffnet”? ~~ werden shows the action, being opened. sein shows the state, open
+How do verbs with the dative form the passive? ~~ The dative stays, and the verb is singular: Ihm wurde geholfen, uns wurde gesagt
+How can you avoid the passive? ~~ With man, with sich lassen + infinitive, or with sein + zu + infinitive: Man kann es sehen, es lässt sich sehen, es ist zu sehen
+What is the passive without a subject? ~~ It describes an activity in general: Es wurde getanzt. Hier wird nicht geraucht
+Where does the verb stand in a main clause? ~~ It is the second idea: Gestern habe ich ihn gesehen. Seit 1990 ist das Land vereint
+Where does the verb stand in a subordinate clause? ~~ At the end, with the part that changes last: weil er es vergessen hat
+What happens when the subordinate clause comes first? ~~ It counts as the first idea, so the main verb follows the comma: Wenn er kommt, gehen wir
+Which conjunctions send the verb to the end? ~~ weil, dass, obwohl, wenn, als, ob, bevor, nachdem, während, damit, sodass, bis, seitdem, falls
+Which conjunctions do not change the order? ~~ aber, denn, oder, sondern, und
+Which linking words are followed by the verb? ~~ deshalb, trotzdem, dann, außerdem, allerdings, jedoch: Trotzdem kam er
+What is the normal order inside a sentence? ~~ Time, manner, place: Sie fährt morgen mit dem Zug nach Köln
+Where does “nicht” go? ~~ At the end, but before a participle, infinitive, prefix, adjective or place phrase: Er ist nicht reich. Sie wohnt nicht hier
+When do you use “kein”? ~~ To negate a noun with ein or no article: Ich habe kein Geld. Otherwise use nicht
+When do you use “um … zu” and when “damit”? ~~ um … zu when both parts have the same subject. damit when they are different
+Which verbs are followed by an infinitive without “zu”? ~~ Modal verbs, lassen, sehen, hören, gehen, bleiben: Ich höre ihn kommen
+How do you use participles as adjectives? ~~ Infinitive + d + ending for “-ing”: die steigenden Preise. Past participle + ending: die gestohlenen Bilder
+Say in German: The bridge is being repaired. ~~ Die Brücke wird repariert.
+Say in German: The museum was opened in 2001. ~~ Das Museum wurde 2001 eröffnet.
+Say in German: He was arrested by the police. ~~ Er wurde von der Polizei verhaftet.
+Say in German: The problem has not yet been solved. ~~ Das Problem ist noch nicht gelöst worden.
+Say in German: Something must be done. ~~ Es muss etwas getan werden.
+Say in German: Many mistakes could have been avoided. ~~ Viele Fehler hätten vermieden werden können.
+Say in German: Although it was late, they went on working. ~~ Obwohl es spät war, arbeiteten sie weiter.
+Say in German: I don't know why he said that. ~~ Ich weiß nicht, warum er das gesagt hat.
+Say in German: She learns German in order to work in Vienna. ~~ Sie lernt Deutsch, um in Wien zu arbeiten.
+Say in German: He left without saying goodbye. ~~ Er ging, ohne sich zu verabschieden.
+Say in German: Because of that, many people are angry. ~~ Deshalb sind viele Menschen wütend.
+Say in German: They fled so that their children could live in safety. ~~ Sie flohen, damit ihre Kinder in Sicherheit leben konnten.
+Say in German: Neither he nor she wanted to speak. ~~ Weder er noch sie wollte sprechen.
+Say in German: You can't change that any more. ~~ Das lässt sich nicht mehr ändern.
+Say in German: While he was cooking, she read the newspaper. ~~ Während er kochte, las sie die Zeitung.
+Say in German: In Switzerland four languages are spoken. ~~ In der Schweiz werden vier Sprachen gesprochen.
+Say in German: We were not told anything. ~~ Uns wurde nichts gesagt.
+Say in German: The book, which was banned at that time, is a classic today. ~~ Das Buch, das damals verboten war, ist heute ein Klassiker.
+Say in German: Rising prices are a problem. ~~ Steigende Preise sind ein Problem.
+Say in German: It is important to learn from history. ~~ Es ist wichtig, aus der Geschichte zu lernen.
+Say in German: Since the Wall fell, a lot has changed. ~~ Seitdem die Mauer gefallen ist, hat sich viel verändert.
+Say in German: She not only sings but also writes the lyrics. ~~ Sie singt nicht nur, sondern schreibt auch die Texte.
+Say in German: Nobody was injured. ~~ Niemand wurde verletzt.
+Say in German: Not everybody agrees with it. ~~ Nicht alle sind damit einverstanden.
+Say in German: He had his car repaired. ~~ Er ließ sein Auto reparieren.
+
+## E.1
+What do you do before you listen? ~~ Read the title and all the questions, underline question words and predict key vocabulary
+Who controls the recording in Paper 1? ~~ You do. You can pause, go back and listen again
+In which order do questions usually come? ~~ In the same order as the information in the recording or text
+Do you answer questions on the texts in English? ~~ No. You answer in German, except for the translation into English
+What does “in your own words” mean? ~~ Keep the meaning but change the wording: synonyms, a different structure, a different word class
+How can you turn a noun phrase into your own words? ~~ Use a verb: “the closure of the school” becomes “the school closed”
+How can a negative help you to reword? ~~ Say the opposite: “it is forbidden” becomes “you are not allowed to”
+What should you listen for with figures? ~~ Whether the number goes up or down, what it refers to, and words such as nearly, more than, hardly
+What is a distractor? ~~ A detail in the source that looks like the answer but does not fit the question
+What do you do with a mark of (2) or (3)? ~~ Give two or three separate facts and no more
+Why can extra details lose marks? ~~ A wrong extra detail can contradict a right answer
+What should you check when the text says “I”? ~~ Change the person in your answer: “I” becomes “he” or “she”
+What does a summary never include? ~~ Your own opinion or facts from outside the source
+How many words may a summary have? ~~ 90 at most. Points that come after the limit may not be marked
+How are the 12 summary marks shared? ~~ 7 for content and 5 for language
+How long is Paper 1 and how many marks does it have? ~~ 2 hours 30 minutes, 100 marks, half of the A-level
+How do you plan a summary? ~~ One short group of facts for each bullet or heading, in the order given
+What is the best first use of a recording? ~~ Listen once for the general idea before you write details
+What do words such as “however” tell you? ~~ A contrast is coming, and the real answer often follows it
+What should you do when you do not know a word? ~~ Use the context, the word family and similar English words to work it out
+What is a false friend? ~~ A word that looks like an English one but means something else
+How do you deal with a question you can't answer? ~~ Mark it, move on and come back. Never leave a gap at the end
+How do you tell a speaker's attitude? ~~ Listen to tone, adjectives and phrases that show approval or doubt
+Why read the last paragraph with care? ~~ It often contains the writer's own conclusion
+How long should you leave to check? ~~ About ten minutes at the end of the paper
+ein Drittel ~~ a third
+die meisten Menschen ~~ most people
+laut, nach Angaben ~~ according to
+steigen, sinken ~~ to increase, to decrease
+dagegen, hingegen ~~ on the other hand
+kaum ~~ hardly, barely
+How long is Paper 1? ~~ 2 hours 30 minutes.
+How many marks is Paper 1 worth? ~~ 100.
+Who controls the listening recording in Paper 1? ~~ You do, on your own.
+Which part of the course do the recordings and texts in Paper 1 come from? ~~ The themes on society, culture and politics.
+What should you do before you play a recording? ~~ Read the questions and underline key words.
+How many marks is each summary worth on Paper 1? ~~ 12.
+How long should each summary be? ~~ No more than 90 words.
+How many of the 12 marks in a summary are for content? ~~ 7.
+What does “in your own words” ask you to do? ~~ Change the wording but keep the meaning.
+How should you answer a question marked for one fact? ~~ With a short, precise answer.
+What is the best thing to do if you miss a word in the recording? ~~ Go back a few seconds and listen again.
+What is a synonym? ~~ A word with nearly the same meaning.
+Why do questions often use synonyms? ~~ To test whether you have understood.
+Which detail is easiest to check at the end? ~~ Whether every question has an answer.
+
+## E.2
+How should you begin a translation? ~~ Read the whole passage before you write anything
+How is a translation marked? ~~ The passage is divided into small sections and each correct section earns credit
+Where are the translations in the AQA exam? ~~ Paper 1: one into English and one into German, 10 marks each
+Should you leave a gap for an unknown word? ~~ No. A sensible guess can earn credit, a gap can't
+What do you check first in a translation into German? ~~ Verbs: person, tense and ending
+What do you check in a translation into English? ~~ That nothing is missing and that it sounds natural
+How do you translate “used to”? ~~ With the past tense for habits
+How do you translate “have been doing for…” when it still goes on? ~~ With the present tense in German
+What is the safest way to deal with an idiom? ~~ Translate its meaning, not its words
+What if the English word has several meanings? ~~ Decide what it means in this sentence before you look for the word in German
+How do you translate “people” when nobody in particular is meant? ~~ Often with the word for “one”, or with a reflexive verb
+What does “would” mean in translation? ~~ It may be conditional, a past habit or the future seen from the past
+What do you do with a very long sentence? ~~ Find the main verb first, then add the other parts
+How do you treat titles, names and years? ~~ Keep names and years exactly as they are
+How do you deal with “which” when it means a whole idea? ~~ Use the special form in German, not the ordinary relative pronoun
+How many versions should you write for one word? ~~ One. Two answers can cancel each other
+What is the danger of words that look English? ~~ They may be false friends
+aktuell ~~ current, not “actual”
+bekommen ~~ to receive, not “to become”
+eventuell ~~ possibly, not “eventually”
+das Gymnasium ~~ academic secondary school, not “gym”
+der Chef ~~ the boss, not “the chef”
+sensibel ~~ sensitive, not “sensible”
+also ~~ so, therefore, not “also”
+spenden ~~ to donate, not “to spend”
+fast ~~ almost, not “fast”
+die Meinung ~~ opinion, not “meaning”
+die Ausbildung ~~ training
+die Arbeitslosigkeit ~~ unemployment
+How many marks is each translation on Paper 1 worth? ~~ 10.
+Which translations do you do on Paper 1? ~~ One into English and one into German.
+What does the examiner give credit for in a translation? ~~ Each small section that is correct.
+How long is the passage for translation, roughly? ~~ At least 100 words.
+What should you do first with a passage? ~~ Read all of it for the general meaning.
+What is a false friend? ~~ A word that looks like an English word but means something else.
+What is an idiom? ~~ A phrase whose meaning is not the sum of its words.
+Which is the best rule for tenses in translation? ~~ Check what time each verb refers to.
+What should you do with a word that you do not know? ~~ Work it out from the context and write something.
+What does “aktuell” mean? ~~ current.
+What does “das Gymnasium” mean? ~~ academic secondary school.
+What does “bekommen” mean? ~~ to receive.
+What does “sensibel” mean? ~~ sensitive.
+What does “eventuell” mean? ~~ possibly.
+Which is right for “I am hungry”? ~~ Ich habe Hunger..
+Which is right for “in 2020”, in careful written German? ~~ 2020.
+
+## E.3
+How many works do you write about in Paper 2? ~~ Two: a text and a film, or two texts
+How long should each essay be? ~~ About 300 words
+How is each essay marked? ~~ 20 marks for language and 20 for critical response
+What are the parts of a good paragraph? ~~ Point, evidence, analysis, link to the question
+What should you never do in a set-work essay? ~~ Retell the story from beginning to end
+Which tense do you use to discuss a work? ~~ The present tense
+What is a thesis? ~~ Your main answer to the question, given in the introduction
+What do you do with “To what extent…”? ~~ Look at both sides and reach a clear judgement
+What makes evidence precise? ~~ An exact scene, object, gesture or short quotation
+How long should a quotation be? ~~ Only a few words, followed by an explanation
+What is context for? ~~ To explain a choice in the work, not to fill a page
+What is the difference between a theme and a symbol? ~~ A theme is an idea in the work. A symbol is an object or image that stands for an idea
+How do you deal with a different reading of the work? ~~ Mention it, then say why yours is more convincing
+How many key scenes should you know well? ~~ Six or seven that fit several themes
+What do you write in the last sentence of a paragraph? ~~ A link back to the question
+How long do you plan for? ~~ About five minutes for each essay
+What is a close-up used for? ~~ To show emotion or the importance of a detail
+What is dramatic irony? ~~ The audience knows something that a character does not
+What is an open ending? ~~ One that leaves the main question unanswered
+What is a narrator you can't fully trust? ~~ One whose view is limited or biased, so the reader must judge
+durch diese Figur kritisiert der Autor… ~~ through this character, the author criticises…
+diese Szene macht deutlich, dass… ~~ this scene makes it clear that…
+einerseits… andererseits ~~ on the one hand… on the other
+zwar… aber ~~ admittedly… but
+man könnte einwenden, dass… ~~ it could be objected that…
+zusammenfassend, letztendlich ~~ to sum up, in the end
+der Dramatiker, der Regisseur ~~ playwright, director
+eine Nahaufnahme, eine Totale ~~ a close-up, a wide shot
+die Auflösung ~~ the ending, how the plot is resolved
+verkörpern, symbolisieren ~~ to embody, to symbolise
+How many essays do you write on Paper 2? ~~ Two.
+How long is each essay supposed to be? ~~ About 300 words.
+How many marks is each essay worth? ~~ 40.
+Which combination of works is allowed? ~~ A text and a film, or two texts.
+How many questions are you given on each work? ~~ Two, and you answer one.
+What should you spend the first minutes on? ~~ Choosing the question and making a plan.
+What does a good introduction do? ~~ It answers the question briefly and shows your line of argument.
+What belongs in each main paragraph? ~~ One point with evidence and analysis.
+What is evidence in a literature essay? ~~ A precise moment, detail or short quotation from the work.
+What does “analyse” ask you to do? ~~ Explain how and why something works.
+What should the conclusion do? ~~ Give a clear final answer to the question.
+Which tense is usual when you write about a work? ~~ The present.
+What is a theme? ~~ A main idea that runs through a work.
+What is a narrator? ~~ The voice that tells the story.
+What is a close-up? ~~ A shot that fills the screen with a face or detail.
+
+## E.4
+How long is the speaking exam? ~~ 21 to 23 minutes, with 5 minutes of preparation
+How is the speaking exam marked? ~~ 60 marks: 25 for the card and 35 for the research project
+What is the first task? ~~ A discussion based on a card about one of the themes
+What is the second task? ~~ A presentation of about two minutes on your research, then a discussion
+What should your research be about? ~~ A question that is linked to a German-speaking country
+How do you develop an answer? ~~ Opinion, reason, example, other side, conclusion
+What do you note in the five minutes of preparation? ~~ Key ideas, facts from the country, useful words, possible questions
+What do you do if you do not understand? ~~ Ask in German for the question to be repeated or explained
+How do you make a point with a fact? ~~ Give the fact, say what it shows, link it to your view
+What makes a good project title? ~~ A precise question that can be argued about
+What is a reliable source? ~~ One with a known author, a date and evidence you can check
+How many main findings fit into two minutes? ~~ Two or three
+How do you correct a mistake in speech? ~~ Say the right form calmly and continue
+What must you ask in the first task? ~~ Two questions to the examiner that fit the discussion
+How do you deal with an opposing view? ~~ Accept what is true in it, then answer with evidence
+Why not learn answers by heart? ~~ They sound unnatural and rarely fit the question
+How do you practise fluency? ~~ Speak from key words, record yourself and try again
+What do you do with your conclusion if you are challenged? ~~ Defend it or adjust it, with reasons
+What should you know for each theme? ~~ Three facts, two examples, one law or event, and your own view
+meiner Meinung nach ~~ in my opinion
+es scheint mir, dass ~~ it seems to me that
+ich bin anderer Meinung ~~ I am of a different opinion
+das ist eine gute Frage ~~ that is a good question
+mal sehen, na ja, sagen wir ~~ let's see, well, let's say
+das heißt ~~ that is to say
+trotzdem, dennoch ~~ nevertheless
+in diesem Zusammenhang ~~ in this context
+den Zahlen zufolge ~~ according to the figures
+man darf nicht vergessen, dass ~~ we must not forget that
+How long does the speaking exam last, with preparation time? ~~ 21 to 23 minutes.
+How long do you have to prepare the first task? ~~ 5 minutes.
+How many marks is the speaking exam worth? ~~ 60.
+What is the first part of the exam about? ~~ A theme from the course.
+What is the second part of the exam about? ~~ Your own research project.
+Which country should your research be linked to? ~~ A country where German is spoken.
+Who chooses the topic of the research project? ~~ You do.
+How long may your presentation last? ~~ About 2 minutes.
+What follows the presentation? ~~ A discussion about your research.
+What should you use in your research? ~~ Several sources in German.
+What is the best kind of title for a project? ~~ A precise question.
+What does the examiner want most in the discussion? ~~ Ideas that are developed and supported.
+What should you do if you do not understand a question? ~~ Ask for it to be repeated, in German.
+What must you do during the discussion of the card? ~~ Ask the examiner two questions.
+Which phrase type helps you to gain thinking time? ~~ A natural filler in German.
+What does “spontaneous” mean in the mark scheme? ~~ You react without a script.

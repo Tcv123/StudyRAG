@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.1 — Music</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Music</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Music in the German-speaking world, how it has changed, and how it affects people and popular culture.</p>
+
+<h2>1. A long tradition</h2>
+
+<table>
+    <tr><th>Name</th><th>Place</th><th>Known for</th></tr>
+    <tr><td><strong>Johann Sebastian Bach</strong></td><td>Leipzig</td><td>church music</td></tr>
+    <tr><td><strong>Wolfgang Amadeus Mozart</strong></td><td>Salzburg, Vienna</td><td>operas such as <em>Die Zauberflöte</em></td></tr>
+    <tr><td><strong>Ludwig van Beethoven</strong></td><td>Bonn, Vienna</td><td>symphonies. <em>An die Freude</em> is the anthem of Europe.</td></tr>
+    <tr><td><strong>Richard Wagner</strong></td><td>Bayreuth</td><td>operas. Hitler admired them, which still weighs on their name.</td></tr>
+</table>
+
+<h2>2. Pop music since the war</h2>
+
+<table>
+    <tr><th>Time</th><th>Style</th><th>Names</th></tr>
+    <tr><td>1950s onwards</td><td><strong>Schlager</strong></td><td>Udo Jürgens, today Helene Fischer</td></tr>
+    <tr><td>1960s and 70s</td><td><strong>Liedermacher</strong>, political songs</td><td>Wolf Biermann, Reinhard Mey</td></tr>
+    <tr><td>1970s</td><td>electronic music</td><td><strong>Kraftwerk</strong></td></tr>
+    <tr><td>around 1980</td><td><strong>Neue Deutsche Welle</strong>: cheeky and in German</td><td>Nena, Falco (Austria)</td></tr>
+    <tr><td>1980s</td><td>rock in German</td><td>Udo Lindenberg, Herbert Grönemeyer</td></tr>
+    <tr><td>1990s</td><td><strong>Techno</strong> and <strong>Hip-Hop</strong></td><td>the Love Parade, Die Fantastischen Vier</td></tr>
+    <tr><td>1990s onwards</td><td>industrial metal</td><td>Rammstein, sung in German and famous abroad</td></tr>
+    <tr><td>today</td><td><strong>Deutschrap</strong> and pop</td><td>Apache 207, Nina Chuba</td></tr>
+</table>
+
+<div class="definition">
+    After 1945 many people were embarrassed by German songs, because the Nazis had used singing for propaganda. English sounded modern. That has changed.
+</div>
+
+<h2>3. Music and politics</h2>
+
+<ul>
+    <li><strong>GDR:</strong> bands needed a licence. When <strong>Wolf Biermann</strong> criticised the State during a concert in Cologne in 1976, he was not allowed back.</li>
+    <li><strong>99 Luftballons</strong> (1983): a fear of nuclear war in the shape of a pop song</li>
+    <li><strong>Udo Lindenberg</strong> teased Honecker with <em>Sonderzug nach Pankow</em> and was allowed to play in East Berlin once, in October 1983.</li>
+    <li><strong>Chemnitz, 2018:</strong> 65,000 people at a free concert against the far right, <em>#wirsindmehr</em></li>
+</ul>
+
+<h2>4. The debate about rap</h2>
+
+<ul>
+    <li><strong>Against:</strong> some lyrics insult women, gay people or Jews, or praise violence and drugs.</li>
+    <li><strong>For:</strong> freedom of art. The “I” in a song is a role. Many rappers speak about racism and poverty.</li>
+    <li><strong>Echo, 2018:</strong> two rappers won the prize in spite of a line that mocked prisoners in Auschwitz. Other artists gave back their prizes, and the award was abolished.</li>
+</ul>
+
+<h2>5. The business</h2>
+
+<ul>
+    <li>Turnover in 2025 was <strong>2.4 billion euros</strong>, 84 per cent of it from <strong>streaming</strong>.</li>
+    <li>Vinyl is still growing a little, while CDs are losing.</li>
+    <li>Musicians earn a fraction of a cent for each stream, so they live from concerts and T-shirts.</li>
+</ul>
+
+<h2>6. Festivals</h2>
+
+<p><em>Wacken</em> (metal, 85,000 visitors), <em>Rock am Ring</em>, the <em>Bayreuther Festspiele</em>, the <em>Salzburger Festspiele</em> and the <em>Donauinselfest</em> in Vienna, which is free.</p>
+
+<h2>7. Building an argument</h2>
+
+<ul>
+    <li><em>Musik drückt aus, was man nicht sagen kann.</em></li>
+    <li><em>In dem Lied geht es um…</em></li>
+    <li><em>Der Text regt zum Nachdenken an.</em></li>
+    <li><em>Musik kann verbinden, aber auch ausgrenzen.</em></li>
+</ul>
+
+<div class="exam-tip"><strong>hören</strong> and <strong>zuhören</strong> differ: <em>Ich höre Musik</em>, but <em>Ich höre <strong>dem</strong> Sänger zu</em>. <strong>gefallen</strong> takes the dative: <em>Das Lied gefällt mir.</em></div>
+
+<h2>8. Key words</h2>
+
+<h3>Styles</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Schlager</strong></td><td>sentimental German pop song</td></tr>
+    <tr><td><strong>die Volksmusik</strong></td><td>folk music</td></tr>
+    <tr><td><strong>der Rap</strong></td><td>rap</td></tr>
+    <tr><td><strong>die klassische Musik</strong></td><td>classical music</td></tr>
+    <tr><td><strong>der Techno</strong></td><td>techno</td></tr>
+    <tr><td><strong>die Neue Deutsche Welle</strong></td><td>German pop wave of the early 80s</td></tr>
+</table>
+
+<h3>People</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Sänger</strong></td><td>singer</td></tr>
+    <tr><td><strong>der Komponist</strong></td><td>composer</td></tr>
+    <tr><td><strong>der Liedermacher</strong></td><td>singer-songwriter</td></tr>
+    <tr><td><strong>die Band</strong></td><td>band</td></tr>
+    <tr><td><strong>der Dirigent</strong></td><td>conductor</td></tr>
+    <tr><td><strong>der Chor</strong></td><td>choir</td></tr>
+</table>
+
+<h3>Songs</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Liedtext</strong></td><td>lyrics</td></tr>
+    <tr><td><strong>der Refrain</strong></td><td>chorus</td></tr>
+    <tr><td><strong>die Botschaft</strong></td><td>message</td></tr>
+    <tr><td><strong>gesellschaftskritisch</strong></td><td>critical of society</td></tr>
+    <tr><td><strong>der Ohrwurm</strong></td><td>catchy tune, earworm</td></tr>
+    <tr><td><strong>auswendig</strong></td><td>by heart</td></tr>
+</table>
+
+<h3>Live</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Konzert</strong></td><td>concert</td></tr>
+    <tr><td><strong>auftreten</strong></td><td>to perform</td></tr>
+    <tr><td><strong>die Tournee</strong></td><td>tour</td></tr>
+    <tr><td><strong>das Publikum</strong></td><td>audience</td></tr>
+    <tr><td><strong>die Bühne</strong></td><td>stage</td></tr>
+    <tr><td><strong>der Kartenverkauf</strong></td><td>ticket sales</td></tr>
+</table>
+
+<h3>Industry</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Plattenlabel</strong></td><td>record label</td></tr>
+    <tr><td><strong>der Musikstream</strong></td><td>music stream</td></tr>
+    <tr><td><strong>die Schallplatte</strong></td><td>vinyl record</td></tr>
+    <tr><td><strong>der Künstler</strong></td><td>artist</td></tr>
+    <tr><td><strong>die Einnahmen</strong></td><td>income, takings</td></tr>
+    <tr><td><strong>das Urheberrecht</strong></td><td>copyright</td></tr>
+</table>
+
+<h3>Effect</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>beeinflussen</strong></td><td>to influence</td></tr>
+    <tr><td><strong>ausdrücken</strong></td><td>to express</td></tr>
+    <tr><td><strong>verbinden</strong></td><td>to connect</td></tr>
+    <tr><td><strong>umstritten</strong></td><td>controversial</td></tr>
+    <tr><td><strong>frauenfeindlich</strong></td><td>misogynist</td></tr>
+    <tr><td><strong>der Einfluss</strong></td><td>influence</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/62050d6347c7.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Musik bringt Menschen zusammen.</td><td>Music brings people together.</td></tr>
+    <tr><td>Ich höre jeden Tag Musik.</td><td>I listen to music every day.</td></tr>
+    <tr><td>Der Text ist gesellschaftskritisch.</td><td>The lyrics are critical of society.</td></tr>
+    <tr><td>Sie singt auf Deutsch.</td><td>She sings in German.</td></tr>
+    <tr><td>Rap ist bei Jugendlichen sehr beliebt.</td><td>Rap is very popular with young people.</td></tr>
+    <tr><td>Das Konzert war ausverkauft.</td><td>The concert was sold out.</td></tr>
+    <tr><td>Musiker verdienen wenig am Streaming.</td><td>Musicians earn little from streaming.</td></tr>
+    <tr><td>Das Lied hat eine wichtige Botschaft.</td><td>The song has an important message.</td></tr>
+    <tr><td>Bach ist einer der berühmtesten Komponisten.</td><td>Bach is one of the most famous composers.</td></tr>
+    <tr><td>Viele kennen den Text auswendig.</td><td>Many know the lyrics by heart.</td></tr>
+    <tr><td>Die Band ist vor Tausenden von Fans aufgetreten.</td><td>The band performed in front of thousands of fans.</td></tr>
+    <tr><td>Musik kann unsere Stimmung beeinflussen.</td><td>Music can influence our mood.</td></tr>
+    <tr><td>In der DDR waren manche Lieder verboten.</td><td>In the GDR some songs were banned.</td></tr>
+    <tr><td>Das Festival findet jeden Sommer statt.</td><td>The festival takes place every summer.</td></tr>
+    <tr><td>Musik drückt Gefühle aus.</td><td>Music expresses feelings.</td></tr>
+    <tr><td>Wenn ich singen könnte, würde ich eine Band gründen.</td><td>If I could sing, I would start a band.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/8735ed98d72c.mp3"></audio></p>
+
+<div class="definition">
+    Jahrelang hielten viele Amerikaner „Stille Nacht“ für ein amerikanisches Volkslied. In Wirklichkeit entstand es 1818 in einem Dorf bei Salzburg, weil angeblich die Orgel kaputt war. Der Hilfspfarrer hatte einen Text, der Lehrer Franz Xaver Gruber schrieb am 24. Dezember die Melodie dazu, und am selben Abend sangen die beiden es zur Gitarre. Bezahlt wurden sie dafür nicht. Heute gibt es das Lied in über dreihundert Sprachen, und zu Weihnachten verstummt für drei Minuten sogar der Streit in meiner Familie.
+</div>
+
+<p><strong>In English:</strong> For years many Americans thought that “Silent Night” was an American folk song. In reality it was written in 1818 in a village near Salzburg, supposedly because the organ was broken. The assistant priest had a text, the teacher Franz Xaver Gruber wrote the tune for it on 24 December, and that same evening the two of them sang it to the guitar. They were not paid for it. Today the song exists in more than three hundred languages, and at Christmas even the quarrels in my family fall silent for three minutes.</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Sollte man Lieder mit gewalttätigen Texten verbieten?</h3>
+
+<p><em>Should songs with violent lyrics be banned?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/4690bbfc3cf1.mp3"></audio></p>
+
+<div class="answer">
+    <p>Nur wenn sie zum Hass aufrufen, denn das ist in Deutschland strafbar. Sonst gilt die Kunstfreiheit. 2018 bekamen zwei Rapper den Musikpreis Echo, obwohl eine Zeile über Auschwitz geschmacklos war. Viele Künstler gaben aus Protest ihre Preise zurück, und der Echo wurde abgeschafft. Das war wirksamer als ein Verbot.</p>
+</div>
+
+<h3>Was halten Sie vom Schlager?</h3>
+
+<p><em>What do you think of Schlager?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/fecbd3582e0b.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ehrlich gesagt finde ich die Texte oft kitschig, es geht immer um Sterne und Herzen. Aber auf einer Hochzeit tanzen dazu alle, vom Kind bis zur Oma. Helene Fischer hat außerdem eine tolle Bühnenshow. Man muss Musik nicht immer ernst nehmen. Manchmal reicht es, wenn sie gute Laune macht.</p>
+</div>
+
+<h3>Ist klassische Musik nur noch etwas für Alte?</h3>
+
+<p><em>Is classical music only for old people nowadays?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/9663caa31df4.mp3"></audio></p>
+
+<div class="answer">
+    <p>Nein, obwohl das Publikum im Konzertsaal oft graue Haare hat. In Deutschland lernen über eine Million Schüler ein Instrument an einer Musikschule. Die Elbphilharmonie in Hamburg ist fast immer ausverkauft. Und viele junge Leute hören klassische Musik, ohne es zu merken, zum Beispiel in Filmen und Computerspielen.</p>
+</div>
+
+<h3>Kann Musik politisch etwas verändern?</h3>
+
+<p><em>Can music change anything politically?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/0bc0b9de052b.mp3"></audio></p>
+
+<div class="answer">
+    <p>Allein nicht, aber sie macht Mut. Als Wolf Biermann 1976 die DDR nicht mehr betreten durfte, protestierten viele Künstler, und der Staat verlor an Ansehen. 2018 spielten Bands wie Die Toten Hosen in Chemnitz vor 65 000 Menschen gegen Rechtsextremismus. Ein Lied stoppt keinen Hass, aber es zeigt, dass man nicht allein ist.</p>
+</div>
+
+</div>
+</body>
+</html>

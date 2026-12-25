@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel T.5 — Der Vorleser</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.5 Der Vorleser</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set novel for Paper 2: <em>Der Vorleser</em> by Bernhard Schlink. These notes cover the background, the plot, the characters, the themes and the narrative technique that you need for an essay in German.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Bernhard Schlink was born in 1944 near Bielefeld and grew up in Heidelberg. He was a professor of law and a judge, and had written crime novels before this book. <em>Der Vorleser</em> came out in 1995 and was translated into dozens of languages. The film <em>The Reader</em> by Stephen Daldry followed in 2008.</p>
+
+<p>Schlink belongs to the <strong>second generation</strong>: people who were children at the end of the war and later asked what their parents had done. Important dates are the Auschwitz trials in Frankfurt from 1963 and the student movement of 1968.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>Part One, end of the 1950s.</strong> Michael Berg, 15, is ill with jaundice. Hanna Schmitz, a 36-year-old tram conductor, helps him in the street. A secret relationship begins between the schoolboy and the adult. He reads aloud to her. She is often cold or angry without explaining why. One day she has disappeared.</p>
+
+<p><strong>Part Two, some years later.</strong> Michael is studying law. In a trial of former camp guards he recognises Hanna. She had worked for the SS in Auschwitz and in a smaller camp near Kraków. On a march to the west in the winter, prisoners were locked in a church. When it was hit by bombs and burned, the guards did not open the doors. Only a mother and her daughter survived.</p>
+
+<p>The other women claim that Hanna was in charge and wrote the report. To avoid a handwriting test, she says that it is true. Michael realises that she can neither read nor write. He says nothing. She is sentenced to life in prison.</p>
+
+<p><strong>Part Three.</strong> Michael marries, has a daughter and gets divorced. He records books on cassettes and sends them to Hanna. With their help she teaches herself to read and write. She sends short greetings, but he never writes back. After 18 years she is going to be released. He visits her once and arranges a flat and a job. On the morning of her release she hangs herself. Michael takes her savings to the surviving daughter in New York.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Michael Berg</strong></td><td>narrator, sensitive, unable to let go</td></tr>
+    <tr><td><strong>Hanna Schmitz</strong></td><td>proud, orderly, hard, ashamed of her secret</td></tr>
+    <tr><td><strong>Michael's father</strong></td><td>philosopher, distant, speaks of freedom and dignity</td></tr>
+    <tr><td><strong>The daughter</strong></td><td>survivor and writer, clear and unsentimental</td></tr>
+    <tr><td><strong>The presiding judge</strong></td><td>wants to be fair, but has no answer for Hanna</td></tr>
+    <tr><td><strong>The other defendants</strong></td><td>put the blame on Hanna</td></tr>
+    <tr><td><strong>Gertrud and Julia</strong></td><td>Michael's ex-wife and daughter, pay for his distance</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Guilt.</strong> Hanna's guilt is a matter of facts. Michael's lies in love, silence and distance.</li>
+    <li><strong>Shame.</strong> Hanna fears being exposed as illiterate more than being seen as a criminal.</li>
+    <li><strong>Understanding and condemning.</strong> Michael wants to do both and finds that he can't.</li>
+    <li><strong>Coming to terms with the past</strong> (<em>Vergangenheitsbewältigung</em>). How do you live with people who were guilty and whom you loved?</li>
+    <li><strong>Power and dependence.</strong> Hanna is an adult, and Michael is a boy. What he calls love has damaged him for life.</li>
+    <li><strong>Reading and literature.</strong> Books bring people together, but education alone doesn't make them good.</li>
+</ul>
+
+<h2>5. Language and technique</h2>
+
+<table>
+    <tr><th>Technique</th><th>Effect</th></tr>
+    <tr><td><strong>First-person narrator looking back</strong></td><td>we see Hanna only through his eyes</td></tr>
+    <tr><td><strong>Many questions</strong></td><td>doubt, no easy answers</td></tr>
+    <tr><td><strong>Short chapters, simple language</strong></td><td>sober, like a statement in court</td></tr>
+    <tr><td><strong>Clues planted early</strong></td><td>on a second reading everything looks different</td></tr>
+    <tr><td><strong>Three parts</strong></td><td>closeness, judgement, distance</td></tr>
+</table>
+
+<table>
+    <tr><th>Motif</th><th>What it suggests</th></tr>
+    <tr><td>reading aloud</td><td>closeness, power, a hidden secret</td></tr>
+    <tr><td>washing and bathing</td><td>a wish for purity</td></tr>
+    <tr><td>the house in Michael's dreams</td><td>a past that he can't enter or leave</td></tr>
+    <tr><td>the tea tin</td><td>what was stolen from the victims</td></tr>
+</table>
+
+<div class="definition">
+    <strong>The key question.</strong> Hanna asks the judge what he would have done in her place. His answer is weak, and the reader has to find a better one.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Some readers praise the novel because it does not show perpetrators as monsters.</li>
+    <li>Others say that it creates too much sympathy for Hanna and tells us too little about the victims.</li>
+    <li>Does her illiteracy explain anything, or is it a distraction? Many people who could read did the same as she did.</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a detail from the novel, and explain what Schlink achieves with it.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Schlink stellt Fragen, statt einfache Antworten zu geben.</em></li>
+    <li><em>Hanna schämt sich mehr für ihre Schwäche als für ihre Taten.</em></li>
+    <li><em>Verstehen bedeutet nicht entschuldigen.</em></li>
+    <li><em>Michael steht stellvertretend für die zweite Generation.</em></li>
+    <li><em>Die Ich-Perspektive beeinflusst unser Urteil über Hanna.</em></li>
+    <li><em>Der Roman setzt sich mit der Schuld der Deutschen auseinander.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Vorleser</strong></td><td>person who reads aloud</td></tr>
+    <tr><td><strong>vorlesen</strong></td><td>to read aloud</td></tr>
+    <tr><td><strong>die Analphabetin</strong></td><td>illiterate woman</td></tr>
+    <tr><td><strong>die Scham</strong></td><td>shame</td></tr>
+    <tr><td><strong>sich schämen für</strong></td><td>to be ashamed of</td></tr>
+    <tr><td><strong>die Schuld</strong></td><td>guilt</td></tr>
+    <tr><td><strong>die Angeklagte</strong></td><td>defendant (f)</td></tr>
+    <tr><td><strong>der Prozess</strong></td><td>trial</td></tr>
+    <tr><td><strong>das Urteil</strong></td><td>verdict, judgement</td></tr>
+    <tr><td><strong>die Aufseherin</strong></td><td>female guard</td></tr>
+    <tr><td><strong>die Vergangenheitsbewältigung</strong></td><td>coming to terms with the past</td></tr>
+    <tr><td><strong>verurteilen</strong></td><td>to condemn, sentence</td></tr>
+    <tr><td><strong>der Täter</strong></td><td>perpetrator</td></tr>
+    <tr><td><strong>die Überlebende</strong></td><td>survivor (f)</td></tr>
+    <tr><td><strong>der Selbstmord</strong></td><td>suicide</td></tr>
+    <tr><td><strong>verdrängen</strong></td><td>to repress, push away</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie, warum Hanna vor Gericht die Unwahrheit sagt.</strong></p>
+
+<div class="answer">
+    <p>Als der Richter eine Schriftprobe verlangt, behauptet Hanna, sie habe den Bericht über den Brand allein geschrieben. In Wirklichkeit kann sie weder lesen noch schreiben. Die Scham darüber ist so groß, dass sie lieber eine lebenslange Strafe annimmt, als ihr Geheimnis zu verraten. Der Leser versteht ihr Verhalten, ohne es für richtig zu halten. Schlink zeigt daran, dass sich Hanna für ihre Schwäche mehr schämt als für ihre Verbrechen. Gerade dieses Missverhältnis macht die Figur so verstörend.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie Michael mit seiner Schuld umgeht.</strong></p>
+
+<div class="answer">
+    <p>Michael erkennt während des Prozesses Hannas Geheimnis und könnte ihre Strafe wahrscheinlich mildern. Er spricht mit seinem Vater und geht sogar zum Richter, sagt aber nichts. Später schickt er ihr Kassetten ins Gefängnis, vermeidet jedoch jedes persönliche Wort. So hält er zugleich Nähe und Abstand. Nach ihrem Tod fragt er sich, ob er sie verraten hat. Dass er ihre Geschichte aufschreibt, ist ein Versuch, sich von ihr zu befreien. Ganz gelingt es ihm nicht, denn seine Fragen bleiben offen.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Hanna ist Täterin und Opfer zugleich.“ Inwieweit stimmen Sie dieser Aussage zu? (“Hanna is both a perpetrator and a victim.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie, wie Schlink das Thema Schuld behandelt. (Analyse how Schlink deals with the theme of guilt.)</li>
+    <li>Untersuchen Sie die Bedeutung des Analphabetismus im Roman. (Examine the importance of illiteracy in the novel.)</li>
+    <li>Analysieren Sie die Beziehung zwischen Michael und Hanna. (Analyse the relationship between Michael and Hanna.)</li>
+    <li>Untersuchen Sie Michaels Rolle als Erzähler. (Examine Michael's role as narrator.)</li>
+    <li>„Der Roman verlangt zu viel Mitgefühl für eine Täterin.“ Nehmen Sie Stellung. (“The novel asks for too much sympathy for a perpetrator.” Give your view.)</li>
+    <li>Analysieren Sie, wie der Generationenkonflikt dargestellt wird. (Analyse how the conflict between the generations is presented.)</li>
+    <li>Untersuchen Sie die Bedeutung des Prozesses für den Roman. (Examine the importance of the trial for the novel.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

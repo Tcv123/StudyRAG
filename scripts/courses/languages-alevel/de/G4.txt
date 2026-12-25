@@ -1,0 +1,183 @@
+# The passive and word order
+## green
+Which means “the house is being built”? | Das Haus wird gebaut. | Das Haus ist gebaut. | Das Haus baut. | Das Haus wird bauen.
+Which means “the letter was written” (the action)? | Der Brief wurde geschrieben. | Der Brief wird geschrieben. | Der Brief war schreiben. | Der Brief würde geschrieben.
+Which verb do you need for the passive in German? | werden | sein | haben | lassen
+Which word introduces the person who does it in a passive sentence? | von | bei | mit | aus
+Which word order is right after “weil”? | weil ich krank bin | weil ich bin krank | weil bin ich krank | weil krank ich bin
+Which word order is right after “denn”? | denn ich bin krank | denn ich krank bin | denn bin ich krank | denn krank ich bin
+Which word order is right with “morgen” first? | Morgen fahre ich nach Bonn. | Morgen ich fahre nach Bonn. | Morgen nach Bonn ich fahre. | Fahre morgen ich nach Bonn.
+Which conjunction sends the verb to the end? | obwohl | aber | und | oder
+Which conjunction does not change the word order? | aber | dass | wenn | bevor
+Which means “in order to learn German”? | um Deutsch zu lernen | für Deutsch zu lernen | um zu lernen Deutsch | zu Deutsch lernen
+Which means “without asking”? | ohne zu fragen | ohne fragen | ohne fragend | ohne gefragt zu
+Which means “I hope to come”? | Ich hoffe zu kommen. | Ich hoffe kommen. | Ich hoffe um kommen. | Ich hoffe zum kommen.
+Which verb needs no “zu” before the infinitive? | können | versuchen | hoffen | beginnen
+Which negative fills the gap: “Ich habe ___ Zeit”? | keine | nicht | nichts | nie keine
+Which means “he never eats meat”? | Er isst nie Fleisch. | Er isst kein nie Fleisch. | Er nicht isst Fleisch nie. | Er isst Fleisch niemand.
+Which means “nobody knows it”? | Niemand weiß es. | Nichts weiß es. | Kein weiß es. | Niemand es weiß.
+Which order is usual in German? | time, manner, place | place, time, manner | manner, place, time | place, manner, time
+Which means “the shop is closed” (the state)? | Das Geschäft ist geschlossen. | Das Geschäft wird schließen. | Das Geschäft hat geschlossen worden. | Das Geschäft wurde schließen.
+Which means “not only … but also”? | nicht nur … sondern auch | nicht nur … aber auch | kein nur … sondern | weder … sondern auch
+Which means “neither … nor”? | weder … noch | entweder … oder | sowohl … als auch | weder … oder
+## amber
+Which means “the law has been changed”? | Das Gesetz ist geändert worden. | Das Gesetz hat geändert worden. | Das Gesetz ist geändert geworden. | Das Gesetz wird geändert worden.
+Which means “the law must be changed”? | Das Gesetz muss geändert werden. | Das Gesetz muss werden geändert. | Das Gesetz muss geändert worden. | Das Gesetz muss ändern werden.
+Which means “the town was destroyed by bombs”? | Die Stadt wurde durch Bomben zerstört. | Die Stadt wurde für Bomben zerstört. | Die Stadt wurde durch Bomben zerstören. | Die Stadt war bei Bomben zerstörend.
+Which means “German is spoken here”? | Hier wird Deutsch gesprochen. | Hier ist Deutsch sprechen. | Hier Deutsch wird gesprochen. | Hier würde Deutsch sprechen.
+Which means “I was helped”? | Mir wurde geholfen. | Ich wurde geholfen. | Mich wurde geholfen. | Ich war geholfen.
+Which means “people say”? | Man sagt | Mann sagt | Es sagen | Man sagen
+Which sentence avoids the passive with “sich lassen”? | Das Problem lässt sich lösen. | Das Problem lässt sich gelöst. | Das Problem lässt lösen sich. | Das Problem lässt zu lösen.
+Which means “that cannot be explained easily”? | Das ist nicht leicht zu erklären. | Das ist nicht leicht erklären. | Das ist nicht leicht erklärt zu. | Das nicht ist leicht zu erklären.
+Which word order is right after “obwohl”? | Obwohl er müde war, arbeitete er weiter. | Obwohl er müde war, er arbeitete weiter. | Obwohl er war müde, arbeitete er weiter. | Obwohl war er müde, er arbeitete weiter.
+Which word order is right after “ob”? | Ich weiß nicht, ob er morgen kommt. | Ich weiß nicht, ob er kommt morgen. | Ich weiß nicht, ob kommt er morgen. | Ich nicht weiß, ob er morgen kommt.
+Which word order is right after “dass”? | Sie sagt, dass sie den Film schon gesehen hat. | Sie sagt, dass sie hat den Film schon gesehen. | Sie sagt, dass sie den Film schon hat gesehen. | Sie sagt, dass hat sie den Film schon gesehen.
+Which means “instead of working, he slept”? | Statt zu arbeiten, schlief er. | Statt arbeiten, er schlief. | Statt zu arbeiten, er schlief. | Statt er arbeitet, schlief er.
+Which means “she does it so that he is happy”? | Sie tut es, damit er glücklich ist. | Sie tut es, um er glücklich zu sein. | Sie tut es, damit er ist glücklich. | Sie tut es, so dass glücklich ist er.
+Which word fills the gap: “Er ist krank, ___ bleibt er zu Hause”? | deshalb | weil | denn | dass
+Which word fills the gap: “Es war kalt, ___ gingen wir schwimmen”? | trotzdem | obwohl | trotz | denn
+Which word fills the gap: “Nicht Berlin, ___ Bonn war die Hauptstadt”? | sondern | aber | denn | oder
+Where does “nicht” go: “Ich habe den Film gesehen”? | Ich habe den Film nicht gesehen. | Ich habe nicht den Film gesehen nicht. | Ich nicht habe den Film gesehen. | Ich habe den Film gesehen nicht.
+Which means “the sleeping child”? | das schlafende Kind | das geschlafene Kind | das schlafen Kind | das schläfende Kind
+Which means “the destroyed city”? | die zerstörte Stadt | die zerstörende Stadt | die zerstört Stadt | die zerstören Stadt
+Which means “he has his hair cut”? | Er lässt sich die Haare schneiden. | Er hat seine Haare schneiden. | Er lässt sich die Haare geschnitten. | Er macht sich die Haare schneiden.
+## red
+Which is the best German for “the wall had been built overnight”? | Die Mauer war über Nacht gebaut worden. | Die Mauer hatte über Nacht gebaut worden. | Die Mauer war über Nacht gebaut geworden. | Die Mauer wurde über Nacht gebaut gewesen.
+Which is the best German for “more flats would have to be built”? | Es müssten mehr Wohnungen gebaut werden. | Es mussten mehr Wohnungen bauen werden. | Es müssten mehr Wohnungen gebaut worden. | Es müsste mehr Wohnungen zu bauen werden.
+Which is the best German for “he was given a second chance”? | Ihm wurde eine zweite Chance gegeben. | Er wurde eine zweite Chance gegeben. | Ihn wurde eine zweite Chance gegeben. | Ihm wurde einer zweiten Chance gegeben.
+Which is the best German for “the problems caused by tourism”? | die durch den Tourismus verursachten Probleme | die durch den Tourismus verursachenden Probleme | die durch dem Tourismus verursachte Probleme | die Probleme durch verursacht den Tourismus
+Which is the best German for “the question can hardly be answered”? | Die Frage lässt sich kaum beantworten. | Die Frage lässt sich kaum beantwortet. | Die Frage kann kaum beantworten werden. | Die Frage ist kaum beantworten.
+Which is the best German for “I don't believe that he has been able to do it”? | Ich glaube nicht, dass er es hat tun können. | Ich glaube nicht, dass er es tun können hat. | Ich glaube nicht, dass er hat es tun gekonnt. | Ich nicht glaube, dass er es tun hat können.
+Which is the best German for “both the young and the old were affected”? | Sowohl die Jungen als auch die Alten waren betroffen. | Beide die Jungen und die Alten waren betroffen. | Sowohl die Jungen wie auch und die Alten waren betreffen. | Weder die Jungen noch die Alten waren betroffen.
+Which is the best German for “the more people protested, the more nervous the government became”? | Je mehr Menschen protestierten, desto nervöser wurde die Regierung. | Je mehr Menschen protestierten, desto die Regierung wurde nervöser. | Desto mehr Menschen protestierten, je nervöser wurde die Regierung. | Je mehr protestierten Menschen, desto nervöser wurde die Regierung.
+Which is the best German for “it was only in 1990 that the country was reunited”? | Erst 1990 wurde das Land wiedervereinigt. | Nur 1990 wurde das Land wiedervereinigt. | Erst 1990 das Land wurde wiedervereinigt. | Es war nur in 1990, dass das Land wiedervereinigte.
+Which is the best German for “the refugees, who were exhausted, were taken to a school”? | Die Flüchtlinge, die erschöpft waren, wurden in eine Schule gebracht. | Die Flüchtlinge, die waren erschöpft, wurden in eine Schule gebracht. | Die Flüchtlinge, die erschöpft waren, wurden in einer Schule bringen. | Die Flüchtlinge, wer erschöpft waren, wurden in eine Schule gebracht.
+## rules
+How do you form the passive? | werden + past participle: Das Haus wird gebaut
+What are the passive forms in the past? | Imperfect: wurde gebaut. Perfect: ist gebaut worden. Pluperfect: war gebaut worden
+How do you form the passive with a modal verb? | Modal + past participle + werden: Das muss gemacht werden, das konnte gemacht werden
+How do you say “by” in the passive? | von + dative for people: von der Polizei. durch + accusative for the means or cause: durch ein Feuer
+What is the difference between “wird geöffnet” and “ist geöffnet”? | werden shows the action, being opened. sein shows the state, open
+How do verbs with the dative form the passive? | The dative stays, and the verb is singular: Ihm wurde geholfen, uns wurde gesagt
+How can you avoid the passive? | With man, with sich lassen + infinitive, or with sein + zu + infinitive: Man kann es sehen, es lässt sich sehen, es ist zu sehen
+What is the passive without a subject? | It describes an activity in general: Es wurde getanzt. Hier wird nicht geraucht
+Where does the verb stand in a main clause? | It is the second idea: Gestern habe ich ihn gesehen. Seit 1990 ist das Land vereint
+Where does the verb stand in a subordinate clause? | At the end, with the part that changes last: weil er es vergessen hat
+What happens when the subordinate clause comes first? | It counts as the first idea, so the main verb follows the comma: Wenn er kommt, gehen wir
+Which conjunctions send the verb to the end? | weil, dass, obwohl, wenn, als, ob, bevor, nachdem, während, damit, sodass, bis, seitdem, falls
+Which conjunctions do not change the order? | aber, denn, oder, sondern, und
+Which linking words are followed by the verb? | deshalb, trotzdem, dann, außerdem, allerdings, jedoch: Trotzdem kam er
+What is the normal order inside a sentence? | Time, manner, place: Sie fährt morgen mit dem Zug nach Köln
+Where does “nicht” go? | At the end, but before a participle, infinitive, prefix, adjective or place phrase: Er ist nicht reich. Sie wohnt nicht hier
+When do you use “kein”? | To negate a noun with ein or no article: Ich habe kein Geld. Otherwise use nicht
+When do you use “um … zu” and when “damit”? | um … zu when both parts have the same subject. damit when they are different
+Which verbs are followed by an infinitive without “zu”? | Modal verbs, lassen, sehen, hören, gehen, bleiben: Ich höre ihn kommen
+How do you use participles as adjectives? | Infinitive + d + ending for “-ing”: die steigenden Preise. Past participle + ending: die gestohlenen Bilder
+## tr
+The bridge is being repaired. | Die Brücke wird repariert.
+The museum was opened in 2001. | Das Museum wurde 2001 eröffnet.
+He was arrested by the police. | Er wurde von der Polizei verhaftet.
+The problem has not yet been solved. | Das Problem ist noch nicht gelöst worden.
+Something must be done. | Es muss etwas getan werden.
+Many mistakes could have been avoided. | Viele Fehler hätten vermieden werden können.
+Although it was late, they went on working. | Obwohl es spät war, arbeiteten sie weiter.
+I don't know why he said that. | Ich weiß nicht, warum er das gesagt hat.
+She learns German in order to work in Vienna. | Sie lernt Deutsch, um in Wien zu arbeiten.
+He left without saying goodbye. | Er ging, ohne sich zu verabschieden.
+Because of that, many people are angry. | Deshalb sind viele Menschen wütend.
+They fled so that their children could live in safety. | Sie flohen, damit ihre Kinder in Sicherheit leben konnten.
+Neither he nor she wanted to speak. | Weder er noch sie wollte sprechen.
+You can't change that any more. | Das lässt sich nicht mehr ändern.
+While he was cooking, she read the newspaper. | Während er kochte, las sie die Zeitung.
+In Switzerland four languages are spoken. | In der Schweiz werden vier Sprachen gesprochen.
+We were not told anything. | Uns wurde nichts gesagt.
+The book, which was banned at that time, is a classic today. | Das Buch, das damals verboten war, ist heute ein Klassiker.
+Rising prices are a problem. | Steigende Preise sind ein Problem.
+It is important to learn from history. | Es ist wichtig, aus der Geschichte zu lernen.
+Since the Wall fell, a lot has changed. | Seitdem die Mauer gefallen ist, hat sich viel verändert.
+She not only sings but also writes the lyrics. | Sie singt nicht nur, sondern schreibt auch die Texte.
+Nobody was injured. | Niemand wurde verletzt.
+Not everybody agrees with it. | Nicht alle sind damit einverstanden.
+He had his car repaired. | Er ließ sein Auto reparieren.
+Before the law was changed, women needed permission. | Bevor das Gesetz geändert wurde, brauchten Frauen eine Erlaubnis.
+In my opinion, that is not true. | Meiner Meinung nach stimmt das nicht.
+The city was rebuilt after the war. | Die Stadt wurde nach dem Krieg wiederaufgebaut.
+## forms
+Das Buch ___ in viele Sprachen übersetzt. (present passive helper) | wird
+Die Kirche ___ 1945 zerstört. (imperfect passive helper) | wurde
+Der Dieb ist gefasst ___. (perfect passive) | worden
+Die Fenster müssen geputzt ___. (passive infinitive) | werden
+Die Tür war von jemandem geöffnet ___. (pluperfect passive) | worden
+Das Haus wurde ___ einem Architekten aus Wien gebaut. (by) | von
+Das Dorf wurde ___ eine Lawine zerstört. (by) | durch
+___ wurde sofort geholfen. (er, dative) | Ihm
+Hier ___ nicht geraucht. (passive helper) | wird
+Er blieb zu Hause, ___ er krank war. (because) | weil
+Er blieb zu Hause, ___ er war krank. (because, no change of order) | denn
+___ er krank war, ging er zur Arbeit. (although) | Obwohl
+Er war krank, ___ ging er zur Arbeit. (nevertheless) | trotzdem
+Ich frage mich, ___ das stimmt. (whether) | ob
+Warte hier, ___ ich zurückkomme! (until) | bis
+Sie spart, ___ ein Auto zu kaufen. (in order) | um
+Ich hoffe, dich bald ___ sehen. (missing word) | zu
+Er half mir, ohne lange ___. (überlegen, with zu) | zu überlegen
+Vergiss nicht, das Licht ___! (ausmachen, with zu) | auszumachen
+Sie ließ das Kind ___. (schlafen) | schlafen
+Das ist kein Problem, ___ eine Chance. (but) | sondern
+Entweder er geht, ___ ich gehe. (or) | oder
+Weder Geld ___ Ruhm machten ihn glücklich. (nor) | noch
+Sowohl Kinder ___ auch Erwachsene lieben das Buch. (missing word) | als
+Ich habe ___ Lust, ins Kino zu gehen. (no) | keine
+Er hat mir ___ geglaubt. (not) | nicht
+Die ___ Preise machen vielen Sorgen. (steigen, present participle) | steigenden
+Das ___ Kind weinte. (verletzen, past participle) | verletzte
+Der ___ Fluss ist gefährlich. (reißen, present participle) | reißende
+Je länger man wartet, ___ schwieriger wird es. (the) | desto
+Ich glaube, dass er morgen ___. (ankommen) | ankommt
+Das Rätsel lässt ___ leicht lösen. (missing word) | sich
+Es ___ viel gelacht. (imperfect passive helper) | wurde
+Das Gesetz soll nächstes Jahr geändert ___. (passive infinitive) | werden
+___ dem Essen muss man die Hände waschen. (before) | Vor
+## fix
+Das Haus ist in 1900 gebaut. | Das Haus wurde 1900 gebaut.
+Ich wurde von meiner Mutter geholfen. | Mir wurde von meiner Mutter geholfen.
+Der Film ist gedreht geworden. | Der Film ist gedreht worden.
+Weil er ist müde, geht er ins Bett. | Weil er müde ist, geht er ins Bett.
+Heute ich habe keine Zeit. | Heute habe ich keine Zeit.
+Ich lerne Deutsch für in Berlin zu arbeiten. | Ich lerne Deutsch, um in Berlin zu arbeiten.
+Ich habe nicht ein Auto. | Ich habe kein Auto.
+Er kann nicht zu kommen. | Er kann nicht kommen.
+Wenn ich Zeit habe, ich helfe dir. | Wenn ich Zeit habe, helfe ich dir.
+Sie ist weder dumm oder faul. | Sie ist weder dumm noch faul.
+Ich weiß, dass er hat recht. | Ich weiß, dass er recht hat.
+Wir fahren nach Köln morgen mit dem Bus. | Wir fahren morgen mit dem Bus nach Köln.
+Das Stück wurde bei Brecht geschrieben. | Das Stück wurde von Brecht geschrieben.
+Er spricht nicht Deutsch, aber Englisch. | Er spricht nicht Deutsch, sondern Englisch.
+Trotzdem er arm war, half er allen. | Obwohl er arm war, half er allen.
+## change
+= Put the sentence into the passive. Leave out “man”.
+Man baut hier eine Schule. | Hier wird eine Schule gebaut.
+Man öffnete die Grenze. | Die Grenze wurde geöffnet.
+Man hat das Bild gestohlen. | Das Bild ist gestohlen worden.
+Man muss den Text übersetzen. | Der Text muss übersetzt werden.
+Man half den Opfern. | Den Opfern wurde geholfen.
+= Join the sentences with the conjunction given.
+Er lernt viel. Er hat morgen eine Prüfung. (weil) | Er lernt viel, weil er morgen eine Prüfung hat.
+Sie ist reich. Sie ist nicht glücklich. (obwohl) | Obwohl sie reich ist, ist sie nicht glücklich.
+Ich stehe früh auf. Ich will den Zug erreichen. (um … zu) | Ich stehe früh auf, um den Zug zu erreichen.
+Er kam nach Hause. Alle schliefen schon. (als) | Als er nach Hause kam, schliefen alle schon.
+Sie spricht langsam. Alle verstehen sie. (damit) | Sie spricht langsam, damit alle sie verstehen.
+## explain
+Explain how to form the passive in different tenses. | the passive uses werden with a past participle; the present is wird gebaut and the imperfect wurde gebaut; in the perfect use ist with worden, as in ist gebaut worden; after a modal verb use the participle with werden
+Explain three ways to avoid the passive. | man with an active verb is the simplest, as in Man sagt; sich lassen with an infinitive means can be done; sein with zu and an infinitive means can or must be done; an active sentence with a clear subject is often best
+Explain the rules for the position of the verb. | in a main clause the verb is the second idea; after conjunctions such as weil and obwohl it goes to the end; if the subordinate clause comes first, the main verb follows the comma; aber, denn, oder, sondern and und do not change the order
+Explain the difference between aber and sondern and between nicht and kein. | sondern corrects a negative statement, as in nicht heute, sondern morgen; aber adds a contrast without correcting; kein negates a noun with ein or without an article; nicht negates everything else, for example verbs and adjectives
+## long
+The old theatre in our street was closed in 2019. It had been built by a rich merchant who loved opera. For years nothing was done, although the roof was leaking. Last winter it was supposed to be pulled down. Then a few neighbours met in order to save it. They repaired the seats themselves without being paid for it. Since then plays have been performed there every weekend. Neither the city nor the owner had believed that this was possible. | Das alte Theater in unserer Straße wurde 2019 geschlossen. Es war von einem reichen Kaufmann gebaut worden, der die Oper liebte. Jahrelang wurde nichts getan, obwohl das Dach undicht war. Letzten Winter sollte es abgerissen werden. Dann trafen sich ein paar Nachbarn, um es zu retten. Sie reparierten die Sitze selbst, ohne dafür bezahlt zu werden. Seitdem werden dort jedes Wochenende Stücke aufgeführt. Weder die Stadt noch der Besitzer hatte geglaubt, dass das möglich ist.
+After the letter had been translated, the family finally understood what had happened. The grandfather had not been killed in the war but had been taken to a camp in the east. There he was looked after by a woman whose own son was missing. Because he spoke no Russian, they communicated with drawings. One of them had been put in the envelope. It shows two hands holding a loaf of bread. Today it hangs in the kitchen so that nobody forgets it. | Nachdem der Brief übersetzt worden war, verstand die Familie endlich, was geschehen war. Der Großvater war nicht im Krieg getötet, sondern in ein Lager im Osten gebracht worden. Dort wurde er von einer Frau gepflegt, deren eigener Sohn vermisst wurde. Weil er kein Russisch sprach, verständigten sie sich mit Zeichnungen. Eine davon war in den Umschlag gelegt worden. Sie zeigt zwei Hände, die ein Brot halten. Heute hängt sie in der Küche, damit niemand es vergisst.
+## in
+In dem Dorf wurde nie über das leere Haus gesprochen. Man ging daran vorbei, ohne den Kopf zu heben. Erst als die Mauern abgerissen werden sollten, meldete sich eine neunzigjährige Frau. Unter dem Keller sei ein zweiter Raum, sagte sie, in dem 1943 vier Menschen versteckt worden seien. Niemand habe sie je danach gefragt. Die Arbeiter fanden einen Tisch, vier Teller und an der Wand mehr als sechshundert Striche. Das Haus steht heute unter Denkmalschutz. | In the village the empty house was never talked about. People walked past it without raising their heads. It was only when the walls were about to be pulled down that a ninety-year-old woman came forward. There was a second room under the cellar, she said, in which four people had been hidden in 1943. Nobody had ever asked her about it. The workmen found a table, four plates and more than six hundred lines on the wall. Today the house is a protected monument.
+Dass der berühmte Pianist nicht kommen würde, war dem Publikum um acht Uhr noch nicht mitgeteilt worden. Hinter der Bühne wurde heftig telefoniert. Schließlich ließ sich der Hausmeister überreden, der, wie nur seine Frau wusste, jede Nacht am Flügel übte. Er zog die Jacke des Dirigenten an, die viel zu groß war. Nach dem letzten Ton blieb es so still, dass man die Heizung hörte. Dann standen alle auf, zuerst seine Frau. | At eight o'clock the audience had not yet been told that the famous pianist would not be coming. Backstage there were frantic telephone calls. In the end the caretaker let himself be persuaded, who, as only his wife knew, practised on the grand piano every night. He put on the conductor's jacket, which was much too big. After the last note it stayed so quiet that you could hear the heating. Then everybody stood up, his wife first.
+## write
+Describe a building or place with an interesting history in about 90 words. Use the passive in three tenses and at least three subordinate clauses. | Die Dresdner Frauenkirche wurde im 18. Jahrhundert gebaut und im Februar 1945 durch Bomben zerstört. In der DDR blieb die Ruine stehen, weil sie an den Krieg erinnern sollte. Nachdem Deutschland wiedervereinigt worden war, sammelten Bürger Geld, um die Kirche wiederaufzubauen. Auch aus Großbritannien wurde gespendet. Das goldene Kreuz ist von einem Schmied aus London gemacht worden, dessen Vater die Stadt bombardiert hatte. Seit 2005 kann man das Gebäude wieder besichtigen. Die dunklen Steine stammen aus der alten Kirche. So wird nichts versteckt, und trotzdem ist etwas Neues entstanden.
+Give your opinion on a rule at your school in about 90 words. Use obwohl, um … zu, nicht nur … sondern auch and one passive. | An unserer Schule werden die Handys morgens eingesammelt. Zuerst war ich dagegen, weil ich in der Pause gern Musik höre. Inzwischen sehe ich das anders, obwohl ich es nicht gern zugebe. Seitdem es die Regel gibt, wird auf dem Hof nicht nur gespielt, sondern auch wieder gestritten, und das gehört dazu. Man muss sich ansehen, um einander zu verstehen. Allerdings sollten die Älteren ihr Handy behalten dürfen, damit sie Verantwortung lernen. Eine Regel ist gut, wenn sie erklärt wird. Wird sie nur befohlen, sucht jeder nach einem Trick.

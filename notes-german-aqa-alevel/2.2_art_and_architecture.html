@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.2 — Art and Architecture</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Art and Architecture</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Artists and architects of the German-speaking world, how their work has changed over time, and what art and buildings mean in daily life.</p>
+
+<h2>1. A short history</h2>
+
+<table>
+    <tr><th>Period</th><th>Names and works</th><th>What to say</th></tr>
+    <tr><td>around 1500</td><td><strong>Albrecht Dürer</strong></td><td>self-portraits, exact studies of nature</td></tr>
+    <tr><td>Romanticism</td><td><strong>Caspar David Friedrich</strong></td><td>a small person in front of a huge landscape</td></tr>
+    <tr><td>around 1900, Vienna</td><td><strong>Gustav Klimt</strong>, <em>Der Kuss</em></td><td>gold, ornament, <em>Jugendstil</em></td></tr>
+    <tr><td>Expressionism</td><td><strong>Franz Marc</strong>, <strong>Ernst Ludwig Kirchner</strong></td><td>strong colours, feelings more important than reality</td></tr>
+    <tr><td>between the wars</td><td><strong>Käthe Kollwitz</strong>, <strong>Otto Dix</strong></td><td>poverty and war</td></tr>
+    <tr><td>after 1945</td><td><strong>Joseph Beuys</strong>, <strong>Gerhard Richter</strong>, <strong>Anselm Kiefer</strong></td><td>dealing with the past, new materials</td></tr>
+</table>
+
+<h2>2. The Bauhaus (1919 to 1933)</h2>
+
+<ul>
+    <li>founded by <strong>Walter Gropius</strong> in Weimar, then in <strong>Dessau</strong> and, for a short time, in Berlin</li>
+    <li>art and craft belong together</li>
+    <li>simple shapes, glass and steel, no decoration</li>
+    <li>good design for ordinary people</li>
+    <li>closed under the Nazis. Teachers such as Mies van der Rohe took the ideas to the United States.</li>
+</ul>
+
+<div class="definition">
+    <strong>Entartete Kunst.</strong> In 1937 the Nazis showed about 650 modern works in Munich in order to mock them. About two million people came. Many works were sold abroad or destroyed. That is why the freedom of art is protected in the German constitution.
+</div>
+
+<h2>3. Buildings to know</h2>
+
+<table>
+    <tr><th>Building</th><th>Why it matters</th></tr>
+    <tr><td><strong>Kölner Dom</strong></td><td>begun in 1248, finished in 1880</td></tr>
+    <tr><td><strong>Schloss Neuschwanstein</strong></td><td>the fairy-tale castle of Ludwig II</td></tr>
+    <tr><td><strong>Reichstagsgebäude</strong>, Berlin</td><td>Norman Foster's glass dome of 1999: citizens look down on parliament</td></tr>
+    <tr><td><strong>Frauenkirche</strong>, Dresden</td><td>destroyed in 1945, reopened in 2005, a sign of reconciliation</td></tr>
+    <tr><td><strong>Elbphilharmonie</strong>, Hamburg</td><td>opened in 2017, ten times more expensive than planned, now loved</td></tr>
+    <tr><td><strong>Hundertwasserhaus</strong>, Vienna</td><td>bright colours, uneven floors, trees on the roof</td></tr>
+    <tr><td><strong>Plattenbauten</strong></td><td>concrete blocks of the GDR: warm, modern homes for many</td></tr>
+</table>
+
+<h2>4. Art in everyday life</h2>
+
+<ul>
+    <li><strong>Street art</strong> in Berlin, Mannheim and Leipzig: legal walls against illegal <em>Graffiti</em></li>
+    <li><strong>die documenta</strong> in Kassel, every five years. <em>7000 Eichen</em> by Beuys changed the whole city.</li>
+    <li><strong>Memorials</strong> such as the <em>Stolpersteine</em>, small brass stones in front of the houses of people murdered by the Nazis. Is that art, or memory? Perhaps both.</li>
+    <li><strong>Design</strong> in chairs, lamps and kitchens</li>
+</ul>
+
+<h2>5. Who should pay?</h2>
+
+<table>
+    <tr><th>For public money</th><th>Against</th></tr>
+    <tr><td>culture is for everyone, not just the rich</td><td>schools and hospitals need the money</td></tr>
+    <tr><td>tourism and jobs</td><td>costs often explode</td></tr>
+    <tr><td>pride and identity</td><td>taste differs</td></tr>
+</table>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Das Gebäude ist zum Wahrzeichen der Stadt geworden.</em></li>
+    <li><em>Kunst soll nicht nur gefallen, sondern auch zum Nachdenken anregen.</em></li>
+    <li><em>Über Geschmack lässt sich streiten, aber…</em></li>
+    <li><em>Das Werk wurde zunächst abgelehnt und später gefeiert.</em></li>
+</ul>
+
+<div class="exam-tip">Learn to describe one work and one building in four sentences each: who, when, what you can see, why it matters.</div>
+
+<h2>7. Key words</h2>
+
+<h3>Art</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Kunst</strong></td><td>art</td></tr>
+    <tr><td><strong>das Gemälde</strong></td><td>painting</td></tr>
+    <tr><td><strong>der Künstler</strong></td><td>artist</td></tr>
+    <tr><td><strong>die Ausstellung</strong></td><td>exhibition</td></tr>
+    <tr><td><strong>die Bildhauerei</strong></td><td>sculpture (as an art)</td></tr>
+    <tr><td><strong>das Werk</strong></td><td>work (of art)</td></tr>
+</table>
+
+<h3>Architecture</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Gebäude</strong></td><td>building</td></tr>
+    <tr><td><strong>die Architektur</strong></td><td>architecture</td></tr>
+    <tr><td><strong>der Baustil</strong></td><td>architectural style</td></tr>
+    <tr><td><strong>das Wahrzeichen</strong></td><td>landmark</td></tr>
+    <tr><td><strong>die Fassade</strong></td><td>façade</td></tr>
+    <tr><td><strong>der Entwurf</strong></td><td>design, draft</td></tr>
+</table>
+
+<h3>Movements</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Expressionismus</strong></td><td>Expressionism</td></tr>
+    <tr><td><strong>die Moderne</strong></td><td>modernism</td></tr>
+    <tr><td><strong>die Strömung</strong></td><td>movement, trend</td></tr>
+    <tr><td><strong>schlicht</strong></td><td>plain, simple</td></tr>
+    <tr><td><strong>die Farbe</strong></td><td>colour</td></tr>
+    <tr><td><strong>die Form</strong></td><td>form, shape</td></tr>
+</table>
+
+<h3>Everyday life</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Straßenkunst</strong></td><td>street art</td></tr>
+    <tr><td><strong>sprühen</strong></td><td>to spray</td></tr>
+    <tr><td><strong>öffentlich</strong></td><td>public</td></tr>
+    <tr><td><strong>der Alltag</strong></td><td>everyday life</td></tr>
+    <tr><td><strong>schmücken</strong></td><td>to decorate</td></tr>
+    <tr><td><strong>gestalten</strong></td><td>to design, to shape</td></tr>
+</table>
+
+<h3>Money and memory</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Steuerzahler</strong></td><td>taxpayer</td></tr>
+    <tr><td><strong>die Baukosten</strong></td><td>building costs</td></tr>
+    <tr><td><strong>der Denkmalschutz</strong></td><td>protection of historic buildings</td></tr>
+    <tr><td><strong>wiederaufbauen</strong></td><td>to rebuild</td></tr>
+    <tr><td><strong>zerstören</strong></td><td>to destroy</td></tr>
+    <tr><td><strong>das Mahnmal</strong></td><td>memorial (as a warning)</td></tr>
+</table>
+
+<h3>Reactions</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>provozieren</strong></td><td>to provoke</td></tr>
+    <tr><td><strong>beeindruckend</strong></td><td>impressive</td></tr>
+    <tr><td><strong>umstritten</strong></td><td>controversial</td></tr>
+    <tr><td><strong>der Geschmack</strong></td><td>taste</td></tr>
+    <tr><td><strong>berühren</strong></td><td>to touch, to move</td></tr>
+    <tr><td><strong>die Begeisterung</strong></td><td>enthusiasm</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/c9300e949a50.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Kunst macht das Leben schöner.</td><td>Art makes life more beautiful.</td></tr>
+    <tr><td>Dieses Gebäude ist ein Wahrzeichen der Stadt.</td><td>This building is a landmark of the city.</td></tr>
+    <tr><td>Das Bauhaus wurde 1919 gegründet.</td><td>The Bauhaus was founded in 1919.</td></tr>
+    <tr><td>Der Stil ist schlicht und modern.</td><td>The style is simple and modern.</td></tr>
+    <tr><td>Viele Werke wurden zerstört.</td><td>Many works were destroyed.</td></tr>
+    <tr><td>Die Ausstellung ist einen Besuch wert.</td><td>The exhibition is worth a visit.</td></tr>
+    <tr><td>Moderne Kunst ist oft umstritten.</td><td>Modern art is often controversial.</td></tr>
+    <tr><td>Das Konzerthaus war viel zu teuer.</td><td>The concert hall was much too expensive.</td></tr>
+    <tr><td>Ich mag alte Gebäude lieber.</td><td>I prefer old buildings.</td></tr>
+    <tr><td>Straßenkunst gehört zur Stadt.</td><td>Street art belongs to the city.</td></tr>
+    <tr><td>Jeder kann Kunst genießen.</td><td>Everyone can enjoy art.</td></tr>
+    <tr><td>Der Maler benutzte kräftige Farben.</td><td>The painter used strong colours.</td></tr>
+    <tr><td>Die Kirche wurde nach dem Krieg wiederaufgebaut.</td><td>The church was rebuilt after the war.</td></tr>
+    <tr><td>Museen sollten kostenlos sein.</td><td>Museums should be free of charge.</td></tr>
+    <tr><td>Die Kuppel ist aus Glas.</td><td>The dome is made of glass.</td></tr>
+    <tr><td>Ohne Kunst wären unsere Städte grau.</td><td>Without art our towns would be grey.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/6cab76fe3de3.mp3"></audio></p>
+
+<div class="definition">
+    Wer durch ostdeutsche Städte fährt, sieht sie sofort: lange, graue Blocks aus Betonplatten. Heute lächelt man über sie, doch in den Siebzigerjahren war eine Wohnung im Plattenbau ein Traum. Man bekam warmes Wasser, eine Heizung und ein eigenes Bad, statt mit den Nachbarn eine Toilette im Hof zu teilen. Meine Tante weinte vor Freude, als sie den Schlüssel erhielt. Schönheit, sagt sie, hänge eben auch davon ab, wo man vorher gewohnt habe.
+</div>
+
+<p><strong>In English:</strong> Anyone driving through East German towns sees them at once: long grey blocks made of concrete slabs. People smile at them today, but in the seventies a flat in a prefabricated block was a dream. You got hot water, heating and a bathroom of your own instead of sharing a toilet in the yard with the neighbours. My aunt wept for joy when she received the key. Beauty, she says, also depends on where you lived before.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Darf Kunst alles?</h3>
+
+<p><em>Is art allowed to do anything?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/5d63e89a97b6.mp3"></audio></p>
+
+<div class="answer">
+    <p>Grundsätzlich ja, denn in Deutschland steht die Kunstfreiheit im Grundgesetz. Das ist eine Lehre aus der Nazizeit, als moderne Werke verboten und verbrannt wurden. Grenzen gibt es aber: Auf der documenta 2022 wurde ein Bild entfernt, weil es antisemitische Figuren zeigte. Das halte ich für richtig.</p>
+</div>
+
+<h3>Sollten Museen für alle kostenlos sein?</h3>
+
+<p><em>Should museums be free for everybody?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/5c62bf0c2809.mp3"></audio></p>
+
+<div class="answer">
+    <p>Für junge Leute auf jeden Fall. In vielen deutschen Museen muss man unter achtzehn nichts bezahlen, und das finde ich gut. Wenn alle kostenlos hineindürften, müsste aber der Staat mehr Geld geben. Ein Kompromiss wäre ein freier Tag pro Monat, wie es ihn mancherorts gibt.</p>
+</div>
+
+<h3>Welcher Künstler aus dem deutschsprachigen Raum gefällt Ihnen besonders?</h3>
+
+<p><em>Which artist from the German-speaking world do you particularly like?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/d8751646e96e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Mir gefällt Käthe Kollwitz, weil ihre Bilder ehrlich sind. Sie hat arme Familien und trauernde Mütter gezeichnet. Ihr eigener Sohn ist im Ersten Weltkrieg gefallen. Ihre Skulptur einer Mutter mit ihrem toten Sohn steht heute in der Neuen Wache in Berlin und berührt mich mehr als jedes Heldendenkmal.</p>
+</div>
+
+<h3>Sind moderne Gebäude hässlicher als alte?</h3>
+
+<p><em>Are modern buildings uglier than old ones?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/b3753b59f919.mp3"></audio></p>
+
+<div class="answer">
+    <p>Nicht unbedingt. Viele Touristen lieben Schloss Neuschwanstein, aber es war damals selbst ein Neubau, der ein Mittelalter nachahmte, das es so nie gab. Manche Betonbauten der Sechziger finde ich allerdings furchtbar. Die Mischung macht es interessant, zum Beispiel beim Reichstagsgebäude mit seiner Glaskuppel.</p>
+</div>
+
+</div>
+</body>
+</html>

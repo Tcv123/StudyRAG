@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.2 — Education</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Education</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How schools, training and universities work in the German-speaking world, how fair they are, and what people argue about.</p>
+
+<h2>1. The school system</h2>
+
+<p>Education is a matter for the 16 <em>Bundesländer</em>, so there are 16 systems.</p>
+
+<table>
+    <tr><th>Age</th><th>School</th></tr>
+    <tr><td>6 to 10</td><td><strong>Grundschule</strong>, four years. In Berlin and Brandenburg it is six.</td></tr>
+    <tr><td>10 to 18 or 19</td><td><strong>Gymnasium</strong>, leading to the <em>Abitur</em></td></tr>
+    <tr><td>10 to 16</td><td><strong>Realschule</strong>, leading to the <em>mittlerer Schulabschluss</em></td></tr>
+    <tr><td>10 to 15 or 16</td><td><strong>Hauptschule</strong>, now abolished or merged in most states</td></tr>
+    <tr><td>10 to 19</td><td><strong>Gesamtschule</strong>: all abilities together</td></tr>
+</table>
+
+<ul>
+    <li>Marks run from <strong>1</strong> (very good) to <strong>6</strong>. Anyone with too many bad marks may have to repeat the year (<em>sitzen bleiben</em>).</li>
+    <li>Many schools end at midday, but the number of <em>Ganztagsschulen</em> is growing.</li>
+</ul>
+
+<div class="definition">
+    <strong>PISA 2025</strong> (published in September 2026): Germany scored 486 points in science, 465 in reading and 464 in maths, its lowest results so far. About a third of pupils miss the minimum in reading and maths. Among disadvantaged pupils 2 per cent are top performers. Among the privileged it is 25 per cent.
+</div>
+
+<h2>2. Training: das duale System</h2>
+
+<ul>
+    <li>three or four days a week in a firm, one or two at the <strong>Berufsschule</strong></li>
+    <li>more than 300 recognised trades, usually three years, with pay</li>
+    <li>Afterwards one can become a <strong>Meister</strong>, open a business or go on to university.</li>
+    <li><strong>Switzerland:</strong> about two thirds of young people choose an apprenticeship (<em>die Lehre</em>).</li>
+</ul>
+
+<h2>3. University</h2>
+
+<ul>
+    <li>State universities charge no tuition fees, only a contribution each term. Fees were tried and dropped by 2014 after protests.</li>
+    <li><strong>BAföG</strong> helps students from poorer families: half is a grant and half a loan without interest.</li>
+    <li>For medicine you need an excellent <em>Abitur</em> (<em>der Numerus clausus</em>).</li>
+</ul>
+
+<h2>4. Debates</h2>
+
+<table>
+    <tr><th>Question</th><th>For</th><th>Against</th></tr>
+    <tr><td>separating children at ten</td><td>groups of similar ability</td><td>too early, unfair to poorer families</td></tr>
+    <tr><td>phone bans</td><td>calmer breaks, better concentration</td><td>pupils must learn to handle media</td></tr>
+    <tr><td>federal system</td><td>states can try new ideas</td><td>moving is hard, results differ</td></tr>
+    <tr><td>repeating a year</td><td>time to catch up</td><td>costly, bad for motivation</td></tr>
+</table>
+
+<p><strong>Phones:</strong> Bremen has banned private use up to class 10 since 2025, Hesse at all schools, while Hamburg and Berlin leave it to the schools.</p>
+
+<p><strong>Leaving without a certificate:</strong> about 65,000 young people a year, the highest number for twenty years.</p>
+
+<h2>5. Building an argument</h2>
+
+<ul>
+    <li><em>Der Schulerfolg hängt stark von der Herkunft ab.</em></li>
+    <li><em>Nicht jeder muss studieren.</em></li>
+    <li><em>Handwerk hat goldenen Boden</em>, says the proverb: a trade is worth having.</li>
+    <li><em>Statt die Kinder früh zu trennen, sollte man…</em></li>
+</ul>
+
+<div class="exam-tip"><strong>studieren</strong> is only for university. For homework and revision use <strong>lernen</strong>: <em>Ich lerne für die Prüfung.</em></div>
+
+<h2>6. Key words</h2>
+
+<h3>Schools</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Grundschule</strong></td><td>primary school</td></tr>
+    <tr><td><strong>das Gymnasium</strong></td><td>academic secondary school</td></tr>
+    <tr><td><strong>die Gesamtschule</strong></td><td>comprehensive school</td></tr>
+    <tr><td><strong>die Realschule</strong></td><td>intermediate secondary school</td></tr>
+    <tr><td><strong>die Ganztagsschule</strong></td><td>all-day school</td></tr>
+    <tr><td><strong>der Unterricht</strong></td><td>lessons, teaching</td></tr>
+</table>
+
+<h3>Success and failure</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Abitur</strong></td><td>school-leaving exam for university entrance</td></tr>
+    <tr><td><strong>die Note</strong></td><td>mark, grade</td></tr>
+    <tr><td><strong>sitzen bleiben</strong></td><td>to repeat a school year</td></tr>
+    <tr><td><strong>durchfallen</strong></td><td>to fail (an exam)</td></tr>
+    <tr><td><strong>der Schulabschluss</strong></td><td>school-leaving qualification</td></tr>
+    <tr><td><strong>das Zeugnis</strong></td><td>school report</td></tr>
+</table>
+
+<h3>Training</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Ausbildung</strong></td><td>training</td></tr>
+    <tr><td><strong>der Auszubildende</strong></td><td>apprentice</td></tr>
+    <tr><td><strong>die Berufsschule</strong></td><td>vocational school</td></tr>
+    <tr><td><strong>der Betrieb</strong></td><td>firm</td></tr>
+    <tr><td><strong>der Lehrling</strong></td><td>apprentice (traditional word)</td></tr>
+    <tr><td><strong>der Meister</strong></td><td>master craftsman or craftswoman</td></tr>
+</table>
+
+<h3>University</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Studium</strong></td><td>course of study</td></tr>
+    <tr><td><strong>die Hochschule</strong></td><td>higher education institution</td></tr>
+    <tr><td><strong>die Studiengebühren</strong></td><td>tuition fees</td></tr>
+    <tr><td><strong>der Studienplatz</strong></td><td>university place</td></tr>
+    <tr><td><strong>das Stipendium</strong></td><td>scholarship</td></tr>
+    <tr><td><strong>sich bewerben um</strong></td><td>to apply for</td></tr>
+</table>
+
+<h3>Fairness</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Chancengleichheit</strong></td><td>equal opportunities</td></tr>
+    <tr><td><strong>das Bildungssystem</strong></td><td>education system</td></tr>
+    <tr><td><strong>die Förderung</strong></td><td>support</td></tr>
+    <tr><td><strong>abhängen von</strong></td><td>to depend on</td></tr>
+    <tr><td><strong>bildungsfern</strong></td><td>with little educational background</td></tr>
+    <tr><td><strong>die Leistung</strong></td><td>achievement, performance</td></tr>
+</table>
+
+<h3>Debates</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Lehrermangel</strong></td><td>teacher shortage</td></tr>
+    <tr><td><strong>der Leistungsdruck</strong></td><td>pressure to perform</td></tr>
+    <tr><td><strong>die Digitalisierung</strong></td><td>digitalisation</td></tr>
+    <tr><td><strong>das Handyverbot</strong></td><td>phone ban</td></tr>
+    <tr><td><strong>schwänzen</strong></td><td>to skip school</td></tr>
+    <tr><td><strong>die Schulpflicht</strong></td><td>compulsory schooling</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/c2f468dad2e6.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Jedes Bundesland hat seine eigenen Regeln.</td><td>Every federal state has its own rules.</td></tr>
+    <tr><td>Die Kinder werden nach der vierten Klasse getrennt.</td><td>Children are separated after the fourth year.</td></tr>
+    <tr><td>An vielen Schulen fehlen Lehrer.</td><td>Many schools lack teachers.</td></tr>
+    <tr><td>Sie hat ihr Abitur bestanden.</td><td>She passed her Abitur.</td></tr>
+    <tr><td>Er macht eine Ausbildung zum Elektriker.</td><td>He is doing an apprenticeship as an electrician.</td></tr>
+    <tr><td>Das Studium ist in Deutschland fast kostenlos.</td><td>Studying is almost free in Germany.</td></tr>
+    <tr><td>Auszubildende verdienen Geld.</td><td>Apprentices earn money.</td></tr>
+    <tr><td>Der Erfolg hängt von der Familie ab.</td><td>Success depends on the family.</td></tr>
+    <tr><td>Eine Eins ist die beste Note.</td><td>A one is the best mark.</td></tr>
+    <tr><td>Er musste das Jahr wiederholen.</td><td>He had to repeat the year.</td></tr>
+    <tr><td>Handys sind im Unterricht verboten.</td><td>Phones are forbidden during lessons.</td></tr>
+    <tr><td>Die Ergebnisse sind schlechter geworden.</td><td>The results have got worse.</td></tr>
+    <tr><td>Alle sollten die gleichen Chancen haben.</td><td>Everyone should have the same chances.</td></tr>
+    <tr><td>Sie hat sich um einen Studienplatz beworben.</td><td>She applied for a place at university.</td></tr>
+    <tr><td>Der Druck ist für viele zu groß.</td><td>The pressure is too great for many.</td></tr>
+    <tr><td>Wenn ich mehr Zeit hätte, würde ich noch eine Sprache lernen.</td><td>If I had more time, I would learn another language.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/5efc485980ce.mp3"></audio></p>
+
+<div class="definition">
+    Als Berta Kolb mit zweiundachtzig ihr Abitur bestand, fragte ein Journalist, wozu sie es denn noch brauche. „Zum Haben“, antwortete sie. 1955 hatte ihr Vater entschieden, dass für ein Mädchen die Volksschule genüge, weil es ja doch heirate. Sie heiratete tatsächlich, zog vier Kinder groß und führte einen Laden. Dann saß sie drei Jahre lang abends zwischen Zwanzigjährigen, die bei ihr Mathematik abschrieben. Im Herbst beginnt sie zu studieren: Geschichte, „denn da kenne ich mich aus“.
+</div>
+
+<p><strong>In English:</strong> When Berta Kolb passed her Abitur at the age of eighty-two, a journalist asked her what she still needed it for. “To have it,” she answered. In 1955 her father had decided that elementary school was enough for a girl, because she would get married anyway. She did in fact marry, raised four children and ran a shop. Then for three years she sat in the evenings among twenty-year-olds who copied their maths from her. In the autumn she is starting to study: history, “because I know my way around there”.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Sollten Handys an Schulen verboten werden?</h3>
+
+<p><em>Should phones be banned in schools?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/d243f18e49e8.mp3"></audio></p>
+
+<div class="answer">
+    <p>In der Grundschule auf jeden Fall. Bei Älteren wäre ich vorsichtiger. In Bremen gilt das Verbot bis zur zehnten Klasse, in Hamburg entscheidet jede Schule selbst. Ich finde es gut, wenn man in den Pausen wieder miteinander spricht. Man muss aber auch lernen, vernünftig mit Medien umzugehen, und das geht nicht mit einem Verbot allein.</p>
+</div>
+
+<h3>Ist das Gymnasium die beste Schule?</h3>
+
+<p><em>Is the Gymnasium the best kind of school?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/7fb492e727ce.mp3"></audio></p>
+
+<div class="answer">
+    <p>Für manche, aber nicht für alle. Wer praktisch begabt ist, langweilt sich dort vielleicht. Leider denken viele Eltern, ihr Kind sei ohne Abitur gescheitert. Dabei kann man auch als Meister eine Firma leiten und später sogar studieren. Das Problem ist nicht das Gymnasium, sondern das geringe Ansehen der anderen Schulen.</p>
+</div>
+
+<h3>Sollte ein Studium kostenlos sein?</h3>
+
+<p><em>Should university be free?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/f79db95a7e68.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ja, das finde ich gerechter als das englische System, in dem man mit hohen Schulden beginnt. In Deutschland hat man Studiengebühren eingeführt und bis 2014 wieder abgeschafft, weil so viele protestierten. Gegner sagen, dass auch der Bäcker mit seinen Steuern für die Ärzte bezahlt. Aber er wird ja auch von ihnen behandelt.</p>
+</div>
+
+<h3>Was könnten englische Schulen von deutschen lernen?</h3>
+
+<p><em>What could English schools learn from German ones?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/1c9afcbba8c9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Vor allem die Verbindung von Schule und Betrieb. Außerdem lernen in Deutschland viel mehr Schüler zwei Fremdsprachen. Umgekehrt könnten die Deutschen von uns lernen, wie man nachmittags Sport, Theater und Musik anbietet. Dort endet der Unterricht oft mittags, und dann hängt alles von den Eltern ab.</p>
+</div>
+
+</div>
+</body>
+</html>

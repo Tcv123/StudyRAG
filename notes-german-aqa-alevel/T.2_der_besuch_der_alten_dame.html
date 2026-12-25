@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.2 — Der Besuch der alten Dame</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.2 Der Besuch der alten Dame</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set play for Paper 2: <em>Der Besuch der alten Dame</em> by Friedrich Dürrenmatt. These notes cover the background, the plot, the characters, the themes, the symbols and the techniques that you need for an essay in German.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Friedrich Dürrenmatt (1921 to 1990) was a Swiss writer. With Max Frisch he is the best-known dramatist of his country. The play was first performed in Zürich in 1956 and made him famous around the world.</p>
+
+<p>In the 1950s Switzerland and West Germany were growing rich. The play asks what people are willing to forget for prosperity. It is set in a small town “somewhere in Central Europe”, so that nobody in the audience can say that it has nothing to do with them.</p>
+
+<p>Dürrenmatt called it <em>eine tragische Komödie</em>. He believed that pure tragedy no longer suits a world in which nobody feels personally responsible. Comedy, he thought, is the form that can still reach us.</p>
+
+<h2>2. The plot</h2>
+
+<p><strong>Act One.</strong> Güllen is bankrupt. The town waits for the billionaire Claire Zachanassian, who grew up there. Alfred Ill, who once loved her, is supposed to charm her. She arrives early, with a butler, two blind men, a husband, a panther and a coffin. At the banquet she offers a billion: half for the town, half for the families. In return she wants justice, and that means Ill's death. In 1910 he had denied being the father of her child and had bribed two witnesses. The mayor refuses, and the crowd cheers. Claire says that she will wait.</p>
+
+<p><strong>Act Two.</strong> The people of the town buy expensive goods on credit, first of all in Ill's shop. They wear new yellow shoes. Ill asks the policeman, the mayor and the priest for help, but all of them have already bought something new. The panther escapes and is shot. Ill tries to flee, but at the station the crowd surrounds him and he can't board the train.</p>
+
+<p><strong>Act Three.</strong> The teacher and the doctor learn that Claire has bought up and closed all the factories. Ill has come to accept his guilt. He refuses to kill himself and spare the others the deed. He meets Claire once more in the wood. At a public meeting, filmed by reporters who understand nothing, the town votes for “justice”. Then the lights go out, a lane of men closes around Ill, and he is dead. The doctor speaks of a heart attack. Claire hands over the cheque and leaves with the coffin. A chorus praises the new prosperity.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Claire Zachanassian</strong></td><td>rich, cold, witty, partly made of artificial limbs</td></tr>
+    <tr><td><strong>Alfred Ill</strong></td><td>popular shopkeeper, guilty, gains dignity</td></tr>
+    <tr><td><strong>The mayor</strong></td><td>speaks of humanity, then of duty</td></tr>
+    <tr><td><strong>The teacher</strong></td><td>humanist who sees the truth and still joins in</td></tr>
+    <tr><td><strong>The priest</strong></td><td>warns Ill in one honest moment</td></tr>
+    <tr><td><strong>The policeman, the doctor</strong></td><td>institutions that fail</td></tr>
+    <tr><td><strong>Mathilde Ill and the children</strong></td><td>profit too, and look away</td></tr>
+    <tr><td><strong>The butler Boby</strong></td><td>the former judge of 1910</td></tr>
+    <tr><td><strong>Koby and Loby</strong></td><td>the false witnesses, blinded as punishment</td></tr>
+</table>
+
+<p>Most of the citizens have no names, only jobs. They are types and stand for all of us.</p>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Money and morals.</strong> With enough money, says the play, everything has a price, even justice.</li>
+    <li><strong>Justice and revenge.</strong> Claire was truly wronged. Does that give her the right to buy a death?</li>
+    <li><strong>Guilt.</strong> One man's old guilt is replaced by the new guilt of a whole town. The word <em>Schuld</em> means guilt and also, in the plural, debts.</li>
+    <li><strong>The community.</strong> Nobody decides, nobody is to blame, and yet everybody takes part.</li>
+    <li><strong>Hypocrisy.</strong> The worse the action, the finer the words.</li>
+    <li><strong>Love.</strong> Claire's hatred comes from love that was betrayed.</li>
+</ul>
+
+<h2>5. Symbols and technique</h2>
+
+<table>
+    <tr><th>Symbol</th><th>What it suggests</th></tr>
+    <tr><td>yellow shoes</td><td>shared guilt, consumer society</td></tr>
+    <tr><td>the black panther</td><td>Ill, whom Claire used to call by that name</td></tr>
+    <tr><td>the coffin</td><td>the certainty of the outcome</td></tr>
+    <tr><td>the trains</td><td>a world that has passed Güllen by</td></tr>
+    <tr><td>the artificial limbs</td><td>a person who has turned to stone</td></tr>
+    <tr><td>the name <em>Güllen</em></td><td>recalls <em>Gülle</em>, liquid manure</td></tr>
+</table>
+
+<ul>
+    <li><strong>The grotesque.</strong> The comic and the horrible stand side by side: a new husband in every act and citizens who play trees.</li>
+    <li><strong>Alienation.</strong> The simple set and the visible theatre tricks stop us from simply weeping. We should judge.</li>
+    <li><strong>The chorus.</strong> The ending imitates a chorus from Sophocles, but it praises cars and wages instead of thinking about fate.</li>
+    <li><strong>Repetition.</strong> The assembly's vote is repeated for the cameras, like a ritual without meaning.</li>
+</ul>
+
+<div class="definition">
+    <strong>Two opposite movements.</strong> The town rises in wealth and falls in morals. Ill loses everything and grows as a person.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is Claire a monster, an avenging goddess or a victim of the society that threw her out?</li>
+    <li>Is Ill a tragic hero, or simply a guilty man who has no way out?</li>
+    <li>Would any other town have acted differently?</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a detail from the play, and explain what Dürrenmatt achieves with it.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Dürrenmatt hält dem Publikum einen Spiegel vor.</em></li>
+    <li><em>Das Stück zeigt, wie leicht Werte käuflich werden.</em></li>
+    <li><em>Die gelben Schuhe stehen für die gemeinsame Schuld der Güllener.</em></li>
+    <li><em>Je reicher die Stadt wird, desto mehr verliert sie ihre Moral.</em></li>
+    <li><em>Im Gegensatz zu den Bürgern gewinnt Ill an Würde.</em></li>
+    <li><em>Die groteske Darstellung schafft Distanz und regt zum Nachdenken an.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Gerechtigkeit</strong></td><td>justice</td></tr>
+    <tr><td><strong>die Rache</strong></td><td>revenge</td></tr>
+    <tr><td><strong>die Milliarde</strong></td><td>billion</td></tr>
+    <tr><td><strong>der Wohlstand</strong></td><td>prosperity</td></tr>
+    <tr><td><strong>die Schuld</strong></td><td>guilt, debt</td></tr>
+    <tr><td><strong>bestechen</strong></td><td>to bribe</td></tr>
+    <tr><td><strong>käuflich</strong></td><td>that can be bought, corrupt</td></tr>
+    <tr><td><strong>der Scheck</strong></td><td>cheque</td></tr>
+    <tr><td><strong>der Sarg</strong></td><td>coffin</td></tr>
+    <tr><td><strong>der Zeuge</strong></td><td>witness</td></tr>
+    <tr><td><strong>die Versuchung</strong></td><td>temptation</td></tr>
+    <tr><td><strong>das Gewissen</strong></td><td>conscience</td></tr>
+    <tr><td><strong>auf Kredit kaufen</strong></td><td>to buy on credit</td></tr>
+    <tr><td><strong>die Heuchelei</strong></td><td>hypocrisy</td></tr>
+    <tr><td><strong>die Bühnenanweisung</strong></td><td>stage direction</td></tr>
+    <tr><td><strong>das Opfer</strong></td><td>victim, sacrifice</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie die Bedeutung der gelben Schuhe.</strong></p>
+
+<div class="answer">
+    <p>Die gelben Schuhe sind das deutlichste Zeichen für den moralischen Verfall der Stadt. Kurz nachdem der Bürgermeister das Angebot abgelehnt hat, kommen immer mehr Kunden in neuen Schuhen in Ills Laden. Alle kaufen auf Kredit, obwohl niemand Geld hat. Ill begreift, dass diese Schulden nur durch seinen Tod bezahlt werden können. Niemand spricht den Gedanken aus, aber jeder trägt ihn sichtbar an den Füßen. Dürrenmatt zeigt so auf komische und zugleich bedrohliche Weise, wie eine ganze Gemeinschaft schuldig wird, bevor sie handelt.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie sich Ill im dritten Akt verändert.</strong></p>
+
+<div class="answer">
+    <p>Im dritten Akt ist Ill nicht mehr der ängstliche Mann, der am Bahnhof zusammengebrochen ist. Er hat sich eingeschlossen, nachgedacht und erkannt, dass er Claire zu dem gemacht hat, was sie ist. Deshalb schweigt er vor den Journalisten und will das Urteil der Bürger annehmen. Das Gewehr des Bürgermeisters lehnt er jedoch ab, denn er will ihnen die Verantwortung nicht abnehmen. Dadurch gewinnt er eine Würde, die die Stadt gerade verliert. In diesem Sinn kann man ihn als tragischen Helden bezeichnen.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Claire Zachanassian will Gerechtigkeit, nicht Rache.“ Inwieweit stimmen Sie dieser Aussage zu? (“Claire Zachanassian wants justice, not revenge.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie, wie Dürrenmatt die Käuflichkeit der Menschen darstellt. (Analyse how Dürrenmatt shows that people can be bought.)</li>
+    <li>Untersuchen Sie die Entwicklung von Alfred Ill. (Examine the development of Alfred Ill.)</li>
+    <li>Analysieren Sie die Bedeutung der Symbole im Stück. (Analyse the importance of the symbols in the play.)</li>
+    <li>Untersuchen Sie die Rolle der Güllener als Gemeinschaft. (Examine the role of the people of Güllen as a community.)</li>
+    <li>„Das Stück ist mehr Komödie als Tragödie.“ Nehmen Sie Stellung. (“The play is more of a comedy than a tragedy.” Give your view.)</li>
+    <li>Analysieren Sie die Rolle der Autoritäten, zum Beispiel des Bürgermeisters, des Lehrers und des Pfarrers. (Analyse the role of the authorities, for example the mayor, the teacher and the priest.)</li>
+    <li>Untersuchen Sie die Beziehung zwischen Claire und Ill. (Examine the relationship between Claire and Ill.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

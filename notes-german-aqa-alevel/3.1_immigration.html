@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1 — Immigration</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Immigration</h1>
+<p class="spec-ref">AQA A-level German (7662) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why people move to Germany, what immigration brings and costs, and how the State has tried to steer it.</p>
+
+<h2>1. Who came, and when?</h2>
+
+<table>
+    <tr><th>Time</th><th>Group</th><th>Reason</th></tr>
+    <tr><td><strong>1955 to 1973</strong></td><td><em>Gastarbeiter</em> from Italy, Spain, Greece, Turkey (1961), Portugal, Yugoslavia</td><td>labour shortage in the <em>Wirtschaftswunder</em></td></tr>
+    <tr><td><strong>1960s to 1989, GDR</strong></td><td><em>Vertragsarbeiter</em> from Vietnam and Mozambique</td><td>labour shortage. They lived apart and were expected to leave.</td></tr>
+    <tr><td><strong>after 1973</strong></td><td>wives and children of guest workers</td><td>recruitment stopped, so people stayed</td></tr>
+    <tr><td><strong>around 1990</strong></td><td><em>Aussiedler</em> from the former Soviet Union, refugees from Yugoslavia</td><td>end of communism, war</td></tr>
+    <tr><td><strong>2015 and 2016</strong></td><td>mostly Syrians, Afghans, Iraqis</td><td>war and persecution</td></tr>
+    <tr><td><strong>since 2022</strong></td><td>over a million Ukrainians</td><td>the Russian attack</td></tr>
+</table>
+
+<div class="definition">
+    <strong>In numbers (2025):</strong> 21.8 million people have an immigration history, 26 per cent of the population. 16.4 million were born abroad. The commonest countries of birth are Poland and Turkey, with 1.5 million each.
+</div>
+
+<h2>2. Push and pull</h2>
+
+<ul>
+    <li><strong>Push:</strong> <em>Krieg, Verfolgung, Armut, Arbeitslosigkeit, Folgen des Klimawandels</em></li>
+    <li><strong>Pull:</strong> <em>Arbeit, Sicherheit, Freiheit, Familie, ein gutes Sozialsystem</em></li>
+</ul>
+
+<h2>3. Advantages and difficulties</h2>
+
+<table>
+    <tr><th>Vorteile</th><th>Probleme</th></tr>
+    <tr><td>workers for care, building and catering</td><td>too few flats</td></tr>
+    <tr><td>a younger population, people who pay into pensions</td><td>schools without enough teachers</td></tr>
+    <tr><td>new businesses, food, music, sport</td><td>slow offices, qualifications not recognised</td></tr>
+    <tr><td>about one doctor in seven has a foreign passport</td><td>fear, and parties that use it</td></tr>
+</table>
+
+<h2>4. The policy of the State</h2>
+
+<ul>
+    <li><strong>Asylum</strong> is in the constitution (<em>Politisch Verfolgte genießen Asylrecht</em>), as a lesson from the Nazi years. It was limited in 1993.</li>
+    <li><strong>2015:</strong> Angela Merkel says <em>Wir schaffen das</em> and lets in refugees stuck in Hungary.</li>
+    <li><strong>Skilled workers:</strong> the <em>Fachkräfteeinwanderungsgesetz</em> and, since June 2024, the <strong>Chancenkarte</strong>, a points system. It allows a year to look for work.</li>
+    <li><strong>Control:</strong> checks at all land borders since September 2024, which were tightened in 2025. Common EU asylum rules apply from June 2026.</li>
+</ul>
+
+<h2>5. Useful examples</h2>
+
+<ul>
+    <li><strong>Armando Rodrigues de Sá</strong>, the millionth guest worker (1964), was given a moped. Later he fell ill and nobody told him about his rights.</li>
+    <li><strong>Altena</strong>, a shrinking town, asked for a hundred extra refugees and gave them flats in the centre.</li>
+    <li><strong>Uğur Şahin</strong> and <strong>Özlem Türeci</strong>, both from Turkish families, founded BioNTech.</li>
+</ul>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Man holte Arbeitskräfte und vergaß, dass es Menschen waren.</em></li>
+    <li><em>Ohne Zuwanderung würde die Bevölkerung schrumpfen.</em></li>
+    <li><em>Einerseits braucht das Land Fachkräfte, andererseits…</em></li>
+    <li><em>Es wäre falsch, alle Einwanderer über einen Kamm zu scheren.</em></li>
+</ul>
+
+<div class="exam-tip">Use the words exactly. A <strong>Flüchtling</strong> has fled. An <strong>Asylbewerber</strong> is waiting for a decision. An <strong>Einwanderer</strong> has come to live here for any reason. A <strong>Gastarbeiter</strong> belongs to the years 1955 to 1973.</div>
+
+<h2>7. Key words</h2>
+
+<h3>People</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Einwanderer</strong></td><td>immigrant</td></tr>
+    <tr><td><strong>der Gastarbeiter</strong></td><td>guest worker</td></tr>
+    <tr><td><strong>der Flüchtling</strong></td><td>refugee</td></tr>
+    <tr><td><strong>der Asylbewerber</strong></td><td>asylum seeker</td></tr>
+    <tr><td><strong>der Aussiedler</strong></td><td>ethnic German resettler</td></tr>
+    <tr><td><strong>die Fachkraft</strong></td><td>skilled worker</td></tr>
+</table>
+
+<h3>Reasons</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Krieg</strong></td><td>war</td></tr>
+    <tr><td><strong>die Verfolgung</strong></td><td>persecution</td></tr>
+    <tr><td><strong>die Armut</strong></td><td>poverty</td></tr>
+    <tr><td><strong>fliehen</strong></td><td>to flee</td></tr>
+    <tr><td><strong>die Sicherheit</strong></td><td>safety, security</td></tr>
+    <tr><td><strong>auswandern</strong></td><td>to emigrate</td></tr>
+</table>
+
+<h3>Benefits</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Arbeitskräftemangel</strong></td><td>labour shortage</td></tr>
+    <tr><td><strong>die Bereicherung</strong></td><td>enrichment</td></tr>
+    <tr><td><strong>beitragen zu</strong></td><td>to contribute to</td></tr>
+    <tr><td><strong>die Pflege</strong></td><td>care (of the sick or elderly)</td></tr>
+    <tr><td><strong>die Vielfalt</strong></td><td>diversity</td></tr>
+    <tr><td><strong>der Aufschwung</strong></td><td>(economic) upturn</td></tr>
+</table>
+
+<h3>Challenges</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Unterkunft</strong></td><td>accommodation</td></tr>
+    <tr><td><strong>überfordert</strong></td><td>overwhelmed</td></tr>
+    <tr><td><strong>der Wohnraum</strong></td><td>living space</td></tr>
+    <tr><td><strong>die Behörde</strong></td><td>authority, public office</td></tr>
+    <tr><td><strong>die Wartezeit</strong></td><td>waiting time</td></tr>
+    <tr><td><strong>die Kosten</strong></td><td>costs</td></tr>
+</table>
+
+<h3>Law</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Grundgesetz</strong></td><td>German constitution</td></tr>
+    <tr><td><strong>das Asylrecht</strong></td><td>right of asylum</td></tr>
+    <tr><td><strong>der Antrag</strong></td><td>application</td></tr>
+    <tr><td><strong>ablehnen</strong></td><td>to reject, to refuse</td></tr>
+    <tr><td><strong>die Abschiebung</strong></td><td>deportation</td></tr>
+    <tr><td><strong>die Aufenthaltserlaubnis</strong></td><td>residence permit</td></tr>
+</table>
+
+<h3>Movement</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Grenze</strong></td><td>border</td></tr>
+    <tr><td><strong>die Grenzkontrolle</strong></td><td>border check</td></tr>
+    <tr><td><strong>der Anwerbestopp</strong></td><td>end of recruitment</td></tr>
+    <tr><td><strong>die Rückkehr</strong></td><td>return</td></tr>
+    <tr><td><strong>aufnehmen</strong></td><td>to take in, to accept</td></tr>
+    <tr><td><strong>die Heimat</strong></td><td>home, homeland</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/a2fb42f72fd2.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Viele Menschen fliehen vor dem Krieg.</td><td>Many people flee from war.</td></tr>
+    <tr><td>Die Gastarbeiter kamen in den Sechzigerjahren.</td><td>The guest workers came in the sixties.</td></tr>
+    <tr><td>Sie sollten nur ein paar Jahre bleiben.</td><td>They were supposed to stay for only a few years.</td></tr>
+    <tr><td>Viele holten ihre Familien nach.</td><td>Many brought their families over.</td></tr>
+    <tr><td>Deutschland braucht Fachkräfte.</td><td>Germany needs skilled workers.</td></tr>
+    <tr><td>Die Bevölkerung wird älter.</td><td>The population is getting older.</td></tr>
+    <tr><td>Einwanderer zahlen Steuern.</td><td>Immigrants pay taxes.</td></tr>
+    <tr><td>Sie hoffen auf ein besseres Leben.</td><td>They hope for a better life.</td></tr>
+    <tr><td>Sein Antrag wurde angenommen.</td><td>His application was accepted.</td></tr>
+    <tr><td>Es gibt nicht genug Wohnraum.</td><td>There is not enough living space.</td></tr>
+    <tr><td>Freiwillige brachten ihnen Deutsch bei.</td><td>Volunteers taught them German.</td></tr>
+    <tr><td>Er musste seine Heimat verlassen.</td><td>He had to leave his homeland.</td></tr>
+    <tr><td>Einwanderung ist eine Bereicherung.</td><td>Immigration is an enrichment.</td></tr>
+    <tr><td>Manche Städte sind überfordert.</td><td>Some towns are overwhelmed.</td></tr>
+    <tr><td>Jeder Vierte hat eine Einwanderungsgeschichte.</td><td>Every fourth person has an immigration history.</td></tr>
+    <tr><td>Ohne Einwanderung gäbe es weniger Ärzte.</td><td>Without immigration there would be fewer doctors.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/4da3355b12bd.mp3"></audio></p>
+
+<div class="definition">
+    Wer in den Neunzigerjahren aus Kasachstan nach Deutschland kam, war oft überrascht. Dort hatte man die Familien „die Deutschen“ genannt, hier hießen sie plötzlich „die Russen“. Mehr als zwei Millionen Aussiedler zogen nach dem Ende der Sowjetunion in das Land ihrer Vorfahren, das sie nur aus den Liedern ihrer Großmütter kannten. Viele mussten ganz unten anfangen: Lehrerinnen putzten, Ingenieure fuhren Lastwagen. Ihren Kindern merkt man heute kaum noch an, woher sie stammen.
+</div>
+
+<p><strong>In English:</strong> Anyone who came to Germany from Kazakhstan in the nineties was often surprised. There the families had been called “the Germans”; here they were suddenly “the Russians”. After the end of the Soviet Union more than two million resettlers moved to the land of their ancestors, which they knew only from their grandmothers' songs. Many had to start at the very bottom: teachers worked as cleaners, engineers drove lorries. Today you can hardly tell from their children where they come from.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Ist Deutschland ein Einwanderungsland?</h3>
+
+<p><em>Is Germany a country of immigration?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/e76108f765ac.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ja, eindeutig. Jeder Vierte hat eine Einwanderungsgeschichte. Politiker haben das lange nicht zugeben wollen, obwohl schon 1964 der millionste Gastarbeiter begrüßt wurde. Heute wirbt die Regierung selbst um Fachkräfte, zum Beispiel in Indien. Das zeigt, wie sehr sich die Haltung geändert hat.</p>
+</div>
+
+<h3>War Merkels Entscheidung von 2015 richtig?</h3>
+
+<p><em>Was Merkel's decision in 2015 right?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/66a3c81c4792.mp3"></audio></p>
+
+<div class="answer">
+    <p>Darüber wird bis heute gestritten. Menschlich fand ich es richtig, Menschen in Not nicht an der Grenze stehen zu lassen. Viele von ihnen arbeiten inzwischen und zahlen Steuern. Andererseits waren die Städte schlecht vorbereitet, und die AfD hat von der Angst profitiert.</p>
+</div>
+
+<h3>Sollten Einwanderer nur kommen dürfen, wenn man sie braucht?</h3>
+
+<p><em>Should immigrants be allowed in only if they are needed?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/18185e4b0d29.mp3"></audio></p>
+
+<div class="answer">
+    <p>Man muss zwei Dinge trennen. Bei Arbeitskräften darf ein Staat auswählen, wie es zum Beispiel mit der Chancenkarte geschieht. Beim Asyl geht es aber um Menschenrechte. Wer verfolgt wird, braucht Schutz, egal ob er Arzt oder Analphabet ist. Das steht aus gutem Grund im Grundgesetz.</p>
+</div>
+
+<h3>Was würden Sie vermissen, wenn Sie auswandern müssten?</h3>
+
+<p><em>What would you miss if you had to emigrate?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/6b102755d7ca.mp3"></audio></p>
+
+<div class="answer">
+    <p>Vor allem meine Freunde und die Sprache, in der ich Witze machen kann. Wenn man eine Sprache nicht gut spricht, wirkt man schnell dümmer, als man ist. Das haben auch viele Flüchtlinge in Deutschland erlebt. Deshalb bewundere ich Menschen, die mit vierzig noch einmal neu anfangen.</p>
+</div>
+
+</div>
+</body>
+</html>

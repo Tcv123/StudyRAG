@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.1 — Good Bye, Lenin!</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.1 Good Bye, Lenin!</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>A set film for Paper 2: <em>Good Bye, Lenin!</em>, directed by Wolfgang Becker. These notes cover the background, the plot, the characters, the themes and the film techniques that you need for an essay in German.</p>
+
+<h2>1. The film and its time</h2>
+
+<p>The film came out in 2003, more than ten years after reunification, and was a huge success in Germany and abroad. Wolfgang Becker (1954 to 2024) came from West Germany, as did the scriptwriter Bernd Lichtenberg. At the time people were talking a lot about <strong>Ostalgie</strong>, nostalgia for everyday life in the East.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>7 October 1989</td><td>40th anniversary of the GDR, protests</td></tr>
+    <tr><td>9 November 1989</td><td>the Berlin Wall falls</td></tr>
+    <tr><td>1 July 1990</td><td>the Deutschmark arrives in the East</td></tr>
+    <tr><td>8 July 1990</td><td>West Germany wins the World Cup</td></tr>
+    <tr><td>3 October 1990</td><td>reunification</td></tr>
+</table>
+
+<h2>2. The plot</h2>
+
+<p><strong>Before.</strong> In 1978 the father, a doctor, goes to the West and does not return. The mother, Christiane, breaks down. Then she throws herself into work for socialist society.</p>
+
+<p><strong>October 1989.</strong> On the anniversary Alex, now a young man, takes part in a protest and is arrested. His mother sees it, has a heart attack and falls into a coma. She misses the fall of the Wall.</p>
+
+<p><strong>June 1990.</strong> She wakes up. The doctor warns that any excitement could be fatal. Alex decides that for her the GDR must go on. He puts the old furniture back, looks for Spreewald gherkins and makes false news programmes with his colleague Denis.</p>
+
+<p><strong>The secret.</strong> At the dacha the mother admits that she had lied as well. The father did not leave for another woman. The family was going to follow him, but she was afraid that the State would take away her children. She had hidden his letters.</p>
+
+<p><strong>The end.</strong> Alex finds his father, who visits the mother one last time. In a final programme a taxi driver who looks like the cosmonaut Sigmund Jähn, as the new head of state, opens the borders to people from the West. The mother has already heard the truth from Lara, but she says nothing. She dies three days after reunification. Her ashes fly into the sky in a rocket.</p>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Key points</th></tr>
+    <tr><td><strong>Alex Kerner</strong></td><td>loving, inventive, can't let go</td></tr>
+    <tr><td><strong>Christiane, the mother</strong></td><td>warm, committed, carries a secret</td></tr>
+    <tr><td><strong>Ariane</strong></td><td>sister, practical, looks forward</td></tr>
+    <tr><td><strong>Lara</strong></td><td>nurse, honest, Alex's girlfriend</td></tr>
+    <tr><td><strong>Denis Domaschke</strong></td><td>friend from the West, dreams of making films</td></tr>
+    <tr><td><strong>Rainer</strong></td><td>Ariane's boyfriend from the West</td></tr>
+    <tr><td><strong>Robert, the father</strong></td><td>doctor in West Berlin with a new family</td></tr>
+    <tr><td><strong>Herr Ganske and the neighbours</strong></td><td>people who have lost their place</td></tr>
+</table>
+
+<h2>4. The themes</h2>
+
+<ul>
+    <li><strong>Truth and lies.</strong> Son, mother and State all invent stories. The motives are different.</li>
+    <li><strong>Change and loss.</strong> Freedom arrives together with unemployment and advertising.</li>
+    <li><strong>Family.</strong> The divided family mirrors the divided country.</li>
+    <li><strong>Memory and Ostalgie.</strong> Alex builds a country that never existed like that.</li>
+    <li><strong>Media.</strong> With the right words the same pictures can mean the opposite.</li>
+</ul>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Example and effect</th></tr>
+    <tr><td><strong>Voice-over</strong> (<em>aus dem Off</em>)</td><td>Alex comments with irony, we feel close to him</td></tr>
+    <tr><td><strong>Documentary footage</strong></td><td>history becomes part of the story</td></tr>
+    <tr><td><strong>Home movies</strong></td><td>a lost childhood</td></tr>
+    <tr><td><strong>Fast motion</strong> (<em>der Zeitraffer</em>)</td><td>everything changes too quickly</td></tr>
+    <tr><td><strong>Dramatic irony</strong></td><td>we know more than the mother, and in the end more than Alex</td></tr>
+    <tr><td><strong>Music by Yann Tiersen</strong></td><td>gentle and sad, piano and strings</td></tr>
+    <tr><td><strong>Colour</strong></td><td>faded East, bright western goods</td></tr>
+</table>
+
+<p><strong>Symbols:</strong> the Lenin statue (farewell to socialism), the gherkins (everyday life that has gone), the rocket (childhood dreams), the Coca-Cola banner (the victory of the market).</p>
+
+<div class="definition">
+    <strong>The mother as the GDR.</strong> She is ill, protected from the truth by illusions, and dies when the State disappears. But don't push the comparison too far: she is also a person who suffered under that State.
+</div>
+
+<h2>6. Different points of view</h2>
+
+<ul>
+    <li>Is Alex's lie an act of love, or does he take away his mother's right to decide?</li>
+    <li>Does the film play down the dictatorship? The arrests at the start and the mother's fear say no. The comic tone says perhaps.</li>
+    <li>Is it a film about politics or about saying goodbye to a parent?</li>
+</ul>
+
+<div class="exam-tip">Do not tell the story. Make a point, give a scene, name a film technique, and explain the effect.</div>
+
+<h2>7. Useful phrases</h2>
+
+<ul>
+    <li><em>Der Film verbindet eine private Geschichte mit der großen Politik.</em></li>
+    <li><em>Die Kommentare aus dem Off schaffen Nähe und Ironie.</em></li>
+    <li><em>Alex erschafft eine DDR, die es so nie gegeben hat.</em></li>
+    <li><em>Der Zuschauer weiß mehr als die Mutter.</em></li>
+    <li><em>Die Lenin-Statue symbolisiert den Abschied vom Sozialismus.</em></li>
+    <li><em>Der Regisseur vermeidet einfache Urteile über Ost und West.</em></li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Wende</strong></td><td>the changes of 1989–90</td></tr>
+    <tr><td><strong>die Wiedervereinigung</strong></td><td>reunification</td></tr>
+    <tr><td><strong>der Mauerfall</strong></td><td>fall of the Berlin Wall</td></tr>
+    <tr><td><strong>das Koma</strong></td><td>coma</td></tr>
+    <tr><td><strong>der Herzinfarkt</strong></td><td>heart attack</td></tr>
+    <tr><td><strong>die Notlüge</strong></td><td>white lie</td></tr>
+    <tr><td><strong>verheimlichen</strong></td><td>to keep secret</td></tr>
+    <tr><td><strong>die Ostalgie</strong></td><td>nostalgia for the GDR</td></tr>
+    <tr><td><strong>der Regisseur</strong></td><td>director</td></tr>
+    <tr><td><strong>der Schauspieler</strong></td><td>actor</td></tr>
+    <tr><td><strong>die Einstellung</strong></td><td>shot (film)</td></tr>
+    <tr><td><strong>die Rückblende</strong></td><td>flashback</td></tr>
+    <tr><td><strong>die Filmmusik</strong></td><td>soundtrack</td></tr>
+    <tr><td><strong>aus dem Off</strong></td><td>in voice-over</td></tr>
+    <tr><td><strong>die Tragikomödie</strong></td><td>tragicomedy</td></tr>
+    <tr><td><strong>die Nachrichtensendung</strong></td><td>news programme</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Erklären Sie die Bedeutung der Szene mit der Lenin-Statue.</strong></p>
+
+<div class="answer">
+    <p>Während Alex schläft, verlässt die Mutter zum ersten Mal die Wohnung. Zwischen fremden Autos und Möbeln aus dem Westen sieht sie plötzlich, wie ein Hubschrauber eine riesige Lenin-Statue durch die Luft trägt. Lenin scheint ihr die Hand zu reichen, als wollte er sich von ihr verabschieden. Das Bild ist komisch und traurig zugleich. Es zeigt, wie schnell ein System verschwindet, an das Menschen geglaubt haben. Gleichzeitig ist die Szene ein Wendepunkt, denn die Mutter beginnt zu ahnen, dass etwas nicht stimmt.</p>
+</div>
+
+<p><strong>Zeigen Sie, wie sich Alex' Projekt verändert.</strong></p>
+
+<div class="answer">
+    <p>Zunächst will Alex nur verhindern, dass seine Mutter erschrickt. Er holt alte Möbel zurück und sucht nach leeren Gurkengläsern. Bald reichen kleine Lügen jedoch nicht mehr aus, und er dreht mit Denis eigene Nachrichten. Dabei erfindet er eine DDR, die offen und menschlich ist und sogar Flüchtlinge aus dem Westen aufnimmt. Alex gibt selbst zu, dass dieses Land immer mehr seinen eigenen Wünschen entspricht. Aus dem Schutz für die Mutter ist also ein Abschied von der eigenen Kindheit geworden.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>„Alex lügt mehr für sich selbst als für seine Mutter.“ Inwieweit stimmen Sie dieser Aussage zu? (“Alex lies more for himself than for his mother.” How far do you agree with this statement?)</li>
+    <li>Analysieren Sie, wie der Film die Wende darstellt. (Analyse how the film presents the changes of 1989 and 1990.)</li>
+    <li>Untersuchen Sie die Rolle der Mutter. (Examine the role of the mother.)</li>
+    <li>Analysieren Sie das Thema Wahrheit und Lüge. (Analyse the theme of truth and lies.)</li>
+    <li>Untersuchen Sie, wie der Film mit der Ostalgie umgeht. (Examine how the film deals with nostalgia for the GDR.)</li>
+    <li>Analysieren Sie die filmischen Mittel und ihre Wirkung. (Analyse the film techniques and their effect.)</li>
+    <li>„Good Bye, Lenin! ist vor allem eine Familiengeschichte.“ Nehmen Sie Stellung. (“Good Bye, Lenin! is above all a family story.” Give your view.)</li>
+    <li>Analysieren Sie das Verhältnis zwischen Ost und West im Film. (Analyse the relationship between East and West in the film.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

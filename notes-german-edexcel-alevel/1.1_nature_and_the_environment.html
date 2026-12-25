@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.1 — Nature and the Environment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Nature and the Environment</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The state of the environment in the German-speaking world, what people do about it in daily life, and how governments are changing the way energy is made and used.</p>
+
+<h2>1. The problems</h2>
+
+<ul>
+    <li><strong>Drought and dying forests:</strong> only about one tree in five is fully healthy. In the <strong>Harz</strong> millions of spruces have died.</li>
+    <li><strong>Floods:</strong> in July 2021 more than 180 people died in Germany, over 130 of them in the <strong>Ahr valley</strong> (<em>das Ahrtal</em>).</li>
+    <li><strong>Melting glaciers</strong> in Austria and Switzerland</li>
+    <li><strong>Traffic:</strong> exhaust fumes, noise, and more cars every year</li>
+    <li><strong>Packaging:</strong> over 220 kg per person a year, well above the EU average</li>
+</ul>
+
+<h2>2. Die Energiewende</h2>
+
+<table>
+    <tr><th>Step</th><th>Detail</th></tr>
+    <tr><td>1970s</td><td>wine growers and students stop a nuclear plant at <strong>Wyhl</strong></td></tr>
+    <tr><td>1980</td><td><strong>Die Grünen</strong> become a party</td></tr>
+    <tr><td>1986</td><td>the Chernobyl accident increases the fear of nuclear power</td></tr>
+    <tr><td>2011</td><td>after Fukushima, Angela Merkel speeds up the exit</td></tr>
+    <tr><td>April 2023</td><td>the last nuclear power stations close</td></tr>
+    <tr><td>2038</td><td>planned end of coal</td></tr>
+    <tr><td>2045</td><td>climate neutrality</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Renewables in 2025:</strong> electricity 55 per cent, heating 19 per cent, transport 8 per cent. Together that is 24 per cent of all the energy used. The aim for 2030 is 41 per cent.
+</div>
+
+<h2>3. Everyday life</h2>
+
+<ul>
+    <li><strong>Mülltrennung:</strong> yellow for packaging, blue for paper, brown for food waste, black for the rest</li>
+    <li><strong>Pfand:</strong> 25 cents on cans and single-use bottles, 8 or 15 on most bottles that are refilled. About 98 per cent come back.</li>
+    <li><strong>Deutschlandticket:</strong> local transport in the whole country for one monthly price</li>
+    <li><strong>Freiburg-Vauban:</strong> a district with few cars and houses that make more power than they use</li>
+</ul>
+
+<h2>4. Where opinions differ</h2>
+
+<table>
+    <tr><th>Question</th><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Tempolimit</strong> on motorways</td><td>fewer emissions and accidents</td><td>freedom of the driver</td></tr>
+    <tr><td><strong>Windräder</strong></td><td>clean power</td><td>birds, noise, the view</td></tr>
+    <tr><td><strong>Kernkraft</strong></td><td>hardly any CO2</td><td>risk, no final store for the waste</td></tr>
+    <tr><td><strong>Kohle</strong></td><td>jobs, security of supply</td><td>the worst source of CO2</td></tr>
+</table>
+
+<p><strong>Lützerath</strong>, a hamlet beside a huge coal mine, was cleared by the police in January 2023, although thousands had protested.</p>
+
+<h2>5. Austria and Switzerland</h2>
+
+<p>Austria never opened its finished nuclear plant at <strong>Zwentendorf</strong>, because the people voted against it in 1978. Both countries make a large part of their electricity from water, and the Swiss travel more by train than anyone else in Europe.</p>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Die Deutschen trennen ihren Müll, aber sie produzieren zu viel davon.</em></li>
+    <li><em>Der Klimawandel ist längst in Deutschland angekommen.</em></li>
+    <li><em>Es nützt wenig, wenn nur ein Land…</em></li>
+    <li><em>Wer kein Geld für ein neues Auto hat, braucht einen Bus.</em></li>
+</ul>
+
+<div class="exam-tip"><strong>die Umwelt</strong> is feminine: <em>für die Umwelt</em>, <em>in der Umwelt</em>, <em>der Umwelt schaden</em>. <strong>schaden</strong> takes the dative, but <strong>schützen</strong> the accusative.</div>
+
+<h2>7. Key words</h2>
+
+<h3>Problems</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Umweltverschmutzung</strong></td><td>pollution</td></tr>
+    <tr><td><strong>der Klimawandel</strong></td><td>climate change</td></tr>
+    <tr><td><strong>die Dürre</strong></td><td>drought</td></tr>
+    <tr><td><strong>die Überschwemmung</strong></td><td>flood</td></tr>
+    <tr><td><strong>das Waldsterben</strong></td><td>dying of the forests</td></tr>
+    <tr><td><strong>das Artensterben</strong></td><td>extinction of species</td></tr>
+</table>
+
+<h3>Energy</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die erneuerbare Energie</strong></td><td>renewable energy</td></tr>
+    <tr><td><strong>der Ausstieg</strong></td><td>withdrawal, phase-out</td></tr>
+    <tr><td><strong>das Kohlekraftwerk</strong></td><td>coal-fired power station</td></tr>
+    <tr><td><strong>das Windrad</strong></td><td>wind turbine</td></tr>
+    <tr><td><strong>die Kernkraft</strong></td><td>nuclear power</td></tr>
+    <tr><td><strong>der Stromverbrauch</strong></td><td>electricity consumption</td></tr>
+</table>
+
+<h3>Waste</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Mülltrennung</strong></td><td>sorting of rubbish</td></tr>
+    <tr><td><strong>das Pfand</strong></td><td>deposit (on bottles)</td></tr>
+    <tr><td><strong>die Verpackung</strong></td><td>packaging</td></tr>
+    <tr><td><strong>wiederverwerten</strong></td><td>to recycle</td></tr>
+    <tr><td><strong>wegwerfen</strong></td><td>to throw away</td></tr>
+    <tr><td><strong>die Verschwendung</strong></td><td>waste, squandering</td></tr>
+</table>
+
+<h3>Transport</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Tempolimit</strong></td><td>speed limit</td></tr>
+    <tr><td><strong>der öffentliche Verkehr</strong></td><td>public transport</td></tr>
+    <tr><td><strong>der Radweg</strong></td><td>cycle path</td></tr>
+    <tr><td><strong>das Elektroauto</strong></td><td>electric car</td></tr>
+    <tr><td><strong>die Abgase</strong></td><td>exhaust fumes</td></tr>
+    <tr><td><strong>verzichten auf</strong></td><td>to do without</td></tr>
+</table>
+
+<h3>Protection</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>nachhaltig</strong></td><td>sustainable</td></tr>
+    <tr><td><strong>der Umweltschutz</strong></td><td>environmental protection</td></tr>
+    <tr><td><strong>das Naturschutzgebiet</strong></td><td>nature reserve</td></tr>
+    <tr><td><strong>umweltfreundlich</strong></td><td>environmentally friendly</td></tr>
+    <tr><td><strong>schonen</strong></td><td>to protect, to go easy on</td></tr>
+    <tr><td><strong>die Maßnahme</strong></td><td>measure</td></tr>
+</table>
+
+<h3>People</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Umweltbewusstsein</strong></td><td>environmental awareness</td></tr>
+    <tr><td><strong>der Verbraucher</strong></td><td>consumer</td></tr>
+    <tr><td><strong>die Bürgerinitiative</strong></td><td>citizens' action group</td></tr>
+    <tr><td><strong>der Landwirt</strong></td><td>farmer</td></tr>
+    <tr><td><strong>verursachen</strong></td><td>to cause</td></tr>
+    <tr><td><strong>der Ausstoß</strong></td><td>emission</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/b4a6fd4fbf79.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Wir müssen die Umwelt schützen.</td><td>We must protect the environment.</td></tr>
+    <tr><td>Die Deutschen trennen ihren Müll.</td><td>Germans separate their rubbish.</td></tr>
+    <tr><td>Die Sommer werden immer heißer.</td><td>The summers are getting hotter.</td></tr>
+    <tr><td>Mehr als die Hälfte des Stroms ist erneuerbar.</td><td>More than half of the electricity is renewable.</td></tr>
+    <tr><td>Auf der Autobahn gibt es kein allgemeines Tempolimit.</td><td>There is no general speed limit on the motorway.</td></tr>
+    <tr><td>Viele Bäume sind krank.</td><td>Many trees are ill.</td></tr>
+    <tr><td>Ich fahre mit dem Rad statt mit dem Auto.</td><td>I travel by bike instead of by car.</td></tr>
+    <tr><td>Die letzten Atomkraftwerke wurden 2023 abgeschaltet.</td><td>The last nuclear power stations were closed in 2023.</td></tr>
+    <tr><td>Wir sollten weniger Plastik kaufen.</td><td>We should buy less plastic.</td></tr>
+    <tr><td>Der öffentliche Verkehr muss billiger werden.</td><td>Public transport must become cheaper.</td></tr>
+    <tr><td>Der Klimawandel wird vom Menschen verursacht.</td><td>Climate change is caused by humans.</td></tr>
+    <tr><td>Jeder kann etwas tun.</td><td>Everyone can do something.</td></tr>
+    <tr><td>Die Regierung hat ein neues Gesetz eingeführt.</td><td>The government has introduced a new law.</td></tr>
+    <tr><td>Das Dorf wurde überschwemmt.</td><td>The village was flooded.</td></tr>
+    <tr><td>Für Flaschen bekommt man Geld zurück.</td><td>You get money back for bottles.</td></tr>
+    <tr><td>Wenn wir nichts täten, würde es schlimmer.</td><td>If we did nothing, it would get worse.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/8c7c28ca3f1c.mp3"></audio></p>
+
+<div class="definition">
+    Jeden Sommer dasselbe Theater an deutschen Autobahnen: Eimer in der Hand, tragen Freiwillige Kröten über die Straße. Die Tiere wollen seit Jahrtausenden zum selben Teich, und dass inzwischen vier Spuren dazwischenliegen, hat ihnen niemand erklärt. In manchen Gegenden wurden eigene Tunnel gebaut, über die sich Politiker gern lustig machen. Die Kröten benutzen sie trotzdem. „Sie stehen nie im Stau“, bemerkt eine Helferin, „und sie bauen keine Unfälle.“
+</div>
+
+<p><strong>In English:</strong> Every summer it is the same performance beside German motorways: bucket in hand, volunteers carry toads across the road. For thousands of years the animals have wanted to get to the same pond, and nobody has explained to them that there are now four lanes in between. In some areas special tunnels have been built, which politicians like to make fun of. The toads use them all the same. “They are never stuck in a traffic jam,” remarks one helper, “and they don't cause any accidents.”</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>War der Atomausstieg richtig?</h3>
+
+<p><em>Was the nuclear phase-out right?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/0420fa35f143.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich bin mir nicht sicher. Nach Fukushima verstehe ich die Angst, und bis heute gibt es in Deutschland kein Endlager für den Müll. Aber Kernkraft verursacht kaum CO2. Man hätte zuerst die Kohlekraftwerke schließen sollen und erst danach die Atomkraftwerke. Jetzt ist es zu spät, um darüber zu streiten.</p>
+</div>
+
+<h3>Sind die Deutschen wirklich so umweltbewusst?</h3>
+
+<p><em>Are the Germans really so environmentally aware?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/08b909305b14.mp3"></audio></p>
+
+<div class="answer">
+    <p>Beim Müll und beim Pfand ja. Andererseits lieben sie große Autos und schnelle Autobahnen, und pro Kopf produzieren sie sehr viel Verpackungsmüll. Zwischen dem Bewusstsein und dem Verhalten gibt es also einen Unterschied. Das ist in Großbritannien allerdings nicht anders.</p>
+</div>
+
+<h3>Wer ist verantwortlich, der Einzelne oder der Staat?</h3>
+
+<p><em>Who is responsible, the individual or the State?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/7b7d2a2607d3.mp3"></audio></p>
+
+<div class="answer">
+    <p>Beide, aber der Staat hat mehr Macht. Wenn kein Bus fährt, kann ich nicht auf das Auto verzichten. In Freiburg fahren viele Rad, weil die Stadt gute Radwege gebaut hat. Es ist zu einfach, nur den Verbrauchern ein schlechtes Gewissen zu machen. Trotzdem fange ich lieber bei mir selbst an.</p>
+</div>
+
+<h3>Was halten Sie von Aktivisten, die Straßen blockieren?</h3>
+
+<p><em>What do you think of activists who block roads?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/c6cfcbc0ea64.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ihr Ziel verstehe ich, ihre Methode weniger. Als sich Mitglieder der „Letzten Generation“ auf Straßen festklebten, sprachen alle über den Kleber und keiner über das Klima. Friedliche Demonstrationen und Klagen vor Gericht haben mehr gebracht, wie die Entscheidung des Verfassungsgerichts von 2021 zeigt.</p>
+</div>
+
+</div>
+</body>
+</html>

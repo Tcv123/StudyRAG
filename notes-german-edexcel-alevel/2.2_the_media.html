@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.2 — The Media</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 The Media</h1>
+<p class="spec-ref">Edexcel A-level German (9GN0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Television, newspapers, radio and online media in the German-speaking world, how they affect society and politics, and why freedom of the press matters so much there.</p>
+
+<h2>1. The landscape</h2>
+
+<table>
+    <tr><th>Type</th><th>Examples</th><th>Paid by</th></tr>
+    <tr><td><strong>public-service broadcasters</strong></td><td>ARD, ZDF, Deutschlandradio. ORF in Austria, SRF in Switzerland</td><td>the <em>Rundfunkbeitrag</em>, 18.36 euros a month per household in Germany</td></tr>
+    <tr><td><strong>private channels</strong> (since 1984)</td><td>RTL, ProSieben, Sat.1</td><td>advertising</td></tr>
+    <tr><td><strong>quality newspapers</strong></td><td>Süddeutsche Zeitung, FAZ, Die Zeit</td><td>sales, subscriptions</td></tr>
+    <tr><td><strong>tabloid press</strong></td><td>Bild</td><td>sales, adverts</td></tr>
+    <tr><td><strong>news magazines</strong></td><td>Der Spiegel, Stern</td><td>sales, subscriptions</td></tr>
+</table>
+
+<ul>
+    <li><em>Die <strong>Tagesschau</strong></em> has been on air at eight o'clock since the 1950s. It now reaches young people on TikTok too.</li>
+    <li>A commission recommends a fee of 18.64 euros from 2027.</li>
+</ul>
+
+<h2>2. What history has taught</h2>
+
+<ul>
+    <li><strong>Nazi period:</strong> Goebbels controlled press, film and radio. The cheap <em>Volksempfänger</em> brought propaganda into every home.</li>
+    <li><strong>GDR:</strong> the party decided what could be printed. Most people secretly watched Western television.</li>
+    <li><strong>After 1945:</strong> the Allies set up regional broadcasters that belong neither to the State nor to a company.</li>
+    <li><strong>Article 5</strong> of the constitution: <em>Eine Zensur findet nicht statt.</em></li>
+</ul>
+
+<div class="definition">
+    <strong>Die Spiegel-Affäre (1962).</strong> The magazine wrote that the army was badly prepared. Police searched the offices and the publisher spent 103 days in prison. Students protested, and the minister, Franz Josef Strauß, lost his post.
+</div>
+
+<div class="definition">
+    <strong>Der Fall Relotius (2018).</strong> A star reporter of <em>Der Spiegel</em> had made up people and quotations. A colleague exposed him.
+</div>
+
+<h2>3. News today (survey of 2026)</h2>
+
+<table>
+    <tr><th>Germans online</th><th>Share</th></tr>
+    <tr><td>trust most news</td><td>46 per cent</td></tr>
+    <tr><td>trust news on social media</td><td>13 per cent</td></tr>
+    <tr><td>aged 18 to 24, news from social media in the past week</td><td>60 per cent</td></tr>
+    <tr><td>aged 18 to 24, social media as the main source</td><td>44 per cent</td></tr>
+</table>
+
+<h2>4. Problems</h2>
+
+<ul>
+    <li><strong>Falschmeldungen</strong> and faked videos made with artificial intelligence</li>
+    <li><strong>Hass im Netz.</strong> Big platforms must delete illegal content, at first under a German law of 2017 and now under EU rules.</li>
+    <li><strong>Newspapers are dying</strong>, especially local ones, so town halls go unwatched.</li>
+    <li><strong>Attacks on reporters:</strong> 55 counted in 2025. Germany fell to 14th place in the press freedom ranking of 2026.</li>
+    <li><strong>Children online:</strong> in October 2026 the government agreed on plans to keep under-13s off social media.</li>
+</ul>
+
+<h2>5. Is the licence fee fair?</h2>
+
+<p><strong>For:</strong> independence, reliable news, culture for all. <strong>Against:</strong> everyone pays, even without a television. Some find the channels one-sided or too expensive.</p>
+
+<h2>6. Building an argument</h2>
+
+<ul>
+    <li><em>Die Medien gelten als vierte Gewalt im Staat.</em></li>
+    <li><em>Einer Umfrage zufolge…</em> (dative before <em>zufolge</em>)</li>
+    <li><em>Nicht alles, was gedruckt wird, stimmt.</em></li>
+    <li><em>Ohne freie Presse gibt es keine Demokratie.</em></li>
+</ul>
+
+<div class="exam-tip"><strong>Die Medien</strong> is plural: <em>Die Medien <strong>haben</strong> großen Einfluss <strong>auf</strong> die Politik.</em> <strong>beeinflussen</strong> has no preposition: <em>Sie beeinflussen die Politik.</em></div>
+
+<h2>7. Key words</h2>
+
+<h3>Media</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Zeitung</strong></td><td>newspaper</td></tr>
+    <tr><td><strong>der Rundfunk</strong></td><td>broadcasting</td></tr>
+    <tr><td><strong>der Fernsehsender</strong></td><td>TV channel</td></tr>
+    <tr><td><strong>die Nachrichten</strong></td><td>news</td></tr>
+    <tr><td><strong>die Sendung</strong></td><td>programme</td></tr>
+    <tr><td><strong>die Zeitschrift</strong></td><td>magazine</td></tr>
+</table>
+
+<h3>Online</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die sozialen Medien</strong></td><td>social media</td></tr>
+    <tr><td><strong>das Netz</strong></td><td>internet, web</td></tr>
+    <tr><td><strong>der Beitrag</strong></td><td>post, contribution</td></tr>
+    <tr><td><strong>die Falschmeldung</strong></td><td>false report</td></tr>
+    <tr><td><strong>der Hasskommentar</strong></td><td>hate comment</td></tr>
+    <tr><td><strong>verbreiten</strong></td><td>to spread</td></tr>
+</table>
+
+<h3>Journalism</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Journalist</strong></td><td>journalist</td></tr>
+    <tr><td><strong>die Berichterstattung</strong></td><td>reporting, coverage</td></tr>
+    <tr><td><strong>die Schlagzeile</strong></td><td>headline</td></tr>
+    <tr><td><strong>die Quelle</strong></td><td>source</td></tr>
+    <tr><td><strong>recherchieren</strong></td><td>to research</td></tr>
+    <tr><td><strong>veröffentlichen</strong></td><td>to publish</td></tr>
+</table>
+
+<h3>Freedom and control</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Pressefreiheit</strong></td><td>freedom of the press</td></tr>
+    <tr><td><strong>die Zensur</strong></td><td>censorship</td></tr>
+    <tr><td><strong>unabhängig</strong></td><td>independent</td></tr>
+    <tr><td><strong>die Meinungsvielfalt</strong></td><td>variety of opinions</td></tr>
+    <tr><td><strong>die Glaubwürdigkeit</strong></td><td>credibility</td></tr>
+    <tr><td><strong>der Datenschutz</strong></td><td>data protection</td></tr>
+</table>
+
+<h3>Money</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Rundfunkbeitrag</strong></td><td>licence fee</td></tr>
+    <tr><td><strong>öffentlich-rechtlich</strong></td><td>public-service</td></tr>
+    <tr><td><strong>die Werbung</strong></td><td>advertising</td></tr>
+    <tr><td><strong>das Abonnement</strong></td><td>subscription</td></tr>
+    <tr><td><strong>die Auflage</strong></td><td>circulation</td></tr>
+    <tr><td><strong>finanzieren</strong></td><td>to finance</td></tr>
+</table>
+
+<h3>Effect</h3>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>beeinflussen</strong></td><td>to influence</td></tr>
+    <tr><td><strong>der Zuschauer</strong></td><td>viewer</td></tr>
+    <tr><td><strong>der Leser</strong></td><td>reader</td></tr>
+    <tr><td><strong>süchtig</strong></td><td>addicted</td></tr>
+    <tr><td><strong>glaubwürdig</strong></td><td>credible</td></tr>
+    <tr><td><strong>die Aufmerksamkeit</strong></td><td>attention</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/d71c2174bd6d.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Viele junge Leute informieren sich im Netz.</td><td>Many young people get their news online.</td></tr>
+    <tr><td>Die Pressefreiheit ist ein Grundrecht.</td><td>Freedom of the press is a basic right.</td></tr>
+    <tr><td>Zeitungen verlieren Leser.</td><td>Newspapers are losing readers.</td></tr>
+    <tr><td>Man sollte die Quelle prüfen.</td><td>You should check the source.</td></tr>
+    <tr><td>Jeder Haushalt bezahlt den Rundfunkbeitrag.</td><td>Every household pays the licence fee.</td></tr>
+    <tr><td>Falschmeldungen verbreiten sich schnell.</td><td>False reports spread quickly.</td></tr>
+    <tr><td>Die Medien beeinflussen unsere Meinung.</td><td>The media influence our opinion.</td></tr>
+    <tr><td>Die Tagesschau beginnt um acht Uhr.</td><td>The Tagesschau begins at eight o'clock.</td></tr>
+    <tr><td>Journalisten werden manchmal angegriffen.</td><td>Journalists are sometimes attacked.</td></tr>
+    <tr><td>In der DDR gab es keine freie Presse.</td><td>In the GDR there was no free press.</td></tr>
+    <tr><td>Der Artikel war erfunden.</td><td>The article was made up.</td></tr>
+    <tr><td>Werbung finanziert die privaten Sender.</td><td>Advertising finances the private channels.</td></tr>
+    <tr><td>Demokratie braucht unabhängige Medien.</td><td>Democracy needs independent media.</td></tr>
+    <tr><td>Jugendliche lesen weniger Zeitungen als früher.</td><td>Young people read fewer newspapers than before.</td></tr>
+    <tr><td>Viele Menschen vertrauen den öffentlich-rechtlichen Sendern.</td><td>Many people trust the public channels.</td></tr>
+    <tr><td>Ohne Journalisten wüssten wir viel weniger.</td><td>Without journalists we would know much less.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/7bfb13db9112.mp3"></audio></p>
+
+<div class="definition">
+    Mein Opa liest seit 1961 dieselbe Zeitung, und zwar von hinten nach vorn: erst die Todesanzeigen, dann den Sport, zuletzt die Politik. „In dieser Reihenfolge“, erklärt er, „wird die Laune wenigstens nicht schlechter.“ Als ich ihm ein Tablet schenkte, benutzte er es als Schneidebrett. Neulich zeigte ich ihm ein Video, das eine halbe Million Menschen geteilt hatten. Er sah es zweimal an und sagte, der Politiker darin habe sechs Finger an der Hand. Mir war das nicht aufgefallen.
+</div>
+
+<p><strong>In English:</strong> My grandad has been reading the same newspaper since 1961, and he reads it from back to front: first the death notices, then the sport and finally the politics. “In this order,” he explains, “at least your mood doesn't get any worse.” When I gave him a tablet, he used it as a chopping board. Recently I showed him a video that half a million people had shared. He watched it twice and said that the politician in it had six fingers on his hand. I hadn't noticed.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Sind gedruckte Zeitungen noch nötig?</h3>
+
+<p><em>Are printed newspapers still necessary?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/aca5bcad22f9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Gedruckt vielleicht nicht, aber guter Journalismus schon. Meine Großeltern lieben das Papier, ich lese lieber am Bildschirm. Wichtig ist, dass jemand die Recherche bezahlt. In vielen deutschen Orten gibt es keine Lokalzeitung mehr, und dann erfährt niemand, was im Rathaus passiert. Das ist schlecht für die Demokratie.</p>
+</div>
+
+<h3>Sollte es ein Mindestalter für soziale Medien geben?</h3>
+
+<p><em>Should there be a minimum age for social media?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/633eac204257.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich verstehe den Wunsch. Die Bundesregierung hat im Oktober 2026 vorgeschlagen, Kinder unter 13 fernzuhalten und Jugendliche danach nur schrittweise mehr zu erlauben. Schwierig ist die Kontrolle, weil man sein Alter leicht falsch angibt. Besser wäre es, die süchtig machenden Funktionen für alle zu verbieten.</p>
+</div>
+
+<h3>Darf der Staat gegen Hass im Netz vorgehen?</h3>
+
+<p><em>May the State take action against hatred online?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/738f3735e289.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ja, wenn es strafbar ist. Wer zu Gewalt aufruft, kann sich nicht auf die Meinungsfreiheit berufen. Aber der Staat darf nicht entscheiden, welche Meinung richtig ist. Das haben die Deutschen zweimal erlebt, unter Hitler und in der DDR. Deshalb sollten Gerichte entscheiden und nicht die Firmen allein.</p>
+</div>
+
+<h3>Wie erkennt man eine falsche Meldung?</h3>
+
+<p><em>How do you recognise a false report?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/8b6099da980b.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich frage mich zuerst, wer sie veröffentlicht hat und ob andere Medien dasselbe berichten. Bilder kann man rückwärts suchen. Wenn mich eine Überschrift sofort wütend macht, bin ich besonders vorsichtig. In Deutschland gibt es Redaktionen wie Correctiv oder den Faktenfinder der Tagesschau, die Behauptungen überprüfen.</p>
+</div>
+
+</div>
+</body>
+</html>
