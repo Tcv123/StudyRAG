@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.2 — Au revoir les enfants</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.2 Au revoir les enfants</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Louis Malle's film <em>Au revoir les enfants</em> (1987): its story, characters, themes and film techniques, with ideas and language for your essay.</p>
+
+<h2>1. The director and the time</h2>
+
+<p>Louis Malle (1932 to 1995) came from a rich industrial family in the north of France. In January 1944 he was a pupil at a Catholic boarding school at Avon, near Fontainebleau. He saw the Gestapo take away three Jewish boys and the head, <strong>Père Jacques</strong>, who had hidden them. He said that this was the most important event of his childhood, and it took him more than forty years to film it.</p>
+
+<p>The film won the <strong>Golden Lion at Venice</strong> in 1987 and seven Césars. Père Jacques died in 1945, soon after American troops had freed the camp at Mauthausen. Israel later honoured him as one of the <em>Justes parmi les nations</em>.</p>
+
+<p><strong>The background.</strong> By 1944 the whole of France was occupied. The Milice hunted Jews and members of the Resistance. Food was scarce, and families of all kinds used the black market.</p>
+
+<h2>2. The story</h2>
+
+<ol>
+    <li><strong>The return to school.</strong> Julien, nearly 12, leaves his mother with regret. Three new pupils arrive, among them Jean Bonnet.</li>
+    <li><strong>Rivalry.</strong> Julien is used to being the clever one. Jean is better at maths and the piano. Julien searches his locker and learns that his name is Kippelstein.</li>
+    <li><strong>The forest.</strong> During a treasure hunt the two get lost. German soldiers bring them back.</li>
+    <li><strong>The restaurant.</strong> Madame Quentin takes her sons and Jean to lunch. The Milice try to throw out Monsieur Meyer, an old Jewish customer.</li>
+    <li><strong>Joseph is sent away</strong> for selling food. The pupils who traded with him are only told off.</li>
+    <li><strong>The arrest.</strong> The Gestapo enters the classroom. Julien glances at Jean. Joseph is the one who informed.</li>
+    <li><strong>The farewell</strong> in the yard, and Malle's own voice.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<p><strong>Julien Quentin</strong> is clever, proud and still a child: he wets the bed and misses his mother. His curiosity becomes friendship.</p>
+
+<p><strong>Jean Bonnet</strong> is quiet, gifted and always on guard. He is afraid all the time, he tells Julien.</p>
+
+<p><strong>Père Jean</strong> is strict, generous and brave. He asks rich parents to share, and he risks his life for his pupils.</p>
+
+<p><strong>Joseph</strong> is mocked for his limp and his poverty. He turns to the Gestapo.</p>
+
+<p><strong>François</strong>, 16, talks of joining the maquis and tells Julien that Jews are "people who don't eat pork".</p>
+
+<p><strong>Madame Quentin</strong> is charming and loving, with the easy prejudices of her class.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Friendship and betrayal</h3>
+
+<p>The friendship grows slowly through books, music and fear. It ends because of a look. The film asks whether you can betray somebody without meaning to.</p>
+
+<h3>Loss of innocence</h3>
+
+<p>School life is full of jokes, stilts, cold washing and bad food. Into this world comes adult violence.</p>
+
+<h3>Good and evil in grey</h3>
+
+<p>A German officer stops the Milice. A nun gives away a boy in the sick room. A poor boy becomes an informer. Malle does not put people into simple boxes.</p>
+
+<h3>Social class</h3>
+
+<p>Père Jean admits that sending Joseph away is unjust. The rich boys are protected and he is not.</p>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Example</th><th>Effect</th></tr>
+    <tr><td>Cold colours</td><td>Blue, grey and brown, with few warm shades</td><td>Winter, war, sadness</td></tr>
+    <tr><td>Little music</td><td>Schubert, and natural sounds</td><td>No false emotion</td></tr>
+    <tr><td>Close-ups</td><td>Jean's face in the restaurant</td><td>We share his fear</td></tr>
+    <tr><td>Looks</td><td>Julien's glance at Jean</td><td>A small act with huge results</td></tr>
+    <tr><td>Camera at child height</td><td>Dormitory, classroom, yard</td><td>We discover things with Julien</td></tr>
+    <tr><td>Voice-over</td><td>The last lines, spoken by Malle</td><td>Fiction becomes testimony</td></tr>
+</table>
+
+<div class="definition">
+    <strong>La mise en scène</strong>: how the director arranges actors, setting, light and camera. Use this term when you explain how a scene works.
+</div>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A confession.</strong> Malle speaks about his own guilt.</li>
+    <li><strong>A lesson in history.</strong> The film appeared in the year when Klaus Barbie was tried in Lyon, and it helped France to talk about the war.</li>
+    <li><strong>A universal story</strong> about growing up.</li>
+</ul>
+
+<div class="exam-tip">In the real event Malle did not look at his friend in that way. He added this detail to express a feeling of guilt. It is a good point about the difference between fact and art.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Malle évite tout manichéisme</em> = Malle avoids any black-and-white view of good and evil</li>
+    <li><em>Ce geste involontaire pèse sur Julien toute sa vie</em> = This unintended act weighs on Julien all his life</li>
+    <li><em>Le quotidien de l'école contraste avec…</em> = The daily life of the school contrasts with…</li>
+    <li><em>Le film rend hommage à…</em> = The film pays tribute to…</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un pensionnat</strong></td><td>boarding school</td></tr>
+    <tr><td><strong>un surveillant</strong></td><td>supervisor at a school</td></tr>
+    <tr><td><strong>l'amitié (f)</strong></td><td>friendship</td></tr>
+    <tr><td><strong>la méfiance</strong></td><td>distrust</td></tr>
+    <tr><td><strong>la trahison</strong></td><td>betrayal</td></tr>
+    <tr><td><strong>la dénonciation</strong></td><td>informing on somebody</td></tr>
+    <tr><td><strong>la culpabilité</strong></td><td>guilt</td></tr>
+    <tr><td><strong>l'antisémitisme (m)</strong></td><td>anti-Semitism</td></tr>
+    <tr><td><strong>le marché noir</strong></td><td>black market</td></tr>
+    <tr><td><strong>la bourgeoisie</strong></td><td>middle class</td></tr>
+    <tr><td><strong>l'enfance (f)</strong></td><td>childhood</td></tr>
+    <tr><td><strong>un souvenir</strong></td><td>memory</td></tr>
+    <tr><td><strong>la voix off</strong></td><td>voice-over</td></tr>
+    <tr><td><strong>un gros plan</strong></td><td>close-up</td></tr>
+    <tr><td><strong>le regard</strong></td><td>look, gaze</td></tr>
+    <tr><td><strong>témoigner</strong></td><td>to bear witness</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analysez la scène du restaurant.</strong></p>
+
+<div class="answer">
+    <p>Dans le restaurant, des membres de la Milice veulent chasser un vieux monsieur juif, client fidèle et ancien soldat décoré. Les réactions sont très différentes : une femme élégante crie sa haine, François insulte les miliciens et d'autres baissent les yeux. Paradoxalement, c'est un officier allemand qui met fin à la scène, en partie pour impressionner Madame Quentin. Malle refuse donc de séparer les bons Français des mauvais Allemands. Pendant ce temps, la caméra s'arrête sur le visage de Jean, qui a peur en silence. Le spectateur, qui connaît son secret, comprend que le danger peut surgir au milieu d'un repas ordinaire.</p>
+</div>
+
+<p><strong>Expliquez l'importance du regard de Julien.</strong></p>
+
+<div class="answer">
+    <p>Quand Müller entre dans la classe et demande Jean Kippelstein, personne ne répond. Alors que l'Allemand a le dos tourné, Julien jette un coup d'œil rapide vers son ami. Müller s'en aperçoit et se dirige vers Jean. Ce regard dure à peine une seconde, mais il contient tout le film. Il est involontaire, et il naît justement de l'affection et de la peur. Jean lui dira plus tard qu'on l'aurait trouvé de toute façon. Cependant, la voix de l'adulte, à la fin, montre que Julien ne s'est jamais pardonné. Malle transforme ainsi un geste minuscule en question morale.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« Julien est coupable de l'arrestation de Jean. » Dans quelle mesure êtes-vous d'accord ? (“Julien is guilty of Jean's arrest.” How far do you agree?)</li>
+    <li>Analysez l'évolution de l'amitié entre Julien et Jean. (Analyse how the friendship between Julien and Jean develops.)</li>
+    <li>Analysez la façon dont Malle présente les adultes dans le film. (Analyse the way in which Malle presents adults in the film.)</li>
+    <li>Examinez le personnage de Joseph. (Examine the character of Joseph.)</li>
+    <li>Quelles techniques Louis Malle utilise-t-il pour toucher le spectateur ? (What techniques does Louis Malle use to move the audience?)</li>
+    <li>Dans quelle mesure Au revoir les enfants est-il un film sur la perte de l'innocence ? (How far is Au revoir les enfants a film about the loss of innocence?)</li>
+    <li>Analysez l'importance de la religion dans le film. (Analyse the importance of religion in the film.)</li>
+    <li>Quelle image de la France occupée le film donne-t-il ? (What image of occupied France does the film give?)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

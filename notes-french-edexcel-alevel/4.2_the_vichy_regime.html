@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.2 — The Vichy Regime</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 The Vichy Regime</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The government led by Marshal Pétain from 1940 to 1944: how it took power, what it wanted to change, whom it attacked and how the French see it today.</p>
+
+<h2>1. Philippe Pétain</h2>
+
+<p>Pétain was 84 in 1940 and famous as the general who had held <strong>Verdun</strong> in 1916. When the army collapsed, he became head of the government on 16 June. The next day he told the country on the radio that the fighting had to stop.</p>
+
+<p>On <strong>10 July 1940</strong> the two houses of parliament met in the casino at Vichy, a spa town with plenty of hotels. By <strong>569 votes to 80</strong> they gave Pétain full powers. The Third Republic was over. The new regime called itself <em>l'État français</em>.</p>
+
+<div class="definition">
+    <strong>Le culte du Maréchal</strong>: his face was on stamps, coins, posters and classroom walls. Children sang <em>Maréchal, nous voilà</em> and wrote him letters.
+</div>
+
+<h2>2. The National Revolution</h2>
+
+<p>The new motto was <strong>Travail, Famille, Patrie</strong>. The regime blamed defeat on the Republic, on pleasure and on "enemies within".</p>
+
+<table>
+    <tr><th>Word</th><th>What it meant in practice</th></tr>
+    <tr><td><em>Travail</em></td><td>Strikes and national unions banned. Praise for farmers and craftsmen</td></tr>
+    <tr><td><em>Famille</em></td><td>Mothers of large families given medals. Divorce made harder in 1941. Fewer married women in public jobs. Abortion made a crime against the State in 1942</td></tr>
+    <tr><td><em>Patrie</em></td><td>No elections, a censored press, youth camps and strict obedience</td></tr>
+</table>
+
+<p>In July 1943 <strong>Marie-Louise Giraud</strong> was guillotined for carrying out abortions.</p>
+
+<p><strong>Young people.</strong> From 1940 men aged 20 in the southern zone spent eight months in the <em>Chantiers de la jeunesse</em>, working outdoors under military-style discipline.</p>
+
+<h2>3. The victims</h2>
+
+<ul>
+    <li><strong>Jews</strong>, through the laws of October 1940 and June 1941, internment and round-ups.</li>
+    <li><strong>Foreigners</strong> and people who had recently become French. From July 1940 Vichy took back the citizenship of about 15,000 people, around 6,000 of them Jewish.</li>
+    <li><strong>Communists, trade unionists and Freemasons</strong>, who lost their jobs or were arrested.</li>
+</ul>
+
+<p>These steps came from Vichy itself. Hitler cared about order and supplies in France, not about its society.</p>
+
+<h2>4. From trust to rejection</h2>
+
+<table>
+    <tr><th>Date</th><th>Turning point</th></tr>
+    <tr><td>December 1940</td><td>Pétain dismisses Pierre Laval</td></tr>
+    <tr><td>April 1942</td><td>Laval returns as head of government under German pressure</td></tr>
+    <tr><td>June 1942</td><td>Laval says on the radio that he hopes Germany will win</td></tr>
+    <tr><td>November 1942</td><td>The southern zone is occupied</td></tr>
+    <tr><td>February 1943</td><td>Forced work in Germany (STO) begins, and many young men go into hiding</td></tr>
+    <tr><td>August 1944</td><td>The Germans take Pétain to Germany, to the castle of Sigmaringen</td></tr>
+</table>
+
+<p><strong>The trials.</strong> In August 1945 Pétain was sentenced to death. De Gaulle changed the sentence to life in prison, and he died on the island of Yeu in 1951. Laval was shot in October 1945.</p>
+
+<h2>5. How should we judge Vichy?</h2>
+
+<div class="definition">
+    <strong>The shield and the sword</strong>: the idea that Pétain protected France while de Gaulle fought. It was popular after the war.
+</div>
+
+<p>The American historian <strong>Robert Paxton</strong> used German archives in a book of 1972, which came out in French in 1973. He showed that Vichy had asked for collaboration and had chosen its own anti-Jewish laws. About a third of the Jews deported from France were French citizens, so the "shield" did not protect even them.</p>
+
+<div class="exam-tip"><em>Vichy</em> the town and <em>Vichy</em> the regime share a name. Write <em>le régime de Vichy</em> to be clear.</div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>Pétain se présentait comme un bouclier. Or, les archives révèlent que son gouvernement a pris les devants. Dès lors, il est difficile de soutenir qu'il n'avait pas le choix.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>The regime</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le maréchal</strong></td><td>marshal</td></tr>
+    <tr><td><strong>le chef de l'État</strong></td><td>head of State</td></tr>
+    <tr><td><strong>les pleins pouvoirs</strong></td><td>full powers</td></tr>
+    <tr><td><strong>le régime</strong></td><td>regime</td></tr>
+    <tr><td><strong>autoritaire</strong></td><td>authoritarian</td></tr>
+    <tr><td><strong>abolir</strong></td><td>to abolish</td></tr>
+</table>
+
+<h3>The National Revolution</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la Révolution nationale</strong></td><td>National Revolution</td></tr>
+    <tr><td><strong>la patrie</strong></td><td>homeland</td></tr>
+    <tr><td><strong>l'ordre</strong></td><td>order</td></tr>
+    <tr><td><strong>le redressement</strong></td><td>recovery</td></tr>
+    <tr><td><strong>le retour à la terre</strong></td><td>return to the land</td></tr>
+    <tr><td><strong>la devise</strong></td><td>motto</td></tr>
+</table>
+
+<h3>Family and women</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la mère au foyer</strong></td><td>mother at home</td></tr>
+    <tr><td><strong>la natalité</strong></td><td>birth rate</td></tr>
+    <tr><td><strong>le divorce</strong></td><td>divorce</td></tr>
+    <tr><td><strong>l'avortement</strong></td><td>abortion</td></tr>
+    <tr><td><strong>la fête des Mères</strong></td><td>Mother's Day</td></tr>
+    <tr><td><strong>le chef de famille</strong></td><td>head of the family</td></tr>
+</table>
+
+<h3>Young people</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la jeunesse</strong></td><td>youth</td></tr>
+    <tr><td><strong>les Chantiers de la jeunesse</strong></td><td>compulsory youth camps</td></tr>
+    <tr><td><strong>obéir</strong></td><td>to obey</td></tr>
+    <tr><td><strong>la discipline</strong></td><td>discipline</td></tr>
+    <tr><td><strong>le culte du chef</strong></td><td>cult of the leader</td></tr>
+    <tr><td><strong>le portrait</strong></td><td>portrait</td></tr>
+</table>
+
+<h3>Repression</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le bouc émissaire</strong></td><td>scapegoat</td></tr>
+    <tr><td><strong>les francs-maçons</strong></td><td>Freemasons</td></tr>
+    <tr><td><strong>la persécution</strong></td><td>persecution</td></tr>
+    <tr><td><strong>la délation</strong></td><td>informing on others</td></tr>
+    <tr><td><strong>l'opposant</strong></td><td>opponent</td></tr>
+    <tr><td><strong>censurer</strong></td><td>to censor</td></tr>
+</table>
+
+<h3>Judgement</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le bouclier</strong></td><td>shield</td></tr>
+    <tr><td><strong>la trahison</strong></td><td>treason</td></tr>
+    <tr><td><strong>condamner à mort</strong></td><td>to sentence to death</td></tr>
+    <tr><td><strong>la peine</strong></td><td>sentence, punishment</td></tr>
+    <tr><td><strong>le mythe</strong></td><td>myth</td></tr>
+    <tr><td><strong>la responsabilité</strong></td><td>responsibility</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/52d4a01dcf44.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Pétain était un héros de la Première Guerre mondiale.</td><td>Pétain was a hero of the First World War.</td></tr>
+    <tr><td>Le parlement lui a donné les pleins pouvoirs.</td><td>Parliament gave him full powers.</td></tr>
+    <tr><td>Le gouvernement s'est installé à Vichy.</td><td>The government settled in Vichy.</td></tr>
+    <tr><td>Vichy a mis fin à la République.</td><td>Vichy put an end to the Republic.</td></tr>
+    <tr><td>Les grèves étaient interdites.</td><td>Strikes were forbidden.</td></tr>
+    <tr><td>Le régime voulait que les femmes aient plus d'enfants.</td><td>The regime wanted women to have more children.</td></tr>
+    <tr><td>Les écoliers chantaient en son honneur.</td><td>Schoolchildren sang in his honour.</td></tr>
+    <tr><td>Les journaux étaient censurés.</td><td>Newspapers were censored.</td></tr>
+    <tr><td>Vichy a persécuté les Juifs.</td><td>Vichy persecuted the Jews.</td></tr>
+    <tr><td>Beaucoup de gens croyaient qu'il les protégeait.</td><td>Many people believed that he was protecting them.</td></tr>
+    <tr><td>Laval souhaitait la victoire de l'Allemagne.</td><td>Laval wanted Germany to win.</td></tr>
+    <tr><td>Le régime a perdu la confiance de la population.</td><td>The regime lost the people's trust.</td></tr>
+    <tr><td>Il a été condamné à mort pour trahison.</td><td>He was sentenced to death for treason.</td></tr>
+    <tr><td>Les historiens ont étudié les archives.</td><td>Historians have studied the archives.</td></tr>
+    <tr><td>La théorie du bouclier est un mythe.</td><td>The theory of the shield is a myth.</td></tr>
+    <tr><td>Vichy était responsable de ses choix.</td><td>Vichy was responsible for its choices.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/d26407ab2fd9.mp3"></audio></p>
+
+<div class="definition">
+    La statue du maréchal a disparu depuis longtemps, mais son nom continue de diviser. Pour certaines familles, il reste le vainqueur de Verdun, celui que leurs grands-parents respectaient. Pour d'autres, il est l'homme qui a signé les lois contre les Juifs. Ces deux souvenirs ne s'annulent pas. On peut avoir été courageux à soixante ans et coupable à quatre-vingt-quatre. L'histoire n'est pas un tribunal où l'on additionne les bonnes et les mauvaises actions. Elle nous oblige plutôt à regarder comment un peuple épuisé a pu confier son destin à un seul homme.
+</div>
+
+<p><strong>In English:</strong> The marshal's statue disappeared long ago, but his name continues to divide people. For some families, he remains the victor of Verdun, the man whom their grandparents respected. For others, he is the man who signed the laws against the Jews. These two memories do not cancel each other out. A person may have been brave at sixty and guilty at eighty-four. History is not a court in which good and bad actions are added up. Instead, it forces us to look at how an exhausted people was able to entrust its destiny to a single man.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Pourquoi les Français ont-ils soutenu Pétain en 1940 ?</h3>
+
+<p><em>Why did the French support Pétain in 1940?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/fc88815e36d8.mp3"></audio></p>
+
+<div class="answer">
+    <p>Il faut imaginer un pays en plein chaos, avec des millions de gens sur les routes. Pétain était le héros de Verdun et il promettait la fin des combats. On pensait qu'il jouait peut-être un double jeu contre les Allemands. Ce soutien a baissé quand les Français ont compris qu'il ne les protégeait pas.</p>
+</div>
+
+<h3>Le régime de Vichy était-il fasciste ?</h3>
+
+<p><em>Was the Vichy regime fascist?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/74f3714f14dc.mp3"></audio></p>
+
+<div class="answer">
+    <p>Les historiens en discutent. Il avait un chef que l'on célébrait partout, il a supprimé les élections et il persécutait les Juifs. Mais il n'y avait pas de parti unique comme en Allemagne, et il s'appuyait surtout sur l'Église et sur l'armée. La plupart parlent donc d'un régime autoritaire et traditionnel, qui est devenu plus violent avec la Milice.</p>
+</div>
+
+<h3>Comment Vichy voyait-il le rôle des femmes ?</h3>
+
+<p><em>How did Vichy see the role of women?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/108333f15648.mp3"></audio></p>
+
+<div class="answer">
+    <p>Pour Vichy, une bonne Française était une mère. On donnait des médailles aux familles nombreuses et on limitait le travail des femmes mariées dans l'administration. L'avortement est devenu un crime contre l'État, et Marie-Louise Giraud a été exécutée en 1943. En réalité, beaucoup de femmes devaient travailler, puisque leur mari était prisonnier.</p>
+</div>
+
+<h3>Vichy a-t-il protégé les Français ?</h3>
+
+<p><em>Did Vichy protect the French?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/8714f40c713f.mp3"></audio></p>
+
+<div class="answer">
+    <p>C'est ce que disait Pétain à son procès. Cependant, les archives montrent le contraire. Vichy a proposé la collaboration, a envoyé des ouvriers en Allemagne et a livré des Juifs, y compris des enfants. Les prisonniers ne sont pas rentrés plus vite. L'idée du bouclier est donc surtout un mythe qui permettait d'oublier la honte.</p>
+</div>
+
+</div>
+</body>
+</html>

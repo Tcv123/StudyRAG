@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.1 — L’Étranger</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.1 L’Étranger</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Albert Camus's novel <em>L'Étranger</em> (1942): its story, characters, themes and style, with ideas and language for your essay.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Camus was born in 1913 into a poor family in French Algeria. He worked as a journalist and later wrote for the Resistance newspaper <em>Combat</em>. He won the Nobel Prize in Literature in 1957 and died in a car crash in 1960.</p>
+
+<p>Algeria was then ruled by France. The French settlers had political rights that most Arabs and Berbers did not have. The novel does not discuss this openly, but it matters that nobody in it names the man who is killed.</p>
+
+<div class="definition">
+    <strong>L'absurde</strong>: human beings look for meaning, but the world gives no answer. Camus explains the idea in <em>Le Mythe de Sisyphe</em>, also published in 1942. His reply is not despair but living fully and honestly.
+</div>
+
+<h2>2. The story</h2>
+
+<table>
+    <tr><th>Part One</th><th>What happens</th></tr>
+    <tr><td>1</td><td>Meursault goes to Marengo for his mother's wake and funeral. He does not weep</td></tr>
+    <tr><td>2</td><td>He swims with Marie, sees a comic film with her and begins an affair</td></tr>
+    <tr><td>3</td><td>He meets Salamano and his dog, and writes a letter for Raymond, who wants to punish his mistress</td></tr>
+    <tr><td>4</td><td>Raymond beats the woman. Salamano loses his dog</td></tr>
+    <tr><td>5</td><td>Meursault turns down a job in Paris and agrees to marry Marie</td></tr>
+    <tr><td>6</td><td>At the beach there is a fight. Later Meursault, alone and dazed by the sun, shoots a man, then fires four more times</td></tr>
+</table>
+
+<table>
+    <tr><th>Part Two</th><th>What happens</th></tr>
+    <tr><td>1</td><td>The examining judge asks about his mother and about God</td></tr>
+    <tr><td>2</td><td>Prison life. Marie's one visit. Time loses its shape</td></tr>
+    <tr><td>3</td><td>The trial opens. Witnesses speak about the funeral</td></tr>
+    <tr><td>4</td><td>The speeches. Meursault is sentenced to death</td></tr>
+    <tr><td>5</td><td>He throws out the chaplain and finds peace</td></tr>
+</table>
+
+<h2>3. The characters</h2>
+
+<p><strong>Meursault</strong>, an office worker, tells the story. He notices light, heat, noise and tiredness, and he says only what he feels. He is not cruel, but he does not judge Raymond's cruelty either.</p>
+
+<p><strong>Marie Cardona</strong> loves life and laughter. She wants to marry, and she stands by Meursault even when his answers surprise her.</p>
+
+<p><strong>Raymond Sintès</strong> is violent and probably a pimp. His quarrel leads to the killing.</p>
+
+<p><strong>Salamano</strong> beats his old dog and then weeps for it. He shows that feelings are not always visible.</p>
+
+<p><strong>Céleste</strong>, who owns the restaurant, is a loyal friend. <strong>The judge, the prosecutor and the chaplain</strong> represent law and religion, and they need Meursault to fit their view of the world.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Honesty and society</h3>
+
+<p>Meursault refuses <em>jouer le jeu</em>. He won't say that he regrets the killing when he feels mostly bored by the question. Society can forgive many things, but not a man who does not pretend.</p>
+
+<h3>Justice as theatre</h3>
+
+<p>The court is hot and full of journalists. The prosecutor builds a story in which drinking coffee at a wake leads to murder. The lawyer says "I" as if he were Meursault. The accused feels that his own trial is going on without him.</p>
+
+<h3>Death and the love of life</h3>
+
+<p>The novel moves from the mother's death to a killing and then to an execution. Facing death, Meursault understands why his mother had taken a "fiancé" at the end of her life. She was ready to begin again.</p>
+
+<h3>Nature</h3>
+
+<p>The sea and evenings bring happiness. The midday sun brings pain. Nature has no opinion about people, and in the last lines Meursault feels at home in that indifference.</p>
+
+<h2>5. Style and structure</h2>
+
+<ul>
+    <li><strong>A first-person narrator</strong> who describes but rarely explains. The reader must fill the gaps.</li>
+    <li><strong>The perfect tense</strong> (<em>j'ai pris, j'ai mangé</em>), where older novels use the past historic. Actions sit side by side, without cause or comment.</li>
+    <li><strong>Short, neutral sentences</strong> in most of Part One. In the beach scene they grow longer and full of images.</li>
+    <li><strong>A mirror structure.</strong> Each small detail of Part One comes back as evidence in Part Two.</li>
+</ul>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>Meursault as a hero of truth.</strong> Camus later said that his character is condemned because he does not play the game.</li>
+    <li><strong>Meursault as a guilty man.</strong> He kills, and he never thinks about his victim.</li>
+    <li><strong>A colonial reading.</strong> The Arab characters have no names or voices. In 2013 the Algerian writer <strong>Kamel Daoud</strong> answered with <em>Meursault, contre-enquête</em>, told by the dead man's brother.</li>
+</ul>
+
+<div class="exam-tip">Do not retell the plot. Use one exact moment, say what it shows and link it to the question. <em>Lorsque le concierge lui offre du café, Meursault accepte : ce geste banal deviendra une preuve contre lui.</em></div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Camus nous oblige à nous interroger sur…</em> = Camus forces us to ask ourselves about…</li>
+    <li><em>Le narrateur se contente de décrire</em> = The narrator simply describes</li>
+    <li><em>Ce détail prend tout son sens lors du procès</em> = This detail takes on its full meaning at the trial</li>
+    <li><em>Meursault est étranger à lui-même autant qu'aux autres</em> = Meursault is as much a stranger to himself as to others</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'absurde (m)</strong></td><td>the absurd</td></tr>
+    <tr><td><strong>l'indifférence (f)</strong></td><td>indifference</td></tr>
+    <tr><td><strong>l'enterrement (m)</strong></td><td>funeral</td></tr>
+    <tr><td><strong>le deuil</strong></td><td>mourning</td></tr>
+    <tr><td><strong>un étranger</strong></td><td>stranger, outsider</td></tr>
+    <tr><td><strong>le narrateur</strong></td><td>narrator</td></tr>
+    <tr><td><strong>la chaleur accablante</strong></td><td>overwhelming heat</td></tr>
+    <tr><td><strong>le meurtre</strong></td><td>murder</td></tr>
+    <tr><td><strong>l'accusé (m)</strong></td><td>the accused</td></tr>
+    <tr><td><strong>le procureur</strong></td><td>prosecutor</td></tr>
+    <tr><td><strong>le juge d'instruction</strong></td><td>examining judge</td></tr>
+    <tr><td><strong>l'aumônier (m)</strong></td><td>chaplain</td></tr>
+    <tr><td><strong>la condamnation à mort</strong></td><td>death sentence</td></tr>
+    <tr><td><strong>les conventions sociales</strong></td><td>social conventions</td></tr>
+    <tr><td><strong>jouer le jeu</strong></td><td>to play the game, conform</td></tr>
+    <tr><td><strong>la sensation physique</strong></td><td>physical sensation</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Montrez comment Camus utilise le procès pour critiquer la société.</strong></p>
+
+<div class="answer">
+    <p>Au procès, on juge moins le meurtre que la personnalité de l'accusé. Le procureur interroge longuement le directeur de l'asile et le concierge : Meursault n'a pas pleuré, il a bu du café au lait, il a fumé. Ces détails, qui semblaient sans importance dans la première partie, deviennent les preuves d'une âme criminelle. En revanche, la victime est presque absente des débats, et personne ne prononce son nom. Camus montre ainsi que la société se sent menacée par celui qui n'exprime pas les émotions attendues. La justice, loin de chercher la vérité, protège des conventions.</p>
+</div>
+
+<p><strong>Expliquez le rôle du soleil dans la scène du meurtre.</strong></p>
+
+<div class="answer">
+    <p>Dans la scène de la plage, le soleil devient presque un personnage. Il brûle le front de Meursault, comme le jour de l'enterrement, et la lumière qui glisse sur le couteau de l'Arabe l'aveugle. Les phrases, d'habitude courtes et neutres, s'allongent et se remplissent d'images violentes. Le lecteur a l'impression que la nature pousse le personnage à agir. Cependant, les quatre coups suivants ne s'expliquent pas aussi facilement. L'auteur laisse donc une question ouverte : Meursault est-il la victime de ses sensations ou le responsable de son geste ?</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« Meursault est condamné parce qu'il refuse de mentir. » Dans quelle mesure êtes-vous d'accord ? (“Meursault is condemned because he refuses to lie.” How far do you agree?)</li>
+    <li>Analysez le rôle de la nature, et surtout du soleil, dans le roman. (Analyse the role of nature, above all the sun, in the novel.)</li>
+    <li>Analysez la façon dont Camus critique la justice. (Analyse the way in which Camus criticises justice.)</li>
+    <li>Meursault est-il un héros ou un monstre ? (Is Meursault a hero or a monster?)</li>
+    <li>Examinez l'importance de la mort dans L'Étranger. (Examine the importance of death in L'Étranger.)</li>
+    <li>Analysez les relations de Meursault avec les autres personnages. (Analyse Meursault's relationships with the other characters.)</li>
+    <li>Comment la structure du roman renforce-t-elle son message ? (How does the structure of the novel strengthen its message?)</li>
+    <li>Dans quelle mesure les femmes sont-elles importantes dans le roman ? (How important are women in the novel?)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

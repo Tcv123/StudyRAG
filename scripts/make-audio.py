@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Makes the listening recordings for the GCSE language courses.
+"""Makes the listening recordings for the GCSE and A-level language courses.
 
   python3 scripts/make-audio.py <fr|es|de> <folder with the voice models>
 
-Reads scripts/courses/languages/clips-<lang>.json (written by build-course.js) and makes every
+Reads scripts/courses/languages/clips-<lang>.json and languages-alevel/clips-<lang>-<board>.json (written by build-course.js) and makes every
 missing audio/<lang>/<id>.mp3. Run it more than once at a time to use more of the computer. Ids come from the text, so a changed text gets a new recording.
 Needs: pip install sherpa-onnx==1.12.26 sherpa-onnx-core==1.12.26 soundfile numpy, and ffmpeg.
 (2.0.4 skips words.) Voices, all openly licensed: French Kokoro ff_siwis, Spanish Kokoro ef_dora
@@ -11,6 +11,7 @@ and em_alex, German Piper thorsten-high. If the Whisper model is in the folder t
 is written out again by it and the match (0 to 1) is printed, so that bad ones can be found.
 """
 import difflib
+import glob
 import json
 import os
 import re
@@ -24,7 +25,9 @@ import sherpa_onnx as s
 
 lang, models = sys.argv[1], sys.argv[2].rstrip('/') + '/'
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-clips = json.load(open(f'{root}/scripts/courses/languages/clips-{lang}.json'))
+clips = {}
+for file in glob.glob(f'{root}/scripts/courses/languages/clips-{lang}.json') + glob.glob(f'{root}/scripts/courses/languages-alevel/clips-{lang}-*.json'):
+    clips.update(json.load(open(file)))
 out = f'{root}/audio/{lang}/'
 os.makedirs(out, exist_ok=True)
 

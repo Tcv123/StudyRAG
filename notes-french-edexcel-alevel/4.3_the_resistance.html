@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.3 — The Resistance</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.3 The Resistance</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How some French people fought the occupation: Charles de Gaulle abroad, Jean Moulin and the movements at home, the part played by women, and how far the French as a whole took part.</p>
+
+<h2>1. De Gaulle and Free France</h2>
+
+<p>On <strong>18 June 1940</strong> General de Gaulle, almost unknown, spoke on the BBC. He said that France had lost a battle but could still win with its allies and its empire. Few people heard it live, but it was printed in newspapers and passed on.</p>
+
+<ul>
+    <li>Vichy sentenced him to death in his absence.</li>
+    <li><em>La France libre</em> grew slowly, with help from African colonies such as Chad.</li>
+    <li>In June 1944 his committee became the provisional government of France.</li>
+</ul>
+
+<h2>2. Jean Moulin</h2>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>June 1940</td><td>As prefect in Chartres he refuses to sign a false German document that blames African soldiers for killings</td></tr>
+    <tr><td>Autumn 1941</td><td>He reaches London and meets de Gaulle</td></tr>
+    <tr><td>January 1942</td><td>He is dropped by parachute to unite the movements</td></tr>
+    <tr><td>27 May 1943</td><td>First meeting of the <strong>Conseil national de la Résistance</strong> (CNR) in Paris</td></tr>
+    <tr><td>21 June 1943</td><td>Arrested at Caluire, near Lyon, and tortured by Klaus Barbie's men</td></tr>
+    <tr><td>8 July 1943</td><td>He dies. His ashes were moved to the Panthéon in 1964</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Le CNR</strong> brought together eight movements, six parties and two trade unions under de Gaulle. Its programme of March 1944 led to social security and State-owned energy and banks.
+</div>
+
+<h2>3. What did the Resistance do?</h2>
+
+<ul>
+    <li><strong>Inform.</strong> Networks sent the Allies details of troops and defences.</li>
+    <li><strong>Persuade.</strong> Secret newspapers such as <em>Combat</em> and <em>Libération</em> reached huge numbers.</li>
+    <li><strong>Save.</strong> People made false papers and led airmen and Jews over the mountains.</li>
+    <li><strong>Fight.</strong> Railway sabotage slowed German troops after 6 June 1944.</li>
+</ul>
+
+<p><strong>The maquis</strong> grew from 1943, when young men fled forced work in Germany. Battles in the open went badly: at Glières in March and in the Vercors in July 1944, German forces crushed them. Reprisals hit civilians. At <strong>Oradour-sur-Glane</strong> on 10 June 1944 SS troops murdered 643 people.</p>
+
+<h2>4. Women</h2>
+
+<p>Women were often less suspected, so many worked as messengers or hid people.</p>
+
+<table>
+    <tr><th>Name</th><th>Role</th></tr>
+    <tr><td>Lucie Aubrac</td><td>Planned the attack that freed her husband Raymond and others in October 1943</td></tr>
+    <tr><td>Marie-Madeleine Fourcade</td><td>Led Alliance, a large intelligence network</td></tr>
+    <tr><td>Germaine Tillion</td><td>Member of an early network, deported to Ravensbrück. Panthéon, 2015</td></tr>
+    <tr><td>Geneviève de Gaulle-Anthonioz</td><td>De Gaulle's niece, also deported to Ravensbrück. Panthéon, 2015</td></tr>
+</table>
+
+<p>Only <strong>six</strong> of the 1,038 people made <em>Compagnons de la Libération</em> were women. The order of 21 April 1944 gave women the vote, and they first used it on 29 April 1945.</p>
+
+<h2>5. Did the French resist?</h2>
+
+<p>Historians think that about <strong>2 to 3%</strong> of people belonged to an organised group. Many more gave quiet help. After 1944 de Gaulle spoke as if all of France had resisted. Historians call this <em>le résistancialisme</em>. The idea healed a divided country but hid collaboration, and it left out foreigners such as <strong>Missak Manouchian</strong>, an Armenian worker shot in February 1944. He entered the Panthéon in 2024.</p>
+
+<div class="exam-tip"><em>Un résistant</em> fights the occupier. <em>Un réfractaire</em> refuses to go to work in Germany. Not every <em>réfractaire</em> became a <em>maquisard</em>.</div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>La Résistance fut minoritaire. Pour autant, on aurait tort de la juger sans importance : elle a rendu à la France sa voix, puis une partie de ses institutions.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>Acts</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>résister</strong></td><td>to resist</td></tr>
+    <tr><td><strong>saboter</strong></td><td>to sabotage</td></tr>
+    <tr><td><strong>faire sauter</strong></td><td>to blow up</td></tr>
+    <tr><td><strong>distribuer des tracts</strong></td><td>to hand out leaflets</td></tr>
+    <tr><td><strong>imprimer en secret</strong></td><td>to print in secret</td></tr>
+    <tr><td><strong>libérer</strong></td><td>to free</td></tr>
+</table>
+
+<h3>People</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un résistant</strong></td><td>Resistance member</td></tr>
+    <tr><td><strong>un maquisard</strong></td><td>rural Resistance fighter</td></tr>
+    <tr><td><strong>un agent de liaison</strong></td><td>messenger, contact person</td></tr>
+    <tr><td><strong>un réfractaire</strong></td><td>person refusing forced labour</td></tr>
+    <tr><td><strong>un otage</strong></td><td>hostage</td></tr>
+    <tr><td><strong>un martyr</strong></td><td>martyr</td></tr>
+</table>
+
+<h3>Organisation</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un réseau</strong></td><td>network</td></tr>
+    <tr><td><strong>un mouvement</strong></td><td>movement</td></tr>
+    <tr><td><strong>la clandestinité</strong></td><td>life in hiding, underground</td></tr>
+    <tr><td><strong>un nom de guerre</strong></td><td>cover name</td></tr>
+    <tr><td><strong>parachuter</strong></td><td>to drop by parachute</td></tr>
+    <tr><td><strong>un message codé</strong></td><td>coded message</td></tr>
+</table>
+
+<h3>Risks</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la torture</strong></td><td>torture</td></tr>
+    <tr><td><strong>être fusillé</strong></td><td>to be shot</td></tr>
+    <tr><td><strong>être arrêté</strong></td><td>to be arrested</td></tr>
+    <tr><td><strong>trahir</strong></td><td>to betray</td></tr>
+    <tr><td><strong>se méfier</strong></td><td>to be wary</td></tr>
+    <tr><td><strong>les représailles</strong></td><td>reprisals</td></tr>
+</table>
+
+<h3>De Gaulle</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'appel</strong></td><td>call, appeal</td></tr>
+    <tr><td><strong>la France libre</strong></td><td>Free France</td></tr>
+    <tr><td><strong>l'exil</strong></td><td>exile</td></tr>
+    <tr><td><strong>rallier</strong></td><td>to join, win over</td></tr>
+    <tr><td><strong>unifier</strong></td><td>to unite</td></tr>
+    <tr><td><strong>le porte-parole</strong></td><td>spokesperson</td></tr>
+</table>
+
+<h3>Memory</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le Panthéon</strong></td><td>burial place of great French figures</td></tr>
+    <tr><td><strong>rendre hommage à</strong></td><td>to pay tribute to</td></tr>
+    <tr><td><strong>l'héroïsme</strong></td><td>heroism</td></tr>
+    <tr><td><strong>reconnaissant</strong></td><td>grateful</td></tr>
+    <tr><td><strong>méconnu</strong></td><td>little known</td></tr>
+    <tr><td><strong>la légende</strong></td><td>legend</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/9ace31d338e6.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>De Gaulle a appelé les Français à résister.</td><td>De Gaulle called on the French to resist.</td></tr>
+    <tr><td>Ils imprimaient des journaux en secret.</td><td>They printed newspapers in secret.</td></tr>
+    <tr><td>Elle transportait des messages à vélo.</td><td>She carried messages by bike.</td></tr>
+    <tr><td>Ils ont fait sauter un pont.</td><td>They blew up a bridge.</td></tr>
+    <tr><td>Jean Moulin a uni les mouvements.</td><td>Jean Moulin united the movements.</td></tr>
+    <tr><td>Il a été torturé, mais il n'a pas parlé.</td><td>He was tortured but he did not talk.</td></tr>
+    <tr><td>Beaucoup de jeunes hommes ont rejoint le maquis.</td><td>Many young men joined the maquis.</td></tr>
+    <tr><td>Les femmes ont joué un rôle essentiel.</td><td>Women played an essential part.</td></tr>
+    <tr><td>Ils risquaient leur vie tous les jours.</td><td>They risked their lives every day.</td></tr>
+    <tr><td>Les Allemands fusillaient des otages.</td><td>The Germans shot hostages.</td></tr>
+    <tr><td>On écoutait la BBC en cachette.</td><td>People listened to the BBC in secret.</td></tr>
+    <tr><td>Seule une minorité a participé à la Résistance.</td><td>Only a minority took part in the Resistance.</td></tr>
+    <tr><td>Des étrangers sont morts pour la France.</td><td>Some foreigners died for France.</td></tr>
+    <tr><td>Les femmes ont voté pour la première fois en 1945.</td><td>Women voted for the first time in 1945.</td></tr>
+    <tr><td>Nous leur rendons hommage chaque année.</td><td>We pay tribute to them every year.</td></tr>
+    <tr><td>Sans eux, la France n'aurait pas été la même.</td><td>Without them, France would not have been the same.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/d9ef0e2397bd.mp3"></audio></p>
+
+<div class="definition">
+    On demande souvent aux anciens résistants pourquoi ils ont dit non alors que tant d'autres se taisaient. Leurs réponses surprennent par leur simplicité. L'un ne supportait pas de voir un drapeau étranger sur la mairie. Une autre avait vu partir une camarade de classe entre deux gendarmes. Peu d'entre eux parlent d'héroïsme. Ils racontent plutôt la peur, le froid, les amis dont ils ignoraient le vrai nom. Si leur exemple nous touche encore, ce n'est pas parce qu'ils étaient différents de nous, mais parce qu'ils nous ressemblaient.
+</div>
+
+<p><strong>In English:</strong> Former Resistance members are often asked why they said no when so many others kept quiet. Their answers are surprising in their simplicity. One could not bear to see a foreign flag on the town hall. Another had seen a classmate being taken away between two gendarmes. Few of them speak of heroism. Instead, they tell of the fear, the cold and the friends whose real names they did not know. If their example still moves us, it is not because they were different from us, but because they were like us.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Pourquoi Jean Moulin est-il si important ?</h3>
+
+<p><em>Why is Jean Moulin so important?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/1aa7c3fb5cf9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Parce qu'il a réussi à unir des groupes qui se méfiaient les uns des autres. Grâce au Conseil national de la Résistance, créé en mai 1943, de Gaulle a pu montrer aux Alliés qu'il représentait la France. Arrêté et torturé par Klaus Barbie, Moulin n'a rien dit. Il est devenu le symbole du courage, et il repose au Panthéon.</p>
+</div>
+
+<h3>Les femmes ont-elles joué un rôle important dans la Résistance ?</h3>
+
+<p><em>Did women play an important role in the Resistance?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/96fa2ba01c8d.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, un rôle essentiel. On les soupçonnait moins, donc elles transportaient des messages, des armes et des enfants juifs. Certaines ont commandé des réseaux, comme Marie-Madeleine Fourcade. Lucie Aubrac a organisé l'attaque qui a libéré son mari. Après la guerre, on les a vite oubliées, même si elles ont obtenu le droit de vote.</p>
+</div>
+
+<h3>Quel a été le rôle de De Gaulle ?</h3>
+
+<p><em>What part did de Gaulle play?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/a5fab6f679bb.mp3"></audio></p>
+
+<div class="answer">
+    <p>Il a d'abord donné une voix à ceux qui refusaient la défaite. Depuis Londres, puis Alger, il a construit une autre France, avec une armée et un gouvernement. Il a aussi envoyé Jean Moulin pour unir les mouvements. On peut lui reprocher d'avoir créé une légende, mais il a évité à la France d'être administrée par les Américains.</p>
+</div>
+
+<h3>Les Français étaient-ils tous résistants ?</h3>
+
+<p><em>Were all French people in the Resistance?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/d0f29032b724.mp3"></audio></p>
+
+<div class="answer">
+    <p>Non, c'est un mythe né après la guerre. Une petite minorité appartenait à un mouvement organisé. Mais il faut aussi penser à ceux qui ont caché un voisin ou refusé de répondre à la police. Entre la Résistance et la collaboration, il y avait la grande masse des gens qui voulaient simplement survivre.</p>
+</div>
+
+</div>
+</body>
+</html>

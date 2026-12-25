@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.3 — Entre les murs</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.3 Entre les murs</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Laurent Cantet's film <em>Entre les murs</em> (2008): its story, characters, themes and film techniques, with ideas and language for your essay.</p>
+
+<h2>1. The director and the film</h2>
+
+<p>Laurent Cantet (1961 to 2024) made films about work, class and society. <em>Entre les murs</em> is based on a book of 2006 by <strong>François Bégaudeau</strong>, a former teacher, who also helped to write the script and plays the teacher, François Marin.</p>
+
+<p>It won the <strong>Palme d'Or</strong> at Cannes in 2008, the first French film to do so for 21 years.</p>
+
+<p><strong>How it was made.</strong> Cantet ran weekly workshops for months with pupils from a <em>collège</em> in the 20th district of Paris. They play characters, not themselves, but they helped to create them. Three cameras filmed at the same time so that the lessons could be partly improvised.</p>
+
+<div class="definition">
+    <strong>Un collège classé en éducation prioritaire</strong> is a school that gets extra help because many of its pupils come from poor families.
+</div>
+
+<h2>2. The story</h2>
+
+<ol>
+    <li><strong>Autumn.</strong> The new school year. François teaches a class of <em>quatrième</em> (ages 13 to 14). They argue about names in examples and about old-fashioned verbs.</li>
+    <li><strong>Khoumba</strong> refuses to read and writes a letter about respect.</li>
+    <li><strong>The self-portraits.</strong> Souleymane, who usually does nothing, produces good work with photographs.</li>
+    <li><strong>The staff meeting.</strong> The delegates, Esmeralda and Louise, giggle. They later repeat what was said, including François's comment that Souleymane is "limited".</li>
+    <li><strong>The insult.</strong> François says that the girls acted like <em>pétasses</em>. The class erupts. Souleymane walks out, and his bag cuts Khoumba's face.</li>
+    <li><strong>The hearing.</strong> Souleymane translates for his mother. He is expelled.</li>
+    <li><strong>Summer.</strong> Pupils say what they have learnt. Football in the yard. Empty classroom.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<p><strong>François Marin</strong> is lively and ironic, and he treats pupils as people who can debate. His irony is also his weakness.</p>
+
+<p><strong>Souleymane</strong> is proud, funny and close to his mother. He may be sent back to Mali if he is expelled.</p>
+
+<p><strong>Khoumba</strong> wants to be respected. <strong>Esmeralda</strong> never misses a chance to reply and hopes to be a police officer or a rapper.</p>
+
+<p><strong>Wei</strong> works hard. His mother is arrested because she has no papers, and the staff collect money to help.</p>
+
+<p><strong>Carl</strong> was expelled from another school. <strong>Henriette</strong> speaks only at the very end.</p>
+
+<p><strong>The other teachers</strong> are not caricatures. They are tired, devoted, divided.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Language and power</h3>
+
+<p>Who decides what is correct? The pupils ask why they must learn verbs that nobody uses. The teacher's own words then cause the crisis.</p>
+
+<h3>Authority and respect</h3>
+
+<p>Each side asks for respect and feels that it does not receive it. François prefers talk to punishment, until talk fails.</p>
+
+<h3>Equality and failure at school</h3>
+
+<p>The Republic promises the same chances for all. The film shows how pupils who are already in difficulty are lost.</p>
+
+<h3>Identity and integration</h3>
+
+<p>The class has roots in Africa, the Caribbean, China and France. Some do not feel French, or do not say so with pride.</p>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Effect</th></tr>
+    <tr><td><strong>Le huis clos</strong>: we almost never leave the school</td><td>We feel the tension and know only what the teacher knows</td></tr>
+    <tr><td><strong>La caméra à l'épaule</strong>, close to faces</td><td>Speed, realism, conflict</td></tr>
+    <tr><td><strong>No music</strong></td><td>Nothing tells us what to feel</td></tr>
+    <tr><td><strong>Non-professional actors</strong></td><td>Natural speech, hesitations, slang</td></tr>
+    <tr><td><strong>High shots of the yard</strong></td><td>The pupils are watched, as if in an enclosed space</td></tr>
+    <tr><td><strong>Empty classroom</strong> at the end</td><td>A question left open</td></tr>
+</table>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A tribute</strong> to teachers and to lively debate.</li>
+    <li><strong>A critique</strong> of a system that expels those who need it most.</li>
+    <li><strong>A picture of France</strong> and its difficulties in accepting difference.</li>
+</ul>
+
+<div class="exam-tip">This is fiction in a documentary style, not a documentary. Say <em>un film de fiction au style documentaire</em>.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Le film ne juge pas, il observe</em> = The film does not judge, it observes</li>
+    <li><em>La salle de classe est un microcosme de la société</em> = The classroom is a small-scale model of society</li>
+    <li><em>Un malentendu dégénère en conflit</em> = A misunderstanding gets out of hand and becomes a conflict</li>
+    <li><em>Cantet laisse au spectateur le soin de conclure</em> = Cantet leaves it to the audience to draw a conclusion</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un collège</strong></td><td>secondary school (11 to 15)</td></tr>
+    <tr><td><strong>un huis clos</strong></td><td>closed setting</td></tr>
+    <tr><td><strong>l'autorité (f)</strong></td><td>authority</td></tr>
+    <tr><td><strong>le respect</strong></td><td>respect</td></tr>
+    <tr><td><strong>un conseil de classe</strong></td><td>staff meeting on pupils' progress</td></tr>
+    <tr><td><strong>un conseil de discipline</strong></td><td>disciplinary hearing</td></tr>
+    <tr><td><strong>exclure</strong></td><td>to expel; exclude</td></tr>
+    <tr><td><strong>l'insolence (f)</strong></td><td>cheek, rudeness</td></tr>
+    <tr><td><strong>la diversité</strong></td><td>diversity</td></tr>
+    <tr><td><strong>l'intégration (f)</strong></td><td>integration</td></tr>
+    <tr><td><strong>un autoportrait</strong></td><td>self-portrait</td></tr>
+    <tr><td><strong>le langage familier</strong></td><td>informal language</td></tr>
+    <tr><td><strong>un malentendu</strong></td><td>misunderstanding</td></tr>
+    <tr><td><strong>l'échec scolaire (m)</strong></td><td>failure at school</td></tr>
+    <tr><td><strong>le style documentaire</strong></td><td>documentary style</td></tr>
+    <tr><td><strong>improviser</strong></td><td>to improvise</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Expliquez l'importance du mot « pétasses ».</strong></p>
+
+<div class="answer">
+    <p>Après le conseil de classe, François reproche à Esmeralda et à Louise de s'être comportées comme des « pétasses ». Pour lui, le mot décrit une attitude ridicule, tandis que, pour les élèves, il s'agit d'une grave insulte. Ce malentendu est capital. En effet, celui qui enseigne le sens des mots ne maîtrise plus les siens. L'autorité change alors de camp : ce sont les élèves qui lui font la morale. La colère de Souleymane, qui défend les filles à sa façon, vient directement de cette scène. Cantet montre ainsi que le langage peut construire une relation, mais aussi la détruire en quelques secondes.</p>
+</div>
+
+<p><strong>Analysez la scène du conseil de discipline.</strong></p>
+
+<div class="answer">
+    <p>La scène du conseil de discipline met en évidence les limites de l'institution. Autour de la table, les adultes suivent la procédure avec calme. Or, la mère de Souleymane ne parle pas français, et c'est l'élève accusé qui doit traduire. Elle dit avec dignité que son fils est un bon garçon qui aide ses frères et sœurs. Ses mots ne changent rien, car tout le monde sait que ces réunions se terminent presque toujours par une exclusion. Le réalisateur filme les visages de près, sans musique, si bien que le spectateur ressent la gêne de chacun. La règle est respectée, mais a-t-on été juste ?</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« François est responsable de l'exclusion de Souleymane. » Dans quelle mesure êtes-vous d'accord ? (“François is responsible for Souleymane's expulsion.” How far do you agree?)</li>
+    <li>Analysez l'importance du langage dans le film. (Analyse the importance of language in the film.)</li>
+    <li>Analysez la façon dont Laurent Cantet présente le système scolaire français. (Analyse the way in which Laurent Cantet presents the French school system.)</li>
+    <li>Examinez le choix d'un style documentaire. (Examine the choice of a documentary style.)</li>
+    <li>Dans quelle mesure le film donne-t-il une image positive des élèves ? (How far does the film give a positive image of the pupils?)</li>
+    <li>Quel rôle les parents jouent-ils dans le film ? (What role do parents play in the film?)</li>
+    <li>Analysez le thème de l'identité et de l'intégration. (Analyse the theme of identity and integration.)</li>
+    <li>La fin du film est-elle optimiste ou pessimiste ? (Is the ending of the film optimistic or pessimistic?)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

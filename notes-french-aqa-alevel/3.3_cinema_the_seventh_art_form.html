@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3 — Cinema: the Seventh Art Form</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Cinema: the Seventh Art Form</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why cinema is called the seventh art, how it has developed, and whether it is still a national passion in the French-speaking world.</p>
+
+<h2>1. Why the seventh art?</h2>
+
+<p>The critic Ricciotto Canudo, an Italian who lived in Paris, gave cinema this name in the early twentieth century. He wanted people to treat it as seriously as painting, music or poetry. The name has stayed in French, and it shows how much respect cinema enjoys.</p>
+
+<h2>2. A short history</h2>
+
+<table>
+    <tr><th>Date</th><th>What happened</th></tr>
+    <tr><td>1895</td><td>The <strong>Lumière brothers</strong> show films to a paying audience in Paris</td></tr>
+    <tr><td>1896</td><td><strong>Alice Guy</strong> makes one of the first story films</td></tr>
+    <tr><td>1902</td><td><strong>Georges Méliès</strong>, <em>Le Voyage dans la Lune</em>, with special effects</td></tr>
+    <tr><td>1930s</td><td>Poetic realism: Jean Renoir, Marcel Carné</td></tr>
+    <tr><td>Around 1960</td><td><em><strong>La Nouvelle Vague</strong></em>: Truffaut, Godard, Varda. Light cameras, real streets, free editing</td></tr>
+    <tr><td>1995</td><td><em>La Haine</em> brings the suburbs to the screen</td></tr>
+    <tr><td>2011</td><td><em>Intouchables</em> sells almost 20 million tickets in France</td></tr>
+    <tr><td>2023</td><td>Justine Triet wins the Palme d'or with <em>Anatomie d'une chute</em></td></tr>
+</table>
+
+<h2>3. A national passion?</h2>
+
+<p><strong>Yes.</strong> In 2025 about 63% of people in France went to the cinema at least once. France has the largest cinema audience in the European Union, more than 2,000 cinemas and a famous festival at Cannes. French films took about 38% of ticket sales in 2025.</p>
+
+<p><strong>But it is under pressure.</strong> About 160 million tickets were sold in 2025, 14% fewer than in 2024. Streaming, high prices and phones all compete for people's time.</p>
+
+<div class="definition">
+    <strong>L'exception culturelle</strong>: the idea that culture is not an ordinary product and may be protected from the free market.
+</div>
+
+<p><strong>How the money works.</strong> Part of every ticket, even for an American film, goes to the CNC (<em>Centre national du cinéma</em>), which helps to pay for new films. Television channels and streaming services must also invest.</p>
+
+<table>
+    <tr><th>For public support</th><th>Against</th></tr>
+    <tr><td>It lets new directors make a first film</td><td>Some funded films find few viewers</td></tr>
+    <tr><td>It keeps French stories on screen</td><td>The money could go elsewhere</td></tr>
+    <tr><td>It protects thousands of jobs</td><td>It may make artists depend on the State</td></tr>
+</table>
+
+<h2>4. Cinema as a mirror</h2>
+
+<ul>
+    <li><em>La Haine</em> (1995): police and young people in the suburbs</li>
+    <li><em>Entre les murs</em> (2008): school and integration</li>
+    <li><em>Les Misérables</em> (Ladj Ly, 2019): police violence today</li>
+    <li><em>Un p'tit truc en plus</em> (2024): disability, seen with humour, more than 10 million tickets</li>
+</ul>
+
+<h2>5. Elsewhere in the French-speaking world</h2>
+
+<p><strong>Belgium:</strong> the Dardenne brothers film workers and the poor with great simplicity (<em>Rosetta</em>, <em>Deux jours, une nuit</em>). <strong>Quebec:</strong> Xavier Dolan (<em>Mommy</em>) and Denys Arcand. <strong>Senegal:</strong> Ousmane Sembène, called the father of African cinema (<em>La Noire de…</em>, 1966), and Mati Diop, who won the top prize in Berlin in 2024 with <em>Dahomey</em>. <strong>Burkina Faso</strong> hosts the FESPACO festival every two years.</p>
+
+<div class="exam-tip">For one or two films, learn the director, the year, the subject and one scene. That is enough evidence for most questions.</div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>Il est vrai que la fréquentation baisse. Cela ne signifie pas que les Français n'aiment plus le cinéma : ils le regardent autrement. La salle garde cependant un avantage, celui de l'émotion partagée.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>Making a film</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le réalisateur / la réalisatrice</strong></td><td>director</td></tr>
+    <tr><td><strong>tourner un film</strong></td><td>to shoot a film</td></tr>
+    <tr><td><strong>le scénario</strong></td><td>script</td></tr>
+    <tr><td><strong>le court métrage</strong></td><td>short film</td></tr>
+    <tr><td><strong>le long métrage</strong></td><td>feature film</td></tr>
+    <tr><td><strong>le tournage</strong></td><td>filming</td></tr>
+</table>
+
+<h3>On the screen</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le septième art</strong></td><td>the seventh art, cinema</td></tr>
+    <tr><td><strong>le personnage</strong></td><td>character</td></tr>
+    <tr><td><strong>la bande-son</strong></td><td>soundtrack</td></tr>
+    <tr><td><strong>le montage</strong></td><td>editing</td></tr>
+    <tr><td><strong>l'intrigue</strong></td><td>plot</td></tr>
+    <tr><td><strong>en version originale</strong></td><td>in the original language</td></tr>
+</table>
+
+<h3>The industry</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le cinéphile</strong></td><td>film lover</td></tr>
+    <tr><td><strong>la salle de cinéma</strong></td><td>cinema (building)</td></tr>
+    <tr><td><strong>l'entrée</strong></td><td>admission, ticket sold</td></tr>
+    <tr><td><strong>le box-office</strong></td><td>box office</td></tr>
+    <tr><td><strong>la subvention</strong></td><td>subsidy</td></tr>
+    <tr><td><strong>l'exception culturelle</strong></td><td>protection of culture from free trade</td></tr>
+</table>
+
+<h3>Success</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la récompense</strong></td><td>award</td></tr>
+    <tr><td><strong>le festival</strong></td><td>festival</td></tr>
+    <tr><td><strong>la Palme d'or</strong></td><td>top prize at Cannes</td></tr>
+    <tr><td><strong>le chef-d'œuvre</strong></td><td>masterpiece</td></tr>
+    <tr><td><strong>faire un carton</strong></td><td>to be a big hit</td></tr>
+    <tr><td><strong>la critique</strong></td><td>review; critics</td></tr>
+</table>
+
+<h3>Change</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la plateforme</strong></td><td>streaming service</td></tr>
+    <tr><td><strong>concurrencer</strong></td><td>to compete with</td></tr>
+    <tr><td><strong>muet</strong></td><td>silent</td></tr>
+    <tr><td><strong>parlant</strong></td><td>with sound</td></tr>
+    <tr><td><strong>les effets spéciaux</strong></td><td>special effects</td></tr>
+    <tr><td><strong>s'adapter</strong></td><td>to adapt</td></tr>
+</table>
+
+<h3>Opinions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>bouleversant</strong></td><td>deeply moving</td></tr>
+    <tr><td><strong>divertissant</strong></td><td>entertaining</td></tr>
+    <tr><td><strong>faire réfléchir</strong></td><td>to make people think</td></tr>
+    <tr><td><strong>prévisible</strong></td><td>predictable</td></tr>
+    <tr><td><strong>le miroir de la société</strong></td><td>mirror of society</td></tr>
+    <tr><td><strong>démodé</strong></td><td>old-fashioned</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/ed74135dcd59.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Le cinéma est né en France.</td><td>Cinema was born in France.</td></tr>
+    <tr><td>Ce film fait réfléchir.</td><td>This film makes you think.</td></tr>
+    <tr><td>Le festival de Cannes a lieu en mai.</td><td>The Cannes festival takes place in May.</td></tr>
+    <tr><td>Elle a remporté la Palme d'or en 2023.</td><td>She won the Palme d'or in 2023.</td></tr>
+    <tr><td>Les Français adorent les comédies.</td><td>French people love comedies.</td></tr>
+    <tr><td>Le film a été tourné en banlieue.</td><td>The film was shot in the suburbs.</td></tr>
+    <tr><td>Je préfère regarder les films en version originale.</td><td>I prefer to watch films in the original language.</td></tr>
+    <tr><td>Les billets sont trop chers pour les étudiants.</td><td>Tickets are too expensive for students.</td></tr>
+    <tr><td>Les plateformes concurrencent les salles de cinéma.</td><td>Streaming services compete with cinemas.</td></tr>
+    <tr><td>Le réalisateur voulait choquer le public.</td><td>The director wanted to shock the audience.</td></tr>
+    <tr><td>Le cinéma est le miroir de la société.</td><td>Cinema is the mirror of society.</td></tr>
+    <tr><td>Des millions de personnes ont vu ce film.</td><td>Millions of people have seen this film.</td></tr>
+    <tr><td>C'est un film que je n'oublierai jamais.</td><td>It is a film that I will never forget.</td></tr>
+    <tr><td>Grâce aux subventions, les jeunes réalisateurs peuvent travailler.</td><td>Thanks to subsidies, young directors can work.</td></tr>
+    <tr><td>Les films nous aident à comprendre les autres.</td><td>Films help us to understand other people.</td></tr>
+    <tr><td>Je ne pense pas que les salles de cinéma disparaissent.</td><td>I do not think that cinemas will disappear.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/b199a7671884.mp3"></audio></p>
+
+<div class="definition">
+    Aller au cinéma, c'est accepter de s'asseoir dans le noir avec des inconnus et de ne plus regarder son téléphone. À l'heure des plateformes, cette habitude peut sembler démodée. Pourtant, beaucoup de Français y tiennent. Ils aiment en discuter à la sortie, se disputer sur la fin d'un film ou découvrir une œuvre venue de l'autre bout du monde. Le cinéma n'est d'ailleurs pas qu'un loisir. En montrant des vies différentes des nôtres, il nous rend plus curieux et parfois plus tolérants. C'est sans doute pour cela qu'on l'appelle le septième art.
+</div>
+
+<p><strong>In English:</strong> Going to the cinema means agreeing to sit in the dark with strangers and to stop looking at your phone. In the age of streaming platforms, this habit may seem old-fashioned. Yet many French people are attached to it. They like to talk about it on the way out, to argue about the end of a film or to discover a work from the other side of the world. Besides, cinema is not only a leisure activity. By showing lives that are different from ours, it makes us more curious and sometimes more tolerant. That is probably why it is called the seventh art.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Pourquoi appelle-t-on le cinéma le septième art ?</h3>
+
+<p><em>Why is cinema called the seventh art?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/b0325de11190.mp3"></audio></p>
+
+<div class="answer">
+    <p>Cette expression vient du critique Ricciotto Canudo, qui a voulu montrer que le cinéma était un art comme la peinture ou la musique. En effet, il réunit l'image, le son, le texte et le jeu des acteurs. En France, on prend cette idée au sérieux, puisque le cinéma est étudié au lycée. Pour moi, un grand film a autant de valeur qu'un grand roman.</p>
+</div>
+
+<h3>Les plateformes vont-elles tuer le cinéma ?</h3>
+
+<p><em>Will streaming kill the cinema?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/3d06d3a9054c.mp3"></audio></p>
+
+<div class="answer">
+    <p>Je ne le crois pas. Il est vrai que les ventes de billets ont baissé en 2025. Mais la télévision devait déjà tuer le cinéma dans les années soixante, et elle ne l'a pas fait. Les deux peuvent se compléter. En France, les plateformes sont d'ailleurs obligées de financer des films français.</p>
+</div>
+
+<h3>Parlez-moi d'un film francophone que vous avez vu.</h3>
+
+<p><em>Tell me about a film in French that you have seen.</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/bae31a0245c9.mp3"></audio></p>
+
+<div class="answer">
+    <p>J'ai vu Deux jours, une nuit, un film belge des frères Dardenne. Sandra, une ouvrière, doit convaincre ses collègues de renoncer à leur prime pour qu'elle garde son emploi. J'ai trouvé Marion Cotillard bouleversante. Le film pose une question simple : qu'aurais-je fait à leur place ? C'est ce que j'attends du cinéma.</p>
+</div>
+
+<h3>L'État devrait-il financer le cinéma ?</h3>
+
+<p><em>Should the State fund cinema?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/1e73ac84218e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, à mon avis. Sans cette aide, seuls les films commerciaux existeraient. En France, une partie du prix de chaque billet permet à de jeunes réalisateurs de tourner. Certains disent que c'est du gaspillage. Pourtant, Anatomie d'une chute, qui a reçu de l'argent public, a gagné la Palme d'or et un Oscar.</p>
+</div>
+
+</div>
+</body>
+</html>

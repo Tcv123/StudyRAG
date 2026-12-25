@@ -140,7 +140,7 @@
 
   // Subject set restricted to GCSE. Further Maths is not
   // offered at GCSE on this platform; the
-  // MFL subjects are GCSE-only for now (no A-Level content yet).
+  // German and Spanish are GCSE-only until their A-level courses are added.
   const gcseSubjectNames = [
     'Mathematics',
     'Physics',
@@ -167,7 +167,6 @@
   // Subjects that only have GCSE content — hidden at AS / A-Level.
   const gcseOnlySubjectNames = [
     'Combined Science',
-    'French',
     'German',
     'Spanish',
     'Statistics',

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA G.1 — Grammar: Nouns, Adjectives and Pronouns</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>G.1 Grammar: Nouns, Adjectives and Pronouns</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; used in every paper</p>
+
+<h2>What this topic covers</h2>
+
+<p>The building blocks of accurate French: gender, agreement, comparison, negatives and pronouns. They are used in every paper, and small slips here cost the most marks in translation.</p>
+
+<h2>1. Nouns and gender</h2>
+
+<table>
+    <tr><th>Usually masculine</th><th>Usually feminine</th></tr>
+    <tr><td><strong>-age</strong> <em>le chômage</em></td><td><strong>-tion, -sion</strong> <em>la manifestation</em></td></tr>
+    <tr><td><strong>-ment</strong> <em>le gouvernement</em></td><td><strong>-té</strong> <em>la liberté</em></td></tr>
+    <tr><td><strong>-isme</strong> <em>le racisme</em></td><td><strong>-ance, -ence</strong> <em>la violence</em></td></tr>
+    <tr><td><strong>-eau</strong> <em>le réseau</em></td><td><strong>-ette, -ure</strong> <em>la culture</em></td></tr>
+</table>
+
+<p>Learn the exceptions: <em>la page, la plage, l'image (f), l'eau (f), la peau, le silence, le côté, l'été (m)</em>. Some <em>-ème</em> and <em>-amme</em> words look feminine but are masculine: <em>le problème, le système, le programme</em>.</p>
+
+<p><strong>Plurals.</strong> Most nouns add <em>-s</em>. <em>-al</em> becomes <em>-aux</em> (<em>un journal, des journaux</em>), and <em>-eau</em> and <em>-eu</em> add <em>-x</em> (<em>des réseaux, des jeux</em>).</p>
+
+<h2>2. Articles: when does “des” become “de”?</h2>
+
+<ul>
+    <li>After a negative: <em>Il n'a pas <strong>de</strong> travail.</em></li>
+    <li>After a quantity: <em>beaucoup <strong>de</strong> jeunes, trop <strong>de</strong> pression</em>. But: <em>la plupart <strong>des</strong> jeunes</em>.</li>
+    <li>Before a plural adjective that comes before the noun: <em><strong>de</strong> grands changements</em>.</li>
+</ul>
+
+<h2>3. Adjectives</h2>
+
+<p>They agree with the noun: <em>un homme actif, une femme active, des lois sociales</em>.</p>
+
+<p>Most adjectives follow the noun. A small group comes before it: <em>beau, bon, grand, gros, jeune, joli, long, mauvais, nouveau, petit, vieux</em>. Before a masculine noun with a vowel sound, use <strong>bel, nouvel, vieil</strong>.</p>
+
+<table>
+    <tr><th>Adjective</th><th>Before the noun</th><th>After the noun</th></tr>
+    <tr><td><em>ancien</em></td><td>former: <em>l'ancien ministre</em></td><td>very old: <em>un meuble ancien</em></td></tr>
+    <tr><td><em>propre</em></td><td>own: <em>sa propre voiture</em></td><td>clean: <em>une chemise propre</em></td></tr>
+    <tr><td><em>pauvre</em></td><td>to be pitied: <em>le pauvre homme</em></td><td>without money: <em>un homme pauvre</em></td></tr>
+    <tr><td><em>cher</em></td><td>dear: <em>mon cher ami</em></td><td>expensive: <em>un repas cher</em></td></tr>
+</table>
+
+<h2>4. Comparing</h2>
+
+<ul>
+    <li><em>plus, moins, aussi</em> + adjective + <em>que</em>: <em>plus riche que lui</em></li>
+    <li><em>plus de, moins de, autant de</em> + noun + <em>que</em>: <em>autant de femmes que d'hommes</em></li>
+    <li>The superlative repeats the article after a noun: <em>les quartiers les plus pauvres de la ville</em></li>
+    <li><em>bon</em> → <strong>meilleur</strong>, <em>bien</em> → <strong>mieux</strong>, <em>de plus en plus</em> = more and more</li>
+</ul>
+
+<div class="exam-tip">After a superlative, “in” is <strong>de</strong>: <em>la plus grande ville <strong>du</strong> pays</em>.</div>
+
+<h2>5. Negatives</h2>
+
+<p><em>ne… pas, ne… plus</em> (no longer), <em>ne… jamais</em> (never), <em>ne… rien</em> (nothing), <em>ne… personne</em> (nobody), <em>ne… que</em> (only), <em>ne… aucun(e)</em> (not a single), <em>ne… ni… ni</em> (neither… nor).</p>
+
+<ul>
+    <li><em>Rien</em> and <em>personne</em> can be the subject: <em><strong>Rien n'</strong>a changé. <strong>Personne ne</strong> vote.</em></li>
+    <li>In the perfect tense <em>rien</em> goes before the past participle and <em>personne</em> goes after it: <em>Je n'ai <strong>rien</strong> vu. Je n'ai vu <strong>personne</strong>.</em></li>
+</ul>
+
+<h2>6. Object pronouns</h2>
+
+<div class="definition">
+    <strong>Order before the verb:</strong> me, te, se, nous, vous → le, la, les → lui, leur → y → en
+</div>
+
+<table>
+    <tr><th>Pronoun</th><th>Replaces</th><th>Example</th></tr>
+    <tr><td><em>le, la, les</em></td><td>a direct object</td><td><em>Je <strong>les</strong> connais.</em></td></tr>
+    <tr><td><em>lui, leur</em></td><td>à + a person</td><td><em>Je <strong>leur</strong> parle.</em></td></tr>
+    <tr><td><em>y</em></td><td>à + a thing or place</td><td><em>J'<strong>y</strong> pense.</em></td></tr>
+    <tr><td><em>en</em></td><td>de + a thing, or a quantity</td><td><em>Il <strong>en</strong> a trois.</em></td></tr>
+</table>
+
+<p>In a positive command they follow the verb, and <em>me</em> becomes <em>moi</em>: <em>Donne-<strong>le-moi</strong> !</em> In a negative command they go in front: <em>Ne <strong>me le</strong> donne pas !</em></p>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/fr/a1a6cdc2db4f.mp3"></audio></p>
+
+<p><strong>Agreement.</strong> With <em>avoir</em>, the past participle agrees with a direct object placed before it: <em>les lettres qu'il a écrit<strong>es</strong></em>, <em>je les ai vu<strong>s</strong></em>.</p>
+
+<h2>7. Relative pronouns</h2>
+
+<table>
+    <tr><th>Pronoun</th><th>Use</th><th>Example</th></tr>
+    <tr><td><strong>qui</strong></td><td>subject</td><td><em>une loi <strong>qui</strong> protège les enfants</em></td></tr>
+    <tr><td><strong>que</strong></td><td>direct object</td><td><em>une loi <strong>que</strong> je soutiens</em></td></tr>
+    <tr><td><strong>dont</strong></td><td>de + noun, whose</td><td><em>une loi <strong>dont</strong> on parle</em></td></tr>
+    <tr><td><strong>où</strong></td><td>place or time</td><td><em>le jour <strong>où</strong> il est parti</em></td></tr>
+    <tr><td><strong>lequel, laquelle…</strong></td><td>after a preposition</td><td><em>le parti pour <strong>lequel</strong> il vote</em></td></tr>
+    <tr><td><strong>ce qui, ce que, ce dont</strong></td><td>“what” for an idea</td><td><em><strong>Ce qui</strong> m'inquiète, c'est la violence.</em></td></tr>
+</table>
+
+<div class="exam-tip"><em>Dont</em> never sits next to a possessive. Say <em>un homme dont <strong>la</strong> fille est médecin</em>, not “dont sa fille”.</div>
+
+<h2>8. Pronouns that point and own</h2>
+
+<ul>
+    <li><strong>celui, celle, ceux, celles</strong> = the one, the ones: <em>ceux <strong>qui</strong> votent, celle <strong>de</strong> mon frère</em></li>
+    <li><strong>le mien, la tienne, les siens, le nôtre, le vôtre, les leurs</strong> = mine, yours, his or hers, ours, yours, theirs</li>
+    <li>After a preposition use <strong>moi, toi, lui, elle, soi, nous, vous, eux, elles</strong>: <em>chez <strong>eux</strong>, sans <strong>elle</strong></em></li>
+</ul>
+
+<h2>9. A checking routine for the exam</h2>
+
+<ol>
+    <li>Find every noun. Is the article right? Do the adjectives agree?</li>
+    <li>Find every <em>beaucoup, trop, peu, pas</em>. Is it followed by <strong>de</strong>?</li>
+    <li>Find every <em>que</em> or <em>les</em> before <em>avoir</em>. Does the past participle agree?</li>
+    <li>Find every verb with <em>à</em> or <em>de</em>. Have you used <em>lui, y, en</em> or <em>dont</em> where you need them?</li>
+</ol>
+
+<h2>10. Sentences that show the rules</h2>
+
+<p>Cover the first column and say each sentence before you look.</p>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/631fc3a2c57a.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Le film dont je parle est très émouvant.</td><td>The film I am talking about is very moving.</td></tr>
+    <tr><td>Les gens qui habitent ici sont gentils.</td><td>The people who live here are kind.</td></tr>
+    <tr><td>Je le lui ai donné.</td><td>I gave it to him.</td></tr>
+    <tr><td>Nous y pensons souvent.</td><td>We think about it often.</td></tr>
+    <tr><td>Elle en a trois.</td><td>She has three of them.</td></tr>
+    <tr><td>C'est la loi la plus importante.</td><td>It is the most important law.</td></tr>
+    <tr><td>Personne ne me comprend.</td><td>Nobody understands me.</td></tr>
+    <tr><td>Rien n'a changé.</td><td>Nothing has changed.</td></tr>
+    <tr><td>Les garçons et les filles n'ont pas les mêmes chances.</td><td>Boys and girls do not have the same chances.</td></tr>
+    <tr><td>Il a moins d'amis que moi.</td><td>He has fewer friends than me.</td></tr>
+    <tr><td>Ce qui m'intéresse, c'est l'histoire.</td><td>What interests me is history.</td></tr>
+    <tr><td>Je ne sais pas ce qu'il veut.</td><td>I do not know what he wants.</td></tr>
+    <tr><td>Les lettres qu'elle a écrites sont perdues.</td><td>The letters that she wrote are lost.</td></tr>
+    <tr><td>Ma sœur est plus âgée que la tienne.</td><td>My sister is older than yours.</td></tr>
+    <tr><td>Ceux qui travaillent dur réussissent.</td><td>Those who work hard succeed.</td></tr>
+    <tr><td>La raison pour laquelle il est parti est claire.</td><td>The reason why he left is clear.</td></tr>
+    <tr><td>J'en ai besoin pour demain.</td><td>I need it for tomorrow.</td></tr>
+    <tr><td>Parle-leur-en.</td><td>Talk to them about it.</td></tr>
+    <tr><td>Cette région est l'une des plus pauvres du pays.</td><td>This region is one of the poorest in the country.</td></tr>
+    <tr><td>Elle ne boit que de l'eau.</td><td>She only drinks water.</td></tr>
+    <tr><td>Il n'a plus aucun espoir.</td><td>He no longer has any hope.</td></tr>
+    <tr><td>Chacun a sa propre opinion.</td><td>Everyone has their own opinion.</td></tr>
+    <tr><td>Plusieurs d'entre eux ont refusé.</td><td>Several of them refused.</td></tr>
+    <tr><td>L'ancien président habite dans ce bel immeuble ancien.</td><td>The former president lives in this beautiful old building.</td></tr>
+    <tr><td>C'est un pays où la vie est de plus en plus chère.</td><td>It is a country where life is getting more and more expensive.</td></tr>
+    <tr><td>Je n'ai jamais rien vu d'aussi beau.</td><td>I have never seen anything so beautiful.</td></tr>
+    <tr><td>Les amis avec qui je voyage sont belges.</td><td>The friends with whom I travel are Belgian.</td></tr>
+    <tr><td>Il parle français aussi bien qu'elle.</td><td>He speaks French as well as she does.</td></tr>
+</table>
+
+<h2>11. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/38978d474c89.mp3"></audio></p>
+
+<div class="definition">
+    Il y a des lieux auxquels on reste attaché toute sa vie. Pour moi, c'est la cuisine de mon arrière-grand-mère, dont il ne reste aujourd'hui qu'une photo jaunie. Celle qui y régnait mesurait à peine un mètre cinquante, mais personne n'osait lui désobéir. Ce qu'elle préparait le dimanche, nous n'en avons jamais retrouvé le goût. Quand on lui demandait la recette, elle répondait qu'il n'y en avait aucune. Je la soupçonne d'avoir emporté son secret avec elle.
+</div>
+
+<p><strong>In English:</strong> There are places to which we remain attached all our lives. For me, it is my great-grandmother's kitchen, of which only a yellowed photograph remains today. The woman who reigned there was barely one metre fifty tall, but nobody dared to disobey her. We have never found again the taste of what she used to cook on Sundays. When people asked her for the recipe, she would answer that there wasn't one. I suspect her of having taken her secret with her.</p>
+
+</div>
+</body>
+</html>

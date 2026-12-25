@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.2 — Life for the Marginalised</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Life for the Marginalised</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Who is pushed to the edge of society in the French-speaking world, what help they get, and how others see them. Try to speak about people, not only about figures.</p>
+
+<h2>1. Who is on the edge?</h2>
+
+<div class="definition">
+    <strong>L'exclusion sociale</strong>: being cut off from work, housing, rights and other people. One loss often leads to the next.
+</div>
+
+<table>
+    <tr><th>Group</th><th>What they face</th></tr>
+    <tr><td><strong>Les personnes sans domicile</strong></td><td>343,000 people in 2025, twice as many as in 2012 (INSEE). About 39,000 slept outside.</td></tr>
+    <tr><td><strong>Les immigrés et les sans-papiers</strong></td><td>language barrier, forms, fear of being sent back, low-paid work</td></tr>
+    <tr><td><strong>Les jeunes des quartiers prioritaires</strong></td><td>higher unemployment, discrimination because of a name or an address</td></tr>
+    <tr><td><strong>Les personnes handicapées</strong></td><td>buildings and transport that they cannot use, few jobs</td></tr>
+    <tr><td><strong>Les personnes âgées isolées</strong></td><td>loneliness, services that exist only online</td></tr>
+</table>
+
+<p>Not everyone without a home fits the picture of an older man alone. Many are women, children and people under 35, and one in five has a job.</p>
+
+<h2>2. How immigrants may see it</h2>
+
+<p>Integration can feel like a series of closed doors.</p>
+
+<ul>
+    <li><strong>La langue.</strong> Without French, a visit to the doctor needs an interpreter, who is sometimes a child.</li>
+    <li><strong>Le logement.</strong> Many new arrivals live in the same poor districts, far from jobs.</li>
+    <li><strong>Le travail.</strong> Tests with matching CVs show that people with North African names are called back less often.</li>
+    <li><strong>Les contrôles.</strong> Young men seen as Black or Arab are stopped by the police far more often than others.</li>
+</ul>
+
+<p>Some answer with <em>le repli sur soi</em>, keeping to their own group. That can make the distance greater on both sides.</p>
+
+<p><strong>2005 and 2023.</strong> In October 2005 Zyed Benna, 17, and Bouna Traoré, 15, died in Clichy-sous-Bois as they hid from the police. Three weeks of riots followed. In June 2023 a police officer shot Nahel Merzouk, 17, in Nanterre, and riots spread again.</p>
+
+<h2>3. What help is there?</h2>
+
+<table>
+    <tr><th>Who</th><th>What</th></tr>
+    <tr><td>The State</td><td>the RSA (a minimum income), social housing, the emergency number <strong>115</strong></td></tr>
+    <tr><td>Town councils</td><td>rooms for charities, community centres, French classes</td></tr>
+    <tr><td>Charities</td><td>Emmaüs (a home and work), Restos du cœur (meals), Cimade and others (legal help for migrants)</td></tr>
+    <tr><td>New arrivals' contract</td><td>people who settle sign <em>le contrat d'intégration républicaine</em>, with lessons in French and in the values of the Republic</td></tr>
+</table>
+
+<p>The law of 2005 on disability promised access to schools, transport and public buildings. Progress is real but slow: much of the Paris metro still cannot be used by wheelchair users.</p>
+
+<h2>4. Attitudes</h2>
+
+<p>Some people feel pity, some fear, and many look away. A common view is <em>ils n'ont qu'à travailler</em>. The facts answer it: without an address it is hard to get a job, and without a job it is hard to get a home.</p>
+
+<p><strong>Elsewhere:</strong> in <strong>Belgium</strong>, campaigners have occupied empty buildings to house people without papers. In <strong>Quebec</strong>, <em>francisation</em> classes teach French to newcomers.</p>
+
+<div class="exam-tip"><em>Un SDF</em>, <em>les SDF</em> are common words, but <em>une personne sans domicile</em> sounds more respectful and earns the same marks.</div>
+
+<h2>5. Building an argument</h2>
+
+<p><em>Bien que l'État verse des aides, l'exclusion persiste, car elle est aussi une question de regard. Il faudrait donc agir à la fois sur le logement et sur les mentalités.</em></p>
+
+<h2>6. Key words</h2>
+
+<h3>Who is left out</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'exclusion sociale</strong></td><td>social exclusion</td></tr>
+    <tr><td><strong>les marginalisés</strong></td><td>people on the edge of society</td></tr>
+    <tr><td><strong>un SDF (sans domicile fixe)</strong></td><td>homeless person</td></tr>
+    <tr><td><strong>le chômeur de longue durée</strong></td><td>long-term unemployed person</td></tr>
+    <tr><td><strong>le sans-papiers</strong></td><td>undocumented migrant</td></tr>
+    <tr><td><strong>le handicap</strong></td><td>disability</td></tr>
+</table>
+
+<h3>Places</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la banlieue</strong></td><td>suburb</td></tr>
+    <tr><td><strong>un quartier défavorisé</strong></td><td>deprived area</td></tr>
+    <tr><td><strong>la cité</strong></td><td>housing estate</td></tr>
+    <tr><td><strong>un bidonville</strong></td><td>shanty town</td></tr>
+    <tr><td><strong>un foyer d'accueil</strong></td><td>hostel, shelter</td></tr>
+    <tr><td><strong>le logement social</strong></td><td>social housing</td></tr>
+</table>
+
+<h3>Causes</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le seuil de pauvreté</strong></td><td>poverty line</td></tr>
+    <tr><td><strong>tomber dans la misère</strong></td><td>to fall into extreme poverty</td></tr>
+    <tr><td><strong>la perte d'emploi</strong></td><td>loss of a job</td></tr>
+    <tr><td><strong>l'échec scolaire</strong></td><td>failure at school</td></tr>
+    <tr><td><strong>la barrière de la langue</strong></td><td>language barrier</td></tr>
+    <tr><td><strong>le repli sur soi</strong></td><td>withdrawal into yourself</td></tr>
+</table>
+
+<h3>How it feels</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>se sentir rejeté</strong></td><td>to feel rejected</td></tr>
+    <tr><td><strong>subir des discriminations</strong></td><td>to suffer discrimination</td></tr>
+    <tr><td><strong>la honte</strong></td><td>shame</td></tr>
+    <tr><td><strong>la solitude</strong></td><td>loneliness</td></tr>
+    <tr><td><strong>le mépris</strong></td><td>contempt</td></tr>
+    <tr><td><strong>être montré du doigt</strong></td><td>to be pointed at, blamed</td></tr>
+</table>
+
+<h3>Help</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>les aides sociales</strong></td><td>benefits</td></tr>
+    <tr><td><strong>le RSA</strong></td><td>basic benefit for people with no income</td></tr>
+    <tr><td><strong>héberger</strong></td><td>to give shelter to</td></tr>
+    <tr><td><strong>l'alphabétisation</strong></td><td>teaching people to read and write</td></tr>
+    <tr><td><strong>les cours de français</strong></td><td>French lessons</td></tr>
+    <tr><td><strong>la réinsertion</strong></td><td>getting back into society</td></tr>
+</table>
+
+<h3>Attitudes</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>s'en sortir</strong></td><td>to get through, get out of trouble</td></tr>
+    <tr><td><strong>être à la charge de</strong></td><td>to be a burden on</td></tr>
+    <tr><td><strong>l'indifférence</strong></td><td>indifference</td></tr>
+    <tr><td><strong>juger</strong></td><td>to judge</td></tr>
+    <tr><td><strong>tendre la main à</strong></td><td>to reach out to</td></tr>
+    <tr><td><strong>lutter contre</strong></td><td>to fight against</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/83aabcdaf04f.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Beaucoup de gens vivent sous le seuil de pauvreté.</td><td>Many people live below the poverty line.</td></tr>
+    <tr><td>Il est sans abri depuis trois ans.</td><td>He has been homeless for three years.</td></tr>
+    <tr><td>Elle se sent rejetée par la société.</td><td>She feels rejected by society.</td></tr>
+    <tr><td>Tout le monde a droit à un logement.</td><td>Everyone has the right to housing.</td></tr>
+    <tr><td>Ils n'osent pas demander de l'aide.</td><td>They do not dare to ask for help.</td></tr>
+    <tr><td>Les jeunes de banlieue subissent des discriminations.</td><td>Young people from the suburbs suffer discrimination.</td></tr>
+    <tr><td>Il faut lutter contre l'exclusion.</td><td>We must fight against exclusion.</td></tr>
+    <tr><td>Des associations proposent des cours de français gratuits.</td><td>Charities offer free French lessons.</td></tr>
+    <tr><td>Il a réussi à trouver un emploi.</td><td>He managed to find a job.</td></tr>
+    <tr><td>Certains accusent les immigrés de tout.</td><td>Some people blame immigrants for everything.</td></tr>
+    <tr><td>Il est plus facile de juger que de comprendre.</td><td>It is easier to judge than to understand.</td></tr>
+    <tr><td>La barrière de la langue rend l'intégration difficile.</td><td>The language barrier makes integration difficult.</td></tr>
+    <tr><td>L'État devrait construire plus de logements sociaux.</td><td>The State should build more social housing.</td></tr>
+    <tr><td>Personne ne choisit de dormir dans la rue.</td><td>Nobody chooses to sleep in the street.</td></tr>
+    <tr><td>Les personnes handicapées doivent pouvoir aller partout.</td><td>Disabled people must be able to go everywhere.</td></tr>
+    <tr><td>Si je n'avais pas de famille, je me sentirais perdu.</td><td>If I had no family, I would feel lost.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/400d11ae0134.mp3"></audio></p>
+
+<div class="definition">
+    L'exclusion ne commence pas toujours dans la rue. Elle commence parfois par une lettre à laquelle personne ne répond, un regard ou une porte qui se ferme. Quand on perd son emploi, on perd aussi des collègues, des habitudes et, peu à peu, la confiance en soi. Certains finissent par ne plus demander d'aide, parce qu'ils ont honte. C'est pourquoi les associations ne se contentent pas de distribuer des repas : elles offrent aussi du temps et de l'écoute. Retrouver un nom, une place, un projet, voilà ce qui permet vraiment de s'en sortir.
+</div>
+
+<p><strong>In English:</strong> Exclusion does not always begin in the street. It sometimes begins with a letter that nobody answers, a look or a door that closes. When you lose your job, you also lose colleagues, habits and, little by little, your self-confidence. Some people end up no longer asking for help, because they are ashamed. That is why charities do not simply hand out meals: they also offer time and a listening ear. To have a name, a place and a plan again: that is what really allows people to get out of the situation.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Qui est responsable de l'exclusion sociale ?</h3>
+
+<p><em>Who is responsible for social exclusion?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/7f3275396b8e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Il n'y a pas un seul responsable. Le manque de logements et le chômage dépendent en partie du gouvernement, mais les préjugés dépendent de chacun de nous. En France, le nombre de personnes sans domicile a doublé entre 2012 et 2025. Cela prouve que les mesures actuelles ne suffisent pas. À mon avis, l'État doit agir, et nous devons changer notre regard.</p>
+</div>
+
+<h3>Comment peut-on faciliter l'intégration des immigrés ?</h3>
+
+<p><em>How can the integration of immigrants be made easier?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/fa2572411755.mp3"></audio></p>
+
+<div class="answer">
+    <p>L'essentiel est d'apprendre la langue, car sans elle on reste isolé. C'est pour cela que des associations proposent des cours gratuits. Il faut aussi que les immigrés puissent travailler rapidement et ne soient pas tous logés dans les mêmes quartiers. Cependant, l'intégration demande un effort des deux côtés : les habitants doivent être accueillants.</p>
+</div>
+
+<h3>Les médias donnent-ils une image juste de la banlieue ?</h3>
+
+<p><em>Do the media give a fair picture of the suburbs?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/c26358556a9a.mp3"></audio></p>
+
+<div class="answer">
+    <p>Pas toujours. Les journaux parlent surtout de violence, comme pendant les émeutes de 2023, et rarement des associations, des artistes ou des entreprises qui y naissent. Cette image négative peut nuire aux jeunes qui cherchent un emploi. Il serait plus juste de montrer les deux côtés. Des films comme La Haine ont au moins donné la parole aux habitants.</p>
+</div>
+
+<h3>Peut-on vraiment sortir de la rue ?</h3>
+
+<p><em>Is it really possible to get off the streets?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/987637d69b8e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, mais rarement seul. Il faut un logement, un accompagnement et de la patience. À Emmaüs, par exemple, d'anciens sans-abri réparent et vendent des objets, et ils retrouvent ainsi leur dignité. Bien que ce soit long, cela fonctionne. Je pense qu'on devrait donner d'abord un toit, puis chercher un emploi.</p>
+</div>
+
+</div>
+</body>
+</html>

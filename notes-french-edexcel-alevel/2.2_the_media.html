@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.2 — The Media</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 The Media</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The media in France and the wider French-speaking world: freedom of expression, the printed and online press, and the effect of the media on society and politics. In Edexcel's exam you may use examples from any French-speaking country.</p>
+
+<h2>1. Freedom of expression</h2>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1789</td><td>The Declaration of the Rights of Man protects the free communication of ideas</td></tr>
+    <tr><td>29 July 1881</td><td>Law on the freedom of the press: publish without permission, but answer for abuse</td></tr>
+    <tr><td>7 January 2015</td><td>Gunmen kill 12 people in the attack on <em>Charlie Hebdo</em>. On 11 January around 4 million people march across France</td></tr>
+    <tr><td>2020</td><td>The teacher Samuel Paty is murdered after showing cartoons in a lesson</td></tr>
+</table>
+
+<p><strong>What is not protected?</strong> Hate speech, denying the Holocaust, libel and praising terrorism. <strong>Blasphemy is not a crime</strong> in France: you can mock a religion, but not attack believers for their faith.</p>
+
+<h2>2. The printed and online press</h2>
+
+<ul>
+    <li><strong>Falling sales.</strong> Readers and advertising have moved online. <em>Ouest-France</em>, a regional paper, has the highest daily print sales.</li>
+    <li><strong>Readers who pay.</strong> <em>Mediapart</em> (2008) carries no advertising and lives on subscriptions. <em>Le Canard enchaîné</em> (founded in 1915) mixes satire with investigations.</li>
+    <li><strong>Digital only.</strong> In Montreal <em>La Presse</em> ended its print edition at the end of 2017.</li>
+    <li><strong>Fights with big tech.</strong> Canada passed a law in 2023 to make platforms pay for news. Meta answered by blocking news on Facebook and Instagram there.</li>
+</ul>
+
+<h2>3. Who owns the media?</h2>
+
+<table>
+    <tr><th>Owner</th><th>Some titles</th></tr>
+    <tr><td>Vincent Bolloré's group</td><td>CNews, Europe 1, <em>Le Journal du dimanche</em></td></tr>
+    <tr><td>Bernard Arnault (LVMH)</td><td><em>Les Échos</em>, <em>Le Parisien</em></td></tr>
+    <tr><td>Rodolphe Saadé (CMA CGM)</td><td>BFM TV, <em>La Tribune</em></td></tr>
+    <tr><td>The State</td><td>France Télévisions, Radio France, France 24, RFI</td></tr>
+</table>
+
+<p>In summer 2023 journalists at <em>Le Journal du dimanche</em> went on strike for <strong>40 days</strong> when Geoffroy Lejeune, who came from a far-right magazine, was made editor. They lost, and most of them left.</p>
+
+<div class="definition">
+    <strong>Arcom</strong> has regulated radio, television and parts of the internet since 2022. It checks that channels respect the law and let different opinions be heard. In 2025 the channel C8 lost its place on free television.
+</div>
+
+<p>The television licence fee was abolished in 2022. Public channels are now paid for from VAT, and critics fear that this makes them easier to pressure.</p>
+
+<h2>4. The media and politics</h2>
+
+<ul>
+    <li><strong>A check on power.</strong> In December 2012 <em>Mediapart</em> revealed that the budget minister, <strong>Jérôme Cahuzac</strong>, had a secret foreign bank account. He resigned in March 2013.</li>
+    <li><strong>Setting the agenda.</strong> Rolling news can make crime or immigration seem to be the only subjects.</li>
+    <li><strong>False news.</strong> A law of 2018 lets a judge act quickly against false stories in the three months before a national election.</li>
+</ul>
+
+<h2>5. Beyond France</h2>
+
+<ul>
+    <li><strong>Belgium:</strong> in 2006 the public broadcaster RTBF announced that Flanders had left the country. It was fiction, but most viewers believed it.</li>
+    <li><strong>Burkina Faso, Mali and Niger:</strong> military governments have suspended RFI and France 24.</li>
+    <li><strong>TV5Monde</strong> is run by France, Belgium, Switzerland, Canada and Quebec, with Monaco as a newer partner.</li>
+</ul>
+
+<div class="exam-tip"><em>Les informations</em> or <em>les infos</em> is "the news". <em>Un journal</em> is a newspaper, but <em>le journal télévisé</em> is the television news. <em>Un média</em> has the plural <em>des médias</em>.</div>
+
+<h2>6. Key words</h2>
+
+<h3>The press</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un quotidien</strong></td><td>daily newspaper</td></tr>
+    <tr><td><strong>un hebdomadaire</strong></td><td>weekly magazine</td></tr>
+    <tr><td><strong>la une</strong></td><td>front page</td></tr>
+    <tr><td><strong>un titre</strong></td><td>headline</td></tr>
+    <tr><td><strong>la presse écrite</strong></td><td>print press</td></tr>
+    <tr><td><strong>l'abonnement</strong></td><td>subscription</td></tr>
+</table>
+
+<h3>Television and radio</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>une chaîne</strong></td><td>channel</td></tr>
+    <tr><td><strong>une émission</strong></td><td>programme</td></tr>
+    <tr><td><strong>le journal télévisé</strong></td><td>television news</td></tr>
+    <tr><td><strong>diffuser</strong></td><td>to broadcast</td></tr>
+    <tr><td><strong>le service public</strong></td><td>public service broadcasting</td></tr>
+    <tr><td><strong>la redevance</strong></td><td>licence fee</td></tr>
+</table>
+
+<h3>People</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le rédacteur en chef</strong></td><td>editor</td></tr>
+    <tr><td><strong>le reporter</strong></td><td>reporter</td></tr>
+    <tr><td><strong>le lecteur</strong></td><td>reader</td></tr>
+    <tr><td><strong>l'auditeur</strong></td><td>radio listener</td></tr>
+    <tr><td><strong>le téléspectateur</strong></td><td>viewer</td></tr>
+    <tr><td><strong>le lanceur d'alerte</strong></td><td>whistle-blower</td></tr>
+</table>
+
+<h3>Freedom</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la liberté d'expression</strong></td><td>freedom of speech</td></tr>
+    <tr><td><strong>la censure</strong></td><td>censorship</td></tr>
+    <tr><td><strong>le dessinateur de presse</strong></td><td>press cartoonist</td></tr>
+    <tr><td><strong>la caricature</strong></td><td>cartoon that mocks</td></tr>
+    <tr><td><strong>le pluralisme</strong></td><td>variety of opinions</td></tr>
+    <tr><td><strong>protéger ses sources</strong></td><td>to protect one's sources</td></tr>
+</table>
+
+<h3>Problems</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>les fausses informations</strong></td><td>fake news</td></tr>
+    <tr><td><strong>la désinformation</strong></td><td>disinformation</td></tr>
+    <tr><td><strong>la rumeur</strong></td><td>rumour</td></tr>
+    <tr><td><strong>la méfiance</strong></td><td>distrust</td></tr>
+    <tr><td><strong>vérifier les faits</strong></td><td>to check the facts</td></tr>
+    <tr><td><strong>manipuler</strong></td><td>to manipulate</td></tr>
+</table>
+
+<h3>Influence</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'opinion publique</strong></td><td>public opinion</td></tr>
+    <tr><td><strong>sensibiliser</strong></td><td>to raise awareness</td></tr>
+    <tr><td><strong>dénoncer</strong></td><td>to expose, speak out against</td></tr>
+    <tr><td><strong>le scandale</strong></td><td>scandal</td></tr>
+    <tr><td><strong>la publicité</strong></td><td>advertising</td></tr>
+    <tr><td><strong>les bénéfices</strong></td><td>profits</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/ce1cc7818c34.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>La presse doit être libre.</td><td>The press must be free.</td></tr>
+    <tr><td>Je lis les informations en ligne.</td><td>I read the news online.</td></tr>
+    <tr><td>Les jeunes n'achètent plus de journaux.</td><td>Young people no longer buy newspapers.</td></tr>
+    <tr><td>Il faut toujours vérifier ses sources.</td><td>You must always check your sources.</td></tr>
+    <tr><td>Les fausses informations se répandent très vite.</td><td>Fake news spreads very quickly.</td></tr>
+    <tr><td>La liberté d'expression a des limites.</td><td>Freedom of speech has limits.</td></tr>
+    <tr><td>Les médias influencent l'opinion publique.</td><td>The media influence public opinion.</td></tr>
+    <tr><td>Ce journal vit de ses abonnés.</td><td>This paper lives from its subscribers.</td></tr>
+    <tr><td>Le journaliste a révélé le scandale.</td><td>The journalist revealed the scandal.</td></tr>
+    <tr><td>Beaucoup de Français se méfient des médias.</td><td>Many French people distrust the media.</td></tr>
+    <tr><td>Les propos haineux sont interdits par la loi.</td><td>Hate speech is against the law.</td></tr>
+    <tr><td>Quelques hommes riches possèdent les principales chaînes.</td><td>A few rich men own the main channels.</td></tr>
+    <tr><td>Les journalistes risquent leur vie dans certains pays.</td><td>Journalists risk their lives in some countries.</td></tr>
+    <tr><td>Il est important que l'école nous apprenne à juger l'information.</td><td>It is important that schools teach us to judge information.</td></tr>
+    <tr><td>Le gouvernement a essayé d'interdire l'émission.</td><td>The government tried to ban the programme.</td></tr>
+    <tr><td>Sans presse libre, il n'y a pas de démocratie.</td><td>Without a free press, there is no democracy.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/bc85ff113dd6.mp3"></audio></p>
+
+<div class="definition">
+    Chaque matin, nous sommes informés avant même d'avoir bu notre café. Un téléphone suffit pour connaître la météo, les résultats sportifs et les malheurs du monde. Cette abondance ne nous rend pourtant pas mieux informés. Les nouvelles les plus partagées sont celles qui font peur ou qui mettent en colère, tandis que les enquêtes sérieuses exigent du temps et coûtent cher. Si nous ne sommes plus prêts à payer pour l'information, quelqu'un d'autre le fera à notre place. Il faudra alors se demander ce qu'il attend en échange.
+</div>
+
+<p><strong>In English:</strong> Every morning, we are informed before we have even drunk our coffee. A telephone is enough to find out the weather, the sports results and the world's misfortunes. Yet this abundance does not make us better informed. The news that is shared most is the news that frightens people or makes them angry, whereas serious investigations require time and are expensive. If we are no longer willing to pay for information, somebody else will do so in our place. We will then have to ask ourselves what they expect in return.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Les médias ont-ils trop de pouvoir ?</h3>
+
+<p><em>Do the media have too much power?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/fa0063f309ad.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ils ont une grande influence, c'est vrai. Ils choisissent les sujets dont on parle, surtout avant une élection. Mais ils sont aussi nécessaires pour surveiller le pouvoir. En France, c'est Mediapart qui a révélé qu'un ministre du Budget avait un compte caché à l'étranger. Le vrai danger, c'est que trop de médias appartiennent à la même personne.</p>
+</div>
+
+<h3>Faut-il limiter la liberté d'expression ?</h3>
+
+<p><em>Should freedom of speech be limited?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/66500d5168e0.mp3"></audio></p>
+
+<div class="answer">
+    <p>La loi française fixe déjà des limites : on ne peut ni appeler à la haine ni répandre des mensonges sur quelqu'un. En revanche, on a le droit de critiquer une religion ou un président. Cela me semble un bon équilibre. Si l'on interdisait tout ce qui choque, on ne pourrait plus rien dire.</p>
+</div>
+
+<h3>Les jeunes francophones sont-ils bien informés ?</h3>
+
+<p><em>Are young French speakers well informed?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/4e400018099b.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ils sont informés plus vite que leurs parents, mais pas toujours mieux. Beaucoup regardent de courtes vidéos sur leur téléphone. Au Canada, on ne trouve même plus d'articles de presse sur Instagram. Il existe pourtant de bons projets, comme la Semaine de la presse à l'école en France. Il faut leur apprendre à comparer les sources.</p>
+</div>
+
+<h3>La télévision a-t-elle encore un rôle à jouer ?</h3>
+
+<p><em>Does television still have a role to play?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/cecee09a03d0.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, même si les jeunes la regardent moins. Lors d'une crise ou d'un grand match, des millions de gens se retrouvent devant la même chaîne. TV5Monde fait aussi vivre la langue française dans le monde entier. En revanche, les chaînes d'information en continu cherchent souvent le conflit plutôt que l'explication.</p>
+</div>
+
+</div>
+</body>
+</html>

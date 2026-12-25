@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel T.3 — Un sac de billes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.3 Un sac de billes</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Joseph Joffo's <em>Un sac de billes</em> (1973): its story, characters, themes and style, with ideas and language for your essay.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Joseph Joffo was born in Paris in 1931 into a Jewish family that had come from Russia. Like his father and brothers he became a hairdresser. He wrote this book in his forties, when he was recovering from an accident, with help from the writer Claude Klotz. It has been translated into many languages and filmed twice, in 1975 by Jacques Doillon and in 2017 by Christian Duguay.</p>
+
+<p><strong>The background you need</strong></p>
+
+<ul>
+    <li>Germany occupied the north of France in 1940. The south was the "free zone" under Vichy.</li>
+    <li>Jews in the occupied zone had to wear a yellow star from June 1942. The book puts this a little earlier in the story.</li>
+    <li>The Italians held Nice until <strong>September 1943</strong>. They mostly left Jews alone. When Italy left the war, the Germans moved in and began to hunt for Jews.</li>
+    <li>About 11,000 Jewish children were deported from France.</li>
+</ul>
+
+<div class="definition">
+    <strong>Un récit autobiographique</strong> is based on the author's life but is written like a novel, with scenes, dialogue and suspense.
+</div>
+
+<h2>2. The story</h2>
+
+<table>
+    <tr><th>Place</th><th>What happens</th></tr>
+    <tr><td>Paris</td><td>SS men in the barber's shop. The star, insults at school, the swap with Zérati. The father sends his two youngest sons away</td></tr>
+    <tr><td>The train to Dax</td><td>A priest saves them during a check</td></tr>
+    <tr><td>Hagetmau</td><td>They cross the line at night. Maurice then guides other people for money</td></tr>
+    <tr><td>Marseille and Menton</td><td>The sea, the cinema, work and school. The parents are arrested in Pau, but Henri gets them freed</td></tr>
+    <tr><td>Nice</td><td>The family is together again. The boys trade with Italian soldiers</td></tr>
+    <tr><td>Golfe-Juan and Nice</td><td>At a Vichy youth camp they pretend to be from Algeria. The Gestapo holds them at the Hotel Excelsior for about a month</td></tr>
+    <tr><td>Savoy</td><td>After their father's arrest they hide in the Alps. Joseph works for a bookseller who admires Pétain</td></tr>
+    <tr><td>Paris, 1944</td><td>Joseph comes home. His father will never return</td></tr>
+</table>
+
+<h2>3. The characters</h2>
+
+<p><strong>Joseph (Jo)</strong> is lively, funny and stubborn. He does not really understand why he is hunted, and he learns to lie, trade and keep quiet.</p>
+
+<p><strong>Maurice</strong>, about two years older, is practical and brave. He earns money, makes decisions and protects his brother.</p>
+
+<p><strong>The father</strong> tells stories about his own flight from Russia as a boy. He trusts his sons and teaches them the hardest lesson.</p>
+
+<p><strong>The mother</strong> hides her fear. <strong>Henri and Albert</strong>, the older brothers, show the strength of the family.</p>
+
+<p><strong>The helpers:</strong> Zérati, Raymond the guide, the priest on the train and the priest of Nice who gets the baptism papers.</p>
+
+<p><strong>The bookseller</strong> in Savoy is kind to Joseph as a worker, but he hates Jews. At the Liberation Joseph tells him the truth and saves his life.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Childhood and its loss</h3>
+
+<p>Marbles, jokes and curiosity fill the first pages. Then the boys must work, lie and face the Gestapo. When Joseph sees his reflection at the end, he knows that he is no longer the same child.</p>
+
+<h3>Identity</h3>
+
+<p>Joseph asks what a Jew is, and nobody can tell him. The law decides for him. To live he must deny who he is, and only at the Liberation can he say it aloud.</p>
+
+<h3>Solidarity and hatred</h3>
+
+<p>The book avoids a simple picture. A priest lies to save strangers, while an ordinary shopkeeper repeats racist slogans.</p>
+
+<h3>Family and brotherhood</h3>
+
+<p>The two boys survive because each is there for the other. The family history of flight, from the Tsar's Russia to occupied France, shows that persecution comes back.</p>
+
+<h2>5. Style and structure</h2>
+
+<ul>
+    <li><strong>A child's view</strong> in the present and past, with humour even in danger.</li>
+    <li><strong>A journey</strong> in stages. Each place brings a new test.</li>
+    <li><strong>Suspense.</strong> Chapters often stop at a dangerous moment.</li>
+    <li><strong>Dialogue and slang</strong> make the boys sound real.</li>
+    <li><strong>The adult voice</strong> returns at the end to speak to the reader, and hopes that no child will live through this again.</li>
+</ul>
+
+<div class="exam-tip">This is one man's memory, not a history textbook. In an essay write <em>Joffo présente</em> or <em>le narrateur raconte</em>, and link a scene to a historical fact only when it helps your argument.</div>
+
+<h2>6. Phrases for your essay</h2>
+
+<ul>
+    <li><em>À travers le regard d'un enfant, l'auteur dénonce…</em> = Through a child's eyes, the author condemns…</li>
+    <li><em>Les deux frères doivent leur survie à…</em> = The two brothers owe their survival to…</li>
+    <li><em>Cette scène marque la fin de l'innocence</em> = This scene marks the end of innocence</li>
+    <li><em>Joffo évite de généraliser</em> = Joffo avoids generalising</li>
+</ul>
+
+<h2>7. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>une bille</strong></td><td>marble</td></tr>
+    <tr><td><strong>l'étoile jaune</strong></td><td>yellow star</td></tr>
+    <tr><td><strong>le salon de coiffure</strong></td><td>barber's shop</td></tr>
+    <tr><td><strong>la fuite</strong></td><td>flight, escape</td></tr>
+    <tr><td><strong>la zone libre</strong></td><td>free zone</td></tr>
+    <tr><td><strong>la ligne de démarcation</strong></td><td>demarcation line</td></tr>
+    <tr><td><strong>un passeur</strong></td><td>guide who smuggles people across</td></tr>
+    <tr><td><strong>les papiers d'identité</strong></td><td>identity papers</td></tr>
+    <tr><td><strong>l'interrogatoire (m)</strong></td><td>questioning</td></tr>
+    <tr><td><strong>se débrouiller</strong></td><td>to manage, cope</td></tr>
+    <tr><td><strong>la débrouillardise</strong></td><td>resourcefulness</td></tr>
+    <tr><td><strong>la fraternité</strong></td><td>brotherhood</td></tr>
+    <tr><td><strong>l'innocence perdue</strong></td><td>lost innocence</td></tr>
+    <tr><td><strong>un collaborateur</strong></td><td>collaborator</td></tr>
+    <tr><td><strong>la peur</strong></td><td>fear</td></tr>
+    <tr><td><strong>survivre</strong></td><td>to survive</td></tr>
+</table>
+
+<h2>8. Model paragraphs</h2>
+
+<p><strong>Expliquez l'importance de l'échange de l'étoile contre les billes.</strong></p>
+
+<div class="answer">
+    <p>Au début du livre, Joseph échange son étoile jaune contre le sac de billes de son ami Zérati. Pour les adultes, cette étoile est une marque de honte et de danger. Pour les deux enfants, c'est un simple bout de tissu, et même un objet que l'on peut envier. Joffo souligne ainsi l'absurdité du racisme : la haine n'est pas naturelle, elle s'apprend. Les billes, quant à elles, représentent le jeu et l'innocence, que Joseph va bientôt perdre. En donnant ce titre à son livre, l'auteur nous rappelle que les victimes de cette guerre étaient aussi des enfants qui voulaient jouer.</p>
+</div>
+
+<p><strong>Analysez la scène de la gifle.</strong></p>
+
+<div class="answer">
+    <p>La veille du départ, le père demande à Joseph s'il est juif. Quand l'enfant répond « non », il insiste, puis le frappe violemment pour lui faire avouer. Joseph crie encore que non. Cette scène choque, car le père était jusque-là tendre et drôle. On comprend toutefois qu'il agit par amour. Il préfère faire mal à son fils plutôt que de le voir mourir pour un mot de trop. Plus tard, à l'hôtel Excelsior, cette leçon sauve effectivement les deux frères. Joffo montre donc comment la guerre oblige des parents à des gestes qu'ils n'auraient jamais imaginés.</p>
+</div>
+
+<h2>9. Practice essay titles</h2>
+
+<ul>
+    <li>« Un sac de billes est surtout un livre sur la fin de l'enfance. » Êtes-vous d'accord ? (“Un sac de billes is above all a book about the end of childhood.” Do you agree?)</li>
+    <li>Analysez l'importance de la famille dans le livre. (Analyse the importance of family in the book.)</li>
+    <li>Analysez la façon dont Joffo présente les Français pendant l'Occupation. (Analyse the way in which Joffo presents the French during the Occupation.)</li>
+    <li>Examinez le rôle de la chance et du courage dans la survie des deux frères. (Examine the role of luck and courage in the survival of the two brothers.)</li>
+    <li>Quel est l'effet du choix d'un enfant comme narrateur ? (What is the effect of choosing a child as narrator?)</li>
+    <li>Dans quelle mesure Maurice est-il aussi important que Joseph ? (How far is Maurice as important as Joseph?)</li>
+    <li>Analysez le thème de l'identité dans le livre. (Analyse the theme of identity in the book.)</li>
+    <li>Comment Joffo crée-t-il de la tension ? (How does Joffo create tension?)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

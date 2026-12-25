@@ -635,6 +635,16 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Media Products, Industries and Audiences', date: '2027-05-12', time: 'PM', duration: '2h 15m' },
     { paper: 'Component 2 — Media Forms and Products in Depth', date: '2027-05-21', time: 'PM', duration: '2h 30m' },
   ],
+  // AQA 7652, from the final summer 2027 timetable. The speaking test is held at school in April and May.
+  'French_AQA|alevel': [
+    { paper: 'Paper 1 — Listening, Reading and Writing', date: '2027-06-07', time: 'AM', duration: '2h 30m' },
+    { paper: 'Paper 2 — Writing', date: '2027-06-15', time: 'AM', duration: '2h' },
+  ],
+  // Edexcel 9FR0, from the final summer 2027 timetable. The speaking test is held at school in April and May.
+  'French_Edexcel|alevel': [
+    { paper: 'Paper 1 — Listening, Reading and Translation', date: '2027-06-07', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 — Written Response to Works and Translation', date: '2027-06-15', time: 'AM', duration: '2h 40m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

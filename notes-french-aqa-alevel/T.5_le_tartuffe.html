@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.5 — Le Tartuffe</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.5 Le Tartuffe</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Molière's comedy <em>Le Tartuffe ou l'Imposteur</em>: its story, characters, themes and stagecraft, with ideas and language for your essay.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Jean-Baptiste Poquelin, known as <strong>Molière</strong> (1622 to 1673), wrote, directed and acted. He played Orgon himself. Louis XIV protected his company.</p>
+
+<table>
+    <tr><th>Date</th><th>What happened to the play</th></tr>
+    <tr><td>1664</td><td>A first version is played at Versailles, then banned from public theatres after pressure from religious groups</td></tr>
+    <tr><td>1667</td><td>A second version is banned after one performance</td></tr>
+    <tr><td>1669</td><td>The final version is allowed and is a huge success</td></tr>
+</table>
+
+<p>One of the groups against him was the <em>Compagnie du Saint-Sacrement</em>, a secret Catholic society that wanted to control people's morals. Molière answered that he was attacking <strong>les faux dévots</strong>, not true believers.</p>
+
+<div class="definition">
+    <strong>La comédie classique</strong>: five acts, often in <em>alexandrins</em> (lines of twelve syllables), one main plot, one place and one day. Its aim is to correct people's faults by making them laugh.
+</div>
+
+<h2>2. The story</h2>
+
+<table>
+    <tr><th>Act</th><th>What happens</th></tr>
+    <tr><td>1</td><td>Madame Pernelle leaves in anger. The family is divided over Tartuffe. Orgon cares only about him</td></tr>
+    <tr><td>2</td><td>Orgon tells Mariane to marry Tartuffe. Dorine protests. Mariane and Valère quarrel, and Dorine brings them back together</td></tr>
+    <tr><td>3</td><td>Tartuffe appears. He tries to seduce Elmire. Damis reports it, but Orgon drives his son out and gives Tartuffe his property</td></tr>
+    <tr><td>4</td><td>Elmire hides Orgon under the table and unmasks Tartuffe. Tartuffe answers that the house is now his</td></tr>
+    <tr><td>5</td><td>Monsieur Loyal comes to throw the family out. Tartuffe brings an officer, but it is Tartuffe who is arrested. The King forgives Orgon, and Valère will marry Mariane</td></tr>
+</table>
+
+<h2>3. The characters</h2>
+
+<p><strong>Tartuffe</strong> is an impostor who loves food, comfort and women. He speaks the language of the Church so well that every attack makes him look more holy.</p>
+
+<p><strong>Orgon</strong> is a well-off citizen who served the King. He is blind, stubborn and proud of his power as a father.</p>
+
+<p><strong>Elmire</strong> is calm, witty and practical. She does not make a scene. She proves the truth.</p>
+
+<p><strong>Dorine</strong> says what others only think. Servants in comedies often do this, but she is unusually bold.</p>
+
+<p><strong>Cléante</strong>, Elmire's brother, is <em>le raisonneur</em>, the voice of balance. Notice that his long speeches convince nobody.</p>
+
+<p><strong>Mariane</strong> and <strong>Valère</strong> are the young lovers. <strong>Damis</strong> is impulsive. <strong>Madame Pernelle</strong> is even blinder than her son.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Hypocrisy</h3>
+
+<p>Tartuffe asks Dorine to cover her chest, and moments later he puts his hand on Elmire's knee. The gap between words and deeds creates both comedy and disgust.</p>
+
+<h3>Blindness and obsession</h3>
+
+<p>Orgon wants to believe. Proof does not help until he hears an insult to himself.</p>
+
+<h3>Family and power</h3>
+
+<p>A father could decide whom his children married and could take away their inheritance. When he loses his reason, everyone is in danger.</p>
+
+<h3>True and false religion</h3>
+
+<p>Cléante admires believers who are modest and kind. Real faith, he says, does not make a show of itself.</p>
+
+<h2>5. Comedy on stage</h2>
+
+<table>
+    <tr><th>Kind of comedy</th><th>Example</th></tr>
+    <tr><td>Words</td><td>Orgon's repeated line about "the poor man" in Act 1</td></tr>
+    <tr><td>Situation</td><td>The husband under the table</td></tr>
+    <tr><td>Character</td><td>Orgon's obsession</td></tr>
+    <tr><td>Gesture</td><td>Tartuffe's hand, Dorine's hidden signs behind Orgon's back</td></tr>
+</table>
+
+<p>The audience always knows more than Orgon. This <strong>dramatic irony</strong> makes us laugh and worry together.</p>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A comedy about religion</strong> and those who use it.</li>
+    <li><strong>A comedy about power</strong>, in the home and in the State.</li>
+    <li><strong>A dark play.</strong> Without the King, evil would have won. Some modern directors make the ending cold or threatening.</li>
+</ul>
+
+<div class="exam-tip">Write about the play as theatre. Mention what the audience sees: who is on stage, who is hidden, who is silent.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Le spectateur rit, mais il s'inquiète</em> = The audience laughs, but it is worried</li>
+    <li><em>Molière s'en prend moins à la foi qu'à ceux qui en abusent</em> = Molière attacks faith less than those who abuse it</li>
+    <li><em>Orgon est victime de son propre aveuglement</em> = Orgon is a victim of his own blindness</li>
+    <li><em>Le comique est au service de la critique</em> = The comedy serves the criticism</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un faux dévot</strong></td><td>person who pretends to be religious</td></tr>
+    <tr><td><strong>l'hypocrisie (f)</strong></td><td>hypocrisy</td></tr>
+    <tr><td><strong>un imposteur</strong></td><td>impostor</td></tr>
+    <tr><td><strong>crédule</strong></td><td>gullible</td></tr>
+    <tr><td><strong>l'aveuglement (m)</strong></td><td>blindness (to the truth)</td></tr>
+    <tr><td><strong>démasquer</strong></td><td>to unmask</td></tr>
+    <tr><td><strong>la servante</strong></td><td>maid</td></tr>
+    <tr><td><strong>le chef de famille</strong></td><td>head of the family</td></tr>
+    <tr><td><strong>un mariage forcé</strong></td><td>forced marriage</td></tr>
+    <tr><td><strong>déshériter</strong></td><td>to disinherit</td></tr>
+    <tr><td><strong>une ruse</strong></td><td>trick</td></tr>
+    <tr><td><strong>le comique de situation</strong></td><td>comedy of situation</td></tr>
+    <tr><td><strong>le comique de répétition</strong></td><td>comedy through repetition</td></tr>
+    <tr><td><strong>un alexandrin</strong></td><td>twelve-syllable line</td></tr>
+    <tr><td><strong>la bienséance</strong></td><td>rules of decency on stage</td></tr>
+    <tr><td><strong>le dénouement</strong></td><td>ending, resolution</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Expliquez l'effet de l'entrée tardive de Tartuffe.</strong></p>
+
+<div class="answer">
+    <p>Molière fait attendre Tartuffe jusqu'au troisième acte, ce qui est très audacieux pour un personnage principal. Pendant deux actes, on ne parle que de lui. Madame Pernelle et Orgon le décrivent comme un saint, alors que Dorine se moque de son appétit et de son teint frais. Le spectateur peut ainsi se faire une opinion avant de le voir. Quand il apparaît enfin, il ordonne à son valet de ranger les objets avec lesquels il se punit, mais seulement parce qu'il a vu Dorine. Sa première phrase est donc déjà un rôle qu'il joue. Cette attente renforce à la fois le comique et la critique.</p>
+</div>
+
+<p><strong>Analysez la scène de la table.</strong></p>
+
+<div class="answer">
+    <p>Dans l'acte IV, Elmire cache son mari sous une table afin qu'il entende Tartuffe. La situation est très comique, car Orgon, le maître de la maison, se trouve dans une position ridicule. Elmire tousse pour l'appeler à l'aide, mais il ne sort pas. Le rire devient alors inquiétant, puisque Tartuffe s'approche d'elle et affirme qu'un péché secret n'est pas un péché. Orgon ne réagit que lorsqu'il entend qu'on se moque de lui. Molière montre ainsi l'égoïsme du mari autant que l'hypocrisie du faux dévot. Cette scène prouve aussi l'intelligence d'Elmire, qui dirige tout.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« Orgon est plus coupable que Tartuffe. » Dans quelle mesure êtes-vous d'accord ? (“Orgon is more to blame than Tartuffe.” How far do you agree?)</li>
+    <li>Analysez la façon dont Molière critique l'hypocrisie religieuse. (Analyse the way in which Molière criticises religious hypocrisy.)</li>
+    <li>Analysez le rôle des femmes dans la pièce. (Analyse the role of women in the play.)</li>
+    <li>Examinez les différentes formes de comique dans Le Tartuffe. (Examine the different forms of comedy in Le Tartuffe.)</li>
+    <li>Dans quelle mesure Dorine est-elle importante dans la pièce ? (How important is Dorine in the play?)</li>
+    <li>Le dénouement de la pièce est-il satisfaisant ? (Is the ending of the play satisfying?)</li>
+    <li>Analysez la façon dont Molière présente la famille et l'autorité du père. (Analyse the way in which Molière presents the family and the father's authority.)</li>
+    <li>Pourquoi Tartuffe réussit-il à tromper Orgon ? (Why does Tartuffe succeed in deceiving Orgon?)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

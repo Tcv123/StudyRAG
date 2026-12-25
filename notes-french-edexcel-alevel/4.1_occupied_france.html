@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.1 — Occupied France</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Occupied France</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>France under German occupation, from the defeat of 1940 to the Liberation of 1944: daily life, collaboration and the persecution of Jews.</p>
+
+<h2>1. Key dates</h2>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>10 May 1940</td><td>Germany attacks in the west</td></tr>
+    <tr><td>14 June 1940</td><td>German troops enter Paris. Millions of civilians are on the roads (<em>l'exode</em>)</td></tr>
+    <tr><td>22 June 1940</td><td>Armistice signed at Rethondes</td></tr>
+    <tr><td>24 October 1940</td><td>Pétain meets Hitler at Montoire</td></tr>
+    <tr><td>11 November 1942</td><td>Germany occupies the southern zone too</td></tr>
+    <tr><td>6 June 1944</td><td>Allied landings in Normandy</td></tr>
+    <tr><td>25 August 1944</td><td>Liberation of Paris</td></tr>
+</table>
+
+<div class="definition">
+    <strong>La ligne de démarcation</strong> split France in two. The north and the Atlantic coast were occupied. The south, <em>la zone libre</em>, was run from Vichy. People needed a pass to cross.
+</div>
+
+<h2>2. Daily life</h2>
+
+<ul>
+    <li><strong>Hunger.</strong> Bread, meat, butter and coal were rationed. Those with money used <em>le marché noir</em>, and those with relatives in the country waited for parcels.</li>
+    <li><strong>Fear.</strong> There was a curfew. Hostages were shot in reply to attacks on German soldiers.</li>
+    <li><strong>Absence.</strong> More than 1.5 million French soldiers were prisoners in Germany.</li>
+    <li><strong>Forced work.</strong> From February 1943 young men could be sent to Germany under the <em>Service du travail obligatoire</em> (STO).</li>
+</ul>
+
+<h2>3. Collaboration</h2>
+
+<table>
+    <tr><th>Type</th><th>Who and why</th></tr>
+    <tr><td>By the State</td><td>Pétain and Laval hoped for a better place in a German Europe</td></tr>
+    <tr><td>By belief</td><td>Fascists such as Robert Brasillach, a writer shot in 1945</td></tr>
+    <tr><td>For money</td><td>Firms and traders who supplied the occupier</td></tr>
+    <tr><td>By informing</td><td>People who sent letters, often unsigned, about neighbours</td></tr>
+    <tr><td>By force of arms</td><td><strong>La Milice</strong>, set up in January 1943 and led by Joseph Darnand, which hunted Resistance members and Jews</td></tr>
+</table>
+
+<h2>4. Anti-Semitism</h2>
+
+<ul>
+    <li><strong>October 1940.</strong> Vichy passes the first <em>Statut des Juifs</em>. It shuts Jews out of public service, teaching and the press. No German order required it.</li>
+    <li><strong>June 1941.</strong> A second law bans them from many more jobs, and a census is ordered.</li>
+    <li><strong>June 1942.</strong> Jews in the occupied zone must wear the yellow star.</li>
+    <li><strong>16 and 17 July 1942.</strong> In the <strong>Vel d'Hiv round-up</strong> French police arrest about 13,000 people, more than 4,000 of them children.</li>
+</ul>
+
+<p>Most of those deported passed through <strong>Drancy</strong>. In all, about <strong>76,000</strong> Jews were deported from France, and only a few thousand returned. About three quarters of the Jews in France survived, many because others hid them. In and around <strong>Le Chambon-sur-Lignon</strong> villagers sheltered thousands of refugees.</p>
+
+<h2>5. After the war</h2>
+
+<p><em>L'épuration</em> punished collaborators. Around 9,000 people were killed without a proper trial, most of them in 1944, and about 20,000 women had their heads shaved in public. Courts carried out some 770 to 800 more death sentences.</p>
+
+<p>For decades leaders said that Vichy had not been the real France. On <strong>16 July 1995 Jacques Chirac</strong> recognised that the French State had helped the occupier. In 1998 Maurice Papon, a former senior official, was found guilty of complicity in crimes against humanity.</p>
+
+<div class="exam-tip">Write <em>les Juifs</em> with a capital for the people, and <em>une famille juive</em> with a small letter for the adjective. The same rule applies to <em>les Allemands</em> and <em>l'armée allemande</em>.</div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>Certes, l'occupant donnait des ordres. Toutefois, le statut d'octobre 1940 montre que Vichy a parfois agi de sa propre initiative. On ne peut donc pas dire que l'État français ait seulement obéi.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>War and defeat</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la défaite</strong></td><td>defeat</td></tr>
+    <tr><td><strong>l'armistice</strong></td><td>armistice</td></tr>
+    <tr><td><strong>l'envahisseur</strong></td><td>invader</td></tr>
+    <tr><td><strong>l'exode</strong></td><td>mass flight of civilians</td></tr>
+    <tr><td><strong>vaincu</strong></td><td>defeated</td></tr>
+    <tr><td><strong>la zone libre</strong></td><td>free zone</td></tr>
+</table>
+
+<h3>Occupation</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'occupant</strong></td><td>occupying power</td></tr>
+    <tr><td><strong>la ligne de démarcation</strong></td><td>demarcation line</td></tr>
+    <tr><td><strong>le couvre-feu</strong></td><td>curfew</td></tr>
+    <tr><td><strong>le laissez-passer</strong></td><td>travel pass</td></tr>
+    <tr><td><strong>le marché noir</strong></td><td>black market</td></tr>
+    <tr><td><strong>le ticket de rationnement</strong></td><td>ration coupon</td></tr>
+</table>
+
+<h3>Collaboration</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>collaborer</strong></td><td>to collaborate</td></tr>
+    <tr><td><strong>un collaborateur</strong></td><td>collaborator</td></tr>
+    <tr><td><strong>dénoncer</strong></td><td>to report, inform on</td></tr>
+    <tr><td><strong>une lettre anonyme</strong></td><td>anonymous letter</td></tr>
+    <tr><td><strong>la Milice</strong></td><td>pro-German armed force of Vichy</td></tr>
+    <tr><td><strong>la propagande</strong></td><td>propaganda</td></tr>
+</table>
+
+<h3>Persecution</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'antisémitisme</strong></td><td>anti-Semitism</td></tr>
+    <tr><td><strong>le statut des Juifs</strong></td><td>laws against Jews</td></tr>
+    <tr><td><strong>l'étoile jaune</strong></td><td>yellow star</td></tr>
+    <tr><td><strong>la rafle</strong></td><td>round-up</td></tr>
+    <tr><td><strong>le camp d'internement</strong></td><td>internment camp</td></tr>
+    <tr><td><strong>déporter</strong></td><td>to deport</td></tr>
+</table>
+
+<h3>Survival</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>se cacher</strong></td><td>to hide</td></tr>
+    <tr><td><strong>un Juste</strong></td><td>person honoured for saving Jews</td></tr>
+    <tr><td><strong>les faux papiers</strong></td><td>false papers</td></tr>
+    <tr><td><strong>la faim</strong></td><td>hunger</td></tr>
+    <tr><td><strong>attentiste</strong></td><td>waiting to see what happens</td></tr>
+    <tr><td><strong>le quotidien</strong></td><td>daily life</td></tr>
+</table>
+
+<h3>After the war</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la Libération</strong></td><td>the Liberation</td></tr>
+    <tr><td><strong>l'épuration</strong></td><td>punishment of collaborators</td></tr>
+    <tr><td><strong>le procès</strong></td><td>trial</td></tr>
+    <tr><td><strong>la honte</strong></td><td>shame</td></tr>
+    <tr><td><strong>le devoir de mémoire</strong></td><td>duty to remember</td></tr>
+    <tr><td><strong>reconnaître</strong></td><td>to recognise, admit</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/34d34f08618c.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>La France a été vaincue en six semaines.</td><td>France was defeated in six weeks.</td></tr>
+    <tr><td>Les Allemands ont occupé le nord du pays.</td><td>The Germans occupied the north of the country.</td></tr>
+    <tr><td>On devait faire la queue pour avoir du pain.</td><td>People had to queue for bread.</td></tr>
+    <tr><td>Beaucoup de familles ont fui vers le sud.</td><td>Many families fled to the south.</td></tr>
+    <tr><td>Certains Français ont collaboré avec l'ennemi.</td><td>Some French people collaborated with the enemy.</td></tr>
+    <tr><td>Les Juifs ont perdu leur emploi et leurs droits.</td><td>Jews lost their jobs and their rights.</td></tr>
+    <tr><td>On les a obligés à porter une étoile jaune.</td><td>They were forced to wear a yellow star.</td></tr>
+    <tr><td>La police française a participé aux rafles.</td><td>The French police took part in the round-ups.</td></tr>
+    <tr><td>Des voisins se dénonçaient.</td><td>Neighbours reported each other.</td></tr>
+    <tr><td>Des familles courageuses ont caché des enfants.</td><td>Brave families hid children.</td></tr>
+    <tr><td>Le marché noir a enrichi certaines personnes.</td><td>The black market made some people rich.</td></tr>
+    <tr><td>La plupart des gens essayaient de survivre.</td><td>Most people were trying to survive.</td></tr>
+    <tr><td>Paris a été libéré en août 1944.</td><td>Paris was liberated in August 1944.</td></tr>
+    <tr><td>Les collaborateurs ont été punis après la guerre.</td><td>Collaborators were punished after the war.</td></tr>
+    <tr><td>Il ne faut pas oublier les victimes.</td><td>We must not forget the victims.</td></tr>
+    <tr><td>Qu'aurions-nous fait à leur place ?</td><td>What would we have done in their place?</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/aae89773fa69.mp3"></audio></p>
+
+<div class="definition">
+    On imagine souvent l'Occupation en noir et blanc : d'un côté les héros, de l'autre les traîtres. La réalité quotidienne était plus grise. Le même homme pouvait vendre des légumes aux soldats allemands le matin et cacher un enfant juif le soir. Une femme qui n'avait jamais désobéi de sa vie se mettait à mentir aux policiers. D'autres, qui se croyaient courageux, ont baissé les yeux. Les historiens ne cherchent ni à excuser ni à condamner toute une génération. Ils veulent comprendre comment des gens ordinaires font des choix quand chaque choix peut coûter la vie.
+</div>
+
+<p><strong>In English:</strong> We often imagine the Occupation in black and white: on one side the heroes, on the other the traitors. Everyday reality was greyer. The same man could sell vegetables to German soldiers in the morning and hide a Jewish child in the evening. A woman who had never disobeyed in her life would start lying to the police. Others, who thought they were brave, looked down. Historians seek neither to excuse nor to condemn a whole generation. They want to understand how ordinary people make choices when each choice can cost a life.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Pourquoi la France a-t-elle perdu si vite en 1940 ?</h3>
+
+<p><em>Why did France lose so quickly in 1940?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/4624cc5f7f1a.mp3"></audio></p>
+
+<div class="answer">
+    <p>Les généraux français attendaient une guerre comme celle de 1914. Ils comptaient sur la ligne Maginot, mais les chars allemands sont passés par les Ardennes. En six semaines, l'armée a été battue et des millions de civils ont fui. Beaucoup de Français ont donc accueilli l'armistice avec soulagement, même s'ils ont vite compris son prix.</p>
+</div>
+
+<h3>Pourquoi certains Français ont-ils collaboré ?</h3>
+
+<p><em>Why did some French people collaborate?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/94eab491657e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Il y avait plusieurs raisons. Le gouvernement de Pétain espérait obtenir une bonne place dans l'Europe de Hitler. Certains partageaient les idées des nazis, d'autres voulaient gagner de l'argent ou régler un conflit avec un voisin. Il ne faut pas oublier la peur. À mon avis, on doit distinguer ceux qui ont choisi et ceux qui ont subi.</p>
+</div>
+
+<h3>Quel a été le rôle de la France dans la déportation des Juifs ?</h3>
+
+<p><em>What part did France play in the deportation of the Jews?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/388261a6fb2f.mp3"></audio></p>
+
+<div class="answer">
+    <p>Son rôle a été grave. Dès octobre 1940, Vichy a exclu les Juifs de nombreux métiers. En juillet 1942, c'est la police française qui a arrêté environ treize mille personnes à Paris. Environ soixante-seize mille Juifs ont été déportés de France. Il est vrai aussi que des milliers de Français ont risqué leur vie pour en sauver d'autres.</p>
+</div>
+
+<h3>L'épuration a-t-elle été juste ?</h3>
+
+<p><em>Was the punishment of collaborators fair?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/4cde6475cd02.mp3"></audio></p>
+
+<div class="answer">
+    <p>Pas toujours. Certains collaborateurs importants ont été jugés, ce qui était nécessaire. Mais des milliers de personnes ont été tuées sans procès, et environ vingt mille femmes ont été tondues en public. On a surtout puni les plus visibles, alors que certains hauts fonctionnaires ont continué leur carrière. Maurice Papon n'a été condamné qu'en 1998.</p>
+</div>
+
+</div>
+</body>
+</html>

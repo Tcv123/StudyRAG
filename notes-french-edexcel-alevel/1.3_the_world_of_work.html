@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.3 — The World of Work</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 The World of Work</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Working life in France: what people think about work, the right to strike, and equality between women and men.</p>
+
+<h2>1. Working life in numbers</h2>
+
+<table>
+    <tr><th>Fact</th><th>Detail</th></tr>
+    <tr><td>Legal working week</td><td>35 hours (the Aubry laws, 1998 and 2000). Overtime is paid beyond that</td></tr>
+    <tr><td>Real average, full-time</td><td>about 39 hours</td></tr>
+    <tr><td>Paid holiday</td><td>5 weeks since 1982</td></tr>
+    <tr><td>Minimum wage</td><td><em>le SMIC</em>, raised with prices</td></tr>
+    <tr><td>Unemployment</td><td>around 7 to 8% of the workforce, and more than twice as high among people under 25</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Un CDI</strong> is a contract with no end date. <strong>Un CDD</strong> ends on a set date. A CDI makes it far easier to rent a flat or borrow money, so many young people feel stuck without one.
+</div>
+
+<h2>2. Attitudes to work</h2>
+
+<p>The French are often said to work little. In fact full-time staff work much the same hours as their neighbours, and they produce a lot in each hour. What is different is that people defend their free time and rights strongly.</p>
+
+<p>Since the pandemic attitudes have moved.</p>
+
+<ul>
+    <li><strong>Le télétravail</strong> is now normal for many office workers, but impossible for nurses, builders or shop staff.</li>
+    <li><strong>Le sens.</strong> More people leave well-paid jobs for work that feels useful.</li>
+    <li><strong>Le droit à la déconnexion</strong> (2017): larger companies must agree rules on emails outside working hours.</li>
+    <li><strong>L'ubérisation.</strong> Drivers and riders for apps have little protection if they are ill or hurt.</li>
+</ul>
+
+<h2>3. The right to strike</h2>
+
+<p>Strikes were legalised in <strong>1864</strong>. The right has been in the Constitution since <strong>1946</strong>. Strikers are not paid.</p>
+
+<table>
+    <tr><th>When</th><th>Why</th><th>Result</th></tr>
+    <tr><td>1936</td><td>Workers occupy factories after the left wins</td><td>Two weeks of paid holiday, 40-hour week</td></tr>
+    <tr><td>1995</td><td>Plan to reform pensions</td><td>Largely withdrawn after three weeks</td></tr>
+    <tr><td>2023</td><td>Retirement age raised from 62 to 64</td><td>Law passed without a vote (article 49.3), then suspended until 2028</td></tr>
+</table>
+
+<p>Only about one employee in ten belongs to a union, yet unions such as the <strong>CGT</strong> and the <strong>CFDT</strong> can bring huge crowds into the street. A law of 2007 obliges transport workers to give notice, so that passengers can plan.</p>
+
+<p><strong>For:</strong> it balances the power of employers and has won lasting rights. <strong>Against:</strong> it hurts passengers, small firms and the strikers' own pay.</p>
+
+<h2>4. Equality between women and men</h2>
+
+<ul>
+    <li>Until <strong>1965</strong> a married woman needed her husband's permission to work or open a bank account.</li>
+    <li>Over a year, women earn about <strong>22% less</strong> than men. For the same hours, the gap is about <strong>14%</strong>.</li>
+    <li>Reasons: part-time work, lower-paid sectors, fewer women in top jobs (<em>le plafond de verre</em>).</li>
+</ul>
+
+<p><strong>What has been done?</strong></p>
+
+<table>
+    <tr><th>Date</th><th>Measure</th></tr>
+    <tr><td>2011</td><td>At least 40% of each sex on the boards of large companies</td></tr>
+    <tr><td>2019</td><td>Firms with 50 or more staff publish an equality score out of 100</td></tr>
+    <tr><td>July 2021</td><td>Leave for fathers and second parents doubled to 28 days</td></tr>
+</table>
+
+<div class="exam-tip"><em>Travailler</em> never takes <em>être</em>, and <em>un travail</em> is not the same as <em>une œuvre</em>. For "a job" use <strong>un emploi</strong> or <strong>un travail</strong>, and <strong>un métier</strong> for a trade or profession.</div>
+
+<h2>5. Building an argument</h2>
+
+<p><em>On accuse souvent les Français d'être paresseux. Les chiffres disent le contraire. Ce qu'ils refusent, ce n'est pas le travail, mais l'idée qu'il devrait occuper toute la vie.</em></p>
+
+<h2>6. Key words</h2>
+
+<h3>At work</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le salarié</strong></td><td>employee</td></tr>
+    <tr><td><strong>l'employeur</strong></td><td>employer</td></tr>
+    <tr><td><strong>le cadre</strong></td><td>manager, executive</td></tr>
+    <tr><td><strong>l'ouvrier</strong></td><td>manual worker</td></tr>
+    <tr><td><strong>le fonctionnaire</strong></td><td>civil servant, public employee</td></tr>
+    <tr><td><strong>l'entreprise</strong></td><td>company</td></tr>
+</table>
+
+<h3>Contracts and pay</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le CDI</strong></td><td>permanent contract</td></tr>
+    <tr><td><strong>le CDD</strong></td><td>fixed-term contract</td></tr>
+    <tr><td><strong>l'intérim</strong></td><td>temporary agency work</td></tr>
+    <tr><td><strong>le SMIC</strong></td><td>minimum wage</td></tr>
+    <tr><td><strong>les heures supplémentaires</strong></td><td>overtime</td></tr>
+    <tr><td><strong>la fiche de paie</strong></td><td>payslip</td></tr>
+</table>
+
+<h3>Out of work</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le chômage</strong></td><td>unemployment</td></tr>
+    <tr><td><strong>le taux de chômage</strong></td><td>unemployment rate</td></tr>
+    <tr><td><strong>être licencié</strong></td><td>to be made redundant, dismissed</td></tr>
+    <tr><td><strong>postuler à un emploi</strong></td><td>to apply for a job</td></tr>
+    <tr><td><strong>l'entretien d'embauche</strong></td><td>job interview</td></tr>
+    <tr><td><strong>la reconversion</strong></td><td>change of career</td></tr>
+</table>
+
+<h3>Life and work</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'équilibre</strong></td><td>balance</td></tr>
+    <tr><td><strong>le congé parental</strong></td><td>parental leave</td></tr>
+    <tr><td><strong>les congés payés</strong></td><td>paid holidays</td></tr>
+    <tr><td><strong>le télétravail</strong></td><td>working from home</td></tr>
+    <tr><td><strong>l'épuisement professionnel</strong></td><td>burn-out</td></tr>
+    <tr><td><strong>la retraite</strong></td><td>retirement; pension</td></tr>
+</table>
+
+<h3>Equality</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'écart salarial</strong></td><td>pay gap</td></tr>
+    <tr><td><strong>la parité</strong></td><td>equal numbers of men and women</td></tr>
+    <tr><td><strong>le plafond de verre</strong></td><td>glass ceiling</td></tr>
+    <tr><td><strong>le temps partiel</strong></td><td>part-time work</td></tr>
+    <tr><td><strong>le harcèlement sexuel</strong></td><td>sexual harassment</td></tr>
+    <tr><td><strong>la discrimination à l'embauche</strong></td><td>discrimination in hiring</td></tr>
+</table>
+
+<h3>Opinions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>gagner sa vie</strong></td><td>to earn a living</td></tr>
+    <tr><td><strong>précaire</strong></td><td>insecure</td></tr>
+    <tr><td><strong>s'investir</strong></td><td>to put a lot of effort in</td></tr>
+    <tr><td><strong>le sens</strong></td><td>meaning</td></tr>
+    <tr><td><strong>pénible</strong></td><td>hard, tiring</td></tr>
+    <tr><td><strong>épanouissant</strong></td><td>fulfilling</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/678e51393f62.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Il cherche un emploi stable.</td><td>He is looking for a permanent job.</td></tr>
+    <tr><td>Le chômage touche beaucoup de jeunes.</td><td>Unemployment affects many young people.</td></tr>
+    <tr><td>Les femmes gagnent moins que les hommes.</td><td>Women earn less than men.</td></tr>
+    <tr><td>Je travaille à temps partiel.</td><td>I work part-time.</td></tr>
+    <tr><td>Elle a été licenciée le mois dernier.</td><td>She was made redundant last month.</td></tr>
+    <tr><td>Les salariés ont le droit de faire grève.</td><td>Employees have the right to strike.</td></tr>
+    <tr><td>Nous avons cinq semaines de congés.</td><td>We have five weeks of holiday.</td></tr>
+    <tr><td>Il gagne le SMIC.</td><td>He earns the minimum wage.</td></tr>
+    <tr><td>Le télétravail fait gagner du temps.</td><td>Working from home saves time.</td></tr>
+    <tr><td>Les pères peuvent prendre quatre semaines de congé.</td><td>Fathers can take four weeks of leave.</td></tr>
+    <tr><td>Elle a quitté son emploi pour créer sa propre entreprise.</td><td>She gave up her job to start her own business.</td></tr>
+    <tr><td>Beaucoup de jeunes ont des contrats précaires.</td><td>Many young people have insecure contracts.</td></tr>
+    <tr><td>Le travail ne devrait pas envahir toute la vie.</td><td>Work should not take over your whole life.</td></tr>
+    <tr><td>Les entreprises doivent traiter les hommes et les femmes de la même façon.</td><td>Companies must treat men and women equally.</td></tr>
+    <tr><td>Il est injuste qu'elles soient moins payées.</td><td>It is unfair that they are paid less.</td></tr>
+    <tr><td>Sans expérience, il est difficile d'être embauché.</td><td>Without experience, it is hard to be hired.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/6007fa3f9e92.mp3"></audio></p>
+
+<div class="definition">
+    Le travail occupe une place particulière dans la société française. On se définit volontiers par son métier, mais on défend aussi avec énergie son temps libre. Les générations précédentes rêvaient d'entrer dans une entreprise et d'y rester jusqu'à la retraite. Les jeunes d'aujourd'hui changent plus facilement d'emploi, soit parce qu'ils cherchent un travail qui ait du sens, soit parce qu'on ne leur propose que des contrats courts. Certains patrons leur reprochent de manquer d'ambition. Ils répondent qu'ils ont vu leurs parents s'épuiser et qu'ils ne veulent pas faire la même erreur.
+</div>
+
+<p><strong>In English:</strong> Work has a special place in French society. People readily define themselves by their job, but they also vigorously defend their free time. Previous generations dreamed of joining a company and staying there until retirement. Today's young people change jobs more easily, either because they are looking for work that has meaning, or because they are only offered short contracts. Some bosses criticise them for lacking ambition. They answer that they have seen their parents wear themselves out and that they do not want to make the same mistake.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Les Français travaillent-ils assez ?</h3>
+
+<p><em>Do the French work enough?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/7b961fcf96a3.mp3"></audio></p>
+
+<div class="answer">
+    <p>C'est un cliché de dire qu'ils travaillent peu. La semaine légale est de trente-cinq heures, mais les salariés à temps plein en font environ trente-neuf et ils sont productifs. Le vrai problème est que beaucoup de jeunes et de seniors n'ont pas d'emploi. Il vaudrait mieux les aider à travailler que de critiquer les autres.</p>
+</div>
+
+<h3>Quel est le plus grand obstacle à l'égalité entre hommes et femmes au travail ?</h3>
+
+<p><em>What is the greatest obstacle to equality between men and women at work?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/2d87eeb84f55.mp3"></audio></p>
+
+<div class="answer">
+    <p>Je dirais que c'est l'arrivée des enfants. En France, trois emplois à temps partiel sur quatre sont occupés par des femmes, souvent pour des raisons familiales. Leur carrière avance donc moins vite. Le congé de paternité de vingt-huit jours est un progrès, mais il faudrait que les tâches soient mieux partagées à la maison.</p>
+</div>
+
+<h3>Le télétravail est-il une bonne chose ?</h3>
+
+<p><em>Is working from home a good thing?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/e3022f370bbf.mp3"></audio></p>
+
+<div class="answer">
+    <p>En général, oui. On évite les transports et on organise mieux sa journée. Beaucoup de Français y sont très attachés depuis 2020. Cependant, certains se sentent isolés ou travaillent trop. En outre, cela crée une inégalité avec les ouvriers et les soignants. Deux jours par semaine me semblent un bon compromis.</p>
+</div>
+
+<h3>Est-il difficile pour les jeunes Français de trouver un emploi ?</h3>
+
+<p><em>Is it hard for young French people to find a job?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/0a48e4479bfe.mp3"></audio></p>
+
+<div class="answer">
+    <p>Pour certains, oui. Le chômage des jeunes est plus de deux fois plus élevé que la moyenne nationale. Ceux qui n'ont pas de diplôme ou qui habitent en banlieue ont encore plus de mal. En revanche, l'apprentissage donne de bons résultats. Il faudrait donc encourager les entreprises à former davantage de jeunes.</p>
+</div>
+
+</div>
+</body>
+</html>

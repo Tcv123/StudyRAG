@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA T.2 — No et moi</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.2 No et moi</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Delphine de Vigan's novel <em>No et moi</em> (2007): its story, characters, themes and style, with ideas and language for your essay.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Delphine de Vigan was born in 1966. <em>No et moi</em> was her first big success. It won the <em>Prix des libraires</em> in 2008 and became a film by Zabou Breitman in 2010.</p>
+
+<p>The novel came out when homelessness was in the news. In the winter of 2006 the group <em>Les Enfants de Don Quichotte</em> put up rows of red tents along the Canal Saint-Martin in Paris so that nobody could look away. In 2007 a law, known as <em>la loi DALO</em>, gave people a legal right to housing. The number of homeless people has kept growing since then.</p>
+
+<h2>2. The story</h2>
+
+<ol>
+    <li><strong>The talk.</strong> Lou, 13 and very gifted, tells Monsieur Marin that she will give a talk on homeless people. She meets No, 18, at the Gare d'Austerlitz, and they talk in cafés.</li>
+    <li><strong>The search.</strong> After the talk No disappears. Lou looks for her and finds her again.</li>
+    <li><strong>The family.</strong> Lou persuades her parents to take No in. Her mother, who has been depressed since the death of baby Thaïs, slowly comes back to life.</li>
+    <li><strong>The job.</strong> No works as a hotel cleaner. She is exploited, begins to drink, and Lou's father asks her to leave.</li>
+    <li><strong>The flat.</strong> Lou and Lucas hide her in his flat, but she is sinking.</li>
+    <li><strong>The station.</strong> No and Lou plan to go to Ireland, where No hopes to find Loïc. At Saint-Lazare No goes to buy the tickets and never comes back.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<p><strong>Lou Bertignac</strong> has skipped two years. She collects words, runs experiments and asks questions that adults avoid. She can explain the universe but can't tie her laces properly.</p>
+
+<p><strong>No (Nolwenn)</strong> is proud, funny, angry and hurt. Her mother became pregnant after a rape at 15 and never accepted her. She has been in care and then on the street. She keeps asking Lou if they are "together", because everybody has left her.</p>
+
+<p><strong>Lucas</strong>, 17, is behind at school and admired by all. His parents have left him alone in a big flat. He calls Lou <em>Pépite</em> and never laughs at her.</p>
+
+<p><strong>Lou's parents.</strong> The father hides his pain and tries to hold the family together. The mother is absent even when she is in the room.</p>
+
+<p><strong>Monsieur Marin</strong> frightens his class, but he respects Lou. At the end he tells her not to give up.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Homelessness and indifference</h3>
+
+<p>Vigan gives facts through Lou's research: queues, violence, cold and the daily search for a place to sleep. She also shows the vicious circle: without an address it is hard to get a job, and without a job it is hard to get an address.</p>
+
+<div class="definition">
+    <strong>Un cercle vicieux</strong>: a situation in which each problem makes the next one worse.
+</div>
+
+<h3>Family</h3>
+
+<p>There are three broken families here. No's mother does not open the door to her. Lucas's parents send money, not love. Lou's parents are trapped by grief. For a while the three young people make a family of their own.</p>
+
+<h3>Loneliness and friendship</h3>
+
+<p>Lou, No and Lucas are all outsiders. Lou thinks of <em>Le Petit Prince</em>, in which to tame somebody means to create a bond. A bond brings joy, but also responsibility and pain.</p>
+
+<h3>Growing up</h3>
+
+<p>Lou begins as a child who believes that every problem has an answer. She ends with a loss that she can't repair, and a first love.</p>
+
+<h2>5. Style and structure</h2>
+
+<ul>
+    <li><strong>A first-person narrator</strong> who mostly uses the present tense. We feel that things are happening now.</li>
+    <li><strong>No speech marks.</strong> What people say flows into Lou's thoughts.</li>
+    <li><strong>Lists, theories and experiments</strong> show a mind that looks for order.</li>
+    <li><strong>Everyday spoken French</strong>, especially in No's words, next to Lou's precise vocabulary.</li>
+    <li><strong>Gaps.</strong> Lou sometimes sees things that she does not fully understand, but the reader does.</li>
+</ul>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A story of failure.</strong> No is not saved, and society has not changed.</li>
+    <li><strong>A story of partial success.</strong> The mother recovers, Lou gains friends and No has known what a home is.</li>
+    <li><strong>A question about helping.</strong> Does Lou help No for No's sake, or to heal her own family?</li>
+</ul>
+
+<div class="exam-tip">Never write that No "becomes homeless because she drinks". The novel shows the opposite: rejection comes first, and alcohol follows.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Le regard naïf de la narratrice met en lumière…</em> = The narrator's innocent eye highlights…</li>
+    <li><em>No est prise dans un cercle vicieux</em> = No is caught in a vicious circle</li>
+    <li><em>Vigan refuse une fin trop heureuse</em> = Vigan refuses an ending that is too happy</li>
+    <li><em>C'est en voulant sauver No que Lou grandit</em> = It is by trying to save No that Lou grows up</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>sans-abri (m/f)</strong></td><td>homeless person</td></tr>
+    <tr><td><strong>un foyer</strong></td><td>shelter; home</td></tr>
+    <tr><td><strong>la rue</strong></td><td>the street</td></tr>
+    <tr><td><strong>surdoué</strong></td><td>gifted</td></tr>
+    <tr><td><strong>la solitude</strong></td><td>loneliness</td></tr>
+    <tr><td><strong>le deuil</strong></td><td>mourning</td></tr>
+    <tr><td><strong>la dépression</strong></td><td>depression</td></tr>
+    <tr><td><strong>l'exclusion (f)</strong></td><td>exclusion</td></tr>
+    <tr><td><strong>apprivoiser</strong></td><td>to tame, win the trust of</td></tr>
+    <tr><td><strong>une amitié improbable</strong></td><td>unlikely friendship</td></tr>
+    <tr><td><strong>s'en sortir</strong></td><td>to pull through, cope</td></tr>
+    <tr><td><strong>abandonner</strong></td><td>to abandon</td></tr>
+    <tr><td><strong>le regard des autres</strong></td><td>the way others see you</td></tr>
+    <tr><td><strong>la narratrice</strong></td><td>(female) narrator</td></tr>
+    <tr><td><strong>grandir</strong></td><td>to grow up</td></tr>
+    <tr><td><strong>l'impuissance (f)</strong></td><td>powerlessness</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Montrez comment No transforme la famille de Lou.</strong></p>
+
+<div class="answer">
+    <p>L'arrivée de No réveille une famille endormie par le chagrin. Depuis la mort de Thaïs, la mère de Lou ne parlait presque plus et ne sortait plus. Or, elle s'intéresse peu à peu à cette jeune fille plus perdue qu'elle : elle lui prête des vêtements, elle lui pose des questions, elle lui raconte même des choses qu'elle n'a jamais dites à Lou. Celle-ci en est à la fois heureuse et jalouse. L'ironie est frappante, car c'est une fille sans foyer qui rend la vie à un foyer. L'auteure suggère ainsi que donner peut aussi guérir.</p>
+</div>
+
+<p><strong>Expliquez pourquoi Lou veut aider No.</strong></p>
+
+<div class="answer">
+    <p>Lou veut aider No pour plusieurs raisons. D'abord, elle refuse l'injustice : elle ne comprend pas qu'une société capable d'envoyer des fusées dans l'espace laisse des gens mourir dans la rue. Ensuite, elle reconnaît en No une solitude proche de la sienne, car elle se sent différente dans sa classe et invisible chez elle. Enfin, elle n'a pas pu sauver sa petite sœur ni consoler sa mère. En sauvant No, elle espère peut-être réparer sa propre famille. Son projet est donc généreux, mais il repose aussi sur un besoin personnel.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« On ne peut pas changer le monde, mais on peut changer une vie. » Dans quelle mesure No et moi confirme-t-il cette idée ? (“You can't change the world, but you can change a life.” How far does No et moi support this idea?)</li>
+    <li>Analysez l'évolution du personnage de Lou. (Analyse how the character of Lou develops.)</li>
+    <li>Analysez la façon dont Delphine de Vigan présente les sans-abri. (Analyse the way in which Delphine de Vigan presents homeless people.)</li>
+    <li>Examinez le thème de la famille dans le roman. (Examine the theme of family in the novel.)</li>
+    <li>Dans quelle mesure Lucas est-il un personnage important ? (How important is Lucas as a character?)</li>
+    <li>Analysez l'importance de la solitude dans le roman. (Analyse the importance of loneliness in the novel.)</li>
+    <li>« No est une victime, rien de plus. » Êtes-vous d'accord ? (“No is a victim, nothing more.” Do you agree?)</li>
+    <li>Comment l'auteure utilise-t-elle le point de vue de Lou pour toucher le lecteur ? (How does the author use Lou's point of view to move the reader?)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

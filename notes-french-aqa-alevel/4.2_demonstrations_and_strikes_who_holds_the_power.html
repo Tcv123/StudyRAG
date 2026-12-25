@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.2 — Demonstrations and Strikes: Who Holds the Power?</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 Demonstrations and Strikes: Who Holds the Power?</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How people in the French-speaking world protest, what power trade unions have, and whether strikes and marches work.</p>
+
+<h2>1. Why France protests</h2>
+
+<p>Protest is part of the national story: the Revolution of 1789, the Popular Front of 1936 and May 1968. The right to strike has been in the Constitution since 1946.</p>
+
+<div class="definition">
+    <strong>Une grève</strong> is stopping work to put pressure on an employer or the State. Strikers are not paid. <strong>Une manifestation</strong> is a march or gathering in the street, and must be declared to the authorities.
+</div>
+
+<h2>2. The unions</h2>
+
+<table>
+    <tr><th>Union</th><th>Position</th></tr>
+    <tr><td><strong>CGT</strong> (1895)</td><td>to the left, often ready to strike</td></tr>
+    <tr><td><strong>CFDT</strong></td><td>prefers negotiation, the largest in workplace elections</td></tr>
+    <tr><td><strong>FO</strong></td><td>independent of parties</td></tr>
+</table>
+
+<p>Only about <strong>one employee in ten</strong> belongs to a union, one of the lowest rates in Europe. But unions negotiate for everybody, not only for members, and can fill the streets when they stay united.</p>
+
+<h2>3. Four movements to know</h2>
+
+<table>
+    <tr><th>Date</th><th>What happened</th><th>Result</th></tr>
+    <tr><td><strong>1936</strong></td><td>Two million workers occupied factories after the left won the election</td><td>Pay rises, two weeks of paid holiday, the 40-hour week</td></tr>
+    <tr><td><strong>May 1968</strong></td><td>Students, then millions of workers, stopped the country</td><td>The Grenelle agreements raised the minimum wage sharply</td></tr>
+    <tr><td><strong>2018 to 2019</strong></td><td><em>Les gilets jaunes</em> blocked roundabouts over a fuel tax</td><td>The tax was dropped, and 10 billion euros promised</td></tr>
+    <tr><td><strong>2023</strong></td><td>Fourteen days of action against retirement at 64. More than 1.2 million marched on 7 March, according to the Interior Ministry</td><td>Passed without a vote through article 49.3, then suspended until 2028</td></tr>
+</table>
+
+<p><strong>L'article 49.3</strong> lets a government pass a bill without a vote in the National Assembly, unless the Assembly votes to bring the government down. Many people see its use as undemocratic.</p>
+
+<p><strong>Automne 2026.</strong> Pupils blocked hundreds of <em>lycées</em> to demand better conditions.</p>
+
+<h2>4. Do they work?</h2>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>1936, 1968 and 2018 brought real gains</td><td>In 2010 and 2023 pension reforms were passed all the same</td></tr>
+    <tr><td>They show the strength of feeling between elections</td><td>Strikes cost workers, companies and travellers money</td></tr>
+    <tr><td>They can weaken a law later, as in 2025</td><td>Violence turns opinion against the movement</td></tr>
+</table>
+
+<p>What makes the difference? How long it lasts, how united the unions are, what the public thinks, and whether the government has a majority.</p>
+
+<h2>5. Attitudes and tension</h2>
+
+<p>Most French people defend the right to strike but complain about cancelled trains. A law of 2007 makes transport staff give notice, so that a reduced service can be planned. The police are praised by some for keeping order and criticised by others, especially over the <em>gilets jaunes</em> who lost an eye to rubber bullets.</p>
+
+<h2>6. Elsewhere in the French-speaking world</h2>
+
+<p><strong>Belgium</strong> has many more union members than France, about half of all employees, and holds national strikes. In <strong>Quebec</strong>, the student strike of 2012, <em>le printemps érable</em>, stopped a rise in fees. In <strong>Guadeloupe</strong> in 2009, a 44-day strike against high prices won pay rises for low earners.</p>
+
+<div class="exam-tip">Two verbs to keep apart: <em>manifester</em> (to protest in the street) and <em>faire grève</em> (to stop work). You can do one without the other.</div>
+
+<h2>7. Building an argument</h2>
+
+<p><em>Il est vrai que la grève gêne les usagers. Néanmoins, c'est souvent le seul moyen d'être entendu. L'exemple de 2023 montre que ses effets peuvent être tardifs, mais réels.</em></p>
+
+<h2>8. Key words</h2>
+
+<h3>Strikes</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la grève</strong></td><td>strike</td></tr>
+    <tr><td><strong>faire grève</strong></td><td>to go on strike</td></tr>
+    <tr><td><strong>le gréviste</strong></td><td>striker</td></tr>
+    <tr><td><strong>le préavis de grève</strong></td><td>notice of a strike</td></tr>
+    <tr><td><strong>la grève générale</strong></td><td>general strike</td></tr>
+    <tr><td><strong>le mouvement social</strong></td><td>industrial action, protest movement</td></tr>
+</table>
+
+<h3>Unions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le syndicat</strong></td><td>trade union</td></tr>
+    <tr><td><strong>syndiqué</strong></td><td>belonging to a union</td></tr>
+    <tr><td><strong>la négociation</strong></td><td>negotiation</td></tr>
+    <tr><td><strong>la revendication</strong></td><td>demand</td></tr>
+    <tr><td><strong>le salarié</strong></td><td>employee</td></tr>
+    <tr><td><strong>le patronat</strong></td><td>employers</td></tr>
+</table>
+
+<h3>Protest</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la manifestation</strong></td><td>demonstration</td></tr>
+    <tr><td><strong>le cortège</strong></td><td>march, procession</td></tr>
+    <tr><td><strong>le blocage</strong></td><td>blockade</td></tr>
+    <tr><td><strong>la banderole</strong></td><td>banner</td></tr>
+    <tr><td><strong>le slogan</strong></td><td>slogan</td></tr>
+    <tr><td><strong>le gilet jaune</strong></td><td>yellow vest protester</td></tr>
+</table>
+
+<h3>Trouble</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la perturbation</strong></td><td>disruption</td></tr>
+    <tr><td><strong>le casseur</strong></td><td>rioter</td></tr>
+    <tr><td><strong>les forces de l'ordre</strong></td><td>police</td></tr>
+    <tr><td><strong>la tension</strong></td><td>tension</td></tr>
+    <tr><td><strong>l'émeute</strong></td><td>riot</td></tr>
+    <tr><td><strong>dégénérer</strong></td><td>to turn violent</td></tr>
+</table>
+
+<h3>What people want</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la hausse des salaires</strong></td><td>pay rise</td></tr>
+    <tr><td><strong>le pouvoir d'achat</strong></td><td>purchasing power</td></tr>
+    <tr><td><strong>la réforme des retraites</strong></td><td>pension reform</td></tr>
+    <tr><td><strong>les conditions de travail</strong></td><td>working conditions</td></tr>
+    <tr><td><strong>les acquis sociaux</strong></td><td>social benefits won in the past</td></tr>
+    <tr><td><strong>revendiquer</strong></td><td>to demand</td></tr>
+</table>
+
+<h3>Results</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>céder</strong></td><td>to give way</td></tr>
+    <tr><td><strong>retirer un projet de loi</strong></td><td>to withdraw a bill</td></tr>
+    <tr><td><strong>obtenir gain de cause</strong></td><td>to win your case</td></tr>
+    <tr><td><strong>le rapport de force</strong></td><td>balance of power</td></tr>
+    <tr><td><strong>le service minimum</strong></td><td>minimum service</td></tr>
+    <tr><td><strong>mener à</strong></td><td>to lead to</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/5435b0ae16a4.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Les professeurs sont en grève aujourd'hui.</td><td>The teachers are on strike today.</td></tr>
+    <tr><td>Des milliers de personnes ont manifesté à Paris.</td><td>Thousands of people demonstrated in Paris.</td></tr>
+    <tr><td>Les syndicats demandent une hausse des salaires.</td><td>The unions are asking for a pay rise.</td></tr>
+    <tr><td>Le gouvernement refuse de négocier.</td><td>The government refuses to negotiate.</td></tr>
+    <tr><td>Le droit de grève est inscrit dans la Constitution.</td><td>The right to strike is in the Constitution.</td></tr>
+    <tr><td>Des trains ont été annulés à cause de la grève.</td><td>Trains were cancelled because of the strike.</td></tr>
+    <tr><td>Ils ont obtenu gain de cause.</td><td>They have won their case.</td></tr>
+    <tr><td>Les grévistes perdent leur salaire.</td><td>Strikers lose their wages.</td></tr>
+    <tr><td>Peu de salariés sont syndiqués.</td><td>Few employees belong to a union.</td></tr>
+    <tr><td>Le cortège s'est déroulé dans le calme.</td><td>The march took place peacefully.</td></tr>
+    <tr><td>Le gouvernement a retiré son projet de loi.</td><td>The government withdrew its bill.</td></tr>
+    <tr><td>Sans grèves, nous n'aurions pas de congés payés.</td><td>Without strikes, we would not have paid holidays.</td></tr>
+    <tr><td>Ce sont les voyageurs qui souffrent le plus.</td><td>It is the travellers who suffer the most.</td></tr>
+    <tr><td>Quoi qu'il arrive, ils ne céderont pas.</td><td>Whatever happens, they will not give way.</td></tr>
+    <tr><td>Les gens sont en colère parce que les prix augmentent.</td><td>People are angry because prices are rising.</td></tr>
+    <tr><td>La violence nuit à la cause qu'elle prétend défendre.</td><td>Violence harms the cause that it claims to defend.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/c3297ac68dc4.mp3"></audio></p>
+
+<div class="definition">
+    Les Français ont la réputation de faire grève pour un oui ou pour un non. La réalité est plus complexe. Peu de salariés sont syndiqués, et la plupart n'ont jamais participé à une grève. En revanche, quand un gouvernement touche à la retraite ou à l'école, des millions de personnes peuvent descendre dans la rue. C'est une tradition qui remonte à la Révolution et dont beaucoup sont fiers. Certes, les usagers des transports en souffrent, et des violences éclatent parfois. Mais sans ces luttes, ni les congés payés ni la semaine de trente-cinq heures n'auraient vu le jour.
+</div>
+
+<p><strong>In English:</strong> The French have a reputation for going on strike at the drop of a hat. The reality is more complex. Few employees belong to a union, and most have never taken part in a strike. On the other hand, when a government touches pensions or schools, millions of people may take to the streets. It is a tradition that goes back to the Revolution and of which many are proud. Admittedly, people who use public transport suffer from it, and violence sometimes breaks out. But without these struggles, neither paid holidays nor the thirty-five-hour week would have come into being.</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>La grève est-elle un moyen efficace de protester ?</h3>
+
+<p><em>Is striking an effective way to protest?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/235ae8944938.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, à condition qu'elle dure et qu'elle soit soutenue par l'opinion. En 1936, les grévistes ont obtenu les congés payés, et en 1995, le gouvernement a reculé. Cependant, elle coûte cher aux salariés et gêne les usagers. C'est pourquoi elle devrait rester un dernier recours, après la négociation.</p>
+</div>
+
+<h3>Les syndicats ont-ils encore du pouvoir en France ?</h3>
+
+<p><em>Do unions still have power in France?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/d53c95426895.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ils ont peu de membres, puisque seul un salarié sur dix est syndiqué. Pourtant, ils peuvent encore réunir des foules, comme en 2023. Leur influence dépend de leur unité. Les gilets jaunes ont montré qu'un mouvement peut naître sans eux. Je dirais donc que leur pouvoir a diminué, sans disparaître.</p>
+</div>
+
+<h3>Que pensez-vous de la violence pendant les manifestations ?</h3>
+
+<p><em>What do you think of violence during demonstrations?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/0c1797746ae5.mp3"></audio></p>
+
+<div class="answer">
+    <p>Je la condamne, car elle met des gens en danger et donne une mauvaise image du mouvement. Pendant les manifestations des gilets jaunes, on parlait plus des vitrines cassées que des salaires. Certains répondent que le gouvernement ne réagit qu'à la violence. C'est peut-être vrai à court terme, mais cela affaiblit la démocratie.</p>
+</div>
+
+<h3>Faut-il limiter le droit de grève dans les services publics ?</h3>
+
+<p><em>Should the right to strike be limited in public services?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/215042a5d509.mp3"></audio></p>
+
+<div class="answer">
+    <p>C'est une question délicate. Dans les hôpitaux, il est normal qu'un service minimum soit assuré, parce que des vies sont en jeu. Dans les transports, les grévistes doivent déjà prévenir à l'avance. Aller plus loin serait dangereux, à mon avis, car le droit de grève est inscrit dans la Constitution et protège les salariés.</p>
+</div>
+
+</div>
+</body>
+</html>

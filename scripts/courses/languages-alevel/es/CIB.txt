@@ -1,0 +1,159 @@
+# Cyberspace
+## vocab
+> The internet
+la red | network, the internet
+estar conectado | to be online
+el navegador | browser
+descargar | to download
+el enlace | link
+la contraseña | password
+> Social media
+las redes sociales | social media
+el perfil | profile
+el usuario | user
+compartir | to share
+subir una foto | to upload a photo
+el seguidor | follower
+> Smartphones
+el móvil | mobile phone (Spain)
+la pantalla | screen
+el mensaje | message
+la aplicación | app
+estar enganchado a | to be hooked on
+apagar | to switch off
+> Dangers
+el ciberacoso | cyberbullying
+el robo de identidad | identity theft
+la estafa | scam
+la privacidad | privacy
+los bulos | fake news, hoaxes
+la adicción | addiction
+> Benefits
+el teletrabajo | working from home
+la herramienta | tool
+el acceso a | access to
+mantenerse en contacto | to keep in touch
+ahorrar tiempo | to save time
+el conocimiento | knowledge
+> Debate
+la brecha digital | digital divide
+el derecho al olvido | right to be forgotten
+prohibir | to ban
+la libertad de expresión | freedom of speech
+la inteligencia artificial | artificial intelligence
+la desinformación | disinformation
+## know
+What does “la brecha digital” describe? | The gap between those with and without good internet access | The time that people lose when the network is slow | The difference in price between two mobile phones | The break that experts advise from screens each day
+Which right did a case brought by a Spaniard, Mario Costeja, help to establish in Europe? | The right to be forgotten online | The right to free internet at home | The right to work from home | The right to use a false name online
+Which country's court gave its name to that 2014 case against Google? | Spain | Mexico | Argentina | Chile
+Which body fines companies in Spain that misuse personal data? | The Spanish Data Protection Agency | The Royal Spanish Academy | The National Statistics Institute | The Bank of Spain
+What is Bizum, used by millions of Spaniards? | A way to send money with a phone | A search engine made in Spain | A national network of cybercafés | A site for selling old clothes
+Which word do most Latin Americans use for a mobile phone? | el celular | el móvil | el ordenador | el portátil
+Which word do most Latin Americans use for a computer? | la computadora | el ordenador | la pantalla | el celular
+What is “el teletrabajo”? | Doing your job from home with a computer | Selling telephones in a shop | Working in a television studio | Answering calls for a bank at night
+When did working from home rise suddenly in Spain? | During the 2020 lockdown | During the 1992 Olympics | After the 2004 election | After the 2010 World Cup
+What are “bulos”? | False stories spread online | Adverts paid for by a company | Accounts closed by the police | Messages that delete themselves
+## know2
+Why do people in “la España vaciada” ask for better internet connections? | So that people can live and work in small villages | So that tourists stop coming to the villages | So that schools can close and teach only online | So that farmers can move to the big cities
+Why did many Spanish regions limit mobile phones in schools? | To reduce distraction and bullying | To save money on electricity | To help parents choose cheaper phones | To make pupils buy school computers
+What is the main argument for “el derecho al olvido”? | Old information should not harm a person for ever | People forget their passwords and need help | Newspapers should not keep any old articles | Search engines should be run by the State
+Why are fake stories so hard to stop? | They spread faster than the corrections | They are always sent by governments | They can only be read by experts | They are protected by the Constitution
+## L1
+Soy Marta, tengo diecisiete años y el mes pasado hice un experimento: pasé dos semanas sin redes sociales. La idea fue de mi profesora de Filosofía, que nos pidió escribir un diario. Los primeros días fueron horribles. Cogía el móvil sin pensar y me sentía aislada, porque mis amigas quedaban por mensajes y yo no me enteraba. Pero a partir del quinto día empecé a dormir mejor y leí dos novelas enteras. También descubrí que mi hermano pequeño tenía muchas ganas de jugar conmigo. He vuelto a instalar una aplicación, la de mensajes, pero las demás las he borrado. No digo que las redes sean malas; digo que antes me controlaban ellas a mí.
+? ¿Por qué hizo Marta el experimento? | Porque se lo propuso una profesora | Porque sus padres le quitaron el móvil | Porque había perdido su teléfono | Porque tenía problemas con sus amigas
+? ¿Cómo se sintió al principio? | Sola y sin información | Tranquila y descansada | Contenta y con energía | Enfadada con su hermano
+? ¿Qué ventaja notó después? | Dormía mejor y leía más | Sacaba mejores notas | Hizo amigos nuevos | Gastaba menos dinero
+? ¿Qué piensa ahora de las redes? | Que hay que usarlas con control | Que deberían estar prohibidas | Que son necesarias para estudiar | Que su hermano debe usarlas
+* ¿Cuánto tiempo duró el experimento? | dos semanas
+* ¿Qué tenían que escribir los alumnos? | un diario
+* ¿Cuándo empezó a sentirse mejor? | a partir del quinto día
+* ¿Cuántas novelas leyó? | dos
+* ¿Qué aplicación ha vuelto a instalar? | la de mensajes
+## L2
+Una plaza sin tiendas, treinta casas y, desde hace un año, fibra óptica. Así es el pueblo de Teruel al que se mudó Andrés, programador, después de quince años en Madrid. «Mi empresa me dejó trabajar desde casa y pensé que no tenía sentido pagar tanto por un piso pequeño», cuenta. Con él han llegado otras cuatro familias, y la escuela, que iba a cerrar, sigue abierta. No todo es perfecto. Cuando hay tormenta se corta la conexión, y el médico viene solo dos veces por semana. Además, algunos vecinos mayores no saben hacer trámites por internet, así que Andrés les da clases gratis los jueves. «Me ayudan con la huerta y yo les ayudo con el ordenador», dice.
+? ¿Por qué pudo mudarse Andrés? | Porque puede trabajar a distancia | Porque heredó una casa familiar | Porque perdió su empleo en Madrid | Porque abrió una tienda en el pueblo
+? ¿Qué efecto ha tenido la llegada de familias? | La escuela no ha cerrado | Las casas son más caras | El médico viene a diario | Hay más tiendas en la plaza
+? ¿Qué problema hay cuando hace mal tiempo? | Falla la conexión a internet | No se puede salir del pueblo | La escuela tiene que cerrar | Se estropea la huerta
+? ¿Qué hace Andrés por sus vecinos? | Les enseña a usar internet | Les lleva al médico en coche | Les compra comida en Madrid | Les repara las casas viejas
+* ¿Cuántas casas tiene el pueblo? | treinta
+* ¿Cuál es la profesión de Andrés? | programador
+* ¿Cuántos años vivió en Madrid? | quince
+* ¿Con qué frecuencia viene el médico? | dos veces por semana
+* ¿Qué día da clases? | los jueves
+## R1
+«Pensé que era una broma y que se cansarían», recuerda Iván, de dieciséis años. Durante meses, un grupo de compañeros publicó fotos suyas con insultos. Lo peor, explica, es que el acoso no terminaba al salir del instituto, porque el móvil lo llevaba siempre en el bolsillo. No se lo contó a nadie hasta que su madre notó que ya no quería ir a clase. Según las asociaciones de ayuda, muchos jóvenes tardan más de un año en pedir ayuda, por vergüenza o por miedo a que les quiten el teléfono. En España existe un número gratuito y confidencial, el 017, que ofrece consejos sobre seguridad en internet. Los expertos recomiendan guardar las pruebas, bloquear al agresor y, sobre todo, hablar con un adulto.
+? ¿Qué pensó Iván al principio? | Que los insultos no iban a durar | Que sus padres iban a enfadarse | Que tenía que cambiar de instituto | Que las fotos eran de otra persona
+? ¿Qué era lo peor para él? | Que el acoso continuaba fuera de clase | Que los profesores no le creían | Que había perdido su teléfono | Que sus amigos se rieron de su madre
+? ¿Por qué no piden ayuda muchos jóvenes? | Porque sienten vergüenza o miedo | Porque la ayuda cuesta dinero | Porque no existe ningún teléfono | Porque prefieren vengarse solos
+? ¿Qué recomiendan los expertos? | Conservar las pruebas y contarlo | Responder con los mismos insultos | Borrar todas las fotos y mensajes | Dejar de usar internet para siempre
+* ¿Cuánto tiempo duró el acoso? | meses
+* ¿Quién se dio cuenta del problema? | su madre
+* ¿Qué notó esa persona? | que ya no quería ir a clase
+* ¿Qué se ofrece en el número 017? | consejos sobre seguridad en internet
+* ¿Cuánto tardan muchos jóvenes en pedir ayuda? | más de un año
+## R2
+En 2010 un abogado gallego, Mario Costeja, buscó su nombre en Google y encontró un anuncio de periódico de 1998 sobre unas antiguas deudas suyas. Las había pagado hacía años, pero cualquiera podía seguir leyendo aquella información. Pidió que se retirara el enlace, y el caso llegó hasta el Tribunal de Justicia de la Unión Europea. En 2014 los jueces le dieron la razón: un buscador debe eliminar los enlaces a datos personales que ya no son relevantes, si la persona lo pide. Desde entonces, Google ha recibido millones de solicitudes. Los defensores del «derecho al olvido» creen que todos merecemos una segunda oportunidad. Los críticos temen que algunos políticos o empresarios lo utilicen para esconder su pasado. La ironía es que Costeja, que solo quería ser olvidado, se hizo famoso.
+? ¿Qué descubrió Costeja en Google? | Información antigua sobre sus deudas | Fotos de su familia sin permiso | Un artículo falso sobre su profesión | Una cuenta creada con su nombre
+? ¿Qué decidieron los jueces europeos? | Que el buscador debe quitar ciertos enlaces | Que el periódico debe borrar sus archivos | Que Costeja tenía que pagar sus deudas | Que Google no puede funcionar en España
+? ¿Qué les preocupa a los críticos? | Que gente poderosa oculte lo que hizo | Que Google gane todavía más dinero | Que los jóvenes olviden la historia | Que los periódicos dejen de publicarse
+? ¿Cuál es la ironía del caso? | Costeja es ahora muy conocido | Costeja trabaja ahora para Google | Costeja volvió a tener deudas | Costeja no usa nunca internet
+* ¿De qué región es Costeja? | de Galicia
+* ¿De qué año era el anuncio? | de 1998
+* ¿En qué año ganó el caso? | en 2014
+* ¿Cuántas solicitudes ha recibido Google? | millones
+* ¿Qué merecemos todos, según los defensores? | una segunda oportunidad
+## sum
+por qué se mudó Andrés; los efectos en el pueblo; las dificultades | su empresa le permite teletrabajar; Madrid era demasiado caro; han llegado otras familias; la escuela se ha salvado; la conexión falla a veces; hay médico solo dos días; enseña informática a los mayores
+lo que descubrió Costeja; la decisión de 2014; los argumentos a favor y en contra | encontró un anuncio sobre deudas ya pagadas; pidió que se quitara; los jueces europeos le apoyaron; los buscadores deben borrar datos sin interés actual; todos merecen otra oportunidad; algunos pueden ocultar cosas graves; él se hizo famoso
+## red
+Which is the best Spanish for “the more time I spend online, the worse I sleep”? | Cuanto más tiempo paso en línea, peor duermo. | El más tiempo que paso en línea, el peor duermo. | Más tiempo paso en línea, más peor duermo. | Cuánto tiempo más paso en línea, peor que duermo.
+Which is the best Spanish for “it is essential that parents know the risks”? | Es esencial que los padres conozcan los riesgos. | Es esencial que los padres conocen los riesgos. | Es esencial los padres conocer los riesgos. | Es esencial que los padres sepan a los riesgos.
+Which is the best Spanish for “I spend too many hours looking at the screen”? | Paso demasiadas horas mirando la pantalla. | Gasto demasiado horas mirar la pantalla. | Paso demasiadas horas a mirar en la pantalla. | Paso demasiado horas mirando a la pantalla que.
+Which is the best Spanish for “without realising it”? | sin darse cuenta | sin realizarlo | sin que realizando | sin dándose cuenta
+Which is the best Spanish for “my data were stolen”? | Me robaron los datos. | Mis datos eran robando. | Yo fui robado mis datos. | Se me robaron mis datos por.
+Which fact is the best evidence of a digital divide? | Many older people cannot do paperwork online without help | Many teenagers prefer videos to long articles | Many companies now sell their products online | Many families have more than one television
+Which argument best supports a ban on phones in class? | Pupils concentrate better and talk more at break | Phones can help pupils to look up new words | Parents like to reach their children at any time | Pupils need to learn to use technology well
+Which conclusion is best supported by the village in Teruel? | Good internet can help to keep rural areas alive | Rural life is cheaper only for retired people | Working from home always harms the company | Older villagers do not want any new neighbours
+What is the strongest criticism of “el derecho al olvido”? | It may hide facts that the public should know | It makes search engines slower for all users | It only works for people who live in Galicia | It stops people from paying their old debts
+Why might a law alone not stop cyberbullying? | Many victims never tell anyone what is happening | Most bullies are too old to be punished by a judge | Phone companies refuse to sell phones to teenagers | The internet is closed at night in most countries
+## in
+Internet ha transformado nuestra forma de trabajar, de comprar y hasta de enamorarnos. Gracias al móvil, podemos hablar con alguien que vive al otro lado del mundo como si estuviera en la misma habitación. Sin embargo, no todo son ventajas. Muchos jóvenes reconocen que miran la pantalla antes de levantarse y que se ponen nerviosos si se quedan sin batería. Los expertos aconsejan que las familias coman sin teléfonos. También sería útil que en los colegios se enseñara a distinguir entre una noticia y una mentira. ~~ The internet has transformed our way of working, of shopping and even of falling in love. Thanks to mobile phones, we can talk to someone who lives on the other side of the world as if they were in the same room. However, not everything is an advantage. Many young people admit that they look at the screen before getting up and that they get nervous if they run out of battery. Experts advise families to eat without phones. It would also be useful if schools taught how to tell the difference between a piece of news and a lie.
+## out
+More and more Spanish schools have banned mobile phones. Teachers say that pupils concentrate better and that there is less bullying. Some parents, on the other hand, want to be able to contact their children at any time. In my opinion, a ban is not enough. It is necessary for schools to teach young people to protect their privacy. If they do not learn to use the internet responsibly, they will have problems in the future. ~~ Cada vez más colegios españoles han prohibido los móviles. Los profesores dicen que los alumnos se concentran mejor y que hay menos acoso. Algunos padres, en cambio, quieren poder contactar con sus hijos en cualquier momento. En mi opinión, una prohibición no es suficiente. Es necesario que los colegios enseñen a los jóvenes a proteger su privacidad. Si no aprenden a usar internet de forma responsable, tendrán problemas en el futuro.
+When my grandfather bought his first computer, he was seventy-five years old. He was afraid of making a mistake and losing his money. My cousin showed him how to use the bank's website, and now he does everything without leaving home. He also reads the newspapers of his town in Bolivia, where he was born. Without the internet, he would feel much more alone. He often tells me that it is never too late to learn. ~~ Cuando mi abuelo compró su primer ordenador, tenía setenta y cinco años. Tenía miedo de equivocarse y perder su dinero. Mi primo le enseñó a usar la página web del banco, y ahora lo hace todo sin salir de casa. También lee los periódicos de su pueblo de Bolivia, donde nació. Sin internet, se sentiría mucho más solo. A menudo me dice que nunca es demasiado tarde para aprender.
+## sent
+I am always online. | Siempre estoy conectado.
+My sister is hooked on her phone. | Mi hermana está enganchada al móvil.
+Social media can be dangerous. | Las redes sociales pueden ser peligrosas.
+You should change your password. | Deberías cambiar tu contraseña.
+We share too much information. | Compartimos demasiada información.
+Thanks to the internet, I keep in touch with my cousins. | Gracias a internet, me mantengo en contacto con mis primos.
+Working from home saves time. | El teletrabajo ahorra tiempo.
+Many people believe fake news. | Mucha gente se cree los bulos.
+He uploaded a photo without asking for permission. | Subió una foto sin pedir permiso.
+The village has no good connection. | El pueblo no tiene una buena conexión.
+Mobile phones are banned in class. | Los móviles están prohibidos en clase.
+I have been using this app for a year. | Uso esta aplicación desde hace un año.
+I don't want them to read my messages. | No quiero que lean mis mensajes.
+It is possible that artificial intelligence will change everything. | Es posible que la inteligencia artificial lo cambie todo.
+If I switched off my phone, I would sleep better. | Si apagara el móvil, dormiría mejor.
+Older people need help with technology. | Las personas mayores necesitan ayuda con la tecnología.
+## facts
+¿Qué es la brecha digital? | la diferencia entre los que tienen buen acceso a internet y los que no; afecta a las personas mayores; afecta también a los pueblos y a los países pobres
+¿Qué es el derecho al olvido? | se puede pedir a un buscador que elimine enlaces; los datos deben ser personales y ya no relevantes; empezó con el caso de Mario Costeja en 2014
+¿Qué ventajas tiene el teletrabajo? | se ahorra tiempo de viaje; se puede vivir en zonas rurales; ayuda a conciliar trabajo y familia
+¿Qué peligros tienen las redes sociales para los jóvenes? | el ciberacoso; la adicción y la falta de sueño; la pérdida de privacidad
+¿Por qué se prohíben los móviles en muchos colegios? | distraen a los alumnos; facilitan el acoso; en el recreo se habla menos cara a cara
+¿Cómo se puede luchar contra los bulos? | comparar varias fuentes; mirar quién publica la noticia; enseñar a los jóvenes a pensar de forma crítica
+¿Qué debe hacer una víctima de ciberacoso? | guardar las pruebas; bloquear al agresor; contárselo a un adulto o llamar al 017
+¿Cómo ha cambiado internet la vida diaria en el mundo hispano? | mucha gente compra y paga con el móvil; las familias de emigrantes hablan por videollamada; se organizan protestas por las redes sociales
+## card
+Móviles en el aula | Varias comunidades autónomas españolas han limitado el uso del móvil en los institutos. Según los profesores, los alumnos atienden más y en el patio vuelven a jugar y a hablar. Algunas familias, en cambio, lo ven como una medida exagerada. | ¿Qué se dice aquí sobre los móviles en los institutos? ~ ¿Está usted de acuerdo con esta medida? ~ ¿Qué papel deben tener las nuevas tecnologías en la educación del mundo hispano? | En mi opinión, la tecnología es una herramienta muy útil, pero no puede sustituir al profesor. Durante el confinamiento de 2020 se vio que las clases por internet permitían seguir estudiando, pero también que muchos alumnos pobres no tenían ordenador ni buena conexión, sobre todo en América Latina. Por eso, antes de comprar más pantallas, habría que reducir la brecha digital. Además, los colegios deberían enseñar a los jóvenes a reconocer los bulos y a proteger sus datos. Usada con cabeza, la tecnología abre puertas.
+Compras y pagos con el móvil | En España, millones de personas envían dinero con el teléfono en unos segundos, y muchas oficinas bancarias han cerrado. Un jubilado valenciano, Carlos San Juan, reunió en 2022 más de 600.000 firmas con el lema «Soy mayor, no idiota» para pedir un trato más humano. | ¿Qué se dice aquí sobre los bancos y el móvil? ~ ¿Qué opina usted de la protesta de Carlos San Juan? ~ ¿Quiénes son los perdedores de la sociedad digital en el mundo hispano? | Creo que los principales perdedores son las personas mayores, que de repente tienen que hacer todo por internet. La campaña de Carlos San Juan tuvo tanto éxito porque muchas familias reconocieron el problema. También pierden los habitantes de los pueblos, donde la conexión es lenta, y las comunidades indígenas de países como Perú o Guatemala. Sin embargo, no culpo a la tecnología, sino a las empresas que solo piensan en ahorrar. Si se ofreciera ayuda en persona, nadie se quedaría atrás.
+## ask
+¿Podría usted vivir sin internet? | Could you live without the internet? | Podría pasar unos días sin internet, pero vivir así siempre sería casi imposible. Lo necesito para estudiar, para hablar con mis amigos y hasta para comprar un billete de tren. Lo que sí intento hacer es apagar el móvil por la noche. Creo que hay que usar la red sin depender de ella.
+¿Son las redes sociales más peligrosas que útiles? | Are social networks more dangerous than useful? | Depende del uso. Por un lado, facilitan el ciberacoso y difunden bulos. Por otro lado, permiten que las familias separadas por la emigración estén en contacto y que los movimientos sociales se organicen. No las prohibiría, pero me gustaría que las empresas protegieran mejor a los menores.
+¿Qué es más importante: la seguridad o la libertad en la red? | What matters more online: safety or freedom? | Es una pregunta difícil. Si los gobiernos controlan demasiado, desaparece la libertad de expresión, como ocurre en Cuba, donde a veces se corta el acceso durante las protestas. Pero tampoco es aceptable que se publiquen amenazas. Lo ideal sería una ley clara, aplicada por jueces y no por políticos.
+¿Cómo se puede reducir la brecha digital? | How can the digital divide be reduced? | Primero hay que llevar una buena conexión a los pueblos y a los barrios pobres. También es necesario que haya cursos gratuitos para las personas mayores. Por último, los bancos y las administraciones deberían mantener la atención en persona. Sin estas medidas, una parte de la población quedaría excluida.
+## research
+¿Ha ayudado internet a frenar la despoblación de la España rural? | explique qué es la «España vaciada» y dé cifras; busque ejemplos de pueblos que han atraído a teletrabajadores; estudie los problemas que internet no resuelve, como la sanidad y el transporte; decida si el teletrabajo es una solución real o una moda

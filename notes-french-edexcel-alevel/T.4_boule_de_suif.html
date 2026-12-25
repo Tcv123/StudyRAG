@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel T.4 — Boule de Suif</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>T.4 Boule de Suif</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Guy de Maupassant's <em>Boule de Suif</em> (1880): its story, characters, themes and style, with ideas and language for your essay.</p>
+
+<h2>1. The author and the time</h2>
+
+<p>Maupassant (1850 to 1893) grew up in Normandy, where the story is set. He was called up in 1870 and saw the French defeat for himself. The novelist <strong>Gustave Flaubert</strong> taught him to observe closely and to write with precision, and called this story a masterpiece.</p>
+
+<p>It first appeared in <em>Les Soirées de Médan</em>, a book of war stories by <strong>Émile Zola</strong> and five younger writers.</p>
+
+<div class="definition">
+    <strong>La guerre franco-prussienne (1870 to 1871)</strong>: Prussia and its German allies defeated France. Napoleon III fell, a Republic was declared, and France lost Alsace and part of Lorraine.
+</div>
+
+<h2>2. The story</h2>
+
+<ol>
+    <li><strong>Rouen.</strong> The beaten French army leaves and the Prussians move in. People get used to them.</li>
+    <li><strong>The coach.</strong> Ten travellers with permission to go to Le Havre leave before dawn, in the snow. They are shocked to find a prostitute among them.</li>
+    <li><strong>The basket.</strong> Only Boule de Suif has brought food. She shares it, and they become polite.</li>
+    <li><strong>The inn at Tôtes.</strong> A Prussian officer refuses to let the coach go until she sleeps with him. She says no.</li>
+    <li><strong>The plot.</strong> At first the others are angry on her behalf. After a few days they are bored, and they push her to accept.</li>
+    <li><strong>The sacrifice.</strong> She gives in "for them". They celebrate with champagne.</li>
+    <li><strong>The last journey.</strong> Nobody speaks to her or offers her food. She weeps while Cornudet whistles <em>La Marseillaise</em>.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<table>
+    <tr><th>Character</th><th>Represents</th><th>Key trait</th></tr>
+    <tr><td><strong>Élisabeth Rousset</strong></td><td>The outcast</td><td>Generous, proud, patriotic, religious</td></tr>
+    <tr><td><strong>Loiseau</strong> and his wife</td><td>Trade</td><td>Jokes, cheating, meanness</td></tr>
+    <tr><td><strong>Carré-Lamadon</strong> and his wife</td><td>Industry</td><td>Money and politics. She rather admires the officer</td></tr>
+    <tr><td><strong>Count and Countess de Bréville</strong></td><td>Nobility</td><td>Fine manners that hide selfishness</td></tr>
+    <tr><td><strong>The two nuns</strong></td><td>The Church</td><td>Prayers, and an argument that breaks her resistance</td></tr>
+    <tr><td><strong>Cornudet</strong></td><td>The Republic</td><td>Fine words, beer and little action</td></tr>
+    <tr><td><strong>The officer</strong></td><td>The victor</td><td>Cold, arrogant, sure of his power</td></tr>
+</table>
+
+<h2>4. Themes</h2>
+
+<h3>Hypocrisy</h3>
+
+<p>The "respectable" travellers judge Boule de Suif by her job. They also eat her food, use her body to buy their freedom and then despise her for it.</p>
+
+<h3>Social class</h3>
+
+<p>In the coach everyone has a rank. Shared interests bring the three rich men together, whatever their politics. Selfishness crosses all the classes.</p>
+
+<h3>War and patriotism</h3>
+
+<p>The wealthy have made arrangements with the enemy. Cornudet dug holes and set traps, then left when the Prussians came near. The only person who fought back is Boule de Suif.</p>
+
+<h3>Women and power</h3>
+
+<p>The men, the officer included, treat her as something to trade. The wives are often harsher than their husbands. Maupassant shows a double standard: the customers of prostitutes stay respectable.</p>
+
+<h2>5. Style and structure</h2>
+
+<ul>
+    <li><strong>Realism:</strong> exact details of clothes, bodies, meals and weather.</li>
+    <li><strong>Irony:</strong> the narrator uses polite words for ugly actions, and the reader hears the difference.</li>
+    <li><strong>An all-knowing narrator</strong> who reveals motives.</li>
+    <li><strong>A mirror structure:</strong> two journeys and two meals. The second reverses the first.</li>
+    <li><strong>A closed setting</strong> (<em>un huis clos</em>): coach, inn and snow increase the pressure.</li>
+    <li><strong>Imagery of food and war.</strong> She is described as something good to eat, and the plot against her is described like a siege.</li>
+</ul>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>An attack on the ruling classes</strong>, who sell a poor woman and call it duty.</li>
+    <li><strong>An image of France in 1870</strong>, which gives in to the winner to protect property.</li>
+    <li><strong>A story about women</strong> and how society uses and then blames them.</li>
+</ul>
+
+<div class="exam-tip">Boule de Suif is not perfect. She loves the Empire, eats too much and is easily flattered. Mention this, because it makes her human and your essay more balanced.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Maupassant met à nu l'hypocrisie de…</em> = Maupassant lays bare the hypocrisy of…</li>
+    <li><em>Par un effet de miroir</em> = By a mirror effect</li>
+    <li><em>Celle qu'on méprise est la plus digne</em> = The one they despise is the most worthy</li>
+    <li><em>L'ironie du narrateur invite le lecteur à…</em> = The narrator's irony invites the reader to…</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>une nouvelle</strong></td><td>short story</td></tr>
+    <tr><td><strong>la diligence</strong></td><td>stagecoach</td></tr>
+    <tr><td><strong>l'auberge (f)</strong></td><td>inn</td></tr>
+    <tr><td><strong>l'occupant (m)</strong></td><td>occupying power</td></tr>
+    <tr><td><strong>la bourgeoisie</strong></td><td>middle class</td></tr>
+    <tr><td><strong>une prostituée</strong></td><td>prostitute</td></tr>
+    <tr><td><strong>l'hypocrisie (f)</strong></td><td>hypocrisy</td></tr>
+    <tr><td><strong>l'égoïsme (m)</strong></td><td>selfishness</td></tr>
+    <tr><td><strong>la lâcheté</strong></td><td>cowardice</td></tr>
+    <tr><td><strong>le mépris</strong></td><td>contempt</td></tr>
+    <tr><td><strong>céder</strong></td><td>to give in</td></tr>
+    <tr><td><strong>sacrifier</strong></td><td>to sacrifice</td></tr>
+    <tr><td><strong>la générosité</strong></td><td>generosity</td></tr>
+    <tr><td><strong>le patriotisme</strong></td><td>patriotism</td></tr>
+    <tr><td><strong>un huis clos</strong></td><td>closed setting</td></tr>
+    <tr><td><strong>la satire</strong></td><td>satire</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Montrez comment la nourriture révèle les personnages.</strong></p>
+
+<div class="answer">
+    <p>La nourriture sert de test moral dans la nouvelle. Lors du premier voyage, seule Boule de Suif a apporté un panier, et elle le partage généreusement avec des gens qui viennent de l'insulter. Leur faim est plus forte que leurs principes : même la comtesse accepte. À la fin, la situation est inversée. Boule de Suif n'a pas eu le temps de préparer quoi que ce soit, tandis que les autres sortent leurs provisions sans lui offrir une bouchée. Ce parallèle rend leur ingratitude insupportable. Maupassant n'a pas besoin de commenter, car un repas suffit à condamner toute une société.</p>
+</div>
+
+<p><strong>Expliquez comment les voyageurs font céder Boule de Suif.</strong></p>
+
+<div class="answer">
+    <p>Les voyageurs préparent leur attaque comme des généraux. Le vocabulaire militaire employé par le narrateur montre que la jeune femme est devenue une place forte à prendre. Personne ne lui donne d'ordre. On lui raconte plutôt des histoires de femmes célèbres qui se sont sacrifiées. Ensuite, la vieille religieuse affirme qu'une mauvaise action peut être pardonnée si l'intention est pure. Cet argument est décisif, parce que Boule de Suif est croyante. Maupassant dénonce ainsi une violence polie : ceux qui parlent de morale et de religion s'en servent pour obtenir leur liberté au prix de la sienne.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« Boule de Suif est le seul personnage honorable de la nouvelle. » Dans quelle mesure êtes-vous d'accord ? (“Boule de Suif is the only honourable character in the story.” How far do you agree?)</li>
+    <li>Analysez la façon dont Maupassant critique l'hypocrisie sociale. (Analyse the way in which Maupassant criticises social hypocrisy.)</li>
+    <li>Analysez l'importance de la nourriture dans la nouvelle. (Analyse the importance of food in the story.)</li>
+    <li>Examinez l'importance de la guerre dans Boule de Suif. (Examine the importance of the war in Boule de Suif.)</li>
+    <li>Quel rôle la religion joue-t-elle dans la nouvelle ? (What role does religion play in the story?)</li>
+    <li>Dans quelle mesure Cornudet est-il différent des autres voyageurs ? (How different is Cornudet from the other travellers?)</li>
+    <li>Comment la structure de la nouvelle renforce-t-elle son message ? (How does the structure of the story strengthen its message?)</li>
+    <li>Analysez la place des femmes dans Boule de Suif. (Analyse the place of women in Boule de Suif.)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

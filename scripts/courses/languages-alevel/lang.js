@@ -221,10 +221,11 @@ module.exports = function language({ lang, board, code, topics, colours }) {
     noteSource,
     paper: id => topics[id][3],
     done: () => {
-      const file = path.join(__dirname, `clips-${lang}.json`);
-      const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+      // One list per board, so that building one board never drops the other's clips. A build of a few topics (TOPICS=) adds to it.
+      const file = path.join(__dirname, `clips-${lang}-${board.toLowerCase()}.json`);
       const here = c => fs.existsSync(path.join(__dirname, '..', '..', '..', 'audio', lang, `${c}.mp3`));
-      fs.writeFileSync(file, `${JSON.stringify({ ...Object.fromEntries(Object.entries(old).filter(([c]) => here(c))), ...clips }, null, 1)}\n`);
+      const old = process.env.TOPICS && fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+      fs.writeFileSync(file, `${JSON.stringify({ ...old, ...clips }, null, 1)}\n`);
       console.log(`${Object.keys(clips).length} recordings, ${Object.keys(clips).filter(c => !here(c)).length} still to make`);
     },
   };

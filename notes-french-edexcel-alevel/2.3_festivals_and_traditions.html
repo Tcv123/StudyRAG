@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.3 — Festivals and Traditions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Festivals and Traditions</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Festivals, celebrations and customs across the French-speaking world: where they come from, what they mean today and why some cause arguments. For Edexcel, use examples from France <strong>and</strong> from other French-speaking places.</p>
+
+<h2>1. France's calendar</h2>
+
+<table>
+    <tr><th>Date</th><th>Festival</th><th>What happens</th></tr>
+    <tr><td>6 January or nearby</td><td><em>L'Épiphanie</em></td><td>People share <em>la galette des Rois</em>. Whoever finds the <em>fève</em> wears the crown</td></tr>
+    <tr><td>February or March</td><td><em>Mardi gras</em></td><td>Carnivals in Nice and Dunkirk</td></tr>
+    <tr><td>1 May</td><td><em>La fête du Travail</em></td><td>Union marches. People give lily of the valley</td></tr>
+    <tr><td>21 June</td><td><em>La fête de la Musique</em></td><td>Free concerts everywhere since 1982</td></tr>
+    <tr><td>14 July</td><td><em>La fête nationale</em></td><td>Parade on the Champs-Élysées, fireworks, dances</td></tr>
+    <tr><td>1 November</td><td><em>La Toussaint</em></td><td>Families put flowers on graves</td></tr>
+    <tr><td>About 8 December</td><td><em>La fête des Lumières</em>, Lyon</td><td>Candles in windows since 1852, now light shows</td></tr>
+</table>
+
+<p>France has 11 public holidays. Six of them have a Catholic origin, even though the State is secular.</p>
+
+<h2>2. Around the French-speaking world</h2>
+
+<ul>
+    <li><strong>Binche, Belgium.</strong> On <em>Mardi gras</em> about a thousand <em>Gilles</em> dance in wooden shoes, tall feathered hats and suits filled with straw, and throw oranges. The carnival has been on UNESCO's heritage list since it opened in 2008. Only men may be <em>Gilles</em>, which some people question.</li>
+    <li><strong>Quebec.</strong> The Winter Carnival, in its modern form since 1955, has <em>Bonhomme</em>, ice sculptures and a canoe race on the Saint Lawrence. On <strong>24 June</strong> <em>la Saint-Jean-Baptiste</em> is Quebec's national day and celebrates its language.</li>
+    <li><strong>Senegal.</strong> <strong>Tabaski</strong> is the West African name for Eid al-Adha. Meat is shared with neighbours and the poor. At Easter, Christians give Muslims <em>ngalax</em>, a sweet dish.</li>
+    <li><strong>Martinique.</strong> Carnival mixes African, Caribbean and European customs. The giant puppet <em>Vaval</em> is burned on Ash Wednesday.</li>
+    <li><strong>Geneva, Switzerland.</strong> <em>L'Escalade</em> recalls the attack of December 1602, when the story says that a woman poured hot soup on the enemy. Families smash a chocolate cauldron.</li>
+</ul>
+
+<h2>3. Why do traditions matter?</h2>
+
+<div class="definition">
+    <strong>Le patrimoine immatériel</strong> means living heritage, such as skills, music and celebrations. UNESCO's list includes the French festive meal (2010) and the craft of the baguette (2022).
+</div>
+
+<ul>
+    <li><strong>Le lien social.</strong> They bring together people of every age and class.</li>
+    <li><strong>L'identité.</strong> A minority can show pride in its language or region.</li>
+    <li><strong>L'économie.</strong> Avignon's theatre festival, founded by Jean Vilar in 1947, fills hotels every July.</li>
+</ul>
+
+<h2>4. Points of debate</h2>
+
+<table>
+    <tr><th>Issue</th><th>One side</th><th>The other side</th></tr>
+    <tr><td>Christmas spending</td><td>It gives pleasure and work</td><td>It wastes money and hides the meaning</td></tr>
+    <tr><td>Mass tourism</td><td>Income and jobs</td><td>Crowds, high prices, poor-quality goods</td></tr>
+    <tr><td><em>La corrida</em></td><td>Local art and identity</td><td>Cruelty to animals</td></tr>
+    <tr><td>Nativity scenes in town halls</td><td>A cultural custom</td><td>Against <em>la laïcité</em></td></tr>
+</table>
+
+<p>In 2016 France's highest administrative court decided that a nativity scene in a town hall is allowed only if it is cultural or festive, not religious.</p>
+
+<div class="exam-tip"><em>Célébrer</em> and <em>fêter</em> both mean "to celebrate". Say <strong>avoir lieu</strong>, never <em>prendre place</em>, for "to take place".</div>
+
+<h2>5. Building an argument</h2>
+
+<p><em>On dit souvent que les traditions se perdent. En réalité, elles se transforment. À Lyon, les bougies de 1852 sont devenues un spectacle international : la foi a reculé, mais la ville continue de se réunir autour de la lumière.</em></p>
+
+<h2>6. Key words</h2>
+
+<h3>Festivals</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>une fête</strong></td><td>celebration, public holiday</td></tr>
+    <tr><td><strong>un jour férié</strong></td><td>public holiday</td></tr>
+    <tr><td><strong>la fête nationale</strong></td><td>national day</td></tr>
+    <tr><td><strong>un défilé</strong></td><td>parade</td></tr>
+    <tr><td><strong>un feu d'artifice</strong></td><td>firework display</td></tr>
+    <tr><td><strong>un bal populaire</strong></td><td>public dance</td></tr>
+</table>
+
+<h3>Carnival</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un char</strong></td><td>float</td></tr>
+    <tr><td><strong>un costume</strong></td><td>costume</td></tr>
+    <tr><td><strong>un masque</strong></td><td>mask</td></tr>
+    <tr><td><strong>se déguiser</strong></td><td>to dress up</td></tr>
+    <tr><td><strong>la foule</strong></td><td>crowd</td></tr>
+    <tr><td><strong>la fanfare</strong></td><td>brass band</td></tr>
+</table>
+
+<h3>Family traditions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la veille de Noël</strong></td><td>Christmas Eve</td></tr>
+    <tr><td><strong>le réveillon</strong></td><td>meal on the night before a holiday</td></tr>
+    <tr><td><strong>Pâques</strong></td><td>Easter</td></tr>
+    <tr><td><strong>la galette des Rois</strong></td><td>cake eaten at Epiphany</td></tr>
+    <tr><td><strong>le muguet</strong></td><td>lily of the valley</td></tr>
+    <tr><td><strong>la Toussaint</strong></td><td>All Saints' Day</td></tr>
+</table>
+
+<h3>Faith</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le jeûne</strong></td><td>fast</td></tr>
+    <tr><td><strong>le ramadan</strong></td><td>Ramadan</td></tr>
+    <tr><td><strong>l'Aïd</strong></td><td>Eid</td></tr>
+    <tr><td><strong>la messe</strong></td><td>mass</td></tr>
+    <tr><td><strong>croyant</strong></td><td>believing, religious</td></tr>
+    <tr><td><strong>païen</strong></td><td>pagan</td></tr>
+</table>
+
+<h3>Heritage</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le patrimoine</strong></td><td>heritage</td></tr>
+    <tr><td><strong>transmettre</strong></td><td>to pass on</td></tr>
+    <tr><td><strong>les coutumes</strong></td><td>customs</td></tr>
+    <tr><td><strong>l'artisanat</strong></td><td>crafts</td></tr>
+    <tr><td><strong>le savoir-faire</strong></td><td>know-how</td></tr>
+    <tr><td><strong>les racines</strong></td><td>roots</td></tr>
+</table>
+
+<h3>Debate</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la surconsommation</strong></td><td>excessive buying</td></tr>
+    <tr><td><strong>le tourisme de masse</strong></td><td>mass tourism</td></tr>
+    <tr><td><strong>la perte de sens</strong></td><td>loss of meaning</td></tr>
+    <tr><td><strong>réunir</strong></td><td>to bring together</td></tr>
+    <tr><td><strong>exclure</strong></td><td>to exclude</td></tr>
+    <tr><td><strong>se renouveler</strong></td><td>to renew itself</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/d910279fb0b3.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>La fête nationale a lieu le 14 juillet.</td><td>The national holiday is on 14 July.</td></tr>
+    <tr><td>On regarde le feu d'artifice.</td><td>We watch the fireworks.</td></tr>
+    <tr><td>Tout le monde se déguise pour le carnaval.</td><td>Everybody dresses up for carnival.</td></tr>
+    <tr><td>Cette tradition remonte au Moyen Âge.</td><td>This tradition goes back to the Middle Ages.</td></tr>
+    <tr><td>Les familles se réunissent à Noël.</td><td>Families get together at Christmas.</td></tr>
+    <tr><td>Les fêtes attirent beaucoup de touristes.</td><td>Festivals attract many tourists.</td></tr>
+    <tr><td>Il faut transmettre nos coutumes.</td><td>We must pass on our customs.</td></tr>
+    <tr><td>Noël est devenu trop commercial.</td><td>Christmas has become too commercial.</td></tr>
+    <tr><td>Les musulmans célèbrent l'Aïd à la fin du ramadan.</td><td>Muslims celebrate Eid at the end of Ramadan.</td></tr>
+    <tr><td>Certaines traditions sont en train de disparaître.</td><td>Some traditions are disappearing.</td></tr>
+    <tr><td>Le défilé réunit toute la ville.</td><td>The parade brings the whole town together.</td></tr>
+    <tr><td>C'est un jour où personne ne travaille.</td><td>It is a day when nobody works.</td></tr>
+    <tr><td>Les jeunes adaptent les anciennes coutumes.</td><td>Young people adapt old customs.</td></tr>
+    <tr><td>La fête aide l'économie locale.</td><td>The festival helps the local economy.</td></tr>
+    <tr><td>J'aimerais participer au carnaval.</td><td>I would like to take part in the carnival.</td></tr>
+    <tr><td>Une tradition doit évoluer pour survivre.</td><td>A tradition must change if it is to survive.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/ac7d1be701b8.mp3"></audio></p>
+
+<div class="definition">
+    À la fin de février, quand l'hiver semble ne jamais vouloir finir, la petite ville se réveille au son des tambours. Des hommes et des femmes que l'on croise toute l'année en costume gris apparaissent soudain couverts de plumes. Pendant trois jours, le patron obéit à son employé et le maire donne les clés de la ville à un roi de papier. On pourrait croire à un simple jeu d'enfants. Ceux qui y participent savent pourtant qu'il s'agit de bien autre chose : rire ensemble de ce qui, le reste du temps, nous sépare.
+</div>
+
+<p><strong>In English:</strong> At the end of February, when winter seems never to want to end, the little town wakes up to the sound of drums. Men and women whom you pass all year round in grey suits suddenly appear covered in feathers. For three days, the boss obeys his employee and the mayor gives the keys of the town to a paper king. You might think that it was a simple children's game. Yet those who take part know that it is about something quite different: laughing together at what separates us the rest of the time.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Quelle fête francophone préférez-vous ?</h3>
+
+<p><em>Which French-speaking festival do you like best?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/d54da70650ef.mp3"></audio></p>
+
+<div class="answer">
+    <p>J'aime beaucoup la fête des Lumières à Lyon. À l'origine, en 1852, les habitants ont posé des bougies à leurs fenêtres en l'honneur de la Vierge Marie. Aujourd'hui, des artistes éclairent les monuments pendant plusieurs jours. Certains regrettent la foule, mais je trouve magnifique que l'art soit gratuit et ouvert à tous.</p>
+</div>
+
+<h3>Les fêtes religieuses ont-elles encore une place dans la société ?</h3>
+
+<p><em>Do religious festivals still have a place in society?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/2793a5723007.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, même en France, où l'État est laïque. Plusieurs jours fériés, comme l'Ascension ou la Toussaint, sont d'origine catholique. Certains proposent d'ajouter une fête juive et une fête musulmane, ce qui serait plus juste. Au Sénégal, chrétiens et musulmans célèbrent souvent leurs fêtes ensemble, et je trouve cet exemple inspirant.</p>
+</div>
+
+<h3>Le tourisme est-il dangereux pour les traditions ?</h3>
+
+<p><em>Is tourism dangerous for traditions?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/e8dbc6b34be8.mp3"></audio></p>
+
+<div class="answer">
+    <p>Cela dépend. Il apporte de l'argent et permet à des artisans de vivre. Mais à Strasbourg, le marché de Noël attire environ trois millions de personnes, et certains habitants ne le supportent plus. Il faut donc limiter le nombre de stands et choisir des produits locaux. Une fête doit d'abord appartenir à ceux qui la font.</p>
+</div>
+
+<h3>Faut-il interdire la corrida en France ?</h3>
+
+<p><em>Should bullfighting be banned in France?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/6abcbac558e2.mp3"></audio></p>
+
+<div class="answer">
+    <p>Personnellement, je suis pour. Une tradition ne justifie pas la souffrance d'un animal. La loi française interdit les actes cruels, sauf dans quelques villes du sud, ce qui me semble illogique. Je comprends que la corrida fasse partie de leur identité, mais on peut garder la fête, la musique et les costumes sans tuer le taureau.</p>
+</div>
+
+</div>
+</body>
+</html>

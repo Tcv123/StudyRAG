@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA F.5 — Un long dimanche de fiançailles</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.5 Un long dimanche de fiançailles</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Jean-Pierre Jeunet's film <em>Un long dimanche de fiançailles</em> (2004): its story, characters, themes and film techniques, with ideas and language for your essay.</p>
+
+<h2>1. The director and the film</h2>
+
+<p>Jean-Pierre Jeunet, born in 1953, had a worldwide success with <em>Le Fabuleux Destin d'Amélie Poulain</em> (2001), also with Audrey Tautou. He adapted this story from a novel by <strong>Sébastien Japrisot</strong>, published in 1991. The film won five Césars.</p>
+
+<p><strong>The background.</strong> About <strong>1.4 million</strong> French soldiers died between 1914 and 1918. The army shot more than 600 of its own men for refusing orders, leaving their posts or wounding themselves. They were <em>fusillés pour l'exemple</em>. Many had hardly been defended. Their families lived with the shame, and some were cleared only years later.</p>
+
+<div class="definition">
+    <strong>Un poilu</strong>: the popular name for a French soldier in the First World War. <em>Un bleu</em> or <em>bleuet</em> was a new young recruit.
+</div>
+
+<h2>2. The story</h2>
+
+<ol>
+    <li><strong>January 1917, the Somme.</strong> Five men found guilty of wounding themselves are led to the trench called Bingo Crépuscule and left in no man's land.</li>
+    <li><strong>1920, Brittany.</strong> Mathilde refuses to believe that her fiancé, Manech, is dead. A dying sergeant, Esperanza, tells her what he saw.</li>
+    <li><strong>The search.</strong> With the detective Germain Pire, a lawyer and the letters of the condemned men, she pieces the events together.</li>
+    <li><strong>Tina Lombardi</strong> is looking too, but to kill those responsible. She is caught and executed.</li>
+    <li><strong>The truth.</strong> Two men survived: Benoît Notre-Dame and Manech. The farmer carried the wounded boy to safety and swapped identity tags.</li>
+    <li><strong>The meeting.</strong> Manech is living under another name with no memory. He asks Mathilde if it hurts her to walk.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<p><strong>Mathilde Donnay</strong> is an orphan who limps because of polio. She is dreamy, clever and stubborn. She plays the tuba because it sounds like a ship's distress call.</p>
+
+<p><strong>Manech Langonnet</strong> is a gentle young Breton, broken by a shell that killed a man beside him.</p>
+
+<table>
+    <tr><th>Condemned man</th><th>Who he is</th></tr>
+    <tr><td><strong>Bastoche</strong> (Kléber Bouquet)</td><td>A carpenter from Paris, friend of Gordes</td></tr>
+    <tr><td><strong>Six-Sous</strong> (Francis Gaignard)</td><td>A welder who believes in the workers' cause</td></tr>
+    <tr><td><strong>Benoît Notre-Dame</strong></td><td>A silent, resourceful farmer</td></tr>
+    <tr><td><strong>Ange Bassignano</strong></td><td>A Corsican pimp, lover of Tina Lombardi</td></tr>
+    <tr><td><strong>Manech</strong></td><td>The youngest, <em>le Bleuet</em></td></tr>
+</table>
+
+<p><strong>Commander Lavrouye</strong> receives the pardon and hides it. <strong>Célestin Poux</strong>, king of finding food, brings humour and becomes a key witness.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Hope and obstinacy</h3>
+
+<p>Mathilde follows a thread and says that if it does not lead her to Manech, she can always hang herself with it. Her little bets with fate help her to go on.</p>
+
+<h3>The absurdity of war</h3>
+
+<p>Men are killed to teach other men to accept being killed. The film shows mud, fear and body parts, not glory.</p>
+
+<h3>Truth and memory</h3>
+
+<p>Each witness has a part of the truth. At the end the one person who could tell the whole story has forgotten it.</p>
+
+<h3>Truth or revenge</h3>
+
+<p>Mathilde and Tina are two answers to the same loss.</p>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Effect</th></tr>
+    <tr><td>Golden, sepia light in Brittany and Paris</td><td>Nostalgia, old photographs</td></tr>
+    <tr><td>Grey-blue trenches</td><td>Cold and death</td></tr>
+    <tr><td>Flashbacks (<em>les retours en arrière</em>)</td><td>A puzzle that we solve with Mathilde</td></tr>
+    <tr><td>Voice-over by an all-knowing narrator</td><td>Irony, speed, the tone of a tale</td></tr>
+    <tr><td>Large camera movements over the battlefield</td><td>The scale of the massacre</td></tr>
+    <tr><td>Close-ups of objects</td><td>Clues: boots, a red glove, carved letters</td></tr>
+</table>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A modern fairy tale</strong>: trials, helpers and a lost prince.</li>
+    <li><strong>A protest against military justice.</strong></li>
+    <li><strong>A film about grief</strong>, for all the families who never had an answer.</li>
+</ul>
+
+<div class="exam-tip">In an essay, name the scene and the technique together: <em>Dans la scène d'ouverture, le long travelling dans la tranchée…</em></div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>L'obstination de Mathilde fait avancer le récit</em> = Mathilde's stubbornness drives the story</li>
+    <li><em>Jeunet oppose la chaleur de la Bretagne à la froideur du front</em> = Jeunet contrasts the warmth of Brittany with the coldness of the front</li>
+    <li><em>Le spectateur reconstitue la vérité comme un puzzle</em> = The audience pieces the truth together like a puzzle</li>
+    <li><em>La guerre a volé à Manech jusqu'à sa mémoire</em> = The war has stolen even Manech's memory</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>les fiançailles (f)</strong></td><td>engagement (to marry)</td></tr>
+    <tr><td><strong>une tranchée</strong></td><td>trench</td></tr>
+    <tr><td><strong>un poilu</strong></td><td>French soldier of 1914 to 1918</td></tr>
+    <tr><td><strong>le no man's land</strong></td><td>no man's land</td></tr>
+    <tr><td><strong>l'automutilation (f)</strong></td><td>self-inflicted wounding</td></tr>
+    <tr><td><strong>la cour martiale</strong></td><td>court martial</td></tr>
+    <tr><td><strong>une grâce présidentielle</strong></td><td>presidential pardon</td></tr>
+    <tr><td><strong>une enquête</strong></td><td>investigation</td></tr>
+    <tr><td><strong>un indice</strong></td><td>clue</td></tr>
+    <tr><td><strong>l'espoir (m)</strong></td><td>hope</td></tr>
+    <tr><td><strong>la vengeance</strong></td><td>revenge</td></tr>
+    <tr><td><strong>la mémoire</strong></td><td>memory</td></tr>
+    <tr><td><strong>un phare</strong></td><td>lighthouse</td></tr>
+    <tr><td><strong>un retour en arrière</strong></td><td>flashback</td></tr>
+    <tr><td><strong>les tons sépia</strong></td><td>sepia tones</td></tr>
+    <tr><td><strong>la voix off</strong></td><td>voice-over</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Expliquez comment Jeunet critique la justice militaire.</strong></p>
+
+<div class="answer">
+    <p>Dès les premières images, Jeunet montre cinq soldats que l'on conduit dans la boue, les mains blessées. Ils sont accusés de s'être mutilés et doivent servir d'exemple. Au lieu de les fusiller, on les abandonne entre les deux armées, ce qui permet aux officiers de ne pas se salir les mains. Plus tard, nous apprenons que le président avait accordé sa grâce et que le commandant Lavrouye l'a cachée. L'injustice est donc totale. Le contraste entre le confort de cet homme et la souffrance des soldats rend la critique encore plus forte. Le véritable ennemi n'est pas toujours celui d'en face.</p>
+</div>
+
+<p><strong>Analysez l'utilisation des couleurs.</strong></p>
+
+<div class="answer">
+    <p>Jeunet donne une couleur à chaque monde. La Bretagne et le Paris de 1920 baignent dans une lumière dorée qui rappelle les vieilles photographies. Ces tons chauds évoquent l'enfance, l'amour et une certaine nostalgie. Les tranchées, au contraire, sont filmées dans des gris et des bleus presque sans vie. La boue y recouvre les uniformes et les visages. Grâce à ce contraste, le spectateur sait aussitôt où il se trouve, malgré les nombreux retours en arrière. Certains critiques jugent ces images trop belles pour un tel sujet. On peut répondre que la beauté rend la perte plus douloureuse.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« Un long dimanche de fiançailles est avant tout une histoire d'amour. » Êtes-vous d'accord ? (“Un long dimanche de fiançailles is first and foremost a love story.” Do you agree?)</li>
+    <li>Analysez la façon dont Jeunet critique la guerre. (Analyse the way in which Jeunet criticises the war.)</li>
+    <li>Analysez le personnage de Mathilde. (Analyse the character of Mathilde.)</li>
+    <li>Examinez l'importance des couleurs et des images dans le film. (Examine the importance of colours and images in the film.)</li>
+    <li>Comparez Mathilde et Tina Lombardi. (Compare Mathilde and Tina Lombardi.)</li>
+    <li>Comment Jeunet utilise-t-il la structure narrative pour créer du suspense ? (How does Jeunet use narrative structure to create suspense?)</li>
+    <li>Dans quelle mesure la fin du film est-elle heureuse ? (How far is the ending of the film a happy one?)</li>
+    <li>Quelle importance les personnages secondaires ont-ils ? (How important are the secondary characters?)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

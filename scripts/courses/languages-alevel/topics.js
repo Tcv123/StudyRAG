@@ -16,14 +16,27 @@ const themes = {
       3.1: ['DIV', 'The Positive Impact of Immigration'], 3.2: ['MAR', 'The Challenges of Immigration and Integration'], 3.3: ['POL', 'The Extreme Right'],
       4.1: ['OCC', 'Occupied France'], 4.2: ['VIC', 'The Vichy Regime'], 4.3: ['RES', 'The Resistance'] },
   },
+  es: {
+    AQA: { 1.1: ['VAL', 'Modern and Traditional Values'], 1.2: ['CIB', 'Cyberspace'], 1.3: ['IGU', 'Equal Rights'],
+      2.1: ['IDO', 'The Influence of Idols Today'], 2.2: ['REG', 'Regional Identity in Spain'], 2.3: ['PAT', 'Cultural Heritage'],
+      3.1: ['INM', 'Immigration'], 3.2: ['RAC', 'Racism'], 3.3: ['CON', 'Living Together'],
+      4.1: ['JOV', 'Today’s Youth, Tomorrow’s Citizens'], 4.2: ['DIC', 'Monarchies and Dictatorships'], 4.3: ['MOV', 'Popular Movements'] },
+    Edexcel: { 1.1: ['VAL', 'Changes in Family Structure'], 1.2: ['TRA', 'The World of Work'], 1.3: ['TUR', 'The Impact of Tourism in Spain'],
+      2.1: ['MUS', 'Music'], 2.2: ['MED', 'The Media'], 2.3: ['FES', 'Festivals and Traditions'],
+      3.1: ['CON', 'The Positive Impact of Immigration in Spain'], 3.2: ['INM', 'The Challenges of Immigration and Integration'], 3.3: ['RAC', 'The Social and Public Response to Immigration'],
+      4.1: ['GUE', 'The Civil War and the Rise of Franco'], 4.2: ['FRA', 'Franco’s Dictatorship'], 4.3: ['TRN', 'The Transition from Dictatorship to Democracy'] },
+  },
 };
 const grammar = {
   fr: { 'G.1': ['G1', 'Grammar: Nouns, Adjectives and Pronouns'], 'G.2': ['G2', 'Grammar: All the Tenses'], 'G.3': ['G3', 'Grammar: The Subjunctive, the Conditional and Commands'], 'G.4': ['G4', 'Grammar: The Passive and Complex Sentences'] },
+  es: { 'G.1': ['G1', 'Grammar: Nouns, Adjectives and Pronouns'], 'G.2': ['G2', 'Grammar: All the Tenses'], 'G.3': ['G3', 'Grammar: The Subjunctive, the Conditional and Commands'], 'G.4': ['G4', 'Grammar: Ser and Estar, the Passive and Complex Sentences'] },
 };
 /* The set works that are on both boards' lists: texts T.1 on, films F.1 on. */
 const works = {
   fr: { 'T.1': ['ETR', 'L’Étranger'], 'T.2': ['NEM', 'No et moi'], 'T.3': ['SAC', 'Un sac de billes'], 'T.4': ['BDS', 'Boule de Suif'], 'T.5': ['TAR', 'Le Tartuffe'],
     'F.1': ['HAI', 'La Haine'], 'F.2': ['AUR', 'Au revoir les enfants'], 'F.3': ['ELM', 'Entre les murs'], 'F.4': ['QCC', 'Les 400 coups'], 'F.5': ['ULD', 'Un long dimanche de fiançailles'] },
+  es: { 'T.1': ['CBA', 'La casa de Bernarda Alba'], 'T.2': ['CMA', 'Crónica de una muerte anunciada'], 'T.3': ['CHO', 'Como agua para chocolate'], 'T.4': ['REQ', 'Réquiem por un campesino español'], 'T.5': ['ESP', 'La casa de los espíritus'], 'T.6': ['COR', 'El coronel no tiene quien le escriba'],
+    'F.1': ['LAB', 'El laberinto del fauno'], 'F.2': ['VOL', 'Volver'], 'F.3': ['ROS', 'Las 13 rosas'] },
 };
 const skills = { 'E.1': ['E1', 'Exam Skills: Listening, Reading and Summaries'], 'E.2': ['E2', 'Exam Skills: Translation'], 'E.3': ['E3', 'Exam Skills: Essays on Set Works'], 'E.4': ['E4', 'Exam Skills: Speaking and Research'] };
 module.exports = (lang, board, code) => {

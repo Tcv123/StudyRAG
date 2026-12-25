@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.2 — The Cyber-society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 The Cyber-society</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Who uses the internet in the French-speaking world, how it makes daily life easier, and the dangers it brings. Exam questions often ask you to weigh the good against the bad.</p>
+
+<h2>1. Who is online?</h2>
+
+<p>More than nine people in ten in France use the internet. Teenagers and students are online every day, and most adults own a smartphone. The people left out are mainly over 75, poorer, or in villages with weak connections.</p>
+
+<div class="definition">
+    <strong>La fracture numérique</strong>: the gap between those who have the internet and know how to use it, and those who do not. <strong>L'illectronisme</strong> is the lack of digital skills. It is built from <em>illettrisme</em>, not being able to read and write well.
+</div>
+
+<p>This gap matters because so much is now online only: tax forms, doctors' appointments, train tickets and job adverts. The French State has opened <em>maisons France services</em>, where staff help people with forms, and many libraries run free workshops.</p>
+
+<p>France was once ahead of the world here. In the 1980s the <strong>Minitel</strong>, a small screen linked to the phone line, let millions of French homes look up phone numbers, book trains and send messages.</p>
+
+<h2>2. How it makes life easier</h2>
+
+<table>
+    <tr><th>Area</th><th>Example</th></tr>
+    <tr><td>Health</td><td><em>la téléconsultation</em>: a video call with a doctor, useful where there is no surgery nearby</td></tr>
+    <tr><td>Work</td><td><em>le télétravail</em>, much more common since 2020</td></tr>
+    <tr><td>Family</td><td>video calls with relatives abroad</td></tr>
+    <tr><td>Public services</td><td>one login, <em>FranceConnect</em>, for taxes and health</td></tr>
+    <tr><td>Taking part</td><td>online petitions and appeals for volunteers</td></tr>
+</table>
+
+<h2>3. The dangers</h2>
+
+<ul>
+    <li><strong>Le cyberharcèlement.</strong> It follows the victim home. French law punishes it, and the free number <strong>3018</strong> helps young people and parents.</li>
+    <li><strong>Le vol de données.</strong> Hackers have attacked French hospitals and stolen patients' records.</li>
+    <li><strong>La dépendance.</strong> Doctors link long hours on screens to poor sleep and anxiety.</li>
+    <li><strong>Les fausses informations.</strong> False stories spread faster than corrections.</li>
+</ul>
+
+<h2>4. What France does about it</h2>
+
+<table>
+    <tr><th>Measure</th><th>What it does</th></tr>
+    <tr><td><strong>La CNIL</strong> (1978)</td><td>protects personal data and can fine companies</td></tr>
+    <tr><td><strong>Le RGPD</strong> (2018)</td><td>European rules: companies need your agreement to use your data</td></tr>
+    <tr><td><strong>Le droit à la déconnexion</strong> (2017)</td><td>larger companies must agree rules so that staff can switch off after work</td></tr>
+    <tr><td><strong>Phone ban</strong> (2018)</td><td>no phones during the day in primary schools and <em>collèges</em>, extended to <em>lycées</em> from September 2026</td></tr>
+</table>
+
+<p>In 2026 Parliament voted to ban social networks for children under 15. In August 2026 the <em>Conseil constitutionnel</em> struck the ban down: it said that a total ban went too far and did not protect privacy well enough. President Macron asked for a new text, so check the latest news before your speaking exam.</p>
+
+<h2>5. Elsewhere in the French-speaking world</h2>
+
+<p>In <strong>Senegal</strong> and <strong>Ivory Coast</strong>, many people went straight to mobile phones without ever having a landline, and they use them to pay bills and send money. In <strong>Quebec</strong>, distances between towns make online health and education services especially useful, and laws also protect personal data.</p>
+
+<div class="exam-tip">Move from the general to the exact. Not <em>Internet est dangereux</em>, but <em>En France, le numéro 3018 reçoit des appels de jeunes victimes de cyberharcèlement.</em></div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>D'un côté, Internet facilite la vie quotidienne. De l'autre, il exclut ceux qui ne savent pas s'en servir. Il faudrait donc former tout le monde avant de fermer les guichets.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>Getting online</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'internaute</strong></td><td>internet user</td></tr>
+    <tr><td><strong>le réseau social</strong></td><td>social network</td></tr>
+    <tr><td><strong>le mot de passe</strong></td><td>password</td></tr>
+    <tr><td><strong>la tablette</strong></td><td>tablet</td></tr>
+    <tr><td><strong>télécharger</strong></td><td>to download</td></tr>
+    <tr><td><strong>être branché</strong></td><td>to be connected; to be trendy</td></tr>
+</table>
+
+<h3>Everyday use</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>effectuer des démarches en ligne</strong></td><td>to do official paperwork online</td></tr>
+    <tr><td><strong>le télétravail</strong></td><td>working from home</td></tr>
+    <tr><td><strong>faire des achats en ligne</strong></td><td>to shop online</td></tr>
+    <tr><td><strong>la messagerie</strong></td><td>messaging service</td></tr>
+    <tr><td><strong>l'appli</strong></td><td>app</td></tr>
+    <tr><td><strong>le moteur de recherche</strong></td><td>search engine</td></tr>
+</table>
+
+<h3>Dangers</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le cyberharcèlement</strong></td><td>cyberbullying</td></tr>
+    <tr><td><strong>l'usurpation d'identité</strong></td><td>identity theft</td></tr>
+    <tr><td><strong>le pirate informatique</strong></td><td>hacker</td></tr>
+    <tr><td><strong>la dépendance</strong></td><td>addiction</td></tr>
+    <tr><td><strong>l'arnaque</strong></td><td>scam</td></tr>
+    <tr><td><strong>la vie privée</strong></td><td>private life, privacy</td></tr>
+</table>
+
+<h3>Who is left out</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la fracture numérique</strong></td><td>digital divide</td></tr>
+    <tr><td><strong>l'illectronisme</strong></td><td>lack of digital skills</td></tr>
+    <tr><td><strong>la zone rurale</strong></td><td>rural area</td></tr>
+    <tr><td><strong>le haut débit</strong></td><td>broadband</td></tr>
+    <tr><td><strong>le troisième âge</strong></td><td>senior citizens</td></tr>
+    <tr><td><strong>défavorisé</strong></td><td>disadvantaged</td></tr>
+</table>
+
+<h3>Protection</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>les données personnelles</strong></td><td>personal data</td></tr>
+    <tr><td><strong>supprimer</strong></td><td>to delete</td></tr>
+    <tr><td><strong>le signalement</strong></td><td>report of harmful content</td></tr>
+    <tr><td><strong>interdire</strong></td><td>to ban</td></tr>
+    <tr><td><strong>un contrôle parental</strong></td><td>parental control</td></tr>
+    <tr><td><strong>la CNIL</strong></td><td>French data protection authority</td></tr>
+</table>
+
+<h3>Opinions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>néfaste</strong></td><td>harmful</td></tr>
+    <tr><td><strong>un outil</strong></td><td>tool</td></tr>
+    <tr><td><strong>faciliter</strong></td><td>to make easier</td></tr>
+    <tr><td><strong>rendre service</strong></td><td>to be of help</td></tr>
+    <tr><td><strong>se déconnecter</strong></td><td>to disconnect</td></tr>
+    <tr><td><strong>un fléau</strong></td><td>scourge, plague</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/78405102c1d3.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Les jeunes utilisent les réseaux sociaux tous les jours.</td><td>Young people use social networks every day.</td></tr>
+    <tr><td>La technologie facilite la vie.</td><td>Technology makes life easier.</td></tr>
+    <tr><td>Il faut protéger ses données personnelles.</td><td>You must protect your personal data.</td></tr>
+    <tr><td>J'ai supprimé mon compte.</td><td>I have deleted my account.</td></tr>
+    <tr><td>Il est dépendant de son téléphone.</td><td>He is addicted to his phone.</td></tr>
+    <tr><td>Certaines personnes n'ont pas accès à Internet.</td><td>Some people do not have access to the internet.</td></tr>
+    <tr><td>De plus en plus de gens font du télétravail.</td><td>More and more people work from home.</td></tr>
+    <tr><td>Le cyberharcèlement peut avoir de graves conséquences.</td><td>Cyberbullying can have serious consequences.</td></tr>
+    <tr><td>Ne donnez jamais votre mot de passe à des inconnus.</td><td>Never give your password to strangers.</td></tr>
+    <tr><td>Les parents devraient en parler avec leurs enfants.</td><td>Parents should talk to their children about it.</td></tr>
+    <tr><td>C'est un outil essentiel dans notre société.</td><td>It is an essential tool in our society.</td></tr>
+    <tr><td>Elle a été victime d'une arnaque.</td><td>She was a victim of a scam.</td></tr>
+    <tr><td>Je voudrais passer moins de temps devant les écrans.</td><td>I would like to spend less time on screens.</td></tr>
+    <tr><td>Le gouvernement veut protéger les plus jeunes.</td><td>The government wants to protect the youngest.</td></tr>
+    <tr><td>Bien que ce soit utile, c'est dangereux.</td><td>Although it is useful, it is dangerous.</td></tr>
+    <tr><td>Sans Internet, je me sentirais isolé.</td><td>Without the internet, I would feel isolated.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/3afe47db2c44.mp3"></audio></p>
+
+<div class="definition">
+    Internet a transformé notre façon de vivre, de travailler et même d'aimer. En quelques secondes, on peut réserver un billet de train, consulter un médecin ou retrouver un ancien camarade de classe. Pourtant, cette révolution ne profite pas à tout le monde. En France, des millions de personnes ne savent pas se servir d'un ordinateur ou n'y ont pas accès. Quand un service public ferme et que tout se fait en ligne, elles se sentent abandonnées. C'est pourquoi des associations proposent des cours gratuits, afin que personne ne soit laissé de côté.
+</div>
+
+<p><strong>In English:</strong> The internet has transformed the way we live, work and even love. In a few seconds, you can book a train ticket, consult a doctor or find an old classmate. However, this revolution does not benefit everyone. In France, millions of people do not know how to use a computer or do not have access to one. When a public service closes and everything is done online, they feel abandoned. That is why charities offer free lessons, so that nobody is left behind.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Internet rend-il les gens plus seuls ?</h3>
+
+<p><em>Does the internet make people lonelier?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/66e328d4e46a.mp3"></audio></p>
+
+<div class="answer">
+    <p>Cela dépend de la manière dont on l'utilise. Si l'on passe toute la journée sur son écran, on risque de s'isoler. Mais pour les personnes âgées ou malades, Internet est parfois le seul lien avec les autres. En France, des bénévoles apprennent aux retraités à faire des appels vidéo. À mon avis, la technologie doit compléter les vraies rencontres, pas les remplacer.</p>
+</div>
+
+<h3>Les réseaux sociaux sont-ils dangereux pour les jeunes ?</h3>
+
+<p><em>Are social networks dangerous for young people?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/1d040358ce76.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ils peuvent l'être, surtout à cause du cyberharcèlement et de l'image irréelle qu'ils donnent de la vie. C'est pourquoi la France a créé le numéro 3018 pour aider les victimes. Toutefois, ils permettent aussi de s'informer et de s'engager pour une cause. Je pense qu'il faut apprendre à s'en servir plutôt que d'en avoir peur.</p>
+</div>
+
+<h3>Pourriez-vous vivre sans téléphone portable ?</h3>
+
+<p><em>Could you live without a mobile phone?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/5457813e5658.mp3"></audio></p>
+
+<div class="answer">
+    <p>Honnêtement, j'aurais beaucoup de mal, parce que j'en ai besoin pour mes études, mes billets de train et mes amis. Pourtant, j'ai essayé de m'en passer pendant un week-end et je me suis senti plus calme. Je crois que nous sommes devenus trop dépendants. Il serait bon que chacun se déconnecte de temps en temps.</p>
+</div>
+
+<h3>Nos données personnelles sont-elles assez protégées ?</h3>
+
+<p><em>Is our personal data protected well enough?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/68e2e8137bb4.mp3"></audio></p>
+
+<div class="answer">
+    <p>En Europe, elles sont mieux protégées qu'ailleurs grâce au RGPD, et en France, la CNIL peut punir les entreprises qui ne respectent pas les règles. Malgré cela, des pirates ont volé les données de plusieurs hôpitaux. En outre, nous acceptons souvent les conditions sans les lire. La loi ne suffit donc pas : il faut aussi être prudent.</p>
+</div>
+
+</div>
+</body>
+</html>

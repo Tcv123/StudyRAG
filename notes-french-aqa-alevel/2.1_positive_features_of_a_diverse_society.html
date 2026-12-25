@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.1 — Positive Features of a Diverse Society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Positive Features of a Diverse Society</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How a mix of origins and cultures enriches the French-speaking world, and how people learn tolerance and respect. The best answers use exact people, jobs, dishes, songs and dates.</p>
+
+<h2>1. Who are we talking about?</h2>
+
+<p>In 2025 about <strong>8 million immigrants</strong> lived in France, <strong>11.6%</strong> of the population (INSEE). One in three has become French.</p>
+
+<div class="definition">
+    <strong>Un immigré</strong>: a person born abroad without French nationality who now lives in France. Someone born in France to immigrant parents is <em>un descendant d'immigrés</em>, not an immigrant.
+</div>
+
+<table>
+    <tr><th>Born in</th><th>Share of immigrants in France</th></tr>
+    <tr><td>Algeria</td><td>12.6%</td></tr>
+    <tr><td>Morocco</td><td>11.7%</td></tr>
+    <tr><td>Portugal</td><td>7.2%</td></tr>
+    <tr><td>Tunisia</td><td>4.9%</td></tr>
+</table>
+
+<p>About half of all immigrants were born in Africa and three in ten in Europe.</p>
+
+<h2>2. A short history</h2>
+
+<ul>
+    <li><strong>Before 1939:</strong> workers came from Italy, Belgium, Poland and Spain, many for the mines and farms.</li>
+    <li>*<em>1945 to 1974, </em>les Trente Glorieuses<em>:</em>* France rebuilt and grew fast. Factories and building sites hired in Portugal, Algeria and Morocco.</li>
+    <li><strong>1974:</strong> the State stopped hiring workers from abroad, but families could still join them.</li>
+    <li><strong>Since then:</strong> people have come to study, to join family, to work or to ask for asylum.</li>
+</ul>
+
+<h2>3. The economic contribution</h2>
+
+<ul>
+    <li>Foreign workers fill gaps in building, hotels, cleaning, farming and care for older people.</li>
+    <li>Hospitals depend on many doctors who trained abroad.</li>
+    <li>Immigrants are often of working age, so they pay taxes and contributions that help to fund pensions.</li>
+    <li>They create businesses, from corner shops to technology firms.</li>
+</ul>
+
+<h2>4. The cultural contribution</h2>
+
+<table>
+    <tr><th>Area</th><th>Examples</th></tr>
+    <tr><td>Food</td><td>couscous, regularly voted one of France's favourite dishes</td></tr>
+    <tr><td>Music</td><td>raï (Khaled), rap (MC Solaar, born in Senegal), Aya Nakamura, born in Mali</td></tr>
+    <tr><td>Cinema</td><td>Omar Sy, whose parents came from West Africa</td></tr>
+    <tr><td>Science</td><td>Marie Curie, born in Warsaw, twice a Nobel Prize winner</td></tr>
+    <tr><td>History</td><td>Josephine Baker, born in the United States, star and member of the Resistance, in the Panthéon since 2021</td></tr>
+    <tr><td>Sport</td><td>Zinédine Zidane, Kylian Mbappé</td></tr>
+</table>
+
+<p><strong>1998.</strong> France won the World Cup with a team that the press called <em>black-blanc-beur</em>. For a few weeks it stood for a united, mixed France. In 2002 the far-right leader Jean-Marie Le Pen reached the second round of the presidential election. Use the two dates together to show that symbols are not enough.</p>
+
+<h2>5. Learning to live together</h2>
+
+<p>Diversity also teaches. Children in mixed schools meet other languages and beliefs early. The <em>Musée de l'histoire de l'immigration</em> in Paris tells these stories. Laws of 1972 and later years punish racist words and acts.</p>
+
+<p>In <strong>Quebec</strong>, the approach is called <em>interculturalisme</em>: French is the shared language, and different cultures are respected around it. In <strong>Belgium</strong> and <strong>Switzerland</strong>, several language groups share one country.</p>
+
+<div class="exam-tip">Keep <em>grâce à</em> for good results and <em>à cause de</em> for bad ones: <em>Grâce à l'immigration, la cuisine française s'est enrichie.</em></div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>On dit parfois que les immigrés sont une charge. Pourtant, sans eux, de nombreux hôpitaux ne pourraient pas fonctionner. Leur apport est donc à la fois économique et humain.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>People and origins</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'immigré(e)</strong></td><td>immigrant</td></tr>
+    <tr><td><strong>le pays d'origine</strong></td><td>home country</td></tr>
+    <tr><td><strong>la double culture</strong></td><td>belonging to two cultures</td></tr>
+    <tr><td><strong>le descendant d'immigrés</strong></td><td>child of immigrants</td></tr>
+    <tr><td><strong>issu de l'immigration</strong></td><td>from an immigrant background</td></tr>
+    <tr><td><strong>la main-d'œuvre</strong></td><td>workforce</td></tr>
+</table>
+
+<h3>Contributions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>contribuer à</strong></td><td>to contribute to</td></tr>
+    <tr><td><strong>la croissance économique</strong></td><td>economic growth</td></tr>
+    <tr><td><strong>le secteur du bâtiment</strong></td><td>building industry</td></tr>
+    <tr><td><strong>créer une entreprise</strong></td><td>to set up a business</td></tr>
+    <tr><td><strong>payer des impôts</strong></td><td>to pay taxes</td></tr>
+    <tr><td><strong>combler un manque</strong></td><td>to fill a gap</td></tr>
+</table>
+
+<h3>Living together</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le vivre-ensemble</strong></td><td>living together in harmony</td></tr>
+    <tr><td><strong>la mixité sociale</strong></td><td>social mix</td></tr>
+    <tr><td><strong>le métissage</strong></td><td>mixing of cultures</td></tr>
+    <tr><td><strong>s'intégrer</strong></td><td>to integrate</td></tr>
+    <tr><td><strong>partager des valeurs</strong></td><td>to share values</td></tr>
+    <tr><td><strong>la tolérance</strong></td><td>tolerance</td></tr>
+</table>
+
+<h3>Culture</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le patrimoine</strong></td><td>heritage</td></tr>
+    <tr><td><strong>la cuisine du monde</strong></td><td>world food</td></tr>
+    <tr><td><strong>le mélange</strong></td><td>mixture</td></tr>
+    <tr><td><strong>l'ouverture d'esprit</strong></td><td>open-mindedness</td></tr>
+    <tr><td><strong>une richesse</strong></td><td>an asset, a source of wealth</td></tr>
+    <tr><td><strong>la francophonie</strong></td><td>the French-speaking world</td></tr>
+</table>
+
+<h3>Against discrimination</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la lutte contre le racisme</strong></td><td>the fight against racism</td></tr>
+    <tr><td><strong>le respect mutuel</strong></td><td>mutual respect</td></tr>
+    <tr><td><strong>l'égalité des chances</strong></td><td>equal opportunities</td></tr>
+    <tr><td><strong>la laïcité</strong></td><td>separation of religion and State</td></tr>
+    <tr><td><strong>le brassage</strong></td><td>mixing (of people)</td></tr>
+    <tr><td><strong>surmonter les préjugés</strong></td><td>to overcome prejudice</td></tr>
+</table>
+
+<h3>Opinions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>enrichir</strong></td><td>to enrich</td></tr>
+    <tr><td><strong>s'ouvrir au monde</strong></td><td>to open up to the world</td></tr>
+    <tr><td><strong>être fier de ses racines</strong></td><td>to be proud of your roots</td></tr>
+    <tr><td><strong>la diversité ethnique</strong></td><td>ethnic diversity</td></tr>
+    <tr><td><strong>une chance</strong></td><td>a piece of luck, an opportunity</td></tr>
+    <tr><td><strong>bénéfique</strong></td><td>beneficial</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/65b717ba8796.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>La France est une société multiculturelle.</td><td>France is a multicultural society.</td></tr>
+    <tr><td>La diversité est une richesse.</td><td>Diversity is an asset.</td></tr>
+    <tr><td>Les immigrés contribuent à l'économie.</td><td>Immigrants contribute to the economy.</td></tr>
+    <tr><td>Ses parents sont nés en Algérie.</td><td>Her parents were born in Algeria.</td></tr>
+    <tr><td>Il faut respecter toutes les cultures.</td><td>We must respect all cultures.</td></tr>
+    <tr><td>Il est fier de ses racines.</td><td>He is proud of his roots.</td></tr>
+    <tr><td>Ils sont venus en France pour travailler.</td><td>They came to France to work.</td></tr>
+    <tr><td>La musique rapproche les gens.</td><td>Music brings people together.</td></tr>
+    <tr><td>Sans eux, beaucoup de restaurants fermeraient.</td><td>Without them, many restaurants would close.</td></tr>
+    <tr><td>L'immigration a enrichi la cuisine française.</td><td>Immigration has enriched French cooking.</td></tr>
+    <tr><td>Les enfants apprennent à accepter les différences.</td><td>Children learn to accept differences.</td></tr>
+    <tr><td>Elle se sent à la fois française et sénégalaise.</td><td>She feels both French and Senegalese.</td></tr>
+    <tr><td>Beaucoup de médecins ont été formés à l'étranger.</td><td>Many doctors were trained abroad.</td></tr>
+    <tr><td>On devient plus tolérant en voyageant.</td><td>You become more tolerant by travelling.</td></tr>
+    <tr><td>Il est temps que nous changions d'attitude.</td><td>It is time that we changed our attitude.</td></tr>
+    <tr><td>Ils ont aidé à reconstruire le pays après la guerre.</td><td>They helped to rebuild the country after the war.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/f07dcc427e94.mp3"></audio></p>
+
+<div class="definition">
+    La diversité n'est pas une idée récente en France. Depuis plus d'un siècle, des hommes et des femmes venus d'Italie, de Pologne, d'Espagne ou du Maghreb s'y installent pour travailler ou pour trouver la paix. Leurs enfants sont devenus médecins, artistes, ouvriers ou ministres. Ils ont apporté des mots, des recettes et des musiques que tout le monde connaît aujourd'hui. Bien sûr, la cohabitation n'a pas toujours été facile, et des préjugés existent encore. Mais il suffit d'ouvrir un livre d'histoire pour comprendre que ce mélange fait partie de l'identité du pays.
+</div>
+
+<p><strong>In English:</strong> Diversity is not a recent idea in France. For more than a century, men and women from Italy, Poland, Spain or North Africa have been settling there to work or to find peace. Their children have become doctors, artists, workers or ministers. They have brought words, recipes and music that everyone knows today. Of course, living side by side has not always been easy, and prejudices still exist. But you only have to open a history book to understand that this mixture is part of the country's identity.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>La diversité est-elle une richesse pour la France ?</h3>
+
+<p><em>Is diversity an asset for France?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/af3f7f9011c4.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, j'en suis persuadé. Les immigrés et leurs enfants ont participé à la reconstruction du pays et continuent de faire vivre des secteurs entiers, comme la santé. Ils ont aussi transformé la cuisine, la musique et la langue. Il est regrettable que certains n'y voient qu'un problème. Une société ouverte est plus créative.</p>
+</div>
+
+<h3>Peut-on avoir deux cultures à la fois ?</h3>
+
+<p><em>Can you belong to two cultures at once?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/a97d9ae835c9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Bien sûr. Beaucoup de jeunes issus de l'immigration se sentent à la fois français et algériens ou portugais. Cela leur permet de parler deux langues et de comprendre deux façons de voir le monde. Parfois, on leur demande de choisir, ce qui est injuste. Je pense qu'une double culture est une force.</p>
+</div>
+
+<h3>Que nous apprend l'équipe de France de 1998 ?</h3>
+
+<p><em>What does the 1998 French team teach us?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/fb834f63051c.mp3"></audio></p>
+
+<div class="answer">
+    <p>Elle nous apprend qu'un pays peut être fier de sa diversité. L'équipe « black-blanc-beur » a uni les Français pendant quelques semaines. Malheureusement, l'extrême droite a obtenu un bon résultat quatre ans plus tard. Cela montre qu'un symbole ne suffit pas et qu'il faut des mesures concrètes contre les inégalités.</p>
+</div>
+
+<h3>Comment peut-on encourager la tolérance ?</h3>
+
+<p><em>How can tolerance be encouraged?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/87018ff63f0e.mp3"></audio></p>
+
+<div class="answer">
+    <p>À mon avis, tout commence à l'école. Quand des enfants de milieux différents apprennent et jouent ensemble, ils ont moins de préjugés. Il faudrait donc plus de mixité sociale dans les établissements. Les médias ont aussi une responsabilité, car ils peuvent montrer des exemples positifs au lieu de ne parler que des problèmes.</p>
+</div>
+
+</div>
+</body>
+</html>

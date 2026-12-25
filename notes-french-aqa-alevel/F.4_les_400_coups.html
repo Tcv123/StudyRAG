@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA F.4 — Les 400 coups</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.4 Les 400 coups</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>François Truffaut's film <em>Les 400 coups</em> (1959): its story, characters, themes and film techniques, with ideas and language for your essay.</p>
+
+<h2>1. The director and the time</h2>
+
+<p>François Truffaut (1932 to 1984) did not know his real father, was brought up partly by his grandmother, played truant to go to the cinema and spent time in a centre for young offenders. The critic <strong>André Bazin</strong> helped him and became a kind of father. Bazin died just as filming began, and the film is dedicated to him.</p>
+
+<p>Truffaut wrote for the magazine <em>Cahiers du cinéma</em>. He attacked the polished studio films of the time and argued that a film should express its director's own vision. With this film, his first full-length one, he won <strong>Best Director at Cannes</strong> in 1959.</p>
+
+<div class="definition">
+    <strong>La Nouvelle Vague</strong>: a group of young directors, among them Truffaut, Godard, Chabrol, Rohmer and Varda, who filmed in real streets with light cameras, small budgets and a lot of freedom.
+</div>
+
+<p><strong>The title.</strong> <em>Faire les quatre cents coups</em> means to live wildly and get into trouble. The English title, <em>The 400 Blows</em>, hides this meaning.</p>
+
+<h2>2. The story</h2>
+
+<ol>
+    <li><strong>School.</strong> Antoine, about 13, is caught with a picture and punished.</li>
+    <li><strong>Home.</strong> He sleeps in the hall. His mother is cold, and his stepfather jokes and shouts by turns.</li>
+    <li><strong>Truant.</strong> With René he enjoys the city, but he sees his mother kissing a man.</li>
+    <li><strong>The lie.</strong> He tells the teacher that his mother is dead. When the truth comes out, he runs away for a night.</li>
+    <li><strong>Balzac.</strong> He honours the writer with a candle, which starts a fire, then is accused of copying him. He leaves school and hides at René's.</li>
+    <li><strong>The typewriter.</strong> He steals it, can't sell it and is caught taking it back.</li>
+    <li><strong>Locked up.</strong> Police cell, judge, centre near the coast, interview with the psychologist, his mother's cold visit.</li>
+    <li><strong>The run</strong> to the sea.</li>
+</ol>
+
+<h2>3. The characters</h2>
+
+<p><strong>Antoine Doinel</strong> lies, steals and dreams. He is curious, loyal and starved of affection. He is played by Jean-Pierre Léaud, who was 14 and played Antoine again in four more films over twenty years.</p>
+
+<p><strong>René</strong> comes from a rich home but is just as lonely. He is the only person who never lets Antoine down.</p>
+
+<p><strong>Gilberte Doinel</strong>, his mother, had him very young and did not want him. <strong>Julien Doinel</strong>, his stepfather, gave him his name. He is friendly when things go well.</p>
+
+<p><strong>The teacher</strong>, known as <em>Petite Feuille</em>, rules by fear.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Childhood without love</h3>
+
+<p>Antoine tells the psychologist that his mother did not want him. His bad behaviour is a way of asking to be seen.</p>
+
+<h3>Freedom and confinement</h3>
+
+<p>Bars and closed spaces come back all through the film: the corner of the classroom, the hall at home, the cage in the police station, the centre. The streets and the sea are the opposite.</p>
+
+<h3>The failure of institutions</h3>
+
+<p>Family, school, police and justice judge the boy, but no one listens until he is locked up.</p>
+
+<h3>Cinema and books</h3>
+
+<p>Cinema is the place where Antoine is happy. Balzac is almost a saint for him.</p>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>Example</th><th>Effect</th></tr>
+    <tr><td><strong>En décor naturel</strong> (location filming)</td><td>Streets of Paris</td><td>Energy and truth</td></tr>
+    <tr><td><strong>Travelling</strong> (tracking shot)</td><td>The final run</td><td>We run with Antoine</td></tr>
+    <tr><td><strong>Plan fixe</strong> (fixed shot)</td><td>The interview</td><td>All our attention is on him</td></tr>
+    <tr><td><strong>Voix off</strong></td><td>The psychologist</td><td>The adult is only a voice</td></tr>
+    <tr><td><strong>Plongée</strong> (high shot)</td><td>Pupils escaping behind the sports teacher</td><td>Humour</td></tr>
+    <tr><td><strong>Arrêt sur image</strong> (freeze frame)</td><td>The last shot</td><td>A question to the audience</td></tr>
+    <tr><td><strong>Music</strong> by Jean Constantin</td><td>Light and sad</td><td>It follows Antoine's moods</td></tr>
+</table>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A portrait of an artist as a boy.</strong> Antoine is Truffaut's double.</li>
+    <li><strong>A social protest</strong> against the way in which France treated children.</li>
+    <li><strong>A film about film</strong>, full of cinemas, screens and people who watch.</li>
+</ul>
+
+<div class="exam-tip">Do not call René or the parents "Bigey" and "Doinel" without a first name. Use <em>la mère d'Antoine</em> and <em>son beau-père</em> to be clear.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Le regard caméra interpelle le spectateur</em> = The look into the camera calls out to the audience</li>
+    <li><em>Truffaut filme à hauteur d'enfant</em> = Truffaut films at a child's level</li>
+    <li><em>Antoine est puni au moment où il veut réparer sa faute</em> = Antoine is punished just when he wants to put his mistake right</li>
+    <li><em>Le film rompt avec le cinéma traditionnel</em> = The film breaks with traditional cinema</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la Nouvelle Vague</strong></td><td>French New Wave</td></tr>
+    <tr><td><strong>le réalisateur</strong></td><td>director</td></tr>
+    <tr><td><strong>un film d'auteur</strong></td><td>film that reflects its director's vision</td></tr>
+    <tr><td><strong>faire l'école buissonnière</strong></td><td>to play truant</td></tr>
+    <tr><td><strong>une fugue</strong></td><td>running away from home</td></tr>
+    <tr><td><strong>le beau-père</strong></td><td>stepfather</td></tr>
+    <tr><td><strong>mal aimé</strong></td><td>unloved</td></tr>
+    <tr><td><strong>l'autorité (f)</strong></td><td>authority</td></tr>
+    <tr><td><strong>un délinquant</strong></td><td>young offender</td></tr>
+    <tr><td><strong>le centre d'observation</strong></td><td>centre for young offenders</td></tr>
+    <tr><td><strong>la liberté</strong></td><td>freedom</td></tr>
+    <tr><td><strong>l'enfermement (m)</strong></td><td>confinement</td></tr>
+    <tr><td><strong>un travelling</strong></td><td>tracking shot</td></tr>
+    <tr><td><strong>un arrêt sur image</strong></td><td>freeze frame</td></tr>
+    <tr><td><strong>en décor naturel</strong></td><td>on location</td></tr>
+    <tr><td><strong>la voix off</strong></td><td>voice from outside the picture</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Analysez la dernière scène du film.</strong></p>
+
+<div class="answer">
+    <p>La dernière scène est l'une des plus célèbres du cinéma. Antoine s'échappe pendant un match de football et court longtemps, suivi par la caméra dans un travelling presque sans coupure. On n'entend que ses pas et sa respiration, et le spectateur partage son effort. Enfin, il découvre la mer dont il rêvait. Mais que faire ensuite ? Il entre un peu dans l'eau, se retourne, et l'image s'arrête sur son visage. Ce regard vers nous ressemble à une question. La mer représente donc à la fois la liberté et une limite. En refusant de conclure, Truffaut nous rend responsables de cet enfant.</p>
+</div>
+
+<p><strong>Expliquez comment Truffaut critique l'école.</strong></p>
+
+<div class="answer">
+    <p>Dès les premières minutes, l'école apparaît comme un lieu de contrainte. Les élèves copient en silence un poème que le professeur récite, et la moindre bêtise est punie. Antoine, qui n'est pas plus coupable que les autres, se retrouve au coin. Le maître humilie, crie et prédit un triste avenir à la France. Plus tard, quand Antoine écrit une rédaction inspirée par Balzac, on l'accuse de plagiat au lieu de voir son admiration. L'école manque ainsi l'occasion de le sauver. Truffaut, qui avait lui-même quitté l'école à quatorze ans, nous invite à nous demander qui a réellement échoué.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« Antoine est une victime plus qu'un délinquant. » Dans quelle mesure êtes-vous d'accord ? (“Antoine is a victim more than an offender.” How far do you agree?)</li>
+    <li>Analysez l'importance de la liberté dans le film. (Analyse the importance of freedom in the film.)</li>
+    <li>Analysez les techniques qui font de ce film une œuvre de la Nouvelle Vague. (Analyse the techniques that make this film a work of the Nouvelle Vague.)</li>
+    <li>Examinez la façon dont Truffaut critique les adultes. (Examine the way in which Truffaut criticises adults.)</li>
+    <li>Quel rôle le cinéma et la littérature jouent-ils dans la vie d'Antoine ? (What role do cinema and literature play in Antoine's life?)</li>
+    <li>La fin du film est-elle pessimiste ? (Is the ending of the film pessimistic?)</li>
+    <li>Dans quelle mesure Paris est-il un personnage du film ? (How far is Paris a character in the film?)</li>
+    <li>Analysez la relation entre Antoine et sa mère. (Analyse the relationship between Antoine and his mother.)</li>
+</ul>
+
+<div class="exam-tip">You write about 300 words for each work in Paper 2, and each essay is worth 40 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

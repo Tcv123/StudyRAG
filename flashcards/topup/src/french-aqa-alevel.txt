@@ -1,0 +1,1413 @@
+deck: French|AQA|alevel
+# AQA A-level French (7652).
+# Made by scripts/build-course.js from scripts/courses/french-aqa-alevel/.
+
+## 1.1
+le mariage ~~ marriage
+le PACS ~~ civil partnership
+l'union libre ~~ living together without being married
+se marier avec ~~ to get married to
+fonder un foyer ~~ to set up home, start a family
+s'engager ~~ to commit yourself
+le divorce ~~ divorce
+la rupture ~~ break-up
+se séparer ~~ to separate
+la garde alternée ~~ shared custody
+la pension alimentaire ~~ child maintenance
+le conjoint ~~ husband, wife or partner
+la famille monoparentale ~~ single-parent family
+la famille recomposée ~~ blended family, stepfamily
+la famille homoparentale ~~ family with same-sex parents
+la famille nombreuse ~~ large family
+le foyer ~~ household, home
+le beau-parent ~~ step-parent
+le fossé des générations ~~ generation gap
+élever un enfant ~~ to bring up a child
+les liens familiaux ~~ family ties
+soutenir ~~ to support
+se confier à ~~ to confide in
+l'autorité parentale ~~ parental authority
+l'évolution des mœurs ~~ changing social attitudes
+le taux de natalité ~~ birth rate
+reculer ~~ to fall, decline
+l'égalité des droits ~~ equal rights
+la loi ~~ law
+être en hausse ~~ to be rising
+les valeurs traditionnelles ~~ traditional values
+le modèle familial ~~ family model
+mal vu ~~ frowned upon
+s'épanouir ~~ to thrive, be fulfilled
+la stabilité ~~ stability
+le préjugé ~~ prejudice
+Say in French: The family has changed a lot. ~~ La famille a beaucoup changé.
+Say in French: Fewer couples get married. ~~ Moins de couples se marient.
+Say in French: My parents separated last year. ~~ Mes parents se sont séparés l'année dernière.
+Say in French: Divorce is no longer frowned upon. ~~ Le divorce n'est plus mal vu.
+Say in French: She has been bringing up her son alone for two years. ~~ Elle élève seule son fils depuis deux ans.
+Say in French: Children need stability. ~~ Les enfants ont besoin de stabilité.
+Say in French: They have just signed a civil partnership. ~~ Ils viennent de signer un PACS.
+Say in French: The number of single-parent families is rising. ~~ Le nombre de familles monoparentales est en hausse.
+Say in French: Marriage is no longer a duty but a choice. ~~ Le mariage n'est plus un devoir mais un choix.
+
+## 1.2
+l'internaute ~~ internet user
+le réseau social ~~ social network
+le mot de passe ~~ password
+la tablette ~~ tablet
+télécharger ~~ to download
+être branché ~~ to be connected; to be trendy
+effectuer des démarches en ligne ~~ to do official paperwork online
+le télétravail ~~ working from home
+faire des achats en ligne ~~ to shop online
+la messagerie ~~ messaging service
+l'appli ~~ app
+le moteur de recherche ~~ search engine
+le cyberharcèlement ~~ cyberbullying
+l'usurpation d'identité ~~ identity theft
+le pirate informatique ~~ hacker
+la dépendance ~~ addiction
+l'arnaque ~~ scam
+la vie privée ~~ private life, privacy
+la fracture numérique ~~ digital divide
+l'illectronisme ~~ lack of digital skills
+la zone rurale ~~ rural area
+le haut débit ~~ broadband
+le troisième âge ~~ senior citizens
+défavorisé ~~ disadvantaged
+les données personnelles ~~ personal data
+supprimer ~~ to delete
+le signalement ~~ report of harmful content
+interdire ~~ to ban
+un contrôle parental ~~ parental control
+la CNIL ~~ French data protection authority
+néfaste ~~ harmful
+un outil ~~ tool
+faciliter ~~ to make easier
+rendre service ~~ to be of help
+se déconnecter ~~ to disconnect
+un fléau ~~ scourge, plague
+Say in French: Young people use social networks every day. ~~ Les jeunes utilisent les réseaux sociaux tous les jours.
+Say in French: Technology makes life easier. ~~ La technologie facilite la vie.
+Say in French: You must protect your personal data. ~~ Il faut protéger ses données personnelles.
+Say in French: I have deleted my account. ~~ J'ai supprimé mon compte.
+Say in French: He is addicted to his phone. ~~ Il est dépendant de son téléphone.
+Say in French: Some people do not have access to the internet. ~~ Certaines personnes n'ont pas accès à Internet.
+Say in French: More and more people work from home. ~~ De plus en plus de gens font du télétravail.
+Say in French: Cyberbullying can have serious consequences. ~~ Le cyberharcèlement peut avoir de graves conséquences.
+Say in French: Never give your password to strangers. ~~ Ne donnez jamais votre mot de passe à des inconnus.
+
+## 1.3
+le bénévolat ~~ voluntary work
+le/la bénévole ~~ volunteer
+faire du bénévolat ~~ to do voluntary work
+s'engager dans une association ~~ to get involved in a charity
+le service civique ~~ civic service
+donner de son temps ~~ to give some of your time
+une association caritative ~~ charity
+une ONG ~~ non-governmental organisation
+la Croix-Rouge ~~ the Red Cross
+les Restos du cœur ~~ French food charity founded in 1985
+le don ~~ donation
+collecter des fonds ~~ to raise funds
+distribuer des repas ~~ to hand out meals
+le soutien scolaire ~~ help with schoolwork
+rendre visite à ~~ to visit (a person)
+accueillir ~~ to welcome
+la maraude ~~ night round to help homeless people
+trier les vêtements ~~ to sort clothes
+les sans-abri ~~ homeless people
+les démunis ~~ people in need
+les personnes isolées ~~ lonely people
+les sinistrés ~~ disaster victims
+la misère ~~ extreme poverty
+à l'écart de la société ~~ on the edge of society
+se sentir utile ~~ to feel useful
+faire des rencontres ~~ to meet people
+acquérir de l'expérience ~~ to gain experience
+valoriser son CV ~~ to improve your CV
+l'épanouissement ~~ personal fulfilment
+par solidarité ~~ out of solidarity
+gratifiant ~~ rewarding
+désintéressé ~~ selfless
+l'entraide ~~ helping each other
+remplacer l'État ~~ to take the place of the State
+manquer de bras ~~ to be short of helpers
+durable ~~ lasting
+Say in French: Millions of French people do voluntary work. ~~ Des millions de Français font du bénévolat.
+Say in French: She helps homeless people every Friday. ~~ Elle aide les sans-abri tous les vendredis.
+Say in French: I would like to join a charity. ~~ Je voudrais m'engager dans une association.
+Say in French: Volunteers are not paid. ~~ Les bénévoles ne sont pas payés.
+Say in French: It is a rewarding experience. ~~ C'est une expérience gratifiante.
+Say in French: He wants to feel useful. ~~ Il veut se sentir utile.
+Say in French: Charities need young people. ~~ Les associations ont besoin de jeunes.
+Say in French: We raised two thousand euros. ~~ Nous avons collecté deux mille euros.
+Say in French: Thanks to them, nobody is left alone. ~~ Grâce à eux, personne n'est laissé seul.
+
+## 2.1
+l'immigré(e) ~~ immigrant
+le pays d'origine ~~ home country
+la double culture ~~ belonging to two cultures
+le descendant d'immigrés ~~ child of immigrants
+issu de l'immigration ~~ from an immigrant background
+la main-d'œuvre ~~ workforce
+contribuer à ~~ to contribute to
+la croissance économique ~~ economic growth
+le secteur du bâtiment ~~ building industry
+créer une entreprise ~~ to set up a business
+payer des impôts ~~ to pay taxes
+combler un manque ~~ to fill a gap
+le vivre-ensemble ~~ living together in harmony
+la mixité sociale ~~ social mix
+le métissage ~~ mixing of cultures
+s'intégrer ~~ to integrate
+partager des valeurs ~~ to share values
+la tolérance ~~ tolerance
+le patrimoine ~~ heritage
+la cuisine du monde ~~ world food
+le mélange ~~ mixture
+l'ouverture d'esprit ~~ open-mindedness
+une richesse ~~ an asset, a source of wealth
+la francophonie ~~ the French-speaking world
+la lutte contre le racisme ~~ the fight against racism
+le respect mutuel ~~ mutual respect
+l'égalité des chances ~~ equal opportunities
+la laïcité ~~ separation of religion and State
+le brassage ~~ mixing (of people)
+surmonter les préjugés ~~ to overcome prejudice
+enrichir ~~ to enrich
+s'ouvrir au monde ~~ to open up to the world
+être fier de ses racines ~~ to be proud of your roots
+la diversité ethnique ~~ ethnic diversity
+une chance ~~ a piece of luck, an opportunity
+bénéfique ~~ beneficial
+Say in French: France is a multicultural society. ~~ La France est une société multiculturelle.
+Say in French: Diversity is an asset. ~~ La diversité est une richesse.
+Say in French: Immigrants contribute to the economy. ~~ Les immigrés contribuent à l'économie.
+Say in French: Her parents were born in Algeria. ~~ Ses parents sont nés en Algérie.
+Say in French: We must respect all cultures. ~~ Il faut respecter toutes les cultures.
+Say in French: He is proud of his roots. ~~ Il est fier de ses racines.
+Say in French: They came to France to work. ~~ Ils sont venus en France pour travailler.
+Say in French: Music brings people together. ~~ La musique rapproche les gens.
+Say in French: Without them, many restaurants would close. ~~ Sans eux, beaucoup de restaurants fermeraient.
+
+## 2.2
+l'exclusion sociale ~~ social exclusion
+les marginalisés ~~ people on the edge of society
+un SDF (sans domicile fixe) ~~ homeless person
+le chômeur de longue durée ~~ long-term unemployed person
+le sans-papiers ~~ undocumented migrant
+le handicap ~~ disability
+la banlieue ~~ suburb
+un quartier défavorisé ~~ deprived area
+la cité ~~ housing estate
+un bidonville ~~ shanty town
+un foyer d'accueil ~~ hostel, shelter
+le logement social ~~ social housing
+le seuil de pauvreté ~~ poverty line
+tomber dans la misère ~~ to fall into extreme poverty
+la perte d'emploi ~~ loss of a job
+l'échec scolaire ~~ failure at school
+la barrière de la langue ~~ language barrier
+le repli sur soi ~~ withdrawal into yourself
+se sentir rejeté ~~ to feel rejected
+subir des discriminations ~~ to suffer discrimination
+la honte ~~ shame
+la solitude ~~ loneliness
+le mépris ~~ contempt
+être montré du doigt ~~ to be pointed at, blamed
+les aides sociales ~~ benefits
+le RSA ~~ basic benefit for people with no income
+héberger ~~ to give shelter to
+l'alphabétisation ~~ teaching people to read and write
+les cours de français ~~ French lessons
+la réinsertion ~~ getting back into society
+s'en sortir ~~ to get through, get out of trouble
+être à la charge de ~~ to be a burden on
+l'indifférence ~~ indifference
+juger ~~ to judge
+tendre la main à ~~ to reach out to
+lutter contre ~~ to fight against
+Say in French: Many people live below the poverty line. ~~ Beaucoup de gens vivent sous le seuil de pauvreté.
+Say in French: He has been homeless for three years. ~~ Il est sans abri depuis trois ans.
+Say in French: She feels rejected by society. ~~ Elle se sent rejetée par la société.
+Say in French: Everyone has the right to housing. ~~ Tout le monde a droit à un logement.
+Say in French: They do not dare to ask for help. ~~ Ils n'osent pas demander de l'aide.
+Say in French: Young people from the suburbs suffer discrimination. ~~ Les jeunes de banlieue subissent des discriminations.
+Say in French: We must fight against exclusion. ~~ Il faut lutter contre l'exclusion.
+Say in French: Charities offer free French lessons. ~~ Des associations proposent des cours de français gratuits.
+Say in French: He managed to find a job. ~~ Il a réussi à trouver un emploi.
+
+## 2.3
+la délinquance ~~ crime (in general), delinquency
+commettre un délit ~~ to commit an offence
+le vol ~~ theft
+l'agression ~~ assault
+le trafic de drogue ~~ drug dealing
+le récidiviste ~~ repeat offender
+le tribunal ~~ court
+le juge ~~ judge
+l'avocat ~~ lawyer
+la victime ~~ victim
+condamner à ~~ to sentence to
+coupable ~~ guilty
+le détenu ~~ prisoner
+la cellule ~~ cell
+la surpopulation carcérale ~~ prison overcrowding
+le surveillant ~~ prison officer
+purger une peine ~~ to serve a sentence
+la libération ~~ release
+une amende ~~ fine
+le bracelet électronique ~~ electronic tag
+le travail d'intérêt général ~~ community service
+le sursis ~~ suspended sentence
+la peine de mort ~~ death penalty
+la prison à vie ~~ life imprisonment
+la réinsertion ~~ return to normal life
+suivre une formation ~~ to do a training course
+la récidive ~~ reoffending
+faire ses preuves ~~ to prove yourself
+une deuxième chance ~~ a second chance
+prévenir ~~ to prevent; to warn
+dissuader ~~ to deter
+sévère ~~ strict
+laxiste ~~ too soft, lax
+humiliant ~~ humiliating
+rendre justice ~~ to do justice
+la sécurité ~~ safety, security
+Say in French: French prisons are overcrowded. ~~ Les prisons françaises sont surpeuplées.
+Say in French: The death penalty was abolished in 1981. ~~ La peine de mort a été abolie en 1981.
+Say in French: He was sentenced to a fine. ~~ Il a été condamné à une amende.
+Say in French: Prison does not solve everything. ~~ La prison ne résout pas tout.
+Say in French: She was the victim of a theft. ~~ Elle a été victime d'un vol.
+Say in French: Prisoners need training. ~~ Les détenus ont besoin d'une formation.
+Say in French: The judge gave him a second chance. ~~ Le juge lui a donné une deuxième chance.
+Say in French: Some people think that justice is too soft. ~~ Certains pensent que la justice est trop laxiste.
+Say in French: It is better to prevent than to punish. ~~ Il vaut mieux prévenir que punir.
+
+## 3.1
+le patrimoine ~~ heritage
+le monument historique ~~ listed building
+le chef-d'œuvre ~~ masterpiece
+le château ~~ castle
+la cathédrale ~~ cathedral
+le site classé ~~ protected site
+sauvegarder ~~ to safeguard
+restaurer ~~ to restore
+la rénovation ~~ renovation
+l'entretien ~~ upkeep, maintenance
+subventionner ~~ to subsidise
+le mécénat ~~ sponsorship of the arts
+la gastronomie ~~ fine food and drink
+le savoir-faire ~~ know-how, skill
+l'artisan ~~ craftsman, craftswoman
+transmettre ~~ to pass on
+la langue régionale ~~ regional language
+la coutume ~~ custom
+le tourisme de masse ~~ mass tourism
+attirer des visiteurs ~~ to attract visitors
+la retombée économique ~~ economic benefit
+abîmer ~~ to damage
+l'afflux ~~ influx
+durable ~~ sustainable
+l'identité culturelle ~~ cultural identity
+être attaché à ~~ to be attached to
+la fierté ~~ pride
+la mémoire ~~ memory
+appartenir à ~~ to belong to
+le rayonnement ~~ influence (of a culture)
+un gaspillage ~~ waste
+rendre accessible ~~ to make accessible
+se moderniser ~~ to modernise
+conserver ~~ to keep, preserve
+rentable ~~ profitable
+précieux ~~ precious
+Say in French: France is proud of its heritage. ~~ La France est fière de son patrimoine.
+Say in French: Millions of tourists visit the Louvre. ~~ Des millions de touristes visitent le Louvre.
+Say in French: The castle must be restored. ~~ Il faut restaurer le château.
+Say in French: Notre-Dame burned in April 2019. ~~ Notre-Dame a brûlé en avril 2019.
+Say in French: Tourism creates jobs. ~~ Le tourisme crée des emplois.
+Say in French: Traditions are passed on from one generation to the next. ~~ Les traditions se transmettent d'une génération à l'autre.
+Say in French: Some sites receive too many visitors. ~~ Certains sites reçoivent trop de visiteurs.
+Say in French: Heritage belongs to everyone. ~~ Le patrimoine appartient à tous.
+Say in French: The baguette has been on UNESCO's list since 2022. ~~ La baguette est inscrite sur la liste de l'UNESCO depuis 2022.
+
+## 3.2
+le chanteur / la chanteuse ~~ singer
+les paroles ~~ lyrics
+la chanson à texte ~~ song with meaningful lyrics
+enregistrer ~~ to record
+la maison de disques ~~ record company
+l'auteur-compositeur ~~ singer-songwriter
+la variété française ~~ French mainstream pop
+le rap ~~ rap
+le raï ~~ raï, popular music from Algeria
+le zouk ~~ dance music from the French Caribbean
+la musique électronique ~~ electronic music
+le mélange des genres ~~ mix of styles
+écouter en streaming ~~ to stream
+le concert ~~ concert
+la tournée ~~ tour
+le public ~~ audience
+le tube ~~ hit
+passer à la radio ~~ to be played on the radio
+le quota ~~ quota
+la loi Toubon ~~ 1994 law protecting the French language
+diffuser ~~ to broadcast
+concurrencer ~~ to compete with
+la domination anglo-saxonne ~~ dominance of English-speaking culture
+faire vivre une langue ~~ to keep a language alive
+dénoncer ~~ to speak out against
+l'engagement ~~ commitment to a cause
+la banlieue ~~ suburb
+l'exil ~~ exile
+le chagrin d'amour ~~ heartbreak
+la contestation ~~ protest
+entraînant ~~ catchy
+émouvant ~~ moving
+vulgaire ~~ vulgar, crude
+s'identifier à ~~ to identify with
+rassembler ~~ to bring together
+exprimer ~~ to express
+Say in French: Rap is very popular in France. ~~ Le rap est très populaire en France.
+Say in French: The lyrics are more important than the tune. ~~ Les paroles sont plus importantes que la mélodie.
+Say in French: Music brings generations together. ~~ La musique rassemble les générations.
+Say in French: Stromae is a Belgian singer. ~~ Stromae est un chanteur belge.
+Say in French: Radio stations must play songs in French. ~~ Les radios doivent passer des chansons en français.
+Say in French: I listen to music on my phone. ~~ J'écoute de la musique sur mon téléphone.
+Say in French: He writes his own songs. ~~ Il écrit ses propres chansons.
+Say in French: This festival has existed since 1982. ~~ Cette fête existe depuis 1982.
+Say in French: Her songs speak out against violence. ~~ Ses chansons dénoncent la violence.
+
+## 3.3
+le réalisateur / la réalisatrice ~~ director
+tourner un film ~~ to shoot a film
+le scénario ~~ script
+le court métrage ~~ short film
+le long métrage ~~ feature film
+le tournage ~~ filming
+le septième art ~~ the seventh art, cinema
+le personnage ~~ character
+la bande-son ~~ soundtrack
+le montage ~~ editing
+l'intrigue ~~ plot
+en version originale ~~ in the original language
+le cinéphile ~~ film lover
+la salle de cinéma ~~ cinema (building)
+l'entrée ~~ admission, ticket sold
+le box-office ~~ box office
+la subvention ~~ subsidy
+l'exception culturelle ~~ protection of culture from free trade
+la récompense ~~ award
+le festival ~~ festival
+la Palme d'or ~~ top prize at Cannes
+le chef-d'œuvre ~~ masterpiece
+faire un carton ~~ to be a big hit
+la critique ~~ review; critics
+la plateforme ~~ streaming service
+concurrencer ~~ to compete with
+muet ~~ silent
+parlant ~~ with sound
+les effets spéciaux ~~ special effects
+s'adapter ~~ to adapt
+bouleversant ~~ deeply moving
+divertissant ~~ entertaining
+faire réfléchir ~~ to make people think
+prévisible ~~ predictable
+le miroir de la société ~~ mirror of society
+démodé ~~ old-fashioned
+Say in French: Cinema was born in France. ~~ Le cinéma est né en France.
+Say in French: This film makes you think. ~~ Ce film fait réfléchir.
+Say in French: The Cannes festival takes place in May. ~~ Le festival de Cannes a lieu en mai.
+Say in French: She won the Palme d'or in 2023. ~~ Elle a remporté la Palme d'or en 2023.
+Say in French: French people love comedies. ~~ Les Français adorent les comédies.
+Say in French: The film was shot in the suburbs. ~~ Le film a été tourné en banlieue.
+Say in French: I prefer to watch films in the original language. ~~ Je préfère regarder les films en version originale.
+Say in French: Tickets are too expensive for students. ~~ Les billets sont trop chers pour les étudiants.
+Say in French: Streaming services compete with cinemas. ~~ Les plateformes concurrencent les salles de cinéma.
+
+## 4.1
+le droit de vote ~~ right to vote
+voter pour ~~ to vote for
+l'électeur ~~ voter
+le bulletin de vote ~~ ballot paper
+l'urne ~~ ballot box
+l'abstention ~~ not voting, abstention
+l'élection présidentielle ~~ presidential election
+le premier tour ~~ first round
+le scrutin ~~ ballot, vote
+le candidat ~~ candidate
+la campagne électorale ~~ election campaign
+élire ~~ to elect
+l'engagement politique ~~ political commitment
+militer ~~ to be an activist
+adhérer à un parti ~~ to join a party
+signer une pétition ~~ to sign a petition
+manifester ~~ to demonstrate
+descendre dans la rue ~~ to take to the streets
+le député ~~ member of the National Assembly
+l'Assemblée nationale ~~ National Assembly
+le maire ~~ mayor
+le pouvoir ~~ power
+la majorité ~~ majority; age of 18
+le citoyen ~~ citizen
+se méfier de ~~ to distrust
+la promesse ~~ promise
+tenir parole ~~ to keep your word
+se sentir écouté ~~ to feel listened to
+la corruption ~~ corruption
+déçu ~~ disappointed
+la maturité ~~ maturity
+influençable ~~ easily influenced
+avoir son mot à dire ~~ to have a say
+le devoir civique ~~ civic duty
+faire entendre sa voix ~~ to make your voice heard
+l'avenir ~~ future
+Say in French: You can vote at eighteen in France. ~~ On peut voter à dix-huit ans en France.
+Say in French: Many young people do not vote. ~~ Beaucoup de jeunes ne votent pas.
+Say in French: Politicians do not keep their promises. ~~ Les hommes politiques ne tiennent pas leurs promesses.
+Say in French: I am too young to vote. ~~ Je suis trop jeune pour voter.
+Say in French: Voting is a right and a duty. ~~ Voter est un droit et un devoir.
+Say in French: They have organised a demonstration. ~~ Ils ont organisé une manifestation.
+Say in French: Young people want to have a say. ~~ Les jeunes veulent avoir leur mot à dire.
+Say in French: She joined a party last year. ~~ Elle a adhéré à un parti l'année dernière.
+Say in French: At sixteen, you are easily influenced. ~~ À seize ans, on est facilement influençable.
+
+## 4.2
+la grève ~~ strike
+faire grève ~~ to go on strike
+le gréviste ~~ striker
+le préavis de grève ~~ notice of a strike
+la grève générale ~~ general strike
+le mouvement social ~~ industrial action, protest movement
+le syndicat ~~ trade union
+syndiqué ~~ belonging to a union
+la négociation ~~ negotiation
+la revendication ~~ demand
+le salarié ~~ employee
+le patronat ~~ employers
+la manifestation ~~ demonstration
+le cortège ~~ march, procession
+le blocage ~~ blockade
+la banderole ~~ banner
+le slogan ~~ slogan
+le gilet jaune ~~ yellow vest protester
+la perturbation ~~ disruption
+le casseur ~~ rioter
+les forces de l'ordre ~~ police
+la tension ~~ tension
+l'émeute ~~ riot
+dégénérer ~~ to turn violent
+la hausse des salaires ~~ pay rise
+le pouvoir d'achat ~~ purchasing power
+la réforme des retraites ~~ pension reform
+les conditions de travail ~~ working conditions
+les acquis sociaux ~~ social benefits won in the past
+revendiquer ~~ to demand
+céder ~~ to give way
+retirer un projet de loi ~~ to withdraw a bill
+obtenir gain de cause ~~ to win your case
+le rapport de force ~~ balance of power
+le service minimum ~~ minimum service
+mener à ~~ to lead to
+Say in French: The teachers are on strike today. ~~ Les professeurs sont en grève aujourd'hui.
+Say in French: Thousands of people demonstrated in Paris. ~~ Des milliers de personnes ont manifesté à Paris.
+Say in French: The unions are asking for a pay rise. ~~ Les syndicats demandent une hausse des salaires.
+Say in French: The government refuses to negotiate. ~~ Le gouvernement refuse de négocier.
+Say in French: The right to strike is in the Constitution. ~~ Le droit de grève est inscrit dans la Constitution.
+Say in French: Trains were cancelled because of the strike. ~~ Des trains ont été annulés à cause de la grève.
+Say in French: They have won their case. ~~ Ils ont obtenu gain de cause.
+Say in French: Strikers lose their wages. ~~ Les grévistes perdent leur salaire.
+Say in French: Few employees belong to a union. ~~ Peu de salariés sont syndiqués.
+
+## 4.3
+le demandeur d'asile ~~ asylum seeker
+le réfugié ~~ refugee
+le titre de séjour ~~ residence permit
+clandestin ~~ illegal, undocumented
+régulariser ~~ to give legal status to
+la frontière ~~ border
+la politique migratoire ~~ immigration policy
+le projet de loi ~~ bill
+durcir la loi ~~ to toughen the law
+expulser ~~ to deport
+le regroupement familial ~~ family reunion (bringing relatives over)
+la naturalisation ~~ becoming a citizen
+la gauche ~~ the left
+la droite ~~ the right
+l'extrême droite ~~ the far right
+le Rassemblement national ~~ National Rally, far-right party
+le parti au pouvoir ~~ party in power
+le chef de file ~~ leader
+la préférence nationale ~~ giving French people priority
+le discours ~~ speech; way of talking
+la xénophobie ~~ xenophobia, hatred of foreigners
+le bouc émissaire ~~ scapegoat
+l'insécurité ~~ crime, lack of safety
+la dédiabolisation ~~ making a party look respectable
+le sondage ~~ opinion poll
+le second tour ~~ second round
+faire barrage à ~~ to block, stop from winning
+l'électorat ~~ voters
+la montée ~~ rise
+convaincre ~~ to win over
+être engagé ~~ to be politically committed
+SOS Racisme ~~ anti-racism organisation founded in 1984
+la marche pour l'égalité ~~ march for equality
+avoir le droit de vote ~~ to have the right to vote
+se porter candidat ~~ to stand for election
+représenter ~~ to represent
+Say in French: Immigration divides the political parties. ~~ L'immigration divise les partis politiques.
+Say in French: The far right wants to close the borders. ~~ L'extrême droite veut fermer les frontières.
+Say in French: The left defends the rights of refugees. ~~ La gauche défend les droits des réfugiés.
+Say in French: The law was passed in January 2024. ~~ La loi a été adoptée en janvier 2024.
+Say in French: Many immigrants cannot vote. ~~ Beaucoup d'immigrés ne peuvent pas voter.
+Say in French: She became leader of the party in 2011. ~~ Elle est devenue chef du parti en 2011.
+Say in French: Foreigners are not responsible for unemployment. ~~ Les étrangers ne sont pas responsables du chômage.
+Say in French: He is waiting for his residence permit. ~~ Il attend son titre de séjour.
+Say in French: The party has changed its name but not its ideas. ~~ Le parti a changé de nom mais pas d'idées.
+
+## T.1
+l'absurde (m) ~~ the absurd
+l'indifférence (f) ~~ indifference
+l'enterrement (m) ~~ funeral
+le deuil ~~ mourning
+un étranger ~~ stranger, outsider
+le narrateur ~~ narrator
+la chaleur accablante ~~ overwhelming heat
+le meurtre ~~ murder
+l'accusé (m) ~~ the accused
+le procureur ~~ prosecutor
+le juge d'instruction ~~ examining judge
+l'aumônier (m) ~~ chaplain
+la condamnation à mort ~~ death sentence
+les conventions sociales ~~ social conventions
+jouer le jeu ~~ to play the game, conform
+la sensation physique ~~ physical sensation
+Who wrote L'Étranger? ~~ Albert Camus.
+When was the novel published? ~~ 1942.
+Where is the story set? ~~ In and around Algiers.
+What news opens the novel? ~~ The death of Meursault's mother.
+Where had Meursault's mother been living? ~~ In an old people's home at Marengo.
+Who tells the story? ~~ Meursault himself.
+What does Meursault do the day after the funeral? ~~ He goes swimming and meets Marie.
+Which neighbour asks Meursault to write a letter? ~~ Raymond Sintès.
+What does old Salamano lose? ~~ His dog.
+Who owns the hut by the sea? ~~ Masson.
+Whom does Meursault kill? ~~ An unnamed Arab man.
+How many shots does Meursault fire in all? ~~ Five.
+What does the examining judge wave in front of Meursault? ~~ A crucifix.
+Which sentence does the court give? ~~ Death by guillotine.
+Who visits Meursault in his cell near the end? ~~ The prison chaplain.
+How many parts does the novel have? ~~ Two.
+Which event ends the first part? ~~ The killing on the beach.
+What does Meursault answer when Marie asks if he loves her? ~~ That it means nothing but probably not.
+What does Meursault's boss offer him? ~~ A job in Paris.
+Which philosophical idea is linked with the novel? ~~ The absurd.
+Why does Meursault shock the director of the home? ~~ He does not cry and does not ask to see the body.
+Why does Meursault agree to write Raymond's letter? ~~ He sees no reason to refuse.
+What physical force seems to push Meursault on the beach? ~~ The sun and its blinding light.
+Why are the four later shots so important at the trial? ~~ They make the killing look deliberate.
+What does the prosecutor talk about most? ~~ Meursault's behaviour at the funeral.
+What do we learn about the dead man? ~~ Almost nothing, not even his name.
+Which witness says that the killing was “un malheur”, a stroke of bad luck? ~~ Céleste.
+What does the café au lait come to stand for at the trial? ~~ A lack of proper grief.
+How is Meursault described by the judge as the inquiry goes on? ~~ As “Monsieur l'Antéchrist”.
+
+## T.2
+sans-abri (m/f) ~~ homeless person
+un foyer ~~ shelter; home
+la rue ~~ the street
+surdoué ~~ gifted
+la solitude ~~ loneliness
+le deuil ~~ mourning
+la dépression ~~ depression
+l'exclusion (f) ~~ exclusion
+apprivoiser ~~ to tame, win the trust of
+une amitié improbable ~~ unlikely friendship
+s'en sortir ~~ to pull through, cope
+abandonner ~~ to abandon
+le regard des autres ~~ the way others see you
+la narratrice ~~ (female) narrator
+grandir ~~ to grow up
+l'impuissance (f) ~~ powerlessness
+Who wrote No et moi? ~~ Delphine de Vigan.
+When was the novel published? ~~ 2007.
+Who tells the story? ~~ Lou.
+How old is Lou at the start? ~~ 13.
+Why is Lou in a class with older pupils? ~~ She is very gifted and has skipped two years.
+Where does Lou first meet No? ~~ At the Gare d'Austerlitz.
+What is No's full name? ~~ Nolwenn.
+How old is No? ~~ 18.
+What does Lou have to prepare for Monsieur Marin's class? ~~ A talk about homeless people.
+What is Lucas like at school? ~~ Two years behind and often in trouble.
+Where are Lucas's parents? ~~ Away, so he lives alone.
+What tragedy has hit Lou's family? ~~ Her baby sister died.
+What was the name of Lou's sister? ~~ Thaïs.
+What has happened to Lou's mother since then? ~~ She has fallen into a deep depression.
+What does Lou persuade her parents to do? ~~ Let No live with them.
+What job does No find? ~~ Cleaning rooms in a hotel.
+Who is Loïc? ~~ The boy No loved, who left for Ireland.
+Where does No go after leaving Lou's home? ~~ To Lucas's flat.
+How does the friendship end? ~~ No leaves Lou behind at the station.
+Which station do Lou and No go to at the end? ~~ Saint-Lazare.
+Why does Lou spend time in railway stations? ~~ She likes to watch people's emotions.
+What hobby shows how Lou tries to control the world? ~~ She runs experiments and collects words.
+Why did No's mother reject her? ~~ No was born after her mother was raped.
+What happens when No goes to see her mother in Ivry? ~~ Her mother does not open the door.
+How does No's presence first change Lou's mother? ~~ She begins to talk and take part in life again.
+What does No keep asking Lou? ~~ Whether they are “together”.
+Why does No's job go wrong? ~~ She is overworked and badly treated.
+Why does Lou's father ask No to leave? ~~ She has started drinking and taking things again.
+How do Lou and Lucas react when No has nowhere to go? ~~ They hide her in his flat.
+
+## T.3
+une bille ~~ marble
+l'étoile jaune ~~ yellow star
+le salon de coiffure ~~ barber's shop
+la fuite ~~ flight, escape
+la zone libre ~~ free zone
+la ligne de démarcation ~~ demarcation line
+un passeur ~~ guide who smuggles people across
+les papiers d'identité ~~ identity papers
+l'interrogatoire (m) ~~ questioning
+se débrouiller ~~ to manage, cope
+la débrouillardise ~~ resourcefulness
+la fraternité ~~ brotherhood
+l'innocence perdue ~~ lost innocence
+un collaborateur ~~ collaborator
+la peur ~~ fear
+survivre ~~ to survive
+Who wrote Un sac de billes? ~~ Joseph Joffo.
+When was the book published? ~~ 1973.
+Who tells the story? ~~ Joseph, the younger brother.
+How old is Joseph when the brothers leave Paris? ~~ 10.
+What is the father's job? ~~ He is a barber.
+What does Joseph exchange for a bag of marbles? ~~ His yellow star.
+Who gives Joseph the marbles? ~~ His friend Zérati.
+Where are the two brothers told to go first? ~~ To Menton, in the free zone.
+Who are waiting for them in Menton? ~~ Their brothers Henri and Albert.
+Who saves the boys on the train to Dax? ~~ A priest.
+What do the boys have to cross at night? ~~ The demarcation line.
+Which city lets them see the sea for the first time? ~~ Marseille.
+Which army is in Nice when they arrive there? ~~ The Italian army.
+What is Moisson Nouvelle? ~~ A youth camp linked with Vichy.
+What was the Hotel Excelsior in Nice used for? ~~ It was the Gestapo's headquarters.
+What do the boys pretend to be when they are questioned? ~~ Catholics from Algeria.
+What happens to the father? ~~ He dies in Auschwitz.
+Which word best describes the kind of book this is? ~~ autobiographical.
+What does the father hit Joseph for not doing? ~~ Hiding that he is Jewish.
+Why does the father slap Joseph on the last evening? ~~ To teach him never to admit that he is a Jew.
+Why is the scene with the SS men in the barber's shop ironic? ~~ They are shaved by a Jew without knowing it.
+What does the father say to the SS men at the end of that scene? ~~ That all the people in the shop are Jewish.
+How does Maurice earn money near the demarcation line? ~~ He leads other people across.
+How do Henri and the family's papers help after the parents' arrest in Pau? ~~ He manages to get their parents released.
+What changes in Nice in September 1943? ~~ The Germans replace the Italians.
+How do the boys explain that they are circumcised? ~~ They say it was done for medical reasons.
+Who gets the certificates that save the boys in Nice? ~~ A priest who will not give up.
+Why does Joseph's stay with the bookseller require silence? ~~ The man hates Jews and does not know Joseph is one.
+What does Joseph do for the bookseller's family at the Liberation? ~~ He protects them from being shot.
+
+## T.4
+une nouvelle ~~ short story
+la diligence ~~ stagecoach
+l'auberge (f) ~~ inn
+l'occupant (m) ~~ occupying power
+la bourgeoisie ~~ middle class
+une prostituée ~~ prostitute
+l'hypocrisie (f) ~~ hypocrisy
+l'égoïsme (m) ~~ selfishness
+la lâcheté ~~ cowardice
+le mépris ~~ contempt
+céder ~~ to give in
+sacrifier ~~ to sacrifice
+la générosité ~~ generosity
+le patriotisme ~~ patriotism
+un huis clos ~~ closed setting
+la satire ~~ satire
+Who wrote Boule de Suif? ~~ Guy de Maupassant.
+When was the story published? ~~ 1880.
+Where do they want to go? ~~ Le Havre.
+How do they travel? ~~ In a horse-drawn coach.
+What is Boule de Suif's real name? ~~ Élisabeth Rousset.
+What is Boule de Suif's job? ~~ She is a prostitute.
+Why is she called “Boule de Suif”? ~~ She is small and very round.
+What does she take out from under the seat? ~~ A basket full of food.
+How does Loiseau earn his living? ~~ He sells wine.
+Which character is known as a “democrat”? ~~ Cornudet.
+Who are the two women in religious dress? ~~ Two nuns.
+Who stops the travellers from leaving the inn? ~~ A Prussian officer.
+What does the officer want? ~~ To sleep with Boule de Suif.
+How does Boule de Suif first answer him? ~~ She refuses.
+Who runs the inn? ~~ Monsieur Follenvie.
+What does Boule de Suif do in the last lines? ~~ She weeps in silence.
+Which tune does Cornudet whistle at the end? ~~ La Marseillaise.
+Why does the coach represent French society? ~~ It holds nobles, middle-class people, nuns, a republican and an outcast.
+Why are the rich travellers really going to Le Havre? ~~ To protect their business and money.
+How do the others treat Boule de Suif when the journey begins? ~~ They whisper insults and ignore her.
+What changes their attitude for the first time? ~~ They are hungry and she offers to share.
+Why did Boule de Suif leave Rouen? ~~ She had attacked a Prussian soldier in her home.
+Which leader does she support? ~~ Napoleon III.
+How do the travellers react at first when they hear the officer's demand? ~~ They are angry and stand with her.
+What makes them change their minds? ~~ They are bored and want to leave.
+How do they try to persuade her? ~~ They tell stories of women who gave themselves for a cause.
+Whose words help most to break her resistance? ~~ The older nun's.
+What does the older nun suggest? ~~ That an act may be right if the aim is good.
+How does Cornudet behave during the plot? ~~ He disapproves but does nothing to stop it.
+
+## T.5
+un faux dévot ~~ person who pretends to be religious
+l'hypocrisie (f) ~~ hypocrisy
+un imposteur ~~ impostor
+crédule ~~ gullible
+l'aveuglement (m) ~~ blindness (to the truth)
+démasquer ~~ to unmask
+la servante ~~ maid
+le chef de famille ~~ head of the family
+un mariage forcé ~~ forced marriage
+déshériter ~~ to disinherit
+une ruse ~~ trick
+le comique de situation ~~ comedy of situation
+le comique de répétition ~~ comedy through repetition
+un alexandrin ~~ twelve-syllable line
+la bienséance ~~ rules of decency on stage
+le dénouement ~~ ending, resolution
+Who wrote Le Tartuffe? ~~ Molière.
+Which king protected Molière? ~~ Louis XIV.
+What kind of play is Le Tartuffe? ~~ A comedy in verse.
+How many acts does the play have? ~~ Five.
+When was the final version allowed on stage? ~~ 1669.
+Who is the master of the house? ~~ Orgon.
+What does Tartuffe pretend to be? ~~ A deeply religious man.
+Who is Elmire? ~~ Orgon's second wife.
+Who is Dorine? ~~ The outspoken maid.
+Whom does Mariane love? ~~ Valère.
+Whom does Orgon want Mariane to marry? ~~ Tartuffe.
+Who is Damis? ~~ Orgon's hot-headed son.
+Which character is Orgon's mother? ~~ Madame Pernelle.
+Where does Orgon hide to learn the truth? ~~ Under a table.
+What does Orgon give Tartuffe? ~~ His house and all his property.
+Who comes to tell the family to leave the house? ~~ Monsieur Loyal.
+Who is arrested at the end? ~~ Tartuffe.
+Who puts everything right at the end? ~~ The King, through his officer.
+Why does Molière keep Tartuffe off the stage for two acts? ~~ The others' arguments make us curious and suspicious.
+What makes “Le pauvre homme !” funny in Act 1? ~~ Orgon says it about the healthy Tartuffe and ignores his sick wife.
+How did Tartuffe first win Orgon over? ~~ He prayed loudly near him in church.
+What does Tartuffe ask Dorine to do when he first meets her? ~~ Cover her chest with a handkerchief.
+What does Tartuffe do when he is alone with Elmire? ~~ He declares his desire for her.
+Why does Elmire agree not to tell her husband at first? ~~ She wants Tartuffe to support Mariane's marriage to Valère.
+How does Orgon react when Damis accuses Tartuffe? ~~ He throws his son out and disinherits him.
+How does Tartuffe defend himself against Damis? ~~ He calls himself a wicked sinner, and Orgon admires him all the more.
+Which plan does Elmire use in Act 4? ~~ She pretends to give in to Tartuffe while her husband listens.
+Why is Orgon in danger because of a box? ~~ It holds papers of a friend who was against the King.
+Who still defends Tartuffe at the start of Act 5? ~~ Madame Pernelle.
+
+## F.1
+la banlieue ~~ suburbs
+la cité ~~ housing estate
+une émeute ~~ riot
+une bavure policière ~~ case of police misconduct
+la garde à vue ~~ police custody
+la haine ~~ hatred
+l'exclusion sociale (f) ~~ social exclusion
+le chômage ~~ unemployment
+un cercle vicieux ~~ vicious circle
+le verlan ~~ back slang
+le réalisateur ~~ film director
+un plan-séquence ~~ long take
+un gros plan ~~ close-up
+la bande sonore ~~ soundtrack
+le noir et blanc ~~ black and white
+une fin ouverte ~~ open ending
+Who directed La Haine? ~~ Mathieu Kassovitz.
+Who are the three main characters? ~~ Vinz, Hubert and Saïd.
+What is unusual about how the film looks? ~~ It is in black and white.
+Where do the three friends live? ~~ On a housing estate outside Paris.
+Who is Abdel? ~~ A young man badly hurt by the police.
+What has Vinz found? ~~ A gun lost by a policeman.
+What does Hubert do as a sport? ~~ Boxing.
+What has happened to Hubert's gym? ~~ It was burnt down in the riot.
+What religion is Vinz's family? ~~ Jewish.
+Where do Saïd's roots lie? ~~ In North Africa.
+Why do the friends go to Paris? ~~ To collect money that is owed to Saïd.
+What do they miss in Paris? ~~ The last train home.
+What keeps appearing on the screen? ~~ The time.
+Which animal does Vinz say that he has seen? ~~ A cow.
+Who dies of his injuries during the film? ~~ Abdel.
+Who is shot in the final scene? ~~ Vinz.
+Which prize did Kassovitz win at Cannes? ~~ Best Director.
+Which phrase is repeated by the voice at the start and end? ~~ “Jusqu'ici tout va bien”.
+Why does the film open with news pictures of riots? ~~ It links the story to real events in France.
+What does the story of the man falling from a building mean? ~~ Society is heading for disaster while telling itself all is well.
+What does Vinz promise to do if Abdel dies? ~~ Kill a policeman.
+How is Hubert different from Vinz? ~~ He wants to leave and believes that hatred breeds hatred.
+What is Saïd's role in the group? ~~ He jokes and keeps the peace between the other two.
+Why do the friends chase the television reporters away? ~~ They feel that they are being filmed like animals in a zoo.
+What does Vinz imitate in front of the mirror? ~~ A scene from the film Taxi Driver.
+What happens to Saïd and Hubert at the Paris police station? ~~ They are insulted and beaten by officers.
+What does the young trainee officer do while this goes on? ~~ He watches uneasily and says nothing.
+Which sign do they see and change in Paris? ~~ “Le monde est à vous” becomes “à nous”.
+What does the old man in the toilets tell them? ~~ A strange story about a friend who froze to death.
+
+## F.2
+un pensionnat ~~ boarding school
+un surveillant ~~ supervisor at a school
+l'amitié (f) ~~ friendship
+la méfiance ~~ distrust
+la trahison ~~ betrayal
+la dénonciation ~~ informing on somebody
+la culpabilité ~~ guilt
+l'antisémitisme (m) ~~ anti-Semitism
+le marché noir ~~ black market
+la bourgeoisie ~~ middle class
+l'enfance (f) ~~ childhood
+un souvenir ~~ memory
+la voix off ~~ voice-over
+un gros plan ~~ close-up
+le regard ~~ look, gaze
+témoigner ~~ to bear witness
+Who directed Au revoir les enfants? ~~ Louis Malle.
+When does the story take place? ~~ January 1944.
+Where does most of the action take place? ~~ In a Catholic boarding school.
+Who is the main character? ~~ Julien Quentin.
+What is Jean Bonnet's real surname? ~~ Kippelstein.
+Why is Jean hiding at the school? ~~ He is Jewish.
+Who is the head of the school? ~~ Père Jean.
+Who is François? ~~ Julien's older brother.
+What is Joseph's job? ~~ He helps in the kitchen.
+What do Joseph and the pupils swap? ~~ Food for stamps, cigarettes and other goods.
+Which instrument does Jean play well? ~~ The piano.
+What does Julien suffer from at night? ~~ He wets the bed.
+Where do Julien and Jean get lost? ~~ In the forest.
+Who drives the two boys back to school? ~~ German soldiers.
+Which film do the pupils watch? ~~ A silent comedy by Charlie Chaplin.
+Who tells the Gestapo about the Jewish pupils? ~~ Joseph.
+How many Jewish pupils are taken away? ~~ Three.
+What does Père Jean say as he leaves? ~~ “Au revoir, les enfants ! À bientôt !”.
+Where did Jean and the other two boys die? ~~ At Auschwitz.
+How does Julien first behave towards Jean? ~~ He is suspicious and unfriendly.
+How does Julien discover Jean's secret? ~~ He finds his real name in a book in his locker.
+What first brings the boys closer? ~~ They both love reading.
+What does Julien ask his mother and brother about? ~~ What it means to be a Jew.
+What happens in the restaurant? ~~ The Milice try to throw out an old Jewish man.
+Who puts an end to the scene in the restaurant? ~~ A German officer who orders the Milice to leave.
+What is Père Jean's sermon about? ~~ The selfishness of the rich and the duty of charity.
+Why does Père Jean refuse to give communion to Jean? ~~ He knows that Jean is not a Catholic.
+Why is Joseph sent away? ~~ He has been selling school food on the black market.
+Why is Joseph's punishment unfair? ~~ The pupils who traded with him are not sent away.
+
+## F.3
+un collège ~~ secondary school (11 to 15)
+un huis clos ~~ closed setting
+l'autorité (f) ~~ authority
+le respect ~~ respect
+un conseil de classe ~~ staff meeting on pupils' progress
+un conseil de discipline ~~ disciplinary hearing
+exclure ~~ to expel; exclude
+l'insolence (f) ~~ cheek, rudeness
+la diversité ~~ diversity
+l'intégration (f) ~~ integration
+un autoportrait ~~ self-portrait
+le langage familier ~~ informal language
+un malentendu ~~ misunderstanding
+l'échec scolaire (m) ~~ failure at school
+le style documentaire ~~ documentary style
+improviser ~~ to improvise
+Who directed Entre les murs? ~~ Laurent Cantet.
+Which prize did it win at Cannes? ~~ The Palme d'Or.
+Where does the film take place? ~~ In a collège in Paris.
+Which subject does François Marin teach? ~~ French.
+Who plays the teacher? ~~ François Bégaudeau, who wrote the book.
+Who plays the pupils? ~~ Real pupils who were not professional actors.
+How old are the pupils in the class? ~~ About 13 to 15.
+Which pupil comes from a family from Mali? ~~ Souleymane.
+Which pupil comes from China and works hard? ~~ Wei.
+Which pupil refuses to read aloud? ~~ Khoumba.
+What do the pupils have to write about themselves? ~~ A self-portrait.
+Which famous diary do they study? ~~ The diary of Anne Frank.
+What word does François use about two girls that causes a row? ~~ “Pétasses”.
+Who are the two class delegates at the meeting? ~~ Esmeralda and Louise.
+What happens to Souleymane in the end? ~~ He is expelled from the school.
+Who is hurt when Souleymane storms out? ~~ Khoumba.
+What do teachers and pupils play in the yard at the end? ~~ Football.
+What does Esmeralda say that she has read? ~~ Plato's Republic.
+What does the title suggest about the film's point of view? ~~ We stay inside the school and see no home life.
+Why do the pupils object to the name “Bill” in an example? ~~ They say that examples never use names like theirs.
+Why do the pupils laugh at the imperfect subjunctive? ~~ Nobody that they know speaks like that.
+How does François teach? ~~ Through dialogue, humour and provocation.
+What does Souleymane do well in his self-portrait? ~~ He uses photographs with short captions.
+How does François react to Souleymane's photos? ~~ He praises them and puts them on the wall.
+What problem appears when Souleymane's mother comes to the school? ~~ She does not speak French, so her son translates.
+Why do the girls' reports after the staff meeting cause trouble? ~~ They tell pupils what teachers said about them.
+Why does Souleymane become angry after the meeting? ~~ He hears that François called him “limited”.
+What does François fail to do before the disciplinary hearing? ~~ Admit clearly that his own words started the crisis.
+What happens in most disciplinary hearings, according to the staff? ~~ They nearly always end in expulsion.
+
+## F.4
+la Nouvelle Vague ~~ French New Wave
+le réalisateur ~~ director
+un film d'auteur ~~ film that reflects its director's vision
+faire l'école buissonnière ~~ to play truant
+une fugue ~~ running away from home
+le beau-père ~~ stepfather
+mal aimé ~~ unloved
+l'autorité (f) ~~ authority
+un délinquant ~~ young offender
+le centre d'observation ~~ centre for young offenders
+la liberté ~~ freedom
+l'enfermement (m) ~~ confinement
+un travelling ~~ tracking shot
+un arrêt sur image ~~ freeze frame
+en décor naturel ~~ on location
+la voix off ~~ voice from outside the picture
+Who directed Les 400 coups? ~~ François Truffaut.
+Which film movement does it belong to? ~~ The Nouvelle Vague.
+What is the name of the main character? ~~ Antoine Doinel.
+Which young actor plays him? ~~ Jean-Pierre Léaud.
+What is “Petite Feuille”? ~~ The nickname of the French teacher.
+What do the pupils pass round at the start of the film? ~~ A calendar picture of a woman.
+Who is Antoine's best friend? ~~ René.
+What does Antoine see his mother doing in the street? ~~ Kissing another man.
+What excuse does Antoine give for missing school? ~~ His mother has died.
+Which writer does Antoine admire so much that he lights a candle to him? ~~ Balzac.
+What happens because of the candle? ~~ It starts a small fire.
+What does Antoine steal from his stepfather's office? ~~ A typewriter.
+When is Antoine caught? ~~ When he takes the typewriter back.
+Where does he spend a night after his arrest? ~~ In a police cell.
+Where is he sent then? ~~ To a centre for young offenders.
+Who talks to him there about his life? ~~ A psychologist.
+How does Antoine escape? ~~ He runs away during a football match.
+What does Antoine reach at the end? ~~ The sea.
+What does the expression “faire les quatre cents coups” mean? ~~ To live a wild life and get into trouble.
+Why is the film partly autobiographical? ~~ Truffaut too had an unhappy childhood and loved the cinema.
+Why does Antoine keep his mother's secret? ~~ He uses it in silence and never tells his stepfather.
+What is Antoine's place at home like? ~~ He sleeps in a sleeping bag in the hall.
+How does Antoine's mother try to win him over? ~~ She promises him money for a good French mark.
+Why is Antoine punished for his essay? ~~ The teacher accuses him of copying Balzac.
+What is special about the evening at the cinema? ~~ It is one of the few happy family moments.
+What do we learn from Antoine's talk with the psychologist? ~~ His mother had wanted an abortion.
+How is that conversation filmed? ~~ We see only Antoine and hear a voice ask the questions.
+What does the mother tell Antoine when she visits him? ~~ That he can no longer come back home.
+What does the scene of the puppet show contain? ~~ Close-ups of young children absorbed by the story.
+
+## F.5
+les fiançailles (f) ~~ engagement (to marry)
+une tranchée ~~ trench
+un poilu ~~ French soldier of 1914 to 1918
+le no man's land ~~ no man's land
+l'automutilation (f) ~~ self-inflicted wounding
+la cour martiale ~~ court martial
+une grâce présidentielle ~~ presidential pardon
+une enquête ~~ investigation
+un indice ~~ clue
+l'espoir (m) ~~ hope
+la vengeance ~~ revenge
+la mémoire ~~ memory
+un phare ~~ lighthouse
+un retour en arrière ~~ flashback
+les tons sépia ~~ sepia tones
+la voix off ~~ voice-over
+Who directed Un long dimanche de fiançailles? ~~ Jean-Pierre Jeunet.
+Whose novel is the film based on? ~~ Sébastien Japrisot.
+Which war is at the centre of the story? ~~ The First World War.
+Who plays Mathilde? ~~ Audrey Tautou.
+Whom is Mathilde looking for? ~~ Her fiancé Manech.
+How many condemned soldiers are there? ~~ Five.
+What are the soldiers accused of? ~~ Wounding themselves to escape the war.
+What is the punishment that they receive? ~~ They are pushed out between the two front lines.
+What is the name of the trench? ~~ Bingo Crépuscule.
+Why does Mathilde limp? ~~ She had polio as a child.
+Which instrument does Mathilde play? ~~ The tuba.
+Who is Germain Pire? ~~ A private detective.
+What nickname do the soldiers give Manech? ~~ Le Bleuet.
+Which letters does Manech carve everywhere? ~~ MMM.
+Who is Tina Lombardi? ~~ The lover of the Corsican soldier Ange Bassignano.
+What happens to Tina Lombardi? ~~ She is guillotined.
+What does Mathilde find at the end? ~~ Manech is alive but has lost his memory.
+When does Mathilde carry out most of her search? ~~ Around 1920, after the war.
+Who first tells Mathilde what happened to the five men? ~~ Sergeant Esperanza, who is dying.
+What does Commander Lavrouye hide? ~~ The President's pardon for the condemned men.
+Why does Tina Lombardi kill officers? ~~ She wants revenge for her lover's death.
+How do Mathilde and Tina differ? ~~ One seeks the truth, the other seeks revenge.
+Which games does Mathilde play with fate? ~~ She tells herself that something will be true if a small thing happens.
+What wounded Manech's mind? ~~ A comrade was blown to pieces beside him.
+How did Manech get himself condemned? ~~ He held up a hand with a lit cigarette for the enemy to shoot.
+Which soldier is a farmer? ~~ Benoît Notre-Dame.
+Which soldier is a welder with socialist ideas? ~~ Six-Sous.
+Who is Célestin Poux? ~~ A soldier known for finding food for his comrades.
+How did Manech survive? ~~ Notre-Dame carried him away and changed his identity.
+
+## G.1
+Which noun endings are usually masculine? ~~ -age, -ment, -eau, -isme and -oir, as in le chômage, le gouvernement, le racisme (but la page, la plage, l'image are feminine)
+Which noun endings are usually feminine? ~~ -tion, -sion, -té, -ette, -ance, -ence and -ure, as in la liberté and la violence (but le silence is masculine)
+How do nouns in -al and -eau form the plural? ~~ -al becomes -aux (un journal, des journaux) and -eau adds x (un bureau, des bureaux)
+Which common adjectives go before the noun? ~~ beau, bon, grand, gros, jeune, joli, long, mauvais, nouveau, petit and vieux
+When do you use bel, nouvel and vieil? ~~ Before a masculine singular noun that starts with a vowel or silent h: un bel endroit, un vieil ami
+How does “ancien” change its meaning? ~~ Before the noun it means “former” (l'ancien président). After it, it means “very old” (un meuble ancien)
+How does “propre” change its meaning? ~~ Before the noun it means “own” (ses propres idées). After it, it means “clean” (une rue propre)
+When do “du”, “de la” and “des” become “de”? ~~ After a negative (pas de pain), after most quantities (beaucoup de gens) and before a plural adjective (de grands efforts)
+What is the difference between “qui” and “que”? ~~ Qui is the subject of the next verb (l'homme qui parle). Que is the object (l'homme que je vois)
+When do you use “dont”? ~~ When the verb or phrase takes de, or for “whose”: le film dont je parle, un ami dont le père est mort
+When do you use “lequel”? ~~ After a preposition, mostly for things: la raison pour laquelle, le parti auquel il appartient
+What do “ce qui”, “ce que” and “ce dont” mean? ~~ They all mean “what” or “which” for an idea. Choose as for qui, que and dont
+What is the order of pronouns before a verb? ~~ me, te, se, nous, vous, then le, la, les, then lui, leur, then y, then en
+When does the past participle agree with an object? ~~ With avoir, when a direct object comes before it: les lettres qu'il a écrites
+What do “y” and “en” replace? ~~ Y replaces à + a thing or a place. En replaces de + a thing, or a noun after a number: j'en ai deux
+Where do pronouns go in a command? ~~ After the verb with hyphens in a positive command (donne-le-moi), before it in a negative one (ne le donne pas)
+What is the difference between “meilleur” and “mieux”? ~~ Meilleur is the adjective “better” and agrees. Mieux is the adverb: elle chante mieux
+How do you say “the most” with an adjective after the noun? ~~ Repeat the article: les régions les plus pauvres de France. “In” becomes de
+What are the forms of “celui”? ~~ celui, celle, ceux, celles, followed by de, qui, que, dont, -ci or -là: ceux qui votent
+How do “personne” and “rien” work as subjects? ~~ They start the sentence and need ne, but never pas: rien ne change, personne n'écoute
+Say in French: The film I am talking about is very moving. ~~ Le film dont je parle est très émouvant.
+Say in French: The people who live here are kind. ~~ Les gens qui habitent ici sont gentils.
+Say in French: I gave it to him. ~~ Je le lui ai donné.
+Say in French: We think about it often. ~~ Nous y pensons souvent.
+Say in French: She has three of them. ~~ Elle en a trois.
+Say in French: It is the most important law. ~~ C'est la loi la plus importante.
+Say in French: Nobody understands me. ~~ Personne ne me comprend.
+Say in French: Nothing has changed. ~~ Rien n'a changé.
+Say in French: Boys and girls do not have the same chances. ~~ Les garçons et les filles n'ont pas les mêmes chances.
+Say in French: He has fewer friends than me. ~~ Il a moins d'amis que moi.
+Say in French: What interests me is history. ~~ Ce qui m'intéresse, c'est l'histoire.
+Say in French: I do not know what he wants. ~~ Je ne sais pas ce qu'il veut.
+Say in French: The letters that she wrote are lost. ~~ Les lettres qu'elle a écrites sont perdues.
+Say in French: My sister is older than yours. ~~ Ma sœur est plus âgée que la tienne.
+Say in French: Those who work hard succeed. ~~ Ceux qui travaillent dur réussissent.
+Say in French: The reason why he left is clear. ~~ La raison pour laquelle il est parti est claire.
+Say in French: I need it for tomorrow. ~~ J'en ai besoin pour demain.
+Say in French: Talk to them about it. ~~ Parle-leur-en.
+Say in French: This region is one of the poorest in the country. ~~ Cette région est l'une des plus pauvres du pays.
+Say in French: She only drinks water. ~~ Elle ne boit que de l'eau.
+Say in French: He no longer has any hope. ~~ Il n'a plus aucun espoir.
+Say in French: Everyone has their own opinion. ~~ Chacun a sa propre opinion.
+Say in French: Several of them refused. ~~ Plusieurs d'entre eux ont refusé.
+Say in French: The former president lives in this beautiful old building. ~~ L'ancien président habite dans ce bel immeuble ancien.
+Say in French: It is a country where life is getting more and more expensive. ~~ C'est un pays où la vie est de plus en plus chère.
+
+## G.2
+How do you form the perfect tense? ~~ present of avoir or être + past participle: j'ai vu, elle est partie
+Which verbs take être in the perfect tense? ~~ All reflexive verbs, and verbs such as aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, devenir
+When do monter, descendre, sortir and rentrer take avoir? ~~ When they have a direct object: elle a sorti la voiture
+How do you form the imperfect? ~~ Take the nous form of the present, remove -ons and add -ais, -ais, -ait, -ions, -iez, -aient. Only être is irregular (ét-)
+When do you use the imperfect? ~~ For descriptions, habits, feelings and actions that were going on
+When do you use the perfect tense? ~~ For completed events and for steps in a story
+How do you form the pluperfect? ~~ imperfect of avoir or être + past participle: ils avaient voté, elle était partie
+How do you form the simple future? ~~ infinitive (without a final -e) + -ai, -as, -a, -ons, -ez, -ont
+What are the future stems of être, avoir, aller and faire? ~~ ser-, aur-, ir-, fer-
+What are the future stems of venir, voir, pouvoir and devoir? ~~ viendr-, verr-, pourr-, devr-
+What are the future stems of savoir, vouloir, envoyer and falloir? ~~ saur-, voudr-, enverr-, il faudra
+Which tense follows quand, dès que and lorsque for the future? ~~ The future: quand je serai grand. English uses the present
+How do you say “will have done”? ~~ The future perfect: future of avoir or être + past participle, as in j'aurai fini
+Which tense goes with depuis for an action that is still going on? ~~ The present: j'apprends le français depuis six ans
+Which tense goes with depuis for “had been doing”? ~~ The imperfect: il pleuvait depuis trois jours
+How do you form the past historic of -er verbs? ~~ stem + -ai, -as, -a, -âmes, -âtes, -èrent: il parla, ils parlèrent
+How do you recognise irregular past historic forms? ~~ Look for the past participle: il voulut (voulu), il prit (pris), il dit (dit). But il fut = être, il fit = faire, il vint = venir
+What is a present participle? ~~ nous form without -ons + -ant: parlant, finissant. Irregular: étant, ayant, sachant
+What does en + present participle mean? ~~ “by”, “while” or “on” doing: en travaillant dur, on réussit
+How do you say “after doing” something? ~~ après avoir or après être + past participle: après être rentrée, elle a dîné
+Say in French: I have been learning French for seven years. ~~ J'apprends le français depuis sept ans.
+Say in French: He left without saying anything. ~~ Il est parti sans rien dire.
+Say in French: We used to go there every summer. ~~ Nous y allions tous les étés.
+Say in French: They will have finished by tomorrow. ~~ Ils auront fini d'ici demain.
+Say in French: She had already seen the film. ~~ Elle avait déjà vu le film.
+Say in French: I will call you when I arrive. ~~ Je t'appellerai quand j'arriverai.
+Say in French: They have just announced the results. ~~ On vient d'annoncer les résultats.
+Say in French: It was raining when we went out. ~~ Il pleuvait quand nous sommes sortis.
+Say in French: She was born in Algeria and died in Paris. ~~ Elle est née en Algérie et elle est morte à Paris.
+Say in French: You learn by making mistakes. ~~ On apprend en faisant des erreurs.
+Say in French: After getting up, he read the paper. ~~ Après s'être levé, il a lu le journal.
+Say in French: The situation will become more difficult. ~~ La situation deviendra plus difficile.
+Say in French: He had been working there for a year when he fell ill. ~~ Il y travaillait depuis un an quand il est tombé malade.
+Say in French: We will see what happens. ~~ Nous verrons ce qui se passera.
+Say in French: She took out her passport. ~~ Elle a sorti son passeport.
+Say in French: They got married in 2010. ~~ Ils se sont mariés en 2010.
+Say in French: I did not know that you had moved. ~~ Je ne savais pas que tu avais déménagé.
+Say in French: You will have to be patient. ~~ Il faudra que tu sois patient.
+Say in French: He was going to refuse. ~~ Il allait refuser.
+Say in French: Things have got worse for the last ten years. ~~ La situation s'aggrave depuis dix ans.
+Say in French: As soon as she has read it, she will answer. ~~ Dès qu'elle l'aura lu, elle répondra.
+Say in French: At that time, women could not vote. ~~ À cette époque, les femmes ne pouvaient pas voter.
+Say in French: Many immigrants arrived in the 1960s. ~~ Beaucoup d'immigrés sont arrivés dans les années 1960.
+Say in French: Knowing the truth, he kept quiet. ~~ Sachant la vérité, il s'est tu.
+Say in French: We had forgotten to close the door. ~~ Nous avions oublié de fermer la porte.
+
+## G.3
+How do you form the present subjunctive? ~~ Take the ils form of the present, remove -ent and add -e, -es, -e, -ions, -iez, -ent
+What are the subjunctive forms of être? ~~ sois, sois, soit, soyons, soyez, soient
+What are the subjunctive forms of avoir? ~~ aie, aies, ait, ayons, ayez, aient
+Which verbs have a special subjunctive stem? ~~ faire (fass-), pouvoir (puiss-), savoir (sach-), aller (aill-, nous allions), vouloir (veuill-, nous voulions)
+Which verbs of wishing take the subjunctive? ~~ vouloir que, préférer que, souhaiter que, demander que, exiger que. But espérer que takes the indicative
+Which phrases of necessity take the subjunctive? ~~ il faut que, il est nécessaire que, il est important que, il est essentiel que
+Which feelings take the subjunctive? ~~ être content que, être triste que, avoir peur que, regretter que, être surpris que
+When do penser que and croire que take the subjunctive? ~~ Usually only in the negative or in some questions: je ne pense pas que ce soit juste
+Which phrases of doubt take the subjunctive? ~~ douter que, il est possible que, il semble que. But il est probable que and il me semble que take the indicative
+Which link words take the subjunctive? ~~ bien que, quoique, pour que, afin que, avant que, sans que, jusqu'à ce que, à moins que, à condition que, pourvu que
+When do you use an infinitive and not que + subjunctive? ~~ When both parts have the same subject: je veux partir, avant de partir, pour réussir
+How do you form the perfect subjunctive? ~~ subjunctive of avoir or être + past participle: bien qu'il ait échoué
+How do you form the conditional? ~~ future stem + imperfect endings: je voudrais, ils auraient
+How do you form the conditional perfect? ~~ conditional of avoir or être + past participle: j'aurais aimé, elle serait venue
+What are the three main patterns with si? ~~ si + present, future. Si + imperfect, conditional. Si + pluperfect, conditional perfect
+How do you say “should have” and “could have”? ~~ aurais dû + infinitive, aurais pu + infinitive
+How does the press use the conditional? ~~ For facts that are not confirmed: il y aurait dix blessés means there are reported to be ten people hurt
+How do you form a command? ~~ tu, nous and vous forms of the present without the pronoun. -er verbs lose the -s of tu: parle ! (but vas-y, manges-en)
+What are the commands of être, avoir and savoir? ~~ sois, soyons, soyez; aie, ayons, ayez; sache, sachons, sachez
+How do you recognise the imperfect subjunctive in a novel? ~~ Look for -ât, -ît, -ût or -ssent: qu'il parlât, qu'elle fût. Translate it like a simple past or “might”
+Say in French: We must act now. ~~ Il faut que nous agissions maintenant.
+Say in French: I would like you to listen to me. ~~ Je voudrais que tu m'écoutes.
+Say in French: Although she is tired, she is working. ~~ Bien qu'elle soit fatiguée, elle travaille.
+Say in French: I do not think that it is fair. ~~ Je ne pense pas que ce soit juste.
+Say in French: He speaks slowly so that everyone understands. ~~ Il parle lentement pour que tout le monde comprenne.
+Say in French: If I were you, I would accept. ~~ Si j'étais toi, j'accepterais.
+Say in French: If we do nothing, it will be too late. ~~ Si nous ne faisons rien, il sera trop tard.
+Say in French: You should read this book. ~~ Tu devrais lire ce livre.
+Say in French: I would have preferred to stay. ~~ J'aurais préféré rester.
+Say in French: They could have helped us. ~~ Ils auraient pu nous aider.
+Say in French: It is a pity that you cannot come. ~~ C'est dommage que tu ne puisses pas venir.
+Say in French: I am afraid that it is too late. ~~ J'ai peur qu'il soit trop tard.
+Say in French: We will wait until he comes back. ~~ Nous attendrons jusqu'à ce qu'il revienne.
+Say in French: She left without anyone seeing her. ~~ Elle est partie sans que personne la voie.
+Say in French: It is possible that they have forgotten. ~~ Il est possible qu'ils aient oublié.
+Say in French: The law would have changed nothing. ~~ La loi n'aurait rien changé.
+Say in French: Let's not forget the victims. ~~ N'oublions pas les victimes.
+Say in French: Do not worry! (to a friend) ~~ Ne t'inquiète pas !
+Say in French: Do it before he arrives. (to a friend) ~~ Fais-le avant qu'il arrive.
+Say in French: Whatever happens, I will be there. ~~ Quoi qu'il arrive, je serai là.
+Say in French: He is the best teacher I have ever had. ~~ C'est le meilleur professeur que j'aie jamais eu.
+Say in French: She said that she would write to me. ~~ Elle a dit qu'elle m'écrirait.
+Say in French: Many people think that the government should do more. ~~ Beaucoup de gens pensent que le gouvernement devrait faire plus.
+Say in French: It is time for things to change. ~~ Il est temps que les choses changent.
+Say in French: If they had voted, the result would have been different. ~~ S'ils avaient voté, le résultat aurait été différent.
+
+## G.4
+How do you form the passive? ~~ être in the right tense + past participle, which agrees with the subject: les lois ont été votées
+How can you avoid the passive? ~~ Use on (on a fermé l'usine) or a reflexive verb (cela se comprend)
+Why can't you say “je suis donné un livre”? ~~ Only a direct object can become the subject of a passive. Say on m'a donné un livre
+When does “by” become “de”? ~~ After feelings and descriptions: aimé de tous, entouré de murs, couvert de neige
+What does faire + infinitive mean? ~~ To have something done or to make somebody do it: il fait réparer sa voiture
+What is the difference between rendre and faire for “make”? ~~ rendre + adjective (rendre heureux), faire + infinitive (faire rire)
+Which verbs take à before an infinitive? ~~ aider à, apprendre à, arriver à, commencer à, continuer à, encourager à, hésiter à, réussir à, s'habituer à
+Which verbs take de before an infinitive? ~~ arrêter de, choisir de, décider de, essayer de, éviter de, finir de, oublier de, refuser de, risquer de
+Which verbs take a direct infinitive? ~~ aimer, aller, devoir, espérer, falloir, laisser, oser, pouvoir, préférer, savoir, sembler, vouloir
+How do you say “to ask somebody to do something”? ~~ demander à quelqu'un de faire quelque chose. The same pattern works for permettre, conseiller, interdire and promettre
+How do you make a question by inversion? ~~ verb-pronoun: parlez-vous ? Add -t- between vowels: a-t-il ? With a noun: les jeunes votent-ils ?
+How do you turn “qu'est-ce que” into an indirect question? ~~ ce que: je ne sais pas ce qu'il veut. Qu'est-ce qui becomes ce qui
+How do tenses change in reported speech after a past verb? ~~ present → imperfect, perfect → pluperfect, future → conditional
+Which time words change in reported speech? ~~ aujourd'hui → ce jour-là, hier → la veille, demain → le lendemain
+What is the perfect infinitive? ~~ avoir or être + past participle: je regrette d'avoir menti, merci d'être venu
+Where do both parts of a negative go with an infinitive? ~~ Before it: ne pas fumer, ne jamais mentir (but ne voir personne)
+How do you stress part of a sentence? ~~ c'est… qui for the subject, c'est… que for the rest: c'est la loi qui protège, c'est là que je vis
+When does French invert after an adverb? ~~ After peut-être, sans doute, ainsi and aussi (so) at the start of a sentence in formal style: sans doute a-t-il raison
+How do you say “to be about”? ~~ il s'agit de. The subject is always il: dans ce film, il s'agit d'une famille
+What is the difference between parce que and à cause de? ~~ parce que + a clause, à cause de + a noun: à cause du froid, parce qu'il fait froid
+Say in French: The war was won in 1945. ~~ La guerre a été gagnée en 1945.
+Say in French: The camp was run by the French police. ~~ Le camp était dirigé par la police française.
+Say in French: He was offered a job. ~~ On lui a proposé un emploi.
+Say in French: I was told the truth. ~~ On m'a dit la vérité.
+Say in French: Many jobs will be lost. ~~ Beaucoup d'emplois seront perdus.
+Say in French: This word is not used any more. ~~ Ce mot ne s'emploie plus.
+Say in French: The film makes us think. ~~ Le film nous fait réfléchir.
+Say in French: Money does not make people happy. ~~ L'argent ne rend pas les gens heureux.
+Say in French: She had her car repaired. ~~ Elle a fait réparer sa voiture.
+Say in French: They managed to convince the voters. ~~ Ils ont réussi à convaincre les électeurs.
+Say in French: He refused to answer the questions. ~~ Il a refusé de répondre aux questions.
+Say in French: They forbade him to speak. ~~ On lui a interdit de parler.
+Say in French: I regret having said that. ~~ Je regrette d'avoir dit cela.
+Say in French: It is better not to wait. ~~ Il vaut mieux ne pas attendre.
+Say in French: What is this novel about? ~~ De quoi s'agit-il dans ce roman ?
+Say in French: How long have you been living here? ~~ Depuis combien de temps habitez-vous ici ?
+Say in French: Do young people read less than before? ~~ Les jeunes lisent-ils moins qu'avant ?
+Say in French: I do not know why he did that. ~~ Je ne sais pas pourquoi il a fait cela.
+Say in French: She asked me where I had been the day before. ~~ Elle m'a demandé où j'étais allé la veille.
+Say in French: He explained that he would come back the next day. ~~ Il a expliqué qu'il reviendrait le lendemain.
+Say in French: It is young people who suffer most. ~~ Ce sont les jeunes qui souffrent le plus.
+Say in French: It was in Lyon that he was arrested. ~~ C'est à Lyon qu'il a été arrêté.
+Say in French: Instead of helping them, we judge them. ~~ Au lieu de les aider, on les juge.
+Say in French: Not only is it expensive, but it is also useless. ~~ Non seulement c'est cher, mais c'est aussi inutile.
+Say in French: On the one hand, it is fair. On the other hand, it is difficult to apply. ~~ D'un côté, c'est juste. De l'autre, c'est difficile à appliquer.
+
+## E.1
+What do you do before you listen? ~~ Read the title and all the questions, underline question words and predict key vocabulary
+Who controls the recording in Paper 1? ~~ You do. You can pause, go back and listen again
+In which order do questions usually come? ~~ In the same order as the information in the recording or text
+Do you answer questions on the texts in English? ~~ No. You answer in French, except for the translation into English
+What does “in your own words” mean? ~~ Keep the meaning but change the wording: synonyms, a different structure, a different word class
+How can you turn a noun phrase into your own words? ~~ Use a verb: “the closure of the school” becomes “the school closed”
+How can a negative help you to reword? ~~ Say the opposite: “it is forbidden” becomes “you are not allowed to”
+What should you listen for with figures? ~~ Whether the number goes up or down, what it refers to, and words such as nearly, more than, hardly
+What is a distractor? ~~ A detail in the source that looks like the answer but does not fit the question
+What do you do with a mark of (2) or (3)? ~~ Give two or three separate facts and no more
+Why can extra details lose marks? ~~ A wrong extra detail can contradict a right answer
+What should you check when the text says “I”? ~~ Change the person in your answer: “I” becomes “he” or “she”
+What does a summary never include? ~~ Your own opinion or facts from outside the source
+How many words may a summary have? ~~ 90 at most. Points that come after the limit may not be marked
+How are the 12 summary marks shared? ~~ 7 for content and 5 for language
+How long is Paper 1 and how many marks does it have? ~~ 2 hours 30 minutes, 100 marks, half of the A-level
+How do you plan a summary? ~~ One short group of facts for each bullet or heading, in the order given
+What is the best first use of a recording? ~~ Listen once for the general idea before you write details
+What do words such as “however” tell you? ~~ A contrast is coming, and the real answer often follows it
+What should you do when you do not know a word? ~~ Use the context, the word family and similar English words to work it out
+What is a false friend? ~~ A word that looks like an English one but means something else
+How do you deal with a question you can't answer? ~~ Mark it, move on and come back. Never leave a gap at the end
+How do you tell a speaker's attitude? ~~ Listen to tone, adjectives and phrases that show approval or doubt
+Why read the last paragraph with care? ~~ It often contains the writer's own conclusion
+How long should you leave to check? ~~ About ten minutes at the end of the paper
+un tiers ~~ a third
+la plupart des gens ~~ most people
+selon, d'après ~~ according to
+augmenter, diminuer ~~ to increase, to decrease
+en revanche ~~ on the other hand
+à peine ~~ hardly, barely
+How long is Paper 1? ~~ 2 hours 30 minutes.
+How many marks is Paper 1 worth? ~~ 100.
+Who controls the listening recording in Paper 1? ~~ You do, on your own.
+Which part of the course do the recordings and texts in Paper 1 come from? ~~ The themes on society, culture and politics.
+What should you do before you play a recording? ~~ Read the questions and underline key words.
+How many marks is each summary worth on Paper 1? ~~ 12.
+How long should each summary be? ~~ No more than 90 words.
+How many of the 12 marks in a summary are for content? ~~ 7.
+What does “in your own words” ask you to do? ~~ Change the wording but keep the meaning.
+How should you answer a question marked for one fact? ~~ With a short, precise answer.
+What is the best thing to do if you miss a word in the recording? ~~ Go back a few seconds and listen again.
+What is a synonym? ~~ A word with nearly the same meaning.
+Why do questions often use synonyms? ~~ To test whether you have understood.
+Which detail is easiest to check at the end? ~~ Whether every question has an answer.
+
+## E.2
+How should you begin a translation? ~~ Read the whole passage before you write anything
+How is a translation marked? ~~ The passage is divided into small sections and each correct section earns credit
+Where are the translations in the AQA exam? ~~ Paper 1: one into English and one into French, 10 marks each
+Should you leave a gap for an unknown word? ~~ No. A sensible guess can earn credit, a gap can't
+What do you check first in a translation into French? ~~ Verbs: person, tense and ending
+What do you check in a translation into English? ~~ That nothing is missing and that it sounds natural
+How do you translate “used to”? ~~ With the past tense for habits
+How do you translate “have been doing for…” when it still goes on? ~~ With the present tense in French
+What is the safest way to deal with an idiom? ~~ Translate its meaning, not its words
+What if the English word has several meanings? ~~ Decide what it means in this sentence before you look for the word in French
+How do you translate “people” when nobody in particular is meant? ~~ Often with the word for “one”, or with a reflexive verb
+What does “would” mean in translation? ~~ It may be conditional, a past habit or the future seen from the past
+What do you do with a very long sentence? ~~ Find the main verb first, then add the other parts
+How do you treat titles, names and years? ~~ Keep names and years exactly as they are
+How do you deal with “which” when it means a whole idea? ~~ Use the special form in French, not the ordinary relative pronoun
+How many versions should you write for one word? ~~ One. Two answers can cancel each other
+What is the danger of words that look English? ~~ They may be false friends
+actuellement ~~ currently, not “actually”
+une librairie ~~ a bookshop, not “a library”
+éventuellement ~~ possibly, not “eventually”
+assister à ~~ to attend, not “to assist”
+rester ~~ to stay, not “to rest”
+sensible ~~ sensitive, not “sensible”
+une déception ~~ a disappointment, not “a deception”
+prétendre ~~ to claim, not “to pretend”
+un préjudice ~~ harm, not “a prejudice”
+demander ~~ to ask, not “to demand”
+la formation ~~ training
+le chômage ~~ unemployment
+How many marks is each translation on Paper 1 worth? ~~ 10.
+Which translations do you do on Paper 1? ~~ One into English and one into French.
+What does the examiner give credit for in a translation? ~~ Each small section that is correct.
+How long is the passage for translation, roughly? ~~ At least 100 words.
+What should you do first with a passage? ~~ Read all of it for the general meaning.
+What is a false friend? ~~ A word that looks like an English word but means something else.
+What is an idiom? ~~ A phrase whose meaning is not the sum of its words.
+Which is the best rule for tenses in translation? ~~ Check what time each verb refers to.
+What should you do with a word that you do not know? ~~ Work it out from the context and write something.
+What does “actuellement” mean? ~~ currently.
+What does “une librairie” mean? ~~ a bookshop.
+What does “assister à une réunion” mean? ~~ to attend a meeting.
+What does “sensible” mean? ~~ sensitive.
+What does “éventuellement” mean? ~~ possibly.
+Which is right for “I am hungry”? ~~ J'ai faim..
+Which is right for “in 2020”? ~~ en 2020.
+
+## E.3
+How many works do you write about in Paper 2? ~~ Two: a text and a film, or two texts
+How long should each essay be? ~~ About 300 words
+How is each essay marked? ~~ 20 marks for language and 20 for critical response
+What are the parts of a good paragraph? ~~ Point, evidence, analysis, link to the question
+What should you never do in a set-work essay? ~~ Retell the story from beginning to end
+Which tense do you use to discuss a work? ~~ The present tense
+What is a thesis? ~~ Your main answer to the question, given in the introduction
+What do you do with “To what extent…”? ~~ Look at both sides and reach a clear judgement
+What makes evidence precise? ~~ An exact scene, object, gesture or short quotation
+How long should a quotation be? ~~ Only a few words, followed by an explanation
+What is context for? ~~ To explain a choice in the work, not to fill a page
+What is the difference between a theme and a symbol? ~~ A theme is an idea in the work. A symbol is an object or image that stands for an idea
+How do you deal with a different reading of the work? ~~ Mention it, then say why yours is more convincing
+How many key scenes should you know well? ~~ Six or seven that fit several themes
+What do you write in the last sentence of a paragraph? ~~ A link back to the question
+How long do you plan for? ~~ About five minutes for each essay
+What is a close-up used for? ~~ To show emotion or the importance of a detail
+What is dramatic irony? ~~ The audience knows something that a character does not
+What is an open ending? ~~ One that leaves the main question unanswered
+What is a narrator you can't fully trust? ~~ One whose view is limited or biased, so the reader must judge
+à travers ce personnage, l'auteur dénonce… ~~ through this character, the author condemns…
+cette scène met en lumière… ~~ this scene highlights…
+d'une part… d'autre part ~~ on the one hand… on the other
+certes… mais ~~ admittedly… but
+on pourrait objecter que… ~~ it could be objected that…
+en somme, en définitive ~~ in short, when all is said and done
+le metteur en scène, le réalisateur ~~ stage director, film director
+un gros plan, un plan large ~~ a close-up, a wide shot
+le dénouement ~~ the ending, how the plot is resolved
+incarner, symboliser ~~ to embody, to symbolise
+How many essays do you write on Paper 2? ~~ Two.
+How long is each essay supposed to be? ~~ About 300 words.
+How many marks is each essay worth? ~~ 40.
+Which combination of works is allowed? ~~ A text and a film, or two texts.
+How many questions are you given on each work? ~~ Two, and you answer one.
+What should you spend the first minutes on? ~~ Choosing the question and making a plan.
+What does a good introduction do? ~~ It answers the question briefly and shows your line of argument.
+What belongs in each main paragraph? ~~ One point with evidence and analysis.
+What is evidence in a literature essay? ~~ A precise moment, detail or short quotation from the work.
+What does “analyse” ask you to do? ~~ Explain how and why something works.
+What should the conclusion do? ~~ Give a clear final answer to the question.
+Which tense is usual when you write about a work? ~~ The present.
+What is a theme? ~~ A main idea that runs through a work.
+What is a narrator? ~~ The voice that tells the story.
+What is a close-up? ~~ A shot that fills the screen with a face or detail.
+
+## E.4
+How long is the speaking exam? ~~ 21 to 23 minutes, with 5 minutes of preparation
+How is the speaking exam marked? ~~ 60 marks: 25 for the card and 35 for the research project
+What is the first task? ~~ A discussion based on a card about one of the themes
+What is the second task? ~~ A presentation of about two minutes on your research, then a discussion
+What should your research be about? ~~ A question that is linked to a French-speaking country
+How do you develop an answer? ~~ Opinion, reason, example, other side, conclusion
+What do you note in the five minutes of preparation? ~~ Key ideas, facts from the country, useful words, possible questions
+What do you do if you do not understand? ~~ Ask in French for the question to be repeated or explained
+How do you make a point with a fact? ~~ Give the fact, say what it shows, link it to your view
+What makes a good project title? ~~ A precise question that can be argued about
+What is a reliable source? ~~ One with a known author, a date and evidence you can check
+How many main findings fit into two minutes? ~~ Two or three
+How do you correct a mistake in speech? ~~ Say the right form calmly and continue
+What must you ask in the first task? ~~ Two questions to the examiner that fit the discussion
+How do you deal with an opposing view? ~~ Accept what is true in it, then answer with evidence
+Why not learn answers by heart? ~~ They sound unnatural and rarely fit the question
+How do you practise fluency? ~~ Speak from key words, record yourself and try again
+What do you do with your conclusion if you are challenged? ~~ Defend it or adjust it, with reasons
+What should you know for each theme? ~~ Three facts, two examples, one law or event, and your own view
+à mon avis, selon moi ~~ in my opinion
+il me semble que ~~ it seems to me that
+je ne suis pas du même avis ~~ I do not share that view
+c'est une bonne question ~~ that is a good question
+voyons, eh bien, disons que ~~ let's see, well, let's say that
+c'est-à-dire ~~ that is to say
+cela dit ~~ that said
+à ce propos ~~ on that subject
+d'après les chiffres ~~ according to the figures
+il ne faut pas oublier que ~~ we must not forget that
+How long does the speaking exam last, with preparation time? ~~ 21 to 23 minutes.
+How long do you have to prepare the first task? ~~ 5 minutes.
+How many marks is the speaking exam worth? ~~ 60.
+What is the first part of the exam about? ~~ A theme from the course.
+What is the second part of the exam about? ~~ Your own research project.
+Which country should your research be linked to? ~~ A country where French is spoken.
+Who chooses the topic of the research project? ~~ You do.
+How long may your presentation last? ~~ About 2 minutes.
+What follows the presentation? ~~ A discussion about your research.
+What should you use in your research? ~~ Several sources in French.
+What is the best kind of title for a project? ~~ A precise question.
+What does the examiner want most in the discussion? ~~ Ideas that are developed and supported.
+What should you do if you do not understand a question? ~~ Ask for it to be repeated, in French.
+What must you do during the discussion of the card? ~~ Ask the examiner two questions.
+Which phrase type helps you to gain thinking time? ~~ A natural filler in French.
+What does “spontaneous” mean in the mark scheme? ~~ You react without a script.

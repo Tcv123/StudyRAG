@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.3 — The Extreme Right</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 The Extreme Right</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The rise of the Front national, now the Rassemblement national, its leaders, its ideas and public opinion.</p>
+
+<div class="exam-tip">This topic moves fast. The first round of the presidential election is on 18 April 2027. Before your speaking exam, check the result and who reached the second round.</div>
+
+<h2>1. The rise of the far right: key dates</h2>
+
+<table>
+    <tr><th>Date</th><th>What happened</th></tr>
+    <tr><td>1972</td><td>Jean-Marie Le Pen founds the <strong>Front national</strong></td></tr>
+    <tr><td>1984</td><td>First big success, 11% in the European elections</td></tr>
+    <tr><td>21 April 2002</td><td>He reaches the second round. Huge protests follow, and Jacques Chirac wins with 82%</td></tr>
+    <tr><td>2011</td><td>His daughter <strong>Marine Le Pen</strong> takes over</td></tr>
+    <tr><td>2015</td><td>She expels her father after he repeats his remarks about the Holocaust</td></tr>
+    <tr><td>2017</td><td>34% in the second round against Emmanuel Macron</td></tr>
+    <tr><td>2018</td><td>The party becomes the <strong>Rassemblement national (RN)</strong></td></tr>
+    <tr><td>2022</td><td>41.5% in the second round, and 89 seats in the National Assembly. <strong>Jordan Bardella</strong> becomes president of the party</td></tr>
+    <tr><td>2024</td><td>31% in the European elections, then more than 120 seats in the Assembly, a record</td></tr>
+</table>
+
+<div class="definition">
+    <strong>La dédiabolisation</strong>: the plan to make the party look normal and fit to govern. It meant new words, a new name and new faces.
+</div>
+
+<p><strong>In court.</strong> In March 2025 Marine Le Pen was found guilty of misusing European Parliament money. In July 2026 an appeal court upheld the verdict but shortened the ban on standing for election, and she announced her candidacy for 2027. The highest court is due to rule on her last appeal in spring 2027.</p>
+
+<h2>2. What does the RN want?</h2>
+
+<ul>
+    <li>far less immigration and an end to automatic family reunion</li>
+    <li><em>la préférence nationale</em>: French people first for housing and some benefits</li>
+    <li>tougher sentences and more prison places</li>
+    <li>more buying power, for example lower tax on energy</li>
+</ul>
+
+<p><strong>Who votes for it?</strong> It is strong in the north and the south-east, among manual workers and people without a degree, and more and more among the young. Lost factories, closed services and distrust of other parties matter as well as immigration.</p>
+
+<p><strong>Opponents say</strong> that it turns immigrants into <em>des boucs émissaires</em>. In July 2024 parties of the left and centre withdrew rival candidates to stop it from winning a majority: <em>le front républicain</em>.</p>
+
+<h2>3. The other parties on immigration</h2>
+
+<table>
+    <tr><th>Side</th><th>Main ideas</th></tr>
+    <tr><td>Left (LFI, PS, Écologistes)</td><td>welcome refugees, legal status for workers, fight discrimination</td></tr>
+    <tr><td>Centre (Renaissance)</td><td>balance: legal status for some workers, faster deportation of criminals</td></tr>
+    <tr><td>Right (Les Républicains)</td><td>tighter borders, a referendum on immigration</td></tr>
+    <tr><td>Far right (RN, Reconquête)</td><td>a sharp cut in immigration</td></tr>
+</table>
+
+<p><strong>The law of 26 January 2024.</strong> Workers without papers can ask for a permit in jobs that lack staff. People need better French for long permits and for citizenship. Deportation after serious crimes is easier. The <em>Conseil constitutionnel</em> struck out more than a third of the articles, quotas among them.</p>
+
+<h2>4. Do immigrants take part in politics?</h2>
+
+<p>People from outside the EU cannot vote in France, even in local elections, unless they become French. In 1983 young people of North African origin walked from Marseille to Paris in the <em>Marche pour l'égalité et contre le racisme</em>. SOS Racisme followed in 1984, with the slogan <em>Touche pas à mon pote</em>. Ministers such as Rachida Dati and Pap Ndiaye come from immigrant families.</p>
+
+<h2>5. Building an argument</h2>
+
+<p><em>On ne peut pas réduire le vote d'extrême droite au racisme. Il exprime aussi une colère sociale. Cela dit, présenter les immigrés comme responsables de tout est à la fois faux et dangereux.</em></p>
+
+<h2>6. Key words</h2>
+
+<h3>Immigration</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le demandeur d'asile</strong></td><td>asylum seeker</td></tr>
+    <tr><td><strong>le réfugié</strong></td><td>refugee</td></tr>
+    <tr><td><strong>le titre de séjour</strong></td><td>residence permit</td></tr>
+    <tr><td><strong>clandestin</strong></td><td>illegal, undocumented</td></tr>
+    <tr><td><strong>régulariser</strong></td><td>to give legal status to</td></tr>
+    <tr><td><strong>la frontière</strong></td><td>border</td></tr>
+</table>
+
+<h3>Policy</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la politique migratoire</strong></td><td>immigration policy</td></tr>
+    <tr><td><strong>le projet de loi</strong></td><td>bill</td></tr>
+    <tr><td><strong>durcir la loi</strong></td><td>to toughen the law</td></tr>
+    <tr><td><strong>expulser</strong></td><td>to deport</td></tr>
+    <tr><td><strong>le regroupement familial</strong></td><td>family reunion (bringing relatives over)</td></tr>
+    <tr><td><strong>la naturalisation</strong></td><td>becoming a citizen</td></tr>
+</table>
+
+<h3>Parties</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la gauche</strong></td><td>the left</td></tr>
+    <tr><td><strong>la droite</strong></td><td>the right</td></tr>
+    <tr><td><strong>l'extrême droite</strong></td><td>the far right</td></tr>
+    <tr><td><strong>le Rassemblement national</strong></td><td>National Rally, far-right party</td></tr>
+    <tr><td><strong>le parti au pouvoir</strong></td><td>party in power</td></tr>
+    <tr><td><strong>le chef de file</strong></td><td>leader</td></tr>
+</table>
+
+<h3>Ideas of the far right</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la préférence nationale</strong></td><td>giving French people priority</td></tr>
+    <tr><td><strong>le discours</strong></td><td>speech; way of talking</td></tr>
+    <tr><td><strong>la xénophobie</strong></td><td>xenophobia, hatred of foreigners</td></tr>
+    <tr><td><strong>le bouc émissaire</strong></td><td>scapegoat</td></tr>
+    <tr><td><strong>l'insécurité</strong></td><td>crime, lack of safety</td></tr>
+    <tr><td><strong>la dédiabolisation</strong></td><td>making a party look respectable</td></tr>
+</table>
+
+<h3>Elections and opinion</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le sondage</strong></td><td>opinion poll</td></tr>
+    <tr><td><strong>le second tour</strong></td><td>second round</td></tr>
+    <tr><td><strong>faire barrage à</strong></td><td>to block, stop from winning</td></tr>
+    <tr><td><strong>l'électorat</strong></td><td>voters</td></tr>
+    <tr><td><strong>la montée</strong></td><td>rise</td></tr>
+    <tr><td><strong>convaincre</strong></td><td>to win over</td></tr>
+</table>
+
+<h3>Taking part</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>être engagé</strong></td><td>to be politically committed</td></tr>
+    <tr><td><strong>SOS Racisme</strong></td><td>anti-racism organisation founded in 1984</td></tr>
+    <tr><td><strong>la marche pour l'égalité</strong></td><td>march for equality</td></tr>
+    <tr><td><strong>avoir le droit de vote</strong></td><td>to have the right to vote</td></tr>
+    <tr><td><strong>se porter candidat</strong></td><td>to stand for election</td></tr>
+    <tr><td><strong>représenter</strong></td><td>to represent</td></tr>
+</table>
+
+<h2>7. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/736cf193971a.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>L'immigration divise les partis politiques.</td><td>Immigration divides the political parties.</td></tr>
+    <tr><td>L'extrême droite veut fermer les frontières.</td><td>The far right wants to close the borders.</td></tr>
+    <tr><td>La gauche défend les droits des réfugiés.</td><td>The left defends the rights of refugees.</td></tr>
+    <tr><td>La loi a été adoptée en janvier 2024.</td><td>The law was passed in January 2024.</td></tr>
+    <tr><td>Beaucoup d'immigrés ne peuvent pas voter.</td><td>Many immigrants cannot vote.</td></tr>
+    <tr><td>Elle est devenue chef du parti en 2011.</td><td>She became leader of the party in 2011.</td></tr>
+    <tr><td>Les étrangers ne sont pas responsables du chômage.</td><td>Foreigners are not responsible for unemployment.</td></tr>
+    <tr><td>Il attend son titre de séjour.</td><td>He is waiting for his residence permit.</td></tr>
+    <tr><td>Le parti a changé de nom mais pas d'idées.</td><td>The party has changed its name but not its ideas.</td></tr>
+    <tr><td>Les électeurs s'inquiètent pour leur pouvoir d'achat.</td><td>Voters are worried about their purchasing power.</td></tr>
+    <tr><td>La France doit accueillir ceux qui fuient la guerre.</td><td>France must welcome those who flee war.</td></tr>
+    <tr><td>Ils ont voté pour lui afin de faire barrage à l'extrême droite.</td><td>They voted for him in order to block the far right.</td></tr>
+    <tr><td>Les politiques devraient cesser de chercher des boucs émissaires.</td><td>Politicians should stop looking for scapegoats.</td></tr>
+    <tr><td>Il est possible que la loi change encore.</td><td>It is possible that the law will change again.</td></tr>
+    <tr><td>Ayant travaillé ici pendant dix ans, il a mérité le droit de rester.</td><td>Having worked here for ten years, he has earned the right to stay.</td></tr>
+    <tr><td>Ceux qui ont manifesté en 1983 demandaient l'égalité.</td><td>Those who protested in 1983 were asking for equality.</td></tr>
+</table>
+
+<h2>8. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/822ea885bff8.mp3"></audio></p>
+
+<div class="definition">
+    En France, l'immigration est au cœur du débat politique depuis plus de quarante ans. À droite, on réclame des contrôles plus stricts et moins d'aides. À gauche, on rappelle que le pays a besoin de travailleurs étrangers et qu'il doit protéger ceux qui fuient la guerre. Entre les deux, les gouvernements cherchent un compromis qui ne satisfait presque personne. L'extrême droite, elle, a su profiter de la colère de ceux qui se sentent oubliés. Pour la combattre, il ne suffit pas de la condamner : il faut aussi répondre aux problèmes qui la nourrissent.
+</div>
+
+<p><strong>In English:</strong> In France, immigration has been at the heart of political debate for more than forty years. On the right, people call for stricter controls and fewer benefits. On the left, they point out that the country needs foreign workers and must protect those who are fleeing war. Between the two, governments look for a compromise that satisfies almost nobody. The far right, for its part, has managed to benefit from the anger of those who feel forgotten. To fight it, it is not enough to condemn it: you must also respond to the problems that feed it.</p>
+
+<h2>9. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Pourquoi l'immigration est-elle un sujet si politique ?</h3>
+
+<p><em>Why is immigration such a political subject?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/d5560057d3d4.mp3"></audio></p>
+
+<div class="answer">
+    <p>Parce qu'elle touche à l'identité, à l'économie et à la sécurité. L'extrême droite en a fait son thème principal, et les autres partis ont été obligés de répondre. En France, chaque gouvernement ou presque propose une nouvelle loi, la dernière datant de 2024. Il est regrettable que l'on parle si rarement avec les immigrés eux-mêmes.</p>
+</div>
+
+<h3>Faudrait-il donner le droit de vote aux étrangers ?</h3>
+
+<p><em>Should foreigners be given the right to vote?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/8ecc4d2b96c6.mp3"></audio></p>
+
+<div class="answer">
+    <p>Pour les élections locales, je pense que oui. Un étranger qui vit et travaille dans une ville depuis dix ans devrait avoir son mot à dire. Les citoyens européens le peuvent déjà. Les opposants répondent que le vote est lié à la nationalité. François Hollande avait promis ce changement en 2012, mais il ne l'a pas fait.</p>
+</div>
+
+<h3>Le Rassemblement national est-il un parti comme les autres ?</h3>
+
+<p><em>Is the Rassemblement national a party like the others?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/41dac55306b9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Marine Le Pen le voudrait, et elle a beaucoup changé l'image du parti. Il a aujourd'hui plus de cent députés. Toutefois, son programme réserve toujours certains droits aux Français, ce que ses adversaires jugent contraire à l'égalité. Je dirais donc qu'il est devenu un grand parti, mais que ses idées restent différentes.</p>
+</div>
+
+<h3>Comment les immigrés peuvent-ils se faire entendre ?</h3>
+
+<p><em>How can immigrants make themselves heard?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/2fbacd6ded06.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ceux qui sont devenus français peuvent voter et se présenter aux élections. Les autres peuvent s'engager dans un syndicat ou une association. La marche pour l'égalité de 1983 a montré que des jeunes issus de l'immigration pouvaient mobiliser le pays. Il faudrait maintenant que les partis leur donnent plus de place sur leurs listes.</p>
+</div>
+
+</div>
+</body>
+</html>

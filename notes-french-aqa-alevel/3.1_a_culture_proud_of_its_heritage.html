@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1 — A Culture Proud of its Heritage</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 A Culture Proud of its Heritage</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How French-speaking countries protect and enjoy their heritage, what it says about them, and how it is linked with tourism.</p>
+
+<h2>1. What counts as heritage?</h2>
+
+<div class="definition">
+    <strong>Le patrimoine</strong>: everything that one generation inherits from the last and wants to pass on. <strong>Matériel</strong> means things you can touch. <strong>Immatériel</strong> means living traditions, skills and languages.
+</div>
+
+<table>
+    <tr><th>Kind</th><th>Examples</th></tr>
+    <tr><td>Buildings and sites</td><td>Versailles, the castles of the Loire, Mont-Saint-Michel, the old town of Quebec</td></tr>
+    <tr><td>Landscapes</td><td>the cliffs of Étretat, the Calanques near Marseille</td></tr>
+    <tr><td>Living traditions</td><td>the <em>repas gastronomique</em> (UNESCO, 2010), the <em>fest-noz</em> of Brittany (2012), the baguette (2022)</td></tr>
+    <tr><td>Languages</td><td>Breton, Occitan, Alsatian, Corsican, Creole</td></tr>
+    <tr><td>Places of memory</td><td>the island of <strong>Gorée</strong> in Senegal, linked with the slave trade</td></tr>
+</table>
+
+<p>France has more than 50 sites on UNESCO's World Heritage list.</p>
+
+<h2>2. National, regional, local</h2>
+
+<ul>
+    <li><strong>National.</strong> The State classes and protects monuments. The writer André Malraux became the first Minister of Culture in 1959.</li>
+    <li><strong>Régional.</strong> Regions keep languages, dishes and festivals alive. In Brittany, <em>Diwan</em> schools teach in Breton.</li>
+    <li><strong>Local.</strong> Villages restore a mill, a wash house or a chapel, often with volunteers.</li>
+</ul>
+
+<p><strong>Les Journées européennes du patrimoine.</strong> Since 1984, on a weekend in September, places that are usually closed open their doors, often for nothing. Millions of people take part, and other European countries have copied the idea.</p>
+
+<h2>3. Notre-Dame de Paris</h2>
+
+<p>On 15 April 2019 fire destroyed the spire and most of the roof. Around 850 million euros were promised or given by 340,000 donors from 150 countries. About 2,000 people worked on the building, many with medieval methods, and it reopened on <strong>8 December 2024</strong>.</p>
+
+<p>The gifts raised a debate: why was so much money found so fast for a building, and not for people in need? Supporters answered that the work saved skills and jobs, and that heritage belongs to everyone.</p>
+
+<h2>4. Who pays?</h2>
+
+<p>Upkeep is expensive, and the State cannot do it all. <strong>Le Loto du patrimoine</strong>, set up in 2018 with the TV presenter Stéphane Bern, uses part of the ticket price to save buildings in danger. Companies and private donors help too (<em>le mécénat</em>).</p>
+
+<h2>5. Heritage and tourism</h2>
+
+<p>France receives about 100 million visitors from abroad each year, more than any other country.</p>
+
+<table>
+    <tr><th>Tourism helps</th><th>Tourism harms</th></tr>
+    <tr><td>It brings money for repairs</td><td>Too many feet damage paths, cliffs and floors</td></tr>
+    <tr><td>It creates jobs in quiet regions</td><td>Homes become holiday lets that local people cannot afford</td></tr>
+    <tr><td>It makes a culture known</td><td>Towns can turn into theme parks</td></tr>
+</table>
+
+<p>Some places now limit numbers. In the Calanques, visitors must book in summer for one of the most popular coves, and the island of Bréhat in Brittany has set a daily limit.</p>
+
+<h2>6. What does heritage say about a culture?</h2>
+
+<p>It shows what a society is proud of, but also what it chooses to remember. A slave house on Gorée or a memorial at Drancy is heritage too. A strong answer mentions both.</p>
+
+<div class="exam-tip">Learn the useful pair <em>être fier de</em> and <em>la fierté</em>: <em>Les Bretons sont fiers de leur langue</em>, <em>C'est une source de fierté.</em></div>
+
+<h2>7. Building an argument</h2>
+
+<p><em>Certes, restaurer un château coûte cher. Mais cet argent fait vivre des artisans, attire des visiteurs et transmet une mémoire. C'est donc un investissement plutôt qu'une dépense.</em></p>
+
+<h2>8. Key words</h2>
+
+<h3>Heritage</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le patrimoine</strong></td><td>heritage</td></tr>
+    <tr><td><strong>le monument historique</strong></td><td>listed building</td></tr>
+    <tr><td><strong>le chef-d'œuvre</strong></td><td>masterpiece</td></tr>
+    <tr><td><strong>le château</strong></td><td>castle</td></tr>
+    <tr><td><strong>la cathédrale</strong></td><td>cathedral</td></tr>
+    <tr><td><strong>le site classé</strong></td><td>protected site</td></tr>
+</table>
+
+<h3>Protecting it</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>sauvegarder</strong></td><td>to safeguard</td></tr>
+    <tr><td><strong>restaurer</strong></td><td>to restore</td></tr>
+    <tr><td><strong>la rénovation</strong></td><td>renovation</td></tr>
+    <tr><td><strong>l'entretien</strong></td><td>upkeep, maintenance</td></tr>
+    <tr><td><strong>subventionner</strong></td><td>to subsidise</td></tr>
+    <tr><td><strong>le mécénat</strong></td><td>sponsorship of the arts</td></tr>
+</table>
+
+<h3>Living heritage</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la gastronomie</strong></td><td>fine food and drink</td></tr>
+    <tr><td><strong>le savoir-faire</strong></td><td>know-how, skill</td></tr>
+    <tr><td><strong>l'artisan</strong></td><td>craftsman, craftswoman</td></tr>
+    <tr><td><strong>transmettre</strong></td><td>to pass on</td></tr>
+    <tr><td><strong>la langue régionale</strong></td><td>regional language</td></tr>
+    <tr><td><strong>la coutume</strong></td><td>custom</td></tr>
+</table>
+
+<h3>Tourism</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le tourisme de masse</strong></td><td>mass tourism</td></tr>
+    <tr><td><strong>attirer des visiteurs</strong></td><td>to attract visitors</td></tr>
+    <tr><td><strong>la retombée économique</strong></td><td>economic benefit</td></tr>
+    <tr><td><strong>abîmer</strong></td><td>to damage</td></tr>
+    <tr><td><strong>l'afflux</strong></td><td>influx</td></tr>
+    <tr><td><strong>durable</strong></td><td>sustainable</td></tr>
+</table>
+
+<h3>Identity</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'identité culturelle</strong></td><td>cultural identity</td></tr>
+    <tr><td><strong>être attaché à</strong></td><td>to be attached to</td></tr>
+    <tr><td><strong>la fierté</strong></td><td>pride</td></tr>
+    <tr><td><strong>la mémoire</strong></td><td>memory</td></tr>
+    <tr><td><strong>appartenir à</strong></td><td>to belong to</td></tr>
+    <tr><td><strong>le rayonnement</strong></td><td>influence (of a culture)</td></tr>
+</table>
+
+<h3>Opinions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>un gaspillage</strong></td><td>waste</td></tr>
+    <tr><td><strong>rendre accessible</strong></td><td>to make accessible</td></tr>
+    <tr><td><strong>se moderniser</strong></td><td>to modernise</td></tr>
+    <tr><td><strong>conserver</strong></td><td>to keep, preserve</td></tr>
+    <tr><td><strong>rentable</strong></td><td>profitable</td></tr>
+    <tr><td><strong>précieux</strong></td><td>precious</td></tr>
+</table>
+
+<h2>9. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/6cb250aab9b0.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>La France est fière de son patrimoine.</td><td>France is proud of its heritage.</td></tr>
+    <tr><td>Des millions de touristes visitent le Louvre.</td><td>Millions of tourists visit the Louvre.</td></tr>
+    <tr><td>Il faut restaurer le château.</td><td>The castle must be restored.</td></tr>
+    <tr><td>Notre-Dame a brûlé en avril 2019.</td><td>Notre-Dame burned in April 2019.</td></tr>
+    <tr><td>Le tourisme crée des emplois.</td><td>Tourism creates jobs.</td></tr>
+    <tr><td>Les traditions se transmettent d'une génération à l'autre.</td><td>Traditions are passed on from one generation to the next.</td></tr>
+    <tr><td>Certains sites reçoivent trop de visiteurs.</td><td>Some sites receive too many visitors.</td></tr>
+    <tr><td>Le patrimoine appartient à tous.</td><td>Heritage belongs to everyone.</td></tr>
+    <tr><td>La baguette est inscrite sur la liste de l'UNESCO depuis 2022.</td><td>The baguette has been on UNESCO's list since 2022.</td></tr>
+    <tr><td>Les langues régionales sont en danger.</td><td>Regional languages are in danger.</td></tr>
+    <tr><td>C'est l'État qui devrait payer les réparations.</td><td>It is the State that should pay for repairs.</td></tr>
+    <tr><td>Sans les dons, les travaux auraient été impossibles.</td><td>Without gifts, the work would have been impossible.</td></tr>
+    <tr><td>Il faut protéger cet endroit avant qu'il ne soit trop tard.</td><td>We must protect this place before it is too late.</td></tr>
+    <tr><td>Visiter un musée permet de comprendre le passé.</td><td>Visiting a museum allows you to understand the past.</td></tr>
+    <tr><td>Les artisans utilisent des méthodes du Moyen Âge.</td><td>Craftsmen use methods from the Middle Ages.</td></tr>
+    <tr><td>La culture devrait être gratuite pour les jeunes.</td><td>Culture should be free for young people.</td></tr>
+</table>
+
+<h2>10. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/5f93d535ade6.mp3"></audio></p>
+
+<div class="definition">
+    Pourquoi dépenser autant d'argent pour de vieux bâtiments ? Certains pensent que l'on ferait mieux de construire des écoles. Mais le patrimoine n'est pas seulement un décor pour les touristes. Il raconte l'histoire d'un pays, celle des rois comme celle des ouvriers. Quand Notre-Dame a brûlé, des gens du monde entier ont eu l'impression de perdre quelque chose de personnel. Des villages retrouvent la vie grâce à un moulin restauré ou à une fête traditionnelle. À condition de ne pas transformer chaque ville en musée, protéger le passé est aussi une façon de préparer l'avenir.
+</div>
+
+<p><strong>In English:</strong> Why spend so much money on old buildings? Some people think that it would be better to build schools. But heritage is not only a backdrop for tourists. It tells the story of a country, that of kings as well as that of workers. When Notre-Dame burned, people all over the world felt as if they were losing something personal. Villages come back to life thanks to a restored mill or a traditional festival. As long as every town is not turned into a museum, protecting the past is also a way of preparing the future.</p>
+
+<h2>11. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Faut-il dépenser beaucoup d'argent pour le patrimoine ?</h3>
+
+<p><em>Should a lot of money be spent on heritage?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/92ef852073cb.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, dans une certaine mesure. Le patrimoine attire des touristes, donc il rapporte de l'argent, et il donne du travail à des artisans. L'exemple de Notre-Dame montre aussi qu'il unit les gens. Bien sûr, les hôpitaux et les écoles doivent passer avant. Mais on peut faire les deux, surtout grâce aux dons et au Loto du patrimoine.</p>
+</div>
+
+<h3>La gastronomie fait-elle partie du patrimoine ?</h3>
+
+<p><em>Is food part of heritage?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/9b8dbfca092d.mp3"></audio></p>
+
+<div class="answer">
+    <p>Sans aucun doute. Le repas gastronomique des Français est inscrit sur la liste de l'UNESCO depuis 2010, et la baguette depuis 2022. La cuisine raconte l'histoire d'une région et rassemble les familles. Pourtant, les jeunes mangent de plus en plus de plats industriels. Il serait dommage que ces savoir-faire disparaissent.</p>
+</div>
+
+<h3>Le tourisme menace-t-il le patrimoine ?</h3>
+
+<p><em>Does tourism threaten heritage?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/3c3ef3d436fb.mp3"></audio></p>
+
+<div class="answer">
+    <p>Il peut le menacer s'il n'est pas contrôlé. À Étretat, par exemple, plus d'un million de visiteurs abîment les falaises. En revanche, sans l'argent des touristes, beaucoup de sites tomberaient en ruine. La solution serait de limiter le nombre de visiteurs et de mieux les répartir dans l'année.</p>
+</div>
+
+<h3>Les jeunes s'intéressent-ils au patrimoine ?</h3>
+
+<p><em>Are young people interested in heritage?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/aab1f2ce4e83.mp3"></audio></p>
+
+<div class="answer">
+    <p>Plus qu'on ne le croit. En France, les musées nationaux sont gratuits pour les moins de vingt-six ans qui vivent en Europe, et beaucoup en profitent. Des vidéastes parlent d'histoire sur Internet avec humour. Il faut simplement trouver le bon langage. Pour ma part, je préfère une visite interactive à un long discours.</p>
+</div>
+
+</div>
+</body>
+</html>

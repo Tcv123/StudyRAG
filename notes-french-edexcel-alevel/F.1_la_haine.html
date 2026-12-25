@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel F.1 — La Haine</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.1 La Haine</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 2: written response to works</p>
+
+<h2>What this topic covers</h2>
+
+<p>Mathieu Kassovitz's film <em>La Haine</em> (1995): its story, characters, themes and film techniques, with ideas and language for your essay.</p>
+
+<h2>1. The director and the time</h2>
+
+<p>Kassovitz was 27 when the film won him the prize for <strong>Best Director at Cannes</strong>. He wrote it after the death of <strong>Makomé M'Bowolé</strong>, a 17-year-old who was shot in a Paris police station in April 1993. The film also remembers <strong>Malik Oussekine</strong>, a student killed by police in 1986.</p>
+
+<p>From the 1950s to the 1970s France built huge estates (<em>les cités, les grands ensembles</em>) around its cities. When industry declined, unemployment there rose and relations with the police got worse. Ten years after the film, in autumn 2005, riots spread across France after two boys, Zyed Benna and Bouna Traoré, died while running from the police in Clichy-sous-Bois.</p>
+
+<p>It was filmed mainly at Chanteloup-les-Vignes, north-west of Paris.</p>
+
+<h2>2. The story</h2>
+
+<table>
+    <tr><th>Time and place</th><th>What happens</th></tr>
+    <tr><td>Morning, the estate</td><td>After a night of riots Saïd meets Vinz and Hubert. Abdel is in a coma. Vinz reveals that he has a policeman's gun</td></tr>
+    <tr><td>Afternoon</td><td>The roof, the hospital, the reporters, a clash with the police</td></tr>
+    <tr><td>Evening, Paris</td><td>They look for Astérix, who owes Saïd money. Saïd and Hubert are beaten in custody while Vinz wanders</td></tr>
+    <tr><td>Night</td><td>They miss the last train. The gallery, the car that they can't start, the skinheads. A screen announces Abdel's death</td></tr>
+    <tr><td>6 a.m., the estate</td><td>Vinz gives Hubert the gun. The policeman Notre-Dame stops Vinz and shoots him. Hubert and Notre-Dame aim at each other. We hear a shot</td></tr>
+</table>
+
+<h2>3. The characters</h2>
+
+<p><strong>Vinz</strong> (Vincent Cassel), from a Jewish family, acts tough and wants <em>le respect</em>. In truth he is not a killer.</p>
+
+<p><strong>Hubert</strong> (Hubert Koundé), of African origin, boxes, supports his mother and sister and wants to leave. He knows that <em>la haine attire la haine</em>.</p>
+
+<p><strong>Saïd</strong> (Saïd Taghmaoui), of North African origin, jokes, talks and links the other two. We see much of the story through his eyes, and the last shot is of his face.</p>
+
+<p>The three together suggest a mixed France: <em>black, blanc, beur</em>.</p>
+
+<h2>4. Themes</h2>
+
+<h3>Violence and hatred</h3>
+
+<p>Violence goes round in a circle: police mistreat Abdel, young people riot, police hit back. Nobody knows how to stop.</p>
+
+<h3>Exclusion</h3>
+
+<p>On the estate there is no work and nothing to do. In Paris the friends don't fit in anywhere. The missed train shows that the city is not made for them.</p>
+
+<h3>The media</h3>
+
+<p>Reporters film from inside their car. They want pictures of anger and do not ask about its causes.</p>
+
+<h3>Identity and language</h3>
+
+<p>The friends use slang, <em>verlan</em> and films such as <em>Taxi Driver</em> to invent themselves. Vinz plays a gangster because nobody offers him another part.</p>
+
+<h2>5. Film techniques</h2>
+
+<table>
+    <tr><th>Technique</th><th>French</th><th>Effect</th></tr>
+    <tr><td>Black and white</td><td><em>le noir et blanc</em></td><td>Like news film. Harsh, timeless, and it unites the three</td></tr>
+    <tr><td>Clock on screen</td><td><em>l'heure à l'écran</em></td><td>A countdown</td></tr>
+    <tr><td>Long moving shots</td><td><em>le plan-séquence</em></td><td>We walk with the group and feel the space of the estate</td></tr>
+    <tr><td>Blurred background in Paris</td><td><em>l'arrière-plan flou</em></td><td>The friends are cut off from the city</td></tr>
+    <tr><td>Sound</td><td><em>la bande sonore</em></td><td>A DJ mixes rap with Piaf. A ticking clock. The final shot over a black screen</td></tr>
+    <tr><td>Circular story</td><td><em>la structure circulaire</em></td><td>The falling man at the start and the end</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Hors champ</strong> means outside the picture. The last shot is fired <em>hors champ</em>, so we must imagine the result.
+</div>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li><strong>A political warning.</strong> France is falling and tells itself that all is well.</li>
+    <li><strong>A tragedy.</strong> We feel from the first minutes that the gun will be used.</li>
+    <li><strong>Criticism.</strong> Some people said that it was too hard on the police, and others that it leaves women almost out of the picture.</li>
+</ul>
+
+<div class="exam-tip">Write about how scenes are filmed. Two or three film terms, each linked to an effect, will lift your essay.</div>
+
+<h2>7. Phrases for your essay</h2>
+
+<ul>
+    <li><em>Le réalisateur filme la cité comme…</em> = The director films the estate like…</li>
+    <li><em>Le compte à rebours crée un suspense</em> = The countdown creates suspense</li>
+    <li><em>La fin ouverte interpelle le spectateur</em> = The open ending challenges the audience</li>
+    <li><em>Trente ans plus tard, le film n'a rien perdu de sa force</em> = Thirty years later, the film has lost none of its power</li>
+</ul>
+
+<h2>8. Words for your essay</h2>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la banlieue</strong></td><td>suburbs</td></tr>
+    <tr><td><strong>la cité</strong></td><td>housing estate</td></tr>
+    <tr><td><strong>une émeute</strong></td><td>riot</td></tr>
+    <tr><td><strong>une bavure policière</strong></td><td>case of police misconduct</td></tr>
+    <tr><td><strong>la garde à vue</strong></td><td>police custody</td></tr>
+    <tr><td><strong>la haine</strong></td><td>hatred</td></tr>
+    <tr><td><strong>l'exclusion sociale (f)</strong></td><td>social exclusion</td></tr>
+    <tr><td><strong>le chômage</strong></td><td>unemployment</td></tr>
+    <tr><td><strong>un cercle vicieux</strong></td><td>vicious circle</td></tr>
+    <tr><td><strong>le verlan</strong></td><td>back slang</td></tr>
+    <tr><td><strong>le réalisateur</strong></td><td>film director</td></tr>
+    <tr><td><strong>un plan-séquence</strong></td><td>long take</td></tr>
+    <tr><td><strong>un gros plan</strong></td><td>close-up</td></tr>
+    <tr><td><strong>la bande sonore</strong></td><td>soundtrack</td></tr>
+    <tr><td><strong>le noir et blanc</strong></td><td>black and white</td></tr>
+    <tr><td><strong>une fin ouverte</strong></td><td>open ending</td></tr>
+</table>
+
+<h2>9. Model paragraphs</h2>
+
+<p><strong>Expliquez l'effet de l'histoire de l'homme qui tombe.</strong></p>
+
+<div class="answer">
+    <p>Le film s'ouvre et se ferme sur l'histoire d'un homme qui tombe d'un immeuble et se répète que tout va bien. Au début, on y voit une plaisanterie noire racontée par Hubert. À la fin, la même voix parle d'une société qui tombe, et non plus d'un homme. Ce changement donne au film une portée politique : la France refuse de voir la catastrophe qui approche dans ses banlieues. Ce qui compte, dit la voix, n'est pas la chute, mais l'atterrissage. Le coup de feu final représente précisément cet atterrissage. La structure en cercle suggère aussi que l'histoire peut recommencer.</p>
+</div>
+
+<p><strong>Analysez l'utilisation du noir et blanc.</strong></p>
+
+<div class="answer">
+    <p>Kassovitz a choisi le noir et blanc, alors que le film date de 1995. Ce choix produit plusieurs effets. Tout d'abord, il rappelle les images d'actualité des émeutes qui ouvrent le film, et il donne donc à la fiction l'air d'un documentaire. Ensuite, il unit les trois amis : l'attention se porte moins sur leur couleur de peau que sur leur situation commune. Enfin, il rend la cité à la fois belle et froide. Le béton, le ciel et les visages forment un monde sans nuances, à l'image du conflit entre « eux » et « nous ». La forme sert ainsi le propos.</p>
+</div>
+
+<h2>10. Practice essay titles</h2>
+
+<ul>
+    <li>« La Haine est un film contre la police. » Dans quelle mesure êtes-vous d'accord ? (“La Haine is a film against the police.” How far do you agree?)</li>
+    <li>Analysez l'évolution du personnage de Vinz. (Analyse how the character of Vinz develops.)</li>
+    <li>Analysez les techniques cinématographiques utilisées pour montrer l'exclusion. (Analyse the film techniques used to show exclusion.)</li>
+    <li>Comparez la façon dont Kassovitz présente la banlieue et Paris. (Compare the way in which Kassovitz presents the suburbs and Paris.)</li>
+    <li>Dans quelle mesure Hubert est-il le personnage le plus tragique du film ? (How far is Hubert the most tragic character in the film?)</li>
+    <li>Examinez l'importance de l'amitié dans La Haine. (Examine the importance of friendship in La Haine.)</li>
+    <li>Quel rôle les médias jouent-ils dans le film ? (What part do the media play in the film?)</li>
+    <li>La fin du film est-elle inévitable ? (Is the ending of the film inevitable?)</li>
+</ul>
+
+<div class="exam-tip">You write 300 to 350 words for each work in Paper 2, and each essay is worth 50 marks. Spend the first five minutes on a plan, and quote or describe one exact moment for every point.</div>
+
+</div>
+</body>
+</html>

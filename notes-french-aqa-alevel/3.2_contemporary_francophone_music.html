@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.2 — Contemporary Francophone Music</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Contemporary Francophone Music</h1>
+<p class="spec-ref">AQA A-level French (7652) &mdash; Paper 1 (listening, reading and writing) and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How music in the French-speaking world has changed, who listens to it, what effect it has on popular culture, and how it can be protected.</p>
+
+<h2>1. From chanson to rap</h2>
+
+<table>
+    <tr><th>Period</th><th>Style</th><th>Names</th></tr>
+    <tr><td>1940s to 1960s</td><td><em>la chanson à texte</em>: poetic lyrics come first</td><td>Édith Piaf, Jacques Brel (Belgium), Georges Brassens, Barbara</td></tr>
+    <tr><td>1960s</td><td><em>yé-yé</em>, inspired by American pop and rock</td><td>Johnny Hallyday, Françoise Hardy</td></tr>
+    <tr><td>1990s</td><td>rap and raï</td><td>MC Solaar, IAM, NTM, Khaled</td></tr>
+    <tr><td>2000s</td><td>electronic music, the <em>French touch</em></td><td>Daft Punk, David Guetta</td></tr>
+    <tr><td>Today</td><td>mixed styles</td><td>Stromae and Angèle (Belgium), Aya Nakamura, Orelsan</td></tr>
+</table>
+
+<p>Rap is now the most-streamed style in France. It began as the voice of the suburbs, spoke of unemployment and police violence, and was attacked by politicians. Today it also fills stadiums and wins awards.</p>
+
+<h2>2. Two artists to know well</h2>
+
+<p><strong>Stromae</strong> (Paul Van Haver), born in Brussels to a Belgian mother and a Rwandan father, sets dark subjects to dance music. <em>Papaoutai</em> is about his father, who was killed in the genocide in Rwanda in 1994. <em>L'enfer</em>, which he sang live on the evening news in January 2022, is about thoughts of suicide. If a song like this raises something for you, talk to someone you trust, or call Samaritans free on 116 123.</p>
+
+<p><strong>Aya Nakamura</strong>, born in Bamako in Mali and raised near Paris, is the most-streamed woman singing in French. She mixes French, slang and Bambara. When she was suggested for the Paris Olympics, she received racist abuse, but she sang with the band of the <em>Garde républicaine</em> at the opening ceremony on 26 July 2024.</p>
+
+<h2>3. Can French-language music be protected?</h2>
+
+<div class="definition">
+    <strong>Le quota</strong>: since the 1990s, French radio stations must, as a general rule, play 40% of songs in French, half of them by new talent or new releases. Some stations have different shares.
+</div>
+
+<ul>
+    <li><strong>For:</strong> it gave young artists, above all rappers, a chance to be heard.</li>
+    <li><strong>Against:</strong> radio matters less now, and streaming platforms have no such rule.</li>
+</ul>
+
+<p>Other help comes from festivals such as <strong>les Francofolies</strong> in La Rochelle, and from <em>le pass Culture</em>, which gives teenagers money for books, concerts and cinema.</p>
+
+<p><strong>La Fête de la musique</strong>, begun by Jack Lang in 1982, takes place on 21 June. Amateurs and professionals play free of charge in the street, and more than a hundred countries have copied it.</p>
+
+<h2>4. Impact on popular culture</h2>
+
+<ul>
+    <li><strong>La langue.</strong> Songs spread slang and <em>verlan</em> (<em>meuf</em>, <em>ouf</em>).</li>
+    <li><strong>La mode.</strong> Fans copy the clothes of their favourite artists.</li>
+    <li><strong>Les débats.</strong> Songs raise mental health, racism and violence against women, as in Angèle's <em>Balance ton quoi</em>.</li>
+    <li><strong>L'image du pays.</strong> Daft Punk or Céline Dion make French-speaking culture known worldwide.</li>
+</ul>
+
+<h2>5. Music around the French-speaking world</h2>
+
+<p><strong>Raï</strong> from Algeria joined UNESCO's list of living heritage in 2022. <strong>Zouk</strong> came from Guadeloupe and Martinique in the 1980s with the group Kassav'. In <strong>Senegal</strong>, Youssou N'Dour made <em>mbalax</em> famous and later became a minister. <strong>Quebec</strong> protects songs in French on its own radio stations with a higher quota than France.</p>
+
+<div class="exam-tip">Avoid <em>j'aime la musique parce que c'est bien</em>. Name a song, say what it is about and quote one idea in your own words.</div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>Certains craignent que l'anglais n'étouffe la chanson française. Pourtant, les albums les plus écoutés en France sont en français. La langue n'est donc pas en danger, à condition que l'on continue à soutenir les nouveaux talents.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>Making music</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le chanteur / la chanteuse</strong></td><td>singer</td></tr>
+    <tr><td><strong>les paroles</strong></td><td>lyrics</td></tr>
+    <tr><td><strong>la chanson à texte</strong></td><td>song with meaningful lyrics</td></tr>
+    <tr><td><strong>enregistrer</strong></td><td>to record</td></tr>
+    <tr><td><strong>la maison de disques</strong></td><td>record company</td></tr>
+    <tr><td><strong>l'auteur-compositeur</strong></td><td>singer-songwriter</td></tr>
+</table>
+
+<h3>Styles</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la variété française</strong></td><td>French mainstream pop</td></tr>
+    <tr><td><strong>le rap</strong></td><td>rap</td></tr>
+    <tr><td><strong>le raï</strong></td><td>raï, popular music from Algeria</td></tr>
+    <tr><td><strong>le zouk</strong></td><td>dance music from the French Caribbean</td></tr>
+    <tr><td><strong>la musique électronique</strong></td><td>electronic music</td></tr>
+    <tr><td><strong>le mélange des genres</strong></td><td>mix of styles</td></tr>
+</table>
+
+<h3>Listening</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>écouter en streaming</strong></td><td>to stream</td></tr>
+    <tr><td><strong>le concert</strong></td><td>concert</td></tr>
+    <tr><td><strong>la tournée</strong></td><td>tour</td></tr>
+    <tr><td><strong>le public</strong></td><td>audience</td></tr>
+    <tr><td><strong>le tube</strong></td><td>hit</td></tr>
+    <tr><td><strong>passer à la radio</strong></td><td>to be played on the radio</td></tr>
+</table>
+
+<h3>Protecting French music</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le quota</strong></td><td>quota</td></tr>
+    <tr><td><strong>la loi Toubon</strong></td><td>1994 law protecting the French language</td></tr>
+    <tr><td><strong>diffuser</strong></td><td>to broadcast</td></tr>
+    <tr><td><strong>concurrencer</strong></td><td>to compete with</td></tr>
+    <tr><td><strong>la domination anglo-saxonne</strong></td><td>dominance of English-speaking culture</td></tr>
+    <tr><td><strong>faire vivre une langue</strong></td><td>to keep a language alive</td></tr>
+</table>
+
+<h3>Themes</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>dénoncer</strong></td><td>to speak out against</td></tr>
+    <tr><td><strong>l'engagement</strong></td><td>commitment to a cause</td></tr>
+    <tr><td><strong>la banlieue</strong></td><td>suburb</td></tr>
+    <tr><td><strong>l'exil</strong></td><td>exile</td></tr>
+    <tr><td><strong>le chagrin d'amour</strong></td><td>heartbreak</td></tr>
+    <tr><td><strong>la contestation</strong></td><td>protest</td></tr>
+</table>
+
+<h3>Opinions</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>entraînant</strong></td><td>catchy</td></tr>
+    <tr><td><strong>émouvant</strong></td><td>moving</td></tr>
+    <tr><td><strong>vulgaire</strong></td><td>vulgar, crude</td></tr>
+    <tr><td><strong>s'identifier à</strong></td><td>to identify with</td></tr>
+    <tr><td><strong>rassembler</strong></td><td>to bring together</td></tr>
+    <tr><td><strong>exprimer</strong></td><td>to express</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/8e7e86eea927.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Le rap est très populaire en France.</td><td>Rap is very popular in France.</td></tr>
+    <tr><td>Les paroles sont plus importantes que la mélodie.</td><td>The lyrics are more important than the tune.</td></tr>
+    <tr><td>La musique rassemble les générations.</td><td>Music brings generations together.</td></tr>
+    <tr><td>Stromae est un chanteur belge.</td><td>Stromae is a Belgian singer.</td></tr>
+    <tr><td>Les radios doivent passer des chansons en français.</td><td>Radio stations must play songs in French.</td></tr>
+    <tr><td>J'écoute de la musique sur mon téléphone.</td><td>I listen to music on my phone.</td></tr>
+    <tr><td>Il écrit ses propres chansons.</td><td>He writes his own songs.</td></tr>
+    <tr><td>Cette fête existe depuis 1982.</td><td>This festival has existed since 1982.</td></tr>
+    <tr><td>Ses chansons dénoncent la violence.</td><td>Her songs speak out against violence.</td></tr>
+    <tr><td>Elle est devenue célèbre dans le monde entier.</td><td>She has become famous all over the world.</td></tr>
+    <tr><td>La plupart des jeunes n'achètent plus de CD.</td><td>Most young people no longer buy CDs.</td></tr>
+    <tr><td>Le quota protège les artistes francophones.</td><td>The quota protects French-speaking artists.</td></tr>
+    <tr><td>Ce que j'aime, c'est le mélange des genres.</td><td>What I like is the mix of styles.</td></tr>
+    <tr><td>Je m'identifie à ce chanteur.</td><td>I identify with this singer.</td></tr>
+    <tr><td>S'il n'y avait pas de quotas, l'anglais dominerait.</td><td>If there were no quotas, English would dominate.</td></tr>
+    <tr><td>Je suis content que les chansons françaises aient du succès à l'étranger.</td><td>I am glad that French songs are successful abroad.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/a883ef9088c9.mp3"></audio></p>
+
+<div class="definition">
+    Une chanson de trois minutes peut parfois dire plus qu'un long discours. En France, on a toujours accordé une grande importance aux paroles. Brassens et Barbara écrivaient de vrais poèmes, que l'on étudie encore au lycée. Aujourd'hui, ce sont souvent des rappeurs qui jouent avec les mots et qui racontent leur époque. Leur langage choque parfois les parents, comme le rock choquait autrefois les grands-parents. Grâce aux plateformes, un jeune de Dakar, de Bruxelles ou de Montréal peut toucher des millions de personnes sans quitter sa chambre. La langue française n'a sans doute jamais autant voyagé.
+</div>
+
+<p><strong>In English:</strong> A three-minute song can sometimes say more than a long speech. In France, people have always attached great importance to lyrics. Brassens and Barbara wrote real poems, which are still studied in secondary school. Today, it is often rappers who play with words and tell the story of their time. Their language sometimes shocks parents, just as rock used to shock grandparents. Thanks to platforms, a young person from Dakar, Brussels or Montreal can reach millions of people without leaving their bedroom. The French language has probably never travelled so much.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Quel genre de musique francophone préférez-vous ?</h3>
+
+<p><em>What kind of music in French do you prefer?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/4d29ca4c8897.mp3"></audio></p>
+
+<div class="answer">
+    <p>J'aime beaucoup Stromae, parce qu'il mélange des rythmes électroniques et des paroles très profondes. Dans « Papaoutai », il parle de l'absence de son père, tué au Rwanda, sur une musique pourtant entraînante. Ce contraste me touche. J'écoute aussi du rap français, même si j'ai parfois du mal à comprendre l'argot.</p>
+</div>
+
+<h3>Les quotas à la radio sont-ils encore utiles ?</h3>
+
+<p><em>Are radio quotas still useful?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/7c908da22ed1.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ils l'ont été, car ils ont permis à de jeunes artistes de se faire connaître. Aujourd'hui, comme la plupart des jeunes écoutent la musique en streaming, leur effet est plus limité. Je les garderais quand même, parce que la radio touche encore des millions de personnes. Mais il faut surtout aider les artistes à créer.</p>
+</div>
+
+<h3>Pourquoi le rap est-il parfois critiqué ?</h3>
+
+<p><em>Why is rap sometimes criticised?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/a03da126f1ea.mp3"></audio></p>
+
+<div class="answer">
+    <p>On lui reproche son langage violent ou sexiste, et c'est vrai que certains textes me gênent. Cependant, ce serait injuste de juger tout un genre sur quelques chansons. Des rappeurs comme MC Solaar ou Orelsan écrivent des textes très travaillés. De plus, le rap parle de réalités que d'autres préfèrent ignorer, comme le racisme.</p>
+</div>
+
+<h3>La musique peut-elle rapprocher les cultures ?</h3>
+
+<p><em>Can music bring cultures closer?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/eb01226a95b4.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, j'en suis convaincu. Le raï, né en Algérie, a fait danser toute la France dans les années quatre-vingt-dix grâce à Khaled. Aujourd'hui, Aya Nakamura mêle le français, le bambara et l'argot. Quand on aime une chanson, on devient curieux de la culture dont elle vient. C'est un premier pas vers la tolérance.</p>
+</div>
+
+</div>
+</body>
+</html>

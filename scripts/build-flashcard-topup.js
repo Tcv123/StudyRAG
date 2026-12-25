@@ -27,8 +27,8 @@ const ROOT = path.join(__dirname, '..');
 const SRC_DIR = path.join(ROOT, 'flashcards/topup/src');
 const OUT_DIR = path.join(ROOT, 'flashcards/topup');
 const TARGET = 30;
-// Language courses have 48 a topic: vocabulary needs more cards.
-const targetOf = deck => (/^(French|Spanish|German)$/.test(deck.subject) ? 48 : TARGET);
+// Language courses have more a topic, because vocabulary needs more cards: 48 at GCSE, 45 at A-level.
+const targetOf = deck => (/^(French|Spanish|German)$/.test(deck.subject) ? (deck.level === 'alevel' ? 45 : 48) : TARGET);
 
 global.window = {};
 require(path.join(ROOT, 'flashcards-config.js'));

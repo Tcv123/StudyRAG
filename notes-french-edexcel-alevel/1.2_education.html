@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.2 — Education</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Education</h1>
+<p class="spec-ref">Edexcel A-level French (9FR0) &mdash; Paper 1 (listening, reading and translation), Paper 2 translation and Paper 3 (speaking)</p>
+
+<h2>What this topic covers</h2>
+
+<p>How the French education system works and the questions that matter to pupils and students: exams, equal chances, secularism, money and mental health.</p>
+
+<h2>1. The system</h2>
+
+<table>
+    <tr><th>Age</th><th>School</th><th>Exam at the end</th></tr>
+    <tr><td>3 to 6</td><td><em>école maternelle</em> (compulsory from 3 since 2019)</td><td></td></tr>
+    <tr><td>6 to 11</td><td><em>école primaire</em></td><td></td></tr>
+    <tr><td>11 to 15</td><td><em>collège</em></td><td><em>le brevet</em></td></tr>
+    <tr><td>15 to 18</td><td><em>lycée</em> (general, technological or vocational)</td><td><em>le baccalauréat</em></td></tr>
+</table>
+
+<p>In the 1880s Jules Ferry made State schools <em>gratuite, laïque et obligatoire</em>: free, secular and compulsory. These three words are still the base of the system.</p>
+
+<p><strong>After the bac.</strong> Pupils apply through <strong>Parcoursup</strong>. They may go to university, to a two-year technical course or to a <em>classe préparatoire</em>, which prepares them for the entrance exams of the <em>grandes écoles</em>.</p>
+
+<div class="definition">
+    <strong>Une grande école</strong>: a selective college, such as Polytechnique or HEC, that trains future leaders in business, science and the State.
+</div>
+
+<h2>2. The new bac</h2>
+
+<p>Since 2021 marks from the last two years count for <strong>40%</strong> of the bac. Pupils choose <em>spécialités</em> and give a short talk, <strong>le Grand oral</strong>. The aim was to lower the pressure of one week of exams. Many pupils say that every class test now feels like an exam.</p>
+
+<h2>3. Equal chances?</h2>
+
+<p>International PISA studies show that family background affects results in France more than in most rich countries.</p>
+
+<ul>
+    <li>Good schools are often in wealthy areas, and private schools take many well-off children.</li>
+    <li>Children of manual workers are rare in the <em>grandes écoles</em>.</li>
+    <li>Poor districts often have new, inexperienced teachers.</li>
+</ul>
+
+<p>The State gives extra help to <em>réseaux d'éducation prioritaire</em> (REP). There, classes in the first years of primary school have been cut to about <strong>12 pupils</strong>.</p>
+
+<h2>4. La laïcité</h2>
+
+<div class="definition">
+    <strong>La laïcité</strong>: the State is neutral towards all religions. Teachers may not show their faith, and since the law of 15 March 2004 pupils in State schools may not wear clear religious signs.
+</div>
+
+<table>
+    <tr><th>For the law</th><th>Against</th></tr>
+    <tr><td>It keeps religious pressure out of school</td><td>It limits freedom</td></tr>
+    <tr><td>All pupils look equal</td><td>Muslim girls feel targeted</td></tr>
+    <tr><td>It is part of the Republic's identity</td><td>It can push families towards private schools</td></tr>
+</table>
+
+<p>In September 2023 the ban was extended to the <em>abaya</em>, a long dress. The murders of two teachers, <strong>Samuel Paty</strong> (2020) and <strong>Dominique Bernard</strong> (2023), by Islamist extremists made the defence of free teaching even more important to many people.</p>
+
+<h2>5. What worries pupils and students</h2>
+
+<ul>
+    <li><strong>Les conditions d'étude.</strong> In autumn 2026 pupils blocked hundreds of <em>lycées</em> over crowded classes, long days and buildings in poor condition.</li>
+    <li><strong>L'argent.</strong> Rents are high, and about four students in ten work during the year. In 2026 the one-euro university meal was opened to all students.</li>
+    <li><strong>Le harcèlement.</strong> Since 2022, bullying at school has been a separate offence in French law.</li>
+    <li><strong>La santé mentale.</strong> Exams, Parcoursup and money worries weigh on many young people.</li>
+</ul>
+
+<div class="exam-tip">False friends: <em>passer un examen</em> is to <strong>take</strong> an exam. <em>Réussir à un examen</em> is to pass it. <em>Le collège</em> is not a sixth-form college.</div>
+
+<h2>6. Building an argument</h2>
+
+<p><em>L'école française promet l'égalité. Or, l'origine sociale continue de peser sur les résultats. Il ne suffit donc pas que l'école soit gratuite : il faut aussi qu'elle aide davantage ceux qui ont le moins.</em></p>
+
+<h2>7. Key words</h2>
+
+<h3>School life</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'enseignement</strong></td><td>teaching, education</td></tr>
+    <tr><td><strong>l'école maternelle</strong></td><td>nursery school</td></tr>
+    <tr><td><strong>le collège</strong></td><td>school for ages 11 to 15</td></tr>
+    <tr><td><strong>le lycée professionnel</strong></td><td>vocational school</td></tr>
+    <tr><td><strong>la rentrée</strong></td><td>start of the school year</td></tr>
+    <tr><td><strong>la cantine</strong></td><td>school canteen</td></tr>
+</table>
+
+<h3>Exams and marks</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>passer un examen</strong></td><td>to take an exam</td></tr>
+    <tr><td><strong>réussir à un examen</strong></td><td>to pass an exam</td></tr>
+    <tr><td><strong>échouer</strong></td><td>to fail</td></tr>
+    <tr><td><strong>le contrôle continu</strong></td><td>continuous assessment</td></tr>
+    <tr><td><strong>la mention</strong></td><td>grade, distinction (in an exam)</td></tr>
+    <tr><td><strong>redoubler</strong></td><td>to repeat a year</td></tr>
+</table>
+
+<h3>After the bac</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>Parcoursup</strong></td><td>university application website</td></tr>
+    <tr><td><strong>la grande école</strong></td><td>elite higher education college</td></tr>
+    <tr><td><strong>la classe préparatoire</strong></td><td>preparatory class for elite colleges</td></tr>
+    <tr><td><strong>la licence</strong></td><td>bachelor's degree</td></tr>
+    <tr><td><strong>s'inscrire à la fac</strong></td><td>to enrol at university</td></tr>
+    <tr><td><strong>l'apprentissage</strong></td><td>apprenticeship</td></tr>
+</table>
+
+<h3>Problems</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>l'échec scolaire</strong></td><td>failure at school</td></tr>
+    <tr><td><strong>le décrochage</strong></td><td>dropping out</td></tr>
+    <tr><td><strong>les classes surchargées</strong></td><td>overcrowded classes</td></tr>
+    <tr><td><strong>le harcèlement</strong></td><td>bullying</td></tr>
+    <tr><td><strong>l'inégalité</strong></td><td>inequality</td></tr>
+    <tr><td><strong>la pression</strong></td><td>pressure</td></tr>
+</table>
+
+<h3>Values and rules</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la laïcité</strong></td><td>secularism, no religion in State schools</td></tr>
+    <tr><td><strong>un signe religieux</strong></td><td>religious symbol</td></tr>
+    <tr><td><strong>la mixité sociale</strong></td><td>social mix</td></tr>
+    <tr><td><strong>l'ascenseur social</strong></td><td>social mobility</td></tr>
+    <tr><td><strong>le règlement</strong></td><td>rules</td></tr>
+    <tr><td><strong>l'enseignement obligatoire</strong></td><td>compulsory education</td></tr>
+</table>
+
+<h3>Student life</h3>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>une bourse</strong></td><td>grant</td></tr>
+    <tr><td><strong>le loyer</strong></td><td>rent</td></tr>
+    <tr><td><strong>un petit boulot</strong></td><td>part-time job</td></tr>
+    <tr><td><strong>la précarité</strong></td><td>financial insecurity</td></tr>
+    <tr><td><strong>être endetté</strong></td><td>to be in debt</td></tr>
+    <tr><td><strong>la santé mentale</strong></td><td>mental health</td></tr>
+</table>
+
+<h2>8. Sentences to learn</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/ff2980d361e2.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>L'école est obligatoire dès l'âge de trois ans.</td><td>School is compulsory from the age of three.</td></tr>
+    <tr><td>Il a échoué à son examen.</td><td>He failed his exam.</td></tr>
+    <tr><td>Les classes sont trop chargées.</td><td>Classes are too full.</td></tr>
+    <tr><td>L'école française est laïque.</td><td>French schools are secular.</td></tr>
+    <tr><td>Elle a obtenu une bourse pour étudier.</td><td>She got a grant to study.</td></tr>
+    <tr><td>Les étudiants ont du mal à payer leur loyer.</td><td>Students find it hard to pay their rent.</td></tr>
+    <tr><td>Les élèves subissent beaucoup de pression.</td><td>Pupils are under a lot of pressure.</td></tr>
+    <tr><td>On manque de professeurs.</td><td>There is a shortage of teachers.</td></tr>
+    <tr><td>J'ai passé le bac en juin dernier.</td><td>I took the bac last June.</td></tr>
+    <tr><td>Les signes religieux sont interdits depuis 2004.</td><td>Religious symbols have been banned since 2004.</td></tr>
+    <tr><td>Tout le monde n'a pas les mêmes chances de réussir.</td><td>Not everyone has the same chances of success.</td></tr>
+    <tr><td>Il faut prendre le harcèlement au sérieux.</td><td>Bullying must be taken seriously.</td></tr>
+    <tr><td>Beaucoup de jeunes choisissent l'apprentissage.</td><td>Many young people choose an apprenticeship.</td></tr>
+    <tr><td>On devrait aider ceux qui décrochent.</td><td>We should help those who drop out.</td></tr>
+    <tr><td>Si j'avais travaillé davantage, j'aurais réussi.</td><td>If I had worked harder, I would have passed.</td></tr>
+    <tr><td>Les professeurs veulent que les classes soient plus petites.</td><td>Teachers want classes to be smaller.</td></tr>
+</table>
+
+<h2>9. Read, listen and translate</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/d087d4043634.mp3"></audio></p>
+
+<div class="definition">
+    L'école française a une mission ambitieuse : former des citoyens libres et égaux. Pendant longtemps, elle a permis à des enfants d'agriculteurs de devenir médecins ou professeurs. Aujourd'hui, beaucoup de familles doutent. Les classes sont souvent trop chargées et l'on manque d'enseignants, parce que le métier attire moins. Certains parents préfèrent mettre leurs enfants dans le privé, ce qui réduit encore la mixité. Pourtant, chaque matin, des milliers de professeurs continuent à croire que tout élève peut progresser. Ils demandent simplement qu'on leur donne les moyens de le prouver.
+</div>
+
+<p><strong>In English:</strong> French schools have an ambitious mission: to train free and equal citizens. For a long time, they allowed farmers' children to become doctors or teachers. Today, many families have doubts. Classes are often too full and there is a shortage of teachers, because the job is less attractive. Some parents prefer to put their children in private schools, which reduces the social mix even further. Yet every morning, thousands of teachers go on believing that every pupil can make progress. They simply ask to be given the means to prove it.</p>
+
+<h2>10. Speaking: questions and model answers</h2>
+
+<p>Answer aloud first, then compare. Notice the fact, the opinion and the link words in each model.</p>
+
+<h3>Le bac est-il encore utile ?</h3>
+
+<p><em>Is the bac still useful?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/79e07af8dde5.mp3"></audio></p>
+
+<div class="answer">
+    <p>Je pense que oui, parce qu'il marque la fin de l'école et permet d'entrer à l'université. Toutefois, plus de 90 % des candidats l'obtiennent, si bien que certains disent qu'il ne vaut plus rien. Depuis la réforme, les notes de l'année comptent davantage, et Parcoursup est devenu plus important que l'examen. Le bac reste surtout un symbole.</p>
+</div>
+
+<h3>Quels problèmes les étudiants français rencontrent-ils ?</h3>
+
+<p><em>What problems do French students face?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/6739b0d8f7f1.mp3"></audio></p>
+
+<div class="answer">
+    <p>Le plus grave est le manque d'argent. Les loyers sont très élevés, surtout à Paris, et beaucoup d'étudiants doivent travailler, ce qui nuit à leurs résultats. Depuis le Covid, on voit des étudiants faire la queue pour recevoir de la nourriture. À mon avis, il faudrait construire plus de résidences universitaires.</p>
+</div>
+
+<h3>Faut-il interdire les signes religieux à l'école ?</h3>
+
+<p><em>Should religious symbols be banned in schools?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/5cbc9f663d86.mp3"></audio></p>
+
+<div class="answer">
+    <p>C'est une question sensible. En France, l'école publique est neutre, et la loi de 2004 est soutenue par une majorité de gens. Elle évite les conflits. D'un autre côté, elle limite la liberté de certains élèves, surtout des filles musulmanes. Dans mon pays, on fait autrement, et cela ne pose pas de gros problèmes.</p>
+</div>
+
+<h3>L'école devrait-elle mieux préparer au travail ?</h3>
+
+<p><em>Should schools prepare pupils better for work?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/40a3eceed9ad.mp3"></audio></p>
+
+<div class="answer">
+    <p>Oui, à condition de ne pas oublier la culture générale. En France, le lycée professionnel a longtemps été considéré comme un mauvais choix, ce qui est injuste. L'apprentissage attire aujourd'hui de plus en plus de jeunes, et beaucoup trouvent vite un emploi. L'école doit donc former à la fois des citoyens et des travailleurs.</p>
+</div>
+
+</div>
+</body>
+</html>
